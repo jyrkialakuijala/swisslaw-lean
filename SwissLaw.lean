@@ -12,3 +12,5 @@ import SwissLaw.BV.Examples
 import SwissLaw.FIDLEG.Clients
 import SwissLaw.FIDLEG.Conduct
 import SwissLaw.FIDLEG.Examples
+import SwissLaw.ERV.Capital
+import SwissLaw.LiqV.Ratios

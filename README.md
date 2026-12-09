@@ -216,8 +216,9 @@ Abs. 1 Bst. b and c exist ([results/implicit-act-refs.csv](results/implicit-act-
 
 ### Meaning
 
-Federal Constitution (version of 3 March 2024) and Financial Services Act
-(FIDLEG, version of 1 October 2026). Each module also proves, against the
+Federal Constitution (version of 3 March 2024), Financial Services Act
+(FIDLEG, 1 October 2026), Capital Adequacy Ordinance (ERV, 24 January 2025) and
+Liquidity Ordinance (LiqV, 1 January 2025). Each module also proves, against the
 generated structure, that every provision it formalizes exists and is in force.
 
 | Module | Provisions |
@@ -234,12 +235,14 @@ generated structure, that every provision it formalizes exists and is in force.
 | `SwissLaw.FIDLEG.Clients` | FIDLEG Art. 4–5: client segments, large companies, opting-out and opting-in |
 | `SwissLaw.FIDLEG.Conduct` | FIDLEG Art. 3 Bst. c, 8–16, 19 Abs. 3, 20: tests, inquiry, information and documentation duties |
 | `SwissLaw.FIDLEG.Examples` | worked cases (invented parties) |
+| `SwissLaw.ERV.Capital` | ERV Art. 41–44a, Anhang 8: minimum capital, capital buffer by category, extended countercyclical buffer |
+| `SwissLaw.LiqV.Ratios` | LiqV Art. 12–17h: LCR with the HQLA caps and the inflow cap, NSFR |
 
 Not yet covered in meaning: fundamental rights (Art. 7–36), the division of
 powers between Confederation and cantons (Art. 42–135), the Federal Council and
 administration (Art. 174–187), the courts (Art. 188–191c), the transitional
-provisions (Art. 196–197), and the financial market acts above other than
-FIDLEG Art. 3–20.
+provisions (Art. 196–197), and the financial market acts above beyond the
+provisions listed.
 
 orities, quorums, time limits,
    classifications.

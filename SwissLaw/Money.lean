@@ -22,11 +22,12 @@ Nothing here is taken from a statute.
 
 namespace SwissLaw
 
-/-- An amount in whole Swiss francs. -/
-abbrev CHF := Nat
+/-- An amount in whole Swiss francs. A notation rather than a definition, so
+that arithmetic tactics see a plain `Nat`. -/
+notation "CHF" => Nat
 
 /-- A rate in basis points: `100 = 1 %`, `10000 = 100 %`. -/
-abbrev BasisPoints := Nat
+notation "BasisPoints" => Nat
 
 /-- `p` percent, as basis points. `pct 8 = 800`. -/
 def pct (p : Nat) : BasisPoints := 100 * p
