@@ -1,0 +1,10 @@
+{
+ "id": "FinfraG-135-optup",
+ "verdict": "corrected",
+ "checked": [
+  "FinfraG Art. 120 Abs. 1",
+  "FinfraG Art. 135 Abs. 1"
+ ],
+ "note": "The old summary was garbled. The theorem shows that with an opting-up to 45 %, a move from 40 % to 46 % triggers the offer duty although no threshold of Art. 120 (33⅓ %, 50 %) lies in between, so nothing has to be disclosed. Under the statutory 33⅓ %, by contrast, every offer-triggering crossing is notifiable (statutory_offer_is_disclosed).",
+ "counterReading": null
+}

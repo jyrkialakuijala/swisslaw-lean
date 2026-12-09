@@ -1,0 +1,9 @@
+{
+ "id": "BV-139b-tie",
+ "verdict": "corrected",
+ "checked": [
+  "BV Art. 139b Abs. 1-3"
+ ],
+ "note": "The theorem gives a split result (initiative ahead among the people, counter-proposal among the cantons) whose two percentage sums are equal (60 % + 40 % against 40 % + 60 %), so bySumOfShares is none. The old summary placed the gap in the split between people and cantons; Abs. 3 does resolve that split. What it leaves open is the case where the two sums are equal.",
+ "counterReading": "Practically negligible: it needs exactly equal sums. Without a rule, one could fall back on Abs. 2 (neither proposal given priority) or on the implementing legislation on political rights, which is not among the sources."
+}

@@ -183,6 +183,11 @@ theorem easter_window :
 -- Tuesday 7 April under the common holidays.
 #guard periodEnd commonHolidays ⟨2026, 3, 4⟩ 30 == ⟨2026, 4, 7⟩
 
+-- Every edge of the suspension periods of Art. 46 Abs. 1 BGG (Easter 2026: 5 April).
+#guard !suspended ⟨2026, 3, 28⟩ && suspended ⟨2026, 3, 29⟩ && suspended ⟨2026, 4, 12⟩ && !suspended ⟨2026, 4, 13⟩
+#guard !suspended ⟨2026, 7, 14⟩ && suspended ⟨2026, 7, 15⟩ && suspended ⟨2026, 8, 15⟩ && !suspended ⟨2026, 8, 16⟩
+#guard !suspended ⟨2026, 12, 17⟩ && suspended ⟨2026, 12, 18⟩ && suspended ⟨2027, 1, 2⟩ && !suspended ⟨2027, 1, 3⟩
+
 /-- Art. 110 Abs. 3 BV is in force. -/
 theorem time_provisions_in_force : Gen.BV.act.allInForce [("110", "3")] = true := by decide +kernel
 

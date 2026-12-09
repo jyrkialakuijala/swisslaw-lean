@@ -1,0 +1,12 @@
+{
+ "id": "KAG-10-optin",
+ "verdict": "corrected",
+ "checked": [
+  "KAG Art. 10 Abs. 3",
+  "KAG Art. 10 Abs. 3ter",
+  "FIDLEG Art. 4 Abs. 3 Bst. g",
+  "FIDLEG Art. 5 Abs. 5"
+ ],
+ "note": "The theorem is about a professional client (a company with professional treasury, Art. 4 Abs. 3 Bst. g FIDLEG) that opts in to retail status under Art. 5 Abs. 5. It still falls under the literal list of Art. 10 Abs. 3 KAG; the model treats it as not qualified. The old summary spoke of «a retail client who opts in», which is backwards, and cited Abs. 3ter instead of Abs. 3. The theorem only exhibits the literal hook (professionalLetter.isSome) and the model's opposite answer.",
+ "counterReading": "«professionelle Kundinnen und Kunden» in Art. 10 Abs. 3 KAG is read as the client's current segment, so the opt-in removes it; this is the reading the model adopts. An opted-in client may still be qualified under Abs. 3ter if it has a lasting portfolio-management or advisory relationship."
+}

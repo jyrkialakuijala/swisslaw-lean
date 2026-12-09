@@ -1,0 +1,10 @@
+{
+ "id": "ERV-12.86",
+ "verdict": "corrected",
+ "checked": [
+  "ERV Art. 129 Abs. 2",
+  "ERV Anhang 8 (category 1 line)"
+ ],
+ "note": "The theorem base_ratio does not concern the 0,06-point gap to 12,8 %. It shows that the two base figures of Art. 129 Abs. 2 stand in a 35 % ratio: 4,5 / 12,86 = 34,99 %, and 12,86 % is 4,5 % / 0,35 = 12,857 … rounded up. The 12,86 % against 12,8 % comparison is in total_ge_general and is only a strict inequality there. Summary rewritten to what base_ratio proves; site narrowed to 129/2.",
+ "counterReading": null
+}

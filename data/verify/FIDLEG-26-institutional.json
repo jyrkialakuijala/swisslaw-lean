@@ -1,0 +1,11 @@
+{
+ "id": "FIDLEG-26-institutional",
+ "verdict": "corrected",
+ "checked": [
+  "FIDLEG Art. 20 Abs. 1",
+  "FIDLEG Art. 25",
+  "FIDLEG Art. 26 Abs. 1-3"
+ ],
+ "note": "The old summary was wrong: Art. 20 Abs. 1 lifts the provisions of chapter 2 (conduct rules), not chapter 3, and Art. 25-26 belong to chapter 3 (Organisation), which applies in full. The theorem covers only Art. 26: for institutional clients no conduct duty (inform = false), but without a waiver all compensation must be passed on.",
+ "counterReading": null
+}

@@ -1,0 +1,11 @@
+{
+ "id": "KAG-10-abs4",
+ "verdict": "corrected",
+ "checked": [
+  "KAG Art. 10 Abs. 3",
+  "FIDLEG Art. 4 Abs. 3-4",
+  "FIDLEG Art. 5 Abs. 4"
+ ],
+ "note": "The theorem shows that a scheme that is not under Art. 4 Abs. 3 FIDLEG becomes institutional by a declaration under Art. 5 Abs. 4 without ever being a professional client, and is still a qualified investor because Art. 10 Abs. 3 KAG names Art. 5 Abs. 4 expressly. The old summary made a terminological complaint («calls them professional although institutional»), which misses the point: institutional clients normally are professional ones (Art. 4 Abs. 4). The real point is that for these schemes the inclusion fails, and Art. 10 Abs. 3 KAG closes the gap.",
+ "counterReading": "Art. 5 Abs. 4 FIDLEG can be read as presupposing professional status, so that the inclusion in Art. 4 Abs. 4 holds anyway and the mention in Art. 10 Abs. 3 KAG is merely declaratory."
+}

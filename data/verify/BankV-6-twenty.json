@@ -1,0 +1,10 @@
+{
+ "id": "BankV-6-twenty",
+ "verdict": "corrected",
+ "checked": [
+  "BankV Art. 6 Abs. 1 Bst. a-b",
+  "BankV Art. 6 Abs. 2"
+ ],
+ "note": "The old summary («exactly 20 deposits falls under neither») is wrong as a statement about the law. In Bst. b, «selbst wenn in der Folge weniger als 20 … entgegengenommen werden» is a concessive clause, not a condition: whoever advertises publicly is covered whatever the number. The mismatch of «mehr als 20» and «weniger als 20» is a wording flaw without consequence. The theorem is consistent with this: without public advertising, 20 deposits are not professional and 21 are.",
+ "counterReading": null
+}

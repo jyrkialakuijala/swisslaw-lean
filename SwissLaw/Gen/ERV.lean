@@ -239,6 +239,7 @@ def act : Act :=
       { id := "148i", status := .inForce, subs := [] },
       { id := "148j", status := .inForce, subs := [] },
       { id := "148k", status := .repealed, subs := [] },
+      { id := "148l", status := .repealed, subs := [] },
       { id := "148m", status := .repealed, subs := [] },
       { id := "149", status := .inForce, subs := [] },
       { id := "150", status := .inForce, subs := [] },

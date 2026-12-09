@@ -1,0 +1,10 @@
+{
+ "id": "ERV-anhang9",
+ "verdict": "disputed",
+ "checked": [
+  "ERV Art. 129 Abs. 3",
+  "ERV Anhang 9 (Art. 129): Zuschläge, buckets M1-M4 and G1-G4"
+ ],
+ "note": "Not supported. The consolidated source sources/SR-952.03-ERV-de-20250124.txt contains Anhang 9 in full at its end, under «(Art. 129) Zuschläge». It holds the market-share buckets M1-M4 (0 / 0,125 / 0,25 / 0,375 % LR; 0 / 0,36 / 0,72 / 1,08 % RWA, plus 0,125 / 0,36 per 5 points above 27 %) and the size buckets G1-G4 (thresholds 697 / 912 / 1127 / 1341 billion, plus a step per 215 billion). Only the heading line «Anhang 9» is missing from the rendering. The Lean docstring in SwissLaw/ERV/Systemic.lean (lines 21-24) repeats the same wrong claim and should be revised; the table could now be formalized instead of passed as a parameter.",
+ "counterReading": null
+}

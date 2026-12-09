@@ -1,0 +1,10 @@
+{
+ "id": "BankG-8-maximalbetrag",
+ "verdict": "confirmed",
+ "checked": [
+  "BankG Art. 8 Abs. 2 Bst. b",
+  "BankG Art. 37h Abs. 3 Bst. b"
+ ],
+ "note": "Art. 37h Abs. 3 Bst. b now sets «1,6 Prozent … mindestens aber 6 Milliarden Franken», a minimum, not a «Maximalbetrag». The reference reflects an earlier wording with a cap.",
+ "counterReading": "«Maximalbetrag» can be read as the total that the deposit insurance system commits under Bst. b, i.e. the most it can pay out, so the reference still works as a pointer to that amount."
+}

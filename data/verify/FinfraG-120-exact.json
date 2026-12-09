@@ -1,0 +1,10 @@
+{
+ "id": "FinfraG-120-exact",
+ "verdict": "corrected",
+ "checked": [
+  "FinfraG Art. 120 Abs. 1",
+  "FinfraG Art. 120 Abs. 4"
+ ],
+ "note": "The old summary («triggered at exactly the threshold, not only on exceeding it») is plain from the text and is not what the theorem shows. The theorem shows that a holder already at exactly 5 % who moves to 5,1 % «überschreitet» the threshold and must notify, and so again on going back to 5 %, although the set of thresholds reached does not change (crossesReached = false).",
+ "counterReading": "Reaching and then exceeding the same threshold may be read as one crossing, so that only a move into another band (or below) is notifiable; then 5 % to 5,1 % needs no second notification."
+}

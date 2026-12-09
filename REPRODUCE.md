@@ -4,10 +4,26 @@ The files under `SwissLaw/Gen/` and `results/` are generated. To rebuild them
 from the official sources:
 
 ```
-python3 -I tools/fetch.py        # official Akoma Ntoso XML -> .cache/fedlex/
-python3 -I tools/generate.py     # -> SwissLaw/Gen/*.lean, SwissLaw/Gen.lean, results/
+python3 -I tools/fetch.py              # official Akoma Ntoso XML (German) -> .cache/fedlex/
+python3 -I tools/fetch.py --lang FRA   # French, for the language comparison
+python3 -I tools/fetch.py --lang ITA   # Italian
+python3 -I tools/fetch.py --history 3  # the three previous versions of each act
+python3 -I tools/srindex.py            # index of the collection in force -> .cache/sr-index.json
+tools/pipeline.sh                      # generate, enrich, compare, norms, findings, sources, results
 lake build
-tools/audit.sh
+lake exe vectors > docs/data/vectors.json
+lake exe api > docs/data/api.json
+tools/audit.sh                         # proofs, axioms, quotations, manifest, imports
+```
+
+Further checks, each also run in CI unless noted:
+
+```
+node tools/check_vectors.mjs           # web calculators against the Lean definitions
+python3 -I tools/check_dates.py        # calendar against Python datetime (needs python3-dateutil)
+python3 -I tools/check_golden.py       # headline numbers unchanged (data/golden.json)
+python3 -I tools/mutate.py             # each mutated rule breaks a theorem or test
+python3 -I tools/recount.py            # independent recount (needs the cache; not in CI)
 ```
 
 `tools/acts.json` lists each act: abbreviation, SR number, ELI and the date of
@@ -26,5 +42,6 @@ SELECT ?d WHERE {
 } ORDER BY DESC(?d)
 ```
 
-Toolchain: Lean as pinned in `lean-toolchain`, Python 3 (standard library
-only).
+Toolchain: Lean as pinned in `lean-toolchain`; Python 3 (standard library
+only, except `python3-dateutil` for `check_dates.py`); Node.js for
+`check_vectors.mjs`.

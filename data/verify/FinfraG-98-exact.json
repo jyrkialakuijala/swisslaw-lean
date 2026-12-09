@@ -1,0 +1,11 @@
+{
+ "id": "FinfraG-98-exact",
+ "verdict": "corrected",
+ "checked": [
+  "FinfraG Art. 98 Abs. 1-2",
+  "FinfraG Art. 99 Abs. 1-2",
+  "FinfraV Art. 88 Abs. 1-2"
+ ],
+ "note": "The old summary («a gap … at the clearing threshold») misdescribed the theorem. It shows an anomaly, not a gap: Abs. 1 needs positions «unter den Schwellenwerten», but the four-month grace of Abs. 2 is tied to «Übersteigt». An existing small counterparty that rises to exactly the threshold therefore loses small status at once, while one that rises a franc above keeps it for four months. The same holds for financial counterparties at exactly 8 billion (Art. 99).",
+ "counterReading": "The grace period of Abs. 2 may be applied to reaching the threshold as well, by reading «Übersteigt» as «no longer under» (the counterpart of Abs. 1); the gap then disappears."
+}

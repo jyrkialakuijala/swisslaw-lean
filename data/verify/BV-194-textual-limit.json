@@ -1,0 +1,12 @@
+{
+ "id": "BV-194-textual-limit",
+ "verdict": "corrected",
+ "checked": [
+  "BV Art. 192 Abs. 1",
+  "BV Art. 193 Abs. 4",
+  "BV Art. 194 Abs. 2",
+  "BV Art. 195"
+ ],
+ "note": "The theorem shows that under a purely textual reading the peremptory-law limit can be removed in two steps: first delete the clauses, then adopt a text that violates peremptory law. Only peremptory_survives, under the reading that peremptory law binds independently of the text, makes it survive every route. In the model the popular vote also survives every route (people_on_every_step), so «only the peremptory norms survive» was inaccurate. The old summary also spoke of «textual limits» in general, while the theorem concerns only the peremptory-law limit.",
+ "counterReading": "If the peremptory-law clauses of Art. 193 Abs. 4 and 194 Abs. 2 bind only as long as they are in the text, nothing survives except what the procedure itself requires (popular vote, Art. 195)."
+}

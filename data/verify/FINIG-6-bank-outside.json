@@ -1,0 +1,11 @@
+{
+ "id": "FINIG-6-bank-outside",
+ "verdict": "corrected",
+ "checked": [
+  "FINIG Art. 2 Abs. 1",
+  "FINIG Art. 2 Abs. 2 Bst. j",
+  "FINIG Art. 6 Abs. 1"
+ ],
+ "note": "The theorem combines Art. 2 Abs. 2 Bst. j (banks not subject to the FINIG) with Art. 6 Abs. 1 (the bank licence covers the other activities). Site 6/2 was wrong: Abs. 2 concerns the securities firm. Site changed to 2/2/j. The bank is maximal, not the greatest element (see FINIG-6-no-top). The summary now says this.",
+ "counterReading": null
+}

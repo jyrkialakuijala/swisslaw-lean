@@ -1,0 +1,11 @@
+{
+ "id": "GwG-10-mros",
+ "verdict": "confirmed",
+ "checked": [
+  "GwG Art. 9b Abs. 1-2",
+  "GwG Art. 10 Abs. 1-2",
+  "GwV Art. 12b Abs. 1 Bst. a"
+ ],
+ "note": "Art. 10 Abs. 1 ties the freeze to MROS's notice («sobald ihm die Meldestelle mitteilt») without a deadline. Art. 9b Abs. 1 allows termination if no notice comes «innert 40 Arbeitstagen». A late notice therefore meets a relationship that may already be terminable or terminated. The reading is defensible.",
+ "counterReading": "A notice after 40 working days still triggers the freeze, and the freeze takes precedence: termination does not release frozen assets, and Art. 9b Abs. 2 restricts withdrawals to a traceable form, so the overlap has little practical effect."
+}

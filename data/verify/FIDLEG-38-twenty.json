@@ -1,0 +1,10 @@
+{
+ "id": "FIDLEG-38-twenty",
+ "verdict": "corrected",
+ "checked": [
+  "FIDLEG Art. 38 Abs. 1 Bst. a",
+  "FIDLEG Art. 38 Abs. 2"
+ ],
+ "note": "Accurate in substance, but the text is narrower than «already listed»: the comparison base is equity securities of the same class «die bereits an demselben Handelsplatz zum Handel zugelassen sind». The theorem shows that with zero already admitted the exemption cannot apply (an initial admission is never below 20 %). The model does not represent class or venue separately.",
+ "counterReading": "The exemption may be read as available for a new class if the issuer's other securities are already admitted, but «derselben Gattung» and «an demselben Handelsplatz» exclude this."
+}

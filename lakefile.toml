@@ -10,3 +10,12 @@ roots = ["SwissLaw", "SwissLaw.Gen.Findings"]
 [[lean_exe]]
 name = "vectors"
 root = "tools.Vectors"
+
+[[lean_exe]]
+name = "swisslaw"
+root = "tools.Cli"
+
+[[lean_exe]]
+name = "api"
+root = "tools.Api"
+supportInterpreter = true

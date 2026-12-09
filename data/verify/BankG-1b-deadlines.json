@@ -1,0 +1,11 @@
+{
+ "id": "BankG-1b-deadlines",
+ "verdict": "corrected",
+ "checked": [
+  "BankG Art. 1b Abs. 6",
+  "BankV Art. 6 Abs. 2 Bst. a",
+  "BankV Art. 6 Abs. 4"
+ ],
+ "note": "The old summary attributed both deadlines to the thresholds of Art. 1b. Only the 90 days belong to Art. 1b (the 100-million threshold). The 30 days apply when the 1-million threshold of Art. 6 Abs. 2 Bst. a BankV is crossed (Art. 6 Abs. 4 BankV). Both require notice within 10 days.",
+ "counterReading": null
+}

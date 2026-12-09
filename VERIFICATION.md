@@ -1,0 +1,90 @@
+# Verification
+
+How the claims of this project are checked, and what each check does not
+cover. Every command is in `REPRODUCE.md`; CI runs all of them except the
+recount, which needs the downloaded XML.
+
+## Proofs
+
+`tools/audit.sh`:
+
+- **Forbidden constructs.** No `sorry`, `admit`, `native_decide` or `axiom` appears in the sources.
+- **Axioms.** Every theorem under `SwissLaw` depends only on `propext`, `Quot.sound` and `Classical.choice` (`tools/AuditAxioms.lean`, which walks the environment).
+- **Quotations.** Every «…» quotation in a hand-written module is found verbatim in `sources/`: 643 of 643 (`tools/check_quotes.py`). This proves only that the words exist. Whether they belong to the cited provision is checked by reading.
+- **Source texts.** These match `sources/manifest.json` (SHA-256 of each text and of the XML it came from) and stay under 10 MB.
+- **Module imports.** Every module is imported by a root, so nothing goes unbuilt.
+
+## Executable rules against independent implementations
+
+| Check | What is compared | Cases |
+|---|---|---|
+| `tools/check_vectors.mjs` | web calculators (`docs/calc.js`) against Lean, on random inputs from `lake exe vectors` (StdGen, seed 2026) | 2 152 |
+| `tools/check_dates.py` | `Date`, `easter`, `periodEnd`, `periodEndSuspended` against Python `datetime`, `dateutil.easter` and a day-by-day reimplementation of Art. 44–46 BGG | 4 200 values |
+| `SwissLaw/Time.lean` | `ofDays ∘ toDays` is the identity on every day 1950–2099; Easter lies in 22 March – 25 April for 1583–2299 (kernel) | 54 787 days, 717 years |
+
+## Mutation test
+
+`tools/mutate.py` changes one statutory constant or comparison at a time. Examples:
+
+- 100 000 → 100 001 francs (Art. 37a BankG);
+- 12,86 % → 12,80 % (Art. 129 ERV);
+- 25 % → 24 % (Art. 56 GwV-FINMA);
+- a tie of the cantons → acceptance (Art. 142 BV).
+
+For each change it checks that a theorem or test in the same module then fails.
+
+- **Current result:** 8 of 8 caught.
+- **The first run caught 7 of 8.** Nothing pinned the first day of the summer suspension of Art. 46 BGG, so every edge of the three suspension periods is now tested.
+
+## Independent recount of the structure
+
+`tools/recount.py` shares no code with the generator. It reads the raw XML with regular expressions (not ElementTree), expands article ranges itself, and also counts the article headings in the plain text.
+
+Per act it compares:
+- the number of `<article>` elements;
+- the article headings in the text;
+- the independently expanded article count;
+- the generator's article count;
+- the numbered paragraphs.
+
+The result is in `results/recount.json`.
+
+**Article counts agree for all 15 acts.** The first run disagreed for ERV and KAG, and the cause was a generator bug. Ranges with letter suffixes kept only their end points: «Art. 18–18c» became 18 and 18c, «Art. 158a–158e» became 158a and 158e, and «Art. 148k–148m» became 148k and 148m. Fixed; see `CORRECTIONS.md`.
+
+**Paragraph counts.** Apart from the differences below, the generator and the raw XML agree on every act.
+
+| Act | XML | Generated | Why |
+|---|---|---|---|
+| BV | 596 | 552 | the 44 paragraphs inside the Ziffern of the transitional provisions (Art. 196, 197) sit under `Z<n>/` paths, which the count of top-level paragraphs leaves out |
+| BankG | 255 | 260 | Art. 15 «2–3» is two repealed paragraphs, not one. BankG Art. 16 numbers the items of a single unnumbered paragraph 1, 1bis, 2 and 3; the generator gives them top-level paths, so that «Art. 16 Ziff. 1» resolves |
+| GwG | 189 | 190 | Art. 28 «3 und 4» is two repealed paragraphs |
+
+**Text against XML.** ERV has 211 headings in the text and 212 elements in the XML. The heading «Art 131b» lacks its full stop in the official XML, so the text count misses it. The generator accepts the missing stop.
+
+## Golden numbers
+
+`data/golden.json` records the headline counts of `results/counts.json`: articles, subdivisions, citations, delegations, and findings by family and basis. `tools/check_golden.py` fails when any of them moves, until the change is understood, recorded with `--update` and explained in `CHANGELOG.md`.
+
+## Second readings of findings
+
+Every curated finding (`data/findings.json`) has a recorded second reading in `data/verify/<id>.json`. That reading was made independently of the first:
+- it re-reads the cited provisions;
+- for proved findings, it checks that the named theorem actually establishes the stated claim.
+
+`tools/findings.py` refuses a curated finding with no second reading, or with a disputed one.
+
+**First round: 47 findings.**
+
+| Outcome | Count | What happened |
+|---|---|---|
+| confirmed | 19 | – |
+| corrected | 26 | summary or site rewritten (`CORRECTIONS.md`) |
+| disputed | 2 | withdrawn |
+
+The second reading is by the same kind of reader as the first, not by a lawyer. The findings are observations about the text, not legal advice.
+
+## What is not verified
+
+- That a formal model is the right reading of the statute. The models adopt readings, and each one is stated in its docstring. Theorems prove properties of the model.
+- The classification of norm kinds in `SwissLaw/Gen/Norms.lean`. It is mechanical, from the wording, and serves as an index, not as a claim.
+- External citations whose act could not be identified (76 of 993).

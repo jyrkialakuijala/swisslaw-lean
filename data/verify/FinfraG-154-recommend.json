@@ -1,0 +1,12 @@
+{
+ "id": "FinfraG-154-recommend",
+ "verdict": "corrected",
+ "checked": [
+  "FinfraG Art. 142 Abs. 1",
+  "FinfraG Art. 154 Abs. 1",
+  "FinfraG Art. 154 Abs. 3",
+  "FinfraG Art. 154 Abs. 4"
+ ],
+ "note": "The old summary («recommendations by primary insiders») had the roles backwards. The theorem concerns a primary insider (e.g. a board member) who trades on a recommendation received from someone not under Abs. 1, without knowing the information. Abs. 1 needs «eine Insiderinformation» itself, Abs. 3 needs a source under Abs. 1, and Abs. 4 excludes persons under Abs. 1-3. So the primary insider is not punishable, while an outsider in the same position would be fined; Art. 142 prohibits both.",
+ "counterReading": "Abs. 4 «wer nicht zu den Personen nach den Absätzen 1–3 gehört» may be read functionally (not acting in the capacity described there for this act), so the board member trading on a third party's tip falls under Abs. 4 like anyone else."
+}

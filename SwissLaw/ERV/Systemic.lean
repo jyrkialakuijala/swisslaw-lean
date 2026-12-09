@@ -19,9 +19,10 @@ measure (1 % = 10 000 ppm, 1 bp = 100 ppm): 4,5 % is 45 000, 12,86 % is
 rounded up to the franc; reductions are rounded down.
 
 **Anhang 9.** The surcharges of Art. 129 Abs. 3 («Die dafür massgeblichen Werte
-und die Zuschläge sind in Anhang 9 festgelegt») are not part of the source
-text this project works from, which ends with Art. 151. The table is therefore
-an input (`Annex9`); every theorem holds for any table.
+und die Zuschläge sind in Anhang 9 festgelegt») are a table of buckets by
+market share and by total exposure (sources/, at the end of the ERV text). The
+model takes the table as an input (`Annex9`), so every theorem holds for any
+such table; the published figures are not yet encoded.
 -/
 
 namespace SwissLaw.ERV.Systemic

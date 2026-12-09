@@ -1,0 +1,10 @@
+{
+ "id": "FinfraG-110-collateral",
+ "verdict": "confirmed",
+ "checked": [
+  "FinfraG Art. 110 Abs. 1",
+  "FinfraV Art. 100a Abs. 1 Bst. b"
+ ],
+ "note": "A financial counterparty must «austauschen» collateral with a small NFC, which itself is exempt. The theorem also shows that FinfraV Art. 100a Abs. 1 Bst. b resolves this by allowing a waiver.",
+ "counterReading": null
+}

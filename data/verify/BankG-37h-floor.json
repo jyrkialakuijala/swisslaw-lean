@@ -1,0 +1,10 @@
+{
+ "id": "BankG-37h-floor",
+ "verdict": "confirmed",
+ "checked": [
+  "BankG Art. 37h Abs. 3 Bst. b",
+  "BankG Art. 37h Abs. 5"
+ ],
+ "note": "1,6 % × 375 billion = 6 billion; floor_binds_iff proves the equivalence exactly, with 1,6 % rounded up to the franc. The precise site is 37h/3/b.",
+ "counterReading": "The Federal Council can adapt the figures (Abs. 5)."
+}

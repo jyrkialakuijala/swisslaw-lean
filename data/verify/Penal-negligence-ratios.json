@@ -1,0 +1,14 @@
+{
+ "id": "Penal-negligence-ratios",
+ "verdict": "corrected",
+ "checked": [
+  "GwG Art. 37 Abs. 1-2",
+  "GwG Art. 38 Abs. 1-2",
+  "BankG Art. 49 Abs. 1-2",
+  "FinfraG Art. 151 Abs. 1-2",
+  "FinfraG Art. 152a",
+  "FinfraG Art. 153"
+ ],
+ "note": "The ratios are right (150 000/500 000; 10 000/100 000; 100 000/10 million), but they vary within one act as well, not just between acts (GwG has 30 % and 10 %, FinfraG 30 % and 1 %). Weakness: only the first conjunct of the theorem is tied to the penalty table; the 10 % and 1 % conjuncts are bare arithmetic on literal numbers. I checked those two ratios against the sources by hand.",
+ "counterReading": null
+}

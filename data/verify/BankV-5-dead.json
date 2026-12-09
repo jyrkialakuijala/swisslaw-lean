@@ -1,0 +1,13 @@
+{
+ "id": "BankV-5-dead",
+ "verdict": "disputed",
+ "checked": [
+  "BankV Art. 5 Abs. 1-3",
+  "BankV Art. 4 Abs. 1",
+  "BankG Art. 1 Abs. 2",
+  "BankG Art. 1a",
+  "BankG Art. 1b Abs. 1"
+ ],
+ "note": "Not supported by what I read. Art. 5 Abs. 2 Bst. f defines what is not a public deposit. That matters not only for Art. 1a/1b (persons mainly in finance, which Ziff. 1 excludes) but also for Art. 1 Abs. 2 BankG, which forbids any non-bank to accept public deposits commercially («gewerbsmässig»), financial sector or not. A non-profit association taking deposits of six months or more is a live case. The model also treats Bst. f as live (nonProfitTaker). No note or proof in the repository gives a reason for the claim.",
+ "counterReading": "If Bst. f were read as relevant only to Art. 1a/1b BankG, the «nicht im Finanzbereich tätig» condition of Ziff. 1 would make it idle. But Art. 1 Abs. 2 BankG applies to everyone."
+}

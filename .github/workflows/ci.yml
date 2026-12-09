@@ -34,6 +34,27 @@ jobs:
           cmp /tmp/vectors.json docs/data/vectors.json
           node tools/check_vectors.mjs
 
+      - name: Calendar agrees with Python's datetime
+        run: |
+          sudo apt-get install -y -qq python3-dateutil > /dev/null
+          python3 -I tools/check_dates.py
+
+      - name: Command-line exe
+        run: |
+          echo '{"rule":"period","date":"2026-7-17","days":30,"suspension":true}' | lake exe swisslaw | tee /tmp/cli.json
+          grep -q '"lastDay":"2026-9-14"' /tmp/cli.json
+
+      - name: API listing is current
+        run: |
+          lake exe api > /tmp/api.json
+          cmp /tmp/api.json docs/data/api.json
+
+      - name: Golden numbers unchanged
+        run: python3 -I tools/check_golden.py
+
+      - name: Mutation test (each mutated rule breaks a theorem)
+        run: python3 -I tools/mutate.py
+
       - name: Generated files match the generator
         # The generator reads the cached XML, which CI does not download; this
         # step checks only that the Python runs and that results/ parses.

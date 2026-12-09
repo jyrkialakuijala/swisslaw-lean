@@ -1,0 +1,10 @@
+{
+ "id": "FINIG-6-no-top",
+ "verdict": "confirmed",
+ "checked": [
+  "FINIG Art. 6 Abs. 1-4",
+  "FINIG Art. 2 Abs. 1"
+ ],
+ "note": "covers is the reflexive closure of Art. 6 Abs. 1-4. no_top shows that the bank does not cover the fund management company and that every other licence does not cover the bank. The partial order is proved separately (partialOrder).",
+ "counterReading": null
+}

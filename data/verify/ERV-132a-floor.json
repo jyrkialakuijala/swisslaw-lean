@@ -1,0 +1,12 @@
+{
+ "id": "ERV-132a-floor",
+ "verdict": "corrected",
+ "checked": [
+  "ERV Art. 132 Abs. 2 Bst. a Ziff. 2",
+  "ERV Art. 132 Abs. 4",
+  "ERV Art. 132a Abs. 1-2",
+  "ERV Anhang 9"
+ ],
+ "note": "The theorem applies to entities at 75 % (Art. 124 Abs. 3 Bst. b-d): while the surcharges stay below 0,5 % (leverage) and at or below about 0,47 % (RWA), 75 % of the total requirement is at most the floor of 3,75 % / 10 %, so the rebate of Art. 132 Abs. 4 brings nothing. The old summary did not say which entities, or how low the surcharges must be. With Anhang 9 (buckets of 0,125 % / 0,36 %), this covers banks in at most the second bucket on one dimension.",
+ "counterReading": "Abs. 2 can be read as limiting only the reduction (the reduced requirement may not fall below the floor), not as raising the unreduced requirement to the floor; on that reading the floor still binds instead of the rebate. Either way the rebate has no effect in this range."
+}

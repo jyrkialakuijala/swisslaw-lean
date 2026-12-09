@@ -1,0 +1,11 @@
+{
+ "id": "FIDLEG-36-58",
+ "verdict": "confirmed",
+ "checked": [
+  "FIDLEG Art. 36 Abs. 1 Bst. d",
+  "FIDLEG Art. 58 Abs. 1",
+  "FIDLEG Art. 59 Abs. 1"
+ ],
+ "note": "The theorem builds a public offer with a minimum denomination of CHF 100 000 (exempt under Art. 36 Abs. 1 Bst. d) of a structured product to retail clients: no prospectus, but a KID, because Art. 58-59 have no matching exemption.",
+ "counterReading": null
+}

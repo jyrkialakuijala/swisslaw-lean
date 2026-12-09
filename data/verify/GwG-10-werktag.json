@@ -1,0 +1,11 @@
+{
+ "id": "GwG-10-werktag",
+ "verdict": "confirmed",
+ "checked": [
+  "GwG Art. 9b Abs. 1",
+  "GwG Art. 10 Abs. 1-2",
+  "GwV Art. 12b Abs. 1 Bst. a-b"
+ ],
+ "note": "Wording verified: the freeze under Art. 10 Abs. 2 GwG lasts «längstens aber fünf Werktage», while GwV Art. 12b Abs. 1 Bst. a-b requires «innert fünf Arbeitstagen» without a ruling. If Saturday is a Werktag, the freeze lapses before termination is allowed.",
+ "counterReading": "Werktag and Arbeitstag may be read as the same (Monday to Friday without public holidays), the model's alternative WerktagReading. The Federal Act on time limits falling on Saturdays also treats Saturday like a public holiday for statutory periods, which points the same way."
+}

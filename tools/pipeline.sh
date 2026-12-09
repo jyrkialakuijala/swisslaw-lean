@@ -13,3 +13,5 @@ for a in $(python3 -I -c "import json; print(' '.join(x['abbrev'] for x in json.
   python3 -I tools/totext.py "$a" > /dev/null
 done
 python3 -I tools/results.py         # counts, JSONL, SQLite, manifest
+python3 -I tools/charts.py          # static charts  → docs/media/
+python3 -I tools/video.py           # video          → docs/media/amendments.mp4

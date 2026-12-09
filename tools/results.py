@@ -83,6 +83,9 @@ def main():
         "delegations": len(links["delegations"]),
         "definedTerms": len(links["terms"]),
         "amendmentEvents": sum(len(v) for v in history.values()),
+        # Rules layer: subdivisions in force read by a formal model, per act.
+        "coverage": {ab: {"modelled": sum(1 for n in a["norms"] if n["models"]), "inForce": a["subdivisions"]}
+                     for ab, a in json.loads((ROOT / "docs" / "data" / "norms.json").read_text())["acts"].items()},
         # Kept apart on purpose: never add these into one number.
         "findings": {b: {f: fam[(f, b)] for f in ["reference", "numbering", "wording", "logic", "outdated"]}
                      for b in ["proved", "mechanical", "reading"]},

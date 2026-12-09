@@ -1,0 +1,10 @@
+{
+ "id": "FINIG-6-bank-fm",
+ "verdict": "confirmed",
+ "checked": [
+  "FINIG Art. 6 Abs. 1",
+  "FINIG Art. 6 Abs. 3"
+ ],
+ "note": "Abs. 1 omits the Fondsleitung and Abs. 3 does not name the bank; the theorem holds by rfl on the text-faithful covers.",
+ "counterReading": null
+}

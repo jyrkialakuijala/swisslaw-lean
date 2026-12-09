@@ -1,0 +1,11 @@
+{
+ "id": "FinfraG-155-gain",
+ "verdict": "corrected",
+ "checked": [
+  "FinfraG Art. 143 Abs. 1",
+  "FinfraG Art. 154 Abs. 1",
+  "FinfraG Art. 155 Abs. 1-2"
+ ],
+ "note": "The old summary stated a different, trivial point (no intent of gain, no offence). The theorem shows a contrast: Art. 155 needs only the intent to gain, so a price manipulation that yields nothing is still punishable (up to three years). Art. 154 needs an advantage actually obtained («verschafft»), so a loss-making insider trade is no offence, though it breaches Art. 142.",
+ "counterReading": "«sich oder einem anderen einen Vermögensvorteil verschafft» in Art. 154 can be read as satisfied by an attempt (Art. 22 StGB), which would narrow the contrast to the completed offence."
+}

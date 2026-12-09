@@ -1,6 +1,6 @@
 {
   "acts": 15,
-  "articles": 1830,
+  "articles": 1836,
   "subdivisions": 7558,
   "internalCitations": 1152,
   "externalCitations": 993,
@@ -9,12 +9,74 @@
   "delegations": 522,
   "definedTerms": 31,
   "amendmentEvents": 1058,
+  "coverage": {
+    "BV": {
+      "modelled": 65,
+      "inForce": 881
+    },
+    "FINMAG": {
+      "modelled": 47,
+      "inForce": 335
+    },
+    "BankG": {
+      "modelled": 68,
+      "inForce": 446
+    },
+    "BankV": {
+      "modelled": 72,
+      "inForce": 440
+    },
+    "ERV": {
+      "modelled": 150,
+      "inForce": 1114
+    },
+    "LiqV": {
+      "modelled": 20,
+      "inForce": 304
+    },
+    "GwG": {
+      "modelled": 45,
+      "inForce": 386
+    },
+    "GwV": {
+      "modelled": 5,
+      "inForce": 233
+    },
+    "GwV-FINMA": {
+      "modelled": 51,
+      "inForce": 382
+    },
+    "FINIG": {
+      "modelled": 55,
+      "inForce": 264
+    },
+    "FIDLEG": {
+      "modelled": 126,
+      "inForce": 434
+    },
+    "FIDLEV": {
+      "modelled": 0,
+      "inForce": 494
+    },
+    "KAG": {
+      "modelled": 8,
+      "inForce": 600
+    },
+    "FinfraG": {
+      "modelled": 103,
+      "inForce": 770
+    },
+    "FinfraV": {
+      "modelled": 17,
+      "inForce": 813
+    }
+  },
   "findings": {
     "proved": {
       "reference": 7,
       "numbering": 0,
-      "wording": 0,
-      "logic": 0,
+      "wording": 2,
+      "logic": 35,
       "outdated": 0
     },
     "mechanical": {
@@ -25,11 +87,11 @@
       "outdated": 12
     },
     "reading": {
-      "reference": 0,
+      "reference": 1,
       "numbering": 0,
-      "wording": 0,
-      "logic": 0,
-      "outdated": 0
+      "wording": 1,
+      "logic": 5,
+      "outdated": 1
     }
   }
 }

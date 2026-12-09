@@ -1,0 +1,46 @@
+# Corrections
+
+Errors found in published work, and errors caught before publication by the
+project's own checks. Newest first.
+
+## 2026-12-09
+
+### In the published structural layer (commits e37a465 to 922f121)
+
+- **Article ranges.** The generator read the printed number of an article that stands for several («Art. 19–22», «Art. 134 und 135») as one article. As a result:
+  - repealed ranges counted as one repealed article;
+  - «Art. 134 und 135» became one article «134» in force.
+
+  Corrected counts:
+
+  | Act | Articles | Repealed |
+  |---|---|---|
+  | BankG | 109 → 117 | 20 → 28 |
+  | ERV | 212 → 232 | 14 → 37 |
+  | LiqV | 67 → 68 | 8 → 9 |
+  | GwG | 70 → 72 | 7 → 9 |
+  | GwV-FINMA | 84 → 88 | 4 → 8 |
+  | KAG | 166 → 191 | 19 → 44 |
+
+  The ERV and KAG figures include the letter ranges in the next item.
+- **Letter ranges.** «Art. 18–18c», «Art. 158a–158e» and «Art. 148k–148m» kept only their end points, so 18a, 18b, 158b–158d and 148l were missing. The independent recount (`tools/recount.py`) found this.
+- **Combined repealed labels.** Repealed paragraphs and letters printed together («3 und 4 …», «c.–e. …») were one subdivision with a label such as «34». They are now separate.
+- **Citations of other acts read as internal.**
+  - «Artikel 68 Absatz 1 der Positionsklasse», «Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes», «des bisherigen Rechts» and «des Schlusstitels zum Zivilgesetzbuch» are no longer treated as citations of the citing act.
+  - A citation inside parentheses no longer inherits the act named in the sentence that introduces it (BankV Art. 42g).
+- **Source texts without annexes.** `sources/*.txt` omitted the annexes (for example ERV Anhang 8, which the capital model uses). They are now rendered, with table rows as «a | b».
+- **Quotations.** Five quotations in the hand-written modules did not match the source text word for word: `BV/Referendum.lean` (two), `FIDLEG/Clients.lean`, `FIDLEG/Conduct.lean` and `Money.lean`. They are corrected, and `tools/check_quotes.py` now runs in the audit.
+
+### Caught before publication
+
+- **Curated findings.** The second reading corrected the summary or site of 26 of the 47 first-draft findings. The two most common faults were:
+  - the summary claimed more than the named theorem proves;
+  - English words appeared inside German quotation marks.
+
+  It disputed two findings, which were withdrawn:
+  - **ERV Anhang 9 «not published».** It is published, at the end of the ERV. Only its heading line was missing from the rendering. The docstring of `ERV/Systemic.lean` made the same claim and is corrected.
+  - **BankV Art. 5 Abs. 2 Bst. f «has no case left».** Art. 1 Abs. 2 BankG keeps it live.
+
+  See `data/verify/`.
+- **French and Italian range words.** The first fix for article ranges treated «à» (French) and «a» (Italian) as «and». They mean «to». This produced 36 false «article missing» language findings. Caught before publication.
+- **Transitional provisions flagged as outdated.** FINMAG Art. 59 and 60 name the former Federal Banking Commission on purpose. Transitional articles and chapters are now excluded from the outdated-term detector.

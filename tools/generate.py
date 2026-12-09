@@ -51,9 +51,18 @@ def article_ids(elem):
     first, last = m.group(1), m.group(2)
     if last is None:
         return [first]
+    if re.search(r"\b(?:und|et|e)\s*$", text[:m.start(2)]):
+        return [first, last]   # «Art. 134 und 135», «Art. 3a und 3b»
     if first.isdigit() and last.isdigit() and int(first) < int(last):
         return [str(k) for k in range(int(first), int(last) + 1)]
-    return [first, last]   # «Art. 134 und 135», «Art. 3a und 3b»
+    fa, la = re.fullmatch(r"(\d+)([a-z]?)", first), re.fullmatch(r"(\d+)([a-z]?)", last)
+    if fa and la and fa.group(1) == la.group(1) and fa.group(2) < la.group(2):
+        # «Art. 18–18c» -> 18, 18a, 18b, 18c; «Art. 148k–148m» -> 148k, 148l, 148m
+        base, lo = fa.group(1), fa.group(2)
+        start = [base] if not lo else []
+        letters = [chr(c) for c in range(ord(lo or "a"), ord(la.group(2)) + 1)]
+        return start + [base + c for c in letters]
+    return [first, last]
 
 
 def segment(elem):

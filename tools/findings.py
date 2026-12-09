@@ -174,6 +174,16 @@ def main():
                      "site": x["site"].split(":", 1)[1], "theorem": f"Gen.CrossRefs.into{mod}_faults",
                      "summary": f"«{x['text']}» cites Art. {x['art']}{' ' + x['path'] if x['path'] else ''} "
                                 f"{x['act']}: {x['fault']}."})
+    # Every curated finding has a recorded second reading (data/verify/<id>.json);
+    # a reading finding without one, or with a disputed one, is refused.
+    for r in curated:
+        v = ROOT / "data" / "verify" / f"{r['id']}.json"
+        if not v.exists():
+            raise SystemExit(f"{r['id']}: no second reading in data/verify/")
+        verdict = json.loads(v.read_text())["verdict"]
+        if verdict == "disputed":
+            raise SystemExit(f"{r['id']}: the second reading disputes it; withdraw it (CORRECTIONS.md)")
+        r["secondReading"] = verdict
     rows += mechanical(acts)
     rows += language_findings()
     ids = [r["id"] for r in rows]

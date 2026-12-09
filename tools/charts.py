@@ -1,0 +1,103 @@
+#!/usr/bin/env python3
+"""Static charts (SVG and PNG) with a written takeaway each, for the README
+and for readers without JavaScript. The interactive versions are in
+docs/views.html.
+
+  python3 -I tools/charts.py           -> docs/media/*.svg, *.png (PNG via ffmpeg/librsvg)
+"""
+import json, pathlib, subprocess
+from collections import Counter
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+OUT = ROOT / "docs" / "media"
+INK, MUTE, LINE, BG = "#1d1d1f", "#6b6b70", "#e3e3e6", "#ffffff"
+# Okabe–Ito, colour-blind safe
+FAMILY = {"reference": "#0072B2", "numbering": "#E69F00", "wording": "#009E73", "logic": "#CC79A7", "outdated": "#56B4E9"}
+
+
+def esc(s):
+    return s.replace("&", "&amp;").replace("<", "&lt;")
+
+
+def svg(w, h, body, title, takeaway):
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" font-family="sans-serif">'
+            f'<rect width="{w}" height="{h}" fill="{BG}"/>'
+            f'<text x="30" y="40" font-size="22" font-weight="600" fill="{INK}">{esc(title)}</text>'
+            f'<text x="30" y="66" font-size="14" fill="{MUTE}">{esc(takeaway)}</text>{body}</svg>')
+
+
+def write(name, content):
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / f"{name}.svg").write_text(content)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(OUT / f"{name}.svg"), "-frames:v", "1",
+                    str(OUT / f"{name}.png")], check=True)
+
+
+def findings_chart(acts):
+    rows = json.loads((ROOT / "docs" / "data" / "findings.json").read_text())
+    bases = ["proved", "mechanical", "reading"]
+    panel_w, x0, row_h = 300, 120, 24
+    unit = 18
+    body = []
+    for j, b in enumerate(bases):
+        px = x0 + j * (panel_w + 20)
+        n_b = sum(1 for r in rows if r["basis"] == b)
+        body.append(f'<text x="{px}" y="104" font-size="15" font-weight="600" fill="{INK}">{b} ({n_b})</text>')
+        for i, ab in enumerate(acts):
+            y = 116 + i * row_h
+            if j == 0:
+                body.append(f'<text x="{x0 - 10}" y="{y + 16}" text-anchor="end" font-size="13" fill="{INK}">{esc(ab)}</text>')
+            body.append(f'<line x1="{px}" y1="{y + row_h - 2}" x2="{px + panel_w}" y2="{y + row_h - 2}" stroke="{LINE}"/>')
+            c = Counter(r["family"] for r in rows if r["basis"] == b and r["act"] == ab)
+            x = px
+            for fam, col in FAMILY.items():
+                if c[fam]:
+                    w = c[fam] * unit
+                    body.append(f'<rect x="{x}" y="{y + 4}" width="{w}" height="15" fill="{col}"><title>{ab} {fam}: {c[fam]}</title></rect>')
+                    x += w
+            if sum(c.values()):
+                body.append(f'<text x="{x + 5}" y="{y + 16}" font-size="12" fill="{MUTE}">{sum(c.values())}</text>')
+    ly = 116 + len(acts) * row_h + 20
+    lx = x0
+    for fam, col in FAMILY.items():
+        body.append(f'<rect x="{lx}" y="{ly}" width="14" height="14" fill="{col}"/><text x="{lx + 20}" y="{ly + 12}" font-size="13" fill="{INK}">{fam}</text>')
+        lx += 130
+    n = {b: sum(1 for r in rows if r["basis"] == b) for b in bases}
+    top = Counter(r["act"] for r in rows if r["basis"] == "proved").most_common(1)[0]
+    take = (f"{n['proved']} findings carry a Lean proof, {n['mechanical']} come from mechanical detectors, "
+            f"{n['reading']} rest on a reading; most proved ones are in the {top[0]} ({top[1]}). The three are never added up.")
+    write("findings", svg(x0 + 3 * (panel_w + 20) + 10, ly + 40, "".join(body), "Findings by act, family and basis", take))
+
+
+def coverage_chart(acts):
+    norms = json.loads((ROOT / "docs" / "data" / "norms.json").read_text())["acts"]
+    x0, bw, row_h = 120, 600, 26
+    body = []
+    best = None
+    for i, ab in enumerate(acts):
+        a = norms[ab]
+        total, done = a["subdivisions"], sum(1 for n in a["norms"] if n["models"])
+        share = done / total if total else 0
+        best = max(best or (0, ""), (share, ab))
+        y = 96 + i * row_h
+        body.append(f'<text x="{x0 - 10}" y="{y + 16}" text-anchor="end" font-size="13" fill="{INK}">{esc(ab)}</text>')
+        body.append(f'<rect x="{x0}" y="{y + 4}" width="{bw}" height="16" fill="{LINE}"/>')
+        body.append(f'<rect x="{x0}" y="{y + 4}" width="{bw * share:.1f}" height="16" fill="#0072B2"/>')
+        body.append(f'<text x="{x0 + bw + 8}" y="{y + 16}" font-size="12" fill="{MUTE}">{done} of {total} ({100 * share:.1f} %)</text>')
+    all_done = sum(sum(1 for n in norms[a]["norms"] if n["models"]) for a in acts)
+    all_total = sum(norms[a]["subdivisions"] for a in acts)
+    take = (f"{all_done} of {all_total} subdivisions in force ({100 * all_done / all_total:.1f} %) are read by a formal model; "
+            f"the highest share is in the {best[1]} ({100 * best[0]:.1f} %).")
+    write("coverage", svg(x0 + bw + 160, 96 + len(acts) * row_h + 20, "".join(body),
+                          "Subdivisions in force read by a formal model", take))
+
+
+def main():
+    acts = [a["abbrev"] for a in json.loads((ROOT / "tools" / "acts.json").read_text())]
+    findings_chart(acts)
+    coverage_chart(acts)
+    print("charts: docs/media/findings.{svg,png}, docs/media/coverage.{svg,png}")
+
+
+if __name__ == "__main__":
+    main()

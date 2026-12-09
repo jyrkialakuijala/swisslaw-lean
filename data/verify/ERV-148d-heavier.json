@@ -1,0 +1,10 @@
+{
+ "id": "ERV-148d-heavier",
+ "verdict": "corrected",
+ "checked": [
+  "ERV Art. 132 Abs. 2 Bst. b",
+  "ERV Art. 148d"
+ ],
+ "note": "The theorem proves the opposite direction to the old summary: Art. 148d is lighter than or equal to the regular 40 % as long as the surcharges are at most 3 % (leverage) and 6,44 % (RWA). It is heavier only above, ratio by ratio, and that is shown only by one example (4 % leverage surcharge). The old summary said «heavier … when the surcharges exceed 3 % and 6,44 %», but each ratio flips on its own. Art. 148d applies to 2025 only.",
+ "counterReading": null
+}

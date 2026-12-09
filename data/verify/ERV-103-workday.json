@@ -1,0 +1,9 @@
+{
+ "id": "ERV-103-workday",
+ "verdict": "corrected",
+ "checked": [
+  "ERV Art. 103 Bst. a-b"
+ ],
+ "note": "The reading is defensible and the summary is rephrased. Ziff. 2 covers the payment day, Ziff. 3 begins with the second bank working day after it, so the first bank working day after payment has no factor. The model assigns it 0,25 (cautious, non-decreasing). The old wording («counts … so that the first working day … is skipped») read as a counting rule rather than a gap.",
+ "counterReading": "The day of payment may be counted as the first bank working day «nach der Liberierung»: the international model (0 %/10 %/25 %/… by working day) assigns 10 % to day 1, and Ziff. 2 then corresponds to that day, so there is no gap. Or Ziff. 1 «ab und mit» continues at 0,05 until Ziff. 3 begins."
+}

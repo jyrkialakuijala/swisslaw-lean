@@ -1,0 +1,12 @@
+{
+ "id": "FinfraG-104-report",
+ "verdict": "corrected",
+ "checked": [
+  "FinfraG Art. 93 Abs. 4",
+  "FinfraG Art. 94 Abs. 1",
+  "FinfraG Art. 104 Abs. 2-3",
+  "FinfraV Art. 92 Abs. 1"
+ ],
+ "note": "The theorem contrasts two trades: a small NFC need not report a trade with another small NFC (Art. 104 Abs. 3), but must report the same trade with a party excluded from the chapter (e.g. a canton, Art. 94 Abs. 1), since FinfraV Art. 92 Abs. 1 places the report on «der dem Gesetz unterstellten Gegenpartei». The contrast, which is the point, and the source of the duty (the ordinance) are now in the summary.",
+ "counterReading": "FinfraV Art. 92 Abs. 1 may be read as allocating the duty only among parties that would have one under Art. 104, so that a small NFC, which has none towards another small NFC, has none towards an excluded party either."
+}

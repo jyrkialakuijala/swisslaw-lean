@@ -1,0 +1,10 @@
+{
+ "id": "GwV-FINMA-eight",
+ "verdict": "confirmed",
+ "checked": [
+  "GwV-FINMA Art. 2 Bst. f",
+  "GwV-FINMA Art. 56 Abs. 1"
+ ],
+ "note": "«mindestens 25 Prozent der Stimm- oder Kapitalbeteiligung». The theorem bounds the count at 8 for any stake list whose votes and capital each sum to at most 100 %. The bound is reached in the example (four holders at 25 % of votes, four others at 25 % of capital).",
+ "counterReading": "Holders acting «in gemeinsamer Absprache» are aggregated, and Art. 2 Bst. f speaks of persons who «die Kontrolle … ausüben», which with diverging votes and capital may be read as excluding pure capital holders without control."
+}

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swiss federal law in Lean — views</title>
+<link rel="icon" href="flag-ch.svg">
+<style>
+:root { --red: #d52b1e; --ink: #1d1d1f; --mute: #6b6b70; --line: #e3e3e6; --bg: #fafafa; --ok: #2f7d32; --warn: #b26a00;
+  /* categorical slots (validated: adjacent CVD and normal-vision separation, light and dark) */
+  --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600; --s5: #ee7fac;
+  /* sequential blue, light to dark */
+  --q0: #e3e3e6; --q1: #b6d5f8; --q2: #6aabf1; --q3: #2370cd; --q4: #0e3d7e;
+  --qi0: #1d1d1f; --qi1: #1d1d1f; --qi2: #1d1d1f; --qi3: #ffffff; --qi4: #ffffff; }
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #ececee; --mute: #a0a0a6; --line: #34343a; --bg: #17171a; --ok: #7cc47f; --warn: #f0b35a;
+    --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05; --s5: #e24d8b;
+    --q0: #34343a; --q1: #0e3d7e; --q2: #1b64be; --q3: #519ced; --q4: #b6d5f8;
+    --qi0: #ececee; --qi1: #ececee; --qi2: #ffffff; --qi3: #111114; --qi4: #111114; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg); }
+header { display: flex; align-items: center; gap: .8rem; padding: .8rem 1.2rem; border-bottom: 1px solid var(--line); }
+header img { width: 28px; height: 28px; }
+header h1 { font-size: 1.1rem; margin: 0; font-weight: 600; }
+header h1 a { color: inherit; text-decoration: none; }
+header .note { color: var(--mute); font-size: .85rem; margin-left: auto; }
+nav { display: flex; flex-wrap: wrap; gap: .2rem; padding: 0 1.2rem; border-bottom: 1px solid var(--line); }
+nav button, nav a { border: 0; background: none; color: var(--mute); padding: .6rem .8rem; font: inherit; cursor: pointer; border-bottom: 2px solid transparent; text-decoration: none; }
+nav button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--red); }
+nav a { margin-left: auto; }
+nav a + a { margin-left: 0; }
+main { padding: 1rem 1.2rem; max-width: 1200px; }
+main > section > h2 { font-size: 1.1rem; margin: .2rem 0 .3rem; }
+.hidden { display: none !important; }
+.src { color: var(--mute); font-size: .85rem; margin: 0 0 .8rem; max-width: 60rem; }
+a { color: var(--red); }
+.controls { display: flex; flex-wrap: wrap; gap: .6rem 1.2rem; align-items: center; margin: .4rem 0 .8rem; font-size: .9rem; }
+.controls select, .controls input[type=number], .controls button { font: inherit; padding: .2rem .5rem; border: 1px solid var(--line); border-radius: 4px; background: transparent; color: inherit; }
+.controls button { cursor: pointer; }
+.controls button[aria-pressed="true"] { border-color: var(--red); color: var(--ink); background: color-mix(in srgb, var(--red) 10%, transparent); }
+svg { display: block; max-width: 100%; height: auto; font-family: inherit; }
+svg text { fill: var(--ink); font-size: 12px; }
+svg .mute { fill: var(--mute); }
+svg .halo { paint-order: stroke; stroke: var(--bg); stroke-width: 3px; stroke-linejoin: round; }
+.grid line { stroke: var(--line); }
+.legend { display: flex; flex-wrap: wrap; gap: .3rem 1rem; font-size: .85rem; margin: .3rem 0; }
+.legend span::before { content: ""; display: inline-block; width: .8rem; height: .8rem; border-radius: 2px; margin-right: .35rem; vertical-align: -1px; background: var(--c); }
+.tip { position: fixed; pointer-events: none; z-index: 10; background: var(--bg); color: var(--ink); border: 1px solid var(--line); border-radius: 4px;
+  padding: .35rem .55rem; font-size: .82rem; max-width: 22rem; box-shadow: 0 2px 8px rgb(0 0 0 / .15); }
+table.data { border-collapse: collapse; font-size: .85rem; margin: .5rem 0; }
+table.data th, table.data td { padding: .2rem .5rem; border-bottom: 1px solid var(--line); text-align: right; }
+table.data th:first-child, table.data td:first-child { text-align: left; }
+table.data th { color: var(--mute); font-weight: 600; }
+details { margin: .6rem 0; }
+summary { cursor: pointer; color: var(--mute); font-size: .9rem; }
+.panels { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 1rem; }
+.panels h3 { font-size: .9rem; margin: 0; }
+.panels p { margin: 0 0 .3rem; font-size: .8rem; color: var(--mute); }
+.edge { fill: none; stroke: var(--mute); stroke-opacity: .55; }
+.edge.fault { stroke: var(--red); stroke-opacity: 1; stroke-dasharray: 5 3; }
+.dim .edge:not(.on) { stroke-opacity: .08; }
+.dim .elabel:not(.on) { opacity: .1; }
+.node circle { fill: color-mix(in srgb, var(--red) 14%, var(--bg)); stroke: var(--red); stroke-width: 1.5; }
+.node { cursor: pointer; }
+.node:focus { outline: none; }
+.node:focus circle { stroke-width: 3; }
+.cell { stroke: var(--bg); stroke-width: 1; cursor: pointer; }
+.group { fill: none; stroke: var(--mute); stroke-width: 1; }
+.diff { border: 1px solid var(--line); border-radius: 6px; padding: .6rem .8rem; margin: .6rem 0; }
+.diff.formal { border-left: 4px solid var(--red); }
+.diff h3 { font-size: .95rem; margin: 0 0 .4rem; }
+.diff .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; font-size: .88rem; }
+.diff .cols h4 { margin: 0; font-size: .75rem; text-transform: uppercase; letter-spacing: .05em; color: var(--mute); }
+.diff del { background: color-mix(in srgb, var(--red) 22%, transparent); text-decoration: line-through; }
+.diff ins { background: color-mix(in srgb, var(--ok) 25%, transparent); text-decoration: underline; }
+.diff .gap { color: var(--mute); font-style: italic; }
+.diff button { font: inherit; font-size: .8rem; border: 1px solid var(--line); border-radius: 4px; background: none; color: var(--mute); cursor: pointer; margin-top: .4rem; }
+.badge { display: inline-block; font-size: .72rem; padding: 0 .4rem; border-radius: 3px; border: 1px solid var(--line); color: var(--mute); margin-left: .3rem; font-weight: normal; }
+.badge.fault { color: var(--red); border-color: var(--red); }
+.tile rect { stroke: var(--bg); stroke-width: 2; }
+.tile.yes rect { fill: color-mix(in srgb, var(--ok) 35%, var(--bg)); }
+.tile.no rect { fill: color-mix(in srgb, var(--red) 25%, var(--bg)); }
+.tile { cursor: pointer; }
+.tile:focus { outline: none; }
+.tile:focus rect { stroke: var(--ink); }
+.out { margin-top: .7rem; padding: .6rem .8rem; border-left: 3px solid var(--line); background: color-mix(in srgb, var(--ink) 3%, transparent); font-size: .92rem; max-width: 48rem; }
+.out.ok { border-left-color: var(--ok); }
+.out.bad { border-left-color: var(--red); }
+.out.warn { border-left-color: var(--warn); }
+.box rect { fill: color-mix(in srgb, var(--ink) 4%, var(--bg)); stroke: var(--mute); }
+.box.vote rect { stroke: var(--red); fill: color-mix(in srgb, var(--red) 8%, var(--bg)); }
+.box.head rect { fill: none; stroke: none; }
+.box.head text { font-weight: 600; }
+.arrow { fill: none; stroke: var(--mute); stroke-width: 1.4; }
+.tl-dot { fill: var(--red); fill-opacity: .55; stroke: var(--red); }
+.tl-dot.now { fill-opacity: 1; }
+.cursor { stroke: var(--ink); stroke-width: 1.5; }
+.wide { overflow-x: auto; }
+footer { color: var(--mute); font-size: .8rem; padding: 1rem 1.2rem 2rem; }
+@media (max-width: 700px) { .diff .cols { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <img src="flag-ch.svg" alt="">
+  <h1><a href="index.html">Swiss federal law in Lean</a></h1>
+  <span class="note">An independent project, not an official publication.</span>
+</header>
+<nav role="tablist">
+  <button role="tab" aria-selected="true" data-tab="graph">Citations</button>
+  <button role="tab" aria-selected="false" data-tab="coverage">Coverage</button>
+  <button role="tab" aria-selected="false" data-tab="findings">Findings</button>
+  <button role="tab" aria-selected="false" data-tab="diffs">Changes</button>
+  <button role="tab" aria-selected="false" data-tab="timeline">Amendments</button>
+  <button role="tab" aria-selected="false" data-tab="cantons">Double majority</button>
+  <button role="tab" aria-selected="false" data-tab="revision">Revision</button>
+  <a href="index.html">Explorer and calculators</a>
+  <a href="api.html">Theorems</a>
+</nav>
+
+<main>
+<section id="graph">
+  <h2>Citations between the acts</h2>
+  <p class="src">Each circle is an act, its area proportional to its number of articles. An arrow from A to B
+  carries the number of citations in A that point into B. Dashed red arrows contain citations of a provision
+  that is repealed or does not exist. Hover or focus an act to show only its citations.</p>
+  <div id="g-svg"></div>
+  <div id="g-faults"></div>
+  <details><summary>Table of citation counts</summary><div id="g-table"></div></details>
+</section>
+
+<section id="coverage" class="hidden">
+  <h2>Coverage by the formal models</h2>
+  <p class="src">Each act laid out by its titles, chapters and sections; each tile is an article in force, its area
+  proportional to its subdivisions. The colour is the share of the article's subdivisions that a Lean model
+  reads (norms.json). Click a tile to open the article in the explorer.</p>
+  <div class="controls"><label>Act <select id="c-act"></select></label></div>
+  <div class="legend" id="c-legend"></div>
+  <div id="c-svg"></div>
+  <h3>Coverage per act</h3>
+  <div id="c-table" class="wide"></div>
+</section>
+
+<section id="findings" class="hidden">
+  <h2>Findings per act</h2>
+  <p class="src">Findings by family, one panel per basis: <b>proved</b> (a Lean theorem), <b>mechanical</b>
+  (a check over the text) and <b>reading</b> (an interpretation). The three bases are never added up.
+  The rate divides by the act's subdivisions in force.</p>
+  <div class="controls" role="group" aria-label="Measure">
+    <button id="f-raw" aria-pressed="true">Count</button>
+    <button id="f-rate" aria-pressed="false">Per 1 000 subdivisions in force</button>
+  </div>
+  <div class="legend" id="f-legend"></div>
+  <div class="panels" id="f-panels"></div>
+  <details><summary>Table of findings</summary><div id="f-table" class="wide"></div></details>
+</section>
+
+<section id="diffs" class="hidden">
+  <h2>Changes between versions</h2>
+  <p class="src">Articles changed from one consolidated version to the next, compared word by word.
+  Removed words are struck through, added words underlined. A red bar marks changes to provisions that a Lean model reads.</p>
+  <div class="controls">
+    <label>Act <select id="d-act"></select></label>
+    <label>Step <select id="d-step"></select></label>
+    <label><input type="checkbox" id="d-formal"> Only formalized provisions</label>
+  </div>
+  <p id="d-sum"></p>
+  <div id="d-list"></div>
+</section>
+
+<section id="timeline" class="hidden">
+  <h2>Amendments over time</h2>
+  <p class="src">Amendment notes of each act by year of entry into force (year of adoption if no date of entry
+  into force is given). The circle area is the number of amended, inserted or repealed provisions that year.</p>
+  <div class="controls">
+    <button id="t-play">Play</button>
+    <label>Year <input type="range" id="t-year"> <output id="t-out"></output></label>
+  </div>
+  <div id="t-svg" class="wide"></div>
+  <p class="src" id="t-note"></p>
+</section>
+
+<section id="cantons" class="hidden">
+  <h2>People and cantons: the double majority</h2>
+  <p class="src">Art. 142 BV. A proposal put to the People and the Cantons is accepted if a majority of those voting
+  and a majority of the cantons approve it (Abs. 2). The result of the popular vote in a canton counts as its cantonal
+  vote (Abs. 3). Obwalden, Nidwalden, Basel-Stadt, Basel-Landschaft, Appenzell Ausserrhoden and Appenzell Innerrhoden
+  each have half a vote (Abs. 4), so there are 23 cantonal votes and a majority needs more than 11½.
+  Click or press Enter on a canton to switch it. The tiles are a schematic layout, not a map.</p>
+  <div class="controls">
+    <button data-preset="tie">Tie: 11½ to 11½</button>
+    <button data-preset="yes">All yes</button>
+    <button data-preset="no">All no</button>
+    <button data-preset="split">People yes, cantons no</button>
+    <label>National yes votes <input type="number" id="k-yes" value="1210000" min="0" step="1000"></label>
+    <label>No votes <input type="number" id="k-no" value="1190000" min="0" step="1000"></label>
+  </div>
+  <div id="k-svg"></div>
+  <div class="out" id="k-out" aria-live="polite"></div>
+</section>
+
+<section id="revision" class="hidden">
+  <h2>Routes to a revision of the Constitution</h2>
+  <p class="src">Art. 192–195 BV with Art. 138–140. Every route ends in the mandatory referendum of the People and
+  the Cantons; the double majority is explained on the <a href="#cantons">Double majority</a> tab.</p>
+  <div id="r-svg"></div>
+</section>
+</main>
+
+<footer>
+  Data from docs/data, generated from the Lean sources and the Fedlex texts. Not legal advice.
+  <a href="index.html">Back to the explorer</a>.
+</footer>
+<div class="tip hidden" id="tip" role="tooltip"></div>
+<script type="module" src="views.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+{
+ "BV": {
+  "articleElements": 232,
+  "articleHeadingsInText": 232,
+  "expandedArticles": 232,
+  "generatedArticles": 232,
+  "paragraphElements": 596,
+  "generatedParagraphs": 552
+ },
+ "FINMAG": {
+  "articleElements": 82,
+  "articleHeadingsInText": 82,
+  "expandedArticles": 82,
+  "generatedArticles": 82,
+  "paragraphElements": 206,
+  "generatedParagraphs": 206
+ },
+ "BankG": {
+  "articleElements": 109,
+  "articleHeadingsInText": 109,
+  "expandedArticles": 117,
+  "generatedArticles": 117,
+  "paragraphElements": 255,
+  "generatedParagraphs": 260
+ },
+ "BankV": {
+  "articleElements": 101,
+  "articleHeadingsInText": 101,
+  "expandedArticles": 101,
+  "generatedArticles": 101,
+  "paragraphElements": 210,
+  "generatedParagraphs": 210
+ },
+ "ERV": {
+  "articleElements": 212,
+  "articleHeadingsInText": 211,
+  "expandedArticles": 232,
+  "generatedArticles": 232,
+  "paragraphElements": 509,
+  "generatedParagraphs": 509
+ },
+ "LiqV": {
+  "articleElements": 67,
+  "articleHeadingsInText": 67,
+  "expandedArticles": 68,
+  "generatedArticles": 68,
+  "paragraphElements": 170,
+  "generatedParagraphs": 170
+ },
+ "GwG": {
+  "articleElements": 70,
+  "articleHeadingsInText": 70,
+  "expandedArticles": 72,
+  "generatedArticles": 72,
+  "paragraphElements": 189,
+  "generatedParagraphs": 190
+ },
+ "GwV": {
+  "articleElements": 39,
+  "articleHeadingsInText": 39,
+  "expandedArticles": 39,
+  "generatedArticles": 39,
+  "paragraphElements": 89,
+  "generatedParagraphs": 89
+ },
+ "GwV-FINMA": {
+  "articleElements": 84,
+  "articleHeadingsInText": 84,
+  "expandedArticles": 88,
+  "generatedArticles": 88,
+  "paragraphElements": 185,
+  "generatedParagraphs": 185
+ },
+ "FINIG": {
+  "articleElements": 78,
+  "articleHeadingsInText": 78,
+  "expandedArticles": 78,
+  "generatedArticles": 78,
+  "paragraphElements": 156,
+  "generatedParagraphs": 156
+ },
+ "FIDLEG": {
+  "articleElements": 96,
+  "articleHeadingsInText": 96,
+  "expandedArticles": 96,
+  "generatedArticles": 96,
+  "paragraphElements": 229,
+  "generatedParagraphs": 229
+ },
+ "FIDLEV": {
+  "articleElements": 112,
+  "articleHeadingsInText": 112,
+  "expandedArticles": 112,
+  "generatedArticles": 112,
+  "paragraphElements": 256,
+  "generatedParagraphs": 256
+ },
+ "KAG": {
+  "articleElements": 166,
+  "articleHeadingsInText": 166,
+  "expandedArticles": 191,
+  "generatedArticles": 191,
+  "paragraphElements": 346,
+  "generatedParagraphs": 346
+ },
+ "FinfraG": {
+  "articleElements": 175,
+  "articleHeadingsInText": 175,
+  "expandedArticles": 175,
+  "generatedArticles": 175,
+  "paragraphElements": 387,
+  "generatedParagraphs": 387
+ },
+ "FinfraV": {
+  "articleElements": 153,
+  "articleHeadingsInText": 153,
+  "expandedArticles": 153,
+  "generatedArticles": 153,
+  "paragraphElements": 349,
+  "generatedParagraphs": 349
+ }
+}

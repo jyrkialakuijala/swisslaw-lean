@@ -1,0 +1,14 @@
+{
+ "id": "Penal-felonies",
+ "verdict": "corrected",
+ "checked": [
+  "BankG Art. 47 Abs. 1-1bis",
+  "FINIG Art. 69 Abs. 1-2",
+  "FinfraG Art. 147 Abs. 1-2",
+  "FinfraG Art. 154 Abs. 1-2",
+  "FinfraG Art. 155 Abs. 1-2",
+  "GwG Art. 9 Abs. 1 Bst. a Ziff. 2"
+ ],
+ "note": "Correct in substance: the only five-year penalties in the sources are these five aggravated variants (checked by grep over all sources), and only they are felonies. Fixed: «financial gain» was an English phrase in statute quotation marks; the statute says «Vermögensvorteil». Also, 154 Abs. 2 and 155 Abs. 2 need a gain «von mehr als einer Million Franken», not just any gain. The theorem is about the project's penalty table.",
+ "counterReading": null
+}

@@ -1,0 +1,10 @@
+{
+ "id": "FIDLEG-47-large",
+ "verdict": "corrected",
+ "checked": [
+  "FIDLEG Art. 47 Abs. 1",
+  "FIDLEG Art. 4 Abs. 5"
+ ],
+ "note": "The theorem is existential: an issuer with CHF 10 million balance sheet, 50 million revenue, 5 million equity and 100 FTE is large under Art. 4 Abs. 5 (revenue and equity exceeded) and eligible under Art. 47 Abs. 1 (balance sheet and FTE not exceeded). The old summary read as a general rule; it now says «can» and gives the reason (different third criterion). Art. 47 only empowers the Federal Council to grant relief.",
+ "counterReading": null
+}

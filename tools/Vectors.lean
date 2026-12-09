@@ -180,14 +180,37 @@ def liquidity : StateM StdGen (Array Json) := do
       ("meetsLcr", jbool (decide (LiqV.meetsLcr h f)))]
   return out
 
+def jdate (d : Date) : Json := jstr s!"{d.year}-{d.month}-{d.day}"
+
+/-- Random dates from 1600 to 2399 with the calendar functions applied, for
+tools/check_dates.py to compare with Python's `datetime` and `dateutil`. -/
+def dates : StateM StdGen (Array Json) := do
+  let mut out := #[]
+  for _ in [0:600] do
+    let y ← draw 1600 2399
+    let m ← draw 1 12
+    let d ← draw 1 (daysInMonth y m)
+    let n ← draw 0 1000
+    let k ← draw 0 40
+    let x : Date := ⟨y, m, d⟩
+    out := out.push <| Json.mkObj [
+      ("date", jdate x), ("days", jnat n), ("months", jnat k),
+      ("toDays", jnat x.toDays), ("weekday", jnat x.weekday),
+      ("addDays", jdate (x.addDays n)), ("addMonths", jdate (x.addMonths k)),
+      ("easter", jdate (easter y)),
+      ("periodEnd", jdate (periodEnd commonHolidays x n)),
+      ("periodEndSuspended", jdate (periodEndSuspended commonHolidays x (n % 120)))]
+  return out
+
 def all : StateM StdGen Json := do
   let m ← majorities
   let c ← capital
   let l ← liquidity
+  let d ← dates
   return Json.mkObj [
     ("generator", jstr "lake exe vectors (tools/Vectors.lean), StdGen seed 2026"),
     ("majorities", toJson m), ("segments", toJson segments), ("duties", toJson duties),
-    ("capital", toJson c), ("liquidity", toJson l)]
+    ("capital", toJson c), ("liquidity", toJson l), ("dates", toJson d)]
 
 end Vectors
 

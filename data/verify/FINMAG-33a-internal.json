@@ -1,0 +1,10 @@
+{
+ "id": "FINMAG-33a-internal",
+ "verdict": "confirmed",
+ "checked": [
+  "FINMAG Art. 33 Abs. 1-2",
+  "FINMAG Art. 33a Abs. 1"
+ ],
+ "note": "Art. 33a Abs. 1 names «die betriebsinternen Vorschriften» next to the financial market laws, and sets a limited or (on repetition) permanent ban with no maximum. Art. 33 Abs. 2 caps the professional ban at five years. The named theorem proves only the necessary condition (a serious breach of supervisory law or of internal rules). Sufficiency of an internal breach alone, and the 10-year limited ban against the capped professional ban, are proved in two unnamed examples next to it in FINMAG/Supervision.lean.",
+ "counterReading": "The absence of a ceiling for the limited ban may be read as bounded by proportionality, or by analogy with the five years of Art. 33 Abs. 2."
+}
