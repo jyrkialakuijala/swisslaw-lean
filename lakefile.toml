@@ -1,0 +1,6 @@
+name = "SwissLaw"
+version = "0.1.0"
+defaultTargets = ["SwissLaw"]
+
+[[lean_lib]]
+name = "SwissLaw"
