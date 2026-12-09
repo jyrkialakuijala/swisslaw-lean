@@ -1,4 +1,5 @@
 import SwissLaw.Basic
+import SwissLaw.Money
 import SwissLaw.BV.Cantons
 import SwissLaw.BV.PoliticalRights
 import SwissLaw.BV.Majorities

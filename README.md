@@ -32,6 +32,27 @@ even Mathlib.
 - **Time limits** include the last day; a period in months ends on the
   same-numbered day, or the last day of a shorter month.
 
+## Scope & Limitations
+
+This Lean formalization is designed to verify the **structural integrity**,
+**internal cross-references**, and **explicit logical or mathematical rules**
+encoded in the statutory model.
+
+It is a formal verification tool, not a legal reasoning engine. Specifically,
+it does not account for:
+
+* **Judicial interpretation** and discretionary judgment
+* **Statutory ambiguity** or open-textured legal standards, such as good faith
+  (*Treu und Glauben*, Art. 2 ZGB), "important reasons" (*wichtige Gründe*) or
+  proportionality, whose concrete meaning comes from case law
+* **Factual disputes** and evidentiary weighing
+* **Case law and judicial gap-filling** (*Lückenfüllung*). Switzerland has no
+  binding precedent, but rulings of the Federal Supreme Court (BGE) are
+  followed in practice, and Art. 1 Abs. 2–3 ZGB directs the judge to fill gaps
+  in the law by the rule they would make as legislator, guided by established
+  doctrine and case law. Where a definition here adopts one reading of a
+  provision, its doc comment says so.
+
 ## Coverage
 
 Federal Constitution, version in force since 3 March 2024.
