@@ -1,0 +1,17 @@
+[
+  {"abbrev": "BV",        "sr": "101",       "eli": "1999/404",          "version": "2024-03-03", "title": "Bundesverfassung der Schweizerischen Eidgenossenschaft"},
+  {"abbrev": "FINMAG",    "sr": "956.1",     "eli": "2008/736",          "version": "2025-04-01", "title": "Finanzmarktaufsichtsgesetz"},
+  {"abbrev": "BankG",     "sr": "952.0",     "eli": "51/117_121_129",    "version": "2026-10-01", "title": "Bankengesetz"},
+  {"abbrev": "BankV",     "sr": "952.02",    "eli": "2014/273",          "version": "2025-01-01", "title": "Bankenverordnung"},
+  {"abbrev": "ERV",       "sr": "952.03",    "eli": "2012/629",          "version": "2025-01-24", "title": "Eigenmittelverordnung"},
+  {"abbrev": "LiqV",      "sr": "952.06",    "eli": "2012/883",          "version": "2025-01-01", "title": "Liquiditätsverordnung"},
+  {"abbrev": "GwG",       "sr": "955.0",     "eli": "1998/892_892_892",  "version": "2026-10-01", "title": "Geldwäschereigesetz"},
+  {"abbrev": "GwV",       "sr": "955.01",    "eli": "2015/791",          "version": "2026-10-01", "title": "Geldwäschereiverordnung"},
+  {"abbrev": "GwV-FINMA", "sr": "955.033.0", "eli": "2015/390",          "version": "2023-01-01", "title": "Geldwäschereiverordnung-FINMA"},
+  {"abbrev": "FINIG",     "sr": "954.1",     "eli": "2018/801",          "version": "2026-10-01", "title": "Finanzinstitutsgesetz"},
+  {"abbrev": "FIDLEG",    "sr": "950.1",     "eli": "2019/758",          "version": "2026-10-01", "title": "Finanzdienstleistungsgesetz"},
+  {"abbrev": "FIDLEV",    "sr": "950.11",    "eli": "2019/759",          "version": "2022-01-01", "title": "Finanzdienstleistungsverordnung"},
+  {"abbrev": "KAG",       "sr": "951.31",    "eli": "2006/822",          "version": "2026-10-01", "title": "Kollektivanlagengesetz"},
+  {"abbrev": "FinfraG",   "sr": "958.1",     "eli": "2015/853",          "version": "2024-02-01", "title": "Finanzmarktinfrastrukturgesetz"},
+  {"abbrev": "FinfraV",   "sr": "958.11",    "eli": "2015/854",          "version": "2025-01-01", "title": "Finanzmarktinfrastrukturverordnung"}
+]

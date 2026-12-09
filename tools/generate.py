@@ -1,0 +1,583 @@
+#!/usr/bin/env python3
+"""Generate the structural layer (SwissLaw/Gen/*.lean) from Fedlex Akoma Ntoso XML.
+
+For each act in tools/acts.json whose XML is in .cache/fedlex/ (see fetch.py):
+
+* every article, with every paragraph (Absatz), letter (Buchstabe), number
+  (Ziffer) and numbered transitional provision below it, and its status;
+* every citation of a provision of the same act found in the words, with the
+  position of its target, so that Lean's kernel can check it;
+* a theorem stating the exact list of citations that fail, and theorems on
+  duplicate designations, all proved by `decide`.
+
+Also writes results/structure.json (counts) and results/ref-faults.csv.
+
+Citations are recognized by pattern in the German text (footnotes excluded).
+Only citations of the same act are checked here; citations of other acts
+(«Artikel 3 des Bankengesetzes», «Art. 3 BankG») are counted, not checked.
+
+Usage: python3 -I tools/generate.py
+"""
+import csv, json, pathlib, re, sys
+import xml.etree.ElementTree as ET
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+CACHE = ROOT / ".cache" / "fedlex"
+GEN = ROOT / "SwissLaw" / "Gen"
+RESULTS = ROOT / "results"
+A = "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}"
+
+# ---------------------------------------------------------------------------
+# Structure
+
+STRUCT_TAGS = {A + "paragraph", A + "item", A + "subdivision"}
+REPEALED = {"", "…", "...", "..", "… .", "…."}
+
+
+def lean_ident(abbrev):
+    return re.sub(r"[^A-Za-z0-9]", "_", abbrev)
+
+
+def article_ids(elem):
+    """Designations an <article> stands for, from its printed number:
+    «Art. 139b» -> ["139b"]; a repealed range «Art. 3–6» -> ["3", "4", "5", "6"]."""
+    num = elem.find(A + "num")
+    text = norm_space("".join(text_without_notes(num))) if num is not None else ""
+    m = re.match(r"Art\.\s*(\S+)(?:\s*[–-]\s*(\S+))?", text)
+    if not m:  # fall back to the element id: art_139_b -> 139b
+        return ["".join(elem.get("eId").split("_")[1:])]
+    first, last = m.group(1), m.group(2)
+    if last is None:
+        return [first]
+    if first.isdigit() and last.isdigit() and int(first) < int(last):
+        return [str(k) for k in range(int(first), int(last) + 1)]
+    return [first, last]
+
+
+def segment(elem):
+    """The path segment an element contributes, or None (it adds none)."""
+    eid = elem.get("eId", "")
+    last = eid.rsplit("/", 1)[-1]
+    if elem.tag == A + "subdivision":
+        num = own_num(elem)
+        m = re.match(r"(\d+)", num or "")
+        if m is None:
+            head = elem.find(A + "heading")
+            m = re.match(r"\s*(\d+)\.", "".join(head.itertext()) if head is not None else "")
+        if m is None:
+            m = re.match(r"subdiv_u(\d+)", last)
+        return "Z" + m.group(1) if m else None
+    if last == "para":
+        return None  # an article with a single, unnumbered paragraph
+    m = re.match(r"(?:para|lbl)_(.+)", last)
+    if m:
+        return m.group(1).replace("_", "")
+    return None
+
+
+def own_num(elem):
+    n = elem.find(A + "num")
+    if n is None:
+        return None
+    return "".join(t for t in text_without_notes(n)).strip()
+
+
+def text_without_notes(elem, skip_struct=False):
+    """Yield the text of elem, leaving out footnotes (authorialNote) and,
+    if skip_struct, nested structural elements (they are read on their own)."""
+    if elem.text:
+        yield elem.text
+    for c in elem:
+        if c.tag == A + "authorialNote":
+            pass
+        elif skip_struct and c.tag in STRUCT_TAGS:
+            pass
+        else:
+            yield from text_without_notes(c, skip_struct)
+        if c.tail:
+            yield c.tail
+
+
+def norm_space(s):
+    return re.sub(r"\s+", " ", s.replace("\xa0", " ")).strip()
+
+
+def body_text(elem, skip_struct):
+    """Words of the element without its number, heading and footnotes."""
+    parts = []
+    if elem.text:
+        parts.append(elem.text)
+    for c in elem:
+        if c.tag in (A + "num", A + "heading", A + "authorialNote"):
+            pass
+        elif skip_struct and c.tag in STRUCT_TAGS:
+            pass
+        else:
+            parts.extend(text_without_notes(c, skip_struct))
+        if c.tail:
+            parts.append(c.tail)
+    return norm_space("".join(parts))
+
+
+class Article:
+    def __init__(self, aid):
+        self.id = aid
+        self.basis = ""     # the statutory-basis line of an ordinance article, «(Art. 73f FinfraG)»
+        self.subs = []      # [(path, status)]
+        self.texts = []     # [(path, words, intro)] for citation search
+        self.status = "inForce"
+
+
+def walk(elem, art, path, intro=""):
+    for c in elem:
+        if c.tag == A + "blockList":
+            li = c.find(A + "listIntroduction")
+            intro_here = body_text(li, skip_struct=True) if li is not None else ""
+            walk(c, art, path, intro_here)
+            continue
+        if c.tag in STRUCT_TAGS:
+            seg = segment(c)
+            p = path if seg is None else (f"{path}/{seg}" if path else seg)
+            words = body_text(c, skip_struct=True)
+            full = body_text(c, skip_struct=False)
+            if seg is not None:
+                art.subs.append((p, "repealed" if full in REPEALED else "inForce"))
+            if words:
+                art.texts.append((p, words, intro if c.tag == A + "item" else ""))
+            walk(c, art, p)
+        elif c.tag not in (A + "authorialNote", A + "num", A + "heading"):
+            walk(c, art, path, intro)
+
+
+def parse_act(path):
+    root = ET.parse(path).getroot()
+    body = root.find(f".//{A}body")
+    arts = []
+    for e in body.iter(A + "article"):
+        ids = article_ids(e)
+        art = Article(ids[0])
+        walk(e, art, "")
+        sub = e.find(A + "subheading")
+        if sub is not None:
+            art.basis = norm_space("".join(text_without_notes(sub)))
+        if body_text(e, skip_struct=False) in REPEALED or len(ids) > 1:
+            art.status = "repealed"
+        arts.append(art)
+        for extra in ids[1:]:    # the rest of a repealed range «Art. 3–6»
+            more = Article(extra)
+            more.status = "repealed"
+            arts.append(more)
+    return arts
+
+
+# ---------------------------------------------------------------------------
+# Citations
+
+SUFFIX = r"(?:bis|ter|quater|quinquies|sexies|septies|octies|novies|decies)"
+NUM = r"\d+(?:" + SUFFIX + r"|[a-z]" + SUFFIX + r"?)?"
+LET = r"[a-z]" + SUFFIX + "?"
+
+TOKEN = re.compile(
+    r"(?P<art>\bArtikeln?\b|\bArt\.)"
+    r"|(?P<abs>\bAbs(?:atz|ätze|ätzen)\b|\bAbs\.)"
+    r"|(?P<bst>\bBuchstaben?\b|\bBst\.|\blit\.)"
+    r"|(?P<zif>\bZiffern?\b|\bZiff\.)"
+    r"|(?P<num>\b" + NUM + r"\b)"
+    r"|(?P<let>\b" + LET + r"\b)"
+    r"|(?P<ff>\bff\.)"
+    r"|(?P<satz>\b(?:erster|zweiter|dritter|vierter|letzter)\s+Satz\b)"
+    r"|(?P<sep>,|\bund\b|\boder\b|\bsowie\b|\bbzw\.|\bbeziehungsweise\b|–|-|\bbis\b)"
+    r"|(?P<ws>\s+)"
+    r"|(?P<other>\S)")
+
+
+def tokens(words, start):
+    """Tokens of `words` from `start`, as (kind, text, end)."""
+    pos = start
+    while pos < len(words):
+        m = TOKEN.match(words, pos)
+        kind = m.lastgroup
+        if kind != "ws":
+            yield kind, m.group(kind), m.end()
+        pos = m.end()
+
+
+class Parser:
+    """Recursive descent over one citation group starting at «Artikel»/«Art.».
+
+    group   := ART art (SEP ART? art)*
+    art     := NUM ff.? (ABS para (SEP ABS? para)* | BST letter … | ZIF num …)? SATZ?
+    para    := NUM (BST letter (SEP BST? letter)* | ZIF num (SEP num)*)? SATZ?
+    letter  := LET (ZIF NUM (SEP ZIF? NUM)*)?
+    SATZ    := «erster|zweiter|dritter|letzter Satz»
+
+    A number after a separator at paragraph level is read as another paragraph
+    of the same article when it is not followed by «Absatz» and the article
+    (in this act) has such a paragraph; otherwise as another article. This is
+    how «Artikel 21 Absatz 2, 28 und 29 Absätze 1 und 2» and «Artikel 118h
+    Absatz 1, 2 oder 4» are told apart. A range «a–d» names its two ends.
+    """
+
+    def __init__(self, words, start, paths_of):
+        self.toks = list(tokens(words, start))
+        self.i = 0
+        self.paths_of = paths_of     # article id -> set of paths, or None
+        self.targets = []
+        self.end = start
+
+    def peek(self, k=0):
+        j = self.i + k
+        return self.toks[j] if j < len(self.toks) else ("eof", "", self.end)
+
+    def take(self):
+        t = self.toks[self.i]
+        self.i += 1
+        self.end = t[2]
+        return t
+
+    def group(self):
+        assert self.peek()[0] == "art"
+        self.take()
+        if self.peek()[0] != "num":
+            return False
+        self.article()
+        while True:
+            k = 0
+            if self.peek()[0] != "sep":
+                break
+            k = 1
+            if self.peek(1)[0] == "art":
+                k = 2
+            if self.peek(k)[0] != "num":
+                break
+            for _ in range(k):
+                self.take()
+            self.article()
+        return True
+
+    def satz(self):
+        if self.peek()[0] == "satz":
+            self.take()
+
+    def article(self):
+        art = self.take()[1]
+        if self.peek()[0] == "ff":
+            self.take()
+        kind = self.peek()[0]
+        if kind == "bst":        # an article without numbered paragraphs
+            self.take()
+            self.letters(art, "")
+            self.satz()
+            return
+        if kind == "zif":
+            self.take()
+            self.numbers(art, "")
+            self.satz()
+            return
+        if kind != "abs":
+            self.targets.append((art, ""))
+            self.satz()
+            return
+        self.take()
+        self.para(art)
+        while self.peek()[0] == "sep":
+            if self.peek(1)[0] == "abs" and self.peek(2)[0] == "num":
+                self.take(); self.take(); self.para(art)
+                continue
+            if self.peek(1)[0] != "num":
+                break
+            nxt = self.peek(1)[1]
+            followed_by_abs = self.peek(2)[0] == "abs"
+            known = self.paths_of(art)
+            if followed_by_abs or known is None or nxt not in known:
+                break       # another article
+            self.take()
+            self.para(art)
+
+    def para(self, art):
+        num = self.take()[1]
+        kind = self.peek()[0]
+        if kind == "bst":
+            self.take()
+            self.letters(art, num)
+        elif kind == "zif":
+            self.take()
+            self.numbers(art, num)
+        else:
+            self.targets.append((art, num))
+        self.satz()
+
+    def letters(self, art, prefix):
+        self.letter(art, prefix)
+        while self.peek()[0] == "sep":
+            if self.peek(1)[0] == "bst" and self.peek(2)[0] == "let":
+                self.take(); self.take(); self.letter(art, prefix)
+            elif self.peek(1)[0] == "let":
+                self.take(); self.letter(art, prefix)
+            else:
+                break
+
+    def numbers(self, art, prefix):
+        """Ziffern below `prefix` (a paragraph, a letter, or the article)."""
+        if self.peek()[0] != "num":
+            self.targets.append((art, prefix))
+            return
+        join = (lambda z: f"{prefix}/{z}") if prefix else (lambda z: z)
+
+        def one():
+            z = join(self.take()[1])
+            if self.peek()[0] == "bst":      # «Ziffer 1bis Buchstabe b»
+                self.take()
+                self.letters(art, z)
+            else:
+                self.targets.append((art, z))
+        one()
+        while (self.peek()[0] == "sep" and self.peek(1)[0] == "num"
+               and self.peek(2)[0] not in ("abs", "zif")):
+            self.take()
+            one()
+
+    def letter(self, art, num):
+        if self.peek()[0] != "let":
+            self.targets.append((art, num))
+            return
+        let = self.take()[1]
+        path = f"{num}/{let}" if num else let
+        if self.peek()[0] != "zif":
+            self.targets.append((art, path))
+            return
+        self.take()
+        self.numbers(art, path)
+
+
+# An act named by its abbreviation (two capitals: OR, ZGB, SchKG, BankG, FINMAG,
+# GwV-FINMA) or by a name of the usual forms.
+ACT_NAME = (r"(?:[A-ZÄÖÜ][A-Za-zÄÖÜäöü]*[A-Z][A-Za-z]*(?:-[A-Z]+)?"
+            r"|[A-ZÄÖÜ][a-zäöüß]*(?:gesetz|gesetzes|gesetzbuch|gesetzbuches|gesetzbuchs|recht|rechts|rechtes"
+            r"|verordnung|ordnung|abkommen|übereinkommen|vertrag|vertrages|beschluss|beschlusses|reglement|reglements))\b")
+OTHER_ACT = re.compile(r"^\s*,?\s*(?:(?:des|der|vom|im|in der|in dem|gemäss dem|gemäss der)\s+(?!vorliegenden)"
+                       r"|(?=" + ACT_NAME + r"))")
+SAME_ACT = re.compile(r"^\s*,?\s*(?:dieses|dieser|des vorliegenden|der vorliegenden)\b")
+INTRO_NAMES_ACT = re.compile(r"(?:des|der|im|nach dem|gemäss dem)\s+" + ACT_NAME + r"[^:]*:?\s*$")
+PAREN_AFTER_ACT = re.compile(ACT_NAME + r"[^;]{0,160}\($")
+# In a commencement clause, provisions of an act amended in an annex:
+# «Anhang Ziffer 4 (Verwaltungsgerichtsgesetz), Gliederungstitel vor Artikel 31».
+ANNEX_ACT = re.compile(r"Anhang\s+Ziff(?:er|\.)\s*\d+\s*\([^)]*\)[^;:]*$")
+# Words that join a citation to the next one, which then names the act for
+# both: «… in Verbindung mit Artikel 13 BankG», «… oder nach Artikel 5 FIDLEG»,
+# «Artikel 25–37 … mit Ausnahme von Artikel 37g … des Bankengesetzes».
+CHAIN = re.compile(r"^\s*,?\s*(?:in Verbindung mit|mit Ausnahme von|(?:und|oder|sowie|bzw\.|beziehungsweise)"
+                   r"(?:\s+(?:nach|gemäss|von|im Sinne von|den|der|die))*"
+                   r"|(?:und|oder|sowie)\b[^.;:()]{0,80}?\b(?:nach|gemäss|im Sinne von))"
+                   r"\s*(?:den\s+|der\s+)?(?:Artikeln?\b|Art\.)")
+ART_START = re.compile(r"\bArtikeln?\b|\bArt\.")
+
+
+def citations(abbrev, arts_by_id, words, intro=""):
+    """Citations of this act in `words`: ([(text, article, path)], external count)."""
+    def paths_of(aid):
+        a = arts_by_id.get(aid)
+        return None if a is None else {p.split("/")[0] for p, _ in a.subs}
+
+    groups, pos = [], 0
+    while True:
+        m = ART_START.search(words, pos)
+        if not m:
+            break
+        p = Parser(words, m.start(), paths_of)
+        if not p.group():
+            pos = m.end()
+            continue
+        pos = p.end
+        rest = words[p.end:p.end + 80]
+        before = words[max(0, m.start() - 160):m.start()]
+        if SAME_ACT.match(rest) or re.match(r"\s*,?\s*" + re.escape(abbrev) + r"\b", rest):
+            cls = "same"
+        elif CHAIN.match(rest):
+            cls = "chain"
+        elif OTHER_ACT.match(rest) or PAREN_AFTER_ACT.search(before) or ANNEX_ACT.search(before):
+            cls = "other"
+        elif intro and INTRO_NAMES_ACT.search(intro) and not re.search(re.escape(abbrev) + r"\b", intro):
+            cls = "other"
+        else:
+            cls = "same"
+        groups.append((norm_space(words[m.start():p.end]), p.targets, cls))
+    # A chained citation takes the classification of the one it is joined to.
+    resolved = "same"
+    out, ext = [], 0
+    for text, targets, cls in reversed(groups):
+        if cls == "chain":
+            cls = resolved
+        resolved = cls
+        if cls == "other":
+            ext += len(targets)
+        else:
+            out[:0] = [(text, t, sub) for t, sub in dict.fromkeys(targets)]
+    return out, ext
+
+
+def resolve(arts, target, sub):
+    """Positions of the cited article and subdivision; out of range if absent."""
+    ids = [a.id for a in arts]
+    if target not in ids:
+        return len(ids), None
+    i = ids.index(target)
+    if not sub:
+        return i, None
+    paths = [p for p, _ in arts[i].subs]
+    return i, (paths.index(sub) if sub in paths else len(paths))
+
+
+def check(arts, ai, si, target, sub):
+    """Python mirror of `Ref.check`, for the expected fault list."""
+    if ai >= len(arts) or arts[ai].id != target:
+        return "noArticle"
+    a = arts[ai]
+    if si is None:
+        if sub:
+            return "noSubdivision"
+        return None if a.status == "inForce" else "repealed"
+    if si >= len(a.subs) or a.subs[si][0] != sub:
+        return "noSubdivision"
+    return None if (a.status == "inForce" and a.subs[si][1] == "inForce") else "repealed"
+
+
+# ---------------------------------------------------------------------------
+# Lean output
+
+def lstr(s):
+    return '"' + s.replace("\\", "\\\\").replace('"', '\\"') + '"'
+
+
+def lean_act(act, arts, refs, fault_list, dup_arts, dup_subs):
+    mod = lean_ident(act["abbrev"])
+    L = []
+    L.append("-- Generated by tools/generate.py from the Fedlex Akoma Ntoso XML. Do not edit by hand.")
+    L.append("import SwissLaw.Kernel.Structure")
+    L.append("")
+    L.append("set_option maxRecDepth 100000")
+    L.append("set_option maxHeartbeats 0")
+    L.append("")
+    L.append(f"namespace SwissLaw.Gen.{mod}")
+    L.append("open SwissLaw.Fedlex")
+    L.append("")
+    L.append(f"/-- {act['title']} ({act['abbrev']}, SR {act['sr']}), consolidated version of {act['version']}. -/")
+    L.append("def act : Act :=")
+    L.append(f"  {{ short := {lstr(act['abbrev'])}, sr := {lstr(act['sr'])}, eli := {lstr('eli/cc/' + act['eli'])},")
+    L.append(f"    version := {lstr(act['version'])},")
+    L.append("    articles := [")
+    for k, a in enumerate(arts):
+        subs = ", ".join(f"({lstr(p)}, .{s})" for p, s in a.subs)
+        sep = "," if k < len(arts) - 1 else ""
+        L.append(f"      {{ id := {lstr(a.id)}, status := .{a.status}, subs := [{subs}] }}{sep}")
+    L.append("    ] }")
+    L.append("")
+    L.append("/-- Citations of provisions of this act, as found in its words. -/")
+    L.append("def refs : List Ref := [")
+    for k, (site, text, target, sub, ai, si) in enumerate(refs):
+        sep = "," if k < len(refs) - 1 else ""
+        sis = "none" if si is None else f"some {si}"
+        L.append(f"  {{ site := {lstr(site)}, text := {lstr(text)}, art := {lstr(target)}, path := {lstr(sub)},"
+                 f" artIdx := {ai}, subIdx := {sis} }}{sep}")
+    L.append("]")
+    L.append("")
+    fl = ", ".join(f"({lstr(s)}, {lstr(t)}, .{f})" for s, t, f in fault_list)
+    L.append("/-- The citations that do not resolve to a provision in force: exactly these. -/")
+    L.append(f"theorem ref_faults : faults act refs = [{fl}] := by decide +kernel")
+    L.append("")
+    if dup_arts:
+        da = ", ".join(lstr(x) for x in dup_arts)
+        L.append("/-- Article designations used more than once. -/")
+        L.append(f"theorem duplicate_articles : duplicateArticles act = [{da}] := by decide +kernel")
+    else:
+        L.append("/-- No article designation is used twice. -/")
+        L.append("theorem ids_distinct : act.idsDistinct = true := by decide +kernel")
+        L.append("")
+        L.append("theorem ids_nodup : act.ids.Nodup := Act.idsDistinct_nodup ids_distinct")
+    L.append("")
+    if dup_subs:
+        ds = ", ".join(lstr(x) for x in dup_subs)
+        L.append("/-- Subdivision designations used more than once within an article. -/")
+        L.append(f"theorem duplicate_subs : duplicateSubs act = [{ds}] := by decide +kernel")
+    else:
+        L.append("/-- No subdivision designation is used twice within an article. -/")
+        L.append("theorem subs_distinct : act.subsDistinct = true := by decide +kernel")
+    L.append("")
+    L.append(f"end SwissLaw.Gen.{mod}")
+    return "\n".join(L) + "\n"
+
+
+def main():
+    acts = json.loads((ROOT / "tools" / "acts.json").read_text())
+    GEN.mkdir(parents=True, exist_ok=True)
+    RESULTS.mkdir(exist_ok=True)
+    summary, fault_rows, mods, implicit_rows = {}, [], [], []
+    for act in acts:
+        xml = CACHE / f"{act['abbrev']}.xml"
+        if not xml.exists():
+            print(f"{act['abbrev']}: no XML, skipped (run tools/fetch.py)", file=sys.stderr)
+            continue
+        arts = parse_act(xml)
+        refs, ext = [], 0
+        by_id = {x.id: x for x in arts}
+        for a in arts:
+            for path, words, intro in a.texts:
+                found, e = citations(act["abbrev"], by_id, words, intro)
+                ext += e
+                for text, target, sub in found:
+                    if target not in by_id and re.search(ACT_NAME, a.basis or ""):
+                        # The act is not named; the article's basis line names
+                        # another act, in which the cited article is to be read.
+                        ext += 1
+                        implicit_rows.append((act["abbrev"], a.id + ("/" + path if path else ""),
+                                              norm_space(text), a.basis))
+                        continue
+                    ai, si = resolve(arts, target, sub)
+                    site = a.id + ("/" + path if path else "")
+                    refs.append((site, norm_space(text), target, sub, ai, si))
+        fault_list = []
+        for site, text, target, sub, ai, si in refs:
+            f = check(arts, ai, si, target, sub)
+            if f:
+                fault_list.append((site, text, f))
+        ids = [a.id for a in arts]
+        dup_arts = list(dict.fromkeys(i for i in ids if ids.count(i) > 1))
+        dup_subs = []
+        for a in arts:
+            ps = [p for p, _ in a.subs]
+            dup_subs += [f"{a.id}/{p}" for p in dict.fromkeys(p for p in ps if ps.count(p) > 1)]
+        mod = lean_ident(act["abbrev"])
+        (GEN / f"{mod}.lean").write_text(lean_act(act, arts, refs, fault_list, dup_arts, dup_subs))
+        mods.append(mod)
+        summary[act["abbrev"]] = {
+            "sr": act["sr"], "version": act["version"],
+            "articles": len(arts),
+            "articlesRepealed": sum(a.status == "repealed" for a in arts),
+            "subdivisions": sum(len(a.subs) for a in arts),
+            "subdivisionsRepealed": sum(s == "repealed" for a in arts for _, s in a.subs),
+            "internalCitations": len(refs),
+            "internalCitationFaults": len(fault_list),
+            "externalCitations": ext,
+            "duplicateArticles": len(dup_arts),
+            "duplicateSubdivisions": len(dup_subs),
+        }
+        for site, text, f in fault_list:
+            fault_rows.append((act["abbrev"], site, text, f))
+        print(f"{act['abbrev']:10} {len(arts):4} articles, {len(refs):4} citations, "
+              f"{len(fault_list):3} faults, {ext:4} external", flush=True)
+    (ROOT / "SwissLaw" / "Gen.lean").write_text(
+        "-- Generated by tools/generate.py. Do not edit by hand.\n"
+        + "".join(f"import SwissLaw.Gen.{m}\n" for m in mods))
+    (RESULTS / "structure.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False) + "\n")
+    with open(RESULTS / "implicit-act-refs.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["act", "site", "citation", "basis line"])
+        w.writerows(dict.fromkeys(implicit_rows))
+    with open(RESULTS / "ref-faults.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["act", "site", "citation", "fault"])
+        w.writerows(fault_rows)
+
+
+if __name__ == "__main__":
+    main()

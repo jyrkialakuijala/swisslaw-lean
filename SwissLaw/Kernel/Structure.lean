@@ -1,0 +1,252 @@
+/-!
+# The structural kernel: acts, articles, subdivisions, references
+
+Every act in `SwissLaw.Gen` is generated from the official Akoma Ntoso XML that
+Fedlex publishes (see `tools/generate.py`). An act is stated as data: its
+articles, every subdivision below each article, and the status of each. The
+cross-references read from the words of the act are stated beside it, and a
+theorem checked by Lean's kernel (`decide`) states the exact list of references
+that fail.
+
+What such a theorem establishes, and what it does not:
+* It proves, from the structure as generated, that every reference not in the
+  fault list names an article (and, where given, a subdivision) that exists in
+  the act, and that every reference in the fault list does not.
+* It does not prove that the generator read the XML right, nor that a citation
+  in the words was recognized as one: both are code, and their output is
+  checked by tests, not by proof.
+
+Paths name a subdivision below its article: `"1"` is Absatz 1, `"1/a"` is
+Absatz 1 Buchstabe a, `"1/d/2"` is Absatz 1 Buchstabe d Ziffer 2, `"abis"` is
+Buchstabe a^bis of an article without numbered paragraphs. `""` is the article
+itself.
+
+A reference carries the position of its target in the list it must be found
+in. The kernel then checks one entry instead of searching the list, and
+`Ref.ok_sound` shows that the check at the position implies existence.
+-/
+
+namespace SwissLaw.Fedlex
+
+/-- Status of an article or subdivision, as the consolidated text shows it. -/
+inductive Status where
+  /-- Text in force. -/
+  | inForce
+  /-- Repealed («Aufgehoben»), kept as a placeholder («…») or as a bare note. -/
+  | repealed
+  deriving DecidableEq, Repr, Inhabited
+
+/-- One article: its designation (`"1"`, `"139b"`, `"197"`), its status, and
+every subdivision below it as a path with its status. -/
+structure Article where
+  id : String
+  status : Status
+  subs : List (String × Status)
+  deriving Repr, Inhabited
+
+/-- One consolidated act, as published on a given date. -/
+structure Act where
+  /-- Official abbreviation (`"BV"`, `"BankG"`). -/
+  short : String
+  /-- Number in the Classified Compilation (SR), e.g. `"952.0"`. -/
+  sr : String
+  /-- ELI of the consolidation, e.g. `"eli/cc/1999/404"`. -/
+  eli : String
+  /-- Date of the consolidated version (`YYYY-MM-DD`). -/
+  version : String
+  articles : List Article
+  deriving Repr, Inhabited
+
+/-- `l[i]`, if it exists. -/
+def nth {α : Type} : List α → Nat → Option α
+  | [], _ => none
+  | a :: _, 0 => some a
+  | _ :: as, n + 1 => nth as n
+
+theorem nth_mem {α : Type} : ∀ (l : List α) (i : Nat) (x : α), nth l i = some x → x ∈ l
+  | [], _, _, h => by simp [nth] at h
+  | a :: _, 0, x, h => by simp [nth] at h; simp [h]
+  | _ :: as, n + 1, x, h => List.mem_cons_of_mem _ (nth_mem as n x h)
+
+namespace Article
+
+/-- The subdivision `path` exists (`""` is the article itself). -/
+def has (a : Article) (path : String) : Bool :=
+  path == "" || a.subs.any (fun s => s.1 == path)
+
+/-- The subdivision `path` exists and is in force. -/
+def live (a : Article) (path : String) : Bool :=
+  a.status == .inForce && (path == "" || a.subs.any (fun s => s.1 == path && s.2 == .inForce))
+
+/-- How many subdivisions carry the path `path`; two would be a duplicate
+designation. -/
+def count (a : Article) (path : String) : Nat :=
+  (a.subs.filter (fun s => s.1 == path)).length
+
+end Article
+
+/-- The article designations of an act, in order. -/
+def Act.ids (x : Act) : List String := x.articles.map (·.id)
+
+/-- A citation read from the words of the act.
+
+* `site`: where it stands, as `"art/path"` (e.g. `"159/3/c"`).
+* `text`: the words of the citation, as found.
+* `art`, `path`: the article and subdivision cited (`path = ""` when only an
+  article is cited).
+* `artIdx`: position of `art` in the act's article list; the length of the list
+  if the generator found no such article.
+* `subIdx`: position of `path` in that article's subdivision list, or `none`
+  when `path = ""`. -/
+structure Ref where
+  site : String
+  text : String
+  art : String
+  path : String
+  artIdx : Nat
+  subIdx : Option Nat
+  deriving Repr, Inhabited, DecidableEq
+
+/-- How a reference fails. -/
+inductive RefFault where
+  /-- No article with this designation. -/
+  | noArticle
+  /-- The article exists, the subdivision does not. -/
+  | noSubdivision
+  /-- The target exists but is repealed. -/
+  | repealed
+  deriving DecidableEq, Repr
+
+/-- Check a reference at the position it carries. `none`: it resolves to a
+provision in force. -/
+def Ref.check (x : Act) (r : Ref) : Option RefFault :=
+  match nth x.articles r.artIdx with
+  | none => some .noArticle
+  | some a =>
+    if a.id != r.art then some .noArticle
+    else match r.subIdx with
+      | none =>
+        if r.path != "" then some .noSubdivision
+        else if a.status == .inForce then none else some .repealed
+      | some i =>
+        match nth a.subs i with
+        | none => some .noSubdivision
+        | some s =>
+          if s.1 != r.path then some .noSubdivision
+          else if a.status == .inForce && s.2 == .inForce then none else some .repealed
+
+/-- The references that fail, with the reason. -/
+def faults (x : Act) (rs : List Ref) : List (String × String × RefFault) :=
+  rs.filterMap fun r => (r.check x).map fun f => (r.site, r.text, f)
+
+/-- A reference that passes names an article of the act, and a subdivision of
+it that exists and is in force. -/
+theorem Ref.ok_sound {x : Act} {r : Ref} (h : r.check x = none) :
+    ∃ a ∈ x.articles, a.id = r.art ∧ a.live r.path = true := by
+  unfold Ref.check at h
+  split at h
+  · simp at h
+  · rename_i a ha
+    refine ⟨a, nth_mem _ _ _ ha, ?_⟩
+    by_cases hid : (a.id != r.art) = true
+    · simp [hid] at h
+    · simp only [hid, Bool.false_eq_true, ↓reduceIte] at h
+      have hid' : a.id = r.art := by simpa using hid
+      refine ⟨hid', ?_⟩
+      split at h
+      · by_cases hp : (r.path != "") = true
+        · simp [hp] at h
+        · have hp' : r.path = "" := by simpa using hp
+          by_cases hs : (a.status == .inForce) = true
+          · simp [Article.live, hs, hp']
+          · simp [hp, hs] at h
+      · rename_i i _
+        split at h
+        · simp at h
+        · rename_i s hs
+          by_cases hp : (s.1 != r.path) = true
+          · simp [hp] at h
+          · have hp' : s.1 = r.path := by simpa using hp
+            by_cases hst : (a.status == .inForce && s.2 == .inForce) = true
+            · simp only [Bool.and_eq_true] at hst
+              simp only [Article.live, Bool.and_eq_true, Bool.or_eq_true, List.any_eq_true,
+                beq_iff_eq]
+              exact ⟨by simpa using hst.1, Or.inr ⟨s, nth_mem _ _ _ hs, hp', by simpa using hst.2⟩⟩
+            · simp [hp, hst] at h
+
+/-- If the fault list is empty, every reference resolves. -/
+theorem faults_nil_sound {x : Act} {rs : List Ref} (h : faults x rs = []) :
+    ∀ r ∈ rs, ∃ a ∈ x.articles, a.id = r.art ∧ a.live r.path = true := by
+  intro r hr
+  apply Ref.ok_sound
+  unfold faults at h
+  rw [List.filterMap_eq_nil_iff] at h
+  have := h r hr
+  simpa using this
+
+/-! ## Numbering -/
+
+/-- Article designations that occur more than once. -/
+def duplicateArticles (x : Act) : List String :=
+  (x.ids.filter fun i => (x.ids.filter (· == i)).length > 1).eraseDups
+
+/-- Subdivision paths that occur more than once in the same article, as
+`"art/path"`. -/
+def duplicateSubs (x : Act) : List String :=
+  x.articles.flatMap fun a =>
+    ((a.subs.map (·.1)).filter fun p => a.count p > 1).eraseDups.map fun p => a.id ++ "/" ++ p
+
+/-! ### Fast distinctness
+
+Comparing every pair of designations as strings is slow in the kernel. The
+check below compares numbers instead: each designation is mapped to a number,
+and the numbers are compared. If the numbers are pairwise distinct, so are the
+designations, whatever the map (`List.Nodup.of_map`), so the encoding needs no
+proof of its own. -/
+
+/-- A number standing for a string (base 1114113, one digit per character). -/
+def strCode (s : String) : Nat :=
+  s.toList.foldl (fun acc c => acc * 1114113 + c.toNat + 1) 0
+
+/-- No number occurs twice. -/
+def distinctNats : List Nat → Bool
+  | [] => true
+  | n :: ns => !ns.contains n && distinctNats ns
+
+theorem distinctNats_nodup : ∀ {l : List Nat}, distinctNats l = true → l.Nodup
+  | [], _ => List.nodup_nil
+  | n :: ns, h => by
+    simp only [distinctNats, Bool.and_eq_true, Bool.not_eq_true'] at h
+    refine List.nodup_cons.mpr ⟨?_, distinctNats_nodup h.2⟩
+    intro hm
+    have : ns.contains n = true := List.contains_iff_mem.mpr hm
+    rw [h.1] at this
+    exact Bool.false_ne_true this
+
+/-- If the images under any map are pairwise distinct, so are the elements. -/
+theorem nodup_of_map {α β : Type} (f : α → β) {l : List α} (h : (l.map f).Nodup) : l.Nodup := by
+  unfold List.Nodup at *
+  rw [List.pairwise_map] at h
+  exact h.imp fun hne heq => hne (congrArg f heq)
+
+/-- The article designations of the act are pairwise distinct. -/
+def Act.idsDistinct (x : Act) : Bool := distinctNats (x.ids.map strCode)
+
+theorem Act.idsDistinct_nodup {x : Act} (h : x.idsDistinct = true) : x.ids.Nodup :=
+  nodup_of_map strCode (distinctNats_nodup h)
+
+/-- Within each article, the subdivision paths are pairwise distinct. -/
+def Act.subsDistinct (x : Act) : Bool :=
+  x.articles.all fun a => distinctNats (a.subs.map fun s => strCode s.1)
+
+theorem Act.subsDistinct_nodup {x : Act} (h : x.subsDistinct = true) :
+    ∀ a ∈ x.articles, (a.subs.map (·.1)).Nodup := by
+  intro a ha
+  have := List.all_eq_true.mp h a ha
+  have hn := distinctNats_nodup this
+  have e : (a.subs.map fun s => strCode s.1) = ((a.subs.map (·.1)).map strCode) := by
+    simp [List.map_map, Function.comp_def]
+  rw [e] at hn
+  exact nodup_of_map strCode hn
+
+end SwissLaw.Fedlex
