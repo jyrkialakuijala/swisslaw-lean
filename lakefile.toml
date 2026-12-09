@@ -4,3 +4,7 @@ defaultTargets = ["SwissLaw"]
 
 [[lean_lib]]
 name = "SwissLaw"
+
+[[lean_exe]]
+name = "vectors"
+root = "tools.Vectors"

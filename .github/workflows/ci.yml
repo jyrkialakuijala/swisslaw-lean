@@ -28,6 +28,12 @@ jobs:
       - name: Audit
         run: tools/audit.sh
 
+      - name: Web calculators agree with the Lean definitions
+        run: |
+          lake exe vectors > /tmp/vectors.json
+          cmp /tmp/vectors.json docs/data/vectors.json
+          node tools/check_vectors.mjs
+
       - name: Generated files match the generator
         # The generator reads the cached XML, which CI does not download; this
         # step checks only that the Python runs and that results/ parses.

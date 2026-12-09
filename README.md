@@ -48,6 +48,27 @@ push. How to regenerate the structural layer from the official sources:
 - **Time limits** include the last day; a period in months ends on the
   same-numbered day, or the last day of a shorter month.
 
+## Explorer and calculators
+
+[`docs/index.html`](docs/index.html) is a static page with no dependencies. Serve
+the folder (`python3 -m http.server -d docs`) or publish it with GitHub Pages
+from `/docs`.
+
+- **Explore the acts.** For each of the 15 acts, the page shows its articles
+  and their subdivisions, the citations each article makes and receives, and
+  the citation faults, with a link to the text on Fedlex. Deep links take the
+  form `index.html#FINMAG/59`.
+- **Calculators.** Four calculators: the double majority of Art. 142 BV,
+  FIDLEG client segment and conduct duties, ERV capital status, and the LCR
+  under LiqV.
+
+The calculators in [`docs/calc.js`](docs/calc.js) are transcriptions of the
+Lean definitions. To check them, `lake exe vectors` uses the Lean definitions
+to compute about 2,000 cases into `docs/data/vectors.json`.
+[`tools/check_vectors.mjs`](tools/check_vectors.mjs) then runs the JavaScript
+on the same inputs. CI fails if the vectors are stale or if a single case
+disagrees.
+
 ## Scope & Limitations
 
 This Lean formalization is designed to verify the **structural integrity**,

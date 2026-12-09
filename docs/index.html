@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swiss federal law in Lean — explorer</title>
+<link rel="icon" href="flag-ch.svg">
+<style>
+:root { --red: #d52b1e; --ink: #1d1d1f; --mute: #6b6b70; --line: #e3e3e6; --bg: #fafafa; --ok: #2f7d32; --warn: #b26a00; }
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #ececee; --mute: #a0a0a6; --line: #34343a; --bg: #17171a; --ok: #7cc47f; --warn: #f0b35a; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg); }
+header { display: flex; align-items: center; gap: .8rem; padding: .8rem 1.2rem; border-bottom: 1px solid var(--line); }
+header img { width: 28px; height: 28px; }
+header h1 { font-size: 1.1rem; margin: 0; font-weight: 600; }
+header .note { color: var(--mute); font-size: .85rem; margin-left: auto; }
+nav { display: flex; gap: .2rem; padding: 0 1.2rem; border-bottom: 1px solid var(--line); }
+nav button { border: 0; background: none; color: var(--mute); padding: .6rem .8rem; font: inherit; cursor: pointer; border-bottom: 2px solid transparent; }
+nav button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--red); }
+main { padding: 1rem 1.2rem; }
+.hidden { display: none !important; }
+.explorer { display: grid; grid-template-columns: 220px 260px 1fr; gap: 1rem; height: calc(100vh - 140px); }
+.col { overflow: auto; border: 1px solid var(--line); border-radius: 6px; }
+.col h2 { font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; color: var(--mute); margin: 0; padding: .5rem .7rem; position: sticky; top: 0; background: var(--bg); border-bottom: 1px solid var(--line); }
+.item { padding: .35rem .7rem; cursor: pointer; border-bottom: 1px solid var(--line); }
+.item:hover { background: color-mix(in srgb, var(--red) 6%, transparent); }
+.item.sel { background: color-mix(in srgb, var(--red) 12%, transparent); }
+.item small { color: var(--mute); display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.repealed { color: var(--mute); text-decoration: line-through; }
+.badge { display: inline-block; font-size: .72rem; padding: 0 .4rem; border-radius: 3px; border: 1px solid var(--line); color: var(--mute); margin-left: .3rem; }
+.badge.fault { color: var(--red); border-color: var(--red); }
+.detail { padding: .8rem 1rem; }
+.detail h3 { margin: .2rem 0 .6rem; }
+.detail h4 { margin: 1rem 0 .3rem; font-size: .85rem; color: var(--mute); text-transform: uppercase; letter-spacing: .05em; }
+.subs { font-family: ui-monospace, monospace; font-size: .85rem; columns: 3 9rem; }
+ul.cites { padding-left: 1.1rem; margin: .2rem 0; }
+ul.cites li.fault { color: var(--red); }
+a { color: var(--red); }
+input[type=search] { width: calc(100% - 1rem); margin: .5rem; padding: .3rem .5rem; font: inherit; border: 1px solid var(--line); border-radius: 4px; background: transparent; color: inherit; }
+.calcs { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 1rem; }
+.card { border: 1px solid var(--line); border-radius: 6px; padding: .9rem 1rem; }
+.card h2 { font-size: 1rem; margin: 0 0 .2rem; }
+.card .src { color: var(--mute); font-size: .82rem; margin: 0 0 .7rem; }
+.card label { display: grid; grid-template-columns: 1fr 11rem; align-items: center; gap: .5rem; margin: .25rem 0; font-size: .9rem; }
+.card input, .card select { font: inherit; padding: .2rem .4rem; border: 1px solid var(--line); border-radius: 4px; background: transparent; color: inherit; }
+.card input[type=checkbox] { justify-self: start; }
+.out { margin-top: .7rem; padding: .6rem .8rem; border-left: 3px solid var(--line); background: color-mix(in srgb, var(--ink) 3%, transparent); font-size: .92rem; }
+.out.ok { border-left-color: var(--ok); }
+.out.bad { border-left-color: var(--red); }
+.out.warn { border-left-color: var(--warn); }
+.cantons { display: grid; grid-template-columns: repeat(auto-fill, minmax(5.2rem, 1fr)); gap: .3rem; }
+.canton { border: 1px solid var(--line); border-radius: 4px; padding: .25rem .4rem; font-size: .8rem; cursor: pointer; user-select: none; text-align: center; }
+.canton.yes { background: color-mix(in srgb, var(--ok) 25%, transparent); }
+.canton.no { background: color-mix(in srgb, var(--red) 18%, transparent); }
+table.duties { border-collapse: collapse; width: 100%; font-size: .88rem; margin-top: .6rem; }
+table.duties td { padding: .2rem .3rem; border-bottom: 1px solid var(--line); }
+table.duties td:last-child { text-align: right; }
+.bar { height: .55rem; background: var(--line); border-radius: 3px; position: relative; margin: .15rem 0 .5rem; }
+.bar > span { position: absolute; left: 0; top: 0; bottom: 0; background: var(--ok); border-radius: 3px; }
+.bar > i { position: absolute; top: -3px; bottom: -3px; width: 2px; background: var(--ink); }
+footer { color: var(--mute); font-size: .8rem; padding: 1rem 1.2rem 2rem; }
+@media (max-width: 900px) { .explorer { grid-template-columns: 1fr; height: auto; } .col { max-height: 40vh; } }
+</style>
+</head>
+<body>
+<header>
+  <img src="flag-ch.svg" alt="">
+  <h1>Swiss federal law in Lean</h1>
+  <span class="note">An independent project, not an official publication.</span>
+</header>
+<nav role="tablist">
+  <button role="tab" aria-selected="true" data-tab="explore">Explore the acts</button>
+  <button role="tab" aria-selected="false" data-tab="calc">Calculators</button>
+</nav>
+
+<main id="explore">
+  <div class="explorer">
+    <div class="col"><h2>Acts</h2><div id="acts"></div></div>
+    <div class="col"><h2>Articles</h2><input type="search" id="filter" placeholder="Filter by number or heading"><div id="articles"></div></div>
+    <div class="col"><div class="detail" id="detail"><p>Select an act and an article.</p></div></div>
+  </div>
+</main>
+
+<main id="calc" class="hidden">
+  <p>Each calculator runs the rule as the Lean model states it. The JavaScript is checked against
+  cases computed by the Lean definitions themselves (<code>tools/check_vectors.mjs</code>).
+  Readings the text leaves open are described in the Lean sources.</p>
+  <div class="calcs">
+
+    <section class="card" id="vote">
+      <h2>Popular vote: people and cantons</h2>
+      <p class="src">Art. 142 BV. Click a canton to switch its result; the national
+      yes share sets the popular vote.</p>
+      <label>National yes votes <input type="number" id="v-yes" value="1210000" min="0"></label>
+      <label>National no votes <input type="number" id="v-no" value="1190000" min="0"></label>
+      <div class="cantons" id="v-cantons"></div>
+      <div class="out" id="v-out"></div>
+    </section>
+
+    <section class="card" id="seg">
+      <h2>Client segment and conduct duties</h2>
+      <p class="src">Art. 4–5, 8–16 and 20 FIDLEG.</p>
+      <label>Client <select id="s-kind">
+        <option value="naturalPerson">Natural person</option>
+        <option value="privateInvestmentStructure">Private investment structure</option>
+        <option value="company">Company</option>
+        <option value="pensionFund">Pension fund</option>
+        <option value="publicBody">Public-law body</option>
+        <option value="collectiveInvestmentScheme">Collective investment scheme</option>
+        <option value="financialIntermediary">Financial intermediary</option>
+        <option value="insurer">Supervised insurer</option>
+        <option value="foreignSupervised">Foreign supervised institution</option>
+        <option value="centralBank">Central bank</option>
+      </select></label>
+      <label data-for="treasury">Professional treasury <input type="checkbox" id="s-treas"></label>
+      <label data-for="national">National or supranational <input type="checkbox" id="s-nat"></label>
+      <label data-for="company">Balance-sheet total (CHF) <input type="number" id="s-bs" value="15000000"></label>
+      <label data-for="company">Revenue (CHF) <input type="number" id="s-rev" value="45000000"></label>
+      <label data-for="company">Equity (CHF) <input type="number" id="s-eq" value="3000000"></label>
+      <label>Declaration (Art. 5) <select id="s-decl">
+        <option value="">None</option>
+        <option value="optOut">Opting-out to professional (Abs. 1)</option>
+        <option value="toInstitutional">To be treated as institutional (Abs. 3, 4)</option>
+        <option value="optIn">Opting-in to retail (Abs. 5)</option>
+        <option value="onlyProfessional">Only professional (Abs. 6)</option>
+      </select></label>
+      <label data-for="optOut">Knowledge (Abs. 2 Bst. a) <input type="checkbox" id="s-know"></label>
+      <label data-for="optOut">Assets declared (CHF) <input type="number" id="s-assets" value="750000"></label>
+      <label>Service <select id="s-svc">
+        <option value="portfolioManagement">Portfolio management</option>
+        <option value="portfolioAdvice">Advice on the portfolio</option>
+        <option value="transactionAdvice">Advice on single transactions</option>
+        <option value="purchaseOrSale">Execution of orders</option>
+        <option value="receptionAndTransmission">Reception and transmission</option>
+        <option value="lending">Lending for transactions</option>
+      </select></label>
+      <label>Key information document required <input type="checkbox" id="s-kid" checked></label>
+      <label data-for="waive">Waiver under Art. 20 Abs. 2 <input type="checkbox" id="s-waive"></label>
+      <div class="out" id="s-out"></div>
+    </section>
+
+    <section class="card" id="cap">
+      <h2>Capital requirements</h2>
+      <p class="src">Art. 42–44a and Anhang 8 ERV. Amounts in CHF million.</p>
+      <label>Category (Anhang 3 BankV) <select id="c-cat">
+        <option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option></select></label>
+      <label>Risk-weighted positions <input type="number" id="c-rwa" value="10000"></label>
+      <label>Total exposure (leverage) <input type="number" id="c-lev" value="30000"></label>
+      <label>CET1 <input type="number" id="c-cet1" value="800"></label>
+      <label>AT1 <input type="number" id="c-at1" value="150"></label>
+      <label>T2 <input type="number" id="c-t2" value="250"></label>
+      <label>Countercyclical buffer (%) <select id="c-ccyb">
+        <option value="0">0</option><option value="50">0.5</option><option value="100">1.0</option>
+        <option value="150">1.5</option><option value="200">2.0</option><option value="250">2.5</option></select></label>
+      <div class="out" id="c-out"></div>
+    </section>
+
+    <section class="card" id="lcr">
+      <h2>Liquidity coverage ratio</h2>
+      <p class="src">Art. 13–16 LiqV. Amounts in CHF million, before haircuts.</p>
+      <label>Category 1 assets <input type="number" id="l-1" value="1000"></label>
+      <label>Category 2a assets <input type="number" id="l-2a" value="400"></label>
+      <label>Category 2b assets <input type="number" id="l-2b" value="300"></label>
+      <label>Stressed outflows (30 days) <input type="number" id="l-out" value="2000"></label>
+      <label>Stressed inflows (30 days) <input type="number" id="l-in" value="900"></label>
+      <div class="out" id="l-out-res"></div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  Structure and citations from the official XML of the Fedlex platform, as checked in
+  <code>SwissLaw/Gen</code>. Not legal advice. Source and proofs:
+  <a href="https://github.com/jyrkialakuijala/swisslaw-lean">github.com/jyrkialakuijala/swisslaw-lean</a>.
+</footer>
+
+<script type="module">
+import * as calc from "./calc.js";
+
+// ---------------------------------------------------------------- tabs
+for (const b of document.querySelectorAll("nav button")) {
+  b.onclick = () => {
+    for (const o of document.querySelectorAll("nav button")) o.setAttribute("aria-selected", o === b);
+    for (const m of document.querySelectorAll("main")) m.classList.toggle("hidden", m.id !== b.dataset.tab);
+    history.replaceState(null, "", b.dataset.tab === "calc" ? "#calc" : act ? "#" + act.abbrev + (article ? "/" + article.id : "") : "#");
+  };
+}
+if (location.hash === "#calc") document.querySelector('[data-tab="calc"]').click();
+
+const el = (tag, attrs = {}, ...kids) => {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === "class") e.className = v; else if (k.startsWith("on")) e[k] = v; else e.setAttribute(k, v);
+  }
+  for (const k of kids) e.append(k);
+  return e;
+};
+
+// ------------------------------------------------------------ explorer
+const data = await (await fetch("data/structure.json")).json();
+const acts = data.acts;
+let act = null, article = null;
+
+// Citations into each article, from every act that cites internally.
+function incoming(a, id) { return a.citations.filter((c) => c.art === id); }
+function outgoing(a, id) { return a.citations.filter((c) => c.site.split("/")[0] === id); }
+const faultyArticles = (a) => new Set(a.citations.filter((c) => c.fault).map((c) => c.site.split("/")[0]));
+
+// Fedlex anchors: «42a» → art_42_a, «4bis» → art_4_bis.
+function fedlexUrl(a, id) {
+  const eli = a.eli.replace("https://fedlex.data.admin.ch/", "https://www.fedlex.admin.ch/");
+  const m = /^(\d+)([a-z]*)$/.exec(id);
+  const anchor = m ? "art_" + m[1] + (m[2] ? "_" + m[2] : "") : "art_" + id;
+  return `${eli}/de#${anchor}`;
+}
+
+function renderActs() {
+  const box = document.getElementById("acts");
+  box.replaceChildren(...acts.map((a) => {
+    const faults = a.citations.filter((c) => c.fault).length;
+    return el("div", { class: "item" + (a === act ? " sel" : ""), onclick: () => selectAct(a) },
+      a.abbrev, faults ? el("span", { class: "badge fault" }, `${faults} fault${faults > 1 ? "s" : ""}`) : "",
+      el("small", {}, `SR ${a.sr} · ${a.title}`));
+  }));
+}
+
+function renderArticles() {
+  const q = document.getElementById("filter").value.trim().toLowerCase();
+  const bad = faultyArticles(act);
+  const box = document.getElementById("articles");
+  box.replaceChildren(...act.articles
+    .filter((x) => !q || x.id.toLowerCase().startsWith(q) || x.heading.toLowerCase().includes(q))
+    .map((x) => el("div", { class: "item" + (x === article ? " sel" : ""), onclick: () => selectArticle(x) },
+      el("span", { class: x.status === "repealed" ? "repealed" : "" }, `Art. ${x.id}`),
+      bad.has(x.id) ? el("span", { class: "badge fault" }, "fault") : "",
+      el("small", {}, x.status === "repealed" ? "aufgehoben" : x.heading || " "))));
+}
+
+function citeItem(c, label) {
+  const li = el("li", { class: c.fault ? "fault" : "" });
+  const target = act.articles.find((x) => x.id === c.art);
+  li.append(`${label} «${c.text}»`);
+  if (target) {
+    li.append(" ", el("a", { href: "#", onclick: (e) => { e.preventDefault(); selectArticle(target); } },
+      `→ Art. ${c.art}${c.path ? " " + c.path : ""}`));
+  }
+  if (c.fault) li.append(el("span", { class: "badge fault" },
+    c.fault === "noArticle" ? "no such article" : c.fault === "noSubdivision" ? "no such subdivision" : "repealed"));
+  return li;
+}
+
+function renderDetail() {
+  const d = document.getElementById("detail");
+  if (!article) {
+    d.replaceChildren(el("h3", {}, `${act.abbrev} — ${act.title}`),
+      el("p", {}, `SR ${act.sr}, version of ${act.version}. ${act.articles.length} articles, `
+        + `${act.citations.length} internal citations, ${act.externalCitations} to other acts.`),
+      el("p", {}, el("a", { href: act.eli.replace("https://fedlex.data.admin.ch/", "https://www.fedlex.admin.ch/") + "/de", target: "_blank", rel: "noopener" }, "Text on Fedlex")));
+    return;
+  }
+  const out = outgoing(act, article.id), inc = incoming(act, article.id);
+  d.replaceChildren(
+    el("h3", {}, `Art. ${article.id} ${act.abbrev}`, article.status === "repealed" ? el("span", { class: "badge" }, "aufgehoben") : ""),
+    el("p", {}, article.heading || ""),
+    el("p", {}, el("a", { href: fedlexUrl(act, article.id), target: "_blank", rel: "noopener" }, "Text on Fedlex")),
+    el("h4", {}, `Subdivisions (${article.subs.length})`),
+    article.subs.length
+      ? el("div", { class: "subs" }, ...article.subs.map(([p, st]) => el("div", { class: st === "repealed" ? "repealed" : "" }, p)))
+      : el("p", {}, "None: a single block of text."),
+    el("h4", {}, `Cites (${out.length})`),
+    out.length ? el("ul", { class: "cites" }, ...out.map((c) => citeItem(c, c.site))) : el("p", {}, "No internal citations."),
+    el("h4", {}, `Cited by (${inc.length})`),
+    inc.length ? el("ul", { class: "cites" }, ...inc.map((c) => {
+      const from = act.articles.find((x) => x.id === c.site.split("/")[0]);
+      const li = el("li", { class: c.fault ? "fault" : "" },
+        el("a", { href: "#", onclick: (e) => { e.preventDefault(); selectArticle(from); } }, `Art. ${c.site}`),
+        ` «${c.text}»`, c.path ? ` → ${c.path}` : "");
+      if (c.fault) li.append(el("span", { class: "badge fault" }, "fault"));
+      return li;
+    })) : el("p", {}, "Not cited within the act."));
+}
+
+// Deep links: #FINMAG or #FINMAG/59.
+function setHash() {
+  if (!document.getElementById("explore").classList.contains("hidden")) history.replaceState(null, "", "#" + act.abbrev + (article ? "/" + article.id : ""));
+}
+function selectAct(a) { act = a; article = null; document.getElementById("filter").value = ""; renderActs(); renderArticles(); renderDetail(); setHash(); }
+function selectArticle(x) {
+  article = x; renderArticles(); renderDetail(); setHash();
+  document.querySelector("#articles .sel")?.scrollIntoView({ block: "nearest" });
+}
+document.getElementById("filter").oninput = renderArticles;
+{
+  const [abbr, art] = decodeURIComponent(location.hash.slice(1)).split("/");
+  const a = acts.find((x) => x.abbrev === abbr);
+  selectAct(a || acts.find((x) => x.abbrev === "FIDLEG") || acts[0]);
+  const x = a && act.articles.find((y) => y.id === art);
+  if (x) selectArticle(x);
+}
+
+// -------------------------------------------------------- calculators
+const $ = (id) => document.getElementById(id);
+const fmt = (x) => Number(x).toLocaleString("de-CH");
+const pct = (num, den) => (Number(den) === 0 ? "–" : (100 * Number(num) / Number(den)).toFixed(2) + " %");
+const result = (box, cls, ...kids) => { box.className = "out " + cls; box.replaceChildren(...kids); };
+
+// Popular vote
+const cantonYes = new Map(calc.CANTONS.map((c, i) => [c, i % 3 !== 0]));
+function renderVote() {
+  const grid = $("v-cantons");
+  grid.replaceChildren(...calc.CANTONS.map((c) => el("div", {
+    class: "canton " + (cantonYes.get(c) ? "yes" : "no"),
+    onclick: () => { cantonYes.set(c, !cantonYes.get(c)); renderVote(); },
+  }, c + (calc.HALF_VOTE.has(c) ? " ½" : ""))));
+  // Spread the national totals so that each canton's result is as clicked;
+  // the national figures are what the user entered.
+  const Y = BigInt(Math.max(0, +$("v-yes").value || 0)), Nn = BigInt(Math.max(0, +$("v-no").value || 0));
+  const yes = calc.CANTONS.map((c) => (cantonYes.get(c) ? 2n : 1n));
+  const no = calc.CANTONS.map((c) => (cantonYes.get(c) ? 1n : 2n));
+  const r = calc.majorities(yes, no);
+  const people = Nn < Y;
+  const both = people && r.cantons;
+  result($("v-out"), both ? "ok" : "bad",
+    el("div", {}, `People: ${pct(Y, Y + Nn)} yes — ${people ? "accepted" : "rejected"}${Y === Nn ? " (a tie is no majority)" : ""}.`),
+    el("div", {}, `Cantons: ${r.standesYesHalves / 2} of 23 cantonal votes — ${r.cantons ? "accepted" : "rejected"}${r.standesYesHalves === 23 ? " (11½ is a tie, no majority)" : ""}.`),
+    el("div", {}, el("b", {}, both ? "A constitutional amendment is accepted." : "A constitutional amendment fails"),
+      both ? "" : ` (Art. 195 BV: it needs both majorities). A federal act under optional referendum ${people ? "is accepted" : "is rejected"}: it needs the people only.`));
+}
+for (const id of ["v-yes", "v-no"]) $(id).oninput = renderVote;
+renderVote();
+
+// Client segment and duties
+const segLabel = { retail: "retail client", professional: "professional client", institutional: "institutional client" };
+const testLabel = { none: "no test", appropriateness: "appropriateness test (Art. 11)", suitability: "suitability test (Art. 12)" };
+function renderSeg() {
+  const kind = $("s-kind").value, decl = $("s-decl").value;
+  const show = {
+    treasury: ["company", "pensionFund", "publicBody", "privateInvestmentStructure"].includes(kind),
+    national: kind === "publicBody", company: kind === "company", optOut: decl === "optOut",
+  };
+  const k = { kind, professionalTreasury: $("s-treas").checked, nationalOrSupranational: $("s-nat").checked,
+    balanceSheetTotal: +$("s-bs").value || 0, revenue: +$("s-rev").value || 0, equity: +$("s-eq").value || 0 };
+  const d = decl ? { declaration: decl, knowledge: $("s-know").checked, assets: +$("s-assets").value || 0 } : null;
+  const stat = calc.statutorySegment(k), seg = calc.segment(k, d);
+  show.waive = seg === "professional";
+  for (const l of document.querySelectorAll("#seg label[data-for]")) l.classList.toggle("hidden", !show[l.dataset.for]);
+  const du = calc.duties(seg, $("s-svc").value, $("s-kid").checked, show.waive && $("s-waive").checked);
+  const letter = calc.professionalLetter(k);
+  const yesno = (b) => (b ? "yes" : "—");
+  const rows = [
+    ["Test", testLabel[du.test]],
+    ["Ask knowledge and experience", yesno(du.inquiry[0])],
+    ["Ask financial circumstances", yesno(du.inquiry[1])],
+    ["Ask investment objectives", yesno(du.inquiry[2])],
+    ["Inform (Art. 8)", yesno(du.inform)],
+    ["Inform that no test is made (Art. 13 Abs. 2)", yesno(du.informNoTest)],
+    ["Key information document (Art. 8 Abs. 3)", yesno(du.keyInformationDocument)],
+    ["Document (Art. 15 Abs. 1)", yesno(du.document)],
+    ["Document needs and reasons (Art. 15 Abs. 2)", yesno(du.documentAdviceReasons)],
+    ["Render account (Art. 16)", yesno(du.account)],
+    ["Uncovered transactions (Art. 19 Abs. 3)", seg === "retail" ? "not allowed" : "allowed"],
+  ];
+  const declNote = d && seg === stat ? el("div", {}, "The declaration is not open to this client, or its conditions are not met; the statutory segment stands.") : "";
+  result($("s-out"), seg === "institutional" ? "warn" : "ok",
+    el("div", {}, `By statute: ${segLabel[stat]}${letter ? ` (Art. 4 Abs. 3 Bst. ${letter})` : ""}.`),
+    el("div", {}, el("b", {}, `Treated as: ${segLabel[seg]}.`)), declNote,
+    seg === "institutional" ? el("div", {}, "Art. 20 Abs. 1: the conduct rules do not apply.") : "",
+    el("table", { class: "duties" }, ...rows.map(([a, b]) => el("tr", {}, el("td", {}, a), el("td", {}, b)))));
+}
+for (const e of document.querySelectorAll("#seg input, #seg select")) e.oninput = renderSeg;
+renderSeg();
+
+// Capital
+const M = 1000000n;
+function bar(value, need, scale) {
+  const b = el("div", { class: "bar" });
+  const s = el("span"); s.style.width = Math.min(100, 100 * value / scale) + "%";
+  if (value < need) s.style.background = "var(--red)";
+  const i = el("i"); i.style.left = Math.min(100, 100 * need / scale) + "%";
+  b.append(s, i);
+  return b;
+}
+function renderCap() {
+  const big = (id) => BigInt(Math.max(0, Math.round(+$(id).value || 0))) * M;
+  const c = { cet1: big("c-cet1"), at1: big("c-at1"), t2: big("c-t2") };
+  const e = { rwa: big("c-rwa"), leverageExposure: big("c-lev") };
+  const cat = +$("c-cat").value, ccyb = +$("c-ccyb").value;
+  const st = calc.capitalStatus(cat, c, e, ccyb), t = calc.thresholds(cat, ccyb);
+  const r = (x, d) => (d === 0n ? 0 : Number(x * 1000000n / d) / 10000);
+  const t1 = c.cet1 + c.at1, tot = t1 + c.t2;
+  const lines = [
+    ["CET1", r(c.cet1, e.rwa), Number(t.cet1) / 100, 4.5],
+    ["Tier 1", r(t1, e.rwa), Number(t.tier1) / 100, 6],
+    ["Total capital", r(tot, e.rwa), Number(t.total) / 100, 8],
+    ["Leverage ratio", r(t1, e.leverageExposure), 3, 3],
+  ];
+  const msg = { compliant: "Minimum and buffer are met.",
+    bufferShortfall: "Minimum met, buffer not. Not a violation if caused by unforeseeable circumstances such as a crisis (Art. 43 Abs. 2); FINMA sets a time limit to rebuild it (Abs. 3).",
+    belowMinimum: "Below the minimum: non-compliance with the capital requirements under Art. 25 Abs. 1 BankG (Art. 42 Abs. 3 ERV)." };
+  result($("c-out"), st === "compliant" ? "ok" : st === "bufferShortfall" ? "warn" : "bad",
+    el("div", {}, el("b", {}, msg[st])),
+    ...lines.flatMap(([name, v, need, min]) => [
+      el("div", {}, `${name}: ${v.toFixed(2)} % (minimum ${min} %, with buffer ${need.toFixed(1)} %)`),
+      bar(v, need, Math.max(16, need * 1.4))]));
+}
+for (const e of document.querySelectorAll("#cap input, #cap select")) e.oninput = renderCap;
+renderCap();
+
+// LCR
+function renderLcr() {
+  const big = (id) => BigInt(Math.max(0, Math.round(+$(id).value || 0))) * M;
+  const h = { level1: big("l-1"), level2a: big("l-2a"), level2b: big("l-2b") };
+  const f = { outflows: big("l-out"), inflows: big("l-in") };
+  const [a, b] = calc.eligibleLevel2(h), hq = calc.eligibleHqla(h), no = calc.netOutflow(f);
+  const ok = calc.meetsLcr(h, f);
+  const capped = f.inflows * 100n > f.outflows * 75n;
+  const mio = (x) => fmt(x / M);
+  result($("l-out-res"), ok ? "ok" : "bad",
+    el("div", {}, `Eligible HQLA: ${mio(hq)} (category 1 ${mio(h.level1)}, 2a ${mio(a)}, 2b ${mio(b)}; after haircuts of 15 % and 50 % and the caps of Art. 15c).`),
+    el("div", {}, `Net outflow: ${mio(no)}${capped ? " — inflows are capped at 75 % of outflows (Art. 16 Abs. 2)" : ""}.`),
+    el("div", {}, el("b", {}, `LCR ${no === 0n ? "∞" : pct(hq, no)}: ${ok ? "met" : "not met"} (Art. 14 Abs. 1: at least 100 %).`)));
+}
+for (const e of document.querySelectorAll("#lcr input")) e.oninput = renderLcr;
+renderLcr();
+</script>
+</body>
+</html>
