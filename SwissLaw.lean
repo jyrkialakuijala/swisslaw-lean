@@ -9,3 +9,6 @@ import SwissLaw.BV.Assembly
 import SwissLaw.BV.Referendum
 import SwissLaw.BV.Revision
 import SwissLaw.BV.Examples
+import SwissLaw.FIDLEG.Clients
+import SwissLaw.FIDLEG.Conduct
+import SwissLaw.FIDLEG.Examples

@@ -184,6 +184,18 @@ theorem faults_nil_sound {x : Act} {rs : List Ref} (h : faults x rs = []) :
   have := h r hr
   simpa using this
 
+/-! ## Citing the structure from the meaning layer -/
+
+/-- The provision `art` (and subdivision `path`, `""` for the whole article)
+exists in the act and is in force. Hand-written modules use this to prove that
+every provision they formalize is in the generated structure. -/
+def Act.inForce (x : Act) (art path : String) : Bool :=
+  x.articles.any fun a => a.id == art && a.live path
+
+/-- Every citation in the list, given as (article, path), is in force in the act. -/
+def Act.allInForce (x : Act) (cs : List (String × String)) : Bool :=
+  cs.all fun c => x.inForce c.1 c.2
+
 /-! ## Numbering -/
 
 /-- Article designations that occur more than once. -/

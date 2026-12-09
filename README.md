@@ -216,7 +216,9 @@ Abs. 1 Bst. b and c exist ([results/implicit-act-refs.csv](results/implicit-act-
 
 ### Meaning
 
-Federal Constitution, version in force since 3 March 2024.
+Federal Constitution (version of 3 March 2024) and Financial Services Act
+(FIDLEG, version of 1 October 2026). Each module also proves, against the
+generated structure, that every provision it formalizes exists and is in force.
 
 | Module | Provisions |
 | --- | --- |
@@ -229,11 +231,15 @@ Federal Constitution, version in force since 3 March 2024.
 | `SwissLaw.BV.Referendum` | Art. 138, 139 Abs. 1–2, 140, 141, 165 |
 | `SwissLaw.BV.Revision` | Art. 139 Abs. 3 and 5, 139b, 193, 194, 195 |
 | `SwissLaw.BV.Examples` | worked cases (hypothetical figures) |
+| `SwissLaw.FIDLEG.Clients` | FIDLEG Art. 4–5: client segments, large companies, opting-out and opting-in |
+| `SwissLaw.FIDLEG.Conduct` | FIDLEG Art. 3 Bst. c, 8–16, 19 Abs. 3, 20: tests, inquiry, information and documentation duties |
+| `SwissLaw.FIDLEG.Examples` | worked cases (invented parties) |
 
 Not yet covered in meaning: fundamental rights (Art. 7–36), the division of
 powers between Confederation and cantons (Art. 42–135), the Federal Council and
 administration (Art. 174–187), the courts (Art. 188–191c), the transitional
-provisions (Art. 196–197), and the financial market acts above.
+provisions (Art. 196–197), and the financial market acts above other than
+FIDLEG Art. 3–20.
 
 orities, quorums, time limits,
    classifications.
