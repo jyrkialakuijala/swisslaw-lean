@@ -1,0 +1,164 @@
+#!/usr/bin/env python3
+"""Data for the findings explorer (docs/findings.html).
+
+  python3 -I tools/explore.py
+
+For every finding in docs/data/findings.json this adds what a reader needs to
+check it without leaving the page:
+
+* the article from sources/ (the text pushed with the project), each line
+  marked when it lies inside the cited subdivision;
+* the official Fedlex page of the article;
+* for a proved finding, the Lean declaration as written (docstring and
+  statement, not the proof) and its file and line;
+* for a curated finding, its second reading (data/verify/<id>.json);
+* for a mechanical finding, the detector that raised it.
+
+Writes docs/data/explore.json. Fails if a cited article or theorem cannot be
+found, so the page never shows a finding without its evidence.
+"""
+import json, pathlib, re
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+REPO = "https://github.com/jyrkialakuijala/swisslaw-lean/blob/main/"
+
+SUFFIX = r"(?:bis|ter|quater|quinquies|sexies|septies|octies|novies|decies)?"
+ART = re.compile(r"^Art\. (\d+[a-z]?" + SUFFIX + r")(?:\s|$)")
+PARA = re.compile(r"^(\d+[a-z]?" + SUFFIX + r") ")
+LETTER = re.compile(r"^([a-z]" + SUFFIX + r")\. ")
+NUMBER = re.compile(r"^(\d+[a-z]?" + SUFFIX + r")\. ")
+
+DETECTORS = {
+    "term": "Outdated term: the wording matches a list of names of bodies and legal terms that were "
+            "replaced (tools/findings.py, OUTDATED_TERMS).",
+    "deadline": "Spent deadline: a date in a transitional provision lies before the version date of the act "
+                "(tools/findings.py, DEADLINE).",
+    "numbering": "Numbering gap: the designations of paragraphs or letters skip one "
+                 "(tools/findings.py, numbering check).",
+    "structure": "Language versions differ: the German, French and Italian texts of the article do not have "
+                 "the same subdivisions (tools/compare.py).",
+}
+
+
+def articles(path):
+    """Article number → (heading line, body lines), from a rendered source text."""
+    out, cur = {}, None
+    for line in path.read_text(encoding="utf-8").splitlines():
+        m = ART.match(line)
+        if m:
+            cur = out.setdefault(m.group(1), [line, []])
+            continue
+        if cur is None:
+            continue
+        if not line.strip():
+            cur = None if cur[1] else cur
+            continue
+        cur[1].append(line)
+    return out
+
+
+def mark(lines, art, path):
+    """Pair each line with whether it lies inside the subdivision `path`."""
+    want = path.split("/") if path else []
+    out, para, letter, z, zi = [], None, None, None, 0
+    transitional = art in ("196", "197")
+    for line in lines:
+        # A transitional item opens with «Übergangsbestimmung…»; the rendered
+        # text drops the number of the first items, so count them.
+        if transitional and (m := re.match(r"(?:(\d+)\. )?(?:Übergangsbestimmung|…)", line)):
+            zi = int(m.group(1)) if m.group(1) else zi + 1
+            z, para, letter, num = f"Z{zi}", None, None, None
+        elif (m := PARA.match(line)):
+            para, letter, num = m.group(1), None, None
+        elif (m := LETTER.match(line)):
+            letter, num = m.group(1), None
+        elif (m := NUMBER.match(line)) and letter:
+            num = m.group(1)
+        else:
+            num = None if not line[:1].isdigit() else num
+        here = [x for x in (z, para, letter, num) if x]
+        out.append([line, bool(want) and here[:len(want)] == want])
+    return out
+
+
+def fedlex(eli, art):
+    page = eli.replace("fedlex.data.admin.ch", "www.fedlex.admin.ch")
+    m = re.match(r"(\d+)([a-z]*)", art)
+    return f"{page}/de#art_{m.group(1)}{'_' + m.group(2) if m.group(2) else ''}"
+
+
+def lean_index():
+    """Short theorem name → list of (file, line, source of docstring and statement)."""
+    idx = {}
+    for f in sorted((ROOT / "SwissLaw").rglob("*.lean")):
+        lines = f.read_text(encoding="utf-8").splitlines()
+        ns = []
+        for i, line in enumerate(lines):
+            if (m := re.match(r"namespace (\S+)", line)):
+                ns.append(m.group(1))
+            elif re.match(r"end \S+", line) and ns:
+                ns.pop()
+            m = re.match(r"(?:private |protected )?theorem (\S+)", line)
+            if not m:
+                continue
+            j = i  # back over the docstring
+            if i and lines[i - 1].rstrip().endswith("-/"):
+                j = i - 1
+                while j and not lines[j].lstrip().startswith("/--"):
+                    j -= 1
+            k = i  # forward to the end of the statement
+            while k < len(lines) - 1 and ":=" not in lines[k]:
+                k += 1
+            stmt = "\n".join(lines[j:k + 1])
+            stmt = stmt[:stmt.rfind(":=")].rstrip() + " := …" if ":=" in stmt else stmt
+            full = ".".join(ns + [m.group(1)])
+            idx.setdefault(full.removeprefix("SwissLaw."), []).append(
+                {"file": str(f.relative_to(ROOT)), "line": i + 1, "source": stmt})
+    return idx
+
+
+def main():
+    findings = json.loads((ROOT / "docs" / "data" / "findings.json").read_text())
+    manifest = {m["abbrev"]: m for m in json.loads((ROOT / "sources" / "manifest.json").read_text())}
+    texts = {ab: articles(ROOT / "sources" / m["file"]) for ab, m in manifest.items()}
+    lean = lean_index()
+    out, missing = [], []
+    for f in findings:
+        r = dict(f)
+        art, _, path = f["site"].partition("/")
+        m = manifest[f["act"]]
+        a = texts[f["act"]].get(art)
+        if a is None:
+            missing.append(f"{f['id']}: no Art. {art} in {m['file']}")
+            continue
+        r["article"] = {"heading": a[0], "lines": mark(a[1], art, path), "fedlex": fedlex(m["eli"], art),
+                        "version": m["version"], "sr": m["sr"]}
+        if (t := f.get("theorem")):
+            hits = lean.get(t, [])
+            if len(hits) != 1:
+                missing.append(f"{f['id']}: theorem {t} found {len(hits)} times")
+                continue
+            h = hits[0]
+            r["lean"] = {**h, "url": f"{REPO}{h['file']}#L{h['line']}"}
+        v = ROOT / "data" / "verify" / f"{f['id']}.json"
+        if v.exists():
+            r["verify"] = {k: x for k, x in json.loads(v.read_text()).items() if k != "id"}
+        if f["basis"] == "mechanical":
+            kind = next((k for k in DETECTORS if f"-{k}" in f["id"]), None)
+            if kind is None:
+                missing.append(f"{f['id']}: no detector known")
+                continue
+            r["detector"] = DETECTORS[kind]
+        out.append(r)
+    if missing:
+        raise SystemExit("explore.py:\n  " + "\n  ".join(missing))
+    unmarked = [r["id"] for r in out if "/" in r["site"] and not any(x[1] for x in r["article"]["lines"])]
+    if unmarked:
+        raise SystemExit(f"explore.py: cited subdivision not found in the text: {unmarked}")
+    (ROOT / "docs" / "data" / "explore.json").write_text(
+        json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+    print(f"explore.json: {len(out)} findings")
+
+
+if __name__ == "__main__":
+    main()

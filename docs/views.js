@@ -488,6 +488,10 @@ async function main() {
                 "aria-label": `${a}, ${b}, ${f}: ${fc.counts[b][a][f]}` });
               hover(r, `<b>${a}</b> · ${b} · ${name(f)}<br>${fc.counts[b][a][f]} finding${fc.counts[b][a][f] > 1 ? "s" : ""}` +
                 `<br>${fmt((1000 * fc.counts[b][a][f]) / (fc.subdivisions[a] || 1), 2)} per 1 000 of ${fmt(fc.subdivisions[a])} subdivisions`);
+              const open = () => { location.href = `findings.html?act=${encodeURIComponent(a)}&family=${f}&basis=${b}`; };
+              r.style.cursor = "pointer";
+              r.addEventListener("click", open);
+              r.addEventListener("keydown", (e) => { if (e.key === "Enter") open(); });
               svg.append(r);
               acc += v;
             }

@@ -3,6 +3,13 @@
 Versions are tagged in git. Each names the consolidated versions of the source
 texts it was built from (`tools/acts.json`).
 
+## Unreleased
+
+- Findings explorer (`docs/findings.html`, data from `tools/explore.py`): every
+  finding with its article text, theorem, detector and second reading; filters,
+  search, keyboard navigation and a link per finding. The bars of the findings
+  chart in `views.html` open it. CI checks its data is current.
+
 ## v0.2.0 — 2026-12-09
 
 Sources: BV 2024-03-03; FINMAG 2025-04-01; BankG, GwG, GwV, FINIG, FIDLEG, KAG

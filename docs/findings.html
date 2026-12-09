@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swiss federal law in Lean — findings</title>
+<link rel="icon" href="flag-ch.svg">
+<style>
+:root { --red: #d52b1e; --ink: #1d1d1f; --mute: #6b6b70; --line: #e3e3e6; --bg: #fafafa; --ok: #2f7d32; --warn: #b26a00;
+  --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600; --s5: #ee7fac; --mark: #fff1b8; }
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #ececee; --mute: #a0a0a6; --line: #34343a; --bg: #17171a; --ok: #7cc47f; --warn: #f0b35a;
+    --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05; --s5: #e24d8b; --mark: #4a3f12; }
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body { margin: 0; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg);
+  display: flex; flex-direction: column; }
+header { display: flex; align-items: center; gap: .8rem; padding: .8rem 1.2rem; border-bottom: 1px solid var(--line); }
+header img { width: 28px; height: 28px; }
+header h1 { font-size: 1.1rem; margin: 0; font-weight: 600; }
+header h1 a { color: inherit; text-decoration: none; }
+header .note { color: var(--mute); font-size: .85rem; margin-left: auto; }
+nav { display: flex; flex-wrap: wrap; gap: .2rem; padding: 0 1.2rem; border-bottom: 1px solid var(--line); }
+nav a { color: var(--mute); padding: .6rem .8rem; text-decoration: none; border-bottom: 2px solid transparent; }
+nav a[aria-current] { color: var(--ink); border-bottom-color: var(--red); }
+a { color: var(--red); }
+.app { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(300px, 400px) 1fr; }
+.side { border-right: 1px solid var(--line); display: flex; flex-direction: column; min-height: 0; }
+.filters { padding: .7rem .9rem; border-bottom: 1px solid var(--line); display: grid; gap: .45rem; font-size: .85rem; }
+.filters input[type=search], .filters select { font: inherit; padding: .25rem .5rem; border: 1px solid var(--line); border-radius: 4px; background: transparent; color: inherit; width: 100%; }
+.row { display: flex; gap: .3rem; flex-wrap: wrap; align-items: center; }
+.row > span.lbl { color: var(--mute); width: 4.2rem; }
+.chip { font: inherit; font-size: .8rem; padding: .05rem .5rem; border: 1px solid var(--line); border-radius: 999px; background: none; color: var(--mute); cursor: pointer; }
+.chip[aria-pressed="true"] { color: var(--ink); border-color: var(--c, var(--red)); background: color-mix(in srgb, var(--c, var(--red)) 14%, transparent); }
+.chip .n { color: var(--mute); margin-left: .25rem; font-variant-numeric: tabular-nums; }
+.count { color: var(--mute); font-size: .8rem; display: flex; justify-content: space-between; }
+.count button { font: inherit; border: 0; background: none; color: var(--red); cursor: pointer; padding: 0; }
+ol.list { list-style: none; margin: 0; padding: 0; overflow-y: auto; flex: 1; }
+ol.list li { padding: .5rem .9rem .55rem; border-bottom: 1px solid var(--line); cursor: pointer; border-left: 3px solid transparent; }
+ol.list li:hover { background: color-mix(in srgb, var(--ink) 4%, transparent); }
+ol.list li[aria-selected="true"] { border-left-color: var(--red); background: color-mix(in srgb, var(--red) 7%, transparent); }
+ol.list .cite { font-weight: 600; font-size: .88rem; }
+ol.list .sum { font-size: .82rem; color: var(--mute); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.dot { display: inline-block; width: .6rem; height: .6rem; border-radius: 50%; background: var(--c); margin-right: .4rem; }
+.badge { display: inline-block; font-size: .72rem; padding: 0 .4rem; border-radius: 3px; border: 1px solid var(--line); color: var(--mute); margin-left: .3rem; font-weight: normal; vertical-align: 1px; }
+.badge.corrected { color: var(--warn); border-color: var(--warn); }
+.badge.confirmed { color: var(--ok); border-color: var(--ok); }
+.detail { overflow-y: auto; padding: 1rem 1.6rem 3rem; min-height: 0; }
+.detail > div { max-width: 52rem; }
+.detail h2 { font-size: 1.25rem; margin: .2rem 0 .3rem; }
+.detail h3 { font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: var(--mute); margin: 1.4rem 0 .4rem; }
+.detail .summary { font-size: 1.02rem; }
+.meta { font-size: .82rem; color: var(--mute); }
+.pager { display: flex; gap: .4rem; align-items: center; font-size: .85rem; margin-bottom: .4rem; color: var(--mute); }
+.pager button { font: inherit; padding: .15rem .6rem; border: 1px solid var(--line); border-radius: 4px; background: none; color: inherit; cursor: pointer; }
+.pager button:disabled { opacity: .4; cursor: default; }
+.law { border: 1px solid var(--line); border-radius: 6px; padding: .6rem .9rem; font-size: .92rem; }
+.law .head { font-weight: 600; margin-bottom: .3rem; }
+.law p { margin: .15rem 0; padding: .05rem .35rem; border-radius: 3px; }
+.law p.sub { padding-left: 1.6rem; }
+.law p.hit { background: var(--mark); box-shadow: inset 3px 0 0 var(--warn); }
+.law p.dim { color: var(--mute); }
+.law .more { font: inherit; font-size: .8rem; border: 0; background: none; color: var(--red); cursor: pointer; padding: .2rem .35rem; }
+pre { background: color-mix(in srgb, var(--ink) 5%, transparent); border: 1px solid var(--line); border-radius: 6px; padding: .7rem .9rem;
+  overflow-x: auto; font: 12.5px/1.45 ui-monospace, "SF Mono", Menlo, Consolas, monospace; white-space: pre; }
+.note { border-left: 3px solid var(--line); padding: .3rem .8rem; margin: .4rem 0; font-size: .92rem; }
+.note.corrected { border-left-color: var(--warn); }
+.note.confirmed { border-left-color: var(--ok); }
+.note b { font-weight: 600; }
+kbd { font: 11px ui-monospace, monospace; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 3px; padding: 0 .3rem; }
+.keys { font-size: .78rem; color: var(--mute); padding: .5rem .9rem; border-top: 1px solid var(--line); }
+.empty { color: var(--mute); padding: 1rem .9rem; font-size: .9rem; }
+@media (max-width: 800px) {
+  .app { grid-template-columns: 1fr; grid-template-rows: 45vh 1fr; }
+  .side { border-right: 0; border-bottom: 1px solid var(--line); }
+  .keys { display: none; }
+}
+</style>
+</head>
+<body>
+<header>
+  <img src="flag-ch.svg" alt="">
+  <h1><a href="index.html">Swiss federal law in Lean</a></h1>
+  <span class="note">An independent project, not an official publication.</span>
+</header>
+<nav>
+  <a href="index.html">Explorer and calculators</a>
+  <a href="views.html">Views and charts</a>
+  <a href="findings.html" aria-current="page">Findings</a>
+  <a href="api.html">Theorems</a>
+</nav>
+<div class="app">
+  <aside class="side">
+    <div class="filters">
+      <input type="search" id="q" placeholder="Search summary, article, theorem…  ( / )" aria-label="Search findings">
+      <div class="row"><span class="lbl">Act</span><select id="act" aria-label="Act" style="width:auto;flex:1"></select></div>
+      <div class="row" id="fam" role="group" aria-label="Family"><span class="lbl">Family</span></div>
+      <div class="row" id="bas" role="group" aria-label="Basis"><span class="lbl">Basis</span></div>
+      <div class="count"><span id="count"></span><button id="reset" hidden>Clear filters</button></div>
+    </div>
+    <ol class="list" id="list" role="listbox" aria-label="Findings" tabindex="0"></ol>
+    <div class="keys"><kbd>j</kbd>/<kbd>k</kbd> or <kbd>↓</kbd>/<kbd>↑</kbd> next and previous · <kbd>/</kbd> search · <kbd>f</kbd> open on Fedlex · <kbd>t</kbd> open the theorem</div>
+  </aside>
+  <section class="detail" id="detail" aria-live="polite"></section>
+</div>
+<script type="module">
+const $ = (id) => document.getElementById(id);
+const el = (tag, attrs = {}, ...kids) => {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k.startsWith("on")) e[k] = v; else if (k.startsWith("aria-")) e.setAttribute(k, String(v));
+    else if (v !== false && v != null) e.setAttribute(k, v === true ? "" : v);
+  }
+  e.append(...kids.flat().filter((k) => k != null && k !== false));
+  return e;
+};
+
+const FAMILIES = ["reference", "numbering", "wording", "logic", "outdated"];
+const BASES = ["proved", "mechanical", "reading"];
+const FAMILY_TEXT = {
+  reference: "A citation points to a provision that is repealed or does not exist.",
+  numbering: "The designations of paragraphs or letters skip one, or the language versions disagree.",
+  wording: "The words say something other than what the rest of the act assumes.",
+  logic: "The rules, read as written, leave a case open, contradict each other or give an odd result.",
+  outdated: "The text names a body, a term or a deadline that no longer exists.",
+};
+const BASIS_TEXT = {
+  proved: "Proved: a Lean theorem, checked by the kernel, shows the case.",
+  mechanical: "Mechanical: a check over the official text raised it; no interpretation involved.",
+  reading: "Reading: an interpretation of the text, argued below; not machine-checked.",
+};
+const color = (f) => `var(--s${FAMILIES.indexOf(f) + 1}, var(--mute))`;
+const cap = (s) => s[0].toUpperCase() + s.slice(1);
+
+/** «139b/3» in BV → «Art. 139b Abs. 3 BV»; «1/ater/2» → «Art. 1 Bst. ater Ziff. 2». */
+function cite(act, site) {
+  const [art, ...path] = site.split("/");
+  const out = [`Art. ${art}`];
+  let afterLetter = false;
+  path.forEach((p, i) => {
+    if (/^Z\d+/.test(p)) out.push(`Ziff. ${p.slice(1)}`);
+    else if (/^\d/.test(p)) out.push(afterLetter ? `Ziff. ${p}` : `Abs. ${p}`);
+    else { out.push(`Bst. ${p}`); afterLetter = true; }
+  });
+  return `${out.join(" ")} ${act}`;
+}
+
+const all = await (await fetch("data/explore.json")).json();
+const acts = [...new Set(all.map((f) => f.act))];
+const state = { q: "", act: "", fam: new Set(), bas: new Set(), id: null, full: false };
+
+// ------------------------------------------------------------ URL state
+function readUrl() {
+  const p = new URLSearchParams(location.search);
+  state.q = p.get("q") || "";
+  state.act = p.get("act") || "";
+  state.fam = new Set((p.get("family") || "").split(",").filter(Boolean));
+  state.bas = new Set((p.get("basis") || "").split(",").filter(Boolean));
+  state.id = decodeURIComponent(location.hash.slice(1)) || null;
+}
+function writeUrl() {
+  const p = new URLSearchParams();
+  if (state.q) p.set("q", state.q);
+  if (state.act) p.set("act", state.act);
+  if (state.fam.size) p.set("family", [...state.fam].join(","));
+  if (state.bas.size) p.set("basis", [...state.bas].join(","));
+  const s = p.toString();
+  history.replaceState(null, "", (s ? "?" + s : location.pathname) + (state.id ? "#" + encodeURIComponent(state.id) : ""));
+}
+
+// ------------------------------------------------------------ filtering
+const hay = (f) => [f.id, f.summary, cite(f.act, f.site), f.theorem || "", f.verify?.note || "",
+  f.article.heading, ...f.article.lines.filter((l) => l[1]).map((l) => l[0])].join(" ").toLowerCase();
+const HAY = new Map(all.map((f) => [f.id, hay(f)]));
+function matches(f, skip) {
+  if (skip !== "act" && state.act && f.act !== state.act) return false;
+  if (skip !== "fam" && state.fam.size && !state.fam.has(f.family)) return false;
+  if (skip !== "bas" && state.bas.size && !state.bas.has(f.basis)) return false;
+  if (state.q) {
+    const h = HAY.get(f.id);
+    if (!state.q.toLowerCase().split(/\s+/).filter(Boolean).every((w) => h.includes(w))) return false;
+  }
+  return true;
+}
+const shown = () => all.filter((f) => matches(f));
+
+// ------------------------------------------------------------ controls
+$("act").replaceChildren(el("option", { value: "" }, "All acts"), ...acts.map((a) => el("option", { value: a }, a)));
+const chips = (box, values, set, key, colorOf) => {
+  box.querySelectorAll("button").forEach((b) => b.remove());
+  for (const v of values) {
+    const n = all.filter((f) => matches(f, key) && (key === "fam" ? f.family : f.basis) === v).length;
+    box.append(el("button", { class: "chip", "aria-pressed": set.has(v), style: colorOf ? `--c:${colorOf(v)}` : null,
+      title: key === "fam" ? FAMILY_TEXT[v] : BASIS_TEXT[v],
+      onclick: () => { set.has(v) ? set.delete(v) : set.add(v); state.id = null; render(); } },
+      colorOf ? el("span", { class: "dot", style: `--c:${colorOf(v)}` }) : null, v, el("span", { class: "n" }, String(n))));
+  }
+};
+$("q").oninput = (e) => { state.q = e.target.value; render(); };
+$("act").onchange = (e) => { state.act = e.target.value; state.id = null; render(); };
+$("reset").onclick = () => { state.q = ""; state.act = ""; state.fam.clear(); state.bas.clear(); $("q").value = ""; render(); };
+
+// ------------------------------------------------------------ list
+function render() {
+  $("act").value = state.act;
+  chips($("fam"), FAMILIES, state.fam, "fam", color);
+  chips($("bas"), BASES, state.bas, "bas");
+  const list = shown();
+  if (!list.some((f) => f.id === state.id)) state.id = list[0]?.id ?? null;
+  $("count").textContent = list.length === all.length ? `${all.length} findings` : `${list.length} of ${all.length} findings`;
+  $("reset").hidden = !(state.q || state.act || state.fam.size || state.bas.size);
+  $("list").replaceChildren(...(list.length ? list.map((f) => el("li", { role: "option", id: "li-" + f.id, "aria-selected": f.id === state.id,
+      onclick: () => select(f.id) },
+    el("div", { class: "cite" }, el("span", { class: "dot", style: `--c:${color(f.family)}` }), cite(f.act, f.site),
+      el("span", { class: "badge" }, f.basis)),
+    el("div", { class: "sum" }, f.summary))) : [el("li", { class: "empty" }, "No finding matches.")]));
+  writeUrl();
+  detail();
+}
+function select(id, scroll = true) {
+  state.id = id; state.full = false;
+  document.querySelectorAll("#list li[aria-selected]").forEach((li) => li.setAttribute("aria-selected", li.id === "li-" + id));
+  if (scroll) $("li-" + id)?.scrollIntoView({ block: "nearest" });
+  writeUrl();
+  detail();
+}
+function step(d) {
+  const list = shown(), i = list.findIndex((f) => f.id === state.id);
+  const j = Math.max(0, Math.min(list.length - 1, i + d));
+  if (list[j]) select(list[j].id);
+}
+
+// ------------------------------------------------------------ detail
+function lawText(f) {
+  const lines = f.article.lines, hits = lines.map((l) => l[1]);
+  const whole = !hits.some(Boolean);
+  // Show the cited subdivision with two lines of context; the rest on request.
+  const near = (i) => whole || state.full || hits.slice(Math.max(0, i - 2), i + 3).some(Boolean);
+  const out = [];
+  let gap = false;
+  lines.forEach(([t, hit], i) => {
+    if (!near(i)) { gap = true; return; }
+    if (gap) { out.push(el("button", { class: "more", onclick: () => { state.full = true; detail(); } }, "… show the whole article")); gap = false; }
+    out.push(el("p", { class: (hit ? "hit " : whole ? "" : "dim ") + (/^([a-z]+|\d+[a-z]*)\. /.test(t) && !/Übergangsbestimmung|^\d+\. …$/.test(t) ? "sub" : "") }, t));
+  });
+  if (gap) out.push(el("button", { class: "more", onclick: () => { state.full = true; detail(); } }, "… show the whole article"));
+  return el("div", { class: "law" }, el("div", { class: "head" }, f.article.heading), out);
+}
+function detail() {
+  const box = $("detail");
+  const f = all.find((x) => x.id === state.id);
+  if (!f) { box.replaceChildren(el("p", { class: "empty" }, "No finding selected.")); return; }
+  const list = shown(), i = list.findIndex((x) => x.id === f.id);
+  const v = f.verify;
+  box.replaceChildren(el("div", {},
+    el("div", { class: "pager" },
+      el("button", { onclick: () => step(-1), disabled: i <= 0, "aria-label": "Previous finding" }, "← Previous"),
+      el("button", { onclick: () => step(1), disabled: i >= list.length - 1, "aria-label": "Next finding" }, "Next →"),
+      el("span", {}, `${i + 1} / ${list.length}`)),
+    el("h2", {}, cite(f.act, f.site)),
+    el("div", { class: "meta" },
+      el("span", { class: "dot", style: `--c:${color(f.family)}` }), cap(f.family),
+      el("span", { class: "badge" }, f.basis),
+      v ? el("span", { class: "badge " + v.verdict }, "second reading: " + v.verdict) : null,
+      el("span", { style: "margin-left:.6rem" }, el("code", {}, f.id))),
+    el("p", { class: "summary" }, f.summary),
+    el("p", { class: "meta" }, FAMILY_TEXT[f.family], " ", BASIS_TEXT[f.basis]),
+
+    el("h3", {}, "The text"),
+    lawText(f),
+    el("p", { class: "meta" }, `SR ${f.article.sr}, consolidated version of ${f.article.version}. `,
+      el("a", { href: f.article.fedlex, target: "_blank", rel: "noopener" }, "Open on Fedlex ↗"),
+      " (the official text; Fedlex shows the version in force today)."),
+
+    f.lean ? [el("h3", {}, "The proof"),
+      el("pre", {}, f.lean.source),
+      el("p", { class: "meta" }, el("code", {}, f.theorem), " in ",
+        el("a", { href: f.lean.url, target: "_blank", rel: "noopener" }, `${f.lean.file}, line ${f.lean.line} ↗`),
+        ". The proof is checked by the Lean kernel (", el("code", {}, "decide +kernel"), " or ", el("code", {}, "omega"),
+        "), with no axioms beyond Lean's standard ones.")] : null,
+    f.detector ? [el("h3", {}, "How it was found"), el("p", {}, f.detector)] : null,
+
+    v ? [el("h3", {}, "Second reading"),
+      el("div", { class: "note " + v.verdict },
+        el("p", {}, el("b", {}, cap(v.verdict) + ". "), v.note || ""),
+        v.counterReading ? el("p", {}, el("b", {}, "The other side: "), v.counterReading) : null,
+        v.checked?.length ? el("p", { class: "meta" }, "Checked against: " + v.checked.join("; ")) : null)] : null,
+    f.basis === "mechanical" || (!v && f.basis === "proved")
+      ? el("p", { class: "meta" }, "Generated findings carry no separate second reading: they follow from the check or theorem itself.") : null,
+  ));
+  box.scrollTop = 0;
+}
+
+// ------------------------------------------------------------ keys
+document.addEventListener("keydown", (e) => {
+  if (e.target.matches("input, select, textarea")) {
+    if (e.key === "Escape") e.target.blur();
+    if (e.key === "Enter" || e.key === "ArrowDown") { if (e.target.id === "q") { e.preventDefault(); e.target.blur(); $("list").focus(); } }
+    return;
+  }
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  const f = all.find((x) => x.id === state.id);
+  if (e.key === "j" || e.key === "ArrowDown") { e.preventDefault(); step(1); }
+  else if (e.key === "k" || e.key === "ArrowUp") { e.preventDefault(); step(-1); }
+  else if (e.key === "/") { e.preventDefault(); $("q").focus(); $("q").select(); }
+  else if (e.key === "f" && f) window.open(f.article.fedlex, "_blank", "noopener");
+  else if (e.key === "t" && f?.lean) window.open(f.lean.url, "_blank", "noopener");
+});
+window.addEventListener("hashchange", () => { const id = decodeURIComponent(location.hash.slice(1)); if (id && id !== state.id) select(id); });
+
+readUrl();
+$("q").value = state.q;
+render();
+</script>
+</body>
+</html>

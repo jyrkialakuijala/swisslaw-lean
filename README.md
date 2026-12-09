@@ -11,6 +11,10 @@ This is an independent project. It is not an official publication of the
 Confederation, and the flag above marks only the subject matter. The
 authoritative texts are those published on [Fedlex](https://www.fedlex.admin.ch).
 
+Website: <https://jyrkialakuijala.github.io/swisslaw-lean/>: the act explorer
+and calculators, the [findings explorer](https://jyrkialakuijala.github.io/swisslaw-lean/findings.html),
+views and charts, and the theorem search.
+
 ## Building
 
 ```
@@ -84,6 +88,14 @@ disagrees.
 - an animated timeline of amendments;
 - a canton tile cartogram of the double majority, with the 11½ : 11½ tie;
 - a diagram of the revision routes of Art. 192–195 BV.
+
+[`docs/findings.html`](docs/findings.html) walks through the findings one at a
+time: filter by act, family and basis, or search; each finding shows the
+cited article with the subdivision marked, the Lean theorem as written with a
+link to its line, the detector for mechanical ones, and the second reading.
+The keys <kbd>j</kbd> and <kbd>k</kbd> step through the list, and every
+finding has its own link. `tools/explore.py` builds its data and fails if a
+finding's article or theorem cannot be found.
 
 [`docs/api.html`](docs/api.html) searches every theorem and definition.
 [`docs/media/amendments.mp4`](docs/media/amendments.mp4) is a short video of
@@ -271,8 +283,9 @@ Some findings, with the theorem that proves each:
 - **FINIG Art. 6.** The licence cascade has no top element
   (`FINIG.Licence.no_top`).
 
-All findings: [results/findings.csv](results/findings.csv), and the
-interactive charts in [docs/views.html](docs/views.html#findings).
+All findings: [results/findings.csv](results/findings.csv), one by one in the
+[findings explorer](https://jyrkialakuijala.github.io/swisslaw-lean/findings.html),
+and as charts in [docs/views.html](docs/views.html#findings).
 
 ## Coverage
 

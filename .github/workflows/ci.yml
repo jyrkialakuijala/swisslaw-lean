@@ -49,6 +49,11 @@ jobs:
           lake exe api > /tmp/api.json
           cmp /tmp/api.json docs/data/api.json
 
+      - name: Findings explorer has the evidence of every finding, and is current
+        run: |
+          python3 -I tools/explore.py
+          git diff --exit-code docs/data/explore.json
+
       - name: Golden numbers unchanged
         run: python3 -I tools/check_golden.py
 
