@@ -4,8 +4,8 @@ import SwissLaw.Basic
 # Money and proportions
 
 Shared vocabulary for financial market law: amounts in Swiss francs and the
-percentage thresholds that statutes and ordinances state («mindestens 4,5
-Prozent», «höchstens 25 Prozent», …).
+percentage thresholds that statutes and ordinances state ("mindestens 4,5
+Prozent", "höchstens 25 Prozent", …).
 
 Amounts are natural numbers of whole francs: the provisions formalized here
 state their thresholds in whole francs, and natural numbers keep every rule
@@ -54,7 +54,7 @@ instance (a b : Nat) (r : BasisPoints) : Decidable (exceedsRate a b r) :=
 
 /-- The amount `r` of `whole`, rounded up to the next franc: the smallest
 `part` with `atLeastRate part whole r`. Use it to state a requirement as an
-amount («Mindesteigenmittel von 8 Prozent der risikogewichteten Positionen»). -/
+amount ("Eigenmittel in Höhe von 8 Prozent der … risikogewichteten Positionen"). -/
 def rateOfCeil (r : BasisPoints) (whole : Nat) : Nat := (r * whole + 9999) / 10000
 
 private theorem le_mul_iff_ceil (part t : Nat) : t ≤ 10000 * part ↔ (t + 9999) / 10000 ≤ part := by

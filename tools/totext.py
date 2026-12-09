@@ -3,7 +3,7 @@
 
 Headings, articles, paragraphs, letters and numbers are kept, with their
 designations (superscript suffixes such as «bis» included). Footnotes are left
-out. Writes sources/SR-<sr>-<abbrev>-de-<version>.txt for each act named.
+out. Annexes follow the body, tables one row per line. Writes sources/SR-<sr>-<abbrev>-de-<version>.txt for each act named.
 
 Usage: python3 -I tools/totext.py ABBREV [ABBREV ...]
 """
@@ -95,6 +95,30 @@ def render(elem, out, prefix=""):
         render(c, out)
 
 
+def render_annex(elem, out):
+    """An annex: headings, paragraphs and tables (one row per line, cells «a | b»)."""
+    tag = elem.tag.replace(A, "")
+    if tag == "authorialNote":
+        return
+    if tag == "tr":
+        cells = [norm_space("".join(text_without_notes(c))) for c in elem
+                 if c.tag in (A + "td", A + "th")]
+        if any(cells):
+            out.append(" | ".join(cells))
+        return
+    if tag in ("paragraph", "item", "subdivision", "article", "blockList"):
+        render(elem, out)
+        return
+    if tag in ("p", "heading", "num", "subheading", "docTitle", "docNumber", "listIntroduction"):
+        if not any(c.tag in (A + "table", A + "blockList", A + "p") for c in elem):
+            t = norm_space("".join(text_without_notes(elem)))
+            if t:
+                out.append(t)
+            return
+    for c in elem:
+        render_annex(c, out)
+
+
 def main(abbrevs):
     acts = {a["abbrev"]: a for a in json.loads((ROOT / "tools" / "acts.json").read_text())}
     for ab in abbrevs:
@@ -118,6 +142,11 @@ def main(abbrevs):
                 if t:
                     out.append(t)
         render(root.find(f".//{A}body"), out)
+        comps = root.find(f".//{A}components")
+        if comps is not None:
+            for comp in comps:
+                out.append("")
+                render_annex(comp, out)
         text = "\n".join(out).strip() + "\n"
         dest = ROOT / "sources" / f"SR-{act['sr']}-{ab}-de-{act['version'].replace('-', '')}.txt"
         dest.write_text(text, encoding="utf-8")

@@ -4,6 +4,8 @@ defaultTargets = ["SwissLaw"]
 
 [[lean_lib]]
 name = "SwissLaw"
+# Gen.Findings imports the whole library, so it is a root of its own.
+roots = ["SwissLaw", "SwissLaw.Gen.Findings"]
 
 [[lean_exe]]
 name = "vectors"

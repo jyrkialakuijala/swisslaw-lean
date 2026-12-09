@@ -256,7 +256,7 @@ leads only to professional status.
 
 Whether two declarations in sequence (first Abs. 6, then Abs. 5) could reach
 retail status is not settled by the text: Abs. 5 excludes clients
-«institutionell im Sinn von Artikel 4 Absatz 4», which such a client remains.
+«institutionellen Kunden im Sinn von Artikel 4 Absatz 4», which such a client remains.
 This model applies each declaration to the statutory segment and so does not
 allow the sequence. -/
 theorem institutional_never_retail (k : ClientKind) (d : Declaration)

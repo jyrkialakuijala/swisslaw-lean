@@ -1,0 +1,35 @@
+id,family,basis,act,site,summary,theorem
+FINMAG-59/1-ref,reference,proved,FINMAG,59/1,«Artikel 58 Absatz 1»: noSubdivision.,Gen.FINMAG.ref_faults
+FINMAG-61/2-ref,reference,proved,FINMAG,61/2,"«Artikel 4, 7, 8, 9 Absatz 1 Buchstaben a–e und g–j sowie Absätze 2–5, Art. 10–14, 17–20, 21 Absätze 3 und 4, 53–55, 58 Absatz 2 zweiter Satz, 59 Absätze 2–4»: noSubdivision.",Gen.FINMAG.ref_faults
+FINIG-75/4/e-to-FINMAG-15-2/a,reference,proved,FINIG,75/4/e,"«Artikel 4, 5 und 15 Absatz 2 Buchstabe a» cites Art. 15 2/a FINMAG: repealed.",Gen.CrossRefs.intoFINMAG_faults
+FINIG-75/5-to-FINMAG-15-2/a,reference,proved,FINIG,75/5,«Artikel 15 Absatz 2 Buchstabe a» cites Art. 15 2/a FINMAG: repealed.,Gen.CrossRefs.intoFINMAG_faults
+GwV-1/ater/2-to-GwG-2-3quater,reference,proved,GwV,1/ater/2,«Artikel 2 Absatz 3quater» cites Art. 2 3quater GwG: noSubdivision.,Gen.CrossRefs.intoGwG_faults
+FIDLEV-105/4-to-KAG-24-2,reference,proved,FIDLEV,105/4,«Artikel 24 Absatz 2 und Artikel 120 Absatz 4» cites Art. 24 2 KAG: noSubdivision.,Gen.CrossRefs.intoKAG_faults
+FIDLEV-106/4-to-KAG-24-2,reference,proved,FIDLEV,106/4,«Artikel 24 Absatz 2 und Artikel 120 Absatz 4» cites Art. 24 2 KAG: noSubdivision.,Gen.CrossRefs.intoKAG_faults
+BV-136/1-term-entmündigt,wording,mechanical,BV,136/1,"«entmündigt»: guardianship terms, replaced by the adult protection law in force since 1 January 2013.",
+BV-173-numbering-1_Bst._i_is_followed_by_Bst._k,numbering,mechanical,BV,173,"Art. 173: 1 Bst. i is followed by Bst. k. Possibly the drafting practice of omitting the letter j; no Bst. j appears, not even as repealed.",
+BV-196/Z3/2bis-deadline-2018-12-31,outdated,mechanical,BV,196/Z3/2bis,Transitional deadline «bis zum 31. Dezember 2018» lies before the version date 2024-03-03.,
+BV-196/Z6/2-deadline-2003-12-31,outdated,mechanical,BV,196/Z6/2,Transitional deadline «bis zum 31. Dezember 2003» lies before the version date 2024-03-03.,
+BV-196/Z14/2-deadline-2017-12-31,outdated,mechanical,BV,196/Z14/2,Transitional deadline «bis 31. Dezember 2017» lies before the version date 2024-03-03.,
+BankV-69/2-deadline-2020-01-01,outdated,mechanical,BankV,69/2,Transitional deadline «spätestens am 1. Januar 2020» lies before the version date 2025-01-01.,
+BankV-69/3-deadline-2019-12-31,outdated,mechanical,BankV,69/3,Transitional deadline «bis zum 31. Dezember 2019» lies before the version date 2025-01-01.,
+ERV-148b/1/a-deadline-2019-12-31,outdated,mechanical,ERV,148b/1/a,Transitional deadline «bis zum 31. Dezember 2019» lies before the version date 2025-01-24.,
+ERV-148b/2/a-deadline-2019-12-31,outdated,mechanical,ERV,148b/2/a,Transitional deadline «bis zum 31. Dezember 2019» lies before the version date 2025-01-24.,
+FinfraV-129/1bis-deadline-2018-12-31,outdated,mechanical,FinfraV,129/1bis,Transitional deadline «bis spätestens 31. Dezember 2018» lies before the version date 2025-01-01.,
+FinfraV-129/2-deadline-2017-12-31,outdated,mechanical,FinfraV,129/2,Transitional deadline «bis zum 31. Dezember 2017» lies before the version date 2025-01-01.,
+FinfraV-133/1-deadline-2021-09-30,outdated,mechanical,FinfraV,133/1,Transitional deadline «bis zum 30. September 2021» lies before the version date 2025-01-01.,
+FinfraV-133/1bis-deadline-2022-09-30,outdated,mechanical,FinfraV,133/1bis,Transitional deadline «bis zum 30. September 2022» lies before the version date 2025-01-01.,
+FinfraV-133/1ter-deadline-2023-09-30,outdated,mechanical,FinfraV,133/1ter,Transitional deadline «bis zum 30. September 2023» lies before the version date 2025-01-01.,
+LiqV-15b-ITA-structure,numbering,mechanical,LiqV,15b,The Italian version of Art. 15b is structured differently from the German one: 1/a/4 missing; 1/a/5 missing.,
+GwG-12-ITA-structure,numbering,mechanical,GwG,12,The Italian version of Art. 12 is structured differently from the German one: bbis missing.,
+FIDLEV-76-ITA-structure,numbering,mechanical,FIDLEV,76,The Italian version of Art. 76 is structured differently from the German one: c missing.,
+FIDLEV-86-ITA-structure,numbering,mechanical,FIDLEV,86,The Italian version of Art. 86 is structured differently from the German one: 2 missing.,
+FinfraV-61-ITA-structure,numbering,mechanical,FinfraV,61,The Italian version of Art. 61 is structured differently from the German one: 2 missing.,
+FinfraV-66-ITA-structure,numbering,mechanical,FinfraV,66,The Italian version of Art. 66 is structured differently from the German one: 2 missing; 2/a missing; 2/b missing; 1/a only; 1/b only.,
+FinfraV-70-ITA-structure,numbering,mechanical,FinfraV,70,The Italian version of Art. 70 is structured differently from the German one: 1 missing; 1/a missing; 1/b missing; 2 missing; 3 missing; 4 missing; ….,
+FinfraV-75-ITA-structure,numbering,mechanical,FinfraV,75,The Italian version of Art. 75 is structured differently from the German one: 1 missing; 1/a missing; 1/b missing; 1/c missing; 1/d missing; u1 only; ….,
+FinfraV-95-ITA-structure,numbering,mechanical,FinfraV,95,The Italian version of Art. 95 is structured differently from the German one: 1 missing; 2 missing; 3 missing; 4 missing.,
+FinfraV-96-ITA-structure,numbering,mechanical,FinfraV,96,The Italian version of Art. 96 is structured differently from the German one: 1 missing; 2 missing; 3 missing; 4 missing; 4/a missing; 4/b missing; ….,
+FinfraV-97-ITA-structure,numbering,mechanical,FinfraV,97,The Italian version of Art. 97 is structured differently from the German one: 1 missing; 2 missing; 2/a missing; 2/b missing; a only; b only.,
+FinfraV-98-ITA-structure,numbering,mechanical,FinfraV,98,The Italian version of Art. 98 is structured differently from the German one: 1 missing; 2 missing; 2/a missing; 2/b missing; 3 missing; a only; ….,
+FinfraV-99-ITA-structure,numbering,mechanical,FinfraV,99,The Italian version of Art. 99 is structured differently from the German one: 1 missing; 1/a missing; 1/b missing; 2 missing; 2/a missing; 2/b missing; ….,

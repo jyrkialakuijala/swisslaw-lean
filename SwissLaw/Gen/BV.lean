@@ -268,6 +268,7 @@ def refs : List Ref := [
   { site := "159/3/c", text := "Artikel 126 Absatz 3", art := "126", path := "3", artIdx := 153, subIdx := some 2 },
   { site := "196/Z3/2", text := "Artikel 87a Absatz 2", art := "87a", path := "2", artIdx := 100, subIdx := some 1 },
   { site := "196/Z3/2", text := "Artikel 86 Absatz 2 Buchstabe e", art := "86", path := "2/e", artIdx := 98, subIdx := some 6 },
+  { site := "196/Z3/2", text := "Artikel 86 Absatz 2", art := "86", path := "2", artIdx := 98, subIdx := some 1 },
   { site := "196/Z3/2", text := "Artikel 86 Absatz 4", art := "86", path := "4", artIdx := 98, subIdx := some 18 },
   { site := "196/Z3/2bis", text := "Artikel 87a Absatz 2", art := "87a", path := "2", artIdx := 100, subIdx := some 1 },
   { site := "196/Z3/2bis", text := "Artikel 86 Absatz 2 Buchstabe e", art := "86", path := "2/e", artIdx := 98, subIdx := some 6 },

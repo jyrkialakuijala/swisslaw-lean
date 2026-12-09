@@ -1,3 +1,4 @@
+import SwissLaw.Gen.BV
 import SwissLaw.Basic
 
 /-!
@@ -111,5 +112,13 @@ alone. -/
 theorem Person.hasPoliticalRights_mono (p : Person) {d₁ d₂ : Date}
     (h : d₁ ≤ d₂) (h₁ : p.hasPoliticalRights d₁) : p.hasPoliticalRights d₂ :=
   ⟨h₁.1, Nat.le_trans h₁.2.1 h, h₁.2.2⟩
+
+
+/-- Every provision formalized in this module is in force in the generated
+structure of the Constitution. -/
+theorem politicalRights_provisions_in_force :
+    SwissLaw.Gen.BV.act.allInForce
+      [("136", "1"), ("136", "2"), ("143", ""), ("144", "1"), ("145", "")] = true := by
+  decide +kernel
 
 end SwissLaw.BV

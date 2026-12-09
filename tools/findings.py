@@ -1,0 +1,207 @@
+#!/usr/bin/env python3
+"""Mechanical detectors, and the record of all findings.
+
+  python3 -I tools/findings.py
+
+Mechanical detectors over the official XML:
+* outdated bodies and terms: names of authorities replaced in 2009 by FINMA,
+  and the guardianship terms replaced by the adult protection law of 2013;
+* spent deadlines: a date in a transitional provision that lies before the
+  version date of the act;
+* numbering: paragraphs or letters that skip a designation.
+
+Then the record: data/findings.json (curated: proved and reading findings,
+each proved one naming its theorem) is merged with the mechanical ones, the
+citation faults (results/ref-faults.csv) and the cross-act faults
+(docs/data/links.json). Outputs: SwissLaw/Gen/Findings.lean (every finding,
+proved ones with their theorem as evidence), results/findings.csv and
+docs/data/findings.json.
+"""
+import csv, json, re, sys, xml.etree.ElementTree as ET
+
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
+import generate as g  # noqa: E402
+from enrich import DATE, iso  # noqa: E402
+
+ROOT, A = g.ROOT, g.A
+
+# Term, what replaced it, since when.
+OUTDATED_TERMS = [
+    (r"Eidgenössische[n]? Bankenkommission|\bBankenkommission\b|\bEBK\b",
+     "Federal Banking Commission, replaced by FINMA on 1 January 2009 (FINMAG)"),
+    (r"Kontrollstelle für die Bekämpfung der Geldwäscherei",
+     "Anti-Money Laundering Control Authority, merged into FINMA on 1 January 2009"),
+    (r"Bundesamt für Privatversicherungen",
+     "Federal Office of Private Insurance, merged into FINMA on 1 January 2009"),
+    (r"\bentmündigt|Entmündigung|Vormundschaftsbehörde|\bbevormundet",
+     "guardianship terms, replaced by the adult protection law in force since 1 January 2013"),
+]
+TRANSITIONAL = re.compile(r"Übergangsbestimmung|Übergangsrecht|Übergangsfrist")
+DEADLINE = re.compile(r"(?:bis (?:zum|spätestens)?|spätestens (?:am|bis)?|innert[^.;]{0,40}?bis)\s*" + DATE.pattern)
+
+BASE_LETTER = re.compile(r"^([a-z])(?:bis|ter|quater|quinquies|sexies|septies|octies|novies|decies)?$")
+BASE_NUM = re.compile(r"^(\d+)(?:bis|ter|quater|quinquies|sexies|septies|octies|novies|decies|[a-z])?$")
+
+
+def numbering_gaps(art):
+    """Paragraph numbers and letters that skip a designation."""
+    found = []
+    tops = [p for p, _ in art.subs if "/" not in p and BASE_NUM.match(p)]
+    nums = list(dict.fromkeys(int(BASE_NUM.match(p).group(1)) for p in tops))
+    if nums:
+        if nums[0] != 1:
+            found.append(f"Abs. {nums[0]} is the first paragraph")
+        for a, b in zip(nums, nums[1:]):
+            if b != a + 1:
+                found.append(f"Abs. {a} is followed by Abs. {b}")
+    children = {}
+    for p, _ in art.subs:
+        parent, _, last = p.rpartition("/")
+        m = BASE_LETTER.match(last)
+        if m:
+            children.setdefault(parent, []).append(m.group(1))
+    for parent, letters in children.items():
+        ls = list(dict.fromkeys(letters))
+        if ls[0] != "a":
+            found.append(f"{parent + ' ' if parent else ''}Bst. {ls[0]} is the first letter")
+        for a, b in zip(ls, ls[1:]):
+            if ord(b) != ord(a) + 1:
+                found.append(f"{parent + ' ' if parent else ''}Bst. {a} is followed by Bst. {b}")
+    return found
+
+
+def transitional_articles(nodes, inside=False):
+    """Articles under a title, chapter or section about transitional law."""
+    out = set()
+    for n in nodes:
+        if n["kind"] == "article":
+            if inside:
+                out.add(n["id"])
+        else:
+            out |= transitional_articles(n["children"],
+                                         inside or bool(re.search(r"Übergang", n["label"])))
+    return out
+
+
+def mechanical(acts):
+    rows = []
+    hierarchy = json.loads((ROOT / "docs" / "data" / "hierarchy.json").read_text())
+    for act in acts:
+        ab = act["abbrev"]
+        arts = g.parse_act(g.CACHE / f"{ab}.xml")
+        in_transition = transitional_articles(hierarchy[ab])
+        for a in arts:
+            transitional = bool(re.search(r"Übergang", a.heading or "")) or a.id in in_transition
+            for p, words, _ in a.texts:
+                site = a.id + ("/" + p if p else "")
+                for pat, why in ([] if transitional else OUTDATED_TERMS):
+                    m = re.search(pat, words)
+                    if m:
+                        rows.append({"id": f"{ab}-{site}-term-{m.group(0)}".replace(" ", "_"),
+                                     "family": "wording" if "guardianship" in why else "outdated",
+                                     "basis": "mechanical", "act": ab, "site": site,
+                                     "summary": f"«{m.group(0)}»: {why}."})
+                if transitional or TRANSITIONAL.search(a.heading or "") or (ab == "BV" and a.id in ("196", "197")):
+                    for m in DEADLINE.finditer(words):
+                        d = iso(re.search(DATE, m.group(0)))
+                        if d < act["version"]:
+                            rows.append({"id": f"{ab}-{site}-deadline-{d}", "family": "outdated",
+                                         "basis": "mechanical", "act": ab, "site": site,
+                                         "summary": f"Transitional deadline «{g.norm_space(m.group(0))}» "
+                                                    f"lies before the version date {act['version']}."})
+            if a.status == "inForce":
+                for gap in numbering_gaps(a):
+                    note = (" Possibly the drafting practice of omitting the letter j; no Bst. j appears, not even as repealed." if gap.endswith("Bst. i is followed by Bst. k")
+                            else "")
+                    rows.append({"id": f"{ab}-{a.id}-numbering-{gap}".replace(" ", "_"), "family": "numbering",
+                                 "basis": "mechanical", "act": ab, "site": a.id,
+                                 "summary": f"Art. {a.id}: {gap}.{note}"})
+    return rows
+
+
+def language_findings():
+    """Structural differences between the German, French and Italian XML, one
+    finding per article and language. Table markup («tab») and labels that are
+    text are tagging artefacts, and a status difference explained by «Betrifft
+    nur den französischen Text» is no difference."""
+    p = ROOT / "results" / "languages.csv"
+    if not p.exists():
+        return []
+    groups = {}
+    with open(p, encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            last = r["subdivision"].rsplit("/", 1)[-1]
+            if last == "tab" or len(last) > 12 or r["difference"].startswith("status"):
+                continue
+            groups.setdefault((r["act"], r["language"], r["article"]), []).append(
+                f"{r['subdivision']} {r['difference'].split(' in ')[0].replace('subdivision ', '')}")
+    names = {"FRA": "French", "ITA": "Italian"}
+    out = []
+    for (ab, lang, art), what in groups.items():
+        out.append({"id": f"{ab}-{art}-{lang}-structure", "family": "numbering", "basis": "mechanical",
+                    "act": ab, "site": art,
+                    "summary": f"The {names[lang]} version of Art. {art} is structured differently from the "
+                               f"German one: " + "; ".join(what[:6]) + ("; …" if len(what) > 6 else "") + "."})
+    return out
+
+
+def lean_finding(f, theorems):
+    ev = ""
+    if f["basis"] == "proved":
+        ev = f", evidence := some (proved {f['theorem']})"
+    return (f"  {{ id := {g.lstr(f['id'])}, family := .{f['family']}, basis := .{f['basis']}, "
+            f"act := {g.lstr(f['act'])}, site := {g.lstr(f['site'])}, summary := {g.lstr(f['summary'])}{ev} }}")
+
+
+def main():
+    acts = json.loads((ROOT / "tools" / "acts.json").read_text())
+    curated = json.loads((ROOT / "data" / "findings.json").read_text())
+    rows = list(curated)
+    # Internal citation faults: proved by the generated ref_faults theorems.
+    with open(ROOT / "results" / "ref-faults.csv", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            mod = g.lean_ident(r["act"])
+            rows.append({"id": f"{r['act']}-{r['site']}-ref", "family": "reference", "basis": "proved",
+                         "act": r["act"], "site": r["site"], "theorem": f"Gen.{mod}.ref_faults",
+                         "summary": f"«{r['citation']}»: {r['fault']}."})
+    # Cross-act citation faults: proved by the CrossRefs theorems.
+    links = json.loads((ROOT / "docs" / "data" / "links.json").read_text())
+    for x in links["crossFaults"]:
+        mod = g.lean_ident(x["act"])
+        notes = {r["id"]: r for r in curated}
+        rows.append({"id": f"{x['site'].replace(':', '-')}-to-{x['act']}-{x['art']}-{x['path']}",
+                     "family": "reference", "basis": "proved", "act": x["site"].split(":")[0],
+                     "site": x["site"].split(":", 1)[1], "theorem": f"Gen.CrossRefs.into{mod}_faults",
+                     "summary": f"«{x['text']}» cites Art. {x['art']}{' ' + x['path'] if x['path'] else ''} "
+                                f"{x['act']}: {x['fault']}."})
+    rows += mechanical(acts)
+    rows += language_findings()
+    ids = [r["id"] for r in rows]
+    dups = {i for i in ids if ids.count(i) > 1}
+    if dups:
+        raise SystemExit(f"duplicate finding ids: {sorted(dups)}")
+    L = ["-- Generated by tools/findings.py from data/findings.json and the detectors. Do not edit by hand.",
+         "import SwissLaw", "import SwissLaw.Kernel.Faults", "", "set_option maxRecDepth 100000", "",
+         "namespace SwissLaw.Gen.Findings", "open SwissLaw SwissLaw.Faults", "",
+         "/-- Every finding of the project. -/", "def all : List Finding := ["]
+    L.append(",\n".join(lean_finding(f, None) for f in rows))
+    L += ["]", "",
+          "/-- A finding is marked proved exactly when it carries its theorem. -/",
+          "theorem all_wellFormed : all.all Finding.wellFormed = true := by decide", "",
+          "end SwissLaw.Gen.Findings"]
+    (ROOT / "SwissLaw" / "Gen" / "Findings.lean").write_text("\n".join(L) + "\n")
+    with open(ROOT / "results" / "findings.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["id", "family", "basis", "act", "site", "summary", "theorem"])
+        for r in rows:
+            w.writerow([r["id"], r["family"], r["basis"], r["act"], r["site"], r["summary"], r.get("theorem", "")])
+    (ROOT / "docs" / "data" / "findings.json").write_text(
+        json.dumps(rows, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+    from collections import Counter
+    c = Counter((r["family"], r["basis"]) for r in rows)
+    for k in sorted(c):
+        print(f"{k[0]:10} {k[1]:10} {c[k]}")
+
+
+if __name__ == "__main__":
+    main()

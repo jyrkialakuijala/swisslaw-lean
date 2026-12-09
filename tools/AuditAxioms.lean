@@ -1,5 +1,6 @@
 import Lean
 import SwissLaw
+import SwissLaw.Gen.Findings
 open Lean Elab Command
 
 /-- Every theorem under `SwissLaw` may depend only on Lean's standard axioms

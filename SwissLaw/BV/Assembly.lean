@@ -1,3 +1,4 @@
+import SwissLaw.Gen.BV
 import SwissLaw.BV.Cantons
 
 /-!
@@ -203,5 +204,13 @@ theorem urgency_needs_101_and_24
     (h : assemblyDecides .declarationOfUrgency nr sr) : 101 ≤ nr.yes ∧ 24 ≤ sr.yes :=
   ⟨(majorityOfMembers_nationalCouncil nr).mp h.1.2,
    (majorityOfMembers_councilOfStates sr).mp h.2.2⟩
+
+
+/-- Every provision formalized in this module is in force in the generated
+structure of the Constitution. -/
+theorem assembly_provisions_in_force :
+    SwissLaw.Gen.BV.act.allInForce
+      [("148", "2"), ("149", "1"), ("149", "3"), ("150", "1"), ("150", "2"), ("151", "2"), ("156", "2"), ("157", ""), ("159", "1"), ("159", "2"), ("159", "3"), ("159", "3/a"), ("159", "3/b"), ("175", "3")] = true := by
+  decide +kernel
 
 end SwissLaw.BV

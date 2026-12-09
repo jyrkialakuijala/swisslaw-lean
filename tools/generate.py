@@ -40,10 +40,12 @@ def lean_ident(abbrev):
 
 def article_ids(elem):
     """Designations an <article> stands for, from its printed number:
-    «Art. 139b» -> ["139b"]; a repealed range «Art. 3–6» -> ["3", "4", "5", "6"]."""
+    «Art. 139b» -> ["139b"]; a repealed range «Art. 3–6» -> ["3", "4", "5", "6"];
+    «Art. 134 und 135» -> ["134", "135"]. The full stop is sometimes missing («Art 131b»)."""
     num = elem.find(A + "num")
     text = norm_space("".join(text_without_notes(num))) if num is not None else ""
-    m = re.match(r"Art\.\s*(\S+)(?:\s*[–-]\s*(\S+))?", text)
+    des = r"(\d+(?:" + "|".join(SUFFIXES) + r"|[a-z](?:" + "|".join(SUFFIXES) + r")?)?)"
+    m = re.match(r"Art\.?\s*" + des + r"(?:\s*(?:[–-]|\b(?:und|et|e|à|a)\b)\s*" + des + r")?", text)
     if not m:  # fall back to the element id: art_139_b -> 139b
         return ["".join(elem.get("eId").split("_")[1:])]
     first, last = m.group(1), m.group(2)
@@ -51,7 +53,7 @@ def article_ids(elem):
         return [first]
     if first.isdigit() and last.isdigit() and int(first) < int(last):
         return [str(k) for k in range(int(first), int(last) + 1)]
-    return [first, last]
+    return [first, last]   # «Art. 134 und 135», «Art. 3a und 3b»
 
 
 def segment(elem):
@@ -72,6 +74,29 @@ def segment(elem):
     m = re.match(r"(?:para|lbl)_(.+)", last)
     if m:
         return m.group(1).replace("_", "")
+    return None
+
+
+SUFFIXES = ("bis", "ter", "quater", "quinquies", "sexies", "septies", "octies", "novies", "decies")
+
+
+def expand_label(elem):
+    """A printed label that stands for several repealed designations, expanded:
+    «3 und 4» -> ["3", "4"], «c.–e.» -> ["c", "d", "e"], «4. und 5.» -> ["4", "5"].
+    None for an ordinary label."""
+    num = own_num(elem)
+    if not num:
+        return None
+    t = re.sub(r"[.\s]", "", num)
+    m = re.fullmatch(r"([0-9]+|[a-z])(?:[–-]|und|et|e|à|a(?=[0-9]))([0-9]+|[a-z])", t)
+    if not m or m.group(0) in [f"{x}{y}" for x in "abcdefghijklmnopqrstuvwxyz" for y in SUFFIXES] \
+            or any(t.endswith(x) and t[:-len(x)].isalnum() and len(t[:-len(x)]) <= 3 for x in SUFFIXES):
+        return None
+    a, b = m.group(1), m.group(2)
+    if a.isdigit() and b.isdigit() and int(a) < int(b):
+        return [str(k) for k in range(int(a), int(b) + 1)]
+    if a.isalpha() and b.isalpha() and a < b:
+        return [chr(k) for k in range(ord(a), ord(b) + 1)]
     return None
 
 
@@ -141,6 +166,12 @@ def walk(elem, art, path, intro=""):
             p = path if seg is None else (f"{path}/{seg}" if path else seg)
             words = body_text(c, skip_struct=True)
             full = body_text(c, skip_struct=False)
+            several = expand_label(c) if seg is not None and full in REPEALED else None
+            if several:
+                # «3 und 4 …», «c.–e. …»: several repealed designations under one label.
+                for x in several:
+                    art.subs.append((f"{path}/{x}" if path else x, "repealed"))
+                continue
             if seg is not None:
                 art.subs.append((p, "repealed" if full in REPEALED else "inForce"))
             if words:
@@ -359,7 +390,16 @@ class Parser:
 ACT_NAME = (r"(?:[A-ZÄÖÜ][A-Za-zÄÖÜäöü]*[A-Z][A-Za-z]*(?:-[A-Z]+)?"
             r"|[A-ZÄÖÜ][a-zäöüß]*(?:gesetz|gesetzes|gesetzbuch|gesetzbuches|gesetzbuchs|recht|rechts|rechtes"
             r"|verordnung|ordnung|abkommen|übereinkommen|vertrag|vertrages|beschluss|beschlusses|reglement|reglements))\b")
+# Words that name an act on their own: «des Gesetzes», «der Richtlinie 2014/65/EU».
+ACT_WORD = (r"(?:Gesetz|Gesetzes|Rechts|Schlusstitels|Übergangsbestimmungen|Reglement|Reglements|Vertrag|Vertrages|Abkommen|Abkommens|Übereinkommens"
+            r"|Beschluss|Beschlusses|Richtlinie|Verfassung|Bundesverfassung|Statuten|Konkordat|Konkordats"
+            r"|[A-ZÄÖÜ][a-zäöüß]*(?:abkommens|übereinkommens|verfassung|richtlinie))\b")
+# After the citation, the act it belongs to: «des Bankengesetzes», «der FINMA-Verordnung», «BankG».
+# An article, paragraph or other word after «des/der» is no act: «Artikel 68 Absatz 1 der
+# Positionsklasse Banken».
 OTHER_ACT = re.compile(r"^\s*,?\s*(?:(?:des|der|vom|im|in der|in dem|gemäss dem|gemäss der)\s+(?!vorliegenden)"
+                       r"(?:[a-zäöü]+\s+)?(?:[A-ZÄÖÜ][a-zäöüß]*-\s+(?:und|oder)\s+)?"
+                       r"(?=" + ACT_NAME + "|" + ACT_WORD + r")"
                        r"|(?=" + ACT_NAME + r"))")
 SAME_ACT = re.compile(r"^\s*,?\s*(?:dieses|dieser|des vorliegenden|der vorliegenden)\b")
 INTRO_NAMES_ACT = re.compile(r"(?:des|der|im|nach dem|gemäss dem)\s+" + ACT_NAME + r"[^:]*:?\s*$")
@@ -377,8 +417,12 @@ CHAIN = re.compile(r"^\s*,?\s*(?:in Verbindung mit|mit Ausnahme von|(?:und|oder|
 ART_START = re.compile(r"\bArtikeln?\b|\bArt\.")
 
 
-def citations(abbrev, arts_by_id, words, intro=""):
-    """Citations of this act in `words`: ([(text, article, path)], external count)."""
+def citations(abbrev, arts_by_id, words, intro="", external=None):
+    """Citations of this act in `words`: ([(text, article, path)], external count).
+
+    If `external` is a list, each citation of another act is appended to it as
+    (text, [(article, path)], words after, words before, list introduction), so
+    that tools/enrich.py can identify the act it names."""
     def paths_of(aid):
         a = arts_by_id.get(aid)
         return None if a is None else {p.split("/")[0] for p, _ in a.subs}
@@ -401,20 +445,25 @@ def citations(abbrev, arts_by_id, words, intro=""):
             cls = "chain"
         elif OTHER_ACT.match(rest) or PAREN_AFTER_ACT.search(before) or ANNEX_ACT.search(before):
             cls = "other"
-        elif intro and INTRO_NAMES_ACT.search(intro) and not re.search(re.escape(abbrev) + r"\b", intro):
+        elif intro and INTRO_NAMES_ACT.search(intro) and not re.search(re.escape(abbrev) + r"\b", intro) \
+                and not before.rstrip().endswith("("):
+            # A list introduced by «… des BankG:» cites that act, unless the citation is a
+            # parenthetical cross-reference «(Art. 42i Abs. 1)» within the item.
             cls = "other"
         else:
             cls = "same"
-        groups.append((norm_space(words[m.start():p.end]), p.targets, cls))
+        groups.append((norm_space(words[m.start():p.end]), p.targets, cls, rest, before))
     # A chained citation takes the classification of the one it is joined to.
     resolved = "same"
     out, ext = [], 0
-    for text, targets, cls in reversed(groups):
+    for text, targets, cls, rest, before in reversed(groups):
         if cls == "chain":
             cls = resolved
         resolved = cls
         if cls == "other":
             ext += len(targets)
+            if external is not None:
+                external.insert(0, (text, list(dict.fromkeys(targets)), rest, before, intro))
         else:
             out[:0] = [(text, t, sub) for t, sub in dict.fromkeys(targets)]
     return out, ext

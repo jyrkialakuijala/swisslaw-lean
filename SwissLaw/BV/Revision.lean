@@ -1,3 +1,4 @@
+import SwissLaw.Gen.BV
 import SwissLaw.BV.Referendum
 
 /-!
@@ -195,5 +196,13 @@ theorem TieBreak.bySumOfShares_of_both (t : TieBreak)
   have : t.scores.2 < t.scores.1 := by
     simp only [TieBreak.scores]; omega
   simp [TieBreak.bySumOfShares, this]
+
+
+/-- Every provision formalized in this module is in force in the generated
+structure of the Constitution. -/
+theorem revision_provisions_in_force :
+    SwissLaw.Gen.BV.act.allInForce
+      [("139", "3"), ("139b", "1"), ("139b", "2"), ("139b", "3"), ("193", "1"), ("193", "2"), ("193", "3"), ("193", "4"), ("194", "2"), ("194", "3"), ("195", "")] = true := by
+  decide +kernel
 
 end SwissLaw.BV

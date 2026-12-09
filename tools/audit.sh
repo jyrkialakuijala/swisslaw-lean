@@ -2,7 +2,9 @@
 # Checks that every claim in the library is a real proof. Run from anywhere.
 #   * no `sorry`, `admit`, `native_decide`, or new `axiom` in the Lean sources;
 #   * every theorem depends only on Lean's standard axioms;
-#   * the statute texts under sources/ stay below 10 MB.
+#   * the statute texts under sources/ stay below 10 MB and match sources/manifest.json;
+#   * every «…» quotation in the hand-written modules is in the source texts;
+#   * every module is imported by a root, so nothing silently goes unbuilt.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 status=0
@@ -27,5 +29,20 @@ if (( size > limit )); then
   status=1
 else
   echo "audit: sources/ is $size bytes (limit $limit)"
+fi
+python3 -I tools/results.py --check || status=1
+python3 -I tools/check_quotes.py | tail -1
+python3 -I tools/check_quotes.py > /dev/null || { echo "audit: quotation not found (run tools/check_quotes.py)" >&2; status=1; }
+
+# Every module must be reachable from a root (SwissLaw.lean, Gen.lean, Gen/Findings.lean).
+missing=$(find SwissLaw -name '*.lean' | sed 's#\.lean$##; s#/#.#g' | sort | while read -r m; do
+  case "$m" in SwissLaw.Gen.Findings) continue;; esac
+  grep -qx "import $m" SwissLaw.lean SwissLaw/Gen.lean || echo "$m"
+done)
+if [ -n "$missing" ]; then
+  echo "audit: modules not imported by any root:" $missing >&2
+  status=1
+else
+  echo "audit: every module is imported by a root"
 fi
 exit $status

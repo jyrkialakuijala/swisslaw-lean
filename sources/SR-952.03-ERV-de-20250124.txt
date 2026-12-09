@@ -1699,3 +1699,323 @@ Art. 151 Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt der Absätze 2 und 3 am 1. Januar 2013 in Kraft.
 2 Artikel 43 tritt am 1. Januar 2016 in Kraft.
 3 Das Inkrafttreten der Bestimmungen des 5. Titels steht mit Ausnahme der Artikel 126 und 127 unter dem Vorbehalt der Genehmigung durch die Bundesversammlung.
+
+(Art. 4a Abs. 2)
+Basler Mindeststandards
+Abrufbar unter www.sif.admin.ch > Finanzmarktpolitik und -strategie > Finanzmarktregulierung > Umsetzung Basel III > Basler Mindeststandards
+Ziffer | Titel | Referenzdatum
+1. | Scope and Definitions (SCO) | 
+Ziffer 10 SCO: | Introduction | 31.01.2022
+Ziffer 30 SCO: | Banking, securities and other financial subsidiaries | 31.01.2022
+Ziffer 40 SCO: | Global systemically important banks | 31.01.2022
+Ziffer 50 SCO: | Domestic systemically important banks | 31.01.2022
+Ziffer 95 SCO: | Glossary and abbreviations | 31.01.2022
+2. | Definition of capital (CAP) | 
+Ziffer 10 CAP: | Definition of eligible capital | 31.01.2022
+Ziffer 30 CAP: | Regulatory adjustments | 31.01.2022
+Ziffer 50 CAP: | Prudent valuation guidance | 31.01.2022
+Ziffer 90 CAP: | Transitional arrangements | 31.01.2022
+Ziffer 99 CAP: | Application guidance | 31.01.2022
+3. | Risk-based capital requirements (RBC) | 
+Ziffer 20 RBC: | Calculation of minimum risk-based capital requirements | 31.01.2022
+Ziffer 25 RBC: | Boundary between the banking book and the trading book | 31.01.2022
+Ziffer 30 RBC: | Buffers above the regulatory minimum | 31.01.2022
+Ziffer 40 RBC: | Systemically important bank buffers | 31.01.2022
+Ziffer 90 RBC: | Transitional arrangements | 31.01.2022
+4. | Calculation of RWA for credit risk (CRE) | 
+Ziffer 20 CRE: | Standardised approach: individual exposures | 31.05.2023
+Ziffer 21 CRE: | Standardised approach: use of external ratings | 31.01.2022
+Ziffer 22 CRE: | Standardised approach: credit risk mitigation | 31.01.2022
+Ziffer 30 CRE: | IRB approach: overview and asset class definition | 31.01.2022
+Ziffer 31 CRE: | IRB approach: risk weight functions | 31.01.2022
+Ziffer 32 CRE: | IRB approach: risk components | 31.01.2022
+Ziffer 33 CRE: | IRB approach: supervisory slotting approach for specialised lending | 31.05.2023
+Ziffer 34 CRE: | IRB approach: RWA for purchased receivables | 31.01.2022
+Ziffer 35 CRE: | IRB approach: treatment of expected losses and provisions | 31.01.2022
+Ziffer 36 CRE: | IRB approach: minimum requirements to use IRB approach | 31.05.2023
+Ziffer 40 CRE: | Securitisation: general provisions | 31.01.2022
+Ziffer 41 CRE: | Securitisation: standardised approach | 31.01.2022
+Ziffer 42 CRE: | Securitisation: External-ratings-based approach (SEC-ERBA) | 31.05.2023
+Ziffer 43 CRE: | Securitisation: Internal assessment approach (SEC‑IAA) | 31.01.2022
+Ziffer 44 CRE: | Securitisation: Internal-ratings-based approach | 31.01.2022
+Ziffer 45 CRE: | Securitisations of non-performing loans | 31.01.2022
+Ziffer 50 CRE: | Counterparty credit risk definitions and terminology | 31.01.2022
+Ziffer 51 CRE: | Counterparty credit risk overview | 31.01.2022
+Ziffer 52 CRE: | Standardised approach to counterparty credit risk | 31.01.2022
+Ziffer 53 CRE: | Internal models method for counterparty credit risk | 31.01.2022
+Ziffer 54 CRE: | Capital requirements for bank exposures to central counterparties | 31.01.2022
+Ziffer 55 CRE: | Counterparty credit risk in the trading book | 31.01.2022
+Ziffer 56 CRE: | Minimum haircut floors for securities financing transactions | 31.01.2022
+Ziffer 60 CRE: | Equity investments in funds | 31.01.2022
+Ziffer 70 CRE: | Capital treatment of unsettled transactions and failed trades | 31.01.2022
+Ziffer 90 CRE: | Transition | 31.01.2022
+Ziffer 99 CRE: | Application guidance | 31.01.2022
+5. | Calculation of RWA for market risk (MAR) | 
+Ziffer 10 MAR: | Market risk terminology | 31.01.2022
+Ziffer 11 MAR: | Definitions and application of market risk | 31.01.2022
+Ziffer 12 MAR: | Definition of trading book | 31.01.2022
+Ziffer 20 MAR: | Standardised approach: general provisions and structure | 31.01.2022
+Ziffer 21 MAR: | Standardised approach: sensitivities-based method | 31.01.2022
+Ziffer 22 MAR: | Standardised approach: default risk capital requirement | 31.01.2022
+Ziffer 23 MAR: | Standardised approach: residual risk add-on | 31.01.2022
+Ziffer 30 MAR: | Internal models approach: general provisions | 31.05.2023
+Ziffer 31 MAR: | Internal models approach: model requirements | 31.01.2022
+Ziffer 32 MAR: | Internal models approach: Backtesting and P&L attribution test requirements | 31.01.2022
+Ziffer 33 MAR: | Internal models approach: capital requirements calculation | 31.01.2022
+Ziffer 40 MAR: | Simplified standardised approach | 31.01.2022
+Ziffer 50 MAR: | Credit valuation adjustment framework | 31.01.2022
+Ziffer 90 MAR: | Transitional arrangements | 31.01.2022
+Ziffer 99 MAR: | Guidance on use of the internal models approach | 31.01.2022
+6. | Calculation of RWA for operational risk (OPE) | 
+Ziffer 10 OPE: | Definitions and application | 31.05.2023
+Ziffer 25 OPE: | Standardised approach | 31.05.2023
+7. | Leverage Ratio (LEV) | 
+Ziffer 10 LEV: | Definitions and application | 31.01.2022
+Ziffer 20 LEV: | Calculation | 31.01.2022
+Ziffer 30 LEV: | Exposure measurement | 31.01.2022
+Ziffer 40 LEV: | Leverage ratio requirements for global systemically important banks | 31.01.2022
+Ziffer 90 LEV: | Transition | 31.01.2022
+8. | Large exposure (LEX) | 
+Ziffer 10 LEX: | Definitions and application | 31.01.2022
+Ziffer 20 LEX: | Requirements | 31.01.2022
+Ziffer 30 LEX: | Exposure measurement | 31.01.2022
+Ziffer 40 LEX: | Large exposure rules for global systemically important banks | 31.01.2022
+9. | Margin requirements (MGN) | 
+Ziffer 10 MGN: | Definitions and application | 31.01.2022
+Ziffer 20 MGN: | Requirements | 31.01.2022
+Ziffer 90 MGN: | Transition | 31.01.2022
+10. | Supervisory review process (SRP) | 
+Ziffer 10 SRP: | Importance of supervisory review | 31.01.2022
+Ziffer 20 SRP: | Four key principles | 31.01.2022
+Ziffer 30 SRP: | Risk management | 31.01.2022
+Ziffer 31 SRP: | Interest rate risk in the banking book | 31.01.2022
+Ziffer 32 SRP: | Credit risk | 31.01.2022
+Ziffer 33 SRP: | Market risk | 31.01.2022
+Ziffer 35 SRP: | Compensation | 31.01.2022
+Ziffer 36 SRP: | Risk data aggregation and risk reporting | 31.01.2022
+Ziffer 50 SRP: | Liquidity monitoring metrics | 31.01.2022
+Ziffer 90 SRP: | Transition | 31.01.2022
+Ziffer 98 SRP: | Application guidance on interest rate risk in the banking book | 31.01.2022
+Ziffer 99 SRP: | Application guidance | 31.01.2022
+11. | Disclosure requirements (DIS) | 
+Ziffer 10 DIS: | Definition and application | 31.01.2022
+Ziffer 20 DIS: | Overview of risk management, key prudential metrics and RWA | 31.01.2022
+Ziffer 21 DIS: | Comparison of modelled and standardised RWA | 31.01.2022
+Ziffer 25 DIS: | Composition of capital and TLAC | 31.01.2022
+Ziffer 26 DIS: | Capital distribution constraints | 31.01.2022
+Ziffer 30 DIS: | Links between financial statements and regulatory exposures | 31.01.2022
+Ziffer 31 DIS: | Asset encumbrance | 31.01.2022
+Ziffer 35 DIS: | Remuneration | 31.01.2022
+Ziffer 40 DIS: | Credit risk | 31.01.2022
+Ziffer 42 DIS: | Counterparty credit risk | 31.01.2022
+Ziffer 43 DIS: | Securitisation | 31.01.2022
+Ziffer 50 DIS: | Market risk | 31.05.2023
+Ziffer 51 DIS: | Credit valuation adjustment risk | 31.01.2022
+Ziffer 60 DIS: | Operational risk | 31.01.2022
+Ziffer 70 DIS: | Interest rate risk in the banking book | 31.01.2022
+Ziffer 75 DIS: | Macroprudential supervisory measures | 31.01.2022
+Ziffer 80 DIS: | Leverage ratio | 31.01.2022
+Ziffer 85 DIS: | Liquidity | 31.01.2022
+Ziffer 99 DIS: | Worked examples | 31.01.2022
+12. | Core Principles for effective banking supervision (BCP) | 
+Ziffer 01 BCP: | The core principles | 31.01.2022
+
+(Art. 53 Abs. 2 und 117 Abs. 1)
+Kreditumrechnungsfaktoren für Ausserbilanzgeschäfte bei Anwendung des SA-BIZ
+ | Positionen | Kreditumrechnungsfaktoren
+1. | Kreditzusagen | 
+1.1 | mit fester Verpflichtung, sofern kein besonderer Kreditumrechnungsfaktor vorgeschrieben ist | 0,40
+1.2 | ohne feste Verpflichtung nach Art. 53 Abs. 3 | 0,10
+1.3 | ohne feste Verpflichtung, die die Anforderungen nach Art. 53 Abs. 5 erfüllen | 0,00
+2. | Bauhandwerkerbürgschaften für die Ausführung von Bauten im In- und Ausland | 0,50
+3. | Selbstliquidierende Gewährleistungen aus Warenhandelsgeschäften | 
+3.1 | Kurzfristige selbstliquidierende Handelsakkreditive aus Warenhandelsgeschäften wie Dokumentenakkreditive, die durch die zugrunde liegende Fracht besichert sind und deren Ursprungslaufzeit unter einem Jahr ist | 0,20
+4. | Gewährleistungen | 
+4.1 | Transaktionsbezogene Eventualverpflichtungen wie Erfüllungsgarantien, Bietungsgarantien, Produktgarantien und Standby-Akkreditive, die mit bestimmten Geschäften zusammenhängen | 0,50
+4.2 | Note Issuance Facilities (NIFs) und Revolving Underwriting Facilities (RUFs) | 0,50
+5. | Übrige Eventualverpflichtungen und andere Ausserbilanzgeschäfte | 
+5.1 | Direkte Kreditsubstitute wie allgemeine Kreditbürgschaften einschliesslich Standby-Akkreditive, die als finanzielle Sicherheiten für Darlehen und Wertpapiere dienen, und Akzepte einschliesslich Indossamente, die den Charakter von Akzepten haben | 1,00
+5.2 | Übrige Eventualverpflichtungen; diese umfassen insbesondere:– Wertpapierpensionsgeschäfte und Verkauf von Vermögenswerten mit Rückgriffsmöglichkeit, wobei die Kreditrisiken bei der Bank verbleiben [Ziffer 20.95 (2) CRE]; für ihre Risikogewichtung ist die Art des Vermögenswerts und nicht die Gegenpartei relevant;– Wertpapierleihgeschäfte und Hinterlegen von Wertpapieren als Sicherheiten insbesondere im Rahmen von Wertpapierfinanzierungsgeschäften [Ziffer 20.95 (3) CRE];– Terminkäufe, Forward Forward Deposits und nur teilweise eingezahlte Aktien und Wertpapiere, die Zusagen mit sicherer Inanspruchnahme darstellen [Ziffer 20.95 (4) CRE]; für ihre Risikogewichtung ist die Art des Vermögenswerts und nicht die Gegenpartei relevant | 1,00
+5.3 | Andere Ausserbilanzgeschäfte einschliesslich nicht bilanzierter und nicht abgewickelter Positionen | 1,00
+
+(Art. 64a Abs. 3 und 4, 66 Abs. 1, 70 Abs. 1 und 3, 71b sowie 113 Abs. 2 Bst. a)
+Positionsklassen nach dem SA-BIZ bei Verwendung externer Ratings und Risikogewichte
+ | Positionsklassen | Ratingklassen
+ |  | 1 | 2 | 3 | 4 | 5 | 6 | 7 | ohne Rating | fest
+1. | Zentralregierungen, Zentralbanken und supranationale Organisationen |  |  |  |  |  |  |  |  | 
+1.1 | Zentralregierungen und Zentralbanken | 0 % | 0 % | 20 % | 50 % | 100 % | 100 % | 150 % | 100 % | –
+1.2 | Eidgenossenschaft und Schweizerische Nationalbank, sofern die Forderung auf Landeswährung lautet und in dieser refinanziert ist | – | – | – | – | – | – | – | – | 0 %
+1.3 | Bank für Internationalen Zahlungsausgleich, Internationaler Währungsfonds, Europäische Zentralbank, EU, Europäische Finanzstabilisierungsfazilität, Europäischer Stabilitätsmechanismus | – | – | – | – | – | – | – | – | 0 %
+2. | Öffentlich-rechtliche Körperschaften |  |  |  |  |  |  |  |  | 
+2.1 | Öffentlich-rechtliche Körperschaften | 20 % | 20 % | 50 % | 50 % | 100 % | 100 % | 150 % | 100 % | –
+2.2 | Kantone ohne Rating | – | – | – | – | – | – | – | – | 20 %
+2.3 | Andere öffentlich-rechtliche Körperschaften ohne Rating, sofern diese über das Recht zur Erhebung von Steuern verfügen oder sofern deren Verpflichtungen vollständig und unbegrenzt durch ein öffentliches Gemeinwesen garantiert sind | – | – | – | – | – | – | – | – | 50 %
+3. | Multilaterale Entwicklungsbanken |  |  |  |  |  |  |  |  | 
+3.1 | Multilaterale Entwicklungsbanken | 20 % | 20 % | 30 % | 50 % | 100 % | 100 % | 150 % | 50 % | –
+3.2 | bestimmte von der FINMA bezeichnete multilaterale Entwicklungsbanken | – | – | – | – | – | – | – | – | 0 %
+4. | Banken |  |  |  |  |  |  |  | A | B | C | Art. 69 Abs. 4 | 
+4.1 | Banken, Ursprungslaufzeit der Forderung ≤ 3 Monate, jedoch ≤ 6 Monate im Zusammenhang mit grenzüberschreitendem Gütertransport | 20 % | 20 % | 20 % | 20 % | 50 % | 50 % | 150 % | 20 % | 50 % | 150 % | 35 % | –
+4.2 | Banken, Ursprungslaufzeit der Forderung > 3 Monate, jedoch > 6 Monate im Zusammenhang mit grenzüberschreitendem Gütertransport | 20 % | 20 % | 30 % | 50 % | 100 % | 100 % | 150 % | 40 % | 75 % | 150 % | 60 % | –
+5. | Gemeinschaftseinrichtungen |  |  |  |  |  |  |  |  | 
+5.1 | Von der FINMA anerkannte Gemeinschaftseinrichtungen der Banken | 20 % | 20 % | 50 % | 75 % | 100 % | 150 % | 150 % | 100 % | –
+5.2 | Einzahlungsverpflichtungen gegenüber dem Träger der Einlagensicherung | – | – | – | – | – | – | – | – | 20 %
+6 | Unternehmen |  |  |  |  |  |  |  |  | 
+6.1 | Unternehmen | 20 % | 20 % | 50 % | 75 % | 100 % | 150 % | 150 % | 100 % | –
+6.2 | KMU | 20 % | 20 % | 50 % | 75 % | 100 % | 150 % | 150 % | 85 % | –
+7. | Spezialfinanzierungen | 20 % | 20 % | 50 % | 75 % | 100 % | 150 % | 150 % |  | –
+7.1 | Projektfinanzierungen |  |  |  |  |  |  |  |  | –
+ | Nicht operative Phase |  |  |  |  |  |  |  | 130 % | –
+ | operative Phase |  |  |  |  |  |  |  | 100 % | –
+ | Hochwertige Projektfinanzierung in der operativen Phase |  |  |  |  |  |  |  | 80 % | –
+7.2 | Objektfinanzierungen |  |  |  |  |  |  |  | 100 % | –
+7.3 | Rohstoffhandelsfinanzierungen |  |  |  |  |  |  |  | 100 % | –
+8. | Ausländische gedeckte Schuldverschreibungen |  |  |  |  |  |  |  |  | 
+8.1 | Ausländische gedeckte Schuldverschreibungen | 10 % | 10 % | 20 % | 20 % | 50 % | 50 % | 100 % |  | –
+8.2 | Risikogewicht des emittierenden Instituts 20 % |  |  |  |  |  |  |  | 10 % | –
+8.3 | Risikogewicht des emittierenden Instituts 30 % |  |  |  |  |  |  |  | 15 % | –
+8.4 | Risikogewicht des emittierenden Instituts 40 % |  |  |  |  |  |  |  | 20 % | –
+8.5 | Risikogewicht des emittierenden Instituts 50 % |  |  |  |  |  |  |  | 25 % | –
+8.6 | Risikogewicht des emittierenden Instituts 75 % |  |  |  |  |  |  |  | 35 % | –
+8.7 | Risikogewicht des emittierenden Instituts 100 % |  |  |  |  |  |  |  | 50 % | –
+8.8 | Risikogewicht des emittierenden Instituts 150 % |  |  |  |  |  |  |  | 100 % | –
+
+(Art. 49 Abs. 2 Bst. h, 66 Abs. 2, 66a Abs. 1, 70 Abs. 5, 71 Abs. 2, 71a, 72c Abs. 1 und 6 sowie 72e Abs. 2)
+Positionsklassen nach dem SA-BIZ ohne Verwendung externer Ratings und Risikogewichte
+ | Positionsklassen | Risikogewichte
+1. | Retailpositionen | 
+1.1 | Qualifizierte Retailpositionen | 75 %
+1.2 | Qualifizierte Retailpositionen aus Kreditkartenverpflichtungen, bei denen in den letzten 12 Monaten zu jedem vereinbarten Rückzahlungstermin der ausstehende Betrag vollständig getilgt wurde, oder aus Kreditlinien, die in den letzten 12 Monaten nicht in Anspruch genommen wurden | 45 %
+1.3 | Übrige Positionen gegenüber natürlichen Personen | 100 %
+2. | Inländische Pfandbriefe | 10 %
+3. | Direkt und indirekt grundpfandgesicherte Positionen | 
+3.1 | Selbstgenutzte Wohnliegenschaften in der Schweiz und im Ausland, mit einem Belehnungsgrad: | 
+ | bis 50 Prozent | 20 %
+ | über 50 Prozent bis 60 Prozent | 25 %
+ | über 60 Prozent bis 80 Prozent | 35 %
+ | über 80 Prozent bis 90 Prozent | 45 %
+ | über 90 Prozent bis 100 Prozent | 55 %
+ | über 100 Prozent | 75 %
+3.2 | Übrige Wohnliegenschaften in der Schweiz und im Ausland, mit einem Belehnungsgrad: | 
+ | bis 50 Prozent | 30 %
+ | über 50 Prozent bis 60 Prozent | 35 %
+ | über 60 Prozent bis 70 Prozent | 55 %
+ | über 70 Prozent bis 80 Prozent | 60 %
+ | über 80 Prozent bis 90 Prozent | 75 %
+ | über 90 Prozent bis 100 Prozent | 85 %
+ | über 100 Prozent | 110 %
+3.3 | Selbstgenutzte Gewerbeliegenschaften in der Schweiz und im Ausland, mit einem Belehnungsgrad: bis 60 Prozent | 60 % oder Risikogewicht der Gegenpartei, falls dieses tiefer ist
+ | über 60 Prozent | Risikogewicht der Gegenpartei
+3.4 | Übrige Gewerbeliegenschaften in der Schweiz und im Ausland, mit einem Belehnungsgrad: | 
+ | bis 60 Prozent | 70 %
+ | über 60 Prozent bis 80 Prozent | 100 %
+ | über 80 Prozent | 115 %
+4. | Nachrangige Positionen | 150 %
+5. | Ausgefallene Positionen | 
+5.1 | Die um die Einzelwertberichtigungen korrigierten Positionen nach Ziffer 3.1 | 100 %
+5.2 | Die um die Einzelwertberichtigungen korrigierten unbesicherten oder nicht garantierten Positionsanteile, sofern die Einzelwertberichtigungen mindestens 20 % des ausstehenden Betrags ausmachen | 100 %
+5.3 | Die um die Einzelwertberichtigungen korrigierten unbesicherten oder nicht garantierten Positionsanteile, sofern die Einzelwertberichtigungen weniger als 20 % des ausstehenden Betrags ausmachen | 150 %
+6. | Übrige Positionen | 
+6.1 | Gold, das in eigenen Tresoren verwahrt wird oder, wenn es bei einer anderen Bank sammelverwahrt wird, durch entsprechende Goldverbindlichkeiten der anderen Bank gedeckt ist | 0 %
+6.2 | Aktivsaldo des Ausgleichskontos | 0 %
+6.3 | Flüssige Mittel, die sich im Inkassoverfahren befinden | 20 %
+6.4 | Flüssige Mittel, jedoch ohne Positionen, die unter Ziffer 6.3 fallen | 0 %
+6.5 | Beträge der drei Positionen nach den Artikeln 38 Absatz 2 und 39 Absatz 1, die unter dem Schwellenwert 3 liegen | 250 %
+6.6 | Übrige Positionen | 100 %
+
+(Art. 32 Abs. 4, 66 Abs. 3, 73, 148c und 148g)
+Risikogewichte von Beteiligungstiteln und anderen Instrumenten mit Beteiligungscharakter nach dem SA-BIZ
+ | Positionsklassen | Risikogewichte
+1. | Im Rahmen der Einzelinstitutsberechnung: die Netto-Longposition der direkt oder indirekt gehaltenen Beteiligungen an im Finanzbereich tätigen zu konsolidierenden Unternehmen, die nach Artikel 52 berechnet werden, mit Sitz: | in der Schweiz: 250 %
+ |  | im Ausland: 400 %
+2. | Im Rahmen der Einzelinstitutsberechnung: die Netto-Longposition der direkt oder indirekt gehaltenen regulatorischen Kapitalinstrumente an im Finanzbereich tätigen zu konsolidierenden Unternehmen, die nach Artikel 52 berechnet werden, mit Sitz: | in der Schweiz: 250 %
+ |  | im Ausland: 400 %
+3. | Instrumente mit Beteiligungscharakter nicht börsenkotierter Unternehmen, gehalten zum kurzfristigen Weiterverkauf, sowie Risikokapital und vergleichbare Anlagen, deren Wert schwankt und in die mit Erwartung wesentlicher künftiger Gewinne investiert wurde | 400 %
+4. | Übrige Instrumente mit Beteiligungscharakter | 250 %
+5. | Anteile der Instrumente mit Beteiligungscharakter, die eine der Obergrenzen nach Artikel 4 Absatz 4 BankG überschreiten (Art. 13 Bst. c) | 1250 %
+
+(Art. 77d Abs. 2)
+Mindesteigenmittel für Beiträge an den Ausfallfonds von qualifizierten zentralen Gegenparteien
+Die Mindesteigenmittel für Beiträge einer Bank als Clearing-Mitglied einer qualifizierten zentralen Gegenpartei an den Ausfallfonds berechnen sich nach der folgenden Formel:
+Hierin bezeichnen:
+KCCP: die hypothetischen Mindesteigenmittel der qualifizierten zentralen Gegenpartei entsprechend dem Gegenpartei-Kreditrisiko gegenüber allen Clearing-Mitgliedern und von deren Clearing-Kunden;
+DFCCP: diejenigen vorfinanzierten eigenen Mittel der qualifizierten zentralen Gegenpartei, wie zum Ausfallfonds beitragende Eigenmittel oder Gewinnrücklagen, die von der qualifizierten zentralen Gegenpartei verwendet werden müssen, um Verluste durch den Ausfall von Clearing-Mitgliedern zu tragen, und die den vorfinanzierten Beiträgen der Clearing-Mitglieder an den Ausfallfonds gegenüber gleichrangig oder nachrangig sind;
+DFCM: die gesamten vorfinanzierten Beiträge aller Clearing-Mitglieder an den Ausfallfonds;
+DF: den vorfinanzierten Beitrag der Bank an den Ausfallfonds;
+KCCP, DFCCP und DFCM: nach den Ziffern 54.24–54.39 CRE durch die qualifizierte zentrale Gegenpartei oder eine zuständige Behörde berechnete Beträge.
+
+(Art. 84 Abs. 1)
+Sätze für die Berechnung der für die Unterlegung des spezifischen Zinsrisikos erforderlichen Eigenmittel nach dem einfachen Marktrisiko-Standardansatz
+Kategorie | Ratingklasse | Restlaufzeit | Satz
+Zentralregierungen und Zentralbanken | 1 oder 2 |  | 0,00 %
+ | 3 oder 4 | < 6 Monate | 0,25 %
+ |  | > 6 Monate und < 24 Monate | 1,00 %
+ |  | > 24 Monate | 1,60 %
+ | 5 oder 6 |  | 8,00 %
+ | 7 |  | 12,00 %
+ | Ohne Rating |  | 8,00 %
+Qualifizierte Zinsinstrumente |  | < 6 Monate | 0,25 %
+ |  | > 6 Monate und < 24 Monate | 1,00 %
+ |  | > 24 Monate | 1,60 %
+Übrige | 5 |  | 8,00 %
+ | 6 oder 7 |  | 12,00 %
+ | Ohne Rating |  | 8,00 %
+
+(Art. 92 Abs. 2–4 und 92d Abs. 1)
+Operationelle Risiken: Berechnungsansatz
+Die Überstreichung zeigt an, dass die entsprechende Unterkomponente als Durchschnitt der vorangegangenen drei Jahre zu berechnen ist. Absolute Beträge (Abs) sind zuerst für jedes Jahr einzeln zu ermitteln und anschliessend als Drei-Jahres-Durchschnitt zu berechnen.
+1. Zins- und Dividendenkomponente (ILDC)
+2. Dienstleistungskomponente (SC)
+3. Finanzkomponente (FC)
+4. Interner Verlustmultiplikator (ILM)
+Hierin bezeichnen:
+LC: Verlustkomponente BIC: Geschäftsindikatorkomponente
+
+(Art. 150)
+Änderung bisherigen Rechts
+…
+
+(Art. 44 Abs. 2 und 148e)
+Antizyklischer Puffer
+1. Die Banken werden verpflichtet, auf direkt und indirekt grundpfandgesicherten Kreditpositionen für Wohnliegenschaften im Inland nach Artikel 72 einen antizyklischen Puffer in Form von hartem Kernkapital zu halten.
+2. Der Puffer beträgt 2,5 Prozent der nach Risiko gewichteten Kreditpositionen nach Ziffer 1. Für Banken, die bei der Berechnung der Mindesteigenmittel für Kreditrisiken den IRB anwenden, entsprechen die nach Risiko gewichteten Kreditpositionen den nach dem IRB gewichteten Kreditpositionen, mindestens aber 72,5 Prozent der entsprechend nach dem SA-BIZ gewichteten Kreditpositionen.
+
+(Art. 20 Abs. 4 Bst. a und 43 Abs. 1)
+Mindesteigenmittel und Eigenmittelpuffer
+in % der Gesamtheit der nach Risiko gewichteten Positionen nach Artikel 42b
+Kategorie nach Anhang 3 BankV | 1 und 2 | 3 | 4 | 5
+Mindesteigenmittel | 8,0 %
+– davon hartes Kernkapital | 4,5 %
+– davon zusätzliches Kernkapital oder besser | 1,5 %
+– davon Ergänzungskapital oder besser | 2,0 %
+Eigenmittelpuffer | 4,8 % | 4,0 % | 3,2 % | 2,5 %
+– davon hartes Kernkapital | 3,7 % | 3,3 % | 2,9 % | 2,5 %
+– davon zusätzliches Kernkapital oder besser | 0,5 % | 0,3 % | 0,1 % | –
+– davon Ergänzungskapital oder besser | 0,6 % | 0,4 % | 0,2 % | –
+Mindesteigenmittel + Eigenmittelpuffer | 12,8 % | 12,0 % | 11,2 % | 10,5 %
+
+(Art. 129)
+Zuschläge
+1
+Zuschläge für den Marktanteil
+1.1
+Bei einem Marktanteil bis zu 27 Prozent
+Bucket | Marktanteil | Zuschlag LR | Zuschlag RWA-Quote
+M1 | < 12 % | 0 % | 0 %
+M2 | < 17 % | 0,125 % | 0,36 %
+M3 | < 22 % | 0,25 % | 0,72 %
+M4 | < 27 % | 0,375 % | 1,08 %
+1.2
+Bei einem Marktanteil von 27 Prozent und mehr
+Je weitere 5 Prozentpunkte Marktanteil erhöht sich die Anforderung für die Leverage Ratio um 0,125 Prozentpunkte und diejenige für die RWA-Quote um 0,36 Prozentpunkte.
+2
+Zuschläge für das Gesamtengagement
+2.1
+Bei einem Gesamtengagement von bis zu 1341 Milliarden Franken
+Bucket | Gesamtengagement | Zuschlag LR | Zuschlag RWA-Quote
+G1 | < 697 Mrd. CHF | 0 % | 0 %
+G2 | < 912 Mrd. CHF | 0,125 % | 0,36 %
+G3 | < 1127 Mrd. CHF | 0,25 % | 0,72 %
+G4 | < 1341 Mrd. CHF | 0,375 % | 1,08 %
+2.2
+Bei einem Gesamtengagement von über 1341 Milliarden Franken
+Je weitere 215 Milliarden Franken Gesamtengagement erhöht sich die Anforderung für die Leverage Ratio um 0,125 Prozentpunkte und diejenige für die RWA-Quote um 0,36 Prozentpunkte.

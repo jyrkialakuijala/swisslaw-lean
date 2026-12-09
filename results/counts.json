@@ -1,0 +1,35 @@
+{
+  "acts": 15,
+  "articles": 1830,
+  "subdivisions": 7558,
+  "internalCitations": 1152,
+  "externalCitations": 993,
+  "externalCitationsActIdentified": 917,
+  "citationsIntoFormalizedActs": 659,
+  "delegations": 522,
+  "definedTerms": 31,
+  "amendmentEvents": 1058,
+  "findings": {
+    "proved": {
+      "reference": 7,
+      "numbering": 0,
+      "wording": 0,
+      "logic": 0,
+      "outdated": 0
+    },
+    "mechanical": {
+      "reference": 0,
+      "numbering": 14,
+      "wording": 1,
+      "logic": 0,
+      "outdated": 12
+    },
+    "reading": {
+      "reference": 0,
+      "numbering": 0,
+      "wording": 0,
+      "logic": 0,
+      "outdated": 0
+    }
+  }
+}

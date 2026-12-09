@@ -1,0 +1,15 @@
+#!/bin/sh
+# Regenerate everything derived from the Fedlex XML, in dependency order.
+# Needs the cache: python3 -I tools/fetch.py (and --lang FRA, --lang ITA, --history 3
+# for the language and version comparisons). Then run lake build and tools/audit.sh.
+set -e
+cd "$(dirname "$0")/.."
+python3 -I tools/generate.py        # structure, internal citations   → SwissLaw/Gen/<Act>.lean
+python3 -I tools/enrich.py          # other acts, delegations, terms, history, hierarchy
+python3 -I tools/compare.py         # French and Italian, earlier versions
+python3 -I tools/norms.py           # rules layer                       → SwissLaw/Gen/Norms.lean
+python3 -I tools/findings.py        # findings record                   → SwissLaw/Gen/Findings.lean
+for a in $(python3 -I -c "import json; print(' '.join(x['abbrev'] for x in json.load(open('tools/acts.json'))))"); do
+  python3 -I tools/totext.py "$a" > /dev/null
+done
+python3 -I tools/results.py         # counts, JSONL, SQLite, manifest

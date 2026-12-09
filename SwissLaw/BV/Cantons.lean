@@ -1,3 +1,4 @@
+import SwissLaw.Gen.BV
 import SwissLaw.Basic
 
 /-!
@@ -109,5 +110,13 @@ theorem councilOfStatesSeats_eq_standesHalves (c : Canton) :
   cases c <;> rfl
 
 end Canton
+
+
+/-- Every provision formalized in this module is in force in the generated
+structure of the Constitution. -/
+theorem cantons_provisions_in_force :
+    SwissLaw.Gen.BV.act.allInForce
+      [("1", ""), ("142", "4"), ("150", "2")] = true := by
+  decide +kernel
 
 end SwissLaw.BV

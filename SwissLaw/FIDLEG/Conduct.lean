@@ -39,7 +39,7 @@ inductive Service where
   | lending
   deriving DecidableEq, Repr
 
-/-- Art. 13 Abs. 1: «blosse Ausführung oder Übermittlung von Kundenaufträgen». -/
+/-- Art. 13 Abs. 1: «blosser Ausführung oder Übermittlung von Kundenaufträgen». -/
 def Service.isExecutionOnly : Service → Bool
   | .purchaseOrSale | .receptionAndTransmission => true
   | _ => false

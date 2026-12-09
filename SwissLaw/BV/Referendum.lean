@@ -1,3 +1,4 @@
+import SwissLaw.Gen.BV
 import SwissLaw.BV.Majorities
 
 /-!
@@ -26,7 +27,7 @@ deriving DecidableEq, Repr
 
 /-- The collection of signatures for a popular initiative. -/
 structure InitiativeSubmission where
-  /-- «amtliche Veröffentlichung ihrer Initiative». -/
+  /-- «amtlichen Veröffentlichung ihrer Initiative». -/
   published : Date
   /-- Day on which the signatures are handed in. -/
   submitted : Date
@@ -135,7 +136,7 @@ def Enactment.referendum : Enactment → ReferendumKind
 
 /-- A demand for an optional referendum. -/
 structure ReferendumDemand where
-  /-- «amtliche Veröffentlichung des Erlasses». -/
+  /-- «amtlichen Veröffentlichung des Erlasses». -/
   published : Date
   /-- Day on which the demand is filed. -/
   submitted : Date
@@ -307,5 +308,13 @@ theorem basis_unchallenged_stays (u : UrgentAct) (h : u.hasConstitutionalBasis =
   rcases h1 with h1 | h1 <;> simp_all
 
 end UrgentAct
+
+
+/-- Every provision formalized in this module is in force in the generated
+structure of the Constitution. -/
+theorem referendum_provisions_in_force :
+    SwissLaw.Gen.BV.act.allInForce
+      [("138", "1"), ("139", "1"), ("139", "2"), ("140", "1/a"), ("140", "1/b"), ("140", "1/c"), ("140", "2"), ("141", "1/a"), ("141", "1/b"), ("141", "1/c"), ("141", "1/d"), ("165", "1"), ("165", "2"), ("165", "3"), ("165", "4")] = true := by
+  decide +kernel
 
 end SwissLaw.BV

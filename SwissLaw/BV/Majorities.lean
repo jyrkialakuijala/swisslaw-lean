@@ -1,3 +1,4 @@
+import SwissLaw.Gen.BV
 import SwissLaw.BV.Cantons
 
 /-!
@@ -120,5 +121,13 @@ theorem accepted_of_all_cantons (r : Returns) (h : ∀ c, (r c).accepts) :
     have := Canton.totalStandesHalves_eq
     unfold Canton.totalStandesHalves at this
     omega
+
+
+/-- Every provision formalized in this module is in force in the generated
+structure of the Constitution. -/
+theorem majorities_provisions_in_force :
+    SwissLaw.Gen.BV.act.allInForce
+      [("142", "1"), ("142", "2"), ("142", "3"), ("142", "4")] = true := by
+  decide +kernel
 
 end SwissLaw.BV

@@ -1,0 +1,187 @@
+#!/usr/bin/env python3
+"""Package the results in several formats, and record the sources.
+
+  python3 -I tools/results.py
+
+Writes:
+* sources/manifest.json: for each source text, its act, SR number, ELI,
+  version date and SHA-256 (and that of the XML it was rendered from, when the
+  cache is present);
+* results/counts.json: the headline figures, kept apart by basis;
+* results/findings.jsonl and results/citations.jsonl;
+* results/swisslaw.sqlite: acts, articles, subdivisions, citations, findings,
+  terms and amendment events as tables (see results/SCHEMA.md).
+
+`--check` only verifies sources/manifest.json against the files (for CI).
+"""
+import csv, hashlib, json, pathlib, sqlite3, sys
+from collections import Counter
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+DOCS = ROOT / "docs" / "data"
+RES = ROOT / "results"
+
+
+def sha(p):
+    return hashlib.sha256(p.read_bytes()).hexdigest()
+
+
+def manifest(acts):
+    out = []
+    for a in acts:
+        files = sorted((ROOT / "sources").glob(f"SR-{a['sr']}-{a['abbrev']}-de-*.txt"))
+        if not files:
+            continue
+        xml = ROOT / ".cache" / "fedlex" / f"{a['abbrev']}.xml"
+        out.append({"abbrev": a["abbrev"], "sr": a["sr"], "eli": f"https://fedlex.data.admin.ch/eli/cc/{a['eli']}",
+                    "version": a["version"], "language": "de", "file": files[-1].name,
+                    "sha256": sha(files[-1]), "xmlSha256": sha(xml) if xml.exists() else None})
+    return out
+
+
+def check():
+    m = json.loads((ROOT / "sources" / "manifest.json").read_text())
+    bad = [e["file"] for e in m if sha(ROOT / "sources" / e["file"]) != e["sha256"]]
+    listed = {e["file"] for e in m}
+    extra = [p.name for p in (ROOT / "sources").glob("*.txt") if p.name not in listed]
+    for b in bad:
+        print(f"manifest: {b} does not match its SHA-256")
+    for x in extra:
+        print(f"manifest: {x} is not listed")
+    print(f"manifest: {len(m) - len(bad)} of {len(m)} source texts match")
+    sys.exit(1 if bad or extra else 0)
+
+
+def main():
+    if "--check" in sys.argv:
+        check()
+    acts = json.loads((ROOT / "tools" / "acts.json").read_text())
+    old = {}
+    mp = ROOT / "sources" / "manifest.json"
+    if mp.exists():   # keep the XML hashes when the cache is absent
+        old = {e["file"]: e for e in json.loads(mp.read_text())}
+    man = manifest(acts)
+    for e in man:
+        if e["xmlSha256"] is None and e["file"] in old:
+            e["xmlSha256"] = old[e["file"]].get("xmlSha256")
+    mp.write_text(json.dumps(man, indent=1, ensure_ascii=False) + "\n")
+
+    structure = json.loads((DOCS / "structure.json").read_text())["acts"]
+    findings = json.loads((DOCS / "findings.json").read_text())
+    links = json.loads((DOCS / "links.json").read_text())
+    history = json.loads((DOCS / "history.json").read_text())
+
+    fam = Counter((f["family"], f["basis"]) for f in findings)
+    counts = {
+        "acts": len(structure),
+        "articles": sum(len(a["articles"]) for a in structure),
+        "subdivisions": sum(len(x["subs"]) for a in structure for x in a["articles"]),
+        "internalCitations": sum(len(a["citations"]) for a in structure),
+        "externalCitations": sum(v["external"] for v in links["acts"].values()),
+        "externalCitationsActIdentified": sum(v["resolved"] for v in links["acts"].values()),
+        "citationsIntoFormalizedActs": sum(v["intoFormalized"] for v in links["acts"].values()),
+        "delegations": len(links["delegations"]),
+        "definedTerms": len(links["terms"]),
+        "amendmentEvents": sum(len(v) for v in history.values()),
+        # Kept apart on purpose: never add these into one number.
+        "findings": {b: {f: fam[(f, b)] for f in ["reference", "numbering", "wording", "logic", "outdated"]}
+                     for b in ["proved", "mechanical", "reading"]},
+    }
+    (RES / "counts.json").write_text(json.dumps(counts, indent=2) + "\n")
+
+    with open(RES / "findings.jsonl", "w", encoding="utf-8") as f:
+        for x in findings:
+            f.write(json.dumps(x, ensure_ascii=False) + "\n")
+    with open(RES / "citations.jsonl", "w", encoding="utf-8") as f:
+        for a in structure:
+            for c in a["citations"]:
+                f.write(json.dumps({"act": a["abbrev"], **c}, ensure_ascii=False) + "\n")
+
+    db = RES / "swisslaw.sqlite"
+    if db.exists():
+        db.unlink()
+    con = sqlite3.connect(db)
+    cur = con.cursor()
+    cur.executescript(SCHEMA_SQL)
+    for a in structure:
+        cur.execute("insert into acts values (?,?,?,?,?)", (a["abbrev"], a["sr"], a["title"], a["version"], a["eli"]))
+        for k, x in enumerate(a["articles"]):
+            cur.execute("insert into articles values (?,?,?,?,?)", (a["abbrev"], x["id"], k, x["heading"], x["status"]))
+            for p, st in x["subs"]:
+                cur.execute("insert into subdivisions values (?,?,?,?)", (a["abbrev"], x["id"], p, st))
+        for c in a["citations"]:
+            cur.execute("insert into citations values (?,?,?,?,?,?,?)",
+                        (a["abbrev"], c["site"], c["text"], a["abbrev"], c["art"], c["path"], c["fault"]))
+    with open(RES / "external-refs.csv", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            if r["formalized act"]:
+                cur.execute("insert into citations values (?,?,?,?,?,?,?)",
+                            (r["act"], r["site"], r["citation"], r["formalized act"], r["article"], r["path"],
+                             r["fault"] or None))
+    for x in findings:
+        cur.execute("insert into findings values (?,?,?,?,?,?,?)",
+                    (x["id"], x["family"], x["basis"], x["act"], x["site"], x["summary"], x.get("theorem")))
+    for t in links["terms"]:
+        cur.execute("insert into terms values (?,?,?,?,?)",
+                    (t["act"], t["art"], t["path"], t["term"], json.dumps(t["uses"])))
+    for ab, evs in history.items():
+        for e in evs:
+            cur.execute("insert into amendments values (?,?,?,?,?,?)",
+                        (ab, e["art"], e["kind"], e["adopted"], e["inForce"], e["as"]))
+    con.commit()
+    con.close()
+    (RES / "SCHEMA.md").write_text(SCHEMA_MD)
+    print(f"results: {counts['articles']} articles, {counts['subdivisions']} subdivisions, "
+          f"{len(findings)} findings; manifest of {len(man)} sources")
+
+
+SCHEMA_SQL = """
+create table acts (abbrev text primary key, sr text, title text, version text, eli text);
+create table articles (act text, id text, position integer, heading text, status text);
+create table subdivisions (act text, article text, path text, status text);
+create table citations (act text, site text, text text, target_act text, article text, path text, fault text);
+create table findings (id text primary key, family text, basis text, act text, site text, summary text, theorem text);
+create table terms (act text, article text, path text, term text, uses_json text);
+create table amendments (act text, article text, kind text, adopted text, in_force text, official_compilation text);
+"""
+
+SCHEMA_MD = """# Results: files and schema
+
+Generated by `tools/generate.py`, `tools/enrich.py`, `tools/findings.py` and
+`tools/results.py`. Do not edit by hand.
+
+| File | Content |
+| --- | --- |
+| `structure.json` | per act: articles, subdivisions, citations, faults (counts) |
+| `counts.json` | headline figures; findings kept apart by basis (proved, mechanical, reading) |
+| `ref-faults.csv` | internal citations that do not resolve (each proved by `Gen.<Act>.ref_faults`) |
+| `external-refs.csv` | citations of other acts, with the act identified and, for the formalized acts, the fault |
+| `implicit-act-refs.csv` | citations whose act is named only in the article's basis line |
+| `delegations.csv` | delegation norms named in ordinance preambles and basis lines |
+| `terms.csv` | defined terms and how often each is used in its act and the act's ordinances |
+| `findings.csv`, `findings.jsonl` | every finding: family, basis, site, summary, and the theorem for proved ones |
+| `citations.jsonl` | every internal citation, one JSON object per line |
+| `swisslaw.sqlite` | all of the above as tables |
+
+## SQLite tables
+
+| Table | Columns |
+| --- | --- |
+| `acts` | `abbrev`, `sr`, `title`, `version`, `eli` |
+| `articles` | `act`, `id`, `position` (order in the act), `heading`, `status` (`inForce` or `repealed`) |
+| `subdivisions` | `act`, `article`, `path` (`1/a/2`; `Z3` for a Ziffer), `status` |
+| `citations` | `act` (citing), `site` (`article/path`), `text`, `target_act`, `article`, `path`, `fault` (null if it resolves; `noArticle`, `noSubdivision`, `repealed`, `historical`) |
+| `findings` | `id`, `family` (`reference`, `numbering`, `wording`, `logic`, `outdated`), `basis` (`proved`, `mechanical`, `reading`), `act`, `site`, `summary`, `theorem` |
+| `terms` | `act`, `article`, `path`, `term`, `uses_json` (uses per act of the family) |
+| `amendments` | `act`, `article`, `kind` (`inserted`, `amended`, `repealed`, `vote`, `corrected`), `adopted`, `in_force`, `official_compilation` (AS reference) |
+
+Example: the most amended articles of the ERV.
+
+```sql
+select article, count(*) from amendments where act = 'ERV' group by article order by 2 desc limit 10;
+```
+"""
+
+
+if __name__ == "__main__":
+    main()
