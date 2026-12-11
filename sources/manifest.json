@@ -148,5 +148,125 @@
   "file": "SR-958.11-FinfraV-de-20250101.txt",
   "sha256": "aad33938c45cd6674722c70cb2ef069f35192a61874f1ef34c2c7d6b94d89ec3",
   "xmlSha256": "6961afba2a2a4a1d6039298b14a9afd16631a1d41768f23ccc40ec1009d60129"
+ },
+ {
+  "abbrev": "KKV",
+  "sr": "951.311",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/2006/859",
+  "version": "2025-11-25",
+  "language": "de",
+  "file": "SR-951.311-KKV-de-20251125.txt",
+  "sha256": "99ad913d776b13b1381e89857904caf1629d3afe922de826bfceb5860ba04f96",
+  "xmlSha256": "c4cca60b3c7995e9f83743174a048436a3b6dbe7810855a55dcebd8eb0678239"
+ },
+ {
+  "abbrev": "KKV-FINMA",
+  "sr": "951.312",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/2014/707",
+  "version": "2021-01-01",
+  "language": "de",
+  "file": "SR-951.312-KKV-FINMA-de-20210101.txt",
+  "sha256": "c274c4bca53d41a47315d23ad7837ef5be8fcb372ba7866ad11be59d5b4200cd",
+  "xmlSha256": "27900e88e0fc1d0acb5e2105447d69ef51373989046a95fe7cb31e9d50899029"
+ },
+ {
+  "abbrev": "FINIV",
+  "sr": "954.11",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/2019/763",
+  "version": "2025-01-01",
+  "language": "de",
+  "file": "SR-954.11-FINIV-de-20250101.txt",
+  "sha256": "c4e13aa0d2ec1d0d6ef8532c3f959afc21782b095e52f3ceb26689ab66290dc6",
+  "xmlSha256": "c5dfe77bdfddc5820676b313192c1d90c91d537c3dc9c05bb043c89de0c4ab34"
+ },
+ {
+  "abbrev": "FINIV-FINMA",
+  "sr": "954.111",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/2020/922",
+  "version": "2021-01-01",
+  "language": "de",
+  "file": "SR-954.111-FINIV-FINMA-de-20210101.txt",
+  "sha256": "9e97689e8c16308c6769476f000f778f14d61b1ce11a5770e440fb0c9c28eb1e",
+  "xmlSha256": "45c646125c8e5d0cddd146b2fafed24116f6ceb584ba77cde12169e5d045be10"
+ },
+ {
+  "abbrev": "RelV-FINMA",
+  "sr": "952.024.1",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/2019/760",
+  "version": "2020-01-01",
+  "language": "de",
+  "file": "SR-952.024.1-RelV-FINMA-de-20200101.txt",
+  "sha256": "69e87e0089f9b336600aa5f5d5a158db3bd857044b7cb3e287fcc94a46f8c41b",
+  "xmlSha256": "f4b12092e4fba49116819ba9bdee7a4096bd203589e505f52d7f30f87c522a03"
+ },
+ {
+  "abbrev": "ABV-FINMA",
+  "sr": "952.111",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/1997/62_62_62",
+  "version": "2015-01-01",
+  "language": "de",
+  "file": "SR-952.111-ABV-FINMA-de-20150101.txt",
+  "sha256": "6f4a7df7cef059049e1864b799b1758707f6fa04789615d3d3c123ea4dc7ef7f",
+  "xmlSha256": "bbf365918d3ca7cd9075e906db64b7ee27e4caff1b5b9939caa2b607c757d155"
+ },
+ {
+  "abbrev": "FinfraV-FINMA",
+  "sr": "958.111",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/2015/855",
+  "version": "2023-02-01",
+  "language": "de",
+  "file": "SR-958.111-FinfraV-FINMA-de-20230201.txt",
+  "sha256": "a8a858ea234c34724d2169b0c66e831461ab6bb2bd2b58870b900667f404c70a",
+  "xmlSha256": "6f56bb362b8fe36adc945792de150b507fb5d2e8a90bf602a0f6d20a3903cd68"
+ },
+ {
+  "abbrev": "FINMAG-V",
+  "sr": "956.11",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/2020/23",
+  "version": "2020-02-01",
+  "language": "de",
+  "file": "SR-956.11-FINMAG-V-de-20200201.txt",
+  "sha256": "8c293672a461676aa8624d4d5fbf8a0af9f7a34327faa3804956ce9fa9014ab0",
+  "xmlSha256": "106029c8ae2ceff5f34e1de19a288d74ac4d46b9fa6f23438a070602759ed466"
+ },
+ {
+  "abbrev": "FINMA-GebV",
+  "sr": "956.122",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/2008/749",
+  "version": "2024-03-01",
+  "language": "de",
+  "file": "SR-956.122-FINMA-GebV-de-20240301.txt",
+  "sha256": "cedb94929b9be65f29aeb43e4e214c0d6d710c469449c7df46ea89d371610801",
+  "xmlSha256": "4f18d492d5920714c221d3507e852c323c6281c56730122b1aa505e95a6b000c"
+ },
+ {
+  "abbrev": "FINMA-PV",
+  "sr": "956.161",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/2014/708",
+  "version": "2015-01-01",
+  "language": "de",
+  "file": "SR-956.161-FINMA-PV-de-20150101.txt",
+  "sha256": "d3f4802bd99d5e129f70777446dd6eb9fd402ffb132b2873ec6a1edc13b0e223",
+  "xmlSha256": "dfea25a2c64e5b458f156944902429f5aec35d14dea2e2269bcf408393f5b55b"
+ },
+ {
+  "abbrev": "AOV",
+  "sr": "956.134",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/2019/765",
+  "version": "2020-01-01",
+  "language": "de",
+  "file": "SR-956.134-AOV-de-20200101.txt",
+  "sha256": "64b172fb8d53b8cbaf53d76ed31a2710d5d6f846975ba29fe2591f6e3fe73bdb",
+  "xmlSha256": "d86b2d395260887706389e605e6cce1bfef0249411fde6f7efcbbfe550031ee0"
+ },
+ {
+  "abbrev": "FINMA-PersV",
+  "sr": "956.121",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/2008/748",
+  "version": "2015-07-01",
+  "language": "de",
+  "file": "SR-956.121-FINMA-PersV-de-20150701.txt",
+  "sha256": "7616ec1970b491bc2769d938c73bfd199ce9d6c8672882f054d7eb753a27113c",
+  "xmlSha256": "7d786b31b7e79a859b42425c2f5b05db859afde2f74b2b7fc6a68d71aabbb38c"
  }
 ]

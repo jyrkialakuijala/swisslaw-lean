@@ -98,6 +98,7 @@ def act : Act :=
 
 /-- Citations of provisions of this act, as found in its words. -/
 def refs : List Ref := [
+  { site := "24/1", text := "Art. 1 Abs. 1", art := "1", path := "1", artIdx := 0, subIdx := some 0 },
   { site := "24/1/b", text := "Artikel 24a", art := "24a", path := "", artIdx := 26, subIdx := none },
   { site := "42b/1", text := "Artikel 6", art := "6", path := "", artIdx := 5, subIdx := none },
   { site := "42c/1/a", text := "Artikel 42 Absatz 2", art := "42", path := "2", artIdx := 47, subIdx := some 1 },

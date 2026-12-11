@@ -32,8 +32,9 @@ A, ROOT, CACHE = g.A, g.ROOT, g.CACHE
 RESULTS, DOCS = ROOT / "results", ROOT / "docs" / "data"
 
 # The ordinances that belong to each act, for the scope of defined terms.
-FAMILY = {"BankG": ["BankV", "ERV", "LiqV"], "GwG": ["GwV", "GwV-FINMA"], "FIDLEG": ["FIDLEV"],
-          "FinfraG": ["FinfraV"], "FINIG": [], "KAG": [], "FINMAG": [], "BV": []}
+FAMILY = {"BankG": ["BankV", "ERV", "LiqV", "RelV-FINMA", "ABV-FINMA"], "GwG": ["GwV", "GwV-FINMA"],
+          "FIDLEG": ["FIDLEV"], "FinfraG": ["FinfraV", "FinfraV-FINMA"], "FINIG": ["FINIV", "FINIV-FINMA"],
+          "KAG": ["KKV", "KKV-FINMA"], "FINMAG": ["FINMAG-V", "FINMA-GebV", "FINMA-PV", "AOV", "FINMA-PersV"], "BV": []}
 
 MONTHS = {"Jan": 1, "Febr": 2, "Feb": 2, "März": 3, "April": 4, "Apr": 4, "Mai": 5, "Juni": 6, "Juli": 7,
           "Aug": 8, "Sept": 9, "Sep": 9, "Okt": 10, "Nov": 11, "Dez": 12, "Januar": 1, "Februar": 2,
@@ -41,7 +42,7 @@ MONTHS = {"Jan": 1, "Febr": 2, "Feb": 2, "März": 3, "April": 4, "Apr": 4, "Mai"
 DATE = re.compile(r"(\d{1,2})\.\s*(" + "|".join(sorted(MONTHS, key=len, reverse=True)) + r")\.?\s+(\d{4})")
 
 
-HISTORICAL = re.compile(r"^\s*,?\s*(?:\S+\s+){0,3}?(?:in der (?:bis \S+ \S+ \S+ geltenden )?Fassung vom"
+HISTORICAL = re.compile(r"^\s*,?\s*(?:\S+\s+){0,8}?(?:in der (?:bis \S+ \S+ \S+ geltenden )?Fassung vom"
                         r"|in der Fassung gemäss|des bisherigen Rechts|nach bisherigem Recht)")
 
 
@@ -93,6 +94,21 @@ class Names:
             if len(cands) == 1:
                 hits.append((m.start(), cands[0]))
         return sorted(hits, key=lambda h: h[0])
+
+    def dated_other(self, text):
+        """«der Bankenverordnung vom 17. Mai 1972 (BankV)»: the act named is identified by
+        abbreviation, but the date it gives is not that act's date: an earlier act of the
+        same name, which is no longer in force. Returns (name and date as written, the act
+        in force by that name), or None."""
+        m = re.match(r"^\s*,?\s*(?:(?:des|der|dem|im|in der)\s+)?([A-ZÄÖÜ][\wäöüß-]*\s+vom\s+" + DATE.pattern
+                     + r")\s*\(([^)]+)\)", text)
+        if not m:
+            return None
+        a = self.by_abbrev.get(m.group(5).strip()) or self.by_name.get(m.group(5).strip())
+        d = DATE.search(a["title"]) if a else None
+        if a and d and iso(d) != iso(re.search(DATE, m.group(1))):
+            return g.norm_space(m.group(1)), a
+        return None
 
     def after(self, text):
         h = self._hits(text)
@@ -158,12 +174,22 @@ def main():
         roots[act["abbrev"]] = ET.parse(CACHE / f"{act['abbrev']}.xml").getroot()
 
     # 1. external citations --------------------------------------------------
-    ext_rows, cross = [], defaultdict(list)    # cross[target abbrev] = [(site, text, art, path, ai, si)]
+    ext_rows, cross, repealed_acts = [], defaultdict(list), []    # cross[target abbrev] = [(site, text, art, path, ai, si)]
     stats = defaultdict(lambda: {"external": 0, "resolved": 0, "intoFormalized": 0, "historical": 0})
     for act in acts:
         ab = act["abbrev"]
         arts = parsed[ab]
         by_id = {x.id: x for x in arts}
+        # An abbreviation the act defines for an earlier act of that name («der Bankenverordnung
+        # vom 17. Mai 1972 (BankV)») keeps that meaning throughout the act.
+        earlier_abbrevs = {}
+        for a in arts:
+            for _, words, _ in a.texts:
+                for m in re.finditer(r"(?:des|der|dem|im|in der)\s+[A-ZÄÖÜ][\wäöüß-]*\s+vom\s+" + DATE.pattern
+                                     + r"\s*\(([^)]+)\)", words):
+                    d = names.dated_other(" " + m.group(0))
+                    if d:
+                        earlier_abbrevs[m.group(4).strip()] = d
         for a in arts:
             for path, words, intro in a.texts:
                 external = []
@@ -172,18 +198,43 @@ def main():
                 found, _ = g.citations(ab, by_id, words, intro)
                 for text, target, sub in found:
                     if target not in by_id and a.basis:
-                        external.append((text, [(target, sub)], "", a.basis, ""))
-                for text, targets, rest, before, intro_ in external:
+                        external.append((text, [(target, sub)], "", a.basis, "", True))
+                for text, targets, rest, before, intro_, *implicit in external:
                     # A citation of an earlier version is history, not a reference to check.
                     historical = bool(HISTORICAL.match(rest))
-                    named = names.after(rest) or names.before(before) or names.before(intro_) \
-                        or (names.after(a.basis) if a.basis else None)
                     site = a.id + ("/" + path if path else "")
+                    dated = None if implicit else names.dated_other(rest)
+                    if not dated and not implicit and earlier_abbrevs:
+                        m = re.match(r"\s*,?\s*(?:(?:des|der|dem|im|in der)\s+)?([A-Za-zÄÖÜäöü-]+)", rest)
+                        if m and m.group(1) in earlier_abbrevs:
+                            dated = earlier_abbrevs[m.group(1)]
+                    if dated:
+                        # An earlier act of the same name: not the act in force, so not checked
+                        # against it; recorded as a citation of an act no longer in force.
+                        repealed_acts.append({"act": ab, "site": site, "text": text, "named": dated[0],
+                                              "current": dated[1]["abbrev"], "currentTitle": dated[1]["title"]})
+                        stats[ab]["external"] += len(targets)
+                        for target, sub in targets:
+                            ext_rows.append((ab, site, text, "", "", "", target, sub, "earlierAct"))
+                        continue
+                    if rest.lstrip().startswith(")"):
+                        # «… das BankG, mit Ausnahme … (Art. 4bis), sowie die BankV»: a bare
+                        # parenthetical belongs to the act named before it, not to the next one.
+                        named = names.before(before) or names.before(intro_)
+                    elif g.OTHER_ACT.match(rest) and re.match(r"\s*,?\s*(?:\w+\s+){0,2}?[A-ZÄÖÜ][A-Za-z]*[A-Z]", rest) \
+                            and not names.after(rest):
+                        # Named right after by an abbreviation that is not in force (BEHV): unknown,
+                        # not the act named earlier in the sentence.
+                        named = None
+                    else:
+                        named = names.after(rest) or names.before(before) or names.before(intro_) \
+                            or (names.after(a.basis) if a.basis else None)
                     stats[ab]["external"] += len(targets)
                     tgt = ours.get(named["sr"]) if named else None
                     if named:
                         stats[ab]["resolved"] += len(targets)
-                    if tgt:
+                    if tgt and not implicit:
+                        # Only the one missing target of an implicit citation is the other act's.
                         targets = parse_targets(text, parsed[tgt]) or targets
                     for target, sub in targets:
                         fault = ""
@@ -385,6 +436,7 @@ def main():
             links["edges"][f"{row[0]}→{row[4]}"] += 1
     links["edges"] = dict(sorted(links["edges"].items(), key=lambda x: -x[1]))
     links["crossFaults"] = [dict(zip(["act", "site", "text", "art", "path", "fault"], x)) for x in cross_faults]
+    links["earlierActs"] = repealed_acts
     links["delegations"] = [dict(zip(["ordinance", "where", "sr", "act", "art", "path", "fault"], x))
                             for x in deleg_rows]
     links["terms"] = terms_json

@@ -48,6 +48,10 @@ def compare_languages(acts):
             other = structure(p)
             diffs = 0
             for aid in sorted(set(de) | set(other), key=lambda x: (len(x), x)):
+                # Repealed articles are listed one by one in one version and as a range
+                # («Art. 29a–29f») in another: that is presentation, not a difference.
+                if (de.get(aid) or other[aid]).status == "repealed" and (aid not in de or aid not in other):
+                    continue
                 if aid not in other:
                     rows.append((ab, lang, aid, "", "article missing in " + lang)); diffs += 1
                     continue

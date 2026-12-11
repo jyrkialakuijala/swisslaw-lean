@@ -130,6 +130,7 @@ def refs : List Ref := [
   { site := "20/2", text := "Artikeln 8, 9, 15 und 16", art := "9", path := "", artIdx := 8, subIdx := none },
   { site := "20/2", text := "Artikeln 8, 9, 15 und 16", art := "15", path := "", artIdx := 14, subIdx := none },
   { site := "20/2", text := "Artikeln 8, 9, 15 und 16", art := "16", path := "", artIdx := 15, subIdx := none },
+  { site := "22/2", text := "Art. 29", art := "29", path := "", artIdx := 28, subIdx := none },
   { site := "24/1", text := "Artikeln 8–16", art := "8", path := "", artIdx := 7, subIdx := none },
   { site := "24/1", text := "Artikeln 8–16", art := "16", path := "", artIdx := 15, subIdx := none },
   { site := "24/2", text := "Artikeln 8–16", art := "8", path := "", artIdx := 7, subIdx := none },

@@ -3,6 +3,39 @@
 Errors found in published work, and errors caught before publication by the
 project's own checks. Newest first.
 
+## 2026-12-11
+
+Adding the FINMA ordinances and the ordinances around them (12 acts) exposed
+errors in the citation resolver. On the new acts they produced 28 citation
+faults that were false or credited to the wrong act; all were caught before
+publication. Four of the errors
+also affected the 15 acts already published.
+
+### In the published layers (up to v0.2.0)
+
+- **Citations of the act's own articles credited to another act.** 31 citations in FINMAG, ERV, GwG, FIDLEG and KAG were read as citations of another act and are now internal; all of them resolve. Examples:
+  - FIDLEG Art. 22 Abs. 2 «im Beraterregister (Art. 29)» was read as FINMAG Art. 29;
+  - KAG Art. 118d Bst. b «… der FINMA … zusprechen (Art. 7 Abs. 4 …)» had no act at all.
+
+  Causes:
+  - «FINMA» was taken for an act's abbreviation (and matched from its second letter, «INMA»);
+  - an act named earlier in the sentence was attached across a finite verb («Banken nach FINIG können … (Art. 14 Abs. 1 Bst. a)»).
+- **A citation of an earlier version of the OR** in FIDLEV Art. 109 Abs. 2 Bst. a («in der Fassung vom 16. Dezember 2005 (Art. 652a)») was counted as a current citation of another act. Citations of an earlier version are now neither checked nor counted.
+- **Implicit citations counted twice.** FinfraV Art. 58n Bst. a and b cite «Artikel 73a Absatz 1 Buchstabe b oder c» without naming the act (the basis line names the FinfraG); each target was counted twice. With the two items above, the citations into the project's acts change for three acts: FinfraV 134 → 130, FIDLEG 21 → 20, FIDLEV 101 → 100.
+- **Language comparison.** Repealed articles that one language lists one by one and another as a range («Art. 29a–29f») were reported as structural differences. None of the 15 published acts was affected; 21 such false findings on the new acts were caught.
+
+### Caught before publication
+
+- **Own abbreviation as a prefix.** «KKV-FINMA» was read as the KKV's own abbreviation, so «Artikel 1–55 KKV-FINMA» became internal citations of the KKV.
+- **«i. V. m.»** did not join two citations. In «Art. 15 Abs. 1 Bst. e i. V. m. Art. 120 Abs. 1 KAG», the first was read as internal.
+- **A bare parenthetical** «(Art. 4bis), sowie die BankV» took the act named after the closing bracket.
+- **An act not in force named right after a citation** («… Bst. d BEHV») fell back to an act named earlier in the sentence.
+- **An implicit citation** (an article the citing act lacks, with a basis line naming the act) re-read the whole citation list against the other act, producing 18 false faults for KKV Art. 126f.
+- **Earlier acts of the same name.** ABV-FINMA Art. 1 defines «BankV» as the Bankenverordnung of 17 May 1972; its later «BankV» citations were checked against the BankV of 2014. They are now recorded as citations of the earlier act (2 mechanical findings).
+- **Suffixes beyond «decies».** Art. 126z undecies to tredecies KKV became «126z»; see VERIFICATION.md.
+- **«des neuen Rechts».** In FINMA staff ordinance Art. 42a Abs. 2, «Artikel 15 … sowie Artikel 25 des neuen Rechts» means the ordinance itself as amended; the five citations were read as citations of an unidentified act.
+- **Duplicate deadline.** A date named twice in one paragraph gave two findings with the same id.
+
 ## 2026-12-09
 
 ### In the published structural layer (commits e37a465 to 922f121)

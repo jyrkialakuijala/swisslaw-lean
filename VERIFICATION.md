@@ -29,11 +29,13 @@ recount, which needs the downloaded XML.
 - 100 000 → 100 001 francs (Art. 37a BankG);
 - 12,86 % → 12,80 % (Art. 129 ERV);
 - 25 % → 24 % (Art. 56 GwV-FINMA);
-- a tie of the cantons → acceptance (Art. 142 BV).
+- a tie of the cantons → acceptance (Art. 142 BV);
+- 10 % → 11 % per issuer (Art. 78 KKV);
+- the lump sum of Art. 16 FINMA-GebV from ten institutions instead of more than ten.
 
 For each change it checks that a theorem or test in the same module then fails.
 
-- **Current result:** 8 of 8 caught.
+- **Current result:** 10 of 10 caught.
 - **The first run caught 7 of 8.** Nothing pinned the first day of the summer suspension of Art. 46 BGG, so every edge of the three suspension periods is now tested.
 
 ## Independent recount of the structure
@@ -49,7 +51,7 @@ Per act it compares:
 
 The result is in `results/recount.json`.
 
-**Article counts agree for all 15 acts.** The first run disagreed for ERV and KAG, and the cause was a generator bug. Ranges with letter suffixes kept only their end points: «Art. 18–18c» became 18 and 18c, «Art. 158a–158e» became 158a and 158e, and «Art. 148k–148m» became 148k and 148m. Fixed; see `CORRECTIONS.md`.
+**Article counts agree for all 27 acts.** The first run disagreed for ERV and KAG, and the cause was a generator bug. Ranges with letter suffixes kept only their end points: «Art. 18–18c» became 18 and 18c, «Art. 158a–158e» became 158a and 158e, and «Art. 148k–148m» became 148k and 148m. Fixed; see `CORRECTIONS.md`.
 
 **Paragraph counts.** Apart from the differences below, the generator and the raw XML agree on every act.
 
@@ -60,6 +62,12 @@ The result is in `results/recount.json`.
 | GwG | 189 | 190 | Art. 28 «3 und 4» is two repealed paragraphs |
 
 **Text against XML.** ERV has 211 headings in the text and 212 elements in the XML. The heading «Art 131b» lacks its full stop in the official XML, so the text count misses it. The generator accepts the missing stop.
+
+**KKV Art. 126z tredecies.** When the KKV was added, its text had one heading more than the XML had distinct article ids. Two causes:
+- the generator knew the Latin suffixes only up to «decies», so Art. 126z undecies and 126z duodecies became «126z»;
+- the official XML prints Art. 126z tredecies as «<num>Art. 126z</num><heading><sup>tredecies</sup>Wesentliche Mängel</heading>», with the eId of Art. 126z.
+
+The suffixes now run to «vicies», longest first, and a suffix that the XML puts at the start of the heading is moved back into the number (`stranded_suffix` in `tools/generate.py`).
 
 ## Golden numbers
 
@@ -87,4 +95,6 @@ The second reading is by the same kind of reader as the first, not by a lawyer. 
 
 - That a formal model is the right reading of the statute. The models adopt readings, and each one is stated in its docstring. Theorems prove properties of the model.
 - The classification of norm kinds in `SwissLaw/Gen/Norms.lean`. It is mechanical, from the wording, and serves as an index, not as a claim.
-- External citations whose act could not be identified (76 of 993).
+- External citations whose act could not be identified (53 of 1,547).
+- The list of FINMA's rule-making tasks (`tools/finma_tasks.py`). It is a pattern over the wording; every paragraph it lists is quoted in the views so that it can be judged, but a task worded otherwise («obliegt der FINMA», a passive form not covered) is missed.
+- That a paragraph no FINMA ordinance names is not carried out: FINMA ordinances often rest on provisions without naming them (the KKV-FINMA names only KAG articles), and FINMA also acts by circular, which is outside the collection.

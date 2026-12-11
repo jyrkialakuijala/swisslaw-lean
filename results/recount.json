@@ -118,5 +118,101 @@
   "generatedArticles": 153,
   "paragraphElements": 349,
   "generatedParagraphs": 349
+ },
+ "KKV": {
+  "articleElements": 207,
+  "articleHeadingsInText": 208,
+  "expandedArticles": 231,
+  "generatedArticles": 231,
+  "paragraphElements": 476,
+  "generatedParagraphs": 476
+ },
+ "KKV-FINMA": {
+  "articleElements": 116,
+  "articleHeadingsInText": 116,
+  "expandedArticles": 122,
+  "generatedArticles": 122,
+  "paragraphElements": 292,
+  "generatedParagraphs": 292
+ },
+ "FINIV": {
+  "articleElements": 97,
+  "articleHeadingsInText": 97,
+  "expandedArticles": 97,
+  "generatedArticles": 97,
+  "paragraphElements": 258,
+  "generatedParagraphs": 258
+ },
+ "FINIV-FINMA": {
+  "articleElements": 27,
+  "articleHeadingsInText": 27,
+  "expandedArticles": 27,
+  "generatedArticles": 27,
+  "paragraphElements": 52,
+  "generatedParagraphs": 52
+ },
+ "RelV-FINMA": {
+  "articleElements": 99,
+  "articleHeadingsInText": 99,
+  "expandedArticles": 99,
+  "generatedArticles": 99,
+  "paragraphElements": 165,
+  "generatedParagraphs": 165
+ },
+ "ABV-FINMA": {
+  "articleElements": 18,
+  "articleHeadingsInText": 18,
+  "expandedArticles": 19,
+  "generatedArticles": 19,
+  "paragraphElements": 22,
+  "generatedParagraphs": 22
+ },
+ "FinfraV-FINMA": {
+  "articleElements": 53,
+  "articleHeadingsInText": 53,
+  "expandedArticles": 53,
+  "generatedArticles": 53,
+  "paragraphElements": 120,
+  "generatedParagraphs": 120
+ },
+ "FINMAG-V": {
+  "articleElements": 17,
+  "articleHeadingsInText": 17,
+  "expandedArticles": 17,
+  "generatedArticles": 17,
+  "paragraphElements": 44,
+  "generatedParagraphs": 44
+ },
+ "FINMA-GebV": {
+  "articleElements": 48,
+  "articleHeadingsInText": 48,
+  "expandedArticles": 51,
+  "generatedArticles": 51,
+  "paragraphElements": 79,
+  "generatedParagraphs": 79
+ },
+ "FINMA-PV": {
+  "articleElements": 17,
+  "articleHeadingsInText": 17,
+  "expandedArticles": 17,
+  "generatedArticles": 17,
+  "paragraphElements": 28,
+  "generatedParagraphs": 28
+ },
+ "AOV": {
+  "articleElements": 17,
+  "articleHeadingsInText": 17,
+  "expandedArticles": 17,
+  "generatedArticles": 17,
+  "paragraphElements": 37,
+  "generatedParagraphs": 37
+ },
+ "FINMA-PersV": {
+  "articleElements": 50,
+  "articleHeadingsInText": 50,
+  "expandedArticles": 51,
+  "generatedArticles": 51,
+  "paragraphElements": 126,
+  "generatedParagraphs": 126
  }
 }

@@ -97,6 +97,10 @@ summary { cursor: pointer; color: var(--mute); font-size: .9rem; }
 .tl-dot.now { fill-opacity: 1; }
 .cursor { stroke: var(--ink); stroke-width: 1.5; }
 .wide { overflow-x: auto; }
+.task { border-bottom: 1px solid var(--line); padding: .45rem 0; font-size: .9rem; max-width: 60rem; }
+.task .where { font-weight: 600; }
+.task .by { color: var(--mute); font-size: .82rem; }
+.task q { quotes: "«" "»"; }
 footer { color: var(--mute); font-size: .8rem; padding: 1rem 1.2rem 2rem; }
 @media (max-width: 700px) { .diff .cols { grid-template-columns: 1fr; } }
 </style>
@@ -115,6 +119,7 @@ footer { color: var(--mute); font-size: .8rem; padding: 1rem 1.2rem 2rem; }
   <button role="tab" aria-selected="false" data-tab="timeline">Amendments</button>
   <button role="tab" aria-selected="false" data-tab="cantons">Double majority</button>
   <button role="tab" aria-selected="false" data-tab="revision">Revision</button>
+  <button role="tab" aria-selected="false" data-tab="finma">FINMA tasks</button>
   <a href="index.html">Explorer and calculators</a>
   <a href="findings.html">Findings explorer</a>
   <a href="api.html">Theorems</a>
@@ -206,6 +211,26 @@ footer { color: var(--mute); font-size: .8rem; padding: 1rem 1.2rem 2rem; }
   <p class="src">Art. 192–195 BV with Art. 138–140. Every route ends in the mandatory referendum of the People and
   the Cantons; the double majority is explained on the <a href="#cantons">Double majority</a> tab.</p>
   <div id="r-svg"></div>
+</section>
+<section id="finma" class="hidden">
+  <h2>FINMA's rule-making tasks and its ordinances</h2>
+  <p class="src">Every paragraph of the acts and Federal Council ordinances here in which FINMA is given rules to make
+  («Die FINMA regelt …», «erlässt …», «legt … fest», «kann … vorsehen»), or in which the Federal Council
+  «kann die FINMA ermächtigen». Case-by-case powers («im Einzelfall», «durch Verfügung») are left out. A paragraph is
+  <b>named</b> when a FINMA ordinance in the federal collection gives its article as a legal basis, in its ingress or in
+  the basis line of one of its articles. A paragraph no ordinance names is no error: FINMA may act by circular, or
+  not use a power it «kann» use; and an ordinance may rest on a provision without naming it. The detector reads the
+  wording (tools/finma_tasks.py); each paragraph is quoted so that it can be judged.</p>
+  <div id="m-svg"></div>
+  <div class="controls">
+    <label>Act <select id="m-act"></select></label>
+    <label>Show <select id="m-show"><option value="all">all paragraphs</option><option value="named">named by an ordinance</option><option value="unnamed">named by none</option></select></label>
+    <span id="m-count" class="mute"></span>
+  </div>
+  <div id="m-list"></div>
+  <details><summary>Bases the FINMA ordinances name that give FINMA no rule-making task in their wording</summary>
+  <p class="src">Mostly basis lines that cite the provision an article fills in (a definition, a duty of the institutions)
+  rather than a power. Listed so that the two directions can be compared.</p><div id="m-other" class="wide"></div></details>
 </section>
 </main>
 

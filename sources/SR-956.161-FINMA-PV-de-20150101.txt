@@ -1,0 +1,104 @@
+Finanzmarktprüfverordnung (FINMA-PV), SR 956.161
+Consolidated version of 2015-01-01, rendered from the Fedlex Akoma Ntoso XML
+(https://fedlex.data.admin.ch/eli/cc/2014/708). Footnotes omitted.
+
+956.161
+Finanzmarktprüfverordnung
+(FINMA-PV)
+vom 5. November 2014 (Stand am 1. Januar 2015)
+
+Der Schweizerische Bundesrat,
+gestützt auf die Artikel 24 Absatz 4 und 55 des Finanzmarktaufsichtsgesetzesvom 22. Juni 2007 (FINMAG),
+SR 956.1
+verordnet:
+
+1. Abschnitt: Gegenstand
+
+Art. 1
+Diese Verordnung regelt die Prüfung der Beaufsichtigten nach Artikel 24 Absatz 1 Buchstabe a FINMAG, insbesondere den Inhalt und die Durchführung der Prüfung, die Form der Berichterstattung über die Prüfung sowie die Pflichten der Beaufsichtigten und der Prüfgesellschaften im Zusammenhang mit der Prüfung.
+
+2. Abschnitt: Inhalt der Prüfung
+
+Art. 2 Grundsatz
+1 Geprüft wird, ob die aufsichtsrechtlichen Bestimmungen eingehalten sind und ob die Voraussetzungen bestehen, dass diese auch in absehbarer Zeit eingehalten werden können.
+2 Die Prüfung kann sowohl im Rahmen eines Bewilligungsverfahrens als auch im Rahmen der laufenden Aufsicht erfolgen.
+
+Art. 3 Basisprüfung
+1 Die Eidgenössische Finanzmarktaufsicht (FINMA) regelt pro Aufsichtsbereich die Prüfgebiete, die Prüfperiodizität und die Prüftiefe.
+2 Bei der Prüfung im Rahmen der laufenden Aufsicht entspricht die Prüfperiode grundsätzlich derjenigen der Rechnungsprüfung nach den Grundsätzen der ordentlichen Revision des Obligationenrechts (OR).
+
+Art. 4 Zusatzprüfung
+Erfordern die Risiken oder das Geschäftsmodell einer oder eines Beaufsichtigten die Prüfung zusätzlicher Prüfgebiete, so legt die FINMA diese im Einzelfall fest.
+
+3. Abschnitt: Durchführung der Prüfung
+
+Art. 5 Prüfgrundsätze
+1 Die Prüfung ist mit der Sorgfalt einer ordentlichen und sachkundigen Prüferin oder eines ordentlichen und sachkundigen Prüfers durchzuführen.
+2 Die Prüfgesellschaft ist für die Prüfung verantwortlich. Sie erstellt das Prüfurteil gestützt auf ihre eigene Einschätzung.
+3 Sie darf sich im Rahmen ihrer Prüfhandlungen auf Fakten abstützen, die durch die interne Revision der oder des Beaufsichtigten ermittelt wurden, sofern die Prüfungen der internen Revision hinsichtlich Inhalt, Umfang und Qualität den Anforderungen an die Basisprüfung und den anzuwendenden Prüfgrundsätzen entsprechen.
+4 Die Prüfung ist von der Rechnungsprüfung nach den Grundsätzen der ordentlichen Revision des OR (Rechnungsprüfung) getrennt durchzuführen. Die Prüfgesellschaft kann sich, wo dies zweckmässig ist, auf die Resultate der Rechnungsprüfung abstützen.
+5 Im Übrigen regelt die FINMA die Einzelheiten der anzuwendenden Prüfgrundsätze.
+
+Art. 6 Leitung der Prüfung
+1 Mit der Leitung der Prüfung müssen leitende Prüferinnen oder leitende Prüfer betraut werden, die nach Artikel 9a des Revisionsaufsichtsgesetzes vom 16. Dezember 2005 (RAG) zugelassen sind.
+2 Eine Delegation der Leitung ist ausgeschlossen.
+
+Art. 7 Unvereinbarkeit mit einem Prüfmandat
+1 Unvereinbar mit einem Prüfmandat sind Tätigkeiten von Prüfgesellschaften bei einer oder einem zu prüfenden Beaufsichtigten, die eine objektive Durchführung der Prüfung beeinträchtigen können, insbesondere:
+a. aufsichtsrechtliche Beratungen;
+b. Beratung bei Transaktionen sowie Prüfung und Beurteilung von Transaktionen, die von der FINMA zu bewilligen oder zu genehmigen sind;
+c. Entwicklung und Einführung von Systemen zur Unterstützung von Funktionen in den Bereichen Compliance, Recht, Risikokontrolle, Risikomanagement oder Investmentkontrolle;
+d. Mitwirkung und Beratung bei der Einstellung, der Beförderung oder der Entlassung von Gewährsträgerinnen und Gewährsträgern oder weiteren Personen mit aufsichtsrechtlich relevanten Schlüsselfunktionen, namentlich in den Bereichen Finanzen, Compliance, Risikokontrolle oder interne Revision;
+e. Tätigkeit als verantwortliche Aktuarin oder verantwortlicher Aktuar;
+f. Durchführung der internen Revision.
+2 Eine Prüfgesellschaft, die von einer oder einem Beaufsichtigten mit der Prüfung im Rahmen eines Bewilligungsverfahrens beauftragt worden ist, darf während drei Jahren nach Erteilung der Bewilligung für die betreffende Beaufsichtigte oder den betreffenden Beaufsichtigten keine Prüfung im Rahmen der laufenden Aufsicht durchführen.
+
+Art. 8 Mandatsdauer und Entschädigung
+1 Für die Mandatsdauer der leitenden Prüferinnen und leitenden Prüfer gilt Artikel 730a Absatz 2 OR sinngemäss. Nach Abschluss eines Prüfmandats dürfen leitende Prüferinnen oder leitende Prüfer erst nach einem Unterbruch von drei Jahren wieder auf dem gleichen Mandat tätig werden.
+2 Prüfmandate dürfen nicht pauschal entschädigt werden. Nicht erlaubt ist namentlich die Vereinbarung eines bestimmten Zeitaufwands.
+
+4. Abschnitt: Berichterstattung
+
+Art. 9 Prüfbericht
+1 Der Prüfbericht muss die Resultate der Prüfung umfassend, eindeutig und objektiv darstellen. Die leitende Prüferin oder der leitende Prüfer sowie eine weitere Prüferin oder ein weiterer Prüfer mit Zeichnungsberechtigung bestätigen dies mit ihren Unterschriften.
+2 Der Prüfbericht ist in einer Amtssprache zu verfassen. Ausnahmen bedürfen der Zustimmung der FINMA.
+
+Art. 10 Aufbau des Prüfberichts
+1 Die FINMA regelt den Aufbau des Prüfberichts und bezeichnet die einzureichenden Beilagen.
+2 Der umfassende Revisionsbericht nach Artikel 728b Absatz 1 OR ist der FINMA mit dem Prüfbericht einzureichen. Die FINMA kann hierzu ergänzende Angaben verlangen.
+
+Art. 11 Beanstandungen und Empfehlungen
+1 Stellt die Prüfgesellschaft eine Verletzung aufsichtsrechtlicher Bestimmungen oder der Statuten, Reglemente und Weisungen fest, die aufsichtsrechtlich relevant sind, so hält sie dies in Form einer Beanstandung fest. Sie hält zudem fest, ob die Verletzung bereits behoben ist.
+2 Stösst die Prüfgesellschaft auf Schwachstellen oder Anzeichen, dass aufsichtsrechtliche Bestimmungen in absehbarer Zeit nicht eingehalten werden können, so gibt sie eine Empfehlung ab.
+
+Art. 12 Fristen
+Die Fristen für die Berichterstattung werden von der FINMA geregelt.
+
+5. Abschnitt: Pflichten der Beaufsichtigten und der Prüfgesellschaften
+
+Art. 13 Pflichten der Beaufsichtigten
+1 Die Wahl und der Wechsel einer Prüfgesellschaft sind der FINMA unverzüglich mitzuteilen.
+2 Alle Beaufsichtigten, die derselben Gruppe oder demselben Konglomerat angehören, müssen für die Prüfung die gleiche oder eine dem gleichen Netzwerk angehörende Prüfgesellschaft beauftragen. In begründeten Fällen kann die FINMA Ausnahmen gestatten.
+3 Die Beaufsichtigten stellen den Prüfgesellschaften die Berichte ihrer internen Revision rechtzeitig zu.
+
+Art. 14 Pflichten der Prüfgesellschaften
+1 Die Prüfgesellschaften melden der FINMA einmal jährlich die Mandate der leitenden Prüferinnen und leitenden Prüfer, aufgeteilt nach Beaufsichtigten.
+2 Sie melden der FINMA einmal jährlich den Aufwand und das den Beaufsichtigten verrechnete Honorar für Revisionsdienstleistungen nach Artikel 2 Buchstabe a RAG sowie für prüfungsfremde Dienstleistungen.
+3 Bei einem Wechsel der Prüfgesellschaft gewährt die bisherige Prüfgesellschaft ihrer Nachfolgerin Einsicht in die Prüfdokumentation.
+4 Werden bei einer oder einem Beaufsichtigten nach Artikel 3 FINMAG Revisionsdienstleistungen nach Artikel 2 Buchstabe a RAG gleichzeitig von mehreren Revisionsunternehmen erbracht, so informieren die Unternehmen einander über die Ergebnisse ihrer Revisionsdienstleistungen.
+
+6. Abschnitt: Schlussbestimmungen
+
+Art. 15 Aufhebung eines anderen Erlasses
+Die Finanzmarktprüfverordnung vom 15. Oktober 2008 wird aufgehoben.
+
+Art. 16 Änderung anderer Erlasse
+Die Änderung anderer Erlasse wird im Anhang geregelt.
+
+Art. 17 Inkrafttreten
+Diese Verordnung tritt am 1. Januar 2015 in Kraft.
+
+(Art. 16)
+Änderung anderer Erlasse
+Die nachstehenden Erlasse werden wie folgt geändert:
+…

@@ -1,14 +1,14 @@
 {
-  "acts": 15,
-  "articles": 1836,
-  "subdivisions": 7558,
-  "internalCitations": 1152,
-  "externalCitations": 993,
-  "externalCitationsActIdentified": 917,
-  "citationsIntoFormalizedActs": 659,
-  "delegations": 522,
-  "definedTerms": 31,
-  "amendmentEvents": 1058,
+  "acts": 27,
+  "articles": 2637,
+  "subdivisions": 10721,
+  "internalCitations": 1580,
+  "externalCitations": 1549,
+  "externalCitationsActIdentified": 1496,
+  "citationsIntoFormalizedActs": 1145,
+  "delegations": 1081,
+  "definedTerms": 52,
+  "amendmentEvents": 1375,
   "coverage": {
     "BV": {
       "modelled": 65,
@@ -69,11 +69,59 @@
     "FinfraV": {
       "modelled": 17,
       "inForce": 813
+    },
+    "KKV": {
+      "modelled": 12,
+      "inForce": 961
+    },
+    "KKV-FINMA": {
+      "modelled": 0,
+      "inForce": 537
+    },
+    "FINIV": {
+      "modelled": 0,
+      "inForce": 556
+    },
+    "FINIV-FINMA": {
+      "modelled": 0,
+      "inForce": 110
+    },
+    "RelV-FINMA": {
+      "modelled": 0,
+      "inForce": 356
+    },
+    "ABV-FINMA": {
+      "modelled": 0,
+      "inForce": 53
+    },
+    "FinfraV-FINMA": {
+      "modelled": 0,
+      "inForce": 254
+    },
+    "FINMAG-V": {
+      "modelled": 0,
+      "inForce": 58
+    },
+    "FINMA-GebV": {
+      "modelled": 9,
+      "inForce": 190
+    },
+    "FINMA-PV": {
+      "modelled": 0,
+      "inForce": 40
+    },
+    "AOV": {
+      "modelled": 0,
+      "inForce": 76
+    },
+    "FINMA-PersV": {
+      "modelled": 0,
+      "inForce": 159
     }
   },
   "findings": {
     "proved": {
-      "reference": 7,
+      "reference": 17,
       "numbering": 0,
       "wording": 2,
       "logic": 35,
@@ -81,10 +129,10 @@
     },
     "mechanical": {
       "reference": 0,
-      "numbering": 14,
+      "numbering": 16,
       "wording": 1,
       "logic": 0,
-      "outdated": 12
+      "outdated": 20
     },
     "reading": {
       "reference": 1,

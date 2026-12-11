@@ -36,11 +36,26 @@ OUTDATED_TERMS = [
     (r"\bentmündigt|Entmündigung|Vormundschaftsbehörde|\bbevormundet",
      "guardianship terms, replaced by the adult protection law in force since 1 January 2013"),
 ]
+def cite_path(path):
+    """«2/a» → « Abs. 2 Bst. a»; a number after a letter is a Ziffer."""
+    out, letter = [], False
+    for p in path.split("/") if path else []:
+        if p[0].isdigit():
+            out.append(("Ziff. " if letter else "Abs. ") + p)
+        else:
+            out.append("Bst. " + p)
+            letter = True
+    return "".join(" " + x for x in out)
+
+
+# The fault codes of `Ref.check`, in words.
+FAULT_WORDS = {"repealed": "the provision cited is repealed", "noArticle": "no such article",
+               "noSubdivision": "the article has no such subdivision"}
 TRANSITIONAL = re.compile(r"Übergangsbestimmung|Übergangsrecht|Übergangsfrist")
 DEADLINE = re.compile(r"(?:bis (?:zum|spätestens)?|spätestens (?:am|bis)?|innert[^.;]{0,40}?bis)\s*" + DATE.pattern)
 
-BASE_LETTER = re.compile(r"^([a-z])(?:bis|ter|quater|quinquies|sexies|septies|octies|novies|decies)?$")
-BASE_NUM = re.compile(r"^(\d+)(?:bis|ter|quater|quinquies|sexies|septies|octies|novies|decies|[a-z])?$")
+BASE_LETTER = re.compile(r"^([a-z])(?:" + "|".join(g.SUFFIXES) + r")?$")
+BASE_NUM = re.compile(r"^(\d+)(?:" + "|".join(g.SUFFIXES) + r"|[a-z])?$")
 
 
 def numbering_gaps(art):
@@ -102,9 +117,11 @@ def mechanical(acts):
                                      "basis": "mechanical", "act": ab, "site": site,
                                      "summary": f"«{m.group(0)}»: {why}."})
                 if transitional or TRANSITIONAL.search(a.heading or "") or (ab == "BV" and a.id in ("196", "197")):
+                    seen = set()  # a date named twice in one subdivision is one finding
                     for m in DEADLINE.finditer(words):
                         d = iso(re.search(DATE, m.group(0)))
-                        if d < act["version"]:
+                        if d < act["version"] and d not in seen:
+                            seen.add(d)
                             rows.append({"id": f"{ab}-{site}-deadline-{d}", "family": "outdated",
                                          "basis": "mechanical", "act": ab, "site": site,
                                          "summary": f"Transitional deadline «{g.norm_space(m.group(0))}» "
@@ -163,7 +180,7 @@ def main():
             mod = g.lean_ident(r["act"])
             rows.append({"id": f"{r['act']}-{r['site']}-ref", "family": "reference", "basis": "proved",
                          "act": r["act"], "site": r["site"], "theorem": f"Gen.{mod}.ref_faults",
-                         "summary": f"«{r['citation']}»: {r['fault']}."})
+                         "summary": f"«{r['citation']}»: {FAULT_WORDS.get(r['fault'], r['fault'])}."})
     # Cross-act citation faults: proved by the CrossRefs theorems.
     links = json.loads((ROOT / "docs" / "data" / "links.json").read_text())
     for x in links["crossFaults"]:
@@ -172,8 +189,15 @@ def main():
         rows.append({"id": f"{x['site'].replace(':', '-')}-to-{x['act']}-{x['art']}-{x['path']}",
                      "family": "reference", "basis": "proved", "act": x["site"].split(":")[0],
                      "site": x["site"].split(":", 1)[1], "theorem": f"Gen.CrossRefs.into{mod}_faults",
-                     "summary": f"«{x['text']}» cites Art. {x['art']}{' ' + x['path'] if x['path'] else ''} "
-                                f"{x['act']}: {x['fault']}."})
+                     "summary": f"«{x['text']}» cites Art. {x['art']}{cite_path(x['path'])} "
+                                f"{x['act']}: {FAULT_WORDS.get(x['fault'], x['fault'])}."})
+    # Citations of an earlier act of the same name (tools/enrich.py, Names.dated_other).
+    for x in links.get("earlierActs", []):
+        cur = re.search(r"vom (\d{1,2}\. \w+ \d{4})", x["currentTitle"])
+        rows.append({"id": f"{x['act']}-{x['site']}-earlier-act", "family": "outdated", "basis": "mechanical",
+                     "act": x["act"], "site": x["site"],
+                     "summary": f"«{x['text']}» cites the {x['named']}; the {x['current']} in force is the one of "
+                                f"{cur.group(1) if cur else x['currentTitle']}."})
     # Every curated finding has a recorded second reading (data/verify/<id>.json);
     # a reading finding without one, or with a disputed one, is refused.
     for r in curated:

@@ -762,6 +762,65 @@ async function main() {
       arrow("M460,474 L460,498");
       $("r-svg").replaceChildren(svg);
     },
+
+    // ------------------------------------------------------------ 8. FINMA tasks
+    async finma() {
+      const d = await load("finma");
+      const acts = [...new Set(d.clauses.map((c) => c.act))];
+      // Bars: per act, paragraphs named by an ordinance and named by none.
+      const W = 640, L = 92, R = 60, RH = 20, T = 20, H = T + acts.length * RH + 6;
+      const max = Math.max(...acts.map((a) => d.clauses.filter((c) => c.act === a).length));
+      const step = niceStep(max);
+      const top = Math.ceil(max / step) * step;
+      const x = (v) => L + (v / top) * (W - L - R);
+      const svg = S("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "FINMA rule-making paragraphs per act, named by an ordinance or not" });
+      const grid = S("g", { class: "grid" });
+      for (let v = 0; v <= top; v += step) grid.append(S("line", { x1: x(v), x2: x(v), y1: T - 4, y2: H - 2 }),
+        S("text", { x: x(v), y: 12, "text-anchor": "middle", class: "mute", "font-size": 10 }, String(v)));
+      svg.append(grid);
+      acts.forEach((a, i) => {
+        const y = T + i * RH, cs = d.clauses.filter((c) => c.act === a);
+        const named = cs.filter((c) => c.by.length).length, none = cs.length - named;
+        svg.append(S("text", { x: L - 6, y: y + 13, "text-anchor": "end", "font-size": 11 }, a));
+        const r1 = S("rect", { x: x(0), y: y + 3, width: Math.max(x(named) - x(0) - 1, named ? 1 : 0), height: RH - 6, rx: 1.5, fill: "var(--s1)", tabindex: 0 });
+        const r2 = S("rect", { x: x(named), y: y + 3, width: Math.max(x(cs.length) - x(named) - 1, none ? 1 : 0), height: RH - 6, rx: 1.5, fill: "var(--q1)", tabindex: 0 });
+        for (const r of [r1, r2]) {
+          hover(r, `<b>${a}</b><br>${cs.length} paragraph${cs.length > 1 ? "s" : ""} with a FINMA task<br>${named} named by a FINMA ordinance, ${none} by none`);
+          r.style.cursor = "pointer";
+          r.addEventListener("click", () => { $("m-act").value = a; draw(); });
+        }
+        svg.append(r1, r2, S("text", { x: x(cs.length) + 4, y: y + 13, "font-size": 10.5, class: "mute" }, `${named} / ${cs.length}`));
+      });
+      svg.style.maxWidth = "760px";
+      $("m-svg").replaceChildren(el("div", { class: "legend" },
+        el("span", { style: "--c:var(--s1)" }, "named by a FINMA ordinance"), el("span", { style: "--c:var(--q1)" }, "named by none")), svg);
+      $("m-act").replaceChildren(el("option", { value: "" }, "All acts"), ...acts.map((a) => el("option", { value: a }, a)));
+      if (acts.includes(pending.finma)) $("m-act").value = pending.finma;
+      const cite = (act, site) => {
+        const [art, ...p] = site.split("/");
+        return `Art. ${art}${p.length ? " Abs. " + p.join(" ") : ""} ${act}`;
+      };
+      const draw = () => {
+        const a = $("m-act").value, show = $("m-show").value;
+        const cs = d.clauses.filter((c) => (!a || c.act === a) && (show === "all" || (show === "named") === (c.by.length > 0)));
+        $("m-count").textContent = `${cs.length} paragraph${cs.length === 1 ? "" : "s"}`;
+        $("m-list").replaceChildren(...cs.map((c) => {
+          const ords = [...new Set(c.by.map((b) => b.ordinance))];
+          return el("div", { class: "task" },
+            el("div", {}, el("a", { class: "where", href: `index.html#${c.act}/${encodeURIComponent(c.site.split("/")[0])}` }, cite(c.act, c.site)),
+              c.heading ? " " + c.heading : "", el("span", { class: "badge" }, c.kind === "rules" ? "FINMA makes rules" : "Federal Council may authorise FINMA")),
+            el("div", {}, el("q", {}, c.sentence)),
+            el("div", { class: "by" }, ords.length
+              ? "Named as basis by " + ords.map((o) => `${o} (${c.by.filter((b) => b.ordinance === o).map((b) => b.where === "Ingress" ? "ingress" : b.where).filter((v, i, xs) => xs.indexOf(v) === i).join(", ")})`).join("; ")
+              : "Named as basis by no FINMA ordinance in the federal collection."));
+        }));
+      };
+      $("m-act").onchange = $("m-show").onchange = draw;
+      draw();
+      const row = (cells, th) => el("tr", {}, ...cells.map((v) => el(th ? "th" : "td", {}, String(v))));
+      $("m-other").replaceChildren(el("table", { class: "data" }, row(["FINMA ordinance", "Where", "Cites"], true),
+        ...d.otherBases.map((b) => row([b.ordinance, b.where === "Ingress" ? "ingress" : b.where, `Art. ${b.art}${b.path ? " " + b.path : ""} ${b.act}`]))));
+    },
   };
 
   function niceStep(max) {

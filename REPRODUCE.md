@@ -9,7 +9,7 @@ python3 -I tools/fetch.py --lang FRA   # French, for the language comparison
 python3 -I tools/fetch.py --lang ITA   # Italian
 python3 -I tools/fetch.py --history 3  # the three previous versions of each act
 python3 -I tools/srindex.py            # index of the collection in force -> .cache/sr-index.json
-tools/pipeline.sh                      # generate, enrich, compare, norms, findings, sources, results
+tools/pipeline.sh                      # generate, enrich, compare, norms, findings, FINMA tasks, sources, results, explorer
 lake build
 lake exe vectors > docs/data/vectors.json
 lake exe api > docs/data/api.json

@@ -20,13 +20,34 @@ FIDLEG,Art. 3 e,Kundenberaterinnen und -berater,4,3
 FIDLEG,Art. 3 f,Emittenten,21,20
 FIDLEG,Art. 3 g,Angebot,26,31
 FIDLEG,Art. 3 i,Ersteller,6,1
-FinfraG,Art. 2 b,Effekten,90,76
+FinfraG,Art. 2 b,Effekten,90,95
 FinfraG,Art. 2 bbis,Distributed Ledger Technology-Effekten (DLT-Effekten),0,0
 FinfraG,Art. 2 c,Derivate oder Derivatgeschäfte,0,0
-FinfraG,Art. 2 d,Teilnehmer,133,75
+FinfraG,Art. 2 d,Teilnehmer,133,79
 FinfraG,Art. 2 f,Kotierung,6,3
 FinfraG,Art. 2 g,Abrechnung (Clearing),0,0
 FinfraG,Art. 2 h,Abwicklung (Settlement),0,0
 FinfraG,Art. 2 j,Insiderinformation,9,5
-FinfraG,Art. 26 a,Handelsplatz,53,44
-FinfraG,Art. 26 b,Börse,27,15
+FinfraG,Art. 26 a,Handelsplatz,53,55
+FinfraG,Art. 26 b,Börse,27,41
+KKV-FINMA,Art. 10 a,Pensionsgeschäft,26,0
+KKV-FINMA,Art. 10 b,Repo,29,0
+KKV-FINMA,Art. 10 c,Reverse Repo,12,0
+KKV-FINMA,Art. 10 d,Repo-Zins,2,0
+KKV-FINMA,Art. 23 e,Kontraktgrösse,2,0
+KKV-FINMA,Art. 23 g,OTC (over-the-counter),0,0
+KKV-FINMA,Art. 23 i,Gesamtengagement,18,0
+KKV-FINMA,Art. 23 j,Brutto-Gesamtengagement aus Derivaten,2,0
+KKV-FINMA,Art. 23 k,Netto-Gesamtengagement aus Derivaten,1,0
+KKV-FINMA,Art. 23 l,Hebelwirkung,11,0
+RelV-FINMA,Art. 2 a,Positionen,5,0
+RelV-FINMA,Art. 2 b,Aufwände,4,0
+RelV-FINMA,Art. 2 c,Erträge,4,0
+RelV-FINMA,Art. 2 e,Finanzinstrumente,20,0
+RelV-FINMA,Art. 2 f,Handelsgeschäfte,13,0
+RelV-FINMA,Art. 2 g,Fair Value,19,0
+RelV-FINMA,Art. 2 i,Beteiligungen mit bedeutendem Einfluss,3,0
+RelV-FINMA,Art. 2 j,Netto-Marktwert,5,0
+RelV-FINMA,Art. 2 k,Nutzwert,3,0
+RelV-FINMA,Art. 2 m,Wertbeeinträchtigung,9,0
+RelV-FINMA,Art. 2 n,Mitarbeiterbeteiligungspläne,5,0

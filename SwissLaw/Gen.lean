@@ -14,3 +14,15 @@ import SwissLaw.Gen.FIDLEV
 import SwissLaw.Gen.KAG
 import SwissLaw.Gen.FinfraG
 import SwissLaw.Gen.FinfraV
+import SwissLaw.Gen.KKV
+import SwissLaw.Gen.KKV_FINMA
+import SwissLaw.Gen.FINIV
+import SwissLaw.Gen.FINIV_FINMA
+import SwissLaw.Gen.RelV_FINMA
+import SwissLaw.Gen.ABV_FINMA
+import SwissLaw.Gen.FinfraV_FINMA
+import SwissLaw.Gen.FINMAG_V
+import SwissLaw.Gen.FINMA_GebV
+import SwissLaw.Gen.FINMA_PV
+import SwissLaw.Gen.AOV
+import SwissLaw.Gen.FINMA_PersV

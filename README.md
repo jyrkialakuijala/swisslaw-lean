@@ -64,7 +64,7 @@ Python, the golden numbers and the mutation test. How to regenerate the structur
 the folder (`python3 -m http.server -d docs`) or publish it with GitHub Pages
 from `/docs`.
 
-- **Explore the acts.** For each of the 15 acts, the page shows its articles
+- **Explore the acts.** For each of the 27 acts, the page shows its articles
   and their subdivisions, the citations each article makes and receives, and
   the citation faults, with a link to the text on Fedlex. Deep links take the
   form `index.html#FINMAG/59`.
@@ -80,14 +80,16 @@ on the same inputs. CI fails if the vectors are stale or if a single case
 disagrees.
 
 [`docs/views.html`](docs/views.html) holds the views:
-- the citation graph between the 15 acts;
+- the citation graph between the 27 acts;
 - a treemap of each act coloured by formal coverage, with a table per act;
 - the findings by act, family and basis, as counts or rate per 1 000 subdivisions;
 - a word-level diff viewer between consolidated versions, which marks the
   changes that touch formalized provisions;
 - an animated timeline of amendments;
 - a canton tile cartogram of the double majority, with the 11½ : 11½ tie;
-- a diagram of the revision routes of Art. 192–195 BV.
+- a diagram of the revision routes of Art. 192–195 BV;
+- FINMA's rule-making tasks and the FINMA ordinances that name them (see
+  below).
 
 [`docs/findings.html`](docs/findings.html) walks through the findings one at a
 time: filter by act, family and basis, or search; each finding shows the
@@ -122,6 +124,23 @@ it does not account for:
   in the law by the rule they would make as legislator, guided by established
   doctrine and case law. Where a definition here adopts one reading of a
   provision, its doc comment says so.
+
+### FINMA's own rules
+
+All FINMA ordinances in force in the federal collection are included: the
+GwV-FINMA, KKV-FINMA, FINIV-FINMA, RelV-FINMA, ABV-FINMA and FinfraV-FINMA,
+with the Federal Council ordinances above them (KKV, FINIV) and FINMA's own
+framework: the ordinance to the FINMAG, FINMA-GebV, FINMA-PV, AOV and the
+FINMA staff ordinance. «FINMAG-V» and «FINMA-PersV» are this project's labels;
+the two ordinances have no official abbreviation. The pension regulation of
+FINMA's staff (VR-FINMA) is in the collection only by reference, as a PDF in
+the Federal Gazette, and is not included.
+
+FINMA's circulars (*Rundschreiben*) are not included. They are not in the
+federal collection, they are published as PDF without the structure the
+generator reads, and they state supervisory practice rather than law. The
+map of FINMA's tasks below shows where they matter: most of what the ERV and
+the LiqV ask FINMA to regulate is named by no FINMA ordinance.
 
 ## Use alongside internal protocols
 
@@ -283,6 +302,18 @@ Some findings, with the theorem that proves each:
 - **FINIG Art. 6.** The licence cascade has no top element
   (`FINIG.Licence.no_top`).
 
+- **FINMA ordinances and the ordinances under them.**
+  - FINMA-GebV Art. 3 Abs. 1 Bst. a and abis cite FINMAG Art. 15 Abs. 2
+    Bst. a for the banks' supervisory area; that letter is repealed.
+  - FINIV Art. 90 applies «Artikel 24 BankG» to fund management companies
+    and securities firms; BankG Art. 24 has been repealed since 2023 at the
+    latest.
+  - ABV-FINMA Art. 2 Abs. 3 cites BankG Art. 23sexies, repealed; its
+    Art. 1 defines «BankV» as the Bankenverordnung of 17 May 1972, which
+    the BankV of 30 April 2014 replaced.
+
+  The first three are proved in `Gen.CrossRefs`; the last is mechanical.
+
 All findings: [results/findings.csv](results/findings.csv), one by one in the
 [findings explorer](https://jyrkialakuijala.github.io/swisslaw-lean/findings.html),
 and as charts in [docs/views.html](docs/views.html#findings).
@@ -296,35 +327,49 @@ Consolidated versions as listed by Fedlex on 9 December 2026. The data is in
 [results/swisslaw.sqlite](results/swisslaw.sqlite); see
 [results/SCHEMA.md](results/SCHEMA.md).
 
-| Act | SR | Version | Articles | Subdivisions | Internal citations | Failing | Citations of other acts | into the 15 acts |
+| Act | SR | Version | Articles | Subdivisions | Internal citations | Failing | Citations of other acts | into the 27 acts |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | BV | 101 | 2024-03-03 | 232 | 832 | 40 | 0 | 4 | 0 |
-| FINMAG | 956.1 | 2025-04-01 | 82 | 321 | 39 | 2 | 29 | 10 |
+| FINMAG | 956.1 | 2025-04-01 | 82 | 321 | 40 | 2 | 28 | 10 |
 | BankG | 952.0 | 2026-10-01 | 117 | 433 | 58 | 0 | 66 | 3 |
 | BankV | 952.02 | 2025-01-01 | 101 | 416 | 46 | 0 | 126 | 110 |
-| ERV | 952.03 | 2025-01-24 | 232 | 1,078 | 316 | 0 | 47 | 24 |
+| ERV | 952.03 | 2025-01-24 | 232 | 1,078 | 318 | 0 | 45 | 24 |
 | LiqV | 952.06 | 2025-01-01 | 68 | 295 | 52 | 0 | 17 | 15 |
-| GwG | 955.0 | 2026-10-01 | 72 | 376 | 104 | 0 | 89 | 23 |
+| GwG | 955.0 | 2026-10-01 | 72 | 376 | 105 | 0 | 88 | 23 |
 | GwV | 955.01 | 2026-10-01 | 39 | 224 | 19 | 0 | 86 | 63 |
 | GwV-FINMA | 955.033.0 | 2023-01-01 | 88 | 367 | 62 | 0 | 70 | 63 |
 | FINIG | 954.1 | 2026-10-01 | 78 | 244 | 31 | 0 | 37 | 31 |
-| FIDLEG | 950.1 | 2026-10-01 | 96 | 415 | 71 | 0 | 29 | 21 |
-| FIDLEV | 950.11 | 2022-01-01 | 112 | 471 | 13 | 0 | 118 | 101 |
-| KAG | 951.31 | 2026-10-01 | 191 | 565 | 104 | 0 | 92 | 34 |
+| FIDLEG | 950.1 | 2026-10-01 | 96 | 415 | 72 | 0 | 28 | 20 |
+| FIDLEV | 950.11 | 2022-01-01 | 112 | 471 | 13 | 0 | 117 | 100 |
+| KAG | 951.31 | 2026-10-01 | 191 | 565 | 130 | 0 | 66 | 34 |
 | FinfraG | 958.1 | 2024-02-01 | 175 | 740 | 121 | 0 | 44 | 27 |
-| FinfraV | 958.11 | 2025-01-01 | 153 | 781 | 76 | 0 | 139 | 134 |
-| **All** | | | **1,836** | **7,558** | **1,152** | **2** | **993** | **659** |
+| FinfraV | 958.11 | 2025-01-01 | 153 | 781 | 76 | 0 | 139 | 130 |
+| KKV | 951.311 | 2025-11-25 | 231 | 923 | 134 | 0 | 137 | 107 |
+| KKV-FINMA | 951.312 | 2021-01-01 | 122 | 520 | 59 | 0 | 62 | 50 |
+| FINIV | 954.11 | 2025-01-01 | 97 | 539 | 19 | 0 | 217 | 194 |
+| FINIV-FINMA | 954.111 | 2021-01-01 | 27 | 100 | 4 | 0 | 18 | 16 |
+| RelV-FINMA | 952.024.1 | 2020-01-01 | 99 | 306 | 91 | 0 | 9 | 8 |
+| ABV-FINMA | 952.111 | 2015-01-01 | 19 | 47 | 0 | 0 | 10 | 8 |
+| FinfraV-FINMA | 958.111 | 2023-02-01 | 53 | 239 | 52 | 0 | 59 | 58 |
+| FINMAG-V | 956.11 | 2020-02-01 | 17 | 55 | 10 | 0 | 10 | 9 |
+| FINMA-GebV | 956.122 | 2024-03-01 | 51 | 176 | 7 | 0 | 36 | 27 |
+| FINMA-PV | 956.161 | 2015-01-01 | 17 | 34 | 0 | 0 | 7 | 2 |
+| AOV | 956.134 | 2020-01-01 | 17 | 72 | 2 | 0 | 21 | 13 |
+| FINMA-PersV | 956.121 | 2015-07-01 | 51 | 152 | 19 | 0 | 2 | 0 |
+| **All** | | | **2,637** | **10,721** | **1,580** | **2** | **1,549** | **1,145** |
 
 The other-act citations break down as follows:
 
 | Citations of other acts | Count |
 | --- | ---: |
-| all | 993 |
-| act identified | 917 |
-| into the 15 acts, checked in `Gen.CrossRefs` | 659 |
+| all | 1,549 |
+| act identified | 1,496 |
+| into the 27 acts, checked in `Gen.CrossRefs` | 1,145 |
 
-The ordinances name 522 delegation norms in their preambles and
-basis lines; all of them exist.
+The ordinances name 1,081 delegation norms in their preambles and basis
+lines. Six do not resolve: the KKV basis lines of Art. 36, 40, 85 and 133
+cite KAG provisions repealed or reworded before 2020, and the KKV-FINMA
+ingress cites an Art. 128 Abs. 2 KAG that does not exist.
 
 ### Rules
 
@@ -348,6 +393,8 @@ basis lines; all of them exist.
 | `SwissLaw.FIDLEG.Clients`, `.Conduct` | FIDLEG Art. 3–20: client segments, opting, tests, information duties |
 | `SwissLaw.FIDLEG.Prospectus`, `.Payments` | FIDLEG Art. 25–26, 35–59: conflicts and third-party payments, prospectus and key information document |
 | `SwissLaw.KAG.QualifiedInvestors` | KAG Art. 10 |
+| `SwissLaw.KAG.Diversification` | KKV Art. 78, 82, 83: risk spreading of securities funds; at least 16 issuers, 5 for an index fund |
+| `SwissLaw.FINMAG.Levy` | FINMA-GebV Art. 8, 9, 13, 16: hourly rate, surcharge, refund threshold, base levy |
 | `SwissLaw.FINMAG.Supervision` | FINMAG Art. 3, 29–37: supervised persons, measures |
 | `SwissLaw.FINIG.Cascade`, `.Capital` | FINIG Art. 6, 11, 22–24: licence cascade, de minimis, capital |
 | `SwissLaw.FinfraG.Holdings` | FinfraG Art. 120, 125, 135, 136, 163: disclosure, mandatory offer, opting up and out |
@@ -365,7 +412,23 @@ Not yet covered in meaning:
 - in the Constitution: fundamental rights (Art. 7–36), the division of powers
   (Art. 42–135), the Federal Council and the courts (Art. 174–191c);
 - the FIDLEV;
-- most of the KAG and the FinfraV.
+- most of the KAG and the FinfraV;
+- the FINMA ordinances other than the GwV-FINMA thresholds, and FINMA's
+  circulars, which are outside the collection.
+
+### FINMA's tasks
+
+`tools/finma_tasks.py` lists every paragraph of the acts and Federal Council
+ordinances that gives FINMA rules to make («Die FINMA regelt …», «erlässt
+…», «legt … fest», «kann … vorsehen») or by which the Federal Council «kann
+die FINMA ermächtigen». Case-by-case powers are left out. For each, it notes
+whether a FINMA ordinance names that article as its legal basis
+(`SwissLaw/Gen/FinmaTasks.lean`, [views](docs/views.html#finma)). 141
+paragraphs give FINMA such a task; FINMA ordinances name 34 of them. None of
+the 50 in the ERV and 26 in the LiqV is named. A paragraph no ordinance names
+is no error: FINMA may act by circular or not use a power at all. The staff
+ordinance is left out of this map: the rules it asks FINMA to make are
+internal staff regulations, which no ordinance names.
 
 ## Project
 

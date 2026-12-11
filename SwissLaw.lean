@@ -7,6 +7,7 @@ import SwissLaw.Kernel.Faults
 import SwissLaw.Gen
 import SwissLaw.Gen.CrossRefs
 import SwissLaw.Gen.Norms
+import SwissLaw.Gen.FinmaTasks
 import SwissLaw.BV.Assembly
 import SwissLaw.BV.Cantons
 import SwissLaw.BV.Examples
@@ -31,12 +32,14 @@ import SwissLaw.FIDLEG.Payments
 import SwissLaw.FIDLEG.Prospectus
 import SwissLaw.FINIG.Capital
 import SwissLaw.FINIG.Cascade
+import SwissLaw.FINMAG.Levy
 import SwissLaw.FINMAG.Supervision
 import SwissLaw.FinfraG.Derivatives
 import SwissLaw.FinfraG.Holdings
 import SwissLaw.FinfraG.MarketAbuse
 import SwissLaw.GwG.DueDiligence
 import SwissLaw.GwG.Reporting
+import SwissLaw.KAG.Diversification
 import SwissLaw.KAG.QualifiedInvestors
 import SwissLaw.LiqV.Ratios
 import SwissLaw.Penal.Table

@@ -29,6 +29,10 @@ MUTATIONS = [
      "(d.month == 7 && d.day ≥ 16)", "summer suspension from 16 July (Art. 46 BGG)"),
     ("SwissLaw/Time.lean", "t + 2 == e || t == e + 1",
      "t + 3 == e || t == e + 1", "Good Friday on Thursday"),
+    ("SwissLaw/KAG/Diversification.lean", "def art78abs1 (h : Holdings) : Bool := h.all (· ≤ pct 10)",
+     "def art78abs1 (h : Holdings) : Bool := h.all (· ≤ pct 11)", "11 % per issuer (Art. 78 KKV)"),
+    ("SwissLaw/FINMAG/Levy.lean", "if banks + firms > 10 then 150000",
+     "if banks + firms ≥ 10 then 150000", "lump sum from ten institutions (Art. 16 FINMA-GebV)"),
 ]
 
 

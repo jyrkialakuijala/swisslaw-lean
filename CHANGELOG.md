@@ -3,12 +3,52 @@
 Versions are tagged in git. Each names the consolidated versions of the source
 texts it was built from (`tools/acts.json`).
 
-## Unreleased
+## v0.3.0 — 2026-12-11
 
-- Findings explorer (`docs/findings.html`, data from `tools/explore.py`): every
-  finding with its article text, theorem, detector and second reading; filters,
-  search, keyboard navigation and a link per finding. The bars of the findings
-  chart in `views.html` open it. CI checks its data is current.
+Sources added: KKV 2025-11-25; KKV-FINMA 2021-01-01; FINIV 2025-01-01;
+FINIV-FINMA 2021-01-01; RelV-FINMA 2020-01-01; ABV-FINMA 2015-01-01;
+FinfraV-FINMA 2023-02-01; the ordinance to the FINMAG 2020-02-01; FINMA-GebV
+2024-03-01; FINMA-PV 2015-01-01; AOV 2020-01-01; FINMA staff ordinance
+2015-07-01. The 15 earlier sources are unchanged.
+
+**FINMA's rules**
+- Every FINMA ordinance in force in the federal collection, with the Federal
+  Council ordinances above them and FINMA's own framework, including its staff
+  ordinance: 27 acts in all.
+  Structure, citations, delegations, languages, versions, findings and the
+  explorer cover them like the others.
+- FINMA's rule-making tasks (`tools/finma_tasks.py`, `SwissLaw/Gen/FinmaTasks.lean`,
+  a new tab in `views.html`): 141 paragraphs give FINMA rules to make; FINMA
+  ordinances name 34 of them as their basis.
+- FINMA circulars are not included (README, «FINMA's own rules»).
+
+**Meaning layer**
+- `SwissLaw.KAG.Diversification` (KKV Art. 78, 82, 83): a fully invested
+  securities fund holds at least 16 issuers, an index fund at least 5, a fund
+  in public issuers at least 3; each bound is attained.
+- `SwissLaw.FINMAG.Levy` (FINMA-GebV Art. 8, 9, 13, 16): hourly rate,
+  surcharge, refund threshold, and the base levy for groups of banks.
+
+**Findings** (99, from 79): 10 proved citation faults in the new acts (among
+them FINMA-GebV citing a repealed letter of FINMAG Art. 15, FINIV Art. 90
+applying a repealed BankG Art. 24, and KKV basis lines citing KAG provisions
+gone before 2020); 2 citations of the Bankenverordnung of 1972 in ABV-FINMA;
+6 spent transitional deadlines; 2 structural differences of the Italian
+ABV-FINMA. Summaries of citation faults now say what is wrong in words.
+
+**Corrections** (CORRECTIONS.md): the citation resolver, the language
+comparison and the article suffixes. For the 15 earlier acts, 31 citations
+moved from «other act» to «own act» and one citation of an earlier version is
+no longer counted. Their 79 findings are the same as in v0.2.0.
+
+**Findings explorer** (`docs/findings.html`, data from `tools/explore.py`):
+every finding with its text, theorem, detector and second reading; filters,
+search, keyboard navigation and a link per finding. CI checks its data.
+
+**Golden numbers** moved with the 12 acts: acts 15 → 27, articles 1,836 →
+2,637, subdivisions 7,558 → 10,721, internal citations 1,152 → 1,580,
+external citations 993 → 1,549, delegations 522 → 1,081, defined terms 31 →
+52; per-act coverage entries for the new acts.
 
 ## v0.2.0 — 2026-12-09
 

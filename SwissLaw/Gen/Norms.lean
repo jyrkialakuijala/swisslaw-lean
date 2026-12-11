@@ -1524,6 +1524,7 @@ theorem KAG_modelled : modelledCount KAG = 8 ∧ normCount KAG = 14 := by decide
 
 /-- Relations the KAG states between its provisions. -/
 def KAGOverrides : List Override := [
+  { site := "61", kind := .appliesByAnalogy, art := "56", path := "" },
   { site := "90/1", kind := .appliesByAnalogy, art := "89", path := "" },
   { site := "98/2bis", kind := .appliesByAnalogy, art := "14", path := "" },
   { site := "108/1", kind := .appliesByAnalogy, art := "88", path := "" },
@@ -1825,5 +1826,153 @@ def FinfraVOverrides : List Override := [
 
 /-- The overrides of the FinfraV whose target is not a provision in force: exactly these. -/
 theorem FinfraV_overrides : badOverrides FinfraV.act FinfraVOverrides = [] := by decide +kernel
+
+/-- The rules of the KKV articles the meaning layer cites. -/
+def KKV : List ArticleNorms := [
+  { art := "78", norms := [
+      { path := "1", kind := .permission, quote := "Die Fondsleitung und die SICAV dürfen einschliesslich der derivativen Finanzinstrumente höchstens 10 Prozent des Fondsvermögens in Effekten oder Geldmarktinstrumenten desselben Emittenten anlegen.", modelled := true, models := ["SwissLaw.KAG.Diversification"] },
+      { path := "2", kind := .prohibition, quote := "Der Gesamtwert der Effekten und Geldmarktinstrumente der Emittenten, bei welchen mehr als 5 Prozent des Fondsvermögens angelegt sind, darf 40 Prozent des Fondsvermögens nicht übersteigen. Diese …", modelled := true, models := ["SwissLaw.KAG.Diversification"] }] },
+  { art := "82", norms := [
+      { path := "1", kind := .permission, quote := "Die Fondsleitung und die SICAV dürfen höchstens 20 Prozent des Fondsvermögens in Effekten oder Geldmarktinstrumenten desselben Emittenten anlegen, wenn:", modelled := true, models := ["SwissLaw.KAG.Diversification"] },
+      { path := "1/a", kind := .permission, quote := "das Fondsreglement die Nachbildung eines von der FINMA anerkannten Index für Beteiligungs- oder Forderungsrechte vorsieht (Indexfonds); und", modelled := true, models := ["SwissLaw.KAG.Diversification"] },
+      { path := "1/b", kind := .permission, quote := "der Index hinreichend diversifiziert und für den Markt, auf den er sich bezieht, repräsentativ ist und in angemessener Weise veröffentlicht wird.", modelled := true, models := ["SwissLaw.KAG.Diversification"] },
+      { path := "2", kind := .permission, quote := "Die Limite erhöht sich auf 35 Prozent für Effekten oder Geldmarktinstrumente desselben Emittenten, die auf geregelten Märkten stark dominieren. Diese Ausnahme kann nur für einen einzigen Emittenten …", modelled := true, models := ["SwissLaw.KAG.Diversification"] },
+      { path := "3", kind := .effect, quote := "Die Anlagen nach diesem Artikel sind bei der Einhaltung der Limite von 40 Prozent nach Artikel 78 Absatz 2 nicht zu berücksichtigen.", modelled := true, models := ["SwissLaw.KAG.Diversification"] }] },
+  { art := "83", norms := [
+      { path := "1", kind := .permission, quote := "Die Fondsleitung und die SICAV dürfen höchstens 35 Prozent des Fondsvermögens in Effekten oder Geldmarktinstrumenten desselben Emittenten anlegen, sofern diese begeben oder garantiert werden von:", modelled := true, models := ["SwissLaw.KAG.Diversification"] },
+      { path := "1/a", kind := .permission, quote := "einem OECD-Staat;", modelled := true, models := ["SwissLaw.KAG.Diversification"] },
+      { path := "1/b", kind := .permission, quote := "einer öffentlich-rechtlichen Körperschaft aus der OECD;", modelled := true, models := ["SwissLaw.KAG.Diversification"] },
+      { path := "1/c", kind := .permission, quote := "einer internationalen Organisation öffentlich-rechtlichen Charakters, der die Schweiz oder ein Mitgliedstaat der Europäischen Union angehört.", modelled := true, models := ["SwissLaw.KAG.Diversification"] },
+      { path := "2", kind := .permission, quote := "Mit Bewilligung der FINMA dürfen sie bis 100 Prozent des Fondsvermögens in Effekten oder Geldmarktinstrumenten desselben Emittenten anlegen. In diesem Fall sind folgende Regeln zu berücksichtigen:", modelled := false, models := [] },
+      { path := "2/a", kind := .permission, quote := "Die Anlagen sind in Effekten oder Geldmarktinstrumente aus mindestens sechs verschiedenen Emissionen aufgeteilt.", modelled := false, models := [] },
+      { path := "2/b", kind := .permission, quote := "Höchstens 30 Prozent des Fondsvermögens werden in Effekten und Geldmarktinstrumenten derselben Emission angelegt.", modelled := false, models := [] },
+      { path := "2/c", kind := .permission, quote := "Im Prospekt und in den Werbeunterlagen werden auf die spezielle Bewilligung der FINMA hingewiesen sowie die Emittenten aufgeführt, bei denen mehr als 35 Prozent des Fondsvermögens angelegt werden …", modelled := false, models := [] },
+      { path := "2/d", kind := .permission, quote := "Im Fondsreglement sind die Emittenten aufgeführt, bei denen mehr als 35 Prozent des Fondsvermögens angelegt werden können, und die entsprechenden Garanten.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Die FINMA erteilt die Bewilligung, wenn dadurch der Schutz der Anlegerinnen und Anleger nicht gefährdet wird.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Die Anlagen nach diesem Artikel sind bei der Einhaltung der Limite von 40 Prozent nach Artikel 78 Absatz 2 nicht zu berücksichtigen.", modelled := true, models := ["SwissLaw.KAG.Diversification"] }] }
+]
+
+/-- Every subdivision in force of these articles has exactly one entry. -/
+theorem KKV_covers : covers KKV.act KKV = true := by decide +kernel
+
+/-- 12 of the 18 entries are read by a formal model. -/
+theorem KKV_modelled : modelledCount KKV = 12 ∧ normCount KKV = 18 := by decide +kernel
+
+/-- Relations the KKV states between its provisions. -/
+def KKVOverrides : List Override := [
+  { site := "31/5", kind := .appliesByAnalogy, art := "73", path := "4" },
+  { site := "40/4", kind := .appliesByAnalogy, art := "112", path := "3/a" },
+  { site := "40/4", kind := .appliesByAnalogy, art := "112", path := "3/c" },
+  { site := "53", kind := .appliesByAnalogy, art := "35", path := "" },
+  { site := "58/1", kind := .appliesByAnalogy, art := "37", path := "" },
+  { site := "58/1", kind := .appliesByAnalogy, art := "38", path := "" },
+  { site := "60", kind := .appliesByAnalogy, art := "39", path := "" },
+  { site := "61/2", kind := .appliesByAnalogy, art := "40", path := "" },
+  { site := "73a/1", kind := .derogates, art := "73", path := "2/a" },
+  { site := "91", kind := .appliesByAnalogy, art := "72", path := "" },
+  { site := "99/4", kind := .appliesByAnalogy, art := "73", path := "4" },
+  { site := "115a", kind := .appliesByAnalogy, art := "114", path := "" },
+  { site := "115a", kind := .appliesByAnalogy, art := "115", path := "" },
+  { site := "118/3", kind := .appliesByAnalogy, art := "14", path := "1" },
+  { site := "118/3", kind := .appliesByAnalogy, art := "15", path := "1" },
+  { site := "124", kind := .appliesByAnalogy, art := "39", path := "" },
+  { site := "125", kind := .appliesByAnalogy, art := "111", path := "" },
+  { site := "126k/5", kind := .appliesByAnalogy, art := "112", path := "3/a" },
+  { site := "126k/5", kind := .appliesByAnalogy, art := "112", path := "3/c" },
+  { site := "126zquater/1", kind := .appliesByAnalogy, art := "83", path := "1" },
+  { site := "131/4", kind := .appliesByAnalogy, art := "20", path := "" },
+  { site := "133/3", kind := .appliesByAnalogy, art := "39", path := "1" },
+  { site := "133/3", kind := .appliesByAnalogy, art := "41", path := "1" }
+]
+
+/-- The overrides of the KKV whose target is not a provision in force: exactly these. -/
+theorem KKV_overrides : badOverrides KKV.act KKVOverrides = [] := by decide +kernel
+
+/-- Relations the KKV-FINMA states between its provisions. -/
+def KKV_FINMAOverrides : List Override := [
+  { site := "65/1", kind := .appliesByAnalogy, art := "56", path := "" },
+  { site := "65/1", kind := .appliesByAnalogy, art := "64", path := "" },
+  { site := "88", kind := .appliesByAnalogy, art := "84", path := "" },
+  { site := "88", kind := .appliesByAnalogy, art := "87", path := "" },
+  { site := "96", kind := .appliesByAnalogy, art := "94", path := "" }
+]
+
+/-- The overrides of the KKV-FINMA whose target is not a provision in force: exactly these. -/
+theorem KKV_FINMA_overrides : badOverrides KKV_FINMA.act KKV_FINMAOverrides = [] := by decide +kernel
+
+/-- Relations the FINIV-FINMA states between its provisions. -/
+def FINIV_FINMAOverrides : List Override := [
+  { site := "18/1", kind := .appliesByAnalogy, art := "8", path := "" },
+  { site := "18/1", kind := .appliesByAnalogy, art := "14", path := "" }
+]
+
+/-- The overrides of the FINIV-FINMA whose target is not a provision in force: exactly these. -/
+theorem FINIV_FINMA_overrides : badOverrides FINIV_FINMA.act FINIV_FINMAOverrides = [] := by decide +kernel
+
+/-- Relations the RelV-FINMA states between its provisions. -/
+def RelV_FINMAOverrides : List Override := [
+  { site := "3/3", kind := .appliesByAnalogy, art := "32", path := "3" },
+  { site := "19/5", kind := .appliesByAnalogy, art := "16", path := "2" },
+  { site := "28/6", kind := .appliesByAnalogy, art := "25", path := "1" },
+  { site := "28/6", kind := .appliesByAnalogy, art := "25", path := "5" },
+  { site := "28/7", kind := .appliesByAnalogy, art := "25", path := "7" },
+  { site := "28/7", kind := .appliesByAnalogy, art := "25", path := "8" }
+]
+
+/-- The overrides of the RelV-FINMA whose target is not a provision in force: exactly these. -/
+theorem RelV_FINMA_overrides : badOverrides RelV_FINMA.act RelV_FINMAOverrides = [] := by decide +kernel
+
+/-- Relations the FinfraV-FINMA states between its provisions. -/
+def FinfraV_FINMAOverrides : List Override := [
+  { site := "32", kind := .appliesByAnalogy, art := "11", path := "" },
+  { site := "44/1", kind := .together, art := "32", path := "" },
+  { site := "44/1", kind := .together, art := "11", path := "c" }
+]
+
+/-- The overrides of the FinfraV-FINMA whose target is not a provision in force: exactly these. -/
+theorem FinfraV_FINMA_overrides : badOverrides FinfraV_FINMA.act FinfraV_FINMAOverrides = [] := by decide +kernel
+
+/-- The rules of the FINMA-GebV articles the meaning layer cites. -/
+def FINMA_GebV : List ArticleNorms := [
+  { art := "8", norms := [
+      { path := "1", kind := .effect, quote := "Für die Gebührenbemessung gelten die Ansätze im Anhang.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Ist im Anhang ein Rahmen festgelegt, so setzt die FINMA die konkret zu bezahlende Gebühr innerhalb des Rahmens anhand des durchschnittlichen Zeitaufwandes für gleichartige Verrichtungen und der …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Für Verfügungen, Aufsichtsverfahren, Prüfungen und Dienstleistungen, für die im Anhang kein Ansatz festgelegt ist, bemisst sich die Gebühr nach dem Zeitaufwand und der Bedeutung der Sache für die …", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Der Stundenansatz für die Gebühren beträgt je nach Funktionsstufe der ausführenden Person innerhalb der FINMA und Bedeutung der Sache für die gebührenpflichtige Person 100–500 Franken.", modelled := true, models := ["SwissLaw.FINMAG.Levy"] },
+      { path := "5", kind := .permission, quote := "Für Verfügungen, Aufsichtsverfahren und Prüfungen, die einen aussergewöhnlichen Umfang oder besondere Schwierigkeiten aufweisen, kann die Gebühr anstatt nach dem Ansatz im Anhang nach Zeitaufwand …", modelled := false, models := [] },
+      { path := "6", kind := .permission, quote := "Für die Erteilung von telefonischen Auskünften kann die FINMA Mehrwertdienste einrichten.", modelled := false, models := [] }] },
+  { art := "9", norms := [
+      { path := "", kind := .power, quote := "Die FINMA kann einen Zuschlag von bis zu 50 Prozent der ordentlichen Gebühr für Verfügungen, Aufsichtsverfahren, Prüfungen und Dienstleistungen erheben, die sie auf Ersuchen hin dringlich oder …", modelled := true, models := ["SwissLaw.FINMAG.Levy"] }] },
+  { art := "13", norms := [
+      { path := "1", kind := .effect, quote := "Die Abgabepflicht beginnt mit der Erteilung der Bewilligung, der Zulassung oder der Anerkennung und endet mit deren Entzug oder mit der Entlassung aus der Aufsicht.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Beginnt oder endet die Abgabepflicht nicht mit dem Rechnungsjahr, so ist die Abgabe pro rata temporis geschuldet.", modelled := true, models := ["SwissLaw.FINMAG.Levy"] },
+      { path := "3", kind := .effect, quote := "Ein Rückerstattungsanspruch gestützt auf Absatz 2 besteht bei der Beendigung der Abgabepflicht erst ab einem Betrag von 1 000 Franken.", modelled := true, models := ["SwissLaw.FINMAG.Levy"] }] },
+  { art := "16", norms := [
+      { path := "1", kind := .effect, quote := "Die Grundabgabe beträgt pro Jahr:", modelled := true, models := ["SwissLaw.FINMAG.Levy"] },
+      { path := "1/a", kind := .effect, quote := "im Bereich der Grossbanken und der mit ihnen als Finanzgruppe verbundenen Gesellschaften:", modelled := false, models := [] },
+      { path := "1/a/1", kind := .effect, quote := "500 000 Franken je Grossbank,", modelled := false, models := [] },
+      { path := "1/a/2", kind := .effect, quote := "15 000 Franken je verbundene Bank,", modelled := false, models := [] },
+      { path := "1/a/3", kind := .effect, quote := "10 000 Franken je verbundenem Wertpapierhaus;", modelled := false, models := [] },
+      { path := "1/b", kind := .effect, quote := "im Bereich der übrigen Banken und Wertpapierhäuser:", modelled := true, models := ["SwissLaw.FINMAG.Levy"] },
+      { path := "1/b/1", kind := .effect, quote := "15 000 Franken je Bank und je Pfandbriefzentrale,", modelled := true, models := ["SwissLaw.FINMAG.Levy"] },
+      { path := "1/b/2", kind := .effect, quote := "10 000 Franken je Wertpapierhaus,", modelled := true, models := ["SwissLaw.FINMAG.Levy"] },
+      { path := "1/b/3", kind := .effect, quote := "150 000 Franken pauschal für mehr als zehn nach Artikel 17 Buchstabe a der Bankenverordnung vom 30. April 2014 (BankV) zusammengeschlossene Banken und Wertpapierhäuser;", modelled := true, models := ["SwissLaw.FINMAG.Levy"] },
+      { path := "2", kind := .effect, quote := "Die Pfandbriefzentralen entrichten einzig die Grundabgabe.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Die jährliche Grundabgabe nach Absatz 1 wird um 3000 Franken je Vermögensverwalter oder Trustee erhöht, für den nach Artikel 83 Absatz 1 der Finanzinstitutsverordnung vom 6. November 2019 die …", modelled := false, models := [] }] }
+]
+
+/-- Every subdivision in force of these articles has exactly one entry. -/
+theorem FINMA_GebV_covers : covers FINMA_GebV.act FINMA_GebV = true := by decide +kernel
+
+/-- 9 of the 21 entries are read by a formal model. -/
+theorem FINMA_GebV_modelled : modelledCount FINMA_GebV = 9 ∧ normCount FINMA_GebV = 21 := by decide +kernel
+
+/-- Relations the FINMA-PersV states between its provisions. -/
+def FINMA_PersVOverrides : List Override := [
+  { site := "30/3", kind := .reserves, art := "32", path := "" }
+]
+
+/-- The overrides of the FINMA-PersV whose target is not a provision in force: exactly these. -/
+theorem FINMA_PersV_overrides : badOverrides FINMA_PersV.act FINMA_PersVOverrides = [] := by decide +kernel
 
 end SwissLaw.Gen.Norms

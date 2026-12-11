@@ -38,6 +38,7 @@
 {"act": "BV", "site": "197/Z13/2", "text": "Artikel 117b", "art": "117b", "path": "", "fault": null}
 {"act": "BV", "site": "197/Z13/2", "text": "Artikel 117b", "art": "117b", "path": "", "fault": null}
 {"act": "BV", "site": "197/Z14", "text": "Artikel 118 Absatz 2 Buchstabe b", "art": "118", "path": "2/b", "fault": null}
+{"act": "FINMAG", "site": "24/1", "text": "Art. 1 Abs. 1", "art": "1", "path": "1", "fault": null}
 {"act": "FINMAG", "site": "24/1/b", "text": "Artikel 24a", "art": "24a", "path": "", "fault": null}
 {"act": "FINMAG", "site": "42b/1", "text": "Artikel 6", "art": "6", "path": "", "fault": null}
 {"act": "FINMAG", "site": "42c/1/a", "text": "Artikel 42 Absatz 2", "art": "42", "path": "2", "fault": null}
@@ -196,6 +197,7 @@
 {"act": "ERV", "site": "5/3", "text": "Artikel 4b Buchstaben a–h", "art": "4b", "path": "a", "fault": null}
 {"act": "ERV", "site": "5/3", "text": "Artikel 4b Buchstaben a–h", "art": "4b", "path": "h", "fault": null}
 {"act": "ERV", "site": "7/2/a", "text": "Artikel 12", "art": "12", "path": "", "fault": null}
+{"act": "ERV", "site": "12", "text": "Art. 10 Abs. 3", "art": "10", "path": "3", "fault": null}
 {"act": "ERV", "site": "20/4", "text": "Art. 29", "art": "29", "path": "", "fault": null}
 {"act": "ERV", "site": "20/4/a", "text": "Artikel 43 Absatz 1", "art": "43", "path": "1", "fault": null}
 {"act": "ERV", "site": "22/1/a", "text": "Artikel 20", "art": "20", "path": "", "fault": null}
@@ -333,6 +335,7 @@
 {"act": "ERV", "site": "68a/5", "text": "Artikel 47a", "art": "47a", "path": "", "fault": null}
 {"act": "ERV", "site": "69/1", "text": "Art. 42b", "art": "42b", "path": "", "fault": null}
 {"act": "ERV", "site": "69/1", "text": "Art. 42a", "art": "42a", "path": "", "fault": null}
+{"act": "ERV", "site": "70/5", "text": "Art. 71", "art": "71", "path": "", "fault": null}
 {"act": "ERV", "site": "71/1", "text": "Artikel 70 Absatz 5", "art": "70", "path": "5", "fault": null}
 {"act": "ERV", "site": "71b/d/2", "text": "Artikel 72c Absatz 1", "art": "72c", "path": "1", "fault": null}
 {"act": "ERV", "site": "71b/d/3", "text": "Artikel 72c Absatz 1", "art": "72c", "path": "1", "fault": null}
@@ -649,6 +652,7 @@
 {"act": "GwG", "site": "32/3", "text": "Artikel 11a", "art": "11a", "path": "", "fault": null}
 {"act": "GwG", "site": "34/1", "text": "Artikel 9", "art": "9", "path": "", "fault": null}
 {"act": "GwG", "site": "34/1", "text": "Artikel 11a", "art": "11a", "path": "", "fault": null}
+{"act": "GwG", "site": "34/3", "text": "Art. 35", "art": "35", "path": "", "fault": null}
 {"act": "GwG", "site": "37/1", "text": "Artikel 9", "art": "9", "path": "", "fault": null}
 {"act": "GwG", "site": "38/1", "text": "Artikel 15", "art": "15", "path": "", "fault": null}
 {"act": "GwG", "site": "42/1", "text": "Artikel 2 Absatz 3", "art": "2", "path": "3", "fault": null}
@@ -783,6 +787,7 @@
 {"act": "FIDLEG", "site": "20/2", "text": "Artikeln 8, 9, 15 und 16", "art": "9", "path": "", "fault": null}
 {"act": "FIDLEG", "site": "20/2", "text": "Artikeln 8, 9, 15 und 16", "art": "15", "path": "", "fault": null}
 {"act": "FIDLEG", "site": "20/2", "text": "Artikeln 8, 9, 15 und 16", "art": "16", "path": "", "fault": null}
+{"act": "FIDLEG", "site": "22/2", "text": "Art. 29", "art": "29", "path": "", "fault": null}
 {"act": "FIDLEG", "site": "24/1", "text": "Artikeln 8–16", "art": "8", "path": "", "fault": null}
 {"act": "FIDLEG", "site": "24/1", "text": "Artikeln 8–16", "art": "16", "path": "", "fault": null}
 {"act": "FIDLEG", "site": "24/2", "text": "Artikeln 8–16", "art": "8", "path": "", "fault": null}
@@ -873,6 +878,7 @@
 {"act": "KAG", "site": "44a/1", "text": "Artikeln 72–74", "art": "74", "path": "", "fault": null}
 {"act": "KAG", "site": "45", "text": "Art. 125", "art": "125", "path": "", "fault": null}
 {"act": "KAG", "site": "49", "text": "Artikel 78 ff.", "art": "78", "path": "", "fault": null}
+{"act": "KAG", "site": "61", "text": "Art. 56", "art": "56", "path": "", "fault": null}
 {"act": "KAG", "site": "72/2", "text": "Artikel 14 Absatz 1 Buchstaben a und abis", "art": "14", "path": "1/a", "fault": null}
 {"act": "KAG", "site": "72/2", "text": "Artikel 14 Absatz 1 Buchstaben a und abis", "art": "14", "path": "1/abis", "fault": null}
 {"act": "KAG", "site": "78/5", "text": "Artikeln 93 Absatz 2 und 94 Absatz 2", "art": "93", "path": "2", "fault": null}
@@ -914,6 +920,30 @@
 {"act": "KAG", "site": "118d/a", "text": "Artikeln 53–71 und 103", "art": "53", "path": "", "fault": null}
 {"act": "KAG", "site": "118d/a", "text": "Artikeln 53–71 und 103", "art": "71", "path": "", "fault": null}
 {"act": "KAG", "site": "118d/a", "text": "Artikeln 53–71 und 103", "art": "103", "path": "", "fault": null}
+{"act": "KAG", "site": "118d/b", "text": "Art. 7 Abs. 4 zweiter Satz, 10 Abs. 5, 26 Abs. 1, 27, 39 Abs. 2, 44a Abs. 2, 47 Abs. 2, 74, 78 Abs. 4, 81 Abs. 2, 83 Abs. 3, 89 Abs. 4, 91, 95 Abs. 2, 96 Abs. 1 Bst. c, Abs. 2 Bst. c und Abs. 4, 109 Bst. c, 126, 132–134, 136–139 und 144", "art": "7", "path": "4", "fault": null}
+{"act": "KAG", "site": "118d/b", "text": "Art. 7 Abs. 4 zweiter Satz, 10 Abs. 5, 26 Abs. 1, 27, 39 Abs. 2, 44a Abs. 2, 47 Abs. 2, 74, 78 Abs. 4, 81 Abs. 2, 83 Abs. 3, 89 Abs. 4, 91, 95 Abs. 2, 96 Abs. 1 Bst. c, Abs. 2 Bst. c und Abs. 4, 109 Bst. c, 126, 132–134, 136–139 und 144", "art": "10", "path": "5", "fault": null}
+{"act": "KAG", "site": "118d/b", "text": "Art. 7 Abs. 4 zweiter Satz, 10 Abs. 5, 26 Abs. 1, 27, 39 Abs. 2, 44a Abs. 2, 47 Abs. 2, 74, 78 Abs. 4, 81 Abs. 2, 83 Abs. 3, 89 Abs. 4, 91, 95 Abs. 2, 96 Abs. 1 Bst. c, Abs. 2 Bst. c und Abs. 4, 109 Bst. c, 126, 132–134, 136–139 und 144", "art": "26", "path": "1", "fault": null}
+{"act": "KAG", "site": "118d/b", "text": "Art. 7 Abs. 4 zweiter Satz, 10 Abs. 5, 26 Abs. 1, 27, 39 Abs. 2, 44a Abs. 2, 47 Abs. 2, 74, 78 Abs. 4, 81 Abs. 2, 83 Abs. 3, 89 Abs. 4, 91, 95 Abs. 2, 96 Abs. 1 Bst. c, Abs. 2 Bst. c und Abs. 4, 109 Bst. c, 126, 132–134, 136–139 und 144", "art": "27", "path": "", "fault": null}
+{"act": "KAG", "site": "118d/b", "text": "Art. 7 Abs. 4 zweiter Satz, 10 Abs. 5, 26 Abs. 1, 27, 39 Abs. 2, 44a Abs. 2, 47 Abs. 2, 74, 78 Abs. 4, 81 Abs. 2, 83 Abs. 3, 89 Abs. 4, 91, 95 Abs. 2, 96 Abs. 1 Bst. c, Abs. 2 Bst. c und Abs. 4, 109 Bst. c, 126, 132–134, 136–139 und 144", "art": "39", "path": "2", "fault": null}
+{"act": "KAG", "site": "118d/b", "text": "Art. 7 Abs. 4 zweiter Satz, 10 Abs. 5, 26 Abs. 1, 27, 39 Abs. 2, 44a Abs. 2, 47 Abs. 2, 74, 78 Abs. 4, 81 Abs. 2, 83 Abs. 3, 89 Abs. 4, 91, 95 Abs. 2, 96 Abs. 1 Bst. c, Abs. 2 Bst. c und Abs. 4, 109 Bst. c, 126, 132–134, 136–139 und 144", "art": "44a", "path": "2", "fault": null}
+{"act": "KAG", "site": "118d/b", "text": "Art. 7 Abs. 4 zweiter Satz, 10 Abs. 5, 26 Abs. 1, 27, 39 Abs. 2, 44a Abs. 2, 47 Abs. 2, 74, 78 Abs. 4, 81 Abs. 2, 83 Abs. 3, 89 Abs. 4, 91, 95 Abs. 2, 96 Abs. 1 Bst. c, Abs. 2 Bst. c und Abs. 4, 109 Bst. c, 126, 132–134, 136–139 und 144", "art": "47", "path": "2", "fault": null}
+{"act": "KAG", "site": "118d/b", "text": "Art. 7 Abs. 4 zweiter Satz, 10 Abs. 5, 26 Abs. 1, 27, 39 Abs. 2, 44a Abs. 2, 47 Abs. 2, 74, 78 Abs. 4, 81 Abs. 2, 83 Abs. 3, 89 Abs. 4, 91, 95 Abs. 2, 96 Abs. 1 Bst. c, Abs. 2 Bst. c und Abs. 4, 109 Bst. c, 126, 132–134, 136–139 und 144", "art": "74", "path": "", "fault": null}
+{"act": "KAG", "site": "118d/b", "text": "Art. 7 Abs. 4 zweiter Satz, 10 Abs. 5, 26 Abs. 1, 27, 39 Abs. 2, 44a Abs. 2, 47 Abs. 2, 74, 78 Abs. 4, 81 Abs. 2, 83 Abs. 3, 89 Abs. 4, 91, 95 Abs. 2, 96 Abs. 1 Bst. c, Abs. 2 Bst. c und Abs. 4, 109 Bst. c, 126, 132–134, 136–139 und 144", "art": "78", "path": "4", "fault": null}
+{"act": "KAG", "site": "118d/b", "text": "Art. 7 Abs. 4 zweiter Satz, 10 Abs. 5, 26 Abs. 1, 27, 39 Abs. 2, 44a Abs. 2, 47 Abs. 2, 74, 78 Abs. 4, 81 Abs. 2, 83 Abs. 3, 89 Abs. 4, 91, 95 Abs. 2, 96 Abs. 1 Bst. c, Abs. 2 Bst. c und Abs. 4, 109 Bst. c, 126, 132–134, 136–139 und 144", "art": "81", "path": "2", "fault": null}
+{"act": "KAG", "site": "118d/b", "text": "Art. 7 Abs. 4 zweiter Satz, 10 Abs. 5, 26 Abs. 1, 27, 39 Abs. 2, 44a Abs. 2, 47 Abs. 2, 74, 78 Abs. 4, 81 Abs. 2, 83 Abs. 3, 89 Abs. 4, 91, 95 Abs. 2, 96 Abs. 1 Bst. c, Abs. 2 Bst. c und Abs. 4, 109 Bst. c, 126, 132–134, 136–139 und 144", "art": "83", "path": "3", "fault": null}
+{"act": "KAG", "site": "118d/b", "text": "Art. 7 Abs. 4 zweiter Satz, 10 Abs. 5, 26 Abs. 1, 27, 39 Abs. 2, 44a Abs. 2, 47 Abs. 2, 74, 78 Abs. 4, 81 Abs. 2, 83 Abs. 3, 89 Abs. 4, 91, 95 Abs. 2, 96 Abs. 1 Bst. c, Abs. 2 Bst. c und Abs. 4, 109 Bst. c, 126, 132–134, 136–139 und 144", "art": "89", "path": "4", "fault": null}
+{"act": "KAG", "site": "118d/b", "text": "Art. 7 Abs. 4 zweiter Satz, 10 Abs. 5, 26 Abs. 1, 27, 39 Abs. 2, 44a Abs. 2, 47 Abs. 2, 74, 78 Abs. 4, 81 Abs. 2, 83 Abs. 3, 89 Abs. 4, 91, 95 Abs. 2, 96 Abs. 1 Bst. c, Abs. 2 Bst. c und Abs. 4, 109 Bst. c, 126, 132–134, 136–139 und 144", "art": "91", "path": "", "fault": null}
+{"act": "KAG", "site": "118d/b", "text": "Art. 7 Abs. 4 zweiter Satz, 10 Abs. 5, 26 Abs. 1, 27, 39 Abs. 2, 44a Abs. 2, 47 Abs. 2, 74, 78 Abs. 4, 81 Abs. 2, 83 Abs. 3, 89 Abs. 4, 91, 95 Abs. 2, 96 Abs. 1 Bst. c, Abs. 2 Bst. c und Abs. 4, 109 Bst. c, 126, 132–134, 136–139 und 144", "art": "95", "path": "2", "fault": null}
+{"act": "KAG", "site": "118d/b", "text": "Art. 7 Abs. 4 zweiter Satz, 10 Abs. 5, 26 Abs. 1, 27, 39 Abs. 2, 44a Abs. 2, 47 Abs. 2, 74, 78 Abs. 4, 81 Abs. 2, 83 Abs. 3, 89 Abs. 4, 91, 95 Abs. 2, 96 Abs. 1 Bst. c, Abs. 2 Bst. c und Abs. 4, 109 Bst. c, 126, 132–134, 136–139 und 144", "art": "96", "path": "1/c", "fault": null}
+{"act": "KAG", "site": "118d/b", "text": "Art. 7 Abs. 4 zweiter Satz, 10 Abs. 5, 26 Abs. 1, 27, 39 Abs. 2, 44a Abs. 2, 47 Abs. 2, 74, 78 Abs. 4, 81 Abs. 2, 83 Abs. 3, 89 Abs. 4, 91, 95 Abs. 2, 96 Abs. 1 Bst. c, Abs. 2 Bst. c und Abs. 4, 109 Bst. c, 126, 132–134, 136–139 und 144", "art": "96", "path": "2/c", "fault": null}
+{"act": "KAG", "site": "118d/b", "text": "Art. 7 Abs. 4 zweiter Satz, 10 Abs. 5, 26 Abs. 1, 27, 39 Abs. 2, 44a Abs. 2, 47 Abs. 2, 74, 78 Abs. 4, 81 Abs. 2, 83 Abs. 3, 89 Abs. 4, 91, 95 Abs. 2, 96 Abs. 1 Bst. c, Abs. 2 Bst. c und Abs. 4, 109 Bst. c, 126, 132–134, 136–139 und 144", "art": "96", "path": "4", "fault": null}
+{"act": "KAG", "site": "118d/b", "text": "Art. 7 Abs. 4 zweiter Satz, 10 Abs. 5, 26 Abs. 1, 27, 39 Abs. 2, 44a Abs. 2, 47 Abs. 2, 74, 78 Abs. 4, 81 Abs. 2, 83 Abs. 3, 89 Abs. 4, 91, 95 Abs. 2, 96 Abs. 1 Bst. c, Abs. 2 Bst. c und Abs. 4, 109 Bst. c, 126, 132–134, 136–139 und 144", "art": "109", "path": "c", "fault": null}
+{"act": "KAG", "site": "118d/b", "text": "Art. 7 Abs. 4 zweiter Satz, 10 Abs. 5, 26 Abs. 1, 27, 39 Abs. 2, 44a Abs. 2, 47 Abs. 2, 74, 78 Abs. 4, 81 Abs. 2, 83 Abs. 3, 89 Abs. 4, 91, 95 Abs. 2, 96 Abs. 1 Bst. c, Abs. 2 Bst. c und Abs. 4, 109 Bst. c, 126, 132–134, 136–139 und 144", "art": "126", "path": "", "fault": null}
+{"act": "KAG", "site": "118d/b", "text": "Art. 7 Abs. 4 zweiter Satz, 10 Abs. 5, 26 Abs. 1, 27, 39 Abs. 2, 44a Abs. 2, 47 Abs. 2, 74, 78 Abs. 4, 81 Abs. 2, 83 Abs. 3, 89 Abs. 4, 91, 95 Abs. 2, 96 Abs. 1 Bst. c, Abs. 2 Bst. c und Abs. 4, 109 Bst. c, 126, 132–134, 136–139 und 144", "art": "132", "path": "", "fault": null}
+{"act": "KAG", "site": "118d/b", "text": "Art. 7 Abs. 4 zweiter Satz, 10 Abs. 5, 26 Abs. 1, 27, 39 Abs. 2, 44a Abs. 2, 47 Abs. 2, 74, 78 Abs. 4, 81 Abs. 2, 83 Abs. 3, 89 Abs. 4, 91, 95 Abs. 2, 96 Abs. 1 Bst. c, Abs. 2 Bst. c und Abs. 4, 109 Bst. c, 126, 132–134, 136–139 und 144", "art": "134", "path": "", "fault": null}
+{"act": "KAG", "site": "118d/b", "text": "Art. 7 Abs. 4 zweiter Satz, 10 Abs. 5, 26 Abs. 1, 27, 39 Abs. 2, 44a Abs. 2, 47 Abs. 2, 74, 78 Abs. 4, 81 Abs. 2, 83 Abs. 3, 89 Abs. 4, 91, 95 Abs. 2, 96 Abs. 1 Bst. c, Abs. 2 Bst. c und Abs. 4, 109 Bst. c, 126, 132–134, 136–139 und 144", "art": "136", "path": "", "fault": null}
+{"act": "KAG", "site": "118d/b", "text": "Art. 7 Abs. 4 zweiter Satz, 10 Abs. 5, 26 Abs. 1, 27, 39 Abs. 2, 44a Abs. 2, 47 Abs. 2, 74, 78 Abs. 4, 81 Abs. 2, 83 Abs. 3, 89 Abs. 4, 91, 95 Abs. 2, 96 Abs. 1 Bst. c, Abs. 2 Bst. c und Abs. 4, 109 Bst. c, 126, 132–134, 136–139 und 144", "art": "139", "path": "", "fault": null}
+{"act": "KAG", "site": "118d/b", "text": "Art. 7 Abs. 4 zweiter Satz, 10 Abs. 5, 26 Abs. 1, 27, 39 Abs. 2, 44a Abs. 2, 47 Abs. 2, 74, 78 Abs. 4, 81 Abs. 2, 83 Abs. 3, 89 Abs. 4, 91, 95 Abs. 2, 96 Abs. 1 Bst. c, Abs. 2 Bst. c und Abs. 4, 109 Bst. c, 126, 132–134, 136–139 und 144", "art": "144", "path": "", "fault": null}
 {"act": "KAG", "site": "118f/1", "text": "Artikel 118g Absatz 1 oder 118h Absatz 1, 2 oder 4", "art": "118g", "path": "1", "fault": null}
 {"act": "KAG", "site": "118f/1", "text": "Artikel 118g Absatz 1 oder 118h Absatz 1, 2 oder 4", "art": "118h", "path": "1", "fault": null}
 {"act": "KAG", "site": "118f/1", "text": "Artikel 118g Absatz 1 oder 118h Absatz 1, 2 oder 4", "art": "118h", "path": "2", "fault": null}
@@ -952,6 +982,7 @@
 {"act": "KAG", "site": "138d/1", "text": "Artikel 137 Absatz 1", "art": "137", "path": "1", "fault": null}
 {"act": "KAG", "site": "149/1/a", "text": "Art. 12", "art": "12", "path": "", "fault": null}
 {"act": "KAG", "site": "149/1/f", "text": "Artikel 46 Absatz 3", "art": "46", "path": "3", "fault": null}
+{"act": "KAG", "site": "149/1/g", "text": "Art. 118e", "art": "118e", "path": "", "fault": null}
 {"act": "KAG", "site": "149/1/h", "text": "Artikel 118f Absatz 1", "art": "118f", "path": "1", "fault": null}
 {"act": "FinfraG", "site": "2/a/1", "text": "Art. 26 Bst. b", "art": "26", "path": "b", "fault": null}
 {"act": "FinfraG", "site": "2/a/2", "text": "Art. 26 Bst. c", "art": "26", "path": "c", "fault": null}
@@ -1150,3 +1181,400 @@
 {"act": "FinfraV", "site": "129/2", "text": "Artikel 37 Absatz 4", "art": "37", "path": "4", "fault": null}
 {"act": "FinfraV", "site": "132", "text": "Artikel 114", "art": "114", "path": "", "fault": null}
 {"act": "FinfraV", "site": "133/1", "text": "Artikel 87", "art": "87", "path": "", "fault": null}
+{"act": "KKV", "site": "14/1", "text": "Artikel 7", "art": "7", "path": "", "fault": null}
+{"act": "KKV", "site": "15/1/f", "text": "Art. 13", "art": "13", "path": "", "fault": null}
+{"act": "KKV", "site": "15/4/b", "text": "Artikel 13a", "art": "13a", "path": "", "fault": null}
+{"act": "KKV", "site": "22/2/d", "text": "Artikel 20 Absatz 3", "art": "20", "path": "3", "fault": null}
+{"act": "KKV", "site": "31/5", "text": "Artikel 73 Absatz 4", "art": "73", "path": "4", "fault": null}
+{"act": "KKV", "site": "40/4", "text": "Artikel 112 Absatz 3 Buchstaben a–c", "art": "112", "path": "3/a", "fault": null}
+{"act": "KKV", "site": "40/4", "text": "Artikel 112 Absatz 3 Buchstaben a–c", "art": "112", "path": "3/c", "fault": null}
+{"act": "KKV", "site": "41/2bis", "text": "Artikel 35a Absatz 1 Buchstaben a–g", "art": "35a", "path": "1/a", "fault": null}
+{"act": "KKV", "site": "41/2bis", "text": "Artikel 35a Absatz 1 Buchstaben a–g", "art": "35a", "path": "1/g", "fault": null}
+{"act": "KKV", "site": "41/2ter", "text": "Artikel 35a Absatz 3", "art": "35a", "path": "3", "fault": null}
+{"act": "KKV", "site": "51/3", "text": "Artikel 64", "art": "64", "path": "", "fault": null}
+{"act": "KKV", "site": "53", "text": "Artikel 35", "art": "35", "path": "", "fault": null}
+{"act": "KKV", "site": "58/1", "text": "Artikel 37 und 38", "art": "37", "path": "", "fault": null}
+{"act": "KKV", "site": "58/1", "text": "Artikel 37 und 38", "art": "38", "path": "", "fault": null}
+{"act": "KKV", "site": "60", "text": "Artikel 39", "art": "39", "path": "", "fault": null}
+{"act": "KKV", "site": "61/2", "text": "Artikel 40", "art": "40", "path": "", "fault": null}
+{"act": "KKV", "site": "62a", "text": "Artikel 15 Absatz 2", "art": "15", "path": "2", "fault": null}
+{"act": "KKV", "site": "70/1/a", "text": "Artikel 71", "art": "71", "path": "", "fault": null}
+{"act": "KKV", "site": "70/1/b", "text": "Artikel 72", "art": "72", "path": "", "fault": null}
+{"act": "KKV", "site": "70/1/c", "text": "Artikel 73", "art": "73", "path": "", "fault": null}
+{"act": "KKV", "site": "70/1/d", "text": "Artikel 74", "art": "74", "path": "", "fault": null}
+{"act": "KKV", "site": "72/1/a", "text": "Artikel 70 Absatz 1 Buchstaben a–d", "art": "70", "path": "1/a", "fault": null}
+{"act": "KKV", "site": "72/1/a", "text": "Artikel 70 Absatz 1 Buchstaben a–d", "art": "70", "path": "1/d", "fault": null}
+{"act": "KKV", "site": "72/3", "text": "Art. 77 Abs. 2", "art": "77", "path": "2", "fault": null}
+{"act": "KKV", "site": "73/3", "text": "Artikel 78–84", "art": "78", "path": "", "fault": null}
+{"act": "KKV", "site": "73/3", "text": "Artikel 78–84", "art": "84", "path": "", "fault": null}
+{"act": "KKV", "site": "73a/1", "text": "Artikel 73 Absatz 2 Buchstabe a", "art": "73", "path": "2/a", "fault": null}
+{"act": "KKV", "site": "73a/3", "text": "Art. 75", "art": "75", "path": "", "fault": null}
+{"act": "KKV", "site": "73a/3", "text": "Art. 72", "art": "72", "path": "", "fault": null}
+{"act": "KKV", "site": "78/2", "text": "Artikel 79", "art": "79", "path": "", "fault": null}
+{"act": "KKV", "site": "78/2", "text": "Artikel 80", "art": "80", "path": "", "fault": null}
+{"act": "KKV", "site": "78/2", "text": "Artikel 70 Absatz 1 Buchstabe e", "art": "70", "path": "1/e", "fault": null}
+{"act": "KKV", "site": "79", "text": "Art. 70 Abs. 1 Bst. e", "art": "70", "path": "1/e", "fault": null}
+{"act": "KKV", "site": "79", "text": "Art. 75", "art": "75", "path": "", "fault": null}
+{"act": "KKV", "site": "80/2", "text": "Artikel 70 Absatz 1 Buchstabe e", "art": "70", "path": "1/e", "fault": null}
+{"act": "KKV", "site": "80/3", "text": "Artikeln 73 und 78–84", "art": "73", "path": "", "fault": null}
+{"act": "KKV", "site": "80/3", "text": "Artikeln 73 und 78–84", "art": "78", "path": "", "fault": null}
+{"act": "KKV", "site": "80/3", "text": "Artikeln 73 und 78–84", "art": "84", "path": "", "fault": null}
+{"act": "KKV", "site": "80/3", "text": "Artikel 82 Absatz 1 Buchstabe b", "art": "82", "path": "1/b", "fault": null}
+{"act": "KKV", "site": "81/1", "text": "Artikeln 78–80", "art": "78", "path": "", "fault": null}
+{"act": "KKV", "site": "81/1", "text": "Artikeln 78–80", "art": "80", "path": "", "fault": null}
+{"act": "KKV", "site": "81/2", "text": "Artikel 78", "art": "78", "path": "", "fault": null}
+{"act": "KKV", "site": "81/3", "text": "Artikeln 78–80 und 83 Absatz 1", "art": "78", "path": "", "fault": null}
+{"act": "KKV", "site": "81/3", "text": "Artikeln 78–80 und 83 Absatz 1", "art": "80", "path": "", "fault": null}
+{"act": "KKV", "site": "81/3", "text": "Artikeln 78–80 und 83 Absatz 1", "art": "83", "path": "1", "fault": null}
+{"act": "KKV", "site": "82/3", "text": "Artikel 78 Absatz 2", "art": "78", "path": "2", "fault": null}
+{"act": "KKV", "site": "83/4", "text": "Artikel 78 Absatz 2", "art": "78", "path": "2", "fault": null}
+{"act": "KKV", "site": "84/3/b", "text": "Artikel 73", "art": "73", "path": "", "fault": null}
+{"act": "KKV", "site": "85/2", "text": "Artikel 70 Absatz 1 Buchstaben a und e", "art": "70", "path": "1/a", "fault": null}
+{"act": "KKV", "site": "85/2", "text": "Artikel 70 Absatz 1 Buchstaben a und e", "art": "70", "path": "1/e", "fault": null}
+{"act": "KKV", "site": "87/3/d", "text": "Artikel 86 Absatz 3 Buchstabe c", "art": "86", "path": "3/c", "fault": null}
+{"act": "KKV", "site": "89/3", "text": "Artikel 96 Absatz 1", "art": "96", "path": "1", "fault": null}
+{"act": "KKV", "site": "91", "text": "Art. 72", "art": "72", "path": "", "fault": null}
+{"act": "KKV", "site": "99/4", "text": "Artikel 73 Absatz 4", "art": "73", "path": "4", "fault": null}
+{"act": "KKV", "site": "105/1", "text": "Artikel 41", "art": "41", "path": "", "fault": null}
+{"act": "KKV", "site": "112/5", "text": "Artikel 115", "art": "115", "path": "", "fault": null}
+{"act": "KKV", "site": "115a", "text": "Artikel 114 und 115", "art": "114", "path": "", "fault": null}
+{"act": "KKV", "site": "115a", "text": "Artikel 114 und 115", "art": "115", "path": "", "fault": null}
+{"act": "KKV", "site": "117/2", "text": "Artikel 121", "art": "121", "path": "", "fault": null}
+{"act": "KKV", "site": "118/3", "text": "Artikeln 14 Absatz 1 und 15 Absatz 1", "art": "14", "path": "1", "fault": null}
+{"act": "KKV", "site": "118/3", "text": "Artikeln 14 Absatz 1 und 15 Absatz 1", "art": "15", "path": "1", "fault": null}
+{"act": "KKV", "site": "121/1/d", "text": "Artikeln 120 und Artikel 121", "art": "120", "path": "", "fault": null}
+{"act": "KKV", "site": "121/1/d", "text": "Artikeln 120 und Artikel 121", "art": "121", "path": "", "fault": null}
+{"act": "KKV", "site": "124", "text": "Artikel 39", "art": "39", "path": "", "fault": null}
+{"act": "KKV", "site": "125", "text": "Artikel 111", "art": "111", "path": "", "fault": null}
+{"act": "KKV", "site": "126a/2", "text": "Artikel 126g Absatz 1 Buchstabe a", "art": "126g", "path": "1/a", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "7", "path": "", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "23", "path": "", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "31", "path": "6", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "33", "path": "2", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "35", "path": "", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "35a", "path": "2", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "35a", "path": "4", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "40", "path": "", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "53", "path": "", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "54", "path": "4", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "55", "path": "1", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "55", "path": "3ter", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "55", "path": "5", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "55", "path": "7", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "61", "path": "", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "62", "path": "2", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "62", "path": "3", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "62b", "path": "", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "63", "path": "3", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "63", "path": "4", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "109", "path": "", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "110", "path": "2", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "110a", "path": "", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "114", "path": "3", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "115", "path": "3", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "115", "path": "4", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "116", "path": "3", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "116", "path": "5", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "118", "path": "3", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "119", "path": "4", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "137", "path": "", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "141", "path": "", "fault": null}
+{"act": "KKV", "site": "126f/a", "text": "Art. 7–23, 31 Abs. 6, 33 Abs. 2, 35, 35a Abs. 2–4, 40, 53, 54 Abs. 4, 55 Abs. 1–3ter und 5–7, 61, 62 Abs. 2 zweiter Satz und 3, 62b, 63 Abs. 3 und 4, 109, 110 Abs. 2, 110a, 114 Abs. 3, 115 Abs. 3 und 4, 116 Abs. 3 und 5, 118 Abs. 3, 119 Abs. 4 zweiter Satz, 137, 141 und 142", "art": "142", "path": "", "fault": null}
+{"act": "KKV", "site": "126f/b", "text": "Artikeln 32a, 67–102, 117 Absätze 2 und 3, 120 und 121", "art": "32a", "path": "", "fault": null}
+{"act": "KKV", "site": "126f/b", "text": "Artikeln 32a, 67–102, 117 Absätze 2 und 3, 120 und 121", "art": "67", "path": "", "fault": null}
+{"act": "KKV", "site": "126f/b", "text": "Artikeln 32a, 67–102, 117 Absätze 2 und 3, 120 und 121", "art": "102", "path": "", "fault": null}
+{"act": "KKV", "site": "126f/b", "text": "Artikeln 32a, 67–102, 117 Absätze 2 und 3, 120 und 121", "art": "117", "path": "2", "fault": null}
+{"act": "KKV", "site": "126f/b", "text": "Artikeln 32a, 67–102, 117 Absätze 2 und 3, 120 und 121", "art": "117", "path": "3", "fault": null}
+{"act": "KKV", "site": "126f/b", "text": "Artikeln 32a, 67–102, 117 Absätze 2 und 3, 120 und 121", "art": "120", "path": "", "fault": null}
+{"act": "KKV", "site": "126f/b", "text": "Artikeln 32a, 67–102, 117 Absätze 2 und 3, 120 und 121", "art": "121", "path": "", "fault": null}
+{"act": "KKV", "site": "126f/c", "text": "Artikel 41", "art": "41", "path": "", "fault": null}
+{"act": "KKV", "site": "126f/c", "text": "Artikel 105", "art": "105", "path": "", "fault": null}
+{"act": "KKV", "site": "126k/5", "text": "Artikel 112 Absatz 3 Buchstaben a–c", "art": "112", "path": "3/a", "fault": null}
+{"act": "KKV", "site": "126k/5", "text": "Artikel 112 Absatz 3 Buchstaben a–c", "art": "112", "path": "3/c", "fault": null}
+{"act": "KKV", "site": "126p/3", "text": "Artikel 76 Absätze 4 und 5", "art": "76", "path": "4", "fault": null}
+{"act": "KKV", "site": "126p/3", "text": "Artikel 76 Absätze 4 und 5", "art": "76", "path": "5", "fault": null}
+{"act": "KKV", "site": "126q/1", "text": "Artikel 126p", "art": "126p", "path": "", "fault": null}
+{"act": "KKV", "site": "126x/6", "text": "Artikel 91a", "art": "91a", "path": "", "fault": null}
+{"act": "KKV", "site": "126y/3", "text": "Artikeln 92–94", "art": "92", "path": "", "fault": null}
+{"act": "KKV", "site": "126y/3", "text": "Artikeln 92–94", "art": "94", "path": "", "fault": null}
+{"act": "KKV", "site": "126zter", "text": "Artikel 126y", "art": "126y", "path": "", "fault": null}
+{"act": "KKV", "site": "126zquater/1", "text": "Artikel 83 Absatz 1 zweiter Satz", "art": "83", "path": "1", "fault": null}
+{"act": "KKV", "site": "126zocties/4", "text": "Artikel 126q Absatz 3", "art": "126q", "path": "3", "fault": null}
+{"act": "KKV", "site": "131/4", "text": "Artikel 20", "art": "20", "path": "", "fault": null}
+{"act": "KKV", "site": "132", "text": "Artikel 131", "art": "131", "path": "", "fault": null}
+{"act": "KKV", "site": "133/1", "text": "Artikeln 13a und 15 Absatz 3", "art": "13a", "path": "", "fault": null}
+{"act": "KKV", "site": "133/1", "text": "Artikeln 13a und 15 Absatz 3", "art": "15", "path": "3", "fault": null}
+{"act": "KKV", "site": "133/2/d", "text": "Artikeln 13a und 15 Absatz 3", "art": "13a", "path": "", "fault": null}
+{"act": "KKV", "site": "133/2/d", "text": "Artikeln 13a und 15 Absatz 3", "art": "15", "path": "3", "fault": null}
+{"act": "KKV", "site": "133/3", "text": "Artikel 13a", "art": "13a", "path": "", "fault": null}
+{"act": "KKV", "site": "133/3", "text": "Artikel 39 Absatz 1 und 41 Absatz 1 zweiter Satz", "art": "39", "path": "1", "fault": null}
+{"act": "KKV", "site": "133/3", "text": "Artikel 39 Absatz 1 und 41 Absatz 1 zweiter Satz", "art": "41", "path": "1", "fault": null}
+{"act": "KKV", "site": "144/6", "text": "Artikel 6a", "art": "6a", "path": "", "fault": null}
+{"act": "KKV", "site": "144d/1", "text": "Artikel 76 Absatz 4 und 106 Absätze 4 und 5", "art": "76", "path": "4", "fault": null}
+{"act": "KKV", "site": "144d/1", "text": "Artikel 76 Absatz 4 und 106 Absätze 4 und 5", "art": "106", "path": "4", "fault": null}
+{"act": "KKV", "site": "144d/1", "text": "Artikel 76 Absatz 4 und 106 Absätze 4 und 5", "art": "106", "path": "5", "fault": null}
+{"act": "KKV", "site": "144d/2", "text": "Artikel 76 Absatz 5", "art": "76", "path": "5", "fault": null}
+{"act": "KKV", "site": "144d/3", "text": "Artikel 108a", "art": "108a", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "2/3", "text": "Artikel 7", "art": "7", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "7/3/a", "text": "Artikel 51", "art": "51", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "11/3", "text": "Artikel 17", "art": "17", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "17/3/a/1", "text": "Artikel 16", "art": "16", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "17/3/b/1", "text": "Artikel 16", "art": "16", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "23/k", "text": "Artikeln 35 und 36", "art": "35", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "23/k", "text": "Artikeln 35 und 36", "art": "36", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "28/2", "text": "Artikel 35 Absatz 2", "art": "35", "path": "2", "fault": null}
+{"act": "KKV-FINMA", "site": "29/2", "text": "Artikeln 30 und 31", "art": "30", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "29/2", "text": "Artikeln 30 und 31", "art": "31", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "30/2/c", "text": "Artikel 31 Absatz 1", "art": "31", "path": "1", "fault": null}
+{"act": "KKV-FINMA", "site": "34/2", "text": "Artikel 44 Absatz 3", "art": "44", "path": "3", "fault": null}
+{"act": "KKV-FINMA", "site": "34/4", "text": "Art. 35 Abs. 2", "art": "35", "path": "2", "fault": null}
+{"act": "KKV-FINMA", "site": "34/6", "text": "Artikel 36 Absätze 1, 2 und 4", "art": "36", "path": "1", "fault": null}
+{"act": "KKV-FINMA", "site": "34/6", "text": "Artikel 36 Absätze 1, 2 und 4", "art": "36", "path": "2", "fault": null}
+{"act": "KKV-FINMA", "site": "34/6", "text": "Artikel 36 Absätze 1, 2 und 4", "art": "36", "path": "4", "fault": null}
+{"act": "KKV-FINMA", "site": "35/3/a", "text": "Artikel 36", "art": "36", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "35/3/b", "text": "Artikel 36", "art": "36", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "36/1/c", "text": "Artikel 35", "art": "35", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "37", "text": "Artikeln 35 und 36", "art": "35", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "37", "text": "Artikeln 35 und 36", "art": "36", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "43/1", "text": "Artikeln 38–42", "art": "38", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "43/1", "text": "Artikeln 38–42", "art": "42", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "45/1", "text": "Artikel 34 Absatz 5", "art": "34", "path": "5", "fault": null}
+{"act": "KKV-FINMA", "site": "47/3", "text": "Artikel 35", "art": "35", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "57/1/f", "text": "Artikel 63 oder 64", "art": "63", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "57/1/f", "text": "Artikel 63 oder 64", "art": "64", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "57/2/c", "text": "Artikeln 58, 61 und 62", "art": "58", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "57/2/c", "text": "Artikeln 58, 61 und 62", "art": "61", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "57/2/c", "text": "Artikeln 58, 61 und 62", "art": "62", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "65/1", "text": "Art. 1–9", "art": "1", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "65/1", "text": "Art. 1–9", "art": "9", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "65/1", "text": "Art. 10–22", "art": "10", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "65/1", "text": "Art. 10–22", "art": "22", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "65/1", "text": "Art. 23–49", "art": "23", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "65/1", "text": "Art. 23–49", "art": "49", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "65/1", "text": "Art. 50–55", "art": "50", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "65/1", "text": "Art. 50–55", "art": "55", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "65/1", "text": "Art. 56–64", "art": "56", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "65/1", "text": "Art. 56–64", "art": "64", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "84/2", "text": "Art. 94 und 95", "art": "94", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "84/2", "text": "Art. 94 und 95", "art": "95", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "87/3", "text": "Artikeln 84–86", "art": "84", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "87/3", "text": "Artikeln 84–86", "art": "86", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "88", "text": "Artikel 84–87", "art": "84", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "88", "text": "Artikel 84–87", "art": "87", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "89/1", "text": "Art. 109 Abs. 1", "art": "109", "path": "1", "fault": null}
+{"act": "KKV-FINMA", "site": "89/2", "text": "Art. 109 Abs. 2", "art": "109", "path": "2", "fault": null}
+{"act": "KKV-FINMA", "site": "90/1", "text": "Art. 85", "art": "85", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "93", "text": "Artikeln 94–98", "art": "94", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "93", "text": "Artikeln 94–98", "art": "98", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "96", "text": "Art. 94", "art": "94", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "97/2", "text": "Artikel 94–96", "art": "94", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "97/2", "text": "Artikel 94–96", "art": "96", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "98/2", "text": "Artikeln 94–96", "art": "94", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "98/2", "text": "Artikeln 94–96", "art": "96", "path": "", "fault": null}
+{"act": "KKV-FINMA", "site": "98/5", "text": "Artikel 97 Absatz 5", "art": "97", "path": "5", "fault": null}
+{"act": "KKV-FINMA", "site": "99/5", "text": "Artikel 84 Absatz 2", "art": "84", "path": "2", "fault": null}
+{"act": "KKV-FINMA", "site": "100/7", "text": "Artikel 84 Absatz 2", "art": "84", "path": "2", "fault": null}
+{"act": "FINIV", "site": "14/2", "text": "Artikel 65 Absätze 2 und 3", "art": "65", "path": "2", "fault": null}
+{"act": "FINIV", "site": "14/2", "text": "Artikel 65 Absätze 2 und 3", "art": "65", "path": "3", "fault": null}
+{"act": "FINIV", "site": "26/4", "text": "Artikel 23 Absatz 3", "art": "23", "path": "3", "fault": null}
+{"act": "FINIV", "site": "29/2/a", "text": "Artikel 27 Absatz 3", "art": "27", "path": "3", "fault": null}
+{"act": "FINIV", "site": "30/c", "text": "Artikel 29 Absatz 3", "art": "29", "path": "3", "fault": null}
+{"act": "FINIV", "site": "41/6", "text": "Artikel 37 Absatz 5", "art": "37", "path": "5", "fault": null}
+{"act": "FINIV", "site": "41/7", "text": "Artikel 37 Absatz 4", "art": "37", "path": "4", "fault": null}
+{"act": "FINIV", "site": "43/1", "text": "Artikel 42", "art": "42", "path": "", "fault": null}
+{"act": "FINIV", "site": "45/2/a", "text": "Artikel 42 Absatz 4", "art": "42", "path": "4", "fault": null}
+{"act": "FINIV", "site": "46/c", "text": "Artikel 45 Absatz 3", "art": "45", "path": "3", "fault": null}
+{"act": "FINIV", "site": "47/3", "text": "Artikel 37 Absätze 4 und 5", "art": "37", "path": "4", "fault": null}
+{"act": "FINIV", "site": "47/3", "text": "Artikel 37 Absätze 4 und 5", "art": "37", "path": "5", "fault": null}
+{"act": "FINIV", "site": "54/1", "text": "Artikel 49", "art": "49", "path": "", "fault": null}
+{"act": "FINIV", "site": "61/c", "text": "Artikel 60 Absatz 2", "art": "60", "path": "2", "fault": null}
+{"act": "FINIV", "site": "67/3", "text": "Artikel 14", "art": "14", "path": "", "fault": null}
+{"act": "FINIV", "site": "70a/1", "text": "Artikel 70 Absätze 1–3", "art": "70", "path": "1", "fault": null}
+{"act": "FINIV", "site": "70a/1", "text": "Artikel 70 Absätze 1–3", "art": "70", "path": "3", "fault": null}
+{"act": "FINIV", "site": "93/5", "text": "Artikel 77 Absatz 3", "art": "77", "path": "3", "fault": null}
+{"act": "FINIV", "site": "93/6", "text": "Artikel 7", "art": "7", "path": "", "fault": null}
+{"act": "FINIV-FINMA", "site": "1/1/e", "text": "Art. 2", "art": "2", "path": "", "fault": null}
+{"act": "FINIV-FINMA", "site": "15/1/e", "text": "Art. 16", "art": "16", "path": "", "fault": null}
+{"act": "FINIV-FINMA", "site": "18/1", "text": "Artikel 8–14", "art": "8", "path": "", "fault": null}
+{"act": "FINIV-FINMA", "site": "18/1", "text": "Artikel 8–14", "art": "14", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "2/h/1", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "2/h/1", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "2/h/2", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "2/n", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "3/2", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "3/3", "text": "Artikel 32 Absatz 3", "art": "32", "path": "3", "fault": null}
+{"act": "RelV-FINMA", "site": "3/4", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "3/4", "text": "Artikel 1 Absatz 1 Buchstaben a und b", "art": "1", "path": "1/a", "fault": null}
+{"act": "RelV-FINMA", "site": "3/4", "text": "Artikel 1 Absatz 1 Buchstaben a und b", "art": "1", "path": "1/b", "fault": null}
+{"act": "RelV-FINMA", "site": "3/4", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "7/1", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "11/4", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "16/6", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "18/1", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "18/2/c", "text": "Artikel 2 Buchstabe d", "art": "2", "path": "d", "fault": null}
+{"act": "RelV-FINMA", "site": "19/5", "text": "Artikel 16 Absatz 2", "art": "16", "path": "2", "fault": null}
+{"act": "RelV-FINMA", "site": "22/2", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "25/4", "text": "Artikel 3 Absatz 1", "art": "3", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "25/6", "text": "Artikel 3 Absatz 1", "art": "3", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "25/7", "text": "Artikel 3 Absatz 1", "art": "3", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "25/7", "text": "Artikel 24 Absatz 3", "art": "24", "path": "3", "fault": null}
+{"act": "RelV-FINMA", "site": "25/9", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "27/2", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "28/6", "text": "Artikel 25 Absätze 1–5", "art": "25", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "28/6", "text": "Artikel 25 Absätze 1–5", "art": "25", "path": "5", "fault": null}
+{"act": "RelV-FINMA", "site": "28/6", "text": "Artikel 25 Absatz 1 Buchstabe a", "art": "25", "path": "1/a", "fault": null}
+{"act": "RelV-FINMA", "site": "28/6", "text": "Artikel 3 Absatz 1", "art": "3", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "28/7", "text": "Artikel 25 Absätze 7 und 8", "art": "25", "path": "7", "fault": null}
+{"act": "RelV-FINMA", "site": "28/7", "text": "Artikel 25 Absätze 7 und 8", "art": "25", "path": "8", "fault": null}
+{"act": "RelV-FINMA", "site": "29/2", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "31/2", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "31/3", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "32/2", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "32/4", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "32/5", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "34/a", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "34/b", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "37/1", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "41/2", "text": "Artikel 38 Absatz 1 Buchstabe f", "art": "38", "path": "1/f", "fault": null}
+{"act": "RelV-FINMA", "site": "42", "text": "Artikel 38 Absatz 1 Buchstabe c", "art": "38", "path": "1/c", "fault": null}
+{"act": "RelV-FINMA", "site": "43", "text": "Artikel 38 Absatz 1 Buchstabe b", "art": "38", "path": "1/b", "fault": null}
+{"act": "RelV-FINMA", "site": "51", "text": "Artikel 37", "art": "37", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "52", "text": "Artikel 39", "art": "39", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "53", "text": "Artikel 40", "art": "40", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "54", "text": "Artikel 41 Absatz 1", "art": "41", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "58/2", "text": "Artikel 45 Absätze 2 und 3", "art": "45", "path": "2", "fault": null}
+{"act": "RelV-FINMA", "site": "58/2", "text": "Artikel 45 Absätze 2 und 3", "art": "45", "path": "3", "fault": null}
+{"act": "RelV-FINMA", "site": "60", "text": "Artikel 47", "art": "47", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "61", "text": "Artikel 48", "art": "48", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "63", "text": "Artikel 49", "art": "49", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "65/1", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "65/1", "text": "Artikel 3 Absatz 1", "art": "3", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "65/2", "text": "Artikel 66–80", "art": "66", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "65/2", "text": "Artikel 66–80", "art": "80", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "65/2", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "65/2", "text": "Artikel 68", "art": "68", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "65/2", "text": "Artikel 3 Absatz 1", "art": "3", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "68", "text": "Artikel 86", "art": "86", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "69", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "70", "text": "Artikel 40", "art": "40", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "71", "text": "Artikel 41 Absatz 1", "art": "41", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "72", "text": "Artikel 55", "art": "55", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "73", "text": "Artikel 56", "art": "56", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "74", "text": "Artikel 57", "art": "57", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "75/1", "text": "Artikel 58 Absätze 1 und 2", "art": "58", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "75/1", "text": "Artikel 58 Absätze 1 und 2", "art": "58", "path": "2", "fault": null}
+{"act": "RelV-FINMA", "site": "76", "text": "Artikel 59", "art": "59", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "81/1", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "81/1", "text": "Artikel 3 Absatz 1", "art": "3", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "81/2", "text": "Artikel 82–97", "art": "82", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "81/2", "text": "Artikel 82–97", "art": "97", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "81/2", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "81/2", "text": "Artikel 86", "art": "86", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "81/2", "text": "Artikel 3 Absatz 1", "art": "3", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "83", "text": "Artikel 79", "art": "79", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "84/3", "text": "Artikel 22 Absatz 4", "art": "22", "path": "4", "fault": null}
+{"act": "RelV-FINMA", "site": "86/1", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "86/2", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "87", "text": "Artikel 69", "art": "69", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "89", "text": "Artikel 41 Absatz 1", "art": "41", "path": "1", "fault": null}
+{"act": "RelV-FINMA", "site": "90", "text": "Artikel 55", "art": "55", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "91", "text": "Artikel 56", "art": "56", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "92", "text": "Artikel 57", "art": "57", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "93", "text": "Artikel 75", "art": "75", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "94", "text": "Artikel 59", "art": "59", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "95", "text": "Artikel 77", "art": "77", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "96", "text": "Artikel 78", "art": "78", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "97", "text": "Artikel 80", "art": "80", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "98/1", "text": "Artikel 25", "art": "25", "path": "", "fault": null}
+{"act": "RelV-FINMA", "site": "98/1", "text": "Artikel 28 Absatz 6", "art": "28", "path": "6", "fault": null}
+{"act": "RelV-FINMA", "site": "98/3", "text": "Artikel 1 Absatz 1", "art": "1", "path": "1", "fault": null}
+{"act": "FinfraV-FINMA", "site": "2", "text": "Artikel 5", "art": "5", "path": "", "fault": null}
+{"act": "FinfraV-FINMA", "site": "7/1", "text": "Artikel 6 Absatz 2", "art": "6", "path": "2", "fault": null}
+{"act": "FinfraV-FINMA", "site": "14/1/a/2", "text": "Art. 15 Abs. 2 Bst. a", "art": "15", "path": "2/a", "fault": null}
+{"act": "FinfraV-FINMA", "site": "14/1/a/3", "text": "Art. 15 Abs. 2 Bst. b", "art": "15", "path": "2/b", "fault": null}
+{"act": "FinfraV-FINMA", "site": "14/1/a/4", "text": "Art. 15 Abs. 2", "art": "15", "path": "2", "fault": null}
+{"act": "FinfraV-FINMA", "site": "14/1/b/1", "text": "Art. 15 Abs. 2 Bst. a", "art": "15", "path": "2/a", "fault": null}
+{"act": "FinfraV-FINMA", "site": "14/1/b/2", "text": "Art. 15 Abs. 2 Bst. b", "art": "15", "path": "2/b", "fault": null}
+{"act": "FinfraV-FINMA", "site": "14/1/b/3", "text": "Art. 15 Abs. 2", "art": "15", "path": "2", "fault": null}
+{"act": "FinfraV-FINMA", "site": "16/1/d", "text": "Artikel 14 Absatz 1 Buchstabe a Ziffer 1", "art": "14", "path": "1/a/1", "fault": null}
+{"act": "FinfraV-FINMA", "site": "16/1/d", "text": "Artikel 15", "art": "15", "path": "", "fault": null}
+{"act": "FinfraV-FINMA", "site": "16/2", "text": "Artikel 22 Absätze 1 Buchstaben d und e, 2 Buchstaben c, d und f sowie 3", "art": "22", "path": "1/d", "fault": null}
+{"act": "FinfraV-FINMA", "site": "16/2", "text": "Artikel 22 Absätze 1 Buchstaben d und e, 2 Buchstaben c, d und f sowie 3", "art": "22", "path": "1/e", "fault": null}
+{"act": "FinfraV-FINMA", "site": "16/2", "text": "Artikel 22 Absätze 1 Buchstaben d und e, 2 Buchstaben c, d und f sowie 3", "art": "22", "path": "2/c", "fault": null}
+{"act": "FinfraV-FINMA", "site": "16/2", "text": "Artikel 22 Absätze 1 Buchstaben d und e, 2 Buchstaben c, d und f sowie 3", "art": "22", "path": "2/d", "fault": null}
+{"act": "FinfraV-FINMA", "site": "16/2", "text": "Artikel 22 Absätze 1 Buchstaben d und e, 2 Buchstaben c, d und f sowie 3", "art": "22", "path": "2/f", "fault": null}
+{"act": "FinfraV-FINMA", "site": "16/2", "text": "Artikel 22 Absätze 1 Buchstaben d und e, 2 Buchstaben c, d und f sowie 3", "art": "22", "path": "3", "fault": null}
+{"act": "FinfraV-FINMA", "site": "18/1", "text": "Art. 13 Abs. 2", "art": "13", "path": "2", "fault": null}
+{"act": "FinfraV-FINMA", "site": "19/1", "text": "Art. 14 Abs. 1 Bst. a", "art": "14", "path": "1/a", "fault": null}
+{"act": "FinfraV-FINMA", "site": "19/1", "text": "Art. 14 Abs. 1 Bst. b", "art": "14", "path": "1/b", "fault": null}
+{"act": "FinfraV-FINMA", "site": "22/1/a", "text": "Artikel 15", "art": "15", "path": "", "fault": null}
+{"act": "FinfraV-FINMA", "site": "22/1/b/4", "text": "Artikel 15", "art": "15", "path": "", "fault": null}
+{"act": "FinfraV-FINMA", "site": "22/1/b/5", "text": "Artikel 17", "art": "17", "path": "", "fault": null}
+{"act": "FinfraV-FINMA", "site": "22/2/b", "text": "Artikel 12", "art": "12", "path": "", "fault": null}
+{"act": "FinfraV-FINMA", "site": "22/2/b", "text": "Artikel 12 Absatz 3", "art": "12", "path": "3", "fault": null}
+{"act": "FinfraV-FINMA", "site": "22/2/c", "text": "Artikel 15", "art": "15", "path": "", "fault": null}
+{"act": "FinfraV-FINMA", "site": "22/2/d", "text": "Artikel 15", "art": "15", "path": "", "fault": null}
+{"act": "FinfraV-FINMA", "site": "22/2/e", "text": "Artikel 18 Absatz 3", "art": "18", "path": "3", "fault": null}
+{"act": "FinfraV-FINMA", "site": "22/2/e", "text": "Artikel 18 Absatz 5", "art": "18", "path": "5", "fault": null}
+{"act": "FinfraV-FINMA", "site": "22/2/f", "text": "Artikel 17", "art": "17", "path": "", "fault": null}
+{"act": "FinfraV-FINMA", "site": "22/2/f/1", "text": "Artikel 15", "art": "15", "path": "", "fault": null}
+{"act": "FinfraV-FINMA", "site": "22/2/f/3", "text": "Artikel 17 Absatz 2", "art": "17", "path": "2", "fault": null}
+{"act": "FinfraV-FINMA", "site": "22/3", "text": "Art. 11", "art": "11", "path": "", "fault": null}
+{"act": "FinfraV-FINMA", "site": "25/1", "text": "Artikel 22", "art": "22", "path": "", "fault": null}
+{"act": "FinfraV-FINMA", "site": "27/1", "text": "Art. 21", "art": "21", "path": "", "fault": null}
+{"act": "FinfraV-FINMA", "site": "27/1", "text": "Art. 26", "art": "26", "path": "", "fault": null}
+{"act": "FinfraV-FINMA", "site": "28/1", "text": "Art. 21", "art": "21", "path": "", "fault": null}
+{"act": "FinfraV-FINMA", "site": "28/1", "text": "Art. 26", "art": "26", "path": "", "fault": null}
+{"act": "FinfraV-FINMA", "site": "28/1", "text": "Artikel 22", "art": "22", "path": "", "fault": null}
+{"act": "FinfraV-FINMA", "site": "32", "text": "Artikel 11", "art": "11", "path": "", "fault": null}
+{"act": "FinfraV-FINMA", "site": "33", "text": "Artikel 12 Absatz 1", "art": "12", "path": "1", "fault": null}
+{"act": "FinfraV-FINMA", "site": "41/2/c", "text": "Art. 32", "art": "32", "path": "", "fault": null}
+{"act": "FinfraV-FINMA", "site": "44/1", "text": "Artikel 32", "art": "32", "path": "", "fault": null}
+{"act": "FinfraV-FINMA", "site": "44/1", "text": "Artikel 11 Buchstabe c", "art": "11", "path": "c", "fault": null}
+{"act": "FinfraV-FINMA", "site": "46", "text": "Artikel 42 Absätze 2–4", "art": "42", "path": "2", "fault": null}
+{"act": "FinfraV-FINMA", "site": "46", "text": "Artikel 42 Absätze 2–4", "art": "42", "path": "4", "fault": null}
+{"act": "FinfraV-FINMA", "site": "47", "text": "Art. 40–44", "art": "40", "path": "", "fault": null}
+{"act": "FinfraV-FINMA", "site": "47", "text": "Art. 40–44", "art": "44", "path": "", "fault": null}
+{"act": "FinfraV-FINMA", "site": "50/4", "text": "Artikel 24 Absatz 2", "art": "24", "path": "2", "fault": null}
+{"act": "FinfraV-FINMA", "site": "50a", "text": "Artikel 10 Absatz 2", "art": "10", "path": "2", "fault": null}
+{"act": "FinfraV-FINMA", "site": "50b/1", "text": "Artikel 3 Absatz 1 Buchstaben c und e", "art": "3", "path": "1/c", "fault": null}
+{"act": "FinfraV-FINMA", "site": "50b/1", "text": "Artikel 3 Absatz 1 Buchstaben c und e", "art": "3", "path": "1/e", "fault": null}
+{"act": "FinfraV-FINMA", "site": "50b/2", "text": "Artikel 5 Absatz 5", "art": "5", "path": "5", "fault": null}
+{"act": "FINMAG-V", "site": "3/1", "text": "Artikel 2 Absatz 1 Buchstaben b und c", "art": "2", "path": "1/b", "fault": null}
+{"act": "FINMAG-V", "site": "3/1", "text": "Artikel 2 Absatz 1 Buchstaben b und c", "art": "2", "path": "1/c", "fault": null}
+{"act": "FINMAG-V", "site": "4/1", "text": "Artikel 2 Absatz 1 Buchstaben b und c", "art": "2", "path": "1/b", "fault": null}
+{"act": "FINMAG-V", "site": "4/1", "text": "Artikel 2 Absatz 1 Buchstaben b und c", "art": "2", "path": "1/c", "fault": null}
+{"act": "FINMAG-V", "site": "4/2", "text": "Artikel 2 Absatz 1 Buchstaben b und c", "art": "2", "path": "1/b", "fault": null}
+{"act": "FINMAG-V", "site": "4/2", "text": "Artikel 2 Absatz 1 Buchstaben b und c", "art": "2", "path": "1/c", "fault": null}
+{"act": "FINMAG-V", "site": "6/1", "text": "Artikeln 10 und 11", "art": "10", "path": "", "fault": null}
+{"act": "FINMAG-V", "site": "6/1", "text": "Artikeln 10 und 11", "art": "11", "path": "", "fault": null}
+{"act": "FINMAG-V", "site": "11/1", "text": "Artikel 10 Absatz 2", "art": "10", "path": "2", "fault": null}
+{"act": "FINMAG-V", "site": "11/2", "text": "Artikel 7", "art": "7", "path": "", "fault": null}
+{"act": "FINMA-GebV", "site": "19b/a", "text": "Artikel 3 Absatz 1 Buchstabe aquater", "art": "3", "path": "1/aquater", "fault": null}
+{"act": "FINMA-GebV", "site": "19b/b", "text": "Artikel 3 Absatz 1 Buchstabe aquinquies", "art": "3", "path": "1/aquinquies", "fault": null}
+{"act": "FINMA-GebV", "site": "25/1bis", "text": "Artikel 24 Absatz 2", "art": "24", "path": "2", "fault": null}
+{"act": "FINMA-GebV", "site": "39b/1", "text": "Artikel 19a–19d", "art": "19a", "path": "", "fault": null}
+{"act": "FINMA-GebV", "site": "39b/1", "text": "Artikel 19a–19d", "art": "19d", "path": "", "fault": null}
+{"act": "FINMA-GebV", "site": "39c", "text": "Artikel 19a Absatz 1 Buchstaben f und g", "art": "19a", "path": "1/f", "fault": null}
+{"act": "FINMA-GebV", "site": "39c", "text": "Artikel 19a Absatz 1 Buchstaben f und g", "art": "19a", "path": "1/g", "fault": null}
+{"act": "AOV", "site": "15/1", "text": "Artikel 14", "art": "14", "path": "", "fault": null}
+{"act": "AOV", "site": "16", "text": "Artikel 14", "art": "14", "path": "", "fault": null}
+{"act": "FINMA-PersV", "site": "7/2/b", "text": "Artikel 12", "art": "12", "path": "", "fault": null}
+{"act": "FINMA-PersV", "site": "15/5", "text": "Artikel 25a", "art": "25a", "path": "", "fault": null}
+{"act": "FINMA-PersV", "site": "15/5", "text": "Artikel 25 Absatz 4", "art": "25", "path": "4", "fault": null}
+{"act": "FINMA-PersV", "site": "15/5", "text": "Artikel 9 Absatz 4", "art": "9", "path": "4", "fault": null}
+{"act": "FINMA-PersV", "site": "16/4", "text": "Artikel 15", "art": "15", "path": "", "fault": null}
+{"act": "FINMA-PersV", "site": "17/1", "text": "Artikel 19 Absatz 1", "art": "19", "path": "1", "fault": null}
+{"act": "FINMA-PersV", "site": "25b/1", "text": "Artikel 25 Absätze 1–3", "art": "25", "path": "1", "fault": null}
+{"act": "FINMA-PersV", "site": "25b/1", "text": "Artikel 25 Absätze 1–3", "art": "25", "path": "3", "fault": null}
+{"act": "FINMA-PersV", "site": "25b/3", "text": "Artikel 25 Absätze 1–3", "art": "25", "path": "1", "fault": null}
+{"act": "FINMA-PersV", "site": "25b/3", "text": "Artikel 25 Absätze 1–3", "art": "25", "path": "3", "fault": null}
+{"act": "FINMA-PersV", "site": "25b/3", "text": "Artikel 25a", "art": "25a", "path": "", "fault": null}
+{"act": "FINMA-PersV", "site": "30/3", "text": "Artikel 32", "art": "32", "path": "", "fault": null}
+{"act": "FINMA-PersV", "site": "32/2", "text": "Artikel 30 Absatz 1", "art": "30", "path": "1", "fault": null}
+{"act": "FINMA-PersV", "site": "42", "text": "Artikel 35", "art": "35", "path": "", "fault": null}
+{"act": "FINMA-PersV", "site": "42a/2", "text": "Artikel 15 Absatz 2 Buchstaben b und c, Absätze 3 und 4 sowie Artikel 25", "art": "15", "path": "2/b", "fault": null}
+{"act": "FINMA-PersV", "site": "42a/2", "text": "Artikel 15 Absatz 2 Buchstaben b und c, Absätze 3 und 4 sowie Artikel 25", "art": "15", "path": "2/c", "fault": null}
+{"act": "FINMA-PersV", "site": "42a/2", "text": "Artikel 15 Absatz 2 Buchstaben b und c, Absätze 3 und 4 sowie Artikel 25", "art": "15", "path": "3", "fault": null}
+{"act": "FINMA-PersV", "site": "42a/2", "text": "Artikel 15 Absatz 2 Buchstaben b und c, Absätze 3 und 4 sowie Artikel 25", "art": "15", "path": "4", "fault": null}
+{"act": "FINMA-PersV", "site": "42a/2", "text": "Artikel 15 Absatz 2 Buchstaben b und c, Absätze 3 und 4 sowie Artikel 25", "art": "25", "path": "", "fault": null}

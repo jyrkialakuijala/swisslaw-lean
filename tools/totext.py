@@ -11,7 +11,7 @@ import json, pathlib, sys
 import xml.etree.ElementTree as ET
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from generate import A, CACHE, ROOT, norm_space, text_without_notes  # noqa: E402
+from generate import A, CACHE, ROOT, norm_space, stranded_suffix, text_without_notes  # noqa: E402
 
 BLOCK = {"title", "chapter", "section", "subsection", "part", "level", "article", "paragraph",
          "item", "subdivision", "listIntroduction", "p", "heading", "num", "subheading", "tr"}
@@ -36,8 +36,12 @@ def render(elem, out, prefix=""):
     if tag == "article":
         num = elem.find(A + "num")
         head = elem.find(A + "heading")
-        line = " ".join(norm_space("".join(text_without_notes(x)))
-                        for x in (num, head) if x is not None)
+        parts = [norm_space("".join(text_without_notes(x))) for x in (num, head) if x is not None]
+        stranded = stranded_suffix(elem)
+        if stranded and num is not None and head is not None:
+            # «Art. 126z» + «tredeciesWesentliche Mängel» → «Art. 126ztredecies Wesentliche Mängel»
+            parts = [parts[0] + stranded, norm_space(parts[1].removeprefix(stranded))]
+        line = " ".join(parts)
         out.append("")
         out.append(line)
         for c in elem:

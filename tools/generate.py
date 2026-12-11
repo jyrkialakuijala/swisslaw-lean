@@ -86,7 +86,25 @@ def segment(elem):
     return None
 
 
-SUFFIXES = ("bis", "ter", "quater", "quinquies", "sexies", "septies", "octies", "novies", "decies")
+# Latin ordinal suffixes, longest first so that a regular expression does not stop
+# at «quater» in «quaterdecies».
+SUFFIXES = tuple(sorted(
+    ("bis", "ter", "quater", "quinquies", "sexies", "septies", "octies", "novies", "decies",
+     "undecies", "duodecies", "terdecies", "tredecies", "quaterdecies", "quindecies", "quinquiesdecies",
+     "sexdecies", "sexiesdecies", "septiesdecies", "septdecies", "octiesdecies", "octodecies",
+     "noviesdecies", "novodecies", "vicies"), key=len, reverse=True))
+
+
+def stranded_suffix(elem):
+    """A suffix the official XML prints at the start of the heading instead of in the
+    number: KKV Art. 126z tredecies has «<num>Art. 126z</num><heading><sup>tredecies</sup>
+    Wesentliche Mängel</heading>» (and the eId of Art. 126z). Returns the suffix or None."""
+    head = elem.find(A + "heading")
+    if head is None or (head.text or "").strip() or not len(head):
+        return None
+    first = head[0]
+    t = (first.text or "").strip()
+    return t if first.tag == A + "sup" and t in SUFFIXES else None
 
 
 def expand_label(elem):
@@ -196,11 +214,16 @@ def parse_act(path):
     arts = []
     for e in body.iter(A + "article"):
         ids = article_ids(e)
+        stranded = stranded_suffix(e)
+        if stranded and len(ids) == 1:
+            ids = [ids[0] + stranded]
         art = Article(ids[0])
         walk(e, art, "")
         head = e.find(A + "heading")
         if head is not None:
             art.heading = norm_space("".join(text_without_notes(head)))
+            if stranded:
+                art.heading = norm_space(art.heading.removeprefix(stranded))
         sub = e.find(A + "subheading")
         if sub is not None:
             art.basis = norm_space("".join(text_without_notes(sub)))
@@ -217,7 +240,7 @@ def parse_act(path):
 # ---------------------------------------------------------------------------
 # Citations
 
-SUFFIX = r"(?:bis|ter|quater|quinquies|sexies|septies|octies|novies|decies)"
+SUFFIX = r"(?:" + "|".join(SUFFIXES) + r")"
 NUM = r"\d+(?:" + SUFFIX + r"|[a-z]" + SUFFIX + r"?)?"
 LET = r"[a-z]" + SUFFIX + "?"
 
@@ -410,16 +433,23 @@ OTHER_ACT = re.compile(r"^\s*,?\s*(?:(?:des|der|vom|im|in der|in dem|gemäss dem
                        r"(?:[a-zäöü]+\s+)?(?:[A-ZÄÖÜ][a-zäöüß]*-\s+(?:und|oder)\s+)?"
                        r"(?=" + ACT_NAME + "|" + ACT_WORD + r")"
                        r"|(?=" + ACT_NAME + r"))")
-SAME_ACT = re.compile(r"^\s*,?\s*(?:dieses|dieser|des vorliegenden|der vorliegenden)\b")
+# «… des neuen Rechts» in a transitional provision: the citing act as amended.
+SAME_ACT = re.compile(r"^\s*,?\s*(?:dieses|dieser|des vorliegenden|der vorliegenden|des neuen Rechts)\b")
 INTRO_NAMES_ACT = re.compile(r"(?:des|der|im|nach dem|gemäss dem)\s+" + ACT_NAME + r"[^:]*:?\s*$")
-PAREN_AFTER_ACT = re.compile(ACT_NAME + r"[^;]{0,160}\($")
+# Authorities written in capitals are no acts: «die Aufsichtstätigkeit der FINMA (Art. 7–23)».
+AUTHORITY = r"(?!(?:FINMA|SNB|MROS|EFD|EBK|UEK|ESTV|EFK|WEKO|SECO|EDA|EJPD|BJ|fedpol|OAK)\b(?!-))"
+# A finite verb in between ends the act's phrase: «Banken nach FINIG können … (Art. 14 Abs. 1)».
+FINITE = r"\b(?:kann|können|muss|müssen|ist|sind|wird|werden|hat|haben|gilt|gelten|darf|dürfen|soll|sollen)\b"
+PAREN_AFTER_ACT = re.compile(r"(?<![\wÄÖÜäöü-])" + AUTHORITY + ACT_NAME + r"(?:(?!" + FINITE + r")[^;]){0,160}\($")
+# «Artikel 4 in der Fassung vom 1. März 2013»: an earlier version, neither checked nor counted.
+EARLIER_VERSION = re.compile(r"^\s*,?\s*(?:\S+\s+){0,8}?in der (?:bis \S+ \S+ \S+ geltenden )?Fassung (?:vom|gemäss)")
 # In a commencement clause, provisions of an act amended in an annex:
 # «Anhang Ziffer 4 (Verwaltungsgerichtsgesetz), Gliederungstitel vor Artikel 31».
 ANNEX_ACT = re.compile(r"Anhang\s+Ziff(?:er|\.)\s*\d+\s*\([^)]*\)[^;:]*$")
 # Words that join a citation to the next one, which then names the act for
 # both: «… in Verbindung mit Artikel 13 BankG», «… oder nach Artikel 5 FIDLEG»,
 # «Artikel 25–37 … mit Ausnahme von Artikel 37g … des Bankengesetzes».
-CHAIN = re.compile(r"^\s*,?\s*(?:in Verbindung mit|mit Ausnahme von|(?:und|oder|sowie|bzw\.|beziehungsweise)"
+CHAIN = re.compile(r"^\s*,?\s*(?:in Verbindung mit|i\.\s*V\.\s*m\.|mit Ausnahme von|(?:und|oder|sowie|bzw\.|beziehungsweise)"
                    r"(?:\s+(?:nach|gemäss|von|im Sinne von|den|der|die))*"
                    r"|(?:und|oder|sowie)\b[^.;:()]{0,80}?\b(?:nach|gemäss|im Sinne von))"
                    r"\s*(?:den\s+|der\s+)?(?:Artikeln?\b|Art\.)")
@@ -448,13 +478,16 @@ def citations(abbrev, arts_by_id, words, intro="", external=None):
         pos = p.end
         rest = words[p.end:p.end + 80]
         before = words[max(0, m.start() - 160):m.start()]
-        if SAME_ACT.match(rest) or re.match(r"\s*,?\s*" + re.escape(abbrev) + r"\b", rest):
+        own = r"\s*,?\s*" + re.escape(abbrev) + r"(?![\w-])"
+        if EARLIER_VERSION.match(rest) and (re.match(own, rest) or not OTHER_ACT.match(rest)):
+            cls = "earlier"
+        elif SAME_ACT.match(rest) or re.match(own, rest):
             cls = "same"
         elif CHAIN.match(rest):
             cls = "chain"
         elif OTHER_ACT.match(rest) or PAREN_AFTER_ACT.search(before) or ANNEX_ACT.search(before):
             cls = "other"
-        elif intro and INTRO_NAMES_ACT.search(intro) and not re.search(re.escape(abbrev) + r"\b", intro) \
+        elif intro and INTRO_NAMES_ACT.search(intro) and not re.search(re.escape(abbrev) + r"(?![\w-])", intro) \
                 and not before.rstrip().endswith("("):
             # A list introduced by «… des BankG:» cites that act, unless the citation is a
             # parenthetical cross-reference «(Art. 42i Abs. 1)» within the item.
@@ -469,6 +502,8 @@ def citations(abbrev, arts_by_id, words, intro="", external=None):
         if cls == "chain":
             cls = resolved
         resolved = cls
+        if cls == "earlier":
+            continue
         if cls == "other":
             ext += len(targets)
             if external is not None:

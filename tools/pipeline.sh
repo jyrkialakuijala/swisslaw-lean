@@ -9,10 +9,11 @@ python3 -I tools/enrich.py          # other acts, delegations, terms, history, h
 python3 -I tools/compare.py         # French and Italian, earlier versions
 python3 -I tools/norms.py           # rules layer                       → SwissLaw/Gen/Norms.lean
 python3 -I tools/findings.py        # findings record                   → SwissLaw/Gen/Findings.lean
+python3 -I tools/finma_tasks.py     # FINMA's tasks and its ordinances  → SwissLaw/Gen/FinmaTasks.lean
 for a in $(python3 -I -c "import json; print(' '.join(x['abbrev'] for x in json.load(open('tools/acts.json'))))"); do
   python3 -I tools/totext.py "$a" > /dev/null
 done
-python3 -I tools/explore.py         # findings explorer                 → docs/data/explore.json
 python3 -I tools/results.py         # counts, JSONL, SQLite, manifest
+python3 -I tools/explore.py         # findings explorer                 → docs/data/explore.json
 python3 -I tools/charts.py          # static charts  → docs/media/
 python3 -I tools/video.py           # video          → docs/media/amendments.mp4

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reproducible explainer video: the amendments of the 15 acts, year by year.
+"""Reproducible explainer video: the amendments of the acts, year by year.
 
 Draws one SVG frame per step from docs/data/history.json (amendment notes,
 by date of entry into force) and encodes them with ffmpeg (librsvg decoder).

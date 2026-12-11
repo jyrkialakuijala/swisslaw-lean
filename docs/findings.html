@@ -135,6 +135,8 @@ const cap = (s) => s[0].toUpperCase() + s.slice(1);
 
 /** «139b/3» in BV → «Art. 139b Abs. 3 BV»; «1/ater/2» → «Art. 1 Bst. ater Ziff. 2». */
 function cite(act, site) {
+  if (site === "Ingress") return `Ingress ${act}`;
+  if (site.endsWith(":basis")) return `${cite(act, site.slice(0, -6))}, basis line`;
   const [art, ...path] = site.split("/");
   const out = [`Art. ${art}`];
   let afterLetter = false;
