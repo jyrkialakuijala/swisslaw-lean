@@ -446,10 +446,12 @@ ingress cites an Art. 128 Abs. 2 KAG that does not exist.
 | `SwissLaw.BankG.Systemic` | BankG Art. 7–10a |
 | `SwissLaw.ERV.Capital`, `.Leverage` | ERV Art. 41–47e, Anhang 8: minimum capital, buffers, the simplified regime |
 | `SwissLaw.ERV.Concentration` | ERV Art. 95–113, 136: large exposures; from 2027, the reporting of large positions towards banks (Art. 100 Abs. 5bis) |
+| `SwissLaw.ERV.LargeExposurePositions` | from 2027: RVV-FINMA Art. 1–2, 4–6, 8, 11–13, 15, 17, 19–21, 23, 25, 27–30, 32: connected counterparties, the intragroup limit towards foreign group companies, netting by rank in the trading book, central counterparties, covered bonds, look-through into funds and tranches, collateral exemptions, the reliefs for categories 4 and 5; the total position feeds `ERV.Concentration` |
 | `SwissLaw.ERV.Software` | from 2029: ERV Art. 32 Abs. 1 Bst. c, 2bis, Art. 66 Abs. 6: capitalised software of systemically important banks, deducted by a prudential amortisation over at most three years, the rest weighted at 100 % |
 | `SwissLaw.ERV.Systemic` | ERV Art. 124–133, 148d: going and gone concern |
 | `SwissLaw.LiqV.Ratios` | LiqV Art. 12–17h: LCR, HQLA caps, NSFR |
 | `SwissLaw.LiqV.StableDeposits` | from 2027: LiqV Art. 16 Abs. 3bis–3ter, LiqV-FINMA Art. 46, 47, 50: stable deposits, the order in which the deposit insurance counts, deposits above CHF 1,5 million |
+| `SwissLaw.LiqV.Outflows` | from 2027: LiqV Art. 16, Anhänge 2 and 3, LiqV-FINMA Art. 54, 56 Abs. 6, 60, 68, 69, 71, 73, 74, 76, 80: the LCR as a calculator, every outflow and inflow class with its rate, the class of a position in several, small businesses, operative deposits of categories 4 and 5, the look-through of Art. 60, facilities, the rollover rule of Ziff. 14.1 |
 | `SwissLaw.FIDLEG.Clients`, `.Conduct` | FIDLEG Art. 3–20: client segments, opting, tests, information duties |
 | `SwissLaw.FIDLEG.Prospectus`, `.Payments` | FIDLEG Art. 25–26, 35–59: conflicts and third-party payments, prospectus and key information document |
 | `SwissLaw.KAG.QualifiedInvestors` | KAG Art. 10 |
@@ -473,8 +475,10 @@ Not yet covered in meaning:
   (Art. 42–135), the Federal Council and the courts (Art. 174–191c);
 - the FIDLEV;
 - most of the KAG and the FinfraV;
-- the FINMA ordinances other than the GwV-FINMA thresholds and the
-  LiqV-FINMA rules on stable deposits.
+- the FINMA ordinances other than the GwV-FINMA thresholds, and the RVV-FINMA
+  and LiqV-FINMA of 2027 (formalized in their computable parts; not their
+  internal models, the 31–90 day horizon of systemically important banks or
+  the LCR per currency).
 
 ### FINMA's tasks and circulars
 
@@ -536,6 +540,22 @@ in `SwissLaw/Gen/Upcoming.lean`.
 - The LiqV of 2027 says which retail deposits are stable, and the LiqV-FINMA
   gives the conditions: `SwissLaw.LiqV.StableDeposits` formalizes them, with
   the order in which the deposit insurance is counted.
+- The LCR becomes a calculator (`SwissLaw.LiqV.Outflows`): each line of the
+  report gets its class of Anhang 2 or 3 LiqV, by the rules of the LiqV-FINMA
+  where they decide it. The weighted lines give the net outflow of Art. 16,
+  and the ratio follows. Proved: a position in several classes takes the
+  highest outflow rate and the lowest inflow rate, no weighted line exceeds its
+  amount, the retail and operative splits keep the whole deposit, and the
+  reading adopted for the rollover rule of Ziff. 14.1 is never below the Basel
+  one.
+- The RVV-FINMA says how the position towards a counterparty is computed
+  (`SwissLaw.ERV.LargeExposurePositions`). Netting in the trading book lets a
+  short offset only a long of equal or higher rank; the greedy offset is proved
+  never to exceed the longs. The look-through decides where each fund asset
+  goes. The reliefs for categories 4 and 5 are proved to relieve only: hidden
+  reserves never make a position a large exposure, and the 50 % for short-term
+  interbank positions (with the transition of Art. 32 to the end of 2027) and
+  the 0 % below a loan-to-value of 50 % never weight above the position.
 - ERV Art. 100 Abs. 5bis adds a report of large positions towards banks
   (`SwissLaw.ERV.Concentration`).
 - FINMA's tasks: of 144 paragraphs, FINMA ordinances name 90 (84 today) and

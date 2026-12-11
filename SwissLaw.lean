@@ -39,6 +39,7 @@ import SwissLaw.BankG.Systemic
 import SwissLaw.ERV.Capital
 import SwissLaw.ERV.Concentration
 import SwissLaw.ERV.Software
+import SwissLaw.ERV.LargeExposurePositions
 import SwissLaw.ERV.Leverage
 import SwissLaw.ERV.Systemic
 import SwissLaw.FIDLEG.Clients
@@ -59,4 +60,5 @@ import SwissLaw.KAG.Diversification
 import SwissLaw.KAG.QualifiedInvestors
 import SwissLaw.LiqV.Ratios
 import SwissLaw.LiqV.StableDeposits
+import SwissLaw.LiqV.Outflows
 import SwissLaw.Penal.Table

@@ -20,6 +20,14 @@ without the provisions of AS 2023 731, which is in force until
 built in the XML, the data, the manifest and the generated modules;
 `tools/fetch.py --upcoming` reports when Fedlex publishes the real text.
 
+**Formalized for 2027:** `SwissLaw.LiqV.Outflows`, the LCR as a calculator:
+the outflow and inflow classes of Anhänge 2 and 3 LiqV with their rates, Art. 16
+Abs. 4 and 6, and the classification rules of LiqV-FINMA Art. 54, 56 Abs. 6, 60,
+68, 69, 71, 73, 74, 76 and 80. `SwissLaw.ERV.LargeExposurePositions`, the
+RVV-FINMA: connected counterparties, the intragroup limit, netting by rank,
+central counterparties, covered bonds, look-through, collateral exemptions and
+the reliefs for categories 4 and 5.
+
 **Formalized for 2029:** `SwissLaw.ERV.Software`, ERV Art. 32 Abs. 1 Bst. c,
 Abs. 2bis and Art. 66 Abs. 6: software of systemically important banks.
 
