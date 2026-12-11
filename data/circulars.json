@@ -1,0 +1,6343 @@
+[
+ {
+  "id": "2008/04",
+  "title": "Effektenjournal",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2008-04-01-01-2018.pdf",
+  "issued": "2008-11-20",
+  "inForceFrom": "2009-01-01",
+  "lastChange": "2020-11-04",
+  "concordance": "vormals EBK-RS 96/6 „Effektenjournal“ vom 21. Oktober 1996",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b"
+   },
+   {
+    "act": "FINIG",
+    "text": "Art. 41 ff., 50"
+   },
+   {
+    "act": "FINIV",
+    "text": "Art. 74"
+   },
+   {
+    "act": "FIDLEG",
+    "text": "Art. 71"
+   },
+   {
+    "act": "FinfraG",
+    "text": "Art. 2 Bst. b, 34 Abs. 2, 38"
+   },
+   {
+    "act": "FinfraV",
+    "text": "Art. 2, 36"
+   },
+   {
+    "act": "FinfraV-FINMA",
+    "text": "Art. 1"
+   }
+  ],
+  "citations": [
+   {
+    "at": "Rz 1",
+    "text": "Art. 50",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "Rz 1",
+    "text": "Art. 38",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 1",
+    "text": "Art. 74",
+    "act": "FINIV",
+    "sr": "954.11"
+   },
+   {
+    "at": "Rz 1",
+    "text": "Art. 36",
+    "act": "FinfraV",
+    "sr": "958.11"
+   },
+   {
+    "at": "Rz 1",
+    "text": "Art. 1",
+    "act": "FinfraV-FINMA",
+    "sr": "958.111"
+   },
+   {
+    "at": "Rz 2",
+    "text": "Art. 41 ff.",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "Rz 2",
+    "text": "Art. 34 Abs. 2",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 6",
+    "text": "Art. 34 Abs. 2",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 14",
+    "text": "Art. 71",
+    "act": "FIDLEG",
+    "sr": "950.1"
+   },
+   {
+    "at": "Rz 24",
+    "text": "Art. 104",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 43",
+    "text": "Art. 958f",
+    "act": "OR",
+    "sr": "220"
+   }
+  ]
+ },
+ {
+  "id": "2008/14",
+  "title": "Aufsichtsreporting – Banken",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2008-14-01012021_de.pdf",
+  "issued": "2008-11-20",
+  "inForceFrom": "2009-01-01",
+  "lastChange": "2020-11-04",
+  "concordance": "vormals EBK-RS 05/4 „Aufsichtsreporting“ vom 24. November 2005",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b, 24, 25, 29, 39"
+   },
+   {
+    "act": "BankG",
+    "text": "Art. 3 Abs. 2 Bst. cbis , 18"
+   },
+   {
+    "act": "BankV",
+    "text": "Art. 13, 31, 34, 35, 40"
+   },
+   {
+    "act": "FINIG",
+    "text": "Art. 8 Abs. 1, 11 Abs. 4"
+   },
+   {
+    "act": "FINIV",
+    "text": "Art. 13 Abs. 4, 72"
+   },
+   {
+    "act": "RelV-FINMA",
+    "text": "Art. 3, 32"
+   }
+  ],
+  "citations": [
+   {
+    "at": "Rz 3",
+    "text": "Art. 13",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 13 Abs. 4",
+    "act": "FINIV",
+    "sr": "954.11"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 3 Abs. 2 Bst. cbis",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 11",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "Rz 5",
+    "text": "Art. 34 und 35",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "Rz 5",
+    "text": "Art. 72",
+    "act": "FINIV",
+    "sr": "954.11"
+   },
+   {
+    "at": "Rz 14.1",
+    "text": "Art. 25 Abs. 1",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "Rz 14.2",
+    "text": "Art. 958d Abs. 3",
+    "act": "OR",
+    "sr": "220"
+   },
+   {
+    "at": "Rz 15",
+    "text": "Art. 3",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "Rz 21",
+    "text": "Art. 32 Abs. 3 und 6",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "Rz 21",
+    "text": "Art. 32 Abs. 3 und 6",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "Rz 21",
+    "text": "Art. 37a Abs. 6",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "Rz 21",
+    "text": "Art. 37a Abs. 6",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "Rz 21",
+    "text": "Art. 37a Abs. 6",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "Rz 26",
+    "text": "Art. 37a Abs. 6",
+    "act": "BankG",
+    "sr": "952.0"
+   }
+  ]
+ },
+ {
+  "id": "2008/15",
+  "title": "Fusionen Krankenversicherer",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2008-15.pdf",
+  "issued": "2008-11-20",
+  "inForceFrom": "2009-01-01",
+  "lastChange": "2008-11-20",
+  "concordance": "vormals BPV-Weisung 4/2005 „Fusionen KV“ vom Dezember 2005",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b"
+   },
+   {
+    "act": "VAG",
+    "text": "Art. 3, 62"
+   },
+   {
+    "act": "FusG",
+    "text": ""
+   }
+  ],
+  "citations": [
+   {
+    "at": "Rz 13",
+    "text": "Art. 3 Abs. 2",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 13",
+    "text": "Art. 3 Abs. 1",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 13",
+    "text": "Art. 62",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 13",
+    "text": "Art. 62",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 13",
+    "text": "Art. 62 Abs. 3",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 13",
+    "text": "Art. 3 Abs. 2",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 15",
+    "text": "Art. 5 Abs. 1",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 15",
+    "text": "Art. 5 Abs. 2",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 23",
+    "text": "Art. 62",
+    "act": "VAG",
+    "sr": "961.01"
+   }
+  ]
+ },
+ {
+  "id": "2008/17",
+  "title": "Informationsaustausch SRO/FINMA",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2008-17.pdf",
+  "issued": "2008-11-20",
+  "inForceFrom": "2009-01-01",
+  "lastChange": "2010-10-20",
+  "concordance": "vormals Kst GwG-RS 2006/1 „Informationsaustausch“ vom 10. April 2006",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b, 29"
+   },
+   {
+    "act": "GwG",
+    "text": "Art. 2 Abs. 3, 18 ff., 26, 27"
+   },
+   {
+    "act": "GwV",
+    "text": "Art. 11"
+   }
+  ],
+  "citations": [
+   {
+    "at": "Rz 3",
+    "text": "Art. 26 und 27",
+    "act": "GwG",
+    "sr": "955.0"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 29",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 5",
+    "text": "Art. 11",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 7",
+    "text": "Art. 11 Abs. 1 Bst. b",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 9",
+    "text": "Art. 11 Abs. 1 Bst. b",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 11",
+    "text": "Art. 11 Abs. 1 Bst. b",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 14",
+    "text": "Art. 2 Abs. 3",
+    "act": "GwG",
+    "sr": "955.0"
+   },
+   {
+    "at": "Rz 14",
+    "text": "Art. 11",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 14",
+    "text": "Art. 11 Abs. 1 Bst. a",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 14",
+    "text": "Art. 11 Abs. 1 Bst. b",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 14",
+    "text": "Art. 11 Abs. 2",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 14",
+    "text": "Art. 2 Abs. 3",
+    "act": "GwG",
+    "sr": "955.0"
+   },
+   {
+    "at": "Rz 14",
+    "text": "Art. 24 Abs. 1",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 14",
+    "text": "Art. 31 ff.",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 14",
+    "text": "Art. 20",
+    "act": "GwG",
+    "sr": "955.0"
+   },
+   {
+    "at": "Rz 14",
+    "text": "Art. 14",
+    "act": "GwG",
+    "sr": "955.0"
+   },
+   {
+    "at": "Rz 14",
+    "text": "Art. 11 Abs. 2 und 12 Abs. 2",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 14",
+    "text": "Art. 44",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 14",
+    "text": "Art. 12",
+    "act": "GwV",
+    "sr": "955.01"
+   }
+  ]
+ },
+ {
+  "id": "2008/36",
+  "title": "Betriebsrechnung berufliche Vorsorge",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2008-36.pdf",
+  "issued": "2008-11-20",
+  "inForceFrom": "2009-01-01",
+  "lastChange": "2008-11-20",
+  "concordance": "vormals BPV-RL 4/2007 „Betriebsrechnung Berufliche Vorsorge“ vom 1. Februar 2007",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b"
+   },
+   {
+    "act": "VAG",
+    "text": "Art. 37"
+   },
+   {
+    "act": "AVO",
+    "text": "Art. 139–153"
+   },
+   {
+    "act": "BVG",
+    "text": "Art. 68 Abs. 3 und 4, 68a"
+   },
+   {
+    "act": "BVV2",
+    "text": "Art. 48b Abs. 2"
+   }
+  ],
+  "citations": [
+   {
+    "at": "Rz 6",
+    "text": "Art. 139 Abs. 2",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 7",
+    "text": "Art. 146",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 7",
+    "text": "Art. 147 Abs. 1",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 8",
+    "text": "Art. 146",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 12",
+    "text": "Art. 146",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 14",
+    "text": "Art. 146 Abs. 1",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 15",
+    "text": "Art. 146 Abs. 1",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 29",
+    "text": "Art. 140",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 33",
+    "text": "Art. 25 Abs. 3",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 107",
+    "text": "Art. 143",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 114",
+    "text": "Art. 147 Abs. 2",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 115",
+    "text": "Art. 147 Abs. 2",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 118",
+    "text": "Art. 36",
+    "act": "BVG",
+    "sr": "831.40"
+   },
+   {
+    "at": "Rz 119",
+    "text": "Art. 53e",
+    "act": "BVG",
+    "sr": "831.40"
+   },
+   {
+    "at": "Rz 121",
+    "text": "Art. 143 Abs. 3",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 122",
+    "text": "Art. 144",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 129",
+    "text": "Art. 144 Abs. 3",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 131",
+    "text": "Art. 145",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 138",
+    "text": "Art. 147 Abs. 1",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 138",
+    "text": "Art. 150",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 140",
+    "text": "Art. 149",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 143",
+    "text": "Art. 149 Abs. 2",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 146",
+    "text": "Art. 149 Abs. 1 Bst. b",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 148",
+    "text": "Art. 150",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 149",
+    "text": "Art. 150",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 151",
+    "text": "Art. 147 Abs. 2",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 160",
+    "text": "Art. 152 Abs. 2",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 161",
+    "text": "Art. 152 Abs. 3",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 162",
+    "text": "Art. 153 Abs. 1",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 168",
+    "text": "Art. 153 Abs. 1",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 168",
+    "text": "Art. 153 Abs. 3",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 169",
+    "text": "Art. 153 Abs. 1",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 172",
+    "text": "Art. 68a",
+    "act": "BVG",
+    "sr": "831.40"
+   },
+   {
+    "at": "Rz 173",
+    "text": "Art. 36",
+    "act": "BVG",
+    "sr": "831.40"
+   },
+   {
+    "at": "Rz 181",
+    "text": "Art. 36",
+    "act": "BVG",
+    "sr": "831.40"
+   },
+   {
+    "at": "Rz 183",
+    "text": "Art. 146",
+    "act": "AVO",
+    "sr": "961.011"
+   }
+  ]
+ },
+ {
+  "id": "2010/03",
+  "title": "Krankenversicherung nach VVG",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2010-03-20240626_de.pdf",
+  "issued": "2010-03-18",
+  "inForceFrom": "2010-05-01",
+  "lastChange": "2024-06-26",
+  "concordance": "",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b"
+   },
+   {
+    "act": "VAG",
+    "text": "Art. 4 Abs. 2 Bst. d und r, 5 Abs. 1, 11 Abs. 1, 16, 38, 46"
+   },
+   {
+    "act": "AVO",
+    "text": "Art. 3 Abs. 1, 54, 69, 117, 123, 155, 157"
+   },
+   {
+    "act": "AVO-FINMA",
+    "text": "Art. 3"
+   }
+  ],
+  "citations": [
+   {
+    "at": "Rz 3",
+    "text": "Art. 4 Abs. 2 Bst. r",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 5 Abs. 1",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 4",
+    "text": "Art. 157",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 4",
+    "text": "Art. 123",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 30",
+    "text": "Art. 117 Abs. 2",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 30",
+    "text": "Art. 117 Abs. 2",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 33",
+    "text": "Art. 52",
+    "act": "AVO-FINMA",
+    "sr": "961.011.1"
+   },
+   {
+    "at": "Rz 35",
+    "text": "Art. 4 Abs. 2 Bst. r",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 35",
+    "text": "Art. 5 Abs. 1",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 37",
+    "text": "Art. 117 Abs. 2",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 38",
+    "text": "Art. 5 Abs. 1",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 57",
+    "text": "Art. 157",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 57",
+    "text": "Art. 123",
+    "act": "AVO",
+    "sr": "961.011"
+   }
+  ]
+ },
+ {
+  "id": "2011/01",
+  "title": "Tätigkeit als Finanzintermediär nach GwG",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2011-01-01-01-2017.pdf",
+  "issued": "2010-10-20",
+  "inForceFrom": "2011-01-01",
+  "lastChange": "2020-11-04",
+  "concordance": "",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b"
+   }
+  ],
+  "citations": [
+   {
+    "at": "Rz 1",
+    "text": "Art. 2",
+    "act": "GwG",
+    "sr": "955.0"
+   },
+   {
+    "at": "Rz 1",
+    "text": "Art. 2 Abs. 2",
+    "act": "GwG",
+    "sr": "955.0"
+   },
+   {
+    "at": "Rz 1",
+    "text": "Art. 41 Abs. 1",
+    "act": "GwG",
+    "sr": "955.0"
+   },
+   {
+    "at": "Rz 1",
+    "text": "Art. 2 Abs. 3",
+    "act": "GwG",
+    "sr": "955.0"
+   },
+   {
+    "at": "Rz 2",
+    "text": "Art. 2 Abs. 3",
+    "act": "GwG",
+    "sr": "955.0"
+   },
+   {
+    "at": "Rz 2",
+    "text": "Art. 2 Abs. 1 Bst. a",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 2 Abs. 1",
+    "act": "GwG",
+    "sr": "955.0"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 2 Abs. 3",
+    "act": "GwG",
+    "sr": "955.0"
+   },
+   {
+    "at": "Rz 4",
+    "text": "Art. 2 Abs. 3",
+    "act": "GwG",
+    "sr": "955.0"
+   },
+   {
+    "at": "Rz 4",
+    "text": "Art. 2 Abs. 2",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 5",
+    "text": "Art. 2 Abs. 2",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 5",
+    "text": "Art. 2 Abs. 2 Bst. a Ziff. 1",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 6",
+    "text": "Art. 6 Abs. 1 Bst. c",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 7",
+    "text": "Art. 2 Abs. 2 Bst. a Ziff. 2",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 12",
+    "text": "Art. 2 Abs. 2 Bst. a Ziff. 3",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 20",
+    "text": "Art. 2 Abs. 2 Bst. a Ziff. 4",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 21",
+    "text": "Art. 2 Abs. 2 Bst. a Ziff. 5",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 24",
+    "text": "Art. 2 Abs. 2 Bst. a Ziff. 5",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 24",
+    "text": "Art. 2 Abs. 2 Bst. b",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 25",
+    "text": "Art. 2 Abs. 2 Bst. b Ziff. 1–6",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 26",
+    "text": "Art. 2 Abs. 2 Bst. b Ziff. 5",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 27",
+    "text": "Art. 2",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 28.1",
+    "text": "Art. 2 Abs. 1 Bst. a",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 28.6",
+    "text": "Art. 3",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 34",
+    "text": "Art. 3 Bst. f",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 34",
+    "text": "Art. 3",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 34",
+    "text": "Art. 3 Bst. a",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 36",
+    "text": "Art. 3",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "Rz 36",
+    "text": "Art. 5 Abs. 2 Bst. f",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "Rz 36",
+    "text": "Art. 5 Abs. 2 Bst. e",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "Rz 36",
+    "text": "Art. 3 Bst. b",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 37",
+    "text": "Art. 3 Bst. c",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 41",
+    "text": "Art. 3 Bst. d",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 42",
+    "text": "Art. 3 Bst. d",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 42",
+    "text": "Art. 3 Bst. e",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 43",
+    "text": "Art. 3 Bst. f",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 52",
+    "text": "Art. 3 Bst. g",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 53",
+    "text": "Art. 3 Bst. h",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 54",
+    "text": "Art. 3 Bst. i",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 57",
+    "text": "Art. 4",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 57",
+    "text": "Art. 4 Abs. 1 Bst. a",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 62",
+    "text": "Art. 4 Abs. 1 Bst. b",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 63",
+    "text": "Art. 2 Abs. 3 Bst. b",
+    "act": "GwG",
+    "sr": "955.0"
+   },
+   {
+    "at": "Rz 68",
+    "text": "Art. 4 Abs. 1 Bst. c und Abs. 2",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 69",
+    "text": "Art. 5",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 70",
+    "text": "Art. 5 Abs. 1 Bst. a und b",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 71",
+    "text": "Art. 2 Abs. 3 Bst. c",
+    "act": "GwG",
+    "sr": "955.0"
+   },
+   {
+    "at": "Rz 71",
+    "text": "Art. 5 Abs. 1 Bst. c und d",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 74",
+    "text": "Art. 5 Abs. 2",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 74",
+    "text": "Art. 5 Abs. 1 Bst. a und e",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 75",
+    "text": "Art. 5 Abs. 1 Bst. a",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 75",
+    "text": "Art. 178",
+    "act": "EMKV",
+    "sr": "941.311"
+   },
+   {
+    "at": "Rz 82",
+    "text": "Art. 5 Abs. 2",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 83",
+    "text": "Art. 2 Abs. 2 Bst. d",
+    "act": "GwG",
+    "sr": "955.0"
+   },
+   {
+    "at": "Rz 83",
+    "text": "Art. 2 Abs. 3 Bst. c",
+    "act": "GwG",
+    "sr": "955.0"
+   },
+   {
+    "at": "Rz 83",
+    "text": "Art. 41 Bst. a",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "Rz 83",
+    "text": "Art. 4 und 6",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 83",
+    "text": "Art. 5 Abs. 1 Bst. a und 3",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 87",
+    "text": "Art. 5 Abs. 1 Bst. a",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 88",
+    "text": "Art. 5",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "Rz 89",
+    "text": "Art. 6 Abs. 1 Bst. a",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 93",
+    "text": "Art. 2 Abs. 2",
+    "act": "KAG",
+    "sr": "951.31"
+   },
+   {
+    "at": "Rz 93",
+    "text": "Art. 2 Abs. 3",
+    "act": "GwG",
+    "sr": "955.0"
+   },
+   {
+    "at": "Rz 93",
+    "text": "Art. 2 Abs. 2 Bst. a",
+    "act": "KAG",
+    "sr": "951.31"
+   },
+   {
+    "at": "Rz 93",
+    "text": "Art. 2 Abs. 4 Bst. b",
+    "act": "GwG",
+    "sr": "955.0"
+   },
+   {
+    "at": "Rz 93",
+    "text": "Art. 2 Abs. 2 Bst. b",
+    "act": "KAG",
+    "sr": "951.31"
+   },
+   {
+    "at": "Rz 93",
+    "text": "Art. 2 Abs. 2 Bst. c",
+    "act": "KAG",
+    "sr": "951.31"
+   },
+   {
+    "at": "Rz 93",
+    "text": "Art. 2 Abs. 2 Bst. d",
+    "act": "KAG",
+    "sr": "951.31"
+   },
+   {
+    "at": "Rz 93",
+    "text": "Art. 2 Abs. 2 Bst. e",
+    "act": "KAG",
+    "sr": "951.31"
+   },
+   {
+    "at": "Rz 93",
+    "text": "Art. 2 Abs. 2 Bst. g",
+    "act": "KAG",
+    "sr": "951.31"
+   },
+   {
+    "at": "Rz 93",
+    "text": "Art. 2 Abs. 2 Bst. f",
+    "act": "KAG",
+    "sr": "951.31"
+   },
+   {
+    "at": "Rz 94",
+    "text": "Art. 2 Abs. 3",
+    "act": "KAG",
+    "sr": "951.31"
+   },
+   {
+    "at": "Rz 94",
+    "text": "Art. 2 Abs. 3",
+    "act": "GwG",
+    "sr": "955.0"
+   },
+   {
+    "at": "Rz 94",
+    "text": "Art. 10 Abs. 3 oder 3ter",
+    "act": "KAG",
+    "sr": "951.31"
+   },
+   {
+    "at": "Rz 95",
+    "text": "Art. 2 Abs. 3",
+    "act": "GwG",
+    "sr": "955.0"
+   },
+   {
+    "at": "Rz 95",
+    "text": "Art. 2 Abs. 4 Bst. d",
+    "act": "GwG",
+    "sr": "955.0"
+   },
+   {
+    "at": "Rz 95",
+    "text": "Art. 6 Abs. 1 Bst. b",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 96",
+    "text": "Art. 2 Abs. 3 Bst. f",
+    "act": "GwG",
+    "sr": "955.0"
+   },
+   {
+    "at": "Rz 96",
+    "text": "Art. 6 Abs. 1 Bst. b",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 96",
+    "text": "Art. 6 Abs. 1 Bst. c",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 97",
+    "text": "Art. 2 Bst. b",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 97",
+    "text": "Art. 2",
+    "act": "FinfraV",
+    "sr": "958.11"
+   },
+   {
+    "at": "Rz 99",
+    "text": "Art. 6 Abs. 1 Bst. d",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 102",
+    "text": "Art. 6 Abs. 2",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 104",
+    "text": "Art. 2 Abs. 3",
+    "act": "GwG",
+    "sr": "955.0"
+   },
+   {
+    "at": "Rz 107",
+    "text": "Art. 335",
+    "act": "ZGB",
+    "sr": "210"
+   },
+   {
+    "at": "Rz 110",
+    "text": "Art. 43 Abs. 1",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 110",
+    "text": "Art. 183",
+    "act": "ASV-RAB",
+    "sr": "221.302.33"
+   },
+   {
+    "at": "Rz 110",
+    "text": "Art. 43 Abs. 2",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 111",
+    "text": "Art. 2 Abs. 3",
+    "act": "GwG",
+    "sr": "955.0"
+   },
+   {
+    "at": "Rz 113",
+    "text": "Art. 2 Abs. 2 Bst. c",
+    "act": "GwG",
+    "sr": "955.0"
+   },
+   {
+    "at": "Rz 114",
+    "text": "Art. 9 Abs. 2",
+    "act": "GwG",
+    "sr": "955.0"
+   },
+   {
+    "at": "Rz 114",
+    "text": "Art. 321",
+    "act": "StGB",
+    "sr": "311.0"
+   },
+   {
+    "at": "Rz 115",
+    "text": "Art. 321",
+    "act": "StGB",
+    "sr": "311.0"
+   },
+   {
+    "at": "Rz 141",
+    "text": "Art. 241",
+    "act": "SchKG",
+    "sr": "281.1"
+   },
+   {
+    "at": "Rz 141",
+    "text": "Art. 317 ff.",
+    "act": "SchKG",
+    "sr": "281.1"
+   },
+   {
+    "at": "Rz 141",
+    "text": "Art. 516",
+    "act": "ZGB",
+    "sr": "210"
+   },
+   {
+    "at": "Rz 141",
+    "text": "Art. 393 ff.",
+    "act": "ZGB",
+    "sr": "210"
+   },
+   {
+    "at": "Rz 141",
+    "text": "Art. 360 ff.",
+    "act": "ZGB",
+    "sr": "210"
+   },
+   {
+    "at": "Rz 141",
+    "text": "Art. 554",
+    "act": "ZGB",
+    "sr": "210"
+   },
+   {
+    "at": "Rz 141",
+    "text": "Art. 517",
+    "act": "ZGB",
+    "sr": "210"
+   },
+   {
+    "at": "Rz 141",
+    "text": "Art. 7",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 142",
+    "text": "Art. 8 ff.",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 143",
+    "text": "Art. 7 Abs. 1 Bst. a",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 144",
+    "text": "Art. 7 Abs. 1 Bst. b",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 145",
+    "text": "Art. 7 Abs. 1 Bst. c",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 146",
+    "text": "Art. 7 Abs. 1 Bst. d",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 147",
+    "text": "Art. 2 Abs. 4",
+    "act": "GwG",
+    "sr": "955.0"
+   },
+   {
+    "at": "Rz 147",
+    "text": "Art. 7 Abs. 3",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 147",
+    "text": "Art. 7 Abs. 4 und 5",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 148",
+    "text": "Art. 8",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 150",
+    "text": "Art. 9",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 151",
+    "text": "Art. 4 Abs. 2",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 151",
+    "text": "Art. 7 Abs. 4",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 151",
+    "text": "Art. 10",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 152",
+    "text": "Art. 5",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 152",
+    "text": "Art. 7 Abs. 1 Bst. a",
+    "act": "GwV",
+    "sr": "955.01"
+   },
+   {
+    "at": "Rz 152",
+    "text": "Art. 12",
+    "act": "GwV",
+    "sr": "955.01"
+   }
+  ]
+ },
+ {
+  "id": "2011/02",
+  "title": "Eigenmittelpuffer und Kapitalplanung Banken",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2011-02-20200101.pdf",
+  "issued": "2011-03-30",
+  "inForceFrom": "2011-07-01",
+  "lastChange": "2020-11-04",
+  "concordance": "",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b"
+   },
+   {
+    "act": "BankG",
+    "text": "Art. 4 Abs. 1, 2 und 3"
+   },
+   {
+    "act": "ERV",
+    "text": "Art. 2, 43, 44, 44a, 45, 131a, 131b"
+   }
+  ],
+  "citations": [
+   {
+    "at": "Rz 8.1",
+    "text": "Art. 47a-47e",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 8.1",
+    "text": "Art. 2 Abs. 2",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "Rz 20.1",
+    "text": "Art. 44 und 44a",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 20.1",
+    "text": "Art. 45",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 20.3",
+    "text": "Art. 43–44a bzw. 130 und 131a",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 20.3",
+    "text": "Art. 43–44a bzw. 130 und 131a",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 37.1",
+    "text": "Art. 44, 44a und 131a",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 37.1",
+    "text": "Art. 44",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 37.1",
+    "text": "Art. 44a und 131a",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 37.1",
+    "text": "Art. 44a und 131a",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 37.1",
+    "text": "Art. 44a Abs. 1",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 37.1",
+    "text": "Art. 44a",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 37.1",
+    "text": "Art. 44a Abs. 2–4",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 37.1",
+    "text": "Art. 44a und 131a",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 37.1",
+    "text": "Art. 42 Abs. 2 Bst. a, c und f",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 37.1",
+    "text": "Art. 42 Abs. 2 Bst. a, c und f",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 37.1",
+    "text": "Art. 42 Abs. 2 Bst. b, d und e",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 37.1",
+    "text": "Art. 44a und 131a",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 37.1",
+    "text": "Art. 44a Abs. 2 bzw. 131a",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 37.1",
+    "text": "Art. 42 Abs. 2",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 37.1",
+    "text": "Art. 44a und 131a",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 37.1",
+    "text": "Art. 44a und 131a",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 37.1",
+    "text": "Art. 44a und 131a",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 37.1",
+    "text": "Art. 44a und 131a",
+    "act": "ERV",
+    "sr": "952.03"
+   }
+  ]
+ },
+ {
+  "id": "2013/07",
+  "title": "Limitierung gruppeninterner Positionen - Banken",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2013-07.pdf",
+  "issued": "2013-05-29",
+  "inForceFrom": "2013-07-01",
+  "lastChange": "2020-11-04",
+  "concordance": "",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b"
+   },
+   {
+    "act": "BankG",
+    "text": "Art. 3g, 4 Abs. 2"
+   },
+   {
+    "act": "FINIG",
+    "text": "Art. 9, 43"
+   },
+   {
+    "act": "FINIV",
+    "text": "Art. 70 Abs. 4"
+   },
+   {
+    "act": "ERV",
+    "text": "Art. 2, 111a Abs. 2, 112 Abs. 2 Bst. a, d, g"
+   }
+  ],
+  "citations": [
+   {
+    "at": "Rz 1",
+    "text": "Art. 97",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 2",
+    "text": "Art. 111a Abs. 2 und Art. 112 Abs. 2 Bst. d",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 1",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 41",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 3c Abs. 1 und 2",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "Rz 5",
+    "text": "Art. 111a Abs. 1",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 6",
+    "text": "Art. 113",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 7",
+    "text": "Art. 111",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 8",
+    "text": "Art. 102",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 9",
+    "text": "Art. 102",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 10",
+    "text": "Art. 111a Abs. 1",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 13",
+    "text": "Art. 111a Abs. 2",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 13",
+    "text": "Art. 111a Abs. 1",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 14",
+    "text": "Art. 111a Abs. 1",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 14",
+    "text": "Art. 113 ff.",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 16",
+    "text": "Art. 680",
+    "act": "OR",
+    "sr": "220"
+   },
+   {
+    "at": "Rz 16",
+    "text": "Art. 20 Abs. 2",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 16",
+    "text": "Art. 31-40",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 16",
+    "text": "Art. 41",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 17",
+    "text": "Art. 61",
+    "act": "ERV",
+    "sr": "952.03"
+   }
+  ]
+ },
+ {
+  "id": "2013/08",
+  "title": "Marktverhaltensregeln",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2013-08-01012021_de.pdf",
+  "issued": "2013-08-29",
+  "inForceFrom": "2013-10-01",
+  "lastChange": "2020-11-04",
+  "concordance": "vormals FINMA-RS 08/38 „Marktverhaltensregeln“ vom 20. November 2008",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b, 27, 29, 33a"
+   },
+   {
+    "act": "BankG",
+    "text": "Art. 3, 3f"
+   },
+   {
+    "act": "BankV",
+    "text": "Art. 9"
+   },
+   {
+    "act": "FINIG",
+    "text": "Art. 9, 17, 24, 32, 41, 52"
+   },
+   {
+    "act": "FINIV",
+    "text": "Art. 9, 12"
+   },
+   {
+    "act": "FinfraG",
+    "text": "Art. 2, 4, 26, 27, 142, 143, 145"
+   },
+   {
+    "act": "FinfraV",
+    "text": "Art. 1, 122–128"
+   },
+   {
+    "act": "KAG",
+    "text": "Art. 13, 14, 20, 72"
+   },
+   {
+    "act": "KKV",
+    "text": "Art. 10, 12, 33"
+   },
+   {
+    "act": "VAG",
+    "text": "Art. 14, 22, 30, 67, 75"
+   },
+   {
+    "act": "AVO",
+    "text": "Art. 78, 96, 97, 105, 106"
+   },
+   {
+    "act": "GwG",
+    "text": "Art. 14 Abs. 2 Bst. c"
+   }
+  ],
+  "citations": [
+   {
+    "at": "Rz 2",
+    "text": "Art. 142 und 143",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 2",
+    "text": "Art. 122–128",
+    "act": "FinfraV",
+    "sr": "958.11"
+   },
+   {
+    "at": "Rz 7",
+    "text": "Art. 2 Bst. j",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 11",
+    "text": "Art. 142 Abs. 1 Bst. c",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 11",
+    "text": "Art. 2 Bst. j",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 11",
+    "text": "Art. 142",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 12",
+    "text": "Art. 142 Abs. 1",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 15",
+    "text": "Art. 142 Abs. 1 Bst. a",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 15",
+    "text": "Art. 2 Bst. j",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 15",
+    "text": "Art. 143",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 17",
+    "text": "Art. 143",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 18",
+    "text": "Art. 143",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 19",
+    "text": "Art. 143",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 27",
+    "text": "Art. 126",
+    "act": "FinfraV",
+    "sr": "958.11"
+   },
+   {
+    "at": "Rz 36",
+    "text": "Art. 123 Abs. 1 Bst. e",
+    "act": "FinfraV",
+    "sr": "958.11"
+   },
+   {
+    "at": "Rz 37",
+    "text": "Art. 143",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 40",
+    "text": "Art. 143",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 40",
+    "text": "Art. 126 Bst. d und e",
+    "act": "FinfraV",
+    "sr": "958.11"
+   },
+   {
+    "at": "Rz 41",
+    "text": "Art. 29–37",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 45",
+    "text": "Art. 29 Abs. 2",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 47",
+    "text": "Art. 142 und Art. 143",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 47",
+    "text": "Art. 154 Abs. 2 bzw. 155 Abs. 2",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 47",
+    "text": "Art. 19",
+    "act": "GwV-FINMA",
+    "sr": "955.033.0"
+   },
+   {
+    "at": "Rz 48",
+    "text": "Art. 142 oder Art. 143",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 48",
+    "text": "Art. 29 Abs. 2",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 59",
+    "text": "Art. 142 und Art. 143",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 64",
+    "text": "Art. 63",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "Rz 64",
+    "text": "Art. 27",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 64",
+    "text": "Art. 30",
+    "act": "VAG",
+    "sr": "961.01"
+   }
+  ]
+ },
+ {
+  "id": "2015/02",
+  "title": "Liquiditätsrisiken – Banken",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2015-02-20230308.pdf",
+  "issued": "2014-07-03",
+  "inForceFrom": "2015-01-01",
+  "lastChange": "2023-03-08",
+  "concordance": "vormals FINMA-RS 13/6 „Liquidität Banken“ vom 1. Januar 2013",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b"
+   },
+   {
+    "act": "BankG",
+    "text": "Art. 4 Abs. 2"
+   },
+   {
+    "act": "LiqV",
+    "text": "Art. 1 Abs. 2, Art. 3, 5, 6, 7, 8, 9, 10, 14, 15 Abs. 2, 3 und 4, 15a, 15b, 15c, 15d, 15e, 16, 17, 17a, 17b, 17c, 17d, 17h, 17i, 17j, 17k, 17l, 17m 17n, 17p, 17q"
+   }
+  ],
+  "citations": [
+   {
+    "at": "Rz 4",
+    "text": "Art. 17",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "Rz 84",
+    "text": "Art. 9 Abs. 1bis",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 85",
+    "text": "Art. 9 Abs. 1bis",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 104",
+    "text": "Art. 17",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "Rz 105",
+    "text": "Art. 7",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 106",
+    "text": "Art. 8",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 111",
+    "text": "Art. 14 Abs. 2 Bst. a",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 111",
+    "text": "Art. 17 und Art. 17a",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 111",
+    "text": "Art. 14 Abs. 2 Bst. a",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 113",
+    "text": "Art. 15a Abs. 1 Bst. a",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 115",
+    "text": "Art. 15a Abs. 1 Bst. b",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 119",
+    "text": "Art. 15a Abs. 1 Bst. c Ziff. 8",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 119.1",
+    "text": "Art. 15d",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 119.2",
+    "text": "Art. 15a Abs. 1 Bst. d",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 119.2",
+    "text": "Art. 15a Abs. 1 Bst. d",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 120",
+    "text": "Art. 15d",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 121",
+    "text": "Art. 15b Abs. 1 Bst. a Ziff. 3",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 122",
+    "text": "Art. 15d",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 123",
+    "text": "Art. 15d",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 127",
+    "text": "Art. 15d",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 129",
+    "text": "Art. 15b Abs. 3",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 129",
+    "text": "Art. 15d",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 131",
+    "text": "Art. 15b Abs. 1 Bst. c",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 131",
+    "text": "Art. 15d",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 133",
+    "text": "Art. 15b Abs. 5 und 6",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 139",
+    "text": "Art. 15a und Art. 15b",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 170",
+    "text": "Art. 15c Abs. 1 Bst. c",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 170",
+    "text": "Art. 16 Abs. 2",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 170",
+    "text": "Art. 17 und 17a",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 171",
+    "text": "Art. 15e",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 173.2",
+    "text": "Art. 15e Abs. 2",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 212",
+    "text": "Art. 80 ff.",
+    "act": "ZGB",
+    "sr": "210"
+   },
+   {
+    "at": "Rz 212",
+    "text": "Art. 530, 552, 594",
+    "act": "OR",
+    "sr": "220"
+   },
+   {
+    "at": "Rz 263",
+    "text": "Art. 16 Abs. 9 Bst. b",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 278.5",
+    "text": "Art. 16 Abs. 4",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 289",
+    "text": "Art. 24",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "Rz 299",
+    "text": "Art. 14 Abs. 2 Bst. b",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 313",
+    "text": "Art. 15c Abs. 2 Bst. c",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 317",
+    "text": "Art. 15c Abs. 2 Bst. c",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 336",
+    "text": "Art. 6 Abs. 2",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "Rz 338",
+    "text": "Art. 15a Abs. 3 und Art. 15b Abs. 4 und 6",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 341.1",
+    "text": "Art. 1",
+    "act": "ABV-FINMA",
+    "sr": "952.111"
+   },
+   {
+    "at": "Rz 350",
+    "text": "Art. 14 Abs. 3 Bst. c und Art. 17c Abs. 1",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 351",
+    "text": "Art. 14 Abs. 2",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 355",
+    "text": "Art. 14 Abs. 2",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 358",
+    "text": "Art. 14 Abs. 2 Bst. b",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 358",
+    "text": "Art. 14 Abs. 2 Bst. a",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 358",
+    "text": "Art. 14 Abs. 2 Bst. b",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 359",
+    "text": "Art. 15e",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 366",
+    "text": "Art. 17h Abs. 2",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 367",
+    "text": "Art. 17h Abs. 1",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 367",
+    "text": "Art. 17h Abs. 3",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 368",
+    "text": "Art. 17l und 17n",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 369",
+    "text": "Art. 17i Abs. 2",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 371",
+    "text": "Art. 17i Abs. 4 Bst. b",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 372",
+    "text": "Art. 17i Abs. 4 Bst. c",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 372",
+    "text": "Art. 17n Abs. 2 und 3",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 374",
+    "text": "Art. 17j Abs. 3",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 374",
+    "text": "Art. 17j Abs. 3",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 375",
+    "text": "Art. 17j Abs. 5",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 392",
+    "text": "Art. 17m Abs. 1",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 393",
+    "text": "Art. 17m Abs. 3-5",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 398",
+    "text": "Art. 15c Abs. 1 Bst. c",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 398",
+    "text": "Art. 15c Abs. 1 Bst. b",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 402",
+    "text": "Art. 26",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "Rz 404",
+    "text": "Art. 17j Abs. 1",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 408",
+    "text": "Art. 17r Bst. b",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 409",
+    "text": "Art. 17r Bst. c",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 411",
+    "text": "Art. 17n Abs. 2",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 413",
+    "text": "Art. 17p Abs. 2",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 419",
+    "text": "Art. 6 Abs. 2",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "Rz 422",
+    "text": "Art. 15b Abs. 5",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 422",
+    "text": "Art. 15b Abs. 5",
+    "act": "LiqV",
+    "sr": "952.06"
+   },
+   {
+    "at": "Rz 422",
+    "text": "Art. 15b Abs. 5",
+    "act": "LiqV",
+    "sr": "952.06"
+   }
+  ]
+ },
+ {
+  "id": "2016/02",
+  "title": "Offenlegung - Versicherer (Public Disclosure)",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2016-02-20240626_de.pdf",
+  "issued": "2015-12-03",
+  "inForceFrom": "2016-01-01",
+  "lastChange": "2024-06-26",
+  "concordance": "",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b"
+   },
+   {
+    "act": "VAG",
+    "text": "Art. 25, 26"
+   },
+   {
+    "act": "AVO",
+    "text": "Art. 111a, 203a"
+   },
+   {
+    "act": "FINMA-PV",
+    "text": "Art. 2"
+   }
+  ],
+  "citations": [
+   {
+    "at": "Rz 1",
+    "text": "Art. 111a und 203a",
+    "act": "ASV-RAB",
+    "sr": "221.302.33"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 2 Abs. 1 Bst. a und b",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 2 Abs. 1 Bst. d",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 65 und 73",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 9",
+    "text": "Art. 728b Abs. 2",
+    "act": "OR",
+    "sr": "220"
+   },
+   {
+    "at": "Rz 17.1",
+    "text": "Art. 1c",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 21",
+    "text": "Art. 4 Abs. 2 Bst. f",
+    "act": "VAG",
+    "sr": "961.01"
+   }
+  ]
+ },
+ {
+  "id": "2016/03",
+  "title": "ORSA",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2016-03-20240626_de.pdf",
+  "issued": "2015-12-03",
+  "inForceFrom": "2016-01-01",
+  "lastChange": "2024-06-26",
+  "concordance": "",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b, 29"
+   },
+   {
+    "act": "VAG",
+    "text": "Art. 22"
+   },
+   {
+    "act": "AVO",
+    "text": "Art. 96a, 195"
+   }
+  ],
+  "citations": [
+   {
+    "at": "Rz 2",
+    "text": "Art. 96a",
+    "act": "ASV-RAB",
+    "sr": "221.302.33"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 2 Abs. 1 Bst. a und b",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 2 Abs. 1 Bst. d",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 65 und 73",
+    "act": "VAG",
+    "sr": "961.01"
+   }
+  ]
+ },
+ {
+  "id": "2016/04",
+  "title": "Versicherungsgruppen und -konglomerate",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2016-04-20240626_de.pdf",
+  "issued": "2015-12-03",
+  "inForceFrom": "2016-01-01",
+  "lastChange": "2024-06-26",
+  "concordance": "vormals FINMA-RS 08/27 „Organisation Versicherungskonzerne\", FINMA-RS 08/28 „Struk- tur Versicherungskonzerne“, FINMA-RS 08/29 „Interne Geschäftsvorgänge Versicherungs- konzerne“, FINMA-RS 08/31 „Versicherungkonzernbericht“, alle vom 20. November 2008",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b, 29"
+   },
+   {
+    "act": "VAG",
+    "text": "Art. 25, 64, 65, 68, 71, 72 73, 76, 79"
+   },
+   {
+    "act": "AVO",
+    "text": "Art. 111a, 191,192, 193, 194, 204, 205"
+   }
+  ],
+  "citations": [
+   {
+    "at": "Rz 2",
+    "text": "Art. 65 bzw. Art. 73",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 64",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 4",
+    "text": "Art. 72",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 5",
+    "text": "Art. 205",
+    "act": "ASV-RAB",
+    "sr": "221.302.33"
+   },
+   {
+    "at": "Rz 8",
+    "text": "Art. 48",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 9",
+    "text": "Art. 65 bzw. Art. 73",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 16",
+    "text": "Art. 191 Abs. 3",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 17",
+    "text": "Art. 191",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 17",
+    "text": "Art. 204",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 21",
+    "text": "Art. 192",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 21",
+    "text": "Art. 204",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 22",
+    "text": "Art. 192 Abs. 2",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 22",
+    "text": "Art. 204",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 23",
+    "text": "Art. 192 Abs. 3",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 23",
+    "text": "Art. 204",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 24",
+    "text": "Art. 29 Abs. 2",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 28",
+    "text": "Art. 204",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 36",
+    "text": "Art. 25 Abs. 1",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 37",
+    "text": "Art. 25",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 37",
+    "text": "Art. 957 ff.",
+    "act": "OR",
+    "sr": "220"
+   },
+   {
+    "at": "Rz 37",
+    "text": "Art. 961 ff. und 963b",
+    "act": "OR",
+    "sr": "220"
+   },
+   {
+    "at": "Rz 38",
+    "text": "Art. 203a",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 38",
+    "text": "Art. 111a",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 39",
+    "text": "Art. 111a",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 39",
+    "text": "Art. 203a",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 41",
+    "text": "Art. 25 Abs. 3",
+    "act": "VAG",
+    "sr": "961.01"
+   }
+  ]
+ },
+ {
+  "id": "2017/01",
+  "title": "Corporate Governance – Banken",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2017-01-20200101.pdf",
+  "issued": "2016-09-22",
+  "inForceFrom": "2017-07-01",
+  "lastChange": "2020-11-04",
+  "concordance": "vormals FINMA-RS 08/24 „Überwachung und interne Kontrolle Banken“ vom 20. November 2008",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b"
+   },
+   {
+    "act": "BankG",
+    "text": "Art. 3 Abs. 2 Bst. a und c, 3b–3f, 4quinquies, 6"
+   },
+   {
+    "act": "BankV",
+    "text": "Art. 11 Abs. 2, 12"
+   },
+   {
+    "act": "FINIG",
+    "text": "Art. 7, 9, 49"
+   },
+   {
+    "act": "FINIV",
+    "text": "Art. 9, 12, 68"
+   },
+   {
+    "act": "ERV",
+    "text": "Art. 7–12"
+   }
+  ],
+  "citations": [
+   {
+    "at": "Rz 1",
+    "text": "Art. 3c Abs. 1",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "Rz 1",
+    "text": "Art. 3c Abs. 2",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "Rz 22",
+    "text": "Art. 11 Abs. 4",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "Rz 69",
+    "text": "Art. 47a–47e",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 84",
+    "text": "Art. 4quinquies",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "Rz 92",
+    "text": "Art. 47a-47e",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 105",
+    "text": "Art. 8 Abs. 3",
+    "act": "BankG",
+    "sr": "952.0"
+   }
+  ]
+ },
+ {
+  "id": "2017/02",
+  "title": "Corporate Governance – Versicherer",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2017-02.pdf",
+  "issued": "2016-12-07",
+  "inForceFrom": "2017-01-01",
+  "lastChange": "",
+  "concordance": "vormals FINMA-RS 08/32 „Corporate Governance Versicherer“ und FINMA-RS 08/35 „Interne Revision Versicherer“, beide vom 20. November 2008",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b"
+   },
+   {
+    "act": "VAG",
+    "text": "Art. 14, 22, 27, 67, 68, 75, 76"
+   },
+   {
+    "act": "AVO",
+    "text": "Art. 12–14, 16, 96–98a, 191, 195–196, 204"
+   }
+  ],
+  "citations": [
+   {
+    "at": "Rz 2",
+    "text": "Art. 2 Abs. 1 Bst. a und b",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 2",
+    "text": "Art. 2 Abs. 1 Bst. d",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 2",
+    "text": "Art. 65 und 73",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 2 Abs. 1 Bst. b",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 23",
+    "text": "Art. 4 Abs. 2 Bst. f",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 28",
+    "text": "Art. 96",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 28",
+    "text": "Art. 97",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 28",
+    "text": "Art. 97 Abs. 2 Bst. e",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 52",
+    "text": "Art. 28",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 53",
+    "text": "Art. 4 Abs. 2 Bst. j",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 55",
+    "text": "Art. 28",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 56",
+    "text": "Art. 28",
+    "act": "VAG",
+    "sr": "961.01"
+   }
+  ]
+ },
+ {
+  "id": "2017/04",
+  "title": "Verantwortlicher Aktuar",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2017-04.pdf",
+  "issued": "2016-12-07",
+  "inForceFrom": "2017-01-01",
+  "lastChange": "",
+  "concordance": "vormals FINMA-RS 08/16 „Verantwortliche(r) Aktuar/in“ vom 20. November 2008",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b"
+   },
+   {
+    "act": "VAG",
+    "text": "Art. 23, 24"
+   },
+   {
+    "act": "AVO",
+    "text": "Art. 99"
+   },
+   {
+    "act": "AVO-FINMA",
+    "text": "Art. 2–4"
+   }
+  ],
+  "citations": [
+   {
+    "at": "S. 2",
+    "text": "Art. 2–4",
+    "act": "AVO-FINMA",
+    "sr": "961.011.1"
+   },
+   {
+    "at": "S. 2",
+    "text": "Art. 99",
+    "act": "ASV-RAB",
+    "sr": "221.302.33"
+   },
+   {
+    "at": "S. 2",
+    "text": "Art. 23 und 24",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "S. 2",
+    "text": "Art. 99 Abs. 1",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "S. 2",
+    "text": "Art. 99 Abs. 3",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "S. 2",
+    "text": "Art. 23 Abs. 2 und 24 Abs. 1",
+    "act": "VAG",
+    "sr": "961.01"
+   }
+  ]
+ },
+ {
+  "id": "2017/05",
+  "title": "Geschäftspläne – Versicherer",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2017-05-20240626_de.pdf",
+  "issued": "2016-12-07",
+  "inForceFrom": "2017-01-01",
+  "lastChange": "2024-06-26",
+  "concordance": "",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b, 29"
+   },
+   {
+    "act": "VAG",
+    "text": "Art. 4–6"
+   },
+   {
+    "act": "AVO",
+    "text": "Art. 5"
+   }
+  ],
+  "citations": [
+   {
+    "at": "Rz 1",
+    "text": "Art. 4",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 1",
+    "text": "Art. 3 und 6",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 1",
+    "text": "Art. 4 und 5",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 2",
+    "text": "Art. 3 und 6",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 2",
+    "text": "Art. 4",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 2",
+    "text": "Art. 5",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 2",
+    "text": "Art. 2 Abs. 2 Bst. b",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 2",
+    "text": "Art. 34 Abs. 5",
+    "act": "KVAG",
+    "sr": "832.12"
+   },
+   {
+    "at": "Rz 2",
+    "text": "Art. 4 Abs. 2 Bst. g",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 4",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 9",
+    "text": "Art. 4 Abs. 1",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 9",
+    "text": "Art. 4 Abs. 1",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 9",
+    "text": "Art. 5",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 9",
+    "text": "Art. 5",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 9",
+    "text": "Art. 5",
+    "act": "ASV-RAB",
+    "sr": "221.302.33"
+   },
+   {
+    "at": "Rz 9",
+    "text": "Art. 4 Abs. 2 Bst. b, c, d, j, l, m, n, q",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 9",
+    "text": "Art. 4 Abs. 2 Bst. f",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 9",
+    "text": "Art. 4 Abs. 2 Bst. g",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 9",
+    "text": "Art. 5",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 10",
+    "text": "Art. 4 Abs. 2 Bst. a",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 11",
+    "text": "Art. 5 Abs. 1",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 12",
+    "text": "Art. 4 Abs. 2 Bst. b",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 17",
+    "text": "Art. 7 Abs. 2 Bst. b",
+    "act": "KVAG",
+    "sr": "832.12"
+   },
+   {
+    "at": "Rz 17",
+    "text": "Art. 8 Abs. 2",
+    "act": "KVAG",
+    "sr": "832.12"
+   },
+   {
+    "at": "Rz 17",
+    "text": "Art. 4 Abs. 2 Bst. c",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 25",
+    "text": "Art. 4 Abs. 2 Bst. c",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 31",
+    "text": "Art. 4 Abs. 2 Bst. c",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 32",
+    "text": "Art. 20 Abs. 1",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 32",
+    "text": "Art. 4 Abs. 2 Bst. d",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 36.3",
+    "text": "Art. 45",
+    "act": "AVO-FINMA",
+    "sr": "961.011.1"
+   },
+   {
+    "at": "Rz 36.4",
+    "text": "Art. 155 Abs. 2",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 36.5",
+    "text": "Art. 5 Abs. 2",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 36.5",
+    "text": "Art. 4 Abs. 2 Bst. e",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 37",
+    "text": "Art. 10",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 45",
+    "text": "Art. 5b",
+    "act": "AVO-FINMA",
+    "sr": "961.011.1"
+   },
+   {
+    "at": "Rz 45",
+    "text": "Art. 4 Abs. 2 Bst. f",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 47",
+    "text": "Art. 4 Abs. 2 Bst. g",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 48",
+    "text": "Art. 4 Abs. 2 Bst. g",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 49",
+    "text": "Art. 4 Abs. 2 Bst. h",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 50",
+    "text": "Art. 4 Abs. 2 Bst. i",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 51",
+    "text": "Art. 4 Abs. 2 Bst. j",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 52",
+    "text": "Art. 4 Abs. 2 Bst. k",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 53.1",
+    "text": "Art. 4 Abs. 2 Bst. k Ziff. 1–3",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 53.1",
+    "text": "Art. 5 Abs. 1",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 54",
+    "text": "Art. 5 Abs. 1",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 54",
+    "text": "Art. 4 Abs. 2 Bst. l",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 55",
+    "text": "Art. 74 Abs. 1",
+    "act": "SVG",
+    "sr": "741.01"
+   },
+   {
+    "at": "Rz 55",
+    "text": "Art. 76 Abs. 1",
+    "act": "SVG",
+    "sr": "741.01"
+   },
+   {
+    "at": "Rz 55",
+    "text": "Art. 4 Abs. 2 Bst. m",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 56",
+    "text": "Art. 4 Abs. 2 Bst. n",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 59",
+    "text": "Art. 4 Abs. 2 Bst. o",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 60",
+    "text": "Art. 4 Abs. 2 Bst. p",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 61",
+    "text": "Art. 11 Abs. 1",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 63",
+    "text": "Art. 11 Abs. 3",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 64",
+    "text": "Art. 4 Abs. 2 Bst. p",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 65",
+    "text": "Art. 5a",
+    "act": "AVO-FINMA",
+    "sr": "961.011.1"
+   },
+   {
+    "at": "Rz 66",
+    "text": "Art. 5a",
+    "act": "AVO-FINMA",
+    "sr": "961.011.1"
+   },
+   {
+    "at": "Rz 68",
+    "text": "Art. 4 Abs. 2 Bst. q",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 81",
+    "text": "Art. 4 Abs. 2 Bst. r",
+    "act": "VAG",
+    "sr": "961.01"
+   }
+  ]
+ },
+ {
+  "id": "2017/06",
+  "title": "Direktübermittlung",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2017-06-20210401.pdf",
+  "issued": "2016-12-08",
+  "inForceFrom": "2017-01-01",
+  "lastChange": "2021-03-04",
+  "concordance": "",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 3, 5, 7 Abs. 1 Bst. b, 29 Abs. 2, 42 Abs. 2, 42c Abs. 1–4"
+   }
+  ],
+  "citations": [
+   {
+    "at": "Rz 1",
+    "text": "Art. 42c Abs. 1–4",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 2",
+    "text": "Art. 3",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 42c",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 42c",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 4",
+    "text": "Art. 42c",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 4",
+    "text": "Art. 42c",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 4",
+    "text": "Art. 43",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 5",
+    "text": "Art. 42c",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 6",
+    "text": "Art. 42c Abs. 1",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 7",
+    "text": "Art. 3",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 8",
+    "text": "Art. 42c Abs. 1",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 11",
+    "text": "Art. 1 Abs. 1",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 12",
+    "text": "Art. 42c Abs. 1",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 12",
+    "text": "Art. 42c Abs. 1",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 12",
+    "text": "Art. 42c Abs. 1 Bst. a",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 12",
+    "text": "Art. 42 Abs. 2 Bst. a",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 14",
+    "text": "Art. 42c Abs. 1",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 15",
+    "text": "Art. 42c Abs. 1",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 16",
+    "text": "Art. 5",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 18",
+    "text": "Art. 42c Abs. 1 Bst. a",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 18",
+    "text": "Art. 42 Abs. 2",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 19",
+    "text": "Art. 42 Abs. 2",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 29",
+    "text": "Art. 42c Abs. 1 Bst. a",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 29",
+    "text": "Art. 42 Abs. 2",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 29",
+    "text": "Art. 42c Abs. 1 Bst. b",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 31",
+    "text": "Art. 42c Abs. 2",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 31",
+    "text": "Art. 42c Abs. 1",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 32",
+    "text": "Art. 42c Abs. 2",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 33",
+    "text": "Art. 42c Abs. 2",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 33",
+    "text": "Art. 42c Abs. 1",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 33.1",
+    "text": "Art. 42c Abs. 1",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 33.1",
+    "text": "Art. 42c Abs. 1",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 33.2",
+    "text": "Art. 42c Abs. 1",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 33.2",
+    "text": "Art. 42c Abs. 2",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 33.2",
+    "text": "Art. 42c Abs. 2",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 33.3",
+    "text": "Art. 42 Abs. 2",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 33.3",
+    "text": "Art. 42c Abs. 2",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 34",
+    "text": "Art. 42c Abs. 2",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 35",
+    "text": "Art. 42c Abs. 2",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 35",
+    "text": "Art. 42c Abs. 1",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 37",
+    "text": "Art. 42c Abs. 2",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 38",
+    "text": "Art. 42c Abs. 2",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 39",
+    "text": "Art. 42c Abs. 2",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 40",
+    "text": "Art. 42c Abs. 2",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 41",
+    "text": "Art. 42c Abs. 2",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 41",
+    "text": "Art. 42c Abs. 1",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 42",
+    "text": "Art. 42c Abs. 3",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 42",
+    "text": "Art. 42c Abs. 3",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 43",
+    "text": "Artikel 42c",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 44",
+    "text": "Art. 29 Abs. 2",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 51",
+    "text": "Art. 24",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 71",
+    "text": "Art. 42c Abs. 3",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 72",
+    "text": "Art. 42c Abs. 3",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 72",
+    "text": "Art. 42c Abs. 1",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 72",
+    "text": "Art. 42c Abs. 2",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 72",
+    "text": "Art. 42c Abs. 2",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 73",
+    "text": "Art. 42c Abs. 1",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 73",
+    "text": "Art. 42c Abs. 4",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 74",
+    "text": "Art. 42c Abs. 3",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 74",
+    "text": "Art. 42c Abs. 1 und 2",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 74",
+    "text": "Art. 42c Abs. 4",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 75",
+    "text": "Art. 42c Abs. 1",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 76",
+    "text": "Art. 42c Abs. 1",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 76",
+    "text": "Art. 42c Abs. 3",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 79",
+    "text": "Art. 42c Abs. 3",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 80",
+    "text": "Art. 42c",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 81",
+    "text": "Art. 42c",
+    "act": "FINMAG",
+    "sr": "956.1"
+   }
+  ]
+ },
+ {
+  "id": "2018/01",
+  "title": "Organisierte Handelssysteme",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2018-01.pdf",
+  "issued": "2017-01-25",
+  "inForceFrom": "2018-01-01",
+  "lastChange": "2020-11-04",
+  "concordance": "",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b, 29"
+   },
+   {
+    "act": "FinfraG",
+    "text": "Art. 42–46"
+   },
+   {
+    "act": "FinfraV",
+    "text": "Art. 38–43"
+   },
+   {
+    "act": "FINIG",
+    "text": "Art. 41 ff."
+   }
+  ],
+  "citations": [
+   {
+    "at": "Rz 1",
+    "text": "Art. 42",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 1",
+    "text": "Art. 43–46",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 2",
+    "text": "Art. 42",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 2",
+    "text": "Art. 26 Bst. c",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 2",
+    "text": "Art. 26 Bst. b",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 2",
+    "text": "Art. 42 Bst. a und b",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 2",
+    "text": "Art. 42 Bst. c",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 43 Abs. 1",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 43 Abs. 2",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 6",
+    "text": "Art. 115 Bst. a und b",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 12",
+    "text": "Art. 42",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 13",
+    "text": "Art. 42 Bst. c",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 16",
+    "text": "Art. 23",
+    "act": "FinfraV",
+    "sr": "958.11"
+   },
+   {
+    "at": "Rz 19",
+    "text": "Art. 40",
+    "act": "FinfraV",
+    "sr": "958.11"
+   },
+   {
+    "at": "Rz 19",
+    "text": "Art. 30 Abs. 2",
+    "act": "FinfraV",
+    "sr": "958.11"
+   },
+   {
+    "at": "Rz 20",
+    "text": "Art. 22",
+    "act": "FinfraV",
+    "sr": "958.11"
+   },
+   {
+    "at": "Rz 26",
+    "text": "Art. 42 Bst. a–c",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 26",
+    "text": "Art. 39 Abs. 3",
+    "act": "FinfraV",
+    "sr": "958.11"
+   },
+   {
+    "at": "Rz 31",
+    "text": "Art. 39 Abs. 1",
+    "act": "FinfraV",
+    "sr": "958.11"
+   },
+   {
+    "at": "Rz 32",
+    "text": "Art. 39 Abs. 2",
+    "act": "FinfraV",
+    "sr": "958.11"
+   },
+   {
+    "at": "Rz 33",
+    "text": "Art. 45 Abs. 1",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 33",
+    "text": "Art. 40",
+    "act": "FinfraV",
+    "sr": "958.11"
+   },
+   {
+    "at": "Rz 36",
+    "text": "Art. 27 Abs. 1",
+    "act": "FinfraV",
+    "sr": "958.11"
+   },
+   {
+    "at": "Rz 38",
+    "text": "Art. 42",
+    "act": "FinfraV",
+    "sr": "958.11"
+   },
+   {
+    "at": "Rz 39",
+    "text": "Art. 42",
+    "act": "FinfraV",
+    "sr": "958.11"
+   },
+   {
+    "at": "Rz 42",
+    "text": "Art. 29",
+    "act": "FINMAG",
+    "sr": "956.1"
+   }
+  ]
+ },
+ {
+  "id": "2018/02",
+  "title": "Meldepflicht Effektengeschäfte",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2018-02.pdf",
+  "issued": "2017-01-25",
+  "inForceFrom": "2018-01-01",
+  "lastChange": "2020-11-04",
+  "concordance": "vormals FINMA-RS 08/11 „Meldepflicht Effektengeschäfte“ vom 20. November 2008",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b"
+   },
+   {
+    "act": "FIDLEG",
+    "text": "Art. 3 Bst. b"
+   },
+   {
+    "act": "FINIG",
+    "text": "Art. 1, 41 ff., 50 f."
+   },
+   {
+    "act": "FinfraG",
+    "text": "Art. 39"
+   },
+   {
+    "act": "FinfraV",
+    "text": "Art. 37"
+   },
+   {
+    "act": "FINIV",
+    "text": "Art. 75"
+   },
+   {
+    "act": "FinfraV-FINMA",
+    "text": "Art. 2, 3, 4 und 5"
+   }
+  ],
+  "citations": [
+   {
+    "at": "Rz 1",
+    "text": "Art. 39",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 1",
+    "text": "Art. 34 Abs. 2",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 2",
+    "text": "Art. 51 Abs. 1",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 31",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 4",
+    "text": "Art. 39",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 4",
+    "text": "Art. 37",
+    "act": "FinfraV",
+    "sr": "958.11"
+   },
+   {
+    "at": "Rz 4",
+    "text": "Art. 51 Abs. 1",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "Rz 4",
+    "text": "Art. 75",
+    "act": "FINIV",
+    "sr": "954.11"
+   },
+   {
+    "at": "Rz 4",
+    "text": "Art. 2–5",
+    "act": "FinfraV-FINMA",
+    "sr": "958.111"
+   },
+   {
+    "at": "Rz 5",
+    "text": "Art. 34 Abs. 2",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 5",
+    "text": "Art. 41",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "Rz 5",
+    "text": "Art. 57",
+    "act": "FINIV",
+    "sr": "954.11"
+   },
+   {
+    "at": "Rz 8",
+    "text": "Art. 26",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 8",
+    "text": "Art. 35 und 36",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 9",
+    "text": "Art. 2 Bst. b",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 9",
+    "text": "Art. 2 Abs. 1",
+    "act": "FinfraV",
+    "sr": "958.11"
+   },
+   {
+    "at": "Rz 9",
+    "text": "Art. 3 Bst. b",
+    "act": "FIDLEG",
+    "sr": "950.1"
+   },
+   {
+    "at": "Rz 10",
+    "text": "Art. 2 Bst. c",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 10",
+    "text": "Art. 2 Abs. 2",
+    "act": "FinfraV",
+    "sr": "958.11"
+   },
+   {
+    "at": "Rz 11",
+    "text": "Art. 2 Bst. f",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 12",
+    "text": "Art. 7",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "Rz 13",
+    "text": "Art. 37 Abs. 5",
+    "act": "FinfraV",
+    "sr": "958.11"
+   },
+   {
+    "at": "Rz 18",
+    "text": "Art. 26",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 20",
+    "text": "Art. 37 Abs. 3",
+    "act": "FinfraV",
+    "sr": "958.11"
+   },
+   {
+    "at": "Rz 20",
+    "text": "Art. 75 Abs. 3",
+    "act": "FINIV",
+    "sr": "954.11"
+   },
+   {
+    "at": "Rz 22",
+    "text": "Art. 34 Abs. 2 Bst. c",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 22",
+    "text": "Art. 37 Abs. 4 Bst. a",
+    "act": "FinfraV",
+    "sr": "958.11"
+   },
+   {
+    "at": "Rz 22",
+    "text": "Art. 75 Abs. 4 Bst. a",
+    "act": "FINIV",
+    "sr": "954.11"
+   },
+   {
+    "at": "Rz 23",
+    "text": "Art. 37 Abs. 4 Bst. a",
+    "act": "FinfraV",
+    "sr": "958.11"
+   },
+   {
+    "at": "Rz 23",
+    "text": "Art. 75 Abs. 4 Bst. a",
+    "act": "FINIV",
+    "sr": "954.11"
+   },
+   {
+    "at": "Rz 24",
+    "text": "Art. 37 Abs. 4 Bst. b",
+    "act": "FinfraV",
+    "sr": "958.11"
+   },
+   {
+    "at": "Rz 24",
+    "text": "Art. 75 Abs. 4 Bst. b",
+    "act": "FINIV",
+    "sr": "954.11"
+   },
+   {
+    "at": "Rz 26",
+    "text": "Art. 37 Abs. 4 Bst. a",
+    "act": "FinfraV",
+    "sr": "958.11"
+   },
+   {
+    "at": "Rz 26",
+    "text": "Art. 75 Abs. 4 Bst. a",
+    "act": "FINIV",
+    "sr": "954.11"
+   },
+   {
+    "at": "Rz 27",
+    "text": "Art. 37 Abs. 4 Bst. b",
+    "act": "FinfraV",
+    "sr": "958.11"
+   },
+   {
+    "at": "Rz 27",
+    "text": "Art. 75 Abs. 4 Bst. b",
+    "act": "FINIV",
+    "sr": "954.11"
+   },
+   {
+    "at": "Rz 31",
+    "text": "Art. 31 Abs. 1",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 48",
+    "text": "Art. 2 Bst. b",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 60",
+    "text": "Art. 3",
+    "act": "FinfraV-FINMA",
+    "sr": "958.111"
+   },
+   {
+    "at": "Rz 62",
+    "text": "Art. 3",
+    "act": "FinfraV-FINMA",
+    "sr": "958.111"
+   },
+   {
+    "at": "Rz 62",
+    "text": "Art. 39 Abs. 1",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 62",
+    "text": "Art. 51 Abs. 1",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "Rz 77",
+    "text": "Art. 38",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "Rz 77",
+    "text": "Art. 51 Abs. 1",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "Rz 77",
+    "text": "Art. 75",
+    "act": "FINIV",
+    "sr": "954.11"
+   }
+  ]
+ },
+ {
+  "id": "2018/03",
+  "title": "Outsourcing",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2018-03-01012021_de.pdf",
+  "issued": "2017-09-21",
+  "inForceFrom": "2018-04-01",
+  "lastChange": "2020-11-04",
+  "concordance": "vormals FINMA-RS 08/7 „Outsourcing Banken” vom 20. November 2008",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b"
+   },
+   {
+    "act": "BankG",
+    "text": "Art. 3 Abs. 2 Bst. a"
+   },
+   {
+    "act": "FINIG",
+    "text": "Art. 7-9, 14, 27, 33, 35"
+   },
+   {
+    "act": "FINIV",
+    "text": "Art. 9 Abs. 1 Bst. a und d, 15–17, 48, 56–57"
+   },
+   {
+    "act": "KAG",
+    "text": "Art. 14 Abs. 1 let. c, 16, 36, 51"
+   },
+   {
+    "act": "KKV",
+    "text": "Art. 12b–12d, 14 Abs. 1 , 65"
+   },
+   {
+    "act": "VAG",
+    "text": "Art. 4 Abs. 2 Bst. j, 5 Abs. 2, 14 Abs. 3, 47 Abs. 2"
+   }
+  ],
+  "citations": [
+   {
+    "at": "S. 3",
+    "text": "Art. 3 und 6",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 4",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 5",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "S. 4",
+    "text": "Art. 4 Abs. 2 Bst. j",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "S. 4",
+    "text": "Art. 5 Abs. 2",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "S. 4",
+    "text": "Art. 17 und 18",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "S. 4",
+    "text": "Art. 26 Abs. 1",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "S. 4",
+    "text": "Art. 35 Abs. 1",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "S. 5",
+    "text": "Art. 17 Abs. 3",
+    "act": "FINIV",
+    "sr": "954.11"
+   },
+   {
+    "at": "S. 7",
+    "text": "Art. 47a bis 47e",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "S. 7",
+    "text": "Art. 1b",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 7",
+    "text": "Art. 47a bis 47e",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "S. 7",
+    "text": "Art. 1b",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 7",
+    "text": "Art. 47a bis 47e",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "S. 7",
+    "text": "Art. 1b",
+    "act": "BankG",
+    "sr": "952.0"
+   }
+  ]
+ },
+ {
+  "id": "2018/04",
+  "title": "Tarifierung – berufliche Vorsorge",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2018-04.pdf",
+  "issued": "2018-11-01",
+  "inForceFrom": "2018-12-01",
+  "lastChange": "",
+  "concordance": "vormals FINMA-RS 08/12 „Drehtürprinzip berufliche Vorsorge“ und FINMA-RS 08/13 „Tarifierung Risikoversicherung berufliche Vorsorge“, beide vom 20. November 2008",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b"
+   },
+   {
+    "act": "VVG",
+    "text": "Art. 3, 7, 47, 90, 91"
+   },
+   {
+    "act": "VAG",
+    "text": "Art. 4 Abs. 2 Bst. d und r, 36, 37, 38, 39, 46, 84"
+   },
+   {
+    "act": "AVO",
+    "text": "Art. 1, 63, 117, 119, 120, 122, 123, 127, 128, 130, 132, 146"
+   },
+   {
+    "act": "AVO-FINMA",
+    "text": "Art. 2"
+   },
+   {
+    "act": "BVG",
+    "text": "Art. 53e, 53f"
+   },
+   {
+    "act": "BVV 2",
+    "text": "Art. 16a"
+   },
+   {
+    "act": "FZV",
+    "text": "Art. 8"
+   }
+  ],
+  "citations": [
+   {
+    "at": "S. 3",
+    "text": "Art. 4 Abs. 2 Bst. r",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 4 Abs. 2 Bst. r",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "S. 4",
+    "text": "Art. 36",
+    "act": "BVG",
+    "sr": "831.40"
+   }
+  ]
+ },
+ {
+  "id": "2019/01",
+  "title": "Risikoverteilung – Banken",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2019-01-20200101.pdf",
+  "issued": "2017-12-07",
+  "inForceFrom": "2019-01-01",
+  "lastChange": "2020-11-04",
+  "concordance": "vormals FINMA-RS 08/23 „Risikoverteilung – Banken“ vom 20. November 2008",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b"
+   },
+   {
+    "act": "ERV",
+    "text": "Art. 57, 95–119"
+   },
+   {
+    "act": "FINIV",
+    "text": "Art. 70 Abs. 4"
+   }
+  ],
+  "citations": [
+   {
+    "at": "S. 2",
+    "text": "Art. 118 Abs. 1 Bst. d",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "S. 2",
+    "text": "Art. 118 Abs. 1 Bst. e",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 112 Abs. 1",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "S. 4",
+    "text": "Art. 95–119",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "S. 4",
+    "text": "Art. 109",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "S. 6",
+    "text": "Art. 118 Abs. 1 Bst. a",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "S. 6",
+    "text": "Art. 57",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "S. 10",
+    "text": "Art. 118 Abs. 1 Bst. c",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "S. 11",
+    "text": "Art. 118 Abs. 1 Bst. d",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "S. 13",
+    "text": "Art. 118 Abs. 1 Bst. e",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "S. 13",
+    "text": "Art. 76",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "S. 13",
+    "text": "Art. 119",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "S. 15",
+    "text": "Art. 112 Abs. 1",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "S. 15",
+    "text": "Art. 113 Abs. 1",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "S. 15",
+    "text": "Art. 68 Abs. 1",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "S. 15",
+    "text": "Art. 8 Abs. 3",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 16",
+    "text": "Art. 113 Abs. 1",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "S. 16",
+    "text": "Art. 8 Abs. 3",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 16",
+    "text": "Art. 111 Abs. 1",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "S. 16",
+    "text": "Art. 97 Abs. 1 und 98",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "S. 16",
+    "text": "Art. 31–40",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "S. 16",
+    "text": "Art. 113 Abs. 1",
+    "act": "ERV",
+    "sr": "952.03"
+   }
+  ]
+ },
+ {
+  "id": "2019/02",
+  "title": "Zinsrisiken – Banken",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2019-02.pdf",
+  "issued": "2018-06-20",
+  "inForceFrom": "2019-01-01",
+  "lastChange": "2020-11-04",
+  "concordance": "vormals FINMA-RS 08/6 „Zinsrisiken Banken“ vom 20. Novem- ber 2008",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b, 29 Abs. 1"
+   },
+   {
+    "act": "BankG",
+    "text": "Art. 4"
+   },
+   {
+    "act": "BankV",
+    "text": "Art. 12"
+   },
+   {
+    "act": "ERV",
+    "text": "Art. 45, 96"
+   },
+   {
+    "act": "FINIV",
+    "text": "Art. 68"
+   }
+  ],
+  "citations": []
+ },
+ {
+  "id": "2020/01",
+  "title": "Rechnungslegung – Banken",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2020-01-20261130.pdf",
+  "issued": "2019-10-31",
+  "inForceFrom": "2020-01-01",
+  "lastChange": "2026-11-30",
+  "concordance": "vormals FINMA-RS 15/1 «Rechnungslegung Banken» vom 27. März 2014",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b"
+   },
+   {
+    "act": "BankG",
+    "text": "Art. 6 ff."
+   },
+   {
+    "act": "BankV",
+    "text": "Art. 25 ff."
+   },
+   {
+    "act": "FINIG",
+    "text": "Art. 48"
+   },
+   {
+    "act": "FINIV",
+    "text": "Art. 72"
+   },
+   {
+    "act": "RelV-FINMA",
+    "text": ""
+   }
+  ],
+  "citations": [
+   {
+    "at": "S. 3",
+    "text": "Art. 957–963b",
+    "act": "OR",
+    "sr": "220"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 6–6b",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 25–42",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 2 Abs. 1",
+    "act": "VASR",
+    "sr": "221.432"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 1a",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 2 Bst. e und Art. 41",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 3c Abs. 1 und 2",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 15",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 16",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 18",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 4",
+    "text": "Art. 19",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 4",
+    "text": "Art. 20",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 4",
+    "text": "Art. 22",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 5",
+    "text": "Art. 26",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 5",
+    "text": "Art. 24 und 25",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 6",
+    "text": "Art. 27",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 6",
+    "text": "Art. 28",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 6",
+    "text": "Art. 37",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 6",
+    "text": "Art. 37",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 6",
+    "text": "Art. 38",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 7",
+    "text": "Art. 42",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 7",
+    "text": "Art. 43",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 7",
+    "text": "Art. 46",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 8",
+    "text": "Art. 49",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 8",
+    "text": "Art. 51",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 8",
+    "text": "Art. 63",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 8",
+    "text": "Art. 77",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 9",
+    "text": "Art. 95",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 11",
+    "text": "Art. 8 Abs. 2 Bst. d",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 12",
+    "text": "Art. 15",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 14",
+    "text": "Art. 16 Abs. 2",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 15",
+    "text": "Art. 8 Abs. 2 Bst. d",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 15",
+    "text": "Art. 15",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 16",
+    "text": "Art. 16 Abs. 2",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 20",
+    "text": "Art. 9 Abs. 2 Bst. f",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 23",
+    "text": "Art. 15",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 27",
+    "text": "Art. 41, 54, 71 und 89",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 27",
+    "text": "Art. 84 Abs. 5",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 30",
+    "text": "Art. 24 und 25",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 30",
+    "text": "Art. 28 Abs. 6",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 30",
+    "text": "Art. 28 Abs. 7",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 35",
+    "text": "Art. 8 Abs. 2 Bst. d",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 45",
+    "text": "Art. 734, 734a–734f",
+    "act": "OR",
+    "sr": "220"
+   },
+   {
+    "at": "S. 45",
+    "text": "Art. 734, 734a–734f",
+    "act": "OR",
+    "sr": "220"
+   },
+   {
+    "at": "S. 47",
+    "text": "Art. 8",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 51",
+    "text": "Art. 961a Ziff. 2",
+    "act": "OR",
+    "sr": "220"
+   },
+   {
+    "at": "S. 55",
+    "text": "Art. 734, 734a–734f",
+    "act": "OR",
+    "sr": "220"
+   }
+  ]
+ },
+ {
+  "id": "2023/01",
+  "title": "Operationelle Risiken und Resilienz – Banken",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2023-01-20221207.pdf",
+  "issued": "2022-12-07",
+  "inForceFrom": "2024-01-01",
+  "lastChange": "",
+  "concordance": "vormals FINMA-RS 08/21 „Operationelle Risiken – Banken“ vom 20. November 2008",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b und 29 Abs. 1"
+   },
+   {
+    "act": "BankG",
+    "text": "Art. 1b Abs. 3 Bst. b, Art. 3 Abs. 2 Bst. a und 3f"
+   },
+   {
+    "act": "BankV",
+    "text": "Art. 12 und 14e"
+   },
+   {
+    "act": "FINIG",
+    "text": "Art. 9 und 49"
+   },
+   {
+    "act": "FINIV",
+    "text": "Art. 12 und 68"
+   }
+  ],
+  "citations": [
+   {
+    "at": "S. 3",
+    "text": "Art. 12 und 14e",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 12 und 68",
+    "act": "FINIV",
+    "sr": "954.11"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 1a",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 1b",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 2 Abs. 1 Bst. e und Art. 41",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 3c",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 49",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 1b",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 89",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "S. 4",
+    "text": "Art. 8",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 5",
+    "text": "Art. 47a–47e",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "S. 5",
+    "text": "Art. 1b",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 15",
+    "text": "Art. 9 Abs. 2 Bst. d",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 15",
+    "text": "Art. 60 ff.",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 15",
+    "text": "Art. 89 ff.",
+    "act": "ERV",
+    "sr": "952.03"
+   }
+  ]
+ },
+ {
+  "id": "2025/01",
+  "title": "Prüfwesen",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2025-01.pdf",
+  "issued": "2024-10-31",
+  "inForceFrom": "2025-01-01",
+  "lastChange": "",
+  "concordance": "ersetzt das FINMA-Rundschreiben 13/3 „Prüfwesen“ vom 6. Dezember 2012",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b, 24, 25, 27, 28a, 29"
+   },
+   {
+    "act": "FINMA-PV",
+    "text": "Art. 7"
+   }
+  ],
+  "citations": [
+   {
+    "at": "S. 3",
+    "text": "Art. 7",
+    "act": "FINMA-PV",
+    "sr": "956.161"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 1a",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 2 Bst. e und 41",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 2 Bst. a",
+    "act": "FinfraG",
+    "sr": "958.1"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 2 Abs. 1 Bst. c–e",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 13 Abs. 2",
+    "act": "KAG",
+    "sr": "951.31"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 2 Abs. 1",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 1b",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 28a",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 4",
+    "act": "FINMA-PV",
+    "sr": "956.161"
+   },
+   {
+    "at": "S. 4",
+    "text": "Art. 30 oder 40",
+    "act": "Aufsichtsprüfverordnung FINMA",
+    "sr": "956.161.1"
+   },
+   {
+    "at": "S. 4",
+    "text": "Art. 113 sowie Art. 115 und 116",
+    "act": "KKV-FINMA",
+    "sr": "951.312"
+   },
+   {
+    "at": "S. 4",
+    "text": "Art. 11l",
+    "act": "RAV",
+    "sr": "221.302.3"
+   },
+   {
+    "at": "S. 4",
+    "text": "Art. 7",
+    "act": "FINMA-PV",
+    "sr": "956.161"
+   },
+   {
+    "at": "S. 4",
+    "text": "Art. 30, 40",
+    "act": "Aufsichtsprüfverordnung FINMA",
+    "sr": "956.161.1"
+   },
+   {
+    "at": "S. 4",
+    "text": "Art. 8 Abs. 1",
+    "act": "FINMA-PV",
+    "sr": "956.161"
+   },
+   {
+    "at": "S. 4",
+    "text": "Art. 7 Abs. 1 Bst. a",
+    "act": "FINMA-PV",
+    "sr": "956.161"
+   },
+   {
+    "at": "S. 5",
+    "text": "Art. 24 Abs. 1 Bst. a",
+    "act": "FINMAG",
+    "sr": "956.1"
+   }
+  ]
+ },
+ {
+  "id": "2025/02",
+  "title": "Verhaltenspflichten nach FIDLEG/FIDLEV",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2025-02-20241122.pdf",
+  "issued": "2024-10-31",
+  "inForceFrom": "2025-01-01",
+  "lastChange": "",
+  "concordance": "",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b"
+   },
+   {
+    "act": "FIDLEG",
+    "text": "Art. 3, 8, 9, 11, 12, 19, 25, 26"
+   },
+   {
+    "act": "FIDLEV",
+    "text": "Art. 3, 7, 9, 10, 12, 16–17, 24–28, 29"
+   }
+  ],
+  "citations": [
+   {
+    "at": "Rz 1",
+    "text": "Art. 7–20",
+    "act": "FIDLEG",
+    "sr": "950.1"
+   },
+   {
+    "at": "Rz 1",
+    "text": "Art. 21–27",
+    "act": "FIDLEG",
+    "sr": "950.1"
+   },
+   {
+    "at": "Rz 1",
+    "text": "Art. 3",
+    "act": "FIDLEG",
+    "sr": "950.1"
+   },
+   {
+    "at": "Rz 1",
+    "text": "Art. 4 und 5",
+    "act": "FIDLEG",
+    "sr": "950.1"
+   },
+   {
+    "at": "Rz 2",
+    "text": "Art. 43a",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "Rz 2",
+    "text": "Art. 2 Abs. 1 Bst. a",
+    "act": "FIDLEG",
+    "sr": "950.1"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 3 Abs. 3 Bst. b",
+    "act": "FIDLEV",
+    "sr": "950.11"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 8–9",
+    "act": "FIDLEG",
+    "sr": "950.1"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 7 und 12",
+    "act": "FIDLEV",
+    "sr": "950.11"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 8 Abs. 2 Bst. a und 9",
+    "act": "FIDLEG",
+    "sr": "950.1"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 7 Abs. 1 Bst. a und 12",
+    "act": "FIDLEV",
+    "sr": "950.11"
+   },
+   {
+    "at": "Rz 4",
+    "text": "Art. 8 Abs. 1 Bst. d",
+    "act": "FIDLEG",
+    "sr": "950.1"
+   },
+   {
+    "at": "Rz 4",
+    "text": "Art. 7 Abs. 3 Bst. b",
+    "act": "FIDLEV",
+    "sr": "950.11"
+   },
+   {
+    "at": "Rz 8",
+    "text": "Art. 8 Abs. 2 Bst. a",
+    "act": "FIDLEG",
+    "sr": "950.1"
+   },
+   {
+    "at": "Rz 8",
+    "text": "Art. 7 Abs. 2",
+    "act": "FIDLEV",
+    "sr": "950.11"
+   },
+   {
+    "at": "Rz 12",
+    "text": "Art. 11–12",
+    "act": "FIDLEG",
+    "sr": "950.1"
+   },
+   {
+    "at": "Rz 12",
+    "text": "Art. 16–17",
+    "act": "FIDLEV",
+    "sr": "950.11"
+   },
+   {
+    "at": "Rz 14",
+    "text": "Art. 19",
+    "act": "FIDLEG",
+    "sr": "950.1"
+   },
+   {
+    "at": "Rz 22",
+    "text": "Art. 8 Abs. 2 Bst. b und c",
+    "act": "FIDLEG",
+    "sr": "950.1"
+   },
+   {
+    "at": "Rz 22",
+    "text": "Art. 25",
+    "act": "FIDLEG",
+    "sr": "950.1"
+   },
+   {
+    "at": "Rz 22",
+    "text": "Art. 9–10 und 24–28",
+    "act": "FIDLEV",
+    "sr": "950.11"
+   },
+   {
+    "at": "Rz 25",
+    "text": "Art. 26",
+    "act": "FIDLEG",
+    "sr": "950.1"
+   },
+   {
+    "at": "Rz 25",
+    "text": "Art. 29",
+    "act": "FIDLEV",
+    "sr": "950.11"
+   }
+  ]
+ },
+ {
+  "id": "2025/03",
+  "title": "Liquidität – Versicherer",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2025-03---20241128.pdf",
+  "issued": "2024-10-31",
+  "inForceFrom": "2025-01-01",
+  "lastChange": "",
+  "concordance": "vormals FINMA-RS 13/5 „Liquidität Versicherer“ vom 5. Dezem- ber 2012",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b, 29 Abs. 1"
+   },
+   {
+    "act": "VAG",
+    "text": "Art. 22 Abs. 1, 27, 46 Abs. 1 Bst. d, 67 Abs. 3, 75 Abs. 3"
+   },
+   {
+    "act": "AVO",
+    "text": "Art. 14a, 96–98a, 195 Abs. 1, 204"
+   }
+  ],
+  "citations": [
+   {
+    "at": "S. 3",
+    "text": "Art. 22",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 96 und 97",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 98a Abs. 1–3",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 98a Abs. 4",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 2 Abs. 1 Bst. a",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 2 Abs. 1 Bst. d",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 2 Abs. 1 Bst. b",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "S. 11",
+    "text": "Art. 98a Abs. 4",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "S. 11",
+    "text": "Art. 1c",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "S. 11",
+    "text": "Art. 29 Abs. 2",
+    "act": "FINMAG",
+    "sr": "956.1"
+   }
+  ]
+ },
+ {
+  "id": "2025/04",
+  "title": "Konsolidierte Aufsicht von Finanzgruppen nach BankG und FINIG",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2025-04-20250305.pdf",
+  "issued": "2025-03-05",
+  "inForceFrom": "2025-07-01",
+  "lastChange": "",
+  "concordance": "",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 3, 7 Abs. 1 Bst. b, 27, 29"
+   },
+   {
+    "act": "BankG",
+    "text": "Art. 1a, 1b, 2bis , 3b–3g, 4"
+   },
+   {
+    "act": "BankV",
+    "text": "Art. 3a, 4, 17, 21–24a, 33–42"
+   },
+   {
+    "act": "FINIG",
+    "text": "Art. 2, 41, 46, 48, 49, 55"
+   },
+   {
+    "act": "FINIV",
+    "text": "Art. 70, 71"
+   },
+   {
+    "act": "ERV",
+    "text": "Art. 7–12, 14–16, 28, 31 Abs. 1, 47b, 91 Abs. 3, 111a, 112"
+   },
+   {
+    "act": "FINMA-PV",
+    "text": "Art. 2–4, 13 Abs. 2"
+   },
+   {
+    "act": "GwV-FINMA",
+    "text": "Art. 5–6"
+   },
+   {
+    "act": "LiqV",
+    "text": "Art. 5–17h, 17r, 18a, 20, 25"
+   },
+   {
+    "act": "OR",
+    "text": "Art. 957–963b"
+   },
+   {
+    "act": "RelV-FINMA",
+    "text": "Art. 3"
+   }
+  ],
+  "citations": [
+   {
+    "at": "S. 2",
+    "text": "Art. 23 Abs. 2",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 3b–3g",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 21–24a",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 3c",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 1a",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 49",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 2 Abs. 1 Bst. e",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 41",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 49 Abs. 3",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 1b",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 1b",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 1b Abs. 1",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 3c Abs. 1",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 1b",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 3d",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 3c Abs. 1",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 3c Abs. 2",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 3c Abs. 2",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 3c Abs. 1",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 3b und 3d",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 3b und 3d",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 3",
+    "text": "Art. 3b und 3d Abs. 1",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 4",
+    "text": "Art. 3b",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 4",
+    "text": "Art. 55",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "S. 4",
+    "text": "Art. 1b",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 4",
+    "text": "Art. 3c",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 4",
+    "text": "Art. 21–24a",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 4",
+    "text": "Art. 49",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "S. 4",
+    "text": "Art. 49 Abs. 3",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "S. 5",
+    "text": "Art. 2–4",
+    "act": "FINMA-PV",
+    "sr": "956.161"
+   },
+   {
+    "at": "S. 5",
+    "text": "Art. 29 Abs. 2",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "S. 5",
+    "text": "Art. 27 Abs. 2 und 3",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "S. 5",
+    "text": "Art. 4",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 5",
+    "text": "Art. 4 Abs. 1 Bst. a",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 5",
+    "text": "Art. 4 Abs. 2",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 5",
+    "text": "Art. 4 Abs. 1 Bst. a",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 5",
+    "text": "Art. 3c Abs. 1 Bst. c",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 5",
+    "text": "Art. 22",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 5",
+    "text": "Art. 21 Abs. 1",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 6",
+    "text": "Art. 21 Abs. 2",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 6",
+    "text": "Art. 4 Abs. 1",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 6",
+    "text": "Art. 22",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 7",
+    "text": "Art. 4 Abs. 1 Bst. b",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 7",
+    "text": "Art. 23 Abs. 2",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 7",
+    "text": "Art. 2–4",
+    "act": "FINMA-PV",
+    "sr": "956.161"
+   },
+   {
+    "at": "S. 7",
+    "text": "Art. 17",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 8",
+    "text": "Art. 2–4",
+    "act": "FINMA-PV",
+    "sr": "956.161"
+   },
+   {
+    "at": "S. 8",
+    "text": "Art. 23 Abs. 1",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 8",
+    "text": "Art. 3a",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 8",
+    "text": "Art. 2bis Abs. 1 Bst. b",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 8",
+    "text": "Art. 3a",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 8",
+    "text": "Art. 4 Abs. 1 Bst. c",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 8",
+    "text": "Art. 2bis Abs. 3",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 8",
+    "text": "Art. 3c Abs. 1",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 8",
+    "text": "Art. 4 Abs. 1, Art. 21 und Art. 22",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 9",
+    "text": "Art. 3e",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 9",
+    "text": "Art. 3f und 3g",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 9",
+    "text": "Art. 24 Abs. 1",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 9",
+    "text": "Art. 24 Abs. 1 Bst. a",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 9",
+    "text": "Art. 24 Abs. 1 Bst. b",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 9",
+    "text": "Art. 24 Abs. 1 Bst. c",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 9",
+    "text": "Art. 5 und 6",
+    "act": "GwV-FINMA",
+    "sr": "955.033.0"
+   },
+   {
+    "at": "S. 9",
+    "text": "Art. 24 Abs. 1 Bst. d",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 9",
+    "text": "Art. 24 Abs. 1 Bst. e",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 9",
+    "text": "Art. 3c Abs. 1",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 9",
+    "text": "Art. 3c Abs. 2",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 9",
+    "text": "Art. 41 Bst. a und c",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "S. 10",
+    "text": "Art. 2–4",
+    "act": "FINMA-PV",
+    "sr": "956.161"
+   },
+   {
+    "at": "S. 10",
+    "text": "Art. 24 Abs. 1 Bst. i",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 10",
+    "text": "Art. 3",
+    "act": "FINMAG",
+    "sr": "956.1"
+   },
+   {
+    "at": "S. 10",
+    "text": "Art. 13 Abs. 2",
+    "act": "FINMA-PV",
+    "sr": "956.161"
+   },
+   {
+    "at": "S. 10",
+    "text": "Art. 4 Abs. 1",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 10",
+    "text": "Art. 24 Abs. 1 Bst. f",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 10",
+    "text": "Art. 46 Abs. 2",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "S. 10",
+    "text": "Art. 70",
+    "act": "FINIV",
+    "sr": "954.11"
+   },
+   {
+    "at": "S. 10",
+    "text": "Art. 11",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "S. 10",
+    "text": "Art. 1b",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 10",
+    "text": "Art. 4 Abs. 1",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 10",
+    "text": "Art. 24 Abs. 1 Bst. g",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 10",
+    "text": "Art. 46",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "S. 10",
+    "text": "Art. 71 Abs. 1",
+    "act": "FINIV",
+    "sr": "954.11"
+   },
+   {
+    "at": "S. 10",
+    "text": "Art. 24 Abs. 1 Bst. h",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 10",
+    "text": "Art. 48",
+    "act": "FINIG",
+    "sr": "954.1"
+   },
+   {
+    "at": "S. 10",
+    "text": "Art. 33–42",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 10",
+    "text": "Art. 3",
+    "act": "RelV-FINMA",
+    "sr": "952.024.1"
+   },
+   {
+    "at": "S. 11",
+    "text": "Art. 1b",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 11",
+    "text": "Art. 1b Abs. 4 Bst. a",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 11",
+    "text": "Art. 957 ff.",
+    "act": "OR",
+    "sr": "220"
+   },
+   {
+    "at": "S. 11",
+    "text": "Art. 1b",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "S. 11",
+    "text": "Art. 963 ff.",
+    "act": "OR",
+    "sr": "220"
+   },
+   {
+    "at": "S. 11",
+    "text": "Art. 35 Abs. 3 und 4",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 11",
+    "text": "Art. 23 Abs. 2",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 11",
+    "text": "Art. 23 Abs. 2",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 11",
+    "text": "Art. 35 Abs. 1 Bst. a",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "S. 11",
+    "text": "Art. 9 Abs. 1 Bst. a",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "S. 11",
+    "text": "Art. 2–4",
+    "act": "FINMA-PV",
+    "sr": "956.161"
+   }
+  ]
+ },
+ {
+  "id": "2026/01",
+  "title": "Naturbezogene Finanzrisiken",
+  "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2026-01.pdf",
+  "issued": "2024-12-12",
+  "inForceFrom": "2026-01-01",
+  "lastChange": "",
+  "concordance": "",
+  "bases": [
+   {
+    "act": "FINMAG",
+    "text": "Art. 7 Abs. 1 Bst. b, 29 Abs. 1"
+   },
+   {
+    "act": "BankG",
+    "text": "Art. 3 Abs. 2 Bst. a, 3f"
+   },
+   {
+    "act": "BankV",
+    "text": "Art. 12 Abs. 2, 3, 4"
+   },
+   {
+    "act": "VAG",
+    "text": "Art. 22 Abs. 1, 27, 67 Abs. 3, 75 Abs. 3"
+   },
+   {
+    "act": "AVO",
+    "text": "Art. 96–98a, 191 Abs. 1, 195 Abs. 1, 196, 204"
+   }
+  ],
+  "citations": [
+   {
+    "at": "Rz 1",
+    "text": "Art. 3 Abs. 2 Bst. a und 3f",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "Rz 1",
+    "text": "Art. 12 Abs. 2–4",
+    "act": "BankV",
+    "sr": "952.02"
+   },
+   {
+    "at": "Rz 1",
+    "text": "Art. 22 Abs. 1, 27, 67 Abs. 3, 75 Abs. 3",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 1",
+    "text": "Art. 96–98a, 191 Abs. 1, 195 Abs. 1, 196 und 204",
+    "act": "ASV-RAB",
+    "sr": "221.302.33"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 1a",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 2 Bst. a",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "Rz 3",
+    "text": "Art. 3c",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "Rz 4",
+    "text": "Art. 2 Abs. 1 Bst. a, b und d",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 6",
+    "text": "Art. 3c",
+    "act": "BankG",
+    "sr": "952.0"
+   },
+   {
+    "at": "Rz 6",
+    "text": "Art. 64 bzw. 72",
+    "act": "VAG",
+    "sr": "961.01"
+   },
+   {
+    "at": "Rz 7",
+    "text": "Art. 47a– 47e",
+    "act": "ERV",
+    "sr": "952.03"
+   },
+   {
+    "at": "Rz 7",
+    "text": "Art. 1d",
+    "act": "AVO",
+    "sr": "961.011"
+   },
+   {
+    "at": "Rz 44",
+    "text": "Art. 9 und 12",
+    "act": "LiqV",
+    "sr": "952.06"
+   }
+  ]
+ }
+]

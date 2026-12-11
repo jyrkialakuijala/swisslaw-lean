@@ -773,27 +773,29 @@ async function main() {
       const step = niceStep(max);
       const top = Math.ceil(max / step) * step;
       const x = (v) => L + (v / top) * (W - L - R);
-      const svg = S("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "FINMA rule-making paragraphs per act, named by an ordinance or not" });
+      const svg = S("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "FINMA rule-making paragraphs per act: named by a FINMA ordinance, by a circular only, or by neither" });
       const grid = S("g", { class: "grid" });
       for (let v = 0; v <= top; v += step) grid.append(S("line", { x1: x(v), x2: x(v), y1: T - 4, y2: H - 2 }),
         S("text", { x: x(v), y: 12, "text-anchor": "middle", class: "mute", "font-size": 10 }, String(v)));
       svg.append(grid);
       acts.forEach((a, i) => {
         const y = T + i * RH, cs = d.clauses.filter((c) => c.act === a);
-        const named = cs.filter((c) => c.by.length).length, none = cs.length - named;
+        const named = cs.filter((c) => c.by.length).length;
+        const circ = cs.filter((c) => !c.by.length && (c.circulars || []).length).length, none = cs.length - named - circ;
         svg.append(S("text", { x: L - 6, y: y + 13, "text-anchor": "end", "font-size": 11 }, a));
-        const r1 = S("rect", { x: x(0), y: y + 3, width: Math.max(x(named) - x(0) - 1, named ? 1 : 0), height: RH - 6, rx: 1.5, fill: "var(--s1)", tabindex: 0 });
-        const r2 = S("rect", { x: x(named), y: y + 3, width: Math.max(x(cs.length) - x(named) - 1, none ? 1 : 0), height: RH - 6, rx: 1.5, fill: "var(--q1)", tabindex: 0 });
-        for (const r of [r1, r2]) {
-          hover(r, `<b>${a}</b><br>${cs.length} paragraph${cs.length > 1 ? "s" : ""} with a FINMA task<br>${named} named by a FINMA ordinance, ${none} by none`);
+        const seg = (from, n, fill) => S("rect", { x: x(from), y: y + 3, width: Math.max(x(from + n) - x(from) - 1, n ? 1 : 0), height: RH - 6, rx: 1.5, fill, tabindex: 0 });
+        const r1 = seg(0, named, "var(--s1)"), r3 = seg(named, circ, "var(--s3)"), r2 = seg(named + circ, none, "var(--q1)");
+        for (const r of [r1, r3, r2]) {
+          hover(r, `<b>${a}</b><br>${cs.length} paragraph${cs.length > 1 ? "s" : ""} with a FINMA task<br>${named} named by a FINMA ordinance<br>${circ} by a circular only<br>${none} by neither`);
           r.style.cursor = "pointer";
           r.addEventListener("click", () => { $("m-act").value = a; draw(); });
         }
-        svg.append(r1, r2, S("text", { x: x(cs.length) + 4, y: y + 13, "font-size": 10.5, class: "mute" }, `${named} / ${cs.length}`));
+        svg.append(r1, r3, r2, S("text", { x: x(cs.length) + 4, y: y + 13, "font-size": 10.5, class: "mute" }, `${named + circ} / ${cs.length}`));
       });
       svg.style.maxWidth = "760px";
       $("m-svg").replaceChildren(el("div", { class: "legend" },
-        el("span", { style: "--c:var(--s1)" }, "named by a FINMA ordinance"), el("span", { style: "--c:var(--q1)" }, "named by none")), svg);
+        el("span", { style: "--c:var(--s1)" }, "named by a FINMA ordinance"), el("span", { style: "--c:var(--s3)" }, "by a FINMA circular only"),
+        el("span", { style: "--c:var(--q1)" }, "by neither")), svg);
       $("m-act").replaceChildren(el("option", { value: "" }, "All acts"), ...acts.map((a) => el("option", { value: a }, a)));
       if (acts.includes(pending.finma)) $("m-act").value = pending.finma;
       const cite = (act, site) => {
@@ -802,7 +804,8 @@ async function main() {
       };
       const draw = () => {
         const a = $("m-act").value, show = $("m-show").value;
-        const cs = d.clauses.filter((c) => (!a || c.act === a) && (show === "all" || (show === "named") === (c.by.length > 0)));
+        const kind = (c) => c.by.length ? "named" : (c.circulars || []).length ? "circular" : "unnamed";
+        const cs = d.clauses.filter((c) => (!a || c.act === a) && (show === "all" || kind(c) === show));
         $("m-count").textContent = `${cs.length} paragraph${cs.length === 1 ? "" : "s"}`;
         $("m-list").replaceChildren(...cs.map((c) => {
           const ords = [...new Set(c.by.map((b) => b.ordinance))];
@@ -812,7 +815,8 @@ async function main() {
             el("div", {}, el("q", {}, c.sentence)),
             el("div", { class: "by" }, ords.length
               ? "Named as basis by " + ords.map((o) => `${o} (${c.by.filter((b) => b.ordinance === o).map((b) => b.where === "Ingress" ? "ingress" : b.where).filter((v, i, xs) => xs.indexOf(v) === i).join(", ")})`).join("; ")
-              : "Named as basis by no FINMA ordinance in the federal collection."));
+              : "Named as basis by no FINMA ordinance in the federal collection."),
+            (c.circulars || []).length ? el("div", { class: "by" }, "Legal basis of FINMA circular " + c.circulars.map((x) => "FINMA-RS " + x).join(", ")) : "");
         }));
       };
       $("m-act").onchange = $("m-show").onchange = draw;
@@ -820,6 +824,24 @@ async function main() {
       const row = (cells, th) => el("tr", {}, ...cells.map((v) => el(th ? "th" : "td", {}, String(v))));
       $("m-other").replaceChildren(el("table", { class: "data" }, row(["FINMA ordinance", "Where", "Cites"], true),
         ...d.otherBases.map((b) => row([b.ordinance, b.where === "Ingress" ? "ingress" : b.where, `Art. ${b.art}${b.path ? " " + b.path : ""} ${b.act}`]))));
+      // The circulars: dates, bases, and the citations that do not resolve.
+      const c = (await load("circulars")).circulars;
+      const FAULT = { noArticle: "no such article", noSubdivision: "the article has no such subdivision", repealed: "repealed", noAct: "act not in force" };
+      const path = (p) => p ? " " + p.split("/").map((s, i) => /^\d/.test(s) ? (i ? "Ziff. " : "Abs. ") + s : "Bst. " + s).join(" ") : "";
+      $("m-circ").replaceChildren(el("table", { class: "data" },
+        row(["Circular", "Title", "In force", "Last change", "Legal bases", "Failing citations"], true),
+        ...c.map((x) => el("tr", {}, el("td", {}, el("a", { href: x.url, rel: "noopener" }, "FINMA-RS " + x.id)), el("td", {}, x.title),
+          el("td", {}, x.inForceFrom), el("td", {}, x.lastChange || ""),
+          el("td", {}, x.bases.map((b) => b.act).filter((v, i, xs) => v && xs.indexOf(v) === i).join(", ")),
+          el("td", {}, String(x.faults.length))))));
+      $("m-cfaults").replaceChildren(...c.flatMap((x) => x.faults.map((f) => el("div", { class: "task" },
+        el("div", {}, el("b", {}, `FINMA-RS ${x.id}, ${f.at}`), ` cites «${f.text}»`),
+        el("div", { class: "by" }, f.fault === "noAct" ? `${f.act}: ${FAULT.noAct}.`
+          : `Art. ${f.art}${path(f.path)} ${f.act}: ${FAULT[f.fault]}` + (f.lastResolved ? `; it resolved in the version of ${f.lastResolved}.` : ".")),
+        f.note ? el("div", { class: "by" }, f.note) : ""))),
+        ...c.flatMap((x) => x.imprecise.map((f) => el("div", { class: "task" },
+          el("div", {}, el("b", {}, `FINMA-RS ${x.id}, ${f.at}`), ` cites «${f.text}»`),
+          el("div", { class: "by" }, `Imprecise, not failing: Art. ${f.art} ${f.act} has letter ${f.path} in Abs. ${f.paragraphs.join(" and Abs. ")}; the paragraph is left out.`)))));
     },
   };
 

@@ -51,7 +51,7 @@ Per act it compares:
 
 The result is in `results/recount.json`.
 
-**Article counts agree for all 27 acts.** The first run disagreed for ERV and KAG, and the cause was a generator bug. Ranges with letter suffixes kept only their end points: «Art. 18–18c» became 18 and 18c, «Art. 158a–158e» became 158a and 158e, and «Art. 148k–148m» became 148k and 148m. Fixed; see `CORRECTIONS.md`.
+**Article counts agree for all 37 acts.** The first run disagreed for ERV and KAG, and the cause was a generator bug. Ranges with letter suffixes kept only their end points: «Art. 18–18c» became 18 and 18c, «Art. 158a–158e» became 158a and 158e, and «Art. 148k–148m» became 148k and 148m. Fixed; see `CORRECTIONS.md`.
 
 **Paragraph counts.** Apart from the differences below, the generator and the raw XML agree on every act.
 
@@ -95,6 +95,10 @@ The second reading is by the same kind of reader as the first, not by a lawyer. 
 
 - That a formal model is the right reading of the statute. The models adopt readings, and each one is stated in its docstring. Theorems prove properties of the model.
 - The classification of norm kinds in `SwissLaw/Gen/Norms.lean`. It is mechanical, from the wording, and serves as an index, not as a claim.
-- External citations whose act could not be identified (53 of 1,547).
+- External citations whose act could not be identified (68 of 1,931).
 - The list of FINMA's rule-making tasks (`tools/finma_tasks.py`). It is a pattern over the wording; every paragraph it lists is quoted in the views so that it can be judged, but a task worded otherwise («obliegt der FINMA», a passive form not covered) is missed.
+- The reading of FINMA's circulars. Their text comes from PDF by
+  `pdftotext`; nine circulars have no margin numbers in the text layer, so
+  their citations are located by page. A citation the parser cannot settle
+  has a second reading in `data/circulars-notes.json`.
 - That a paragraph no FINMA ordinance names is not carried out: FINMA ordinances often rest on provisions without naming them (the KKV-FINMA names only KAG articles), and FINMA also acts by circular, which is outside the collection.

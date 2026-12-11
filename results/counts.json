@@ -1,13 +1,13 @@
 {
-  "acts": 27,
-  "articles": 2637,
-  "subdivisions": 10721,
-  "internalCitations": 1580,
-  "externalCitations": 1549,
-  "externalCitationsActIdentified": 1496,
-  "citationsIntoFormalizedActs": 1145,
-  "delegations": 1081,
-  "definedTerms": 52,
+  "acts": 37,
+  "articles": 3208,
+  "subdivisions": 13085,
+  "internalCitations": 1840,
+  "externalCitations": 1931,
+  "externalCitationsActIdentified": 1863,
+  "citationsIntoFormalizedActs": 1382,
+  "delegations": 1387,
+  "definedTerms": 62,
   "amendmentEvents": 1375,
   "coverage": {
     "BV": {
@@ -117,7 +117,59 @@
     "FINMA-PersV": {
       "modelled": 0,
       "inForce": 159
+    },
+    "OffV-FINMA": {
+      "modelled": 0,
+      "inForce": 85
+    },
+    "HBEV-FINMA": {
+      "modelled": 0,
+      "inForce": 203
+    },
+    "LROV-FINMA": {
+      "modelled": 0,
+      "inForce": 204
+    },
+    "KreV-FINMA": {
+      "modelled": 0,
+      "inForce": 686
+    },
+    "MarV-FINMA": {
+      "modelled": 0,
+      "inForce": 312
+    },
+    "InsV-FINMA": {
+      "modelled": 0,
+      "inForce": 221
+    },
+    "APV-FINMA": {
+      "modelled": 0,
+      "inForce": 198
+    },
+    "DatV-FINMA": {
+      "modelled": 0,
+      "inForce": 70
+    },
+    "PDV-FINMA": {
+      "modelled": 0,
+      "inForce": 64
+    },
+    "AVO-FINMA": {
+      "modelled": 0,
+      "inForce": 457
     }
+  },
+  "circulars": {
+    "circulars": 32,
+    "bases": 148,
+    "faults": 16,
+    "imprecise": 3
+  },
+  "finmaTasks": {
+    "clauses": 141,
+    "namedByOrdinance": 84,
+    "circularOnly": 25,
+    "neither": 32
   },
   "findings": {
     "proved": {

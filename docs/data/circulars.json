@@ -1,0 +1,3399 @@
+{
+ "note": "FINMA circulars: legal bases and citations only, no text. Source: finma.ch.",
+ "circulars": [
+  {
+   "id": "2008/04",
+   "title": "Effektenjournal",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2008-04-01-01-2018.pdf",
+   "issued": "2008-11-20",
+   "inForceFrom": "2009-01-01",
+   "lastChange": "2020-11-04",
+   "concordance": "vormals EBK-RS 96/6 „Effektenjournal“ vom 21. Oktober 1996",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ]
+     ]
+    },
+    {
+     "act": "FINIG",
+     "text": "Art. 41 ff., 50",
+     "inForce": true,
+     "sr": "954.1",
+     "ours": true,
+     "targets": [
+      [
+       "41",
+       ""
+      ],
+      [
+       "50",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FINIV",
+     "text": "Art. 74",
+     "inForce": true,
+     "sr": "954.11",
+     "ours": true,
+     "targets": [
+      [
+       "74",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FIDLEG",
+     "text": "Art. 71",
+     "inForce": true,
+     "sr": "950.1",
+     "ours": true,
+     "targets": [
+      [
+       "71",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FinfraG",
+     "text": "Art. 2 Bst. b, 34 Abs. 2, 38",
+     "inForce": true,
+     "sr": "958.1",
+     "ours": true,
+     "targets": [
+      [
+       "2",
+       "b"
+      ],
+      [
+       "34",
+       "2"
+      ],
+      [
+       "38",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FinfraV",
+     "text": "Art. 2, 36",
+     "inForce": true,
+     "sr": "958.11",
+     "ours": true,
+     "targets": [
+      [
+       "2",
+       ""
+      ],
+      [
+       "36",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FinfraV-FINMA",
+     "text": "Art. 1",
+     "inForce": true,
+     "sr": "958.111",
+     "ours": true,
+     "targets": [
+      [
+       "1",
+       ""
+      ]
+     ]
+    }
+   ],
+   "faults": [],
+   "imprecise": [],
+   "citedActs": {
+    "FinfraG": 5,
+    "FINIG": 3,
+    "FINIV": 2,
+    "FIDLEG": 2,
+    "FinfraV": 2,
+    "FinfraV-FINMA": 2,
+    "FINMAG": 1,
+    "OR": 1
+   }
+  },
+  {
+   "id": "2008/14",
+   "title": "Aufsichtsreporting – Banken",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2008-14-01012021_de.pdf",
+   "issued": "2008-11-20",
+   "inForceFrom": "2009-01-01",
+   "lastChange": "2020-11-04",
+   "concordance": "vormals EBK-RS 05/4 „Aufsichtsreporting“ vom 24. November 2005",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b, 24, 25, 29, 39",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ],
+      [
+       "24",
+       ""
+      ],
+      [
+       "25",
+       ""
+      ],
+      [
+       "29",
+       ""
+      ],
+      [
+       "39",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "BankG",
+     "text": "Art. 3 Abs. 2 Bst. cbis , 18",
+     "inForce": true,
+     "sr": "952.0",
+     "ours": true,
+     "targets": [
+      [
+       "3",
+       "2/cbis"
+      ],
+      [
+       "18",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "BankV",
+     "text": "Art. 13, 31, 34, 35, 40",
+     "inForce": true,
+     "sr": "952.02",
+     "ours": true,
+     "targets": [
+      [
+       "13",
+       ""
+      ],
+      [
+       "31",
+       ""
+      ],
+      [
+       "34",
+       ""
+      ],
+      [
+       "35",
+       ""
+      ],
+      [
+       "40",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FINIG",
+     "text": "Art. 8 Abs. 1, 11 Abs. 4",
+     "inForce": true,
+     "sr": "954.1",
+     "ours": true,
+     "targets": [
+      [
+       "8",
+       "1"
+      ],
+      [
+       "11",
+       "4"
+      ]
+     ]
+    },
+    {
+     "act": "FINIV",
+     "text": "Art. 13 Abs. 4, 72",
+     "inForce": true,
+     "sr": "954.11",
+     "ours": true,
+     "targets": [
+      [
+       "13",
+       "4"
+      ],
+      [
+       "72",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "RelV-FINMA",
+     "text": "Art. 3, 32",
+     "inForce": true,
+     "sr": "952.024.1",
+     "ours": true,
+     "targets": [
+      [
+       "3",
+       ""
+      ],
+      [
+       "32",
+       ""
+      ]
+     ]
+    }
+   ],
+   "faults": [],
+   "imprecise": [],
+   "citedActs": {
+    "BankG": 4,
+    "BankV": 4,
+    "FINIV": 3,
+    "RelV-FINMA": 3,
+    "FINIG": 2,
+    "FINMAG": 1,
+    "OR": 1
+   }
+  },
+  {
+   "id": "2008/15",
+   "title": "Fusionen Krankenversicherer",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2008-15.pdf",
+   "issued": "2008-11-20",
+   "inForceFrom": "2009-01-01",
+   "lastChange": "2008-11-20",
+   "concordance": "vormals BPV-Weisung 4/2005 „Fusionen KV“ vom Dezember 2005",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ]
+     ]
+    },
+    {
+     "act": "VAG",
+     "text": "Art. 3, 62",
+     "inForce": true,
+     "sr": "961.01",
+     "ours": false
+    },
+    {
+     "act": "FusG",
+     "text": "",
+     "inForce": true,
+     "sr": "221.301",
+     "ours": false
+    }
+   ],
+   "faults": [],
+   "imprecise": [],
+   "citedActs": {
+    "VAG": 8,
+    "FINMAG": 1,
+    "FusG": 1
+   }
+  },
+  {
+   "id": "2008/17",
+   "title": "Informationsaustausch SRO/FINMA",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2008-17.pdf",
+   "issued": "2008-11-20",
+   "inForceFrom": "2009-01-01",
+   "lastChange": "2010-10-20",
+   "concordance": "vormals Kst GwG-RS 2006/1 „Informationsaustausch“ vom 10. April 2006",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b, 29",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ],
+      [
+       "29",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "GwG",
+     "text": "Art. 2 Abs. 3, 18 ff., 26, 27",
+     "inForce": true,
+     "sr": "955.0",
+     "ours": true,
+     "targets": [
+      [
+       "2",
+       "3"
+      ],
+      [
+       "18",
+       ""
+      ],
+      [
+       "26",
+       ""
+      ],
+      [
+       "27",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "GwV",
+     "text": "Art. 11",
+     "inForce": true,
+     "sr": "955.01",
+     "ours": true,
+     "targets": [
+      [
+       "11",
+       ""
+      ]
+     ]
+    }
+   ],
+   "faults": [],
+   "imprecise": [],
+   "citedActs": {
+    "GwV": 11,
+    "FINMAG": 5,
+    "GwG": 5
+   }
+  },
+  {
+   "id": "2008/36",
+   "title": "Betriebsrechnung berufliche Vorsorge",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2008-36.pdf",
+   "issued": "2008-11-20",
+   "inForceFrom": "2009-01-01",
+   "lastChange": "2008-11-20",
+   "concordance": "vormals BPV-RL 4/2007 „Betriebsrechnung Berufliche Vorsorge“ vom 1. Februar 2007",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ]
+     ]
+    },
+    {
+     "act": "VAG",
+     "text": "Art. 37",
+     "inForce": true,
+     "sr": "961.01",
+     "ours": false
+    },
+    {
+     "act": "AVO",
+     "text": "Art. 139–153",
+     "inForce": true,
+     "sr": "961.011",
+     "ours": false
+    },
+    {
+     "act": "BVG",
+     "text": "Art. 68 Abs. 3 und 4, 68a",
+     "inForce": true,
+     "sr": "831.40",
+     "ours": false
+    },
+    {
+     "act": "BVV2",
+     "text": "Art. 48b Abs. 2",
+     "inForce": true,
+     "sr": "831.441.1",
+     "ours": false
+    }
+   ],
+   "faults": [],
+   "imprecise": [],
+   "citedActs": {
+    "AVO": 31,
+    "BVG": 6,
+    "VAG": 2,
+    "FINMAG": 1,
+    "BVV 2": 1
+   }
+  },
+  {
+   "id": "2010/03",
+   "title": "Krankenversicherung nach VVG",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2010-03-20240626_de.pdf",
+   "issued": "2010-03-18",
+   "inForceFrom": "2010-05-01",
+   "lastChange": "2024-06-26",
+   "concordance": "",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ]
+     ]
+    },
+    {
+     "act": "VAG",
+     "text": "Art. 4 Abs. 2 Bst. d und r, 5 Abs. 1, 11 Abs. 1, 16, 38, 46",
+     "inForce": true,
+     "sr": "961.01",
+     "ours": false
+    },
+    {
+     "act": "AVO",
+     "text": "Art. 3 Abs. 1, 54, 69, 117, 123, 155, 157",
+     "inForce": true,
+     "sr": "961.011",
+     "ours": false
+    },
+    {
+     "act": "AVO-FINMA",
+     "text": "Art. 3",
+     "inForce": true,
+     "sr": "961.011.1",
+     "ours": true,
+     "targets": [
+      [
+       "3",
+       ""
+      ]
+     ]
+    }
+   ],
+   "faults": [],
+   "imprecise": [],
+   "citedActs": {
+    "AVO": 7,
+    "VAG": 6,
+    "AVO-FINMA": 2,
+    "FINMAG": 1
+   }
+  },
+  {
+   "id": "2011/01",
+   "title": "Tätigkeit als Finanzintermediär nach GwG",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2011-01-01-01-2017.pdf",
+   "issued": "2010-10-20",
+   "inForceFrom": "2011-01-01",
+   "lastChange": "2020-11-04",
+   "concordance": "",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ]
+     ]
+    }
+   ],
+   "faults": [
+    {
+     "at": "Rz 2",
+     "text": "Art. 2 Abs. 1 Bst. a",
+     "act": "GwV",
+     "art": "2",
+     "path": "1/a",
+     "fault": "noSubdivision",
+     "lastResolved": "2023-01-01",
+     "note": ""
+    },
+    {
+     "at": "Rz 28.1",
+     "text": "Art. 2 Abs. 1 Bst. a",
+     "act": "GwV",
+     "art": "2",
+     "path": "1/a",
+     "fault": "noSubdivision",
+     "lastResolved": "2023-01-01",
+     "note": ""
+    }
+   ],
+   "imprecise": [],
+   "citedActs": {
+    "GwV": 64,
+    "GwG": 23,
+    "KAG": 10,
+    "ZGB": 6,
+    "BankV": 4,
+    "VAG": 2,
+    "StGB": 2,
+    "SchKG": 2,
+    "FINMAG": 1,
+    "EMKV": 1,
+    "FINIG": 1,
+    "FinfraG": 1,
+    "FinfraV": 1,
+    "ASV-RAB": 1
+   }
+  },
+  {
+   "id": "2011/02",
+   "title": "Eigenmittelpuffer und Kapitalplanung Banken",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2011-02-20200101.pdf",
+   "issued": "2011-03-30",
+   "inForceFrom": "2011-07-01",
+   "lastChange": "2020-11-04",
+   "concordance": "",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ]
+     ]
+    },
+    {
+     "act": "BankG",
+     "text": "Art. 4 Abs. 1, 2 und 3",
+     "inForce": true,
+     "sr": "952.0",
+     "ours": true,
+     "targets": [
+      [
+       "4",
+       "1"
+      ],
+      [
+       "4",
+       "2"
+      ],
+      [
+       "4",
+       "3"
+      ]
+     ]
+    },
+    {
+     "act": "ERV",
+     "text": "Art. 2, 43, 44, 44a, 45, 131a, 131b",
+     "inForce": true,
+     "sr": "952.03",
+     "ours": true,
+     "targets": [
+      [
+       "2",
+       ""
+      ],
+      [
+       "43",
+       ""
+      ],
+      [
+       "44",
+       ""
+      ],
+      [
+       "44a",
+       ""
+      ],
+      [
+       "45",
+       ""
+      ],
+      [
+       "131a",
+       ""
+      ],
+      [
+       "131b",
+       ""
+      ]
+     ]
+    }
+   ],
+   "faults": [
+    {
+     "at": "Rz 37.1",
+     "text": "Art. 42 Abs. 2 Bst. a, c und f",
+     "act": "ERV",
+     "art": "42",
+     "path": "2/a",
+     "fault": "noSubdivision",
+     "lastResolved": "2024-01-01",
+     "note": ""
+    },
+    {
+     "at": "Rz 37.1",
+     "text": "Art. 42 Abs. 2 Bst. a, c und f",
+     "act": "ERV",
+     "art": "42",
+     "path": "2/c",
+     "fault": "noSubdivision",
+     "lastResolved": "2024-01-01",
+     "note": ""
+    },
+    {
+     "at": "Rz 37.1",
+     "text": "Art. 42 Abs. 2 Bst. a, c und f",
+     "act": "ERV",
+     "art": "42",
+     "path": "2/f",
+     "fault": "noSubdivision",
+     "lastResolved": "2024-01-01",
+     "note": ""
+    },
+    {
+     "at": "Rz 37.1",
+     "text": "Art. 42 Abs. 2 Bst. b, d und e",
+     "act": "ERV",
+     "art": "42",
+     "path": "2/b",
+     "fault": "noSubdivision",
+     "lastResolved": "2024-01-01",
+     "note": ""
+    },
+    {
+     "at": "Rz 37.1",
+     "text": "Art. 42 Abs. 2 Bst. b, d und e",
+     "act": "ERV",
+     "art": "42",
+     "path": "2/d",
+     "fault": "noSubdivision",
+     "lastResolved": "2024-01-01",
+     "note": ""
+    },
+    {
+     "at": "Rz 37.1",
+     "text": "Art. 42 Abs. 2 Bst. b, d und e",
+     "act": "ERV",
+     "art": "42",
+     "path": "2/e",
+     "fault": "noSubdivision",
+     "lastResolved": "2024-01-01",
+     "note": ""
+    }
+   ],
+   "imprecise": [],
+   "citedActs": {
+    "ERV": 15,
+    "FINMAG": 1,
+    "BankG": 1,
+    "BankV": 1
+   }
+  },
+  {
+   "id": "2013/07",
+   "title": "Limitierung gruppeninterner Positionen - Banken",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2013-07.pdf",
+   "issued": "2013-05-29",
+   "inForceFrom": "2013-07-01",
+   "lastChange": "2020-11-04",
+   "concordance": "",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ]
+     ]
+    },
+    {
+     "act": "BankG",
+     "text": "Art. 3g, 4 Abs. 2",
+     "inForce": true,
+     "sr": "952.0",
+     "ours": true,
+     "targets": [
+      [
+       "3g",
+       ""
+      ],
+      [
+       "4",
+       "2"
+      ]
+     ]
+    },
+    {
+     "act": "FINIG",
+     "text": "Art. 9, 43",
+     "inForce": true,
+     "sr": "954.1",
+     "ours": true,
+     "targets": [
+      [
+       "9",
+       ""
+      ],
+      [
+       "43",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FINIV",
+     "text": "Art. 70 Abs. 4",
+     "inForce": true,
+     "sr": "954.11",
+     "ours": true,
+     "targets": [
+      [
+       "70",
+       "4"
+      ]
+     ]
+    },
+    {
+     "act": "ERV",
+     "text": "Art. 2, 111a Abs. 2, 112 Abs. 2 Bst. a, d, g",
+     "inForce": true,
+     "sr": "952.03",
+     "ours": true,
+     "targets": [
+      [
+       "2",
+       ""
+      ],
+      [
+       "111a",
+       "2"
+      ],
+      [
+       "112",
+       "2/a"
+      ],
+      [
+       "112",
+       "2/d"
+      ],
+      [
+       "112",
+       "2/g"
+      ]
+     ]
+    }
+   ],
+   "faults": [],
+   "imprecise": [],
+   "citedActs": {
+    "ERV": 17,
+    "BankG": 3,
+    "FINIG": 2,
+    "FINMAG": 1,
+    "FINIV": 1,
+    "OR": 1
+   }
+  },
+  {
+   "id": "2013/08",
+   "title": "Marktverhaltensregeln",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2013-08-01012021_de.pdf",
+   "issued": "2013-08-29",
+   "inForceFrom": "2013-10-01",
+   "lastChange": "2020-11-04",
+   "concordance": "vormals FINMA-RS 08/38 „Marktverhaltensregeln“ vom 20. November 2008",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b, 27, 29, 33a",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ],
+      [
+       "27",
+       ""
+      ],
+      [
+       "29",
+       ""
+      ],
+      [
+       "33a",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "BankG",
+     "text": "Art. 3, 3f",
+     "inForce": true,
+     "sr": "952.0",
+     "ours": true,
+     "targets": [
+      [
+       "3",
+       ""
+      ],
+      [
+       "3f",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "BankV",
+     "text": "Art. 9",
+     "inForce": true,
+     "sr": "952.02",
+     "ours": true,
+     "targets": [
+      [
+       "9",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FINIG",
+     "text": "Art. 9, 17, 24, 32, 41, 52",
+     "inForce": true,
+     "sr": "954.1",
+     "ours": true,
+     "targets": [
+      [
+       "9",
+       ""
+      ],
+      [
+       "17",
+       ""
+      ],
+      [
+       "24",
+       ""
+      ],
+      [
+       "32",
+       ""
+      ],
+      [
+       "41",
+       ""
+      ],
+      [
+       "52",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FINIV",
+     "text": "Art. 9, 12",
+     "inForce": true,
+     "sr": "954.11",
+     "ours": true,
+     "targets": [
+      [
+       "9",
+       ""
+      ],
+      [
+       "12",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FinfraG",
+     "text": "Art. 2, 4, 26, 27, 142, 143, 145",
+     "inForce": true,
+     "sr": "958.1",
+     "ours": true,
+     "targets": [
+      [
+       "2",
+       ""
+      ],
+      [
+       "4",
+       ""
+      ],
+      [
+       "26",
+       ""
+      ],
+      [
+       "27",
+       ""
+      ],
+      [
+       "142",
+       ""
+      ],
+      [
+       "143",
+       ""
+      ],
+      [
+       "145",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FinfraV",
+     "text": "Art. 1, 122–128",
+     "inForce": true,
+     "sr": "958.11",
+     "ours": true,
+     "targets": [
+      [
+       "1",
+       ""
+      ],
+      [
+       "122",
+       ""
+      ],
+      [
+       "128",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "KAG",
+     "text": "Art. 13, 14, 20, 72",
+     "inForce": true,
+     "sr": "951.31",
+     "ours": true,
+     "targets": [
+      [
+       "13",
+       ""
+      ],
+      [
+       "14",
+       ""
+      ],
+      [
+       "20",
+       ""
+      ],
+      [
+       "72",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "KKV",
+     "text": "Art. 10, 12, 33",
+     "inForce": true,
+     "sr": "951.311",
+     "ours": true,
+     "targets": [
+      [
+       "10",
+       ""
+      ],
+      [
+       "12",
+       ""
+      ],
+      [
+       "33",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "VAG",
+     "text": "Art. 14, 22, 30, 67, 75",
+     "inForce": true,
+     "sr": "961.01",
+     "ours": false
+    },
+    {
+     "act": "AVO",
+     "text": "Art. 78, 96, 97, 105, 106",
+     "inForce": true,
+     "sr": "961.011",
+     "ours": false
+    },
+    {
+     "act": "GwG",
+     "text": "Art. 14 Abs. 2 Bst. c",
+     "inForce": true,
+     "sr": "955.0",
+     "ours": true,
+     "targets": [
+      [
+       "14",
+       "2/c"
+      ]
+     ]
+    }
+   ],
+   "faults": [],
+   "imprecise": [],
+   "citedActs": {
+    "FinfraG": 19,
+    "FINMAG": 5,
+    "FinfraV": 5,
+    "FINIG": 2,
+    "VAG": 2,
+    "BankG": 1,
+    "BankV": 1,
+    "FINIV": 1,
+    "KAG": 1,
+    "KKV": 1,
+    "AVO": 1,
+    "GwG": 1,
+    "GwV-FINMA": 1
+   }
+  },
+  {
+   "id": "2015/02",
+   "title": "Liquiditätsrisiken – Banken",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2015-02-20230308.pdf",
+   "issued": "2014-07-03",
+   "inForceFrom": "2015-01-01",
+   "lastChange": "2023-03-08",
+   "concordance": "vormals FINMA-RS 13/6 „Liquidität Banken“ vom 1. Januar 2013",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ]
+     ]
+    },
+    {
+     "act": "BankG",
+     "text": "Art. 4 Abs. 2",
+     "inForce": true,
+     "sr": "952.0",
+     "ours": true,
+     "targets": [
+      [
+       "4",
+       "2"
+      ]
+     ]
+    },
+    {
+     "act": "LiqV",
+     "text": "Art. 1 Abs. 2, Art. 3, 5, 6, 7, 8, 9, 10, 14, 15 Abs. 2, 3 und 4, 15a, 15b, 15c, 15d, 15e, 16, 17, 17a, 17b, 17c, 17d, 17h, 17i, 17j, 17k, 17l, 17m 17n, 17p, 17q",
+     "inForce": true,
+     "sr": "952.06",
+     "ours": true,
+     "targets": [
+      [
+       "1",
+       "2"
+      ],
+      [
+       "3",
+       ""
+      ],
+      [
+       "5",
+       ""
+      ],
+      [
+       "6",
+       ""
+      ],
+      [
+       "7",
+       ""
+      ],
+      [
+       "8",
+       ""
+      ],
+      [
+       "9",
+       ""
+      ],
+      [
+       "10",
+       ""
+      ],
+      [
+       "14",
+       ""
+      ],
+      [
+       "15",
+       "2"
+      ],
+      [
+       "4",
+       ""
+      ],
+      [
+       "15a",
+       ""
+      ],
+      [
+       "15b",
+       ""
+      ],
+      [
+       "15c",
+       ""
+      ],
+      [
+       "15d",
+       ""
+      ],
+      [
+       "15e",
+       ""
+      ],
+      [
+       "16",
+       ""
+      ],
+      [
+       "17",
+       ""
+      ],
+      [
+       "17a",
+       ""
+      ],
+      [
+       "17b",
+       ""
+      ],
+      [
+       "17c",
+       ""
+      ],
+      [
+       "17d",
+       ""
+      ],
+      [
+       "17h",
+       ""
+      ],
+      [
+       "17i",
+       ""
+      ],
+      [
+       "17j",
+       ""
+      ],
+      [
+       "17k",
+       ""
+      ],
+      [
+       "17l",
+       ""
+      ],
+      [
+       "17m",
+       ""
+      ]
+     ]
+    }
+   ],
+   "faults": [
+    {
+     "at": "Rechtliche Grundlagen",
+     "text": "Art. 1 Abs. 2, Art. 3, 5, 6, 7, 8, 9, 10, 14, 15 Abs. 2, 3 und 4, 15a, 15b, 15c, 15d, 15e, 16, 17, 17a, 17b, 17c, 17d, 17h, 17i, 17j, 17k, 17l, 17m 17n, 17p, 17q",
+     "act": "LiqV",
+     "art": "3",
+     "path": "",
+     "fault": "repealed",
+     "lastResolved": "",
+     "note": "The basis line cites «Art. 3» on its own and «15 Abs. 2, 3 und 4». LiqV Art. 3 is repealed. Read as paragraphs, Art. 15 has no Abs. 3 or 4; read as articles, Art. 3 and 4 are repealed. The citation fails on either reading."
+    },
+    {
+     "at": "Rechtliche Grundlagen",
+     "text": "Art. 1 Abs. 2, Art. 3, 5, 6, 7, 8, 9, 10, 14, 15 Abs. 2, 3 und 4, 15a, 15b, 15c, 15d, 15e, 16, 17, 17a, 17b, 17c, 17d, 17h, 17i, 17j, 17k, 17l, 17m 17n, 17p, 17q",
+     "act": "LiqV",
+     "art": "4",
+     "path": "",
+     "fault": "repealed",
+     "lastResolved": "",
+     "note": "From «15 Abs. 2, 3 und 4»: read as paragraphs, Art. 15 has no Abs. 4; read as an article, Art. 4 is repealed. The citation fails on either reading."
+    }
+   ],
+   "imprecise": [],
+   "citedActs": {
+    "LiqV": 58,
+    "RelV-FINMA": 4,
+    "BankV": 2,
+    "ERV": 2,
+    "FINMAG": 1,
+    "BankG": 1,
+    "ZGB": 1,
+    "OR": 1,
+    "ABV-FINMA": 1
+   }
+  },
+  {
+   "id": "2016/02",
+   "title": "Offenlegung - Versicherer (Public Disclosure)",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2016-02-20240626_de.pdf",
+   "issued": "2015-12-03",
+   "inForceFrom": "2016-01-01",
+   "lastChange": "2024-06-26",
+   "concordance": "",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ]
+     ]
+    },
+    {
+     "act": "VAG",
+     "text": "Art. 25, 26",
+     "inForce": true,
+     "sr": "961.01",
+     "ours": false
+    },
+    {
+     "act": "AVO",
+     "text": "Art. 111a, 203a",
+     "inForce": true,
+     "sr": "961.011",
+     "ours": false
+    },
+    {
+     "act": "FINMA-PV",
+     "text": "Art. 2",
+     "inForce": true,
+     "sr": "956.161",
+     "ours": true,
+     "targets": [
+      [
+       "2",
+       ""
+      ]
+     ]
+    }
+   ],
+   "faults": [],
+   "imprecise": [],
+   "citedActs": {
+    "VAG": 5,
+    "AVO": 2,
+    "FINMAG": 1,
+    "FINMA-PV": 1,
+    "ASV-RAB": 1,
+    "OR": 1
+   }
+  },
+  {
+   "id": "2016/03",
+   "title": "ORSA",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2016-03-20240626_de.pdf",
+   "issued": "2015-12-03",
+   "inForceFrom": "2016-01-01",
+   "lastChange": "2024-06-26",
+   "concordance": "",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b, 29",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ],
+      [
+       "29",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "VAG",
+     "text": "Art. 22",
+     "inForce": true,
+     "sr": "961.01",
+     "ours": false
+    },
+    {
+     "act": "AVO",
+     "text": "Art. 96a, 195",
+     "inForce": true,
+     "sr": "961.011",
+     "ours": false
+    }
+   ],
+   "faults": [],
+   "imprecise": [],
+   "citedActs": {
+    "VAG": 4,
+    "FINMAG": 1,
+    "AVO": 1,
+    "ASV-RAB": 1
+   }
+  },
+  {
+   "id": "2016/04",
+   "title": "Versicherungsgruppen und -konglomerate",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2016-04-20240626_de.pdf",
+   "issued": "2015-12-03",
+   "inForceFrom": "2016-01-01",
+   "lastChange": "2024-06-26",
+   "concordance": "vormals FINMA-RS 08/27 „Organisation Versicherungskonzerne\", FINMA-RS 08/28 „Struk- tur Versicherungskonzerne“, FINMA-RS 08/29 „Interne Geschäftsvorgänge Versicherungs- konzerne“, FINMA-RS 08/31 „Versicherungkonzernbericht“, alle vom 20. November 2008",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b, 29",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ],
+      [
+       "29",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "VAG",
+     "text": "Art. 25, 64, 65, 68, 71, 72 73, 76, 79",
+     "inForce": true,
+     "sr": "961.01",
+     "ours": false
+    },
+    {
+     "act": "AVO",
+     "text": "Art. 111a, 191,192, 193, 194, 204, 205",
+     "inForce": true,
+     "sr": "961.011",
+     "ours": false
+    }
+   ],
+   "faults": [],
+   "imprecise": [],
+   "citedActs": {
+    "AVO": 16,
+    "VAG": 8,
+    "FINMAG": 2,
+    "OR": 2,
+    "ASV-RAB": 1
+   }
+  },
+  {
+   "id": "2017/01",
+   "title": "Corporate Governance – Banken",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2017-01-20200101.pdf",
+   "issued": "2016-09-22",
+   "inForceFrom": "2017-07-01",
+   "lastChange": "2020-11-04",
+   "concordance": "vormals FINMA-RS 08/24 „Überwachung und interne Kontrolle Banken“ vom 20. November 2008",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ]
+     ]
+    },
+    {
+     "act": "BankG",
+     "text": "Art. 3 Abs. 2 Bst. a und c, 3b–3f, 4quinquies, 6",
+     "inForce": true,
+     "sr": "952.0",
+     "ours": true,
+     "targets": [
+      [
+       "3",
+       "2/a"
+      ],
+      [
+       "3",
+       "2/c"
+      ],
+      [
+       "3b",
+       ""
+      ],
+      [
+       "3f",
+       ""
+      ],
+      [
+       "4quinquies",
+       ""
+      ],
+      [
+       "6",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "BankV",
+     "text": "Art. 11 Abs. 2, 12",
+     "inForce": true,
+     "sr": "952.02",
+     "ours": true,
+     "targets": [
+      [
+       "11",
+       "2"
+      ],
+      [
+       "12",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FINIG",
+     "text": "Art. 7, 9, 49",
+     "inForce": true,
+     "sr": "954.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       ""
+      ],
+      [
+       "9",
+       ""
+      ],
+      [
+       "49",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FINIV",
+     "text": "Art. 9, 12, 68",
+     "inForce": true,
+     "sr": "954.11",
+     "ours": true,
+     "targets": [
+      [
+       "9",
+       ""
+      ],
+      [
+       "12",
+       ""
+      ],
+      [
+       "68",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "ERV",
+     "text": "Art. 7–12",
+     "inForce": true,
+     "sr": "952.03",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       ""
+      ],
+      [
+       "12",
+       ""
+      ]
+     ]
+    }
+   ],
+   "faults": [],
+   "imprecise": [],
+   "citedActs": {
+    "BankG": 5,
+    "ERV": 3,
+    "FINIG": 2,
+    "FINMAG": 1,
+    "BankV": 1,
+    "FINIV": 1
+   }
+  },
+  {
+   "id": "2017/02",
+   "title": "Corporate Governance – Versicherer",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2017-02.pdf",
+   "issued": "2016-12-07",
+   "inForceFrom": "2017-01-01",
+   "lastChange": "",
+   "concordance": "vormals FINMA-RS 08/32 „Corporate Governance Versicherer“ und FINMA-RS 08/35 „Interne Revision Versicherer“, beide vom 20. November 2008",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ]
+     ]
+    },
+    {
+     "act": "VAG",
+     "text": "Art. 14, 22, 27, 67, 68, 75, 76",
+     "inForce": true,
+     "sr": "961.01",
+     "ours": false
+    },
+    {
+     "act": "AVO",
+     "text": "Art. 12–14, 16, 96–98a, 191, 195–196, 204",
+     "inForce": true,
+     "sr": "961.011",
+     "ours": false
+    }
+   ],
+   "faults": [],
+   "imprecise": [],
+   "citedActs": {
+    "VAG": 10,
+    "AVO": 4,
+    "FINMAG": 1
+   }
+  },
+  {
+   "id": "2017/04",
+   "title": "Verantwortlicher Aktuar",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2017-04.pdf",
+   "issued": "2016-12-07",
+   "inForceFrom": "2017-01-01",
+   "lastChange": "",
+   "concordance": "vormals FINMA-RS 08/16 „Verantwortliche(r) Aktuar/in“ vom 20. November 2008",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ]
+     ]
+    },
+    {
+     "act": "VAG",
+     "text": "Art. 23, 24",
+     "inForce": true,
+     "sr": "961.01",
+     "ours": false
+    },
+    {
+     "act": "AVO",
+     "text": "Art. 99",
+     "inForce": true,
+     "sr": "961.011",
+     "ours": false
+    },
+    {
+     "act": "AVO-FINMA",
+     "text": "Art. 2–4",
+     "inForce": true,
+     "sr": "961.011.1",
+     "ours": true,
+     "targets": [
+      [
+       "2",
+       ""
+      ],
+      [
+       "4",
+       ""
+      ]
+     ]
+    }
+   ],
+   "faults": [],
+   "imprecise": [],
+   "citedActs": {
+    "VAG": 3,
+    "AVO": 3,
+    "AVO-FINMA": 2,
+    "FINMAG": 1,
+    "ASV-RAB": 1
+   }
+  },
+  {
+   "id": "2017/05",
+   "title": "Geschäftspläne – Versicherer",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2017-05-20240626_de.pdf",
+   "issued": "2016-12-07",
+   "inForceFrom": "2017-01-01",
+   "lastChange": "2024-06-26",
+   "concordance": "",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b, 29",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ],
+      [
+       "29",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "VAG",
+     "text": "Art. 4–6",
+     "inForce": true,
+     "sr": "961.01",
+     "ours": false
+    },
+    {
+     "act": "AVO",
+     "text": "Art. 5",
+     "inForce": true,
+     "sr": "961.011",
+     "ours": false
+    }
+   ],
+   "faults": [
+    {
+     "at": "Rz 45",
+     "text": "Art. 5b",
+     "act": "AVO-FINMA",
+     "art": "5b",
+     "path": "",
+     "fault": "noArticle",
+     "lastResolved": "",
+     "note": "The circular was last amended on 26 June 2024, the day FINMA adopted the new AVO-FINMA (in force 1 September 2024). Art. 5a and 5b are articles of the AVO-FINMA of 9 November 2005, which the new ordinance replaced; it has no Art. 5a or 5b."
+    },
+    {
+     "at": "Rz 65",
+     "text": "Art. 5a",
+     "act": "AVO-FINMA",
+     "art": "5a",
+     "path": "",
+     "fault": "noArticle",
+     "lastResolved": "",
+     "note": "The circular was last amended on 26 June 2024, the day FINMA adopted the new AVO-FINMA (in force 1 September 2024). Art. 5a and 5b are articles of the AVO-FINMA of 9 November 2005, which the new ordinance replaced; it has no Art. 5a or 5b."
+    },
+    {
+     "at": "Rz 66",
+     "text": "Art. 5a",
+     "act": "AVO-FINMA",
+     "art": "5a",
+     "path": "",
+     "fault": "noArticle",
+     "lastResolved": "",
+     "note": "The circular was last amended on 26 June 2024, the day FINMA adopted the new AVO-FINMA (in force 1 September 2024). Art. 5a and 5b are articles of the AVO-FINMA of 9 November 2005, which the new ordinance replaced; it has no Art. 5a or 5b."
+    }
+   ],
+   "imprecise": [],
+   "citedActs": {
+    "VAG": 43,
+    "AVO": 5,
+    "AVO-FINMA": 4,
+    "KVAG": 3,
+    "SVG": 2,
+    "FINMAG": 1,
+    "ASV-RAB": 1
+   }
+  },
+  {
+   "id": "2017/06",
+   "title": "Direktübermittlung",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2017-06-20210401.pdf",
+   "issued": "2016-12-08",
+   "inForceFrom": "2017-01-01",
+   "lastChange": "2021-03-04",
+   "concordance": "",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 3, 5, 7 Abs. 1 Bst. b, 29 Abs. 2, 42 Abs. 2, 42c Abs. 1–4",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "3",
+       ""
+      ],
+      [
+       "5",
+       ""
+      ],
+      [
+       "7",
+       "1/b"
+      ],
+      [
+       "29",
+       "2"
+      ],
+      [
+       "42",
+       "2"
+      ],
+      [
+       "42c",
+       "1"
+      ],
+      [
+       "42c",
+       "4"
+      ]
+     ]
+    }
+   ],
+   "faults": [],
+   "imprecise": [],
+   "citedActs": {
+    "FINMAG": 61
+   }
+  },
+  {
+   "id": "2018/01",
+   "title": "Organisierte Handelssysteme",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2018-01.pdf",
+   "issued": "2017-01-25",
+   "inForceFrom": "2018-01-01",
+   "lastChange": "2020-11-04",
+   "concordance": "",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b, 29",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ],
+      [
+       "29",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FinfraG",
+     "text": "Art. 42–46",
+     "inForce": true,
+     "sr": "958.1",
+     "ours": true,
+     "targets": [
+      [
+       "42",
+       ""
+      ],
+      [
+       "46",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FinfraV",
+     "text": "Art. 38–43",
+     "inForce": true,
+     "sr": "958.11",
+     "ours": true,
+     "targets": [
+      [
+       "38",
+       ""
+      ],
+      [
+       "43",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FINIG",
+     "text": "Art. 41 ff.",
+     "inForce": true,
+     "sr": "954.1",
+     "ours": true,
+     "targets": [
+      [
+       "41",
+       ""
+      ]
+     ]
+    }
+   ],
+   "faults": [],
+   "imprecise": [],
+   "citedActs": {
+    "FinfraG": 15,
+    "FinfraV": 12,
+    "FINMAG": 2,
+    "FINIG": 1
+   }
+  },
+  {
+   "id": "2018/02",
+   "title": "Meldepflicht Effektengeschäfte",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2018-02.pdf",
+   "issued": "2017-01-25",
+   "inForceFrom": "2018-01-01",
+   "lastChange": "2020-11-04",
+   "concordance": "vormals FINMA-RS 08/11 „Meldepflicht Effektengeschäfte“ vom 20. November 2008",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ]
+     ]
+    },
+    {
+     "act": "FIDLEG",
+     "text": "Art. 3 Bst. b",
+     "inForce": true,
+     "sr": "950.1",
+     "ours": true,
+     "targets": [
+      [
+       "3",
+       "b"
+      ]
+     ]
+    },
+    {
+     "act": "FINIG",
+     "text": "Art. 1, 41 ff., 50 f.",
+     "inForce": true,
+     "sr": "954.1",
+     "ours": true,
+     "targets": [
+      [
+       "1",
+       ""
+      ],
+      [
+       "41",
+       ""
+      ],
+      [
+       "50",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FinfraG",
+     "text": "Art. 39",
+     "inForce": true,
+     "sr": "958.1",
+     "ours": true,
+     "targets": [
+      [
+       "39",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FinfraV",
+     "text": "Art. 37",
+     "inForce": true,
+     "sr": "958.11",
+     "ours": true,
+     "targets": [
+      [
+       "37",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FINIV",
+     "text": "Art. 75",
+     "inForce": true,
+     "sr": "954.11",
+     "ours": true,
+     "targets": [
+      [
+       "75",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FinfraV-FINMA",
+     "text": "Art. 2, 3, 4 und 5",
+     "inForce": true,
+     "sr": "958.111",
+     "ours": true,
+     "targets": [
+      [
+       "2",
+       ""
+      ],
+      [
+       "3",
+       ""
+      ],
+      [
+       "4",
+       ""
+      ],
+      [
+       "5",
+       ""
+      ]
+     ]
+    }
+   ],
+   "faults": [],
+   "imprecise": [],
+   "citedActs": {
+    "FinfraG": 17,
+    "FinfraV": 11,
+    "FINIV": 10,
+    "FINIG": 7,
+    "FinfraV-FINMA": 4,
+    "FIDLEG": 2,
+    "FINMAG": 1
+   }
+  },
+  {
+   "id": "2018/03",
+   "title": "Outsourcing",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2018-03-01012021_de.pdf",
+   "issued": "2017-09-21",
+   "inForceFrom": "2018-04-01",
+   "lastChange": "2020-11-04",
+   "concordance": "vormals FINMA-RS 08/7 „Outsourcing Banken” vom 20. November 2008",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ]
+     ]
+    },
+    {
+     "act": "BankG",
+     "text": "Art. 3 Abs. 2 Bst. a",
+     "inForce": true,
+     "sr": "952.0",
+     "ours": true,
+     "targets": [
+      [
+       "3",
+       "2/a"
+      ]
+     ]
+    },
+    {
+     "act": "FINIG",
+     "text": "Art. 7-9, 14, 27, 33, 35",
+     "inForce": true,
+     "sr": "954.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       ""
+      ],
+      [
+       "9",
+       ""
+      ],
+      [
+       "14",
+       ""
+      ],
+      [
+       "27",
+       ""
+      ],
+      [
+       "33",
+       ""
+      ],
+      [
+       "35",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FINIV",
+     "text": "Art. 9 Abs. 1 Bst. a und d, 15–17, 48, 56–57",
+     "inForce": true,
+     "sr": "954.11",
+     "ours": true,
+     "targets": [
+      [
+       "9",
+       "1/a"
+      ],
+      [
+       "9",
+       "1/d"
+      ],
+      [
+       "15",
+       ""
+      ],
+      [
+       "17",
+       ""
+      ],
+      [
+       "48",
+       ""
+      ],
+      [
+       "56",
+       ""
+      ],
+      [
+       "57",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "KAG",
+     "text": "Art. 14 Abs. 1 let. c, 16, 36, 51",
+     "inForce": true,
+     "sr": "951.31",
+     "ours": true,
+     "targets": [
+      [
+       "14",
+       "1"
+      ]
+     ]
+    },
+    {
+     "act": "KKV",
+     "text": "Art. 12b–12d, 14 Abs. 1 , 65",
+     "inForce": true,
+     "sr": "951.311",
+     "ours": true,
+     "targets": [
+      [
+       "12b",
+       ""
+      ],
+      [
+       "12d",
+       ""
+      ],
+      [
+       "14",
+       "1"
+      ],
+      [
+       "65",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "VAG",
+     "text": "Art. 4 Abs. 2 Bst. j, 5 Abs. 2, 14 Abs. 3, 47 Abs. 2",
+     "inForce": true,
+     "sr": "961.01",
+     "ours": false
+    }
+   ],
+   "faults": [],
+   "imprecise": [],
+   "citedActs": {
+    "VAG": 6,
+    "FINIG": 3,
+    "BankG": 2,
+    "FINIV": 2,
+    "FINMAG": 1,
+    "KAG": 1,
+    "KKV": 1,
+    "AVO": 1,
+    "ERV": 1
+   }
+  },
+  {
+   "id": "2018/04",
+   "title": "Tarifierung – berufliche Vorsorge",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2018-04.pdf",
+   "issued": "2018-11-01",
+   "inForceFrom": "2018-12-01",
+   "lastChange": "",
+   "concordance": "vormals FINMA-RS 08/12 „Drehtürprinzip berufliche Vorsorge“ und FINMA-RS 08/13 „Tarifierung Risikoversicherung berufliche Vorsorge“, beide vom 20. November 2008",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ]
+     ]
+    },
+    {
+     "act": "VVG",
+     "text": "Art. 3, 7, 47, 90, 91",
+     "inForce": true,
+     "sr": "221.229.1",
+     "ours": false
+    },
+    {
+     "act": "VAG",
+     "text": "Art. 4 Abs. 2 Bst. d und r, 36, 37, 38, 39, 46, 84",
+     "inForce": true,
+     "sr": "961.01",
+     "ours": false
+    },
+    {
+     "act": "AVO",
+     "text": "Art. 1, 63, 117, 119, 120, 122, 123, 127, 128, 130, 132, 146",
+     "inForce": true,
+     "sr": "961.011",
+     "ours": false
+    },
+    {
+     "act": "AVO-FINMA",
+     "text": "Art. 2",
+     "inForce": true,
+     "sr": "961.011.1",
+     "ours": true,
+     "targets": [
+      [
+       "2",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "BVG",
+     "text": "Art. 53e, 53f",
+     "inForce": true,
+     "sr": "831.40",
+     "ours": false
+    },
+    {
+     "act": "BVV 2",
+     "text": "Art. 16a",
+     "inForce": true,
+     "sr": "831.441.1",
+     "ours": false
+    },
+    {
+     "act": "FZV",
+     "text": "Art. 8",
+     "inForce": true,
+     "sr": "831.425",
+     "ours": false
+    }
+   ],
+   "faults": [],
+   "imprecise": [],
+   "citedActs": {
+    "VAG": 2,
+    "BVG": 2,
+    "FINMAG": 1,
+    "VVG": 1,
+    "AVO": 1,
+    "AVO-FINMA": 1,
+    "BVV 2": 1,
+    "FZV": 1
+   }
+  },
+  {
+   "id": "2019/01",
+   "title": "Risikoverteilung – Banken",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2019-01-20200101.pdf",
+   "issued": "2017-12-07",
+   "inForceFrom": "2019-01-01",
+   "lastChange": "2020-11-04",
+   "concordance": "vormals FINMA-RS 08/23 „Risikoverteilung – Banken“ vom 20. November 2008",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ]
+     ]
+    },
+    {
+     "act": "ERV",
+     "text": "Art. 57, 95–119",
+     "inForce": true,
+     "sr": "952.03",
+     "ours": true,
+     "targets": [
+      [
+       "57",
+       ""
+      ],
+      [
+       "95",
+       ""
+      ],
+      [
+       "119",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FINIV",
+     "text": "Art. 70 Abs. 4",
+     "inForce": true,
+     "sr": "954.11",
+     "ours": true,
+     "targets": [
+      [
+       "70",
+       "4"
+      ]
+     ]
+    }
+   ],
+   "faults": [
+    {
+     "at": "S. 13",
+     "text": "Art. 76",
+     "act": "ERV",
+     "art": "76",
+     "path": "",
+     "fault": "repealed",
+     "lastResolved": "2024-01-01",
+     "note": ""
+    },
+    {
+     "at": "S. 16",
+     "text": "Art. 111 Abs. 1",
+     "act": "ERV",
+     "art": "111",
+     "path": "1",
+     "fault": "noSubdivision",
+     "lastResolved": "",
+     "note": "ERV Art. 111 has a single paragraph in every version cached (2023 to 2025); the circular's last amendment is of 4 November 2020."
+    }
+   ],
+   "imprecise": [],
+   "citedActs": {
+    "ERV": 20,
+    "BankG": 2,
+    "FINMAG": 1,
+    "FINIV": 1
+   }
+  },
+  {
+   "id": "2019/02",
+   "title": "Zinsrisiken – Banken",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2019-02.pdf",
+   "issued": "2018-06-20",
+   "inForceFrom": "2019-01-01",
+   "lastChange": "2020-11-04",
+   "concordance": "vormals FINMA-RS 08/6 „Zinsrisiken Banken“ vom 20. Novem- ber 2008",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b, 29 Abs. 1",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ],
+      [
+       "29",
+       "1"
+      ]
+     ]
+    },
+    {
+     "act": "BankG",
+     "text": "Art. 4",
+     "inForce": true,
+     "sr": "952.0",
+     "ours": true,
+     "targets": [
+      [
+       "4",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "BankV",
+     "text": "Art. 12",
+     "inForce": true,
+     "sr": "952.02",
+     "ours": true,
+     "targets": [
+      [
+       "12",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "ERV",
+     "text": "Art. 45, 96",
+     "inForce": true,
+     "sr": "952.03",
+     "ours": true,
+     "targets": [
+      [
+       "45",
+       ""
+      ],
+      [
+       "96",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FINIV",
+     "text": "Art. 68",
+     "inForce": true,
+     "sr": "954.11",
+     "ours": true,
+     "targets": [
+      [
+       "68",
+       ""
+      ]
+     ]
+    }
+   ],
+   "faults": [],
+   "imprecise": [],
+   "citedActs": {
+    "FINMAG": 1,
+    "BankG": 1,
+    "BankV": 1,
+    "ERV": 1,
+    "FINIV": 1
+   }
+  },
+  {
+   "id": "2020/01",
+   "title": "Rechnungslegung – Banken",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2020-01-20261130.pdf",
+   "issued": "2019-10-31",
+   "inForceFrom": "2020-01-01",
+   "lastChange": "2026-11-30",
+   "concordance": "vormals FINMA-RS 15/1 «Rechnungslegung Banken» vom 27. März 2014",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ]
+     ]
+    },
+    {
+     "act": "BankG",
+     "text": "Art. 6 ff.",
+     "inForce": true,
+     "sr": "952.0",
+     "ours": true,
+     "targets": [
+      [
+       "6",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "BankV",
+     "text": "Art. 25 ff.",
+     "inForce": true,
+     "sr": "952.02",
+     "ours": true,
+     "targets": [
+      [
+       "25",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FINIG",
+     "text": "Art. 48",
+     "inForce": true,
+     "sr": "954.1",
+     "ours": true,
+     "targets": [
+      [
+       "48",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FINIV",
+     "text": "Art. 72",
+     "inForce": true,
+     "sr": "954.11",
+     "ours": true,
+     "targets": [
+      [
+       "72",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "RelV-FINMA",
+     "text": "",
+     "inForce": true,
+     "sr": "952.024.1",
+     "ours": true
+    }
+   ],
+   "faults": [],
+   "imprecise": [
+    {
+     "at": "S. 3",
+     "text": "Art. 2 Bst. e und Art. 41",
+     "act": "FINIG",
+     "art": "2",
+     "path": "e",
+     "paragraphs": [
+      "1",
+      "2"
+     ]
+    }
+   ],
+   "citedActs": {
+    "RelV-FINMA": 36,
+    "BankG": 4,
+    "OR": 4,
+    "BankV": 2,
+    "FINIG": 2,
+    "FINMAG": 1,
+    "FINIV": 1,
+    "VASR": 1
+   }
+  },
+  {
+   "id": "2023/01",
+   "title": "Operationelle Risiken und Resilienz – Banken",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2023-01-20221207.pdf",
+   "issued": "2022-12-07",
+   "inForceFrom": "2024-01-01",
+   "lastChange": "",
+   "concordance": "vormals FINMA-RS 08/21 „Operationelle Risiken – Banken“ vom 20. November 2008",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b und 29 Abs. 1",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ],
+      [
+       "29",
+       "1"
+      ]
+     ]
+    },
+    {
+     "act": "BankG",
+     "text": "Art. 1b Abs. 3 Bst. b, Art. 3 Abs. 2 Bst. a und 3f",
+     "inForce": true,
+     "sr": "952.0",
+     "ours": true,
+     "targets": [
+      [
+       "1b",
+       "3/b"
+      ],
+      [
+       "3",
+       "2/a"
+      ],
+      [
+       "3f",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "BankV",
+     "text": "Art. 12 und 14e",
+     "inForce": true,
+     "sr": "952.02",
+     "ours": true,
+     "targets": [
+      [
+       "12",
+       ""
+      ],
+      [
+       "14e",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FINIG",
+     "text": "Art. 9 und 49",
+     "inForce": true,
+     "sr": "954.1",
+     "ours": true,
+     "targets": [
+      [
+       "9",
+       ""
+      ],
+      [
+       "49",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FINIV",
+     "text": "Art. 12 und 68",
+     "inForce": true,
+     "sr": "954.11",
+     "ours": true,
+     "targets": [
+      [
+       "12",
+       ""
+      ],
+      [
+       "68",
+       ""
+      ]
+     ]
+    }
+   ],
+   "faults": [],
+   "imprecise": [],
+   "citedActs": {
+    "BankG": 7,
+    "BankV": 3,
+    "FINIG": 3,
+    "ERV": 3,
+    "FINIV": 2,
+    "FINMAG": 1
+   }
+  },
+  {
+   "id": "2025/01",
+   "title": "Prüfwesen",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2025-01.pdf",
+   "issued": "2024-10-31",
+   "inForceFrom": "2025-01-01",
+   "lastChange": "",
+   "concordance": "ersetzt das FINMA-Rundschreiben 13/3 „Prüfwesen“ vom 6. Dezember 2012",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b, 24, 25, 27, 28a, 29",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ],
+      [
+       "24",
+       ""
+      ],
+      [
+       "25",
+       ""
+      ],
+      [
+       "27",
+       ""
+      ],
+      [
+       "28a",
+       ""
+      ],
+      [
+       "29",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FINMA-PV",
+     "text": "Art. 7",
+     "inForce": true,
+     "sr": "956.161",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       ""
+      ]
+     ]
+    }
+   ],
+   "faults": [],
+   "imprecise": [
+    {
+     "at": "S. 3",
+     "text": "Art. 2 Bst. e und 41",
+     "act": "FINIG",
+     "art": "2",
+     "path": "e",
+     "paragraphs": [
+      "1",
+      "2"
+     ]
+    }
+   ],
+   "citedActs": {
+    "FINMA-PV": 6,
+    "FINMAG": 3,
+    "BankG": 2,
+    "FINIG": 2,
+    "Aufsichtsprüfverordnung FINMA": 2,
+    "FinfraG": 1,
+    "KAG": 1,
+    "VAG": 1,
+    "KKV-FINMA": 1,
+    "RAV": 1
+   }
+  },
+  {
+   "id": "2025/02",
+   "title": "Verhaltenspflichten nach FIDLEG/FIDLEV",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2025-02-20241122.pdf",
+   "issued": "2024-10-31",
+   "inForceFrom": "2025-01-01",
+   "lastChange": "",
+   "concordance": "",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ]
+     ]
+    },
+    {
+     "act": "FIDLEG",
+     "text": "Art. 3, 8, 9, 11, 12, 19, 25, 26",
+     "inForce": true,
+     "sr": "950.1",
+     "ours": true,
+     "targets": [
+      [
+       "3",
+       ""
+      ],
+      [
+       "8",
+       ""
+      ],
+      [
+       "9",
+       ""
+      ],
+      [
+       "11",
+       ""
+      ],
+      [
+       "12",
+       ""
+      ],
+      [
+       "19",
+       ""
+      ],
+      [
+       "25",
+       ""
+      ],
+      [
+       "26",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FIDLEV",
+     "text": "Art. 3, 7, 9, 10, 12, 16–17, 24–28, 29",
+     "inForce": true,
+     "sr": "950.11",
+     "ours": true,
+     "targets": [
+      [
+       "3",
+       ""
+      ],
+      [
+       "7",
+       ""
+      ],
+      [
+       "9",
+       ""
+      ],
+      [
+       "10",
+       ""
+      ],
+      [
+       "12",
+       ""
+      ],
+      [
+       "16",
+       ""
+      ],
+      [
+       "17",
+       ""
+      ],
+      [
+       "24",
+       ""
+      ],
+      [
+       "28",
+       ""
+      ],
+      [
+       "29",
+       ""
+      ]
+     ]
+    }
+   ],
+   "faults": [],
+   "imprecise": [],
+   "citedActs": {
+    "FIDLEG": 15,
+    "FIDLEV": 9,
+    "FINMAG": 2
+   }
+  },
+  {
+   "id": "2025/03",
+   "title": "Liquidität – Versicherer",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2025-03---20241128.pdf",
+   "issued": "2024-10-31",
+   "inForceFrom": "2025-01-01",
+   "lastChange": "",
+   "concordance": "vormals FINMA-RS 13/5 „Liquidität Versicherer“ vom 5. Dezem- ber 2012",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b, 29 Abs. 1",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ],
+      [
+       "29",
+       "1"
+      ]
+     ]
+    },
+    {
+     "act": "VAG",
+     "text": "Art. 22 Abs. 1, 27, 46 Abs. 1 Bst. d, 67 Abs. 3, 75 Abs. 3",
+     "inForce": true,
+     "sr": "961.01",
+     "ours": false
+    },
+    {
+     "act": "AVO",
+     "text": "Art. 14a, 96–98a, 195 Abs. 1, 204",
+     "inForce": true,
+     "sr": "961.011",
+     "ours": false
+    }
+   ],
+   "faults": [],
+   "imprecise": [],
+   "citedActs": {
+    "AVO": 6,
+    "VAG": 5,
+    "FINMAG": 2
+   }
+  },
+  {
+   "id": "2025/04",
+   "title": "Konsolidierte Aufsicht von Finanzgruppen nach BankG und FINIG",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2025-04-20250305.pdf",
+   "issued": "2025-03-05",
+   "inForceFrom": "2025-07-01",
+   "lastChange": "",
+   "concordance": "",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 3, 7 Abs. 1 Bst. b, 27, 29",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "3",
+       ""
+      ],
+      [
+       "7",
+       "1/b"
+      ],
+      [
+       "27",
+       ""
+      ],
+      [
+       "29",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "BankG",
+     "text": "Art. 1a, 1b, 2bis , 3b–3g, 4",
+     "inForce": true,
+     "sr": "952.0",
+     "ours": true,
+     "targets": [
+      [
+       "1a",
+       ""
+      ],
+      [
+       "1b",
+       ""
+      ],
+      [
+       "2bis",
+       ""
+      ],
+      [
+       "3b",
+       ""
+      ],
+      [
+       "3g",
+       ""
+      ],
+      [
+       "4",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "BankV",
+     "text": "Art. 3a, 4, 17, 21–24a, 33–42",
+     "inForce": true,
+     "sr": "952.02",
+     "ours": true,
+     "targets": [
+      [
+       "3a",
+       ""
+      ],
+      [
+       "4",
+       ""
+      ],
+      [
+       "17",
+       ""
+      ],
+      [
+       "21",
+       ""
+      ],
+      [
+       "24a",
+       ""
+      ],
+      [
+       "33",
+       ""
+      ],
+      [
+       "42",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FINIG",
+     "text": "Art. 2, 41, 46, 48, 49, 55",
+     "inForce": true,
+     "sr": "954.1",
+     "ours": true,
+     "targets": [
+      [
+       "2",
+       ""
+      ],
+      [
+       "41",
+       ""
+      ],
+      [
+       "46",
+       ""
+      ],
+      [
+       "48",
+       ""
+      ],
+      [
+       "49",
+       ""
+      ],
+      [
+       "55",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FINIV",
+     "text": "Art. 70, 71",
+     "inForce": true,
+     "sr": "954.11",
+     "ours": true,
+     "targets": [
+      [
+       "70",
+       ""
+      ],
+      [
+       "71",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "ERV",
+     "text": "Art. 7–12, 14–16, 28, 31 Abs. 1, 47b, 91 Abs. 3, 111a, 112",
+     "inForce": true,
+     "sr": "952.03",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       ""
+      ],
+      [
+       "12",
+       ""
+      ],
+      [
+       "14",
+       ""
+      ],
+      [
+       "16",
+       ""
+      ],
+      [
+       "28",
+       ""
+      ],
+      [
+       "31",
+       "1"
+      ],
+      [
+       "47b",
+       ""
+      ],
+      [
+       "91",
+       "3"
+      ],
+      [
+       "111a",
+       ""
+      ],
+      [
+       "112",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "FINMA-PV",
+     "text": "Art. 2–4, 13 Abs. 2",
+     "inForce": true,
+     "sr": "956.161",
+     "ours": true,
+     "targets": [
+      [
+       "2",
+       ""
+      ],
+      [
+       "4",
+       ""
+      ],
+      [
+       "13",
+       "2"
+      ]
+     ]
+    },
+    {
+     "act": "GwV-FINMA",
+     "text": "Art. 5–6",
+     "inForce": true,
+     "sr": "955.033.0",
+     "ours": true,
+     "targets": [
+      [
+       "5",
+       ""
+      ],
+      [
+       "6",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "LiqV",
+     "text": "Art. 5–17h, 17r, 18a, 20, 25",
+     "inForce": true,
+     "sr": "952.06",
+     "ours": true,
+     "targets": [
+      [
+       "5",
+       ""
+      ],
+      [
+       "17h",
+       ""
+      ],
+      [
+       "17r",
+       ""
+      ],
+      [
+       "18a",
+       ""
+      ],
+      [
+       "20",
+       ""
+      ],
+      [
+       "25",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "OR",
+     "text": "Art. 957–963b",
+     "inForce": true,
+     "sr": "220",
+     "ours": false
+    },
+    {
+     "act": "RelV-FINMA",
+     "text": "Art. 3",
+     "inForce": true,
+     "sr": "952.024.1",
+     "ours": true,
+     "targets": [
+      [
+       "3",
+       ""
+      ]
+     ]
+    }
+   ],
+   "faults": [
+    {
+     "at": "Rechtliche Grundlagen",
+     "text": "Art. 7–12, 14–16, 28, 31 Abs. 1, 47b, 91 Abs. 3, 111a, 112",
+     "act": "ERV",
+     "art": "91",
+     "path": "3",
+     "fault": "noSubdivision",
+     "lastResolved": "2024-01-01",
+     "note": ""
+    }
+   ],
+   "imprecise": [],
+   "citedActs": {
+    "BankV": 33,
+    "BankG": 26,
+    "FINIG": 12,
+    "FINMA-PV": 7,
+    "FINMAG": 4,
+    "FINIV": 3,
+    "ERV": 3,
+    "OR": 3,
+    "GwV-FINMA": 2,
+    "RelV-FINMA": 2,
+    "LiqV": 1
+   }
+  },
+  {
+   "id": "2026/01",
+   "title": "Naturbezogene Finanzrisiken",
+   "url": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/rundschreiben/finma-rs-2026-01.pdf",
+   "issued": "2024-12-12",
+   "inForceFrom": "2026-01-01",
+   "lastChange": "",
+   "concordance": "",
+   "bases": [
+    {
+     "act": "FINMAG",
+     "text": "Art. 7 Abs. 1 Bst. b, 29 Abs. 1",
+     "inForce": true,
+     "sr": "956.1",
+     "ours": true,
+     "targets": [
+      [
+       "7",
+       "1/b"
+      ],
+      [
+       "29",
+       "1"
+      ]
+     ]
+    },
+    {
+     "act": "BankG",
+     "text": "Art. 3 Abs. 2 Bst. a, 3f",
+     "inForce": true,
+     "sr": "952.0",
+     "ours": true,
+     "targets": [
+      [
+       "3",
+       "2/a"
+      ],
+      [
+       "3f",
+       ""
+      ]
+     ]
+    },
+    {
+     "act": "BankV",
+     "text": "Art. 12 Abs. 2, 3, 4",
+     "inForce": true,
+     "sr": "952.02",
+     "ours": true,
+     "targets": [
+      [
+       "12",
+       "2"
+      ],
+      [
+       "12",
+       "3"
+      ],
+      [
+       "12",
+       "4"
+      ]
+     ]
+    },
+    {
+     "act": "VAG",
+     "text": "Art. 22 Abs. 1, 27, 67 Abs. 3, 75 Abs. 3",
+     "inForce": true,
+     "sr": "961.01",
+     "ours": false
+    },
+    {
+     "act": "AVO",
+     "text": "Art. 96–98a, 191 Abs. 1, 195 Abs. 1, 196, 204",
+     "inForce": true,
+     "sr": "961.011",
+     "ours": false
+    }
+   ],
+   "faults": [],
+   "imprecise": [
+    {
+     "at": "Rz 3",
+     "text": "Art. 2 Bst. a",
+     "act": "BankG",
+     "art": "2",
+     "path": "a",
+     "paragraphs": [
+      "1"
+     ]
+    }
+   ],
+   "citedActs": {
+    "BankG": 6,
+    "VAG": 4,
+    "BankV": 2,
+    "AVO": 2,
+    "FINMAG": 1,
+    "ASV-RAB": 1,
+    "ERV": 1,
+    "LiqV": 1
+   }
+  }
+ ]
+}

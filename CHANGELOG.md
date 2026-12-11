@@ -3,6 +3,38 @@
 Versions are tagged in git. Each names the consolidated versions of the source
 texts it was built from (`tools/acts.json`).
 
+## v0.4.0 — 2026-12-11
+
+Sources added: OffV-FINMA 2026-09-24; HBEV-FINMA 2025-01-01; LROV-FINMA
+2025-01-01; KreV-FINMA 2026-10-05; MarV-FINMA 2025-01-01; InsV-FINMA
+2025-10-01; AVO-FINMA 2024-09-01; FINMA audit ordinance 2025-04-04; FINMA
+data ordinance 2023-09-01; FINMA staff data ordinance 2021-10-01. The 27
+earlier sources are unchanged.
+
+**Correction of v0.3.0.** v0.3.0 said it included every FINMA ordinance in
+force. It missed ten, among them the five on capital adequacy of 2024 and the
+insolvency ordinance of 2025 (CORRECTIONS.md). They are now included: 37 acts,
+all 17 FINMA ordinances in force.
+
+**FINMA circulars** (`tools/fetch_finma.py`, `tools/circulars.py`,
+`SwissLaw/Gen/Circulars.lean`, `data/circulars.json`): the 32 circulars in
+force, with their dates, stated legal bases and the citations of the acts in
+their text; no text of the circulars. 16 citations do not resolve (README).
+The FINMA tab of `views.html` lists them, and the task map now shows tasks
+named by a circular.
+
+**FINMA's tasks:** of 141, FINMA ordinances name 84 (34 in v0.3.0), circulars
+alone 25, neither 32.
+
+**Resolver** (CORRECTIONS.md): the index of acts in force missed 658 acts;
+21 citations had been credited to the act against undeclared work and 9 to an
+international exchange of notes. 99 findings, as in v0.3.0.
+
+**Golden numbers:** acts 27 → 37, articles 2,637 → 3,208, subdivisions
+10,721 → 13,085, internal citations 1,580 → 1,840, external citations 1,549
+→ 1,931 (identified 1,496 → 1,863), delegations 1,081 → 1,387, defined terms
+52 → 62; new: the circulars and the FINMA task counts.
+
 ## v0.3.0 — 2026-12-11
 
 Sources added: KKV 2025-11-25; KKV-FINMA 2021-01-01; FINIV 2025-01-01;

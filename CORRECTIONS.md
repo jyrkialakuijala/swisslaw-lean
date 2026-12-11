@@ -3,6 +3,39 @@
 Errors found in published work, and errors caught before publication by the
 project's own checks. Newest first.
 
+## 2026-12-11 (v0.4.0)
+
+### In v0.3.0
+
+- **«Every FINMA ordinance in force» was wrong.** The project's index of
+  acts in force (`tools/srindex.py`) asked Fedlex for entries with an
+  in-force status and an SR number. Entries created since 2024 often carry
+  neither: the status is missing and the SR number is only in the
+  classification. 658 acts in force were missing from the index, among them
+  ten FINMA ordinances: OffV-FINMA, HBEV-FINMA, LROV-FINMA, KreV-FINMA,
+  MarV-FINMA (capital adequacy, 2024), InsV-FINMA (insolvency, 2025), the new
+  AVO-FINMA, the audit ordinance and two data ordinances. The searches made
+  to check the claim used the same fields and missed them too. The index now
+  reads the SR number from the classification and decides «in force» from
+  the dates where the status is missing (5,373 acts, none dropped).
+- **«Bundesgesetz» as a name.** The resolver takes the name in parentheses
+  in an act's title as a name of that act. For «(Bundesgesetz gegen die
+  Schwarzarbeit, BGSA)» that was the word «Bundesgesetz», so 21 citations of
+  the form «Artikel 82 des Bundesgesetzes vom 25. Juni 1982 über die
+  berufliche …» were credited to the BGSA. Generic words are no longer names,
+  and a title with its date or subject now identifies the act (BVG, SchKG,
+  AHVG, VStrR and others). For the same reason 9 citations had been credited
+  to an exchange of notes with the EU (SR 0.362.380.030); they belong to the
+  MGwV, the GwG, BVV 3 and the VASR, one to the ERV itself, and one names an
+  ordinance no longer in force (KKV Art. 144 Abs. 4).
+- **List introductions.** An act cited inside a list introduction was taken
+  as the act of all its items: ERV Art. 72f Abs. 2 Bst. c («Artikel 72c
+  Absatz 3») and KAG Art. 110 Abs. 1 Bst. b («Artikel 10 Absatz 3») are
+  citations of the ERV and the KAG themselves. The rule now applies only when
+  no citation stands between the act and the end of the introduction.
+
+None of these moved a finding: the 99 findings of v0.3.0 are unchanged.
+
 ## 2026-12-11
 
 Adding the FINMA ordinances and the ordinances around them (12 acts) exposed

@@ -52,6 +52,23 @@ def check():
     sys.exit(1 if bad or extra else 0)
 
 
+def circulars_counts():
+    p = DOCS / "circulars.json"
+    if not p.exists():
+        return {}
+    cs = json.loads(p.read_text())["circulars"]
+    return {"circulars": len(cs), "bases": sum(len(c["bases"]) for c in cs),
+            "faults": sum(len(c["faults"]) for c in cs), "imprecise": sum(len(c["imprecise"]) for c in cs)}
+
+
+def finma_counts():
+    d = json.loads((DOCS / "finma.json").read_text())
+    cl = d["clauses"]
+    return {"clauses": len(cl), "namedByOrdinance": sum(bool(c["by"]) for c in cl),
+            "circularOnly": sum(bool(c.get("circulars")) and not c["by"] for c in cl),
+            "neither": sum(not c.get("circulars") and not c["by"] for c in cl)}
+
+
 def main():
     if "--check" in sys.argv:
         check()
@@ -86,6 +103,8 @@ def main():
         # Rules layer: subdivisions in force read by a formal model, per act.
         "coverage": {ab: {"modelled": sum(1 for n in a["norms"] if n["models"]), "inForce": a["subdivisions"]}
                      for ab, a in json.loads((ROOT / "docs" / "data" / "norms.json").read_text())["acts"].items()},
+        "circulars": circulars_counts(),
+        "finmaTasks": finma_counts(),
         # Kept apart on purpose: never add these into one number.
         "findings": {b: {f: fam[(f, b)] for f in ["reference", "numbering", "wording", "logic", "outdated"]}
                      for b in ["proved", "mechanical", "reading"]},

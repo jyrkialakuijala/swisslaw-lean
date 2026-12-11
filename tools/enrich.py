@@ -32,9 +32,11 @@ A, ROOT, CACHE = g.A, g.ROOT, g.CACHE
 RESULTS, DOCS = ROOT / "results", ROOT / "docs" / "data"
 
 # The ordinances that belong to each act, for the scope of defined terms.
-FAMILY = {"BankG": ["BankV", "ERV", "LiqV", "RelV-FINMA", "ABV-FINMA"], "GwG": ["GwV", "GwV-FINMA"],
+FAMILY = {"BankG": ["BankV", "ERV", "LiqV", "RelV-FINMA", "ABV-FINMA", "OffV-FINMA", "HBEV-FINMA", "LROV-FINMA",
+                    "KreV-FINMA", "MarV-FINMA", "InsV-FINMA"], "GwG": ["GwV", "GwV-FINMA"],
           "FIDLEG": ["FIDLEV"], "FinfraG": ["FinfraV", "FinfraV-FINMA"], "FINIG": ["FINIV", "FINIV-FINMA"],
-          "KAG": ["KKV", "KKV-FINMA"], "FINMAG": ["FINMAG-V", "FINMA-GebV", "FINMA-PV", "AOV", "FINMA-PersV"], "BV": []}
+          "KAG": ["KKV", "KKV-FINMA"], "FINMAG": ["FINMAG-V", "FINMA-GebV", "FINMA-PV", "AOV", "FINMA-PersV", "APV-FINMA",
+                     "DatV-FINMA", "PDV-FINMA"], "BV": []}
 
 MONTHS = {"Jan": 1, "Febr": 2, "Feb": 2, "März": 3, "April": 4, "Apr": 4, "Mai": 5, "Juni": 6, "Juli": 7,
           "Aug": 8, "Sept": 9, "Sep": 9, "Okt": 10, "Nov": 11, "Dez": 12, "Januar": 1, "Februar": 2,
@@ -53,11 +55,28 @@ def iso(m):
 # ---------------------------------------------------------------------------
 # Act names
 
+# Kinds of act, which name no act on their own.
+GENERIC = {"Bundesgesetz", "Gesetz", "Verordnung", "Bundesbeschluss", "Bundesverordnung", "Reglement",
+           "Vertrag", "Abkommen", "Übereinkommen", "Recht", "Ordnung"}
+
+
+def subject_key(words):
+    """The first words of a title's subject, normalised for comparison: «die berufliche
+    Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)» → «die berufliche alters hinterlassenen»."""
+    w = re.findall(r"[a-zäöüß]+", words.lower().split("(")[0])
+    return " ".join(w[:5])
+
+
+# A citation followed by an act's title: «… des Bundesgesetzes vom …», «… der Verordnung über …».
+UNKNOWN_ACT = re.compile(r"^\s*,?\s*(?:des|der)\s+((?:Bundesgesetz|Verordnung|Bundesbeschluss)(?:es|s)?)\s+(?:vom|über)\b")
+
+
 class Names:
     """Find the act a stretch of text names, using the SR index."""
 
     def __init__(self, index):
         self.by_abbrev, self.by_name, self.by_date = {}, {}, defaultdict(list)
+        self.by_subject = defaultdict(list)
         for a in index:
             if a["abbrev"] and not a["abbrev"].startswith("0."):
                 self.by_abbrev.setdefault(a["abbrev"], a)
@@ -66,7 +85,9 @@ class Names:
             if m:
                 names.add(m.group(1))
             for n in names:
-                if len(n) < 6 or " " in n:
+                # «(Bundesgesetz gegen die Schwarzarbeit, BGSA)» gives «Bundesgesetz»: a kind of
+                # act, not a name. Taken as a name, every «des Bundesgesetzes vom …» was this act.
+                if len(n) < 6 or " " in n or n in GENERIC:
                     continue
                 for form in (n, n + "es", n + "s"):
                     self.by_name.setdefault(form, a)
@@ -74,6 +95,11 @@ class Names:
             d = DATE.search(a["title"])
             if d and " vom " in a["title"] and len(kind) < 40:
                 self.by_date[(kind, iso(d))].append(a)
+            # «Bundesgesetz vom 25. Juni 1982 über die berufliche Alters-, …»: the subject words
+            # after «über», for titles that a date alone does not single out.
+            t = re.match(r"(Bundesgesetz|Verordnung|Bundesbeschluss)\b(?: vom [^ü]*?\d{4})? über (.+)", a["title"])
+            if t and not a["sr"].startswith("0."):
+                self.by_subject[(t.group(1), subject_key(t.group(2)))].append(a)
         for n, ab in [("Bundesverfassung", "BV"), ("Obligationenrecht", "OR"), ("Obligationenrechts", "OR"),
                       ("Zivilgesetzbuch", "ZGB"), ("Zivilgesetzbuches", "ZGB"), ("Zivilgesetzbuchs", "ZGB"),
                       ("Strafgesetzbuch", "StGB"), ("Strafgesetzbuches", "StGB"), ("Strafgesetzbuchs", "StGB")]:
@@ -82,18 +108,33 @@ class Names:
         words = sorted(set(self.by_abbrev) | set(self.by_name), key=len, reverse=True)
         self.word_re = re.compile(r"(?<![\wÄÖÜäöü-])(" + "|".join(map(re.escape, words)) + r")(?![\wÄÖÜäöü-])")
         self.date_re = re.compile(r"\b(Bundesgesetz|Verordnung|Bundesbeschluss)(?:es|s)?\s+vom\s+" + DATE.pattern)
+        self.subject_re = re.compile(r"\b(Bundesgesetz|Verordnung|Bundesbeschluss)(?:es|s)?\s+(?:vom\s+"
+                                     + DATE.pattern + r"\s+)?über\s+(.{0,120})")
 
     def _hits(self, text):
         hits = []
         for m in self.word_re.finditer(text):
             w = m.group(1)
-            hits.append((m.start(), self.by_abbrev.get(w) or self.by_name.get(w)))
+            hits.append((m.start(), self.by_abbrev.get(w) or self.by_name.get(w), 1))
         for m in self.date_re.finditer(text):
             kind = m.group(1)
             cands = self.by_date.get((kind, f"{int(m.group(4)):04d}-{MONTHS[m.group(3)]:02d}-{int(m.group(2)):02d}"), [])
             if len(cands) == 1:
-                hits.append((m.start(), cands[0]))
-        return sorted(hits, key=lambda h: h[0])
+                hits.append((m.start(), cands[0], 0))
+        # The subject decides where the date does not: two federal acts are of 25 June 1982.
+        for m in self.subject_re.finditer(text):
+            key = subject_key(m.group(5))
+            cands = [a for (kind, k), lst in self.by_subject.items() if kind == m.group(1)
+                     and (k.startswith(key) or key.startswith(k)) and min(len(k), len(key)) >= 20 for a in lst]
+            if m.group(2):
+                day = f"{int(m.group(4)):04d}-{MONTHS[m.group(3)]:02d}-{int(m.group(2)):02d}"
+                dated = [a for a in cands if (d := DATE.search(a["title"])) and iso(d) == day]
+                cands = dated or cands
+            if len({a["eli"] for a in cands}) == 1:
+                hits.append((m.start(), cands[0], 0))
+        # At the same position a dated title («Bundesgesetz vom 11. April 1889») is more
+        # specific than a word: it sorts first.
+        return sorted(hits, key=lambda h: (h[0], h[2]))
 
     def dated_other(self, text):
         """«der Bankenverordnung vom 17. Mai 1972 (BankV)»: the act named is identified by
@@ -112,6 +153,11 @@ class Names:
 
     def after(self, text):
         h = self._hits(text)
+        # «… Absatz 2 der Verordnung über die Anlagefonds (Art. 10 Abs. 5 KAG)»: the act named
+        # right after the citation is not in force; an act named later is not the one cited.
+        m = UNKNOWN_ACT.match(text)
+        if m and not (h and h[0][0] <= m.end(1)):
+            return None
         return h[0][1] if h else None
 
     def before(self, text):
@@ -225,6 +271,10 @@ def main():
                             and not names.after(rest):
                         # Named right after by an abbreviation that is not in force (BEHV): unknown,
                         # not the act named earlier in the sentence.
+                        named = None
+                    elif UNKNOWN_ACT.match(rest) and not names.after(rest):
+                        # «… der Verordnung über die Anlagefonds»: named right after by a title
+                        # that is not in force; unknown, not an act named elsewhere.
                         named = None
                     else:
                         named = names.after(rest) or names.before(before) or names.before(intro_) \

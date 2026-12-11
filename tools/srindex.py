@@ -9,17 +9,33 @@ project's to republish.
 
 Usage: python3 -I tools/srindex.py
 """
-import csv, io, json, pathlib, urllib.parse, urllib.request
+import csv, datetime, io, json, pathlib, urllib.parse, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SPARQL = "https://fedlex.data.admin.ch/sparqlendpoint"
 IN_FORCE = "https://fedlex.data.admin.ch/vocabulary/enforcement-status/0"
+# In force: status «in force», or (newer entries carry no status) entered into force by
+# today and not ended. The SR number is the historical legal id or, for entries from
+# 2024 on that lack it, the notation of the act's place in the systematic collection.
 QUERY = """PREFIX jolux: <http://data.legilux.public.lu/resource/ontology/jolux#>
-SELECT DISTINCT ?cc ?sr ?short ?alt ?title WHERE {
-  ?cc a jolux:ConsolidationAbstract ; jolux:inForceStatus <%s> ; jolux:isRealizedBy ?e .
-  ?e jolux:language <http://publications.europa.eu/resource/authority/language/DEU> ;
-     jolux:historicalLegalId ?sr ; jolux:title ?title .
-  OPTIONAL { ?e jolux:titleShort ?short } OPTIONAL { ?e jolux:titleAlternative ?alt } }""" % IN_FORCE
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+SELECT DISTINCT ?cc ?status ?from ?until ?sr ?srTax ?short ?alt ?title WHERE {
+  ?cc a jolux:ConsolidationAbstract ; jolux:isRealizedBy ?e .
+  OPTIONAL { ?cc jolux:inForceStatus ?status }
+  OPTIONAL { ?cc jolux:dateEntryInForce ?from }
+  OPTIONAL { ?cc jolux:dateNoLongerInForce ?until }
+  ?e jolux:language <http://publications.europa.eu/resource/authority/language/DEU> ; jolux:title ?title .
+  OPTIONAL { ?e jolux:historicalLegalId ?sr }
+  OPTIONAL { ?cc jolux:classifiedByTaxonomyEntry ?t . ?t skos:notation ?srTax }
+  FILTER(BOUND(?sr) || BOUND(?srTax))
+  OPTIONAL { ?e jolux:titleShort ?short } OPTIONAL { ?e jolux:titleAlternative ?alt } }"""
+
+
+def in_force(row, today):
+    """Status «in force», or no status and entered into force by `today`, not ended."""
+    if row["status"]:
+        return row["status"] == IN_FORCE
+    return bool(row["from"]) and row["from"][:10] <= today and not row["until"]
 
 
 def sr_key(sr):
@@ -33,9 +49,12 @@ def main():
     with urllib.request.urlopen(req, timeout=600) as r:
         rows = list(csv.DictReader(io.StringIO(r.read().decode())))
     acts = {}
+    today = datetime.date.today().isoformat()
     for row in rows:
+        if not in_force(row, today):
+            continue
         eli = row["cc"].removeprefix("https://fedlex.data.admin.ch/eli/cc/")
-        acts.setdefault(eli, {"sr": row["sr"], "eli": eli, "abbrev": row["short"] or "",
+        acts.setdefault(eli, {"sr": row["sr"] or row["srTax"], "eli": eli, "abbrev": row["short"] or "",
                               "short": row["alt"] or "", "title": " ".join(row["title"].split())})
     out = sorted(acts.values(), key=lambda a: sr_key(a["sr"]))
     path = ROOT / ".cache" / "sr-index.json"

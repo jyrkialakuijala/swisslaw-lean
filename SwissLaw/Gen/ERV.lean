@@ -420,6 +420,7 @@ def refs : List Ref := [
   { site := "72f/1", text := "Art. 61", art := "61", path := "", artIdx := 80, subIdx := none },
   { site := "72f/1", text := "Artikel 72a Absatz 3", art := "72a", path := "3", artIdx := 103, subIdx := some 2 },
   { site := "72f/2", text := "Artikel 61", art := "61", path := "", artIdx := 80, subIdx := none },
+  { site := "72f/2/c", text := "Artikel 72c Absatz 3", art := "72c", path := "3", artIdx := 105, subIdx := some 8 },
   { site := "72g", text := "Artikel 72f Absatz 2", art := "72f", path := "2", artIdx := 108, subIdx := some 1 },
   { site := "73/a", text := "Artikeln 31–40", art := "31", path := "", artIdx := 35, subIdx := none },
   { site := "73/a", text := "Artikeln 31–40", art := "40", path := "", artIdx := 45, subIdx := none },

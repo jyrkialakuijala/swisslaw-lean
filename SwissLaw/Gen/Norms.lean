@@ -1975,4 +1975,75 @@ def FINMA_PersVOverrides : List Override := [
 /-- The overrides of the FINMA-PersV whose target is not a provision in force: exactly these. -/
 theorem FINMA_PersV_overrides : badOverrides FINMA_PersV.act FINMA_PersVOverrides = [] := by decide +kernel
 
+/-- Relations the HBEV-FINMA states between its provisions. -/
+def HBEV_FINMAOverrides : List Override := [
+  { site := "40/1", kind := .appliesByAnalogy, art := "39", path := "" },
+  { site := "53", kind := .appliesByAnalogy, art := "52", path := "" }
+]
+
+/-- The overrides of the HBEV-FINMA whose target is not a provision in force: exactly these. -/
+theorem HBEV_FINMA_overrides : badOverrides HBEV_FINMA.act HBEV_FINMAOverrides = [] := by decide +kernel
+
+/-- Relations the KreV-FINMA states between its provisions. -/
+def KreV_FINMAOverrides : List Override := [
+  { site := "31", kind := .derogates, art := "14", path := "1/a" },
+  { site := "49/1", kind := .appliesByAnalogy, art := "48", path := "" },
+  { site := "66/3", kind := .appliesByAnalogy, art := "95", path := "a" },
+  { site := "70", kind := .appliesByAnalogy, art := "68", path := "1/a" },
+  { site := "70", kind := .appliesByAnalogy, art := "68", path := "1/e" },
+  { site := "86/3", kind := .excepts, art := "85", path := "1/a" },
+  { site := "90", kind := .appliesByAnalogy, art := "101", path := "" },
+  { site := "92/2", kind := .reserves, art := "59", path := "" },
+  { site := "93", kind := .reserves, art := "59", path := "" },
+  { site := "96/1/b", kind := .reserves, art := "147", path := "" },
+  { site := "96/1/b", kind := .reserves, art := "148", path := "" },
+  { site := "98/1", kind := .derogates, art := "94", path := "" },
+  { site := "98/1", kind := .derogates, art := "96", path := "" },
+  { site := "98/3", kind := .appliesByAnalogy, art := "97", path := "1" },
+  { site := "99/3", kind := .appliesByAnalogy, art := "94", path := "" },
+  { site := "99/3", kind := .appliesByAnalogy, art := "96", path := "" }
+]
+
+/-- The overrides of the KreV-FINMA whose target is not a provision in force: exactly these. -/
+theorem KreV_FINMA_overrides : badOverrides KreV_FINMA.act KreV_FINMAOverrides = [] := by decide +kernel
+
+/-- Relations the MarV-FINMA states between its provisions. -/
+def MarV_FINMAOverrides : List Override := [
+  { site := "36/2", kind := .appliesByAnalogy, art := "35", path := "1/a" },
+  { site := "57", kind := .appliesByAnalogy, art := "55", path := "4" },
+  { site := "57", kind := .appliesByAnalogy, art := "55", path := "5" }
+]
+
+/-- The overrides of the MarV-FINMA whose target is not a provision in force: exactly these. -/
+theorem MarV_FINMA_overrides : badOverrides MarV_FINMA.act MarV_FINMAOverrides = [] := by decide +kernel
+
+/-- Relations the InsV-FINMA states between its provisions. -/
+def InsV_FINMAOverrides : List Override := [
+  { site := "23/3", kind := .appliesByAnalogy, art := "16", path := "2" },
+  { site := "29/5", kind := .appliesByAnalogy, art := "44", path := "" },
+  { site := "37/2", kind := .appliesByAnalogy, art := "44", path := "" },
+  { site := "42/2", kind := .appliesByAnalogy, art := "44", path := "" }
+]
+
+/-- The overrides of the InsV-FINMA whose target is not a provision in force: exactly these. -/
+theorem InsV_FINMA_overrides : badOverrides InsV_FINMA.act InsV_FINMAOverrides = [] := by decide +kernel
+
+/-- Relations the AVO-FINMA states between its provisions. -/
+def AVO_FINMAOverrides : List Override := [
+  { site := "20", kind := .appliesByAnalogy, art := "13", path := "" },
+  { site := "20", kind := .appliesByAnalogy, art := "19", path := "" },
+  { site := "21", kind := .appliesByAnalogy, art := "13", path := "" },
+  { site := "21", kind := .appliesByAnalogy, art := "16", path := "" },
+  { site := "21", kind := .appliesByAnalogy, art := "17", path := "1" },
+  { site := "21", kind := .appliesByAnalogy, art := "17", path := "2" },
+  { site := "46/1", kind := .excepts, art := "43", path := "" },
+  { site := "55", kind := .appliesByAnalogy, art := "28", path := "" },
+  { site := "55", kind := .appliesByAnalogy, art := "39", path := "" },
+  { site := "55", kind := .appliesByAnalogy, art := "42", path := "" },
+  { site := "55", kind := .appliesByAnalogy, art := "51", path := "" }
+]
+
+/-- The overrides of the AVO-FINMA whose target is not a provision in force: exactly these. -/
+theorem AVO_FINMA_overrides : badOverrides AVO_FINMA.act AVO_FINMAOverrides = [] := by decide +kernel
+
 end SwissLaw.Gen.Norms

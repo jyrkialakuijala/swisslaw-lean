@@ -214,5 +214,85 @@
   "generatedArticles": 51,
   "paragraphElements": 126,
   "generatedParagraphs": 126
+ },
+ "OffV-FINMA": {
+  "articleElements": 18,
+  "articleHeadingsInText": 18,
+  "expandedArticles": 18,
+  "generatedArticles": 18,
+  "paragraphElements": 43,
+  "generatedParagraphs": 43
+ },
+ "HBEV-FINMA": {
+  "articleElements": 58,
+  "articleHeadingsInText": 58,
+  "expandedArticles": 58,
+  "generatedArticles": 58,
+  "paragraphElements": 105,
+  "generatedParagraphs": 105
+ },
+ "LROV-FINMA": {
+  "articleElements": 31,
+  "articleHeadingsInText": 31,
+  "expandedArticles": 31,
+  "generatedArticles": 31,
+  "paragraphElements": 74,
+  "generatedParagraphs": 74
+ },
+ "KreV-FINMA": {
+  "articleElements": 157,
+  "articleHeadingsInText": 157,
+  "expandedArticles": 157,
+  "generatedArticles": 157,
+  "paragraphElements": 289,
+  "generatedParagraphs": 289
+ },
+ "MarV-FINMA": {
+  "articleElements": 65,
+  "articleHeadingsInText": 65,
+  "expandedArticles": 65,
+  "generatedArticles": 65,
+  "paragraphElements": 131,
+  "generatedParagraphs": 131
+ },
+ "InsV-FINMA": {
+  "articleElements": 50,
+  "articleHeadingsInText": 50,
+  "expandedArticles": 50,
+  "generatedArticles": 50,
+  "paragraphElements": 131,
+  "generatedParagraphs": 134
+ },
+ "APV-FINMA": {
+  "articleElements": 52,
+  "articleHeadingsInText": 52,
+  "expandedArticles": 52,
+  "generatedArticles": 52,
+  "paragraphElements": 110,
+  "generatedParagraphs": 110
+ },
+ "DatV-FINMA": {
+  "articleElements": 15,
+  "articleHeadingsInText": 15,
+  "expandedArticles": 15,
+  "generatedArticles": 15,
+  "paragraphElements": 15,
+  "generatedParagraphs": 15
+ },
+ "PDV-FINMA": {
+  "articleElements": 26,
+  "articleHeadingsInText": 26,
+  "expandedArticles": 26,
+  "generatedArticles": 26,
+  "paragraphElements": 22,
+  "generatedParagraphs": 22
+ },
+ "AVO-FINMA": {
+  "articleElements": 99,
+  "articleHeadingsInText": 99,
+  "expandedArticles": 99,
+  "generatedArticles": 99,
+  "paragraphElements": 210,
+  "generatedParagraphs": 210
  }
 }

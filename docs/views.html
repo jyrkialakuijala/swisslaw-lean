@@ -213,24 +213,34 @@ footer { color: var(--mute); font-size: .8rem; padding: 1rem 1.2rem 2rem; }
   <div id="r-svg"></div>
 </section>
 <section id="finma" class="hidden">
-  <h2>FINMA's rule-making tasks and its ordinances</h2>
+  <h2>FINMA's rule-making tasks, its ordinances and circulars</h2>
   <p class="src">Every paragraph of the acts and Federal Council ordinances here in which FINMA is given rules to make
   («Die FINMA regelt …», «erlässt …», «legt … fest», «kann … vorsehen»), or in which the Federal Council
   «kann die FINMA ermächtigen». Case-by-case powers («im Einzelfall», «durch Verfügung») are left out. A paragraph is
   <b>named</b> when a FINMA ordinance in the federal collection gives its article as a legal basis, in its ingress or in
-  the basis line of one of its articles. A paragraph no ordinance names is no error: FINMA may act by circular, or
+  the basis line of one of its articles, and <b>by a circular</b> when only a FINMA circular states its article as a
+  legal basis. A paragraph neither names is no error: a circular may rest on it without naming it, or FINMA may
   not use a power it «kann» use; and an ordinance may rest on a provision without naming it. The detector reads the
   wording (tools/finma_tasks.py); each paragraph is quoted so that it can be judged.</p>
   <div id="m-svg"></div>
   <div class="controls">
     <label>Act <select id="m-act"></select></label>
-    <label>Show <select id="m-show"><option value="all">all paragraphs</option><option value="named">named by an ordinance</option><option value="unnamed">named by none</option></select></label>
+    <label>Show <select id="m-show"><option value="all">all paragraphs</option><option value="named">named by an ordinance</option><option value="circular">by a circular only</option><option value="unnamed">by neither</option></select></label>
     <span id="m-count" class="mute"></span>
   </div>
   <div id="m-list"></div>
   <details><summary>Bases the FINMA ordinances name that give FINMA no rule-making task in their wording</summary>
   <p class="src">Mostly basis lines that cite the provision an article fills in (a definition, a duty of the institutions)
   rather than a power. Listed so that the two directions can be compared.</p><div id="m-other" class="wide"></div></details>
+  <h2>FINMA's circulars</h2>
+  <p class="src">FINMA's circulars (Rundschreiben) in force, from finma.ch. They are not law and not in the federal
+  collection; this page keeps none of their text. For each, the legal bases it states and every provision of the acts
+  here that its text cites were read (tools/circulars.py) and checked against the current versions; the kernel checks
+  the result in SwissLaw/Gen/Circulars.lean. A citation that fails may be one FINMA has not yet updated after the act
+  changed: where an earlier version is cached, the date of the last version in which it resolved is given.</p>
+  <div id="m-circ" class="wide"></div>
+  <h3>Citations in the circulars that do not resolve</h3>
+  <div id="m-cfaults"></div>
 </section>
 </main>
 

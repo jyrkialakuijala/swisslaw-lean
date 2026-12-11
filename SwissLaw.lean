@@ -8,6 +8,7 @@ import SwissLaw.Gen
 import SwissLaw.Gen.CrossRefs
 import SwissLaw.Gen.Norms
 import SwissLaw.Gen.FinmaTasks
+import SwissLaw.Gen.Circulars
 import SwissLaw.BV.Assembly
 import SwissLaw.BV.Cantons
 import SwissLaw.BV.Examples

@@ -26,3 +26,13 @@ import SwissLaw.Gen.FINMA_GebV
 import SwissLaw.Gen.FINMA_PV
 import SwissLaw.Gen.AOV
 import SwissLaw.Gen.FINMA_PersV
+import SwissLaw.Gen.OffV_FINMA
+import SwissLaw.Gen.HBEV_FINMA
+import SwissLaw.Gen.LROV_FINMA
+import SwissLaw.Gen.KreV_FINMA
+import SwissLaw.Gen.MarV_FINMA
+import SwissLaw.Gen.InsV_FINMA
+import SwissLaw.Gen.APV_FINMA
+import SwissLaw.Gen.DatV_FINMA
+import SwissLaw.Gen.PDV_FINMA
+import SwissLaw.Gen.AVO_FINMA

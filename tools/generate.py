@@ -435,7 +435,10 @@ OTHER_ACT = re.compile(r"^\s*,?\s*(?:(?:des|der|vom|im|in der|in dem|gemäss dem
                        r"|(?=" + ACT_NAME + r"))")
 # «… des neuen Rechts» in a transitional provision: the citing act as amended.
 SAME_ACT = re.compile(r"^\s*,?\s*(?:dieses|dieser|des vorliegenden|der vorliegenden|des neuen Rechts)\b")
-INTRO_NAMES_ACT = re.compile(r"(?:des|der|im|nach dem|gemäss dem)\s+" + ACT_NAME + r"[^:]*:?\s*$")
+# «Im Sinne des Bankengesetzes gelten:»: the act stands at the end of the introduction. An act
+# cited in the middle («… und Artikel 4 der Verordnung vom 13. November 1985 … können im Rahmen
+# der Anrechenbarkeit nach Artikel 61 berücksichtigt werden, wenn:») does not name the items' act.
+INTRO_NAMES_ACT = re.compile(r"(?:des|der|im|nach dem|gemäss dem)\s+" + ACT_NAME + r"(?:(?!Artikel|Art\.)[^:])*:?\s*$")
 # Authorities written in capitals are no acts: «die Aufsichtstätigkeit der FINMA (Art. 7–23)».
 AUTHORITY = r"(?!(?:FINMA|SNB|MROS|EFD|EBK|UEK|ESTV|EFK|WEKO|SECO|EDA|EJPD|BJ|fedpol|OAK)\b(?!-))"
 # A finite verb in between ends the act's phrase: «Banken nach FINIG können … (Art. 14 Abs. 1)».

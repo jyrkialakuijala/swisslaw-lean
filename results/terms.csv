@@ -51,3 +51,13 @@ RelV-FINMA,Art. 2 j,Netto-Marktwert,5,0
 RelV-FINMA,Art. 2 k,Nutzwert,3,0
 RelV-FINMA,Art. 2 m,Wertbeeinträchtigung,9,0
 RelV-FINMA,Art. 2 n,Mitarbeiterbeteiligungspläne,5,0
+LROV-FINMA,Art. 2 a,Wertpapierfinanzierungsgeschäfte (Securities Financing Transactions),0,0
+LROV-FINMA,Art. 2 b,Darlehensgeschäfte mit Effekten,0,0
+LROV-FINMA,Art. 2 c,Repo- und repoähnliche Geschäfte mit Effekten,1,0
+LROV-FINMA,Art. 2 e,Derivatgeschäfte mit Margenausgleich,2,0
+KreV-FINMA,Art. 2 a,Wertpapierfinanzierungsgeschäfte (Securities Financing Transactions),0,0
+KreV-FINMA,Art. 2 b,Darlehensgeschäfte mit Effekten,0,0
+KreV-FINMA,Art. 2 c,Repo- und repoähnliche Geschäfte mit Effekten,1,0
+KreV-FINMA,Art. 2 d,Derivatgeschäfte mit Margenausgleich,4,0
+KreV-FINMA,Art. 2 e,Geschäfte mit langer Abwicklungsdauer,0,0
+KreV-FINMA,Art. 2 f,CVA-Risiko,11,0

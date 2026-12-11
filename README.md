@@ -64,7 +64,7 @@ Python, the golden numbers and the mutation test. How to regenerate the structur
 the folder (`python3 -m http.server -d docs`) or publish it with GitHub Pages
 from `/docs`.
 
-- **Explore the acts.** For each of the 27 acts, the page shows its articles
+- **Explore the acts.** For each of the 37 acts, the page shows its articles
   and their subdivisions, the citations each article makes and receives, and
   the citation faults, with a link to the text on Fedlex. Deep links take the
   form `index.html#FINMAG/59`.
@@ -80,7 +80,7 @@ on the same inputs. CI fails if the vectors are stale or if a single case
 disagrees.
 
 [`docs/views.html`](docs/views.html) holds the views:
-- the citation graph between the 27 acts;
+- the citation graph between the 37 acts;
 - a treemap of each act coloured by formal coverage, with a table per act;
 - the findings by act, family and basis, as counts or rate per 1 000 subdivisions;
 - a word-level diff viewer between consolidated versions, which marks the
@@ -88,7 +88,8 @@ disagrees.
 - an animated timeline of amendments;
 - a canton tile cartogram of the double majority, with the 11½ : 11½ tie;
 - a diagram of the revision routes of Art. 192–195 BV;
-- FINMA's rule-making tasks and the FINMA ordinances that name them (see
+- FINMA's rule-making tasks, the FINMA ordinances and circulars that name them,
+  and the citations in the circulars that do not resolve (see
   below).
 
 [`docs/findings.html`](docs/findings.html) walks through the findings one at a
@@ -127,20 +128,29 @@ it does not account for:
 
 ### FINMA's own rules
 
-All FINMA ordinances in force in the federal collection are included: the
-GwV-FINMA, KKV-FINMA, FINIV-FINMA, RelV-FINMA, ABV-FINMA and FinfraV-FINMA,
-with the Federal Council ordinances above them (KKV, FINIV) and FINMA's own
-framework: the ordinance to the FINMAG, FINMA-GebV, FINMA-PV, AOV and the
-FINMA staff ordinance. «FINMAG-V» and «FINMA-PersV» are this project's labels;
-the two ordinances have no official abbreviation. The pension regulation of
-FINMA's staff (VR-FINMA) is in the collection only by reference, as a PDF in
-the Federal Gazette, and is not included.
+All 17 FINMA ordinances in force in the federal collection are included:
+- on banks and securities firms: the OffV-FINMA (disclosure), HBEV-FINMA
+  (trading and banking book, eligible capital), LROV-FINMA (leverage ratio,
+  operational risks), KreV-FINMA (credit risks), MarV-FINMA (market risks),
+  InsV-FINMA (insolvency), RelV-FINMA (accounting) and ABV-FINMA (foreign
+  banks);
+- the GwV-FINMA, KKV-FINMA, FINIV-FINMA, FinfraV-FINMA and AVO-FINMA
+  (insurance);
+- on supervision itself: the audit ordinance and the ordinance on processing
+  personal data in supervision;
+- on FINMA as an employer: the staff ordinance (approved by the Federal
+  Council) and the ordinance on staff data.
 
-FINMA's circulars (*Rundschreiben*) are not included. They are not in the
-federal collection, they are published as PDF without the structure the
-generator reads, and they state supervisory practice rather than law. The
-map of FINMA's tasks below shows where they matter: most of what the ERV and
-the LiqV ask FINMA to regulate is named by no FINMA ordinance.
+The Federal Council ordinances above them (KKV, FINIV) and FINMA's framework
+(the ordinance to the FINMAG, FINMA-GebV, FINMA-PV, AOV) are included too. «FINMAG-V», «FINMA-PersV», «APV-FINMA», «DatV-FINMA» and
+«PDV-FINMA» are this project's labels for ordinances without an official
+abbreviation. The RVV-FINMA (risk diversification) and LiqV-FINMA (liquidity)
+come into force on 1 January 2027. The pension regulation of FINMA's staff is
+in the collection only by reference, as a PDF.
+
+FINMA's circulars (*Rundschreiben*) are not law and not in the federal
+collection. Their text is not included; their legal bases and citations are
+(see «FINMA's tasks and circulars» below).
 
 ## Use alongside internal protocols
 
@@ -327,21 +337,21 @@ Consolidated versions as listed by Fedlex on 9 December 2026. The data is in
 [results/swisslaw.sqlite](results/swisslaw.sqlite); see
 [results/SCHEMA.md](results/SCHEMA.md).
 
-| Act | SR | Version | Articles | Subdivisions | Internal citations | Failing | Citations of other acts | into the 27 acts |
+| Act | SR | Version | Articles | Subdivisions | Internal citations | Failing | Citations of other acts | into the 37 acts |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | BV | 101 | 2024-03-03 | 232 | 832 | 40 | 0 | 4 | 0 |
 | FINMAG | 956.1 | 2025-04-01 | 82 | 321 | 40 | 2 | 28 | 10 |
 | BankG | 952.0 | 2026-10-01 | 117 | 433 | 58 | 0 | 66 | 3 |
 | BankV | 952.02 | 2025-01-01 | 101 | 416 | 46 | 0 | 126 | 110 |
-| ERV | 952.03 | 2025-01-24 | 232 | 1,078 | 318 | 0 | 45 | 24 |
+| ERV | 952.03 | 2025-01-24 | 232 | 1,078 | 319 | 0 | 44 | 24 |
 | LiqV | 952.06 | 2025-01-01 | 68 | 295 | 52 | 0 | 17 | 15 |
 | GwG | 955.0 | 2026-10-01 | 72 | 376 | 105 | 0 | 88 | 23 |
 | GwV | 955.01 | 2026-10-01 | 39 | 224 | 19 | 0 | 86 | 63 |
-| GwV-FINMA | 955.033.0 | 2023-01-01 | 88 | 367 | 62 | 0 | 70 | 63 |
+| GwV-FINMA | 955.033.0 | 2023-01-01 | 88 | 367 | 62 | 0 | 70 | 65 |
 | FINIG | 954.1 | 2026-10-01 | 78 | 244 | 31 | 0 | 37 | 31 |
 | FIDLEG | 950.1 | 2026-10-01 | 96 | 415 | 72 | 0 | 28 | 20 |
 | FIDLEV | 950.11 | 2022-01-01 | 112 | 471 | 13 | 0 | 117 | 100 |
-| KAG | 951.31 | 2026-10-01 | 191 | 565 | 130 | 0 | 66 | 34 |
+| KAG | 951.31 | 2026-10-01 | 191 | 565 | 131 | 0 | 65 | 34 |
 | FinfraG | 958.1 | 2024-02-01 | 175 | 740 | 121 | 0 | 44 | 27 |
 | FinfraV | 958.11 | 2025-01-01 | 153 | 781 | 76 | 0 | 139 | 130 |
 | KKV | 951.311 | 2025-11-25 | 231 | 923 | 134 | 0 | 137 | 107 |
@@ -356,17 +366,27 @@ Consolidated versions as listed by Fedlex on 9 December 2026. The data is in
 | FINMA-PV | 956.161 | 2015-01-01 | 17 | 34 | 0 | 0 | 7 | 2 |
 | AOV | 956.134 | 2020-01-01 | 17 | 72 | 2 | 0 | 21 | 13 |
 | FINMA-PersV | 956.121 | 2015-07-01 | 51 | 152 | 19 | 0 | 2 | 0 |
-| **All** | | | **2,637** | **10,721** | **1,580** | **2** | **1,549** | **1,145** |
+| OffV-FINMA | 952.022.2 | 2026-09-24 | 18 | 80 | 3 | 0 | 16 | 16 |
+| HBEV-FINMA | 952.031.11 | 2025-01-01 | 58 | 185 | 14 | 0 | 54 | 51 |
+| LROV-FINMA | 952.033.11 | 2025-01-01 | 31 | 201 | 32 | 0 | 24 | 21 |
+| KreV-FINMA | 952.033.21 | 2026-10-05 | 157 | 649 | 106 | 0 | 58 | 53 |
+| MarV-FINMA | 952.033.41 | 2025-01-01 | 65 | 301 | 42 | 0 | 45 | 41 |
+| InsV-FINMA | 952.05 | 2025-10-01 | 50 | 214 | 24 | 0 | 90 | 39 |
+| APV-FINMA | 956.161.1 | 2025-04-04 | 52 | 186 | 6 | 0 | 20 | 11 |
+| DatV-FINMA | 956.124 | 2023-09-01 | 15 | 62 | 0 | 0 | 2 | 1 |
+| PDV-FINMA | 956.126 | 2021-10-01 | 26 | 49 | 0 | 0 | 1 | 0 |
+| AVO-FINMA | 961.011.1 | 2024-09-01 | 99 | 437 | 31 | 0 | 74 | 2 |
+| **All** | | | **3,208** | **13,085** | **1,840** | **2** | **1,931** | **1,382** |
 
 The other-act citations break down as follows:
 
 | Citations of other acts | Count |
 | --- | ---: |
-| all | 1,549 |
-| act identified | 1,496 |
-| into the 27 acts, checked in `Gen.CrossRefs` | 1,145 |
+| all | 1,931 |
+| act identified | 1,863 |
+| into the 37 acts, checked in `Gen.CrossRefs` | 1,382 |
 
-The ordinances name 1,081 delegation norms in their preambles and basis
+The ordinances name 1,387 delegation norms in their preambles and basis
 lines. Six do not resolve: the KKV basis lines of Art. 36, 40, 85 and 133
 cite KAG provisions repealed or reworded before 2020, and the KKV-FINMA
 ingress cites an Art. 128 Abs. 2 KAG that does not exist.
@@ -413,22 +433,41 @@ Not yet covered in meaning:
   (Art. 42–135), the Federal Council and the courts (Art. 174–191c);
 - the FIDLEV;
 - most of the KAG and the FinfraV;
-- the FINMA ordinances other than the GwV-FINMA thresholds, and FINMA's
-  circulars, which are outside the collection.
+- the FINMA ordinances other than the GwV-FINMA thresholds.
 
-### FINMA's tasks
+### FINMA's tasks and circulars
 
 `tools/finma_tasks.py` lists every paragraph of the acts and Federal Council
 ordinances that gives FINMA rules to make («Die FINMA regelt …», «erlässt
 …», «legt … fest», «kann … vorsehen») or by which the Federal Council «kann
 die FINMA ermächtigen». Case-by-case powers are left out. For each, it notes
-whether a FINMA ordinance names that article as its legal basis
-(`SwissLaw/Gen/FinmaTasks.lean`, [views](docs/views.html#finma)). 141
-paragraphs give FINMA such a task; FINMA ordinances name 34 of them. None of
-the 50 in the ERV and 26 in the LiqV is named. A paragraph no ordinance names
-is no error: FINMA may act by circular or not use a power at all. The staff
-ordinance is left out of this map: the rules it asks FINMA to make are
-internal staff regulations, which no ordinance names.
+whether a FINMA ordinance or a FINMA circular names that article as its legal
+basis (`SwissLaw/Gen/FinmaTasks.lean`, [views](docs/views.html#finma)).
+141 paragraphs give FINMA such a task: FINMA ordinances name
+84, circulars alone 25 (19 of them
+in the LiqV, by the liquidity circular), and 32 are named by
+neither. A paragraph neither names is no error: a text may rest on it without
+naming it, or FINMA may not use a power at all. The staff ordinance is left
+out of this map: what it asks FINMA to make are internal staff regulations.
+
+The 32 circulars in force are read from FINMA's PDFs
+(`tools/fetch_finma.py`, `tools/circulars.py`). Only their numbers, titles,
+dates, stated legal bases and citations are kept, in
+[data/circulars.json](data/circulars.json); no text. Every citation of the
+acts here is checked against the current version (`SwissLaw/Gen/Circulars.lean`).
+16 do not resolve. Among them:
+
+- FINMA-RS 2025/4, in force since 1 July 2025, names ERV Art. 91 Abs. 3 as a
+  legal basis. Since 1 January 2025 Art. 91 has had no paragraphs.
+- FINMA-RS 2011/2 cites ERV Art. 42 Abs. 2 Bst. a–f, and FINMA-RS 2019/1
+  ERV Art. 76; both changed with the ERV of 1 January 2025.
+- FINMA-RS 2017/5, last amended on 26 June 2024, cites Art. 5a and 5b of the
+  AVO-FINMA. The new AVO-FINMA, adopted the same day, has neither.
+- FINMA-RS 2011/1 cites GwV Art. 2 Abs. 1 Bst. a, which the GwV of
+  1 October 2026 no longer has.
+
+Second readings of the cases the parser cannot settle are in
+[data/circulars-notes.json](data/circulars-notes.json).
 
 ## Project
 

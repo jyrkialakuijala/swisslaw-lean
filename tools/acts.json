@@ -25,5 +25,15 @@
   {"abbrev": "FINMA-GebV",    "sr": "956.122",   "eli": "2008/749",         "version": "2024-03-01", "title": "FINMA-Gebühren- und Abgabeverordnung"},
   {"abbrev": "FINMA-PV",      "sr": "956.161",   "eli": "2014/708",         "version": "2015-01-01", "title": "Finanzmarktprüfverordnung"},
   {"abbrev": "AOV",           "sr": "956.134",   "eli": "2019/765",         "version": "2020-01-01", "title": "Aufsichtsorganisationenverordnung"},
-  {"abbrev": "FINMA-PersV",   "sr": "956.121",   "eli": "2008/748",         "version": "2015-07-01", "title": "FINMA-Personalverordnung"}
+  {"abbrev": "FINMA-PersV",   "sr": "956.121",   "eli": "2008/748",         "version": "2015-07-01", "title": "FINMA-Personalverordnung"},
+  {"abbrev": "OffV-FINMA",    "sr": "952.022.2",  "eli": "2024/138",         "version": "2026-09-24", "title": "Offenlegungsverordnung-FINMA"},
+  {"abbrev": "HBEV-FINMA",    "sr": "952.031.11", "eli": "2024/139",         "version": "2025-01-01", "title": "Handels- und Bankenbuch- und Eigenmittelverordnung-FINMA"},
+  {"abbrev": "LROV-FINMA",    "sr": "952.033.11", "eli": "2024/140",         "version": "2025-01-01", "title": "Leverage-Ratio- und Operationelle-Risiken-Verordnung-FINMA"},
+  {"abbrev": "KreV-FINMA",    "sr": "952.033.21", "eli": "2024/141",         "version": "2026-10-05", "title": "Kreditrisikenverordnung-FINMA"},
+  {"abbrev": "MarV-FINMA",    "sr": "952.033.41", "eli": "2024/142",         "version": "2025-01-01", "title": "Marktrisikenverordnung-FINMA"},
+  {"abbrev": "InsV-FINMA",    "sr": "952.05",     "eli": "2025/557",         "version": "2025-10-01", "title": "Insolvenzverordnung FINMA"},
+  {"abbrev": "APV-FINMA",     "sr": "956.161.1",  "eli": "2024/643",         "version": "2025-04-04", "title": "Aufsichtsprüfverordnung FINMA"},
+  {"abbrev": "DatV-FINMA",    "sr": "956.124",    "eli": "2023/264",         "version": "2023-09-01", "title": "Datenverordnung FINMA"},
+  {"abbrev": "PDV-FINMA",     "sr": "956.126",    "eli": "2021/552",         "version": "2021-10-01", "title": "Personaldatenverordnung FINMA"},
+  {"abbrev": "AVO-FINMA",     "sr": "961.011.1",  "eli": "2024/377",         "version": "2024-09-01", "title": "Versicherungsaufsichtsverordnung FINMA"}
 ]
