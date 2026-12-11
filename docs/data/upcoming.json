@@ -1,0 +1,969 @@
+{
+ "date": "2027-01-01",
+ "note": "The law on this date as Fedlex already lists it, checked like the law in force.",
+ "changes": [
+  {
+   "act": "FINMAG",
+   "sr": "956.1",
+   "now": "2025-04-01",
+   "then": "2027-01-01",
+   "new": false,
+   "articles": 84,
+   "internalFaults": [
+    {
+     "site": "59/1",
+     "text": "Artikel 58 Absatz 1",
+     "fault": "noSubdivision",
+     "new": false
+    },
+    {
+     "site": "61/2",
+     "text": "Artikel 4, 7, 8, 9 Absatz 1 Buchstaben a–e und g–j sowie Absätze 2–5, Art. 10–14, 17–20, 21 Absätze 3 und 4, 53–55, 58 Absatz 2 zweiter Satz, 59 Absätze 2–4",
+     "fault": "noSubdivision",
+     "new": false
+    }
+   ]
+  },
+  {
+   "act": "BankV",
+   "sr": "952.02",
+   "now": "2025-01-01",
+   "then": "2027-01-01",
+   "new": false,
+   "articles": 101,
+   "internalFaults": []
+  },
+  {
+   "act": "ERV",
+   "sr": "952.03",
+   "now": "2025-01-24",
+   "then": "2027-01-01",
+   "new": false,
+   "articles": 232,
+   "internalFaults": []
+  },
+  {
+   "act": "LiqV",
+   "sr": "952.06",
+   "now": "2025-01-01",
+   "then": "2027-01-01",
+   "new": false,
+   "articles": 68,
+   "internalFaults": []
+  },
+  {
+   "act": "GwV-FINMA",
+   "sr": "955.033.0",
+   "now": "2023-01-01",
+   "then": "2027-01-01",
+   "new": false,
+   "articles": 89,
+   "internalFaults": []
+  },
+  {
+   "act": "FinfraV",
+   "sr": "958.11",
+   "now": "2025-01-01",
+   "then": "2027-01-01",
+   "new": false,
+   "articles": 153,
+   "internalFaults": []
+  },
+  {
+   "act": "FINMA-GebV",
+   "sr": "956.122",
+   "now": "2024-03-01",
+   "then": "2027-01-01",
+   "new": false,
+   "articles": 51,
+   "internalFaults": []
+  },
+  {
+   "act": "RVV-FINMA",
+   "sr": "952.034.1",
+   "now": "",
+   "then": "2027-01-01",
+   "new": true,
+   "articles": 34,
+   "internalFaults": []
+  },
+  {
+   "act": "LiqV-FINMA",
+   "sr": "952.061",
+   "now": "",
+   "then": "2027-01-01",
+   "new": true,
+   "articles": 112,
+   "internalFaults": []
+  }
+ ],
+ "crossNew": [],
+ "crossFixed": [],
+ "circularsRepealed": [
+  {
+   "id": "2013/07",
+   "by": "RVV-FINMA",
+   "source": "https://www.finma.ch/en/news/2026/05/20260520-mm-rvv-finma/",
+   "title": "Limitierung gruppeninterner Positionen - Banken",
+   "faultsNow": 0
+  },
+  {
+   "id": "2015/02",
+   "by": "LiqV-FINMA",
+   "source": "https://www.finma.ch/de/news/2026/07/20260707-mm-liqv-finma/",
+   "title": "Liquiditätsrisiken – Banken",
+   "faultsNow": 2
+  },
+  {
+   "id": "2019/01",
+   "by": "RVV-FINMA",
+   "source": "https://www.finma.ch/en/news/2026/05/20260520-mm-rvv-finma/",
+   "title": "Risikoverteilung – Banken",
+   "faultsNow": 2
+  }
+ ],
+ "circularsNew": [],
+ "formalizedGone": [],
+ "formalizedChanged": [
+  {
+   "act": "BankV",
+   "art": "42b",
+   "path": "1",
+   "module": "SwissLaw/BankG/DepositProtection.lean",
+   "formalizedAhead": true
+  },
+  {
+   "act": "BankV",
+   "art": "42b",
+   "path": "2",
+   "module": "SwissLaw/BankG/DepositProtection.lean",
+   "formalizedAhead": true
+  },
+  {
+   "act": "GwV-FINMA",
+   "art": "56",
+   "path": "2",
+   "module": "SwissLaw/GwG/DueDiligence.lean",
+   "formalizedAhead": true
+  }
+ ],
+ "formalizedAhead": {
+  "BankV": [
+   [
+    "42b",
+    "1"
+   ],
+   [
+    "42b",
+    "2"
+   ]
+  ],
+  "ERV": [
+   [
+    "100",
+    "5bis"
+   ],
+   [
+    "100",
+    "5bis/1"
+   ],
+   [
+    "100",
+    "5bis/2"
+   ],
+   [
+    "100",
+    "5quater"
+   ]
+  ],
+  "GwV-FINMA": [
+   [
+    "56",
+    "1"
+   ],
+   [
+    "56",
+    "2"
+   ],
+   [
+    "56",
+    "3"
+   ]
+  ],
+  "LiqV": [
+   [
+    "16",
+    "3bis"
+   ],
+   [
+    "16",
+    "3ter"
+   ]
+  ],
+  "LiqV-FINMA": [
+   [
+    "46",
+    "1/a"
+   ],
+   [
+    "46",
+    "1/b"
+   ],
+   [
+    "46",
+    "1/c"
+   ],
+   [
+    "46",
+    "2"
+   ],
+   [
+    "46",
+    "3/a/1"
+   ],
+   [
+    "46",
+    "3/a/2"
+   ],
+   [
+    "46",
+    "3/b"
+   ],
+   [
+    "47",
+    "1/a"
+   ],
+   [
+    "47",
+    "1/b"
+   ],
+   [
+    "47",
+    "2/a"
+   ],
+   [
+    "47",
+    "2/b"
+   ],
+   [
+    "50",
+    "a"
+   ],
+   [
+    "50",
+    "b"
+   ],
+   [
+    "50",
+    "c"
+   ]
+  ]
+ },
+ "quotesChanged": [
+  {
+   "act": "BankV",
+   "module": "SwissLaw/BankG/DepositProtection.lean",
+   "line": 89,
+   "quote": "Zur Feststellung der Höhe des nach Artikel 37a Absatz 1 BankG privilegierten Betrags der privilegierten Einlagen werden die einzelnen Saldi einschliesslich der aufgelaufenen Zinsen zugunsten der Einlegerin oder des Einlegers addiert."
+  },
+  {
+   "act": "BankV",
+   "module": "SwissLaw/BankG/DepositProtection.lean",
+   "line": 109,
+   "quote": "Hypotheken, Darlehen oder in anderen Konti vorliegende Überzüge … dürfen nicht berücksichtigt werden"
+  },
+  {
+   "act": "GwV-FINMA",
+   "module": "SwissLaw/GwG/DueDiligence.lean",
+   "line": 216,
+   "quote": "Wird die Gesellschaft nicht von den Personen nach Absatz 1 kontrolliert, so muss der Finanzintermediär von der Vertragspartei eine schriftliche Erklärung darüber einholen, wer die Gesellschaft auf andere Weise als Kontrollinhaberin oder als Kontrollinhaber kontrolliert."
+  }
+ ],
+ "tasks": {
+  "now": {
+   "clauses": 141,
+   "namedByOrdinance": 84,
+   "circularOnly": 25,
+   "wholeActOnly": 0,
+   "neither": 32
+  },
+  "then": {
+   "clauses": 144,
+   "namedByOrdinance": 90,
+   "circularOnly": 8,
+   "wholeActOnly": 22,
+   "neither": 24
+  },
+  "moves": [
+   {
+    "act": "BankG",
+    "site": "28a/3",
+    "now": "neither",
+    "then": "wholeAct",
+    "by": [
+     "LiqV-FINMA"
+    ],
+    "sentence": "Die FINMA kann für Kantonalbanken Abweichungen von den Bestimmungen über das Sanierungsverfahren vorsehen, namentlich betreffend die vollständige Herabsetzung des Gesellschaftskapitals sowie Wandlung und Reduktion von Forderungen."
+   },
+   {
+    "act": "ERV",
+    "site": "100/1bis",
+    "now": "neither",
+    "then": "ordinance",
+    "by": [
+     "RVV-FINMA"
+    ],
+    "sentence": "Die FINMA regelt Ausnahmen, soweit dies für eine angemessene Bemessung der Klumpenrisiken und anderer grosser Kreditrisiken im Rahmen der Risikoverteilung erforderlich ist."
+   },
+   {
+    "act": "ERV",
+    "site": "109/6",
+    "now": "absent",
+    "then": "ordinance",
+    "by": [
+     "RVV-FINMA"
+    ],
+    "sentence": "Die FINMA erlässt technische Ausführungsbestimmungen."
+   },
+   {
+    "act": "ERV",
+    "site": "112/1",
+    "now": "circular",
+    "then": "ordinance",
+    "by": [
+     "RVV-FINMA"
+    ],
+    "sentence": "Die FINMA regelt, inwieweit für Banken der Kategorien 4 und 5 nach Anhang 3 BankV Erleichterungen bei der Erfüllung der Risikoverteilungsvorschriften vorgesehen werden können."
+   },
+   {
+    "act": "ERV",
+    "site": "115/3",
+    "now": "neither",
+    "then": "ordinance",
+    "by": [
+     "RVV-FINMA"
+    ],
+    "sentence": "Die FINMA erlässt technische Ausführungsbestimmungen."
+   },
+   {
+    "act": "ERV",
+    "site": "118/1",
+    "now": "neither",
+    "then": "ordinance",
+    "by": [
+     "RVV-FINMA"
+    ],
+    "sentence": "Die FINMA regelt die Berechnung: der Positionen im Handelsbuch;"
+   },
+   {
+    "act": "ERV",
+    "site": "119/3",
+    "now": "circular",
+    "then": "ordinance",
+    "by": [
+     "RVV-FINMA"
+    ],
+    "sentence": "Die FINMA erlässt technische Ausführungsbestimmungen."
+   },
+   {
+    "act": "LiqV",
+    "site": "1/2",
+    "now": "circular",
+    "then": "wholeAct",
+    "by": [
+     "LiqV-FINMA"
+    ],
+    "sentence": "Die FINMA erlässt technische Ausführungsbestimmungen."
+   },
+   {
+    "act": "LiqV",
+    "site": "14/3",
+    "now": "circular",
+    "then": "wholeAct",
+    "by": [
+     "LiqV-FINMA"
+    ],
+    "sentence": "Die FINMA regelt: inwieweit Holdinggesellschaften mit einer Bank als Tochtergesellschaft von der Erfüllung der LCR befreit werden können, wenn die Erfüllung der LCR der Holdinggesellschaft aus aufsichtsrechtlicher Sicht nicht angezeigt ist;"
+   },
+   {
+    "act": "LiqV",
+    "site": "15c/4",
+    "now": "circular",
+    "then": "wholeAct",
+    "by": [
+     "LiqV-FINMA"
+    ],
+    "sentence": "Die FINMA legt die Vorgaben zur Berechnung der Obergrenzen fest."
+   },
+   {
+    "act": "LiqV",
+    "site": "15d",
+    "now": "circular",
+    "then": "wholeAct",
+    "by": [
+     "LiqV-FINMA"
+    ],
+    "sentence": "Die FINMA regelt:"
+   },
+   {
+    "act": "LiqV",
+    "site": "15d/a",
+    "now": "circular",
+    "then": "wholeAct",
+    "by": [
+     "LiqV-FINMA"
+    ],
+    "sentence": "Die FINMA regelt: welche Eigenschaften der HQLA ausschlaggebend dafür sind, damit auch gemäss Stressszenario in einem 30-Tage-Horizont zuverlässig Liquidität beschafft werden kann;"
+   },
+   {
+    "act": "LiqV",
+    "site": "15d/b",
+    "now": "circular",
+    "then": "wholeAct",
+    "by": [
+     "LiqV-FINMA"
+    ],
+    "sentence": "Die FINMA regelt: die operativen Anforderungen, denen die Bewirtschaftung der HQLA genügen muss, damit auch gemäss Stressszenario in einem 30-Tage-Horizont zuverlässig Liquidität beschafft werden kann;"
+   },
+   {
+    "act": "LiqV",
+    "site": "15d/c",
+    "now": "circular",
+    "then": "wholeAct",
+    "by": [
+     "LiqV-FINMA"
+    ],
+    "sentence": "Die FINMA regelt: die Vorgaben für eine angemessene Diversifizierung der HQLA."
+   },
+   {
+    "act": "LiqV",
+    "site": "15e/6",
+    "now": "circular",
+    "then": "wholeAct",
+    "by": [
+     "LiqV-FINMA"
+    ],
+    "sentence": "Die FINMA erlässt technische Ausführungsbestimmungen für besicherte Finanzierungsgeschäfte in Fremdwährungen, in denen die Bank kein Konto bei der entsprechenden ausländischen Zentralbank besitzt."
+   },
+   {
+    "act": "LiqV",
+    "site": "16/3ter",
+    "now": "absent",
+    "then": "wholeAct",
+    "by": [
+     "LiqV-FINMA"
+    ],
+    "sentence": "Die FINMA regelt die Voraussetzungen."
+   },
+   {
+    "act": "LiqV",
+    "site": "17/1",
+    "now": "circular",
+    "then": "wholeAct",
+    "by": [
+     "LiqV-FINMA"
+    ],
+    "sentence": "Die FINMA regelt, unter welchen Bedingungen und in welchem Umfang Banken für die Erfüllung der LCR nach Artikel 14 Absatz 2 Buchstabe b HQLA in Fremdwährungen anrechnen dürfen."
+   },
+   {
+    "act": "LiqV",
+    "site": "17a/3",
+    "now": "circular",
+    "then": "wholeAct",
+    "by": [
+     "LiqV-FINMA"
+    ],
+    "sentence": "Die FINMA regelt: die Konsolidierungsebene, für welche die Ermittlungs- und Überwachungspflicht gilt;"
+   },
+   {
+    "act": "LiqV",
+    "site": "17b/5",
+    "now": "circular",
+    "then": "wholeAct",
+    "by": [
+     "LiqV-FINMA"
+    ],
+    "sentence": "Die FINMA kann für Banken, die den geforderten Erfüllungsgrad unterschreiten, untermonatige Meldungen zur LCR mit einer zeitnahen Einreichungsfrist festlegen und zusätzliche Meldungen zur Liquiditätssituation definieren, die der Dauer und dem Ausmass der LCR-Unterschreitung angemessen sind."
+   },
+   {
+    "act": "LiqV",
+    "site": "17c/1",
+    "now": "circular",
+    "then": "wholeAct",
+    "by": [
+     "LiqV-FINMA"
+    ],
+    "sentence": "Die FINMA bestimmt Form und Inhalt der Formulare für den Nachweis der Erfüllung der LCR (Liquiditätsnachweis)."
+   },
+   {
+    "act": "LiqV",
+    "site": "17d",
+    "now": "circular",
+    "then": "wholeAct",
+    "by": [
+     "LiqV-FINMA"
+    ],
+    "sentence": "Die FINMA kann für Mittelab- und -zuflüsse zwischen einer Muttergesellschaft und den Tochtergesellschaften derselben Finanzgruppe Ab- und Zuflussraten festlegen, die von denjenigen nach den Anhängen 2 und 3 abweichen."
+   },
+   {
+    "act": "LiqV",
+    "site": "17i/4",
+    "now": "circular",
+    "then": "wholeAct",
+    "by": [
+     "LiqV-FINMA"
+    ],
+    "sentence": "Die FINMA erlässt Ausführungsbestimmungen für die Berechnung: in den Fällen, in denen die Restlaufzeit der belasteten Wertpapiere kürzer ist als die Laufzeit des besicherten Finanzierungsgeschäfts;"
+   },
+   {
+    "act": "LiqV",
+    "site": "17m/5",
+    "now": "circular",
+    "then": "wholeAct",
+    "by": [
+     "LiqV-FINMA"
+    ],
+    "sentence": "Die FINMA erlässt Ausführungsbestimmungen zu den Berechnungen nach den Absätzen 3 und 4."
+   },
+   {
+    "act": "LiqV",
+    "site": "17p/1",
+    "now": "neither",
+    "then": "wholeAct",
+    "by": [
+     "LiqV-FINMA"
+    ],
+    "sentence": "Die FINMA bestimmt die voneinander abhängigen Verbindlichkeiten und Forderungen und weiteren Passiva und Aktiva, auf die ein ASF- und ein RSF-Faktor von 0 Prozent angewendet werden darf."
+   },
+   {
+    "act": "LiqV",
+    "site": "17q/1",
+    "now": "neither",
+    "then": "wholeAct",
+    "by": [
+     "LiqV-FINMA"
+    ],
+    "sentence": "Die FINMA bestimmt Form und Inhalt der Formulare für den Nachweis der Erfüllung der NSFR (Finanzierungsnachweis)."
+   },
+   {
+    "act": "LiqV",
+    "site": "25a/3",
+    "now": "neither",
+    "then": "wholeAct",
+    "by": [
+     "LiqV-FINMA"
+    ],
+    "sentence": "Die FINMA legt die Frequenz der Einreichung fest."
+   },
+   {
+    "act": "LiqV",
+    "site": "28/2",
+    "now": "neither",
+    "then": "wholeAct",
+    "by": [
+     "LiqV-FINMA"
+    ],
+    "sentence": "Die FINMA bestimmt die Form der Berichterstattung."
+   },
+   {
+    "act": "LiqV",
+    "site": "28a/4",
+    "now": "absent",
+    "then": "wholeAct",
+    "by": [
+     "LiqV-FINMA"
+    ],
+    "sentence": "Die FINMA regelt, welche Voraussetzungen erfüllt sein müssen, damit die Einreichungspflicht nach Absatz 1 entsteht."
+   }
+  ]
+ },
+ "newActBases": [
+  {
+   "ordinance": "RVV-FINMA",
+   "where": "Ingress",
+   "sr": "952.0",
+   "act": "BankG",
+   "art": "3g",
+   "path": "",
+   "fault": ""
+  },
+  {
+   "ordinance": "RVV-FINMA",
+   "where": "Ingress",
+   "sr": "952.03",
+   "act": "ERV",
+   "art": "100",
+   "path": "1bis",
+   "fault": ""
+  },
+  {
+   "ordinance": "RVV-FINMA",
+   "where": "Ingress",
+   "sr": "952.03",
+   "act": "ERV",
+   "art": "109",
+   "path": "6",
+   "fault": ""
+  },
+  {
+   "ordinance": "RVV-FINMA",
+   "where": "Ingress",
+   "sr": "952.03",
+   "act": "ERV",
+   "art": "111a",
+   "path": "2",
+   "fault": ""
+  },
+  {
+   "ordinance": "RVV-FINMA",
+   "where": "Ingress",
+   "sr": "952.03",
+   "act": "ERV",
+   "art": "112",
+   "path": "1",
+   "fault": ""
+  },
+  {
+   "ordinance": "RVV-FINMA",
+   "where": "Ingress",
+   "sr": "952.03",
+   "act": "ERV",
+   "art": "115",
+   "path": "3",
+   "fault": ""
+  },
+  {
+   "ordinance": "RVV-FINMA",
+   "where": "Ingress",
+   "sr": "952.03",
+   "act": "ERV",
+   "art": "118",
+   "path": "1",
+   "fault": ""
+  },
+  {
+   "ordinance": "RVV-FINMA",
+   "where": "Ingress",
+   "sr": "952.03",
+   "act": "ERV",
+   "art": "119",
+   "path": "3",
+   "fault": ""
+  },
+  {
+   "ordinance": "RVV-FINMA",
+   "where": "Ingress",
+   "sr": "952.03",
+   "act": "ERV",
+   "art": "119",
+   "path": "4",
+   "fault": ""
+  },
+  {
+   "ordinance": "RVV-FINMA",
+   "where": "Ingress",
+   "sr": "954.1",
+   "act": "FINIG",
+   "art": "46",
+   "path": "5",
+   "fault": ""
+  },
+  {
+   "ordinance": "RVV-FINMA",
+   "where": "Art. 1",
+   "sr": "952.03",
+   "act": "ERV",
+   "art": "109",
+   "path": "1/a",
+   "fault": ""
+  },
+  {
+   "ordinance": "RVV-FINMA",
+   "where": "Art. 1",
+   "sr": "952.03",
+   "act": "ERV",
+   "art": "109",
+   "path": "6",
+   "fault": ""
+  },
+  {
+   "ordinance": "RVV-FINMA",
+   "where": "Art. 2",
+   "sr": "952.03",
+   "act": "ERV",
+   "art": "109",
+   "path": "1/a",
+   "fault": ""
+  },
+  {
+   "ordinance": "RVV-FINMA",
+   "where": "Art. 2",
+   "sr": "952.03",
+   "act": "ERV",
+   "art": "109",
+   "path": "6",
+   "fault": ""
+  },
+  {
+   "ordinance": "RVV-FINMA",
+   "where": "Art. 3",
+   "sr": "952.03",
+   "act": "ERV",
+   "art": "109",
+   "path": "1/c",
+   "fault": ""
+  },
+  {
+   "ordinance": "RVV-FINMA",
+   "where": "Art. 3",
+   "sr": "952.03",
+   "act": "ERV",
+   "art": "109",
+   "path": "6",
+   "fault": ""
+  },
+  {
+   "ordinance": "RVV-FINMA",
+   "where": "Art. 3",
+   "sr": "952.03",
+   "act": "ERV",
+   "art": "110",
+   "path": "",
+   "fault": ""
+  },
+  {
+   "ordinance": "RVV-FINMA",
+   "where": "Art. 7",
+   "sr": "952.03",
+   "act": "ERV",
+   "art": "118",
+   "path": "1/a",
+   "fault": ""
+  },
+  {
+   "ordinance": "RVV-FINMA",
+   "where": "Art. 8",
+   "sr": "952.03",
+   "act": "ERV",
+   "art": "118",
+   "path": "1/a",
+   "fault": ""
+  },
+  {
+   "ordinance": "RVV-FINMA",
+   "where": "Art. 9",
+   "sr": "952.03",
+   "act": "ERV",
+   "art": "118",
+   "path": "1/a",
+   "fault": ""
+  },
+  {
+   "ordinance": "RVV-FINMA",
+   "where": "Art. 10",
+   "sr": "952.03",
+   "act": "ERV",
+   "art": "118",
+   "path": "1/a",
+   "fault": ""
+  },
+  {
+   "ordinance": "RVV-FINMA",
+   "where": "Art. 11",
+   "sr": "952.03",
+   "act": "ERV",
+   "art": "118",
+   "path": "1/a",
+   "fault": ""
+  },
+  {
+   "ordinance": "RVV-FINMA",
+   "where": "Art. 12",
+   "sr": "952.03",
+   "act": "ERV",
+   "art": "118",
+   "path": "1/a",
+   "fault": ""
+  },
+  {
+   "ordinance": "RVV-FINMA",
+   "where": "Art. 13",
+   "sr": "952.03",
+   "act": "ERV",
+   "art": "118",
+   "path": "1/a",
+   "fault": ""
+  },
+  {
+   "ordinance": "RVV-FINMA",
+   "where": "Art. 14",
+   "sr": "952.03",
+   "act": "ERV",
+   "art": "119",
+   "path": "3/b",
+   "fault": ""
+  },
+  {
+   "ordinance": "LiqV-FINMA",
+   "where": "Ingress",
+   "sr": "952.0",
+   "act": "BankG",
+   "art": "",
+   "path": "",
+   "fault": ""
+  },
+  {
+   "ordinance": "LiqV-FINMA",
+   "where": "Ingress",
+   "sr": "952.06",
+   "act": "LiqV",
+   "art": "",
+   "path": "",
+   "fault": ""
+  },
+  {
+   "ordinance": "LiqV-FINMA",
+   "where": "Ingress",
+   "sr": "954.1",
+   "act": "FINIG",
+   "art": "",
+   "path": "",
+   "fault": ""
+  },
+  {
+   "ordinance": "LiqV-FINMA",
+   "where": "Art. 3",
+   "sr": "952.06",
+   "act": "LiqV",
+   "art": "6",
+   "path": "2",
+   "fault": ""
+  },
+  {
+   "ordinance": "LiqV-FINMA",
+   "where": "Art. 4",
+   "sr": "952.06",
+   "act": "LiqV",
+   "art": "6",
+   "path": "3",
+   "fault": ""
+  }
+ ],
+ "languages": {
+  "summary": {
+   "FINMAG": {
+    "FRA": {
+     "articles": 84,
+     "differences": 0
+    },
+    "ITA": {
+     "articles": 84,
+     "differences": 0
+    }
+   },
+   "BankV": {
+    "FRA": {
+     "articles": 101,
+     "differences": 0
+    },
+    "ITA": {
+     "articles": 101,
+     "differences": 0
+    }
+   },
+   "ERV": {
+    "FRA": {
+     "articles": 232,
+     "differences": 0
+    },
+    "ITA": {
+     "articles": 232,
+     "differences": 0
+    }
+   },
+   "LiqV": {
+    "FRA": {
+     "articles": 68,
+     "differences": 0
+    },
+    "ITA": {
+     "articles": 68,
+     "differences": 3
+    }
+   },
+   "GwV-FINMA": {
+    "FRA": {
+     "articles": 89,
+     "differences": 0
+    },
+    "ITA": {
+     "articles": 89,
+     "differences": 0
+    }
+   },
+   "FinfraV": {
+    "FRA": {
+     "articles": 153,
+     "differences": 0
+    },
+    "ITA": {
+     "articles": 153,
+     "differences": 0
+    }
+   },
+   "FINMA-GebV": {
+    "FRA": {
+     "articles": 51,
+     "differences": 0
+    },
+    "ITA": {
+     "articles": 51,
+     "differences": 0
+    }
+   },
+   "RVV-FINMA": {
+    "FRA": {
+     "articles": 34,
+     "differences": 0
+    },
+    "ITA": {
+     "articles": 34,
+     "differences": 0
+    }
+   },
+   "LiqV-FINMA": {
+    "FRA": {
+     "articles": 112,
+     "differences": 0
+    },
+    "ITA": {
+     "articles": 112,
+     "differences": 0
+    }
+   }
+  },
+  "differences": [
+   {
+    "act": "LiqV",
+    "lang": "ITA",
+    "art": "15b",
+    "path": "1/a/4",
+    "what": "subdivision missing in ITA"
+   },
+   {
+    "act": "LiqV",
+    "lang": "ITA",
+    "art": "15b",
+    "path": "1/a/5",
+    "what": "subdivision missing in ITA"
+   },
+   {
+    "act": "LiqV",
+    "lang": "ITA",
+    "art": "15b",
+    "path": "1/a/tab",
+    "what": "subdivision only in ITA"
+   }
+  ]
+ }
+}

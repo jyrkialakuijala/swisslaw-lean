@@ -35,14 +35,16 @@ def text_of(a):
     return " ".join(w for _, w, _ in a.texts)
 
 
-def compare_languages(acts):
+def compare_languages(acts, version=None):
+    """With `version` (act → date), the cached later versions <abbrev>[.LANG]@<date>.xml."""
     rows, summary = [], {}
     for act in acts:
         ab = act["abbrev"]
-        de = structure(CACHE / f"{ab}.xml")
+        at = f"@{version[ab]}" if version else ""
+        de = structure(CACHE / f"{ab}{at}.xml")
         summary[ab] = {}
         for lang in ("FRA", "ITA"):
-            p = CACHE / f"{ab}.{lang}.xml"
+            p = CACHE / f"{ab}.{lang}{at}.xml"
             if not p.exists():
                 continue
             other = structure(p)
@@ -93,8 +95,7 @@ def compare_versions(acts):
     diffs = {}
     for act in acts:
         ab = act["abbrev"]
-        olds = sorted(CACHE.glob(f"{ab}@*.xml"))
-        chain = [(p.stem.split("@")[1], p) for p in olds] + [(act["version"], CACHE / f"{ab}.xml")]
+        chain = g.earlier_versions(act) + [(act["version"], CACHE / f"{ab}.xml")]
         steps = []
         for (d0, p0), (d1, p1) in zip(chain, chain[1:]):
             a, b = structure(p0), structure(p1)

@@ -1,6 +1,7 @@
 import SwissLaw.Money
 import SwissLaw.Gen.BankG
 import SwissLaw.Gen.BankV
+import SwissLaw.Gen.Upcoming.BankV
 
 /-!
 # Einlagenschutz — Art. 37a–37jbis BankG, Art. 42a–44 BankV
@@ -18,6 +19,9 @@ Three layers of protection for depositors of a failing bank:
 
 The balances, the liquid assets available, the maximum FINMA sets under
 Art. 37b Abs. 2, and the total of secured deposits in the system are inputs.
+
+From 1 January 2027 the BankV of that date determines the balances differently
+(Art. 42b): the last section formalizes that version next to the one in force.
 -/
 
 namespace SwissLaw.BankG
@@ -432,5 +436,92 @@ theorem depositProtection_provisions_in_force :
        ("42c", "2/f"), ("42c", "3"), ("42c", "4"), ("42d", "2"), ("42f", ""), ("42h", "2"),
        ("42i", "2"), ("44", "2")] = true := by
   constructor <;> decide +kernel
+
+/-! ## From 1 January 2027: determining the balances (Art. 42b BankV)
+
+The BankV of 1 January 2027 rewrites Art. 42b. The amount is fixed at the
+time of the protective measure or the bankruptcy, interest owed by the
+depositor, fees and the withholding tax now reduce each balance, and the bar on
+netting covers every other claim of the bank. -/
+
+/-- One account holding a privileged deposit, at the time of the protective
+measure or the bankruptcy.
+
+**Art. 42b Abs. 1 BankV (version of 1 January 2027).** «Die Höhe des
+privilegierten Betrags wird bestimmt, indem für die privilegierten Einlagen die
+einzelnen Saldi im Zeitpunkt der Anordnung einer Schutzmassnahme nach Artikel 26
+Absatz 1 Buchstaben e–h BankG oder des Bankenkonkurses ermittelt und diese Saldi
+addiert werden. Für die Ermittlung der Saldi werden die Soll- und Habenzinsen
+und die Gebühren berücksichtigt und eine allfällige Verrechnungssteuer
+abgezogen.» -/
+structure Balance2027 where
+  /-- The booked balance, before interest and fees. -/
+  booked : CHF
+  /-- Interest in favour of the depositor (*Habenzinsen*). -/
+  creditInterest : CHF := 0
+  /-- Interest owed by the depositor on this account (*Sollzinsen*). -/
+  debitInterest : CHF := 0
+  fees : CHF := 0
+  /-- The withholding tax on the credit interest, if any. -/
+  withholdingTax : CHF := 0
+  deriving Repr
+
+/-- The balance of one account. Reading adopted: an account that ends overdrawn
+counts as zero. Its debit may not reduce the other balances, by Abs. 2:
+«Hypotheken, Darlehen, in anderen Konti vorliegende Überzüge und andere
+Forderungen zugunsten der Bank dürfen nicht verrechnet werden». -/
+def Balance2027.saldo (b : Balance2027) : CHF :=
+  b.booked + b.creditInterest - b.debitInterest - b.fees - b.withholdingTax
+
+/-- The privileged amount at Swiss offices from 1 January 2027. -/
+def privilegedSwiss2027 (h : Holder) (kind : DepositorKind) (bs : List Balance2027) : CHF :=
+  if h == .licensedBank && kind.eligible then capped (sumCHF (bs.map Balance2027.saldo)) else 0
+
+private theorem sumCHF_map_le {α : Type} (f g : α → CHF) (hfg : ∀ x, f x ≤ g x) :
+    ∀ l : List α, sumCHF (l.map f) ≤ sumCHF (l.map g)
+  | [] => Nat.le_refl _
+  | x :: xs => by
+    have := sumCHF_map_le f g hfg xs
+    have := hfg x
+    simp only [sumCHF, List.map_cons, List.foldr_cons] at *
+    omega
+
+/-- **Never more than before.** For the same accounts, the amount of 2027 is at
+most the amount under the version in force, which adds the accrued interest in
+the depositor's favour and nothing else. -/
+theorem privilegedSwiss2027_le (h : Holder) (k : DepositorKind) (bs : List Balance2027) :
+    privilegedSwiss2027 h k bs ≤
+      ({ kind := k, swissBalances := bs.map (fun b => b.booked + b.creditInterest) } : Creditor).privilegedSwiss h := by
+  have hs := sumCHF_map_le Balance2027.saldo (fun b => b.booked + b.creditInterest)
+    (fun b => by unfold Balance2027.saldo; omega) bs
+  unfold privilegedSwiss2027 Creditor.privilegedSwiss Creditor.privilegedHere capped
+  dsimp only
+  split <;> omega
+
+/-- **No netting, from 2027 too**: a further account, even an overdrawn one,
+never lowers the privileged amount. -/
+theorem privilegedSwiss2027_mono (h : Holder) (k : DepositorKind) (bs more : List Balance2027) :
+    privilegedSwiss2027 h k bs ≤ privilegedSwiss2027 h k (bs ++ more) := by
+  unfold privilegedSwiss2027 capped
+  simp only [List.map_append, sumCHF_append]
+  split <;> omega
+
+-- 99 000 francs booked with 1 000 francs of interest: 100 000 under the version
+-- in force. From 2027 the withholding tax of 35 percent on the interest, 350
+-- francs, is deducted: 99 650.
+#guard ({ kind := .ordinary, swissBalances := [99000 + 1000] } : Creditor).privilegedSwiss
+    .licensedBank == 100000
+#guard privilegedSwiss2027 .licensedBank .ordinary
+    [{ booked := 99000, creditInterest := 1000, withholdingTax := 350 }] == 99650
+-- An account overdrawn by fees and debit interest counts as zero; it does not
+-- reduce the 60 000 on the other account.
+#guard privilegedSwiss2027 .licensedBank .ordinary
+    [{ booked := 60000 }, { booked := 100, debitInterest := 400, fees := 50 }] == 60000
+
+/-- The provisions of 2027 formalized here are in force in the generated
+structure of the BankV of 1 January 2027. -/
+theorem depositProtection_provisions_2027 :
+    Gen.Upcoming.BankV.act.allInForce [("42b", "1"), ("42b", "2")] = true := by
+  decide +kernel
 
 end SwissLaw.BankG

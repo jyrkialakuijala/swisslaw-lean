@@ -843,6 +843,47 @@ async function main() {
           el("div", {}, el("b", {}, `FINMA-RS ${x.id}, ${f.at}`), ` cites «${f.text}»`),
           el("div", { class: "by" }, `Imprecise, not failing: Art. ${f.art} ${f.act} has letter ${f.path} in Abs. ${f.paragraphs.join(" and Abs. ")}; the paragraph is left out.`)))));
     },
+    // ------------------------------------------------------------ 9. the law ahead
+    async upcoming() {
+      const u = await load("upcoming");
+      const row = (cells, th) => el("tr", {}, ...cells.map((v) => el(th ? "th" : "td", {}, v instanceof Node ? v : String(v))));
+      const long = (iso) => new Date(iso + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+      $("u-date").textContent = long(u.date);
+      $("u-changes").replaceChildren(el("table", { class: "data" },
+        row(["Act", "SR", "In force now", "From", "Articles", "Its own citations that fail"], true),
+        ...u.changes.map((c) => row([c.act, c.sr, c.new ? "not yet" : c.now, c.then, c.articles,
+          c.internalFaults.length ? c.internalFaults.map((f) => `Art. ${f.site} «${f.text.length > 40 ? f.text.slice(0, 40) + "…" : f.text}»` + (f.new ? " (new)" : " (fails today too)")).join("; ") : "none"]))));
+      const lang = Object.entries(u.languages.summary).flatMap(([a, v]) => Object.entries(v).filter(([, x]) => x.differences).map(([l, x]) => `${a} ${l === "FRA" ? "French" : "Italian"}: ${x.differences}`));
+      const items = [
+        [u.crossNew.length, "citations between the acts that resolve today and will not", u.crossNew.map((x) => `${x.site} «${x.text}» → Art. ${x.art} ${x.path} ${x.act}`)],
+        [u.circularsNew.length, "citations in the circulars that stay in force that will no longer resolve", u.circularsNew.map((x) => `FINMA-RS ${x.circular}, ${x.at}: «${x.text}» ${x.act}`)],
+        [u.formalizedGone.length, "formalized provisions that will be repealed", u.formalizedGone.map((x) => `Art. ${x.art} ${x.path} ${x.act} (${x.module})`)],
+        [u.formalizedChanged.length, "formalized provisions that will be reworded; see below", []],
+        [u.quotesChanged.length, "quotations in the Lean modules that the new texts no longer contain (they quote the version in force)", u.quotesChanged.map((x) => `${x.module}:${x.line} (${x.act})`)],
+        [lang.length, (lang.length === 1 ? "act whose" : "acts whose") + " French or Italian structure differs from the German", lang],
+      ];
+      $("u-summary").replaceChildren(...items.map(([n, what, list]) => el("div", { class: "task" },
+        el("div", {}, el("b", {}, n ? String(n) : "None"), " " + what + "."),
+        ...(list.length ? [el("div", { class: "by" }, list.join("; "))] : []))));
+      const path = (p) => p ? " " + p.split("/").map((s, i) => /^\d/.test(s) ? (i ? "Ziff. " : "Abs. ") + s : "Bst. " + s).join(" ") : "";
+      $("u-formal").replaceChildren(...(u.formalizedChanged.length ? u.formalizedChanged.map((x) => el("div", { class: "task" },
+        el("div", {}, el("b", {}, `Art. ${x.art}${path(x.path)} ${x.act}`), `, formalized in ${x.module}`),
+        el("div", { class: "by" }, x.formalizedAhead ? "The module formalizes the new wording too, checked against the version of " + long(u.date) + "." : "The new wording is not formalized yet.")))
+        : [el("p", { class: "mute" }, "None.")]));
+      const t = u.tasks;
+      const k = [["namedByOrdinance", "named by a FINMA ordinance"], ["circularOnly", "by a circular only"], ["wholeActOnly", "by an ordinance resting on the whole act"], ["neither", "by neither"]];
+      $("u-tasks").replaceChildren(el("table", { class: "data" }, row(["Paragraphs giving FINMA rules to make", "Today", long(u.date)], true),
+        row(["all", t.now.clauses, t.then.clauses]), ...k.map(([f, l]) => row([l, t.now[f] ?? 0, t.then[f] ?? 0]))));
+      const word = { ordinance: "an ordinance", circular: "a circular only", wholeAct: "an ordinance on the whole act", neither: "neither", absent: "not in the act" };
+      $("u-moves").replaceChildren(el("details", {}, el("summary", {}, `${t.moves.length} paragraphs that change place`),
+        ...t.moves.map((m) => el("div", { class: "task" },
+          el("div", {}, el("b", {}, `Art. ${m.site.split("/")[0]}${path(m.site.split("/").slice(1).join("/"))} ${m.act}`), `: ${word[m.now]} → ${word[m.then]}` + (m.by.length ? ` (${m.by.join(", ")})` : "")),
+          el("div", {}, el("q", {}, m.sentence))))));
+      $("u-circ").replaceChildren(...u.circularsRepealed.map((c) => el("div", { class: "task" },
+        el("div", {}, el("b", {}, `FINMA-RS ${c.id}`), ` ${c.title}: replaced by the ${c.by}`),
+        el("div", { class: "by" }, el("a", { href: c.source, rel: "noopener" }, "FINMA's announcement"),
+          c.faultsNow ? `; ${c.faultsNow} of its citations do not resolve today` : ""))));
+    },
   };
 
   function niceStep(max) {

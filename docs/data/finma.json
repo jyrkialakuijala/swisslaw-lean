@@ -29,7 +29,8 @@
 "circulars": [
 "2008/14",
 "2025/01"
-]
+],
+"wholeAct": []
 },
 {
 "act": "FINMAG",
@@ -39,7 +40,8 @@
 "sentence": "Er kann die FINMA ermächtigen, Ausführungsbestimmungen zu technischen Angelegenheiten zu erlassen.",
 "text": "Der Bundesrat bestimmt Grundzüge und Inhalt der laufenden Aufsicht. Er trägt dabei der unterschiedlichen Grösse und dem unterschiedlichen Geschäftsrisiko der Beaufsichtigten Rechnung. Er kann die FINMA ermächtigen, Ausführungsbestimmungen zu technischen Angelegenheiten zu erlassen.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "FINMAG",
@@ -49,7 +51,8 @@
 "sentence": "Der Bundesrat kann die FINMA ermächtigen, in Belangen von beschränkter Tragweite, namentlich in vorwiegend technischen Angelegenheiten, Ausführungsbestimmungen zu diesem Gesetz und zu den Finanzmarktgesetzen zu erlassen.",
 "text": "Der Bundesrat kann die FINMA ermächtigen, in Belangen von beschränkter Tragweite, namentlich in vorwiegend technischen Angelegenheiten, Ausführungsbestimmungen zu diesem Gesetz und zu den Finanzmarktgesetzen zu erlassen.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "BankG",
@@ -66,7 +69,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "BankG",
@@ -86,7 +90,8 @@
 "circulars": [
 "2013/07",
 "2025/04"
-]
+],
+"wholeAct": []
 },
 {
 "act": "BankG",
@@ -106,7 +111,8 @@
 "circulars": [
 "2013/07",
 "2025/04"
-]
+],
+"wholeAct": []
 },
 {
 "act": "BankG",
@@ -122,7 +128,8 @@
 "2015/02",
 "2019/02",
 "2025/04"
-]
+],
+"wholeAct": []
 },
 {
 "act": "BankG",
@@ -145,7 +152,8 @@
 "exact": false
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "BankG",
@@ -155,7 +163,8 @@
 "sentence": "Die FINMA kann für Kantonalbanken Abweichungen von den Bestimmungen über das Sanierungsverfahren vorsehen, namentlich betreffend die vollständige Herabsetzung des Gesellschaftskapitals sowie Wandlung und Reduktion von Forderungen.",
 "text": "Die FINMA kann für Kantonalbanken Abweichungen von den Bestimmungen über das Sanierungsverfahren vorsehen, namentlich betreffend die vollständige Herabsetzung des Gesellschaftskapitals sowie Wandlung und Reduktion von Forderungen. Sie berücksichtigt dabei insbesondere Massnahmen, die der Kanton zur Sanierung der Bank trifft.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "BankG",
@@ -172,7 +181,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "BankV",
@@ -200,7 +210,8 @@
 "2019/02",
 "2023/01",
 "2026/01"
-]
+],
+"wholeAct": []
 },
 {
 "act": "BankV",
@@ -228,7 +239,8 @@
 "2019/02",
 "2023/01",
 "2026/01"
-]
+],
+"wholeAct": []
 },
 {
 "act": "BankV",
@@ -245,7 +257,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "BankV",
@@ -264,7 +277,8 @@
 ],
 "circulars": [
 "2008/14"
-]
+],
+"wholeAct": []
 },
 {
 "act": "BankV",
@@ -281,7 +295,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "BankV",
@@ -298,7 +313,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "BankV",
@@ -315,7 +331,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "BankV",
@@ -340,7 +357,8 @@
 ],
 "circulars": [
 "2025/04"
-]
+],
+"wholeAct": []
 },
 {
 "act": "BankV",
@@ -365,7 +383,8 @@
 ],
 "circulars": [
 "2025/04"
-]
+],
+"wholeAct": []
 },
 {
 "act": "BankV",
@@ -390,7 +409,8 @@
 ],
 "circulars": [
 "2025/04"
-]
+],
+"wholeAct": []
 },
 {
 "act": "BankV",
@@ -415,7 +435,8 @@
 ],
 "circulars": [
 "2025/04"
-]
+],
+"wholeAct": []
 },
 {
 "act": "BankV",
@@ -425,7 +446,8 @@
 "sentence": "Im Rahmen der Sanierung legt die FINMA bankenspezifisch entsprechend der konkreten Entwicklung der Sanierung fest, ab welchem Zeitpunkt die Bank die Anforderungen gemäss Konzept erfüllen muss.",
 "text": "Systemrelevante Banken müssen die Vorbereitungshandlungen nach Artikel 42g Buchstaben a und b nicht vornehmen. Stattdessen müssen sie ein Konzept erstellen, das darlegt, wie sie beim Scheitern einer Sanierung die Anforderungen nach Artikel 42g Buchstaben a und b erfüllen können. Im Rahmen der Sanierung legt die FINMA bankenspezifisch entsprechend der konkreten Entwicklung der Sanierung fest, ab welchem Zeitpunkt die Bank die Anforderungen gemäss Konzept erfüllen muss. Sie berücksichtigt dabei das Geschäftsmodell und die Liquiditätssituation der Bank sowie die Anzahl der betroffenen Einlegerinnen und Einleger.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "BankV",
@@ -435,7 +457,8 @@
 "sentence": "Die FINMA regelt die Einzelheiten.",
 "text": "Die Banken können in den ersten beiden Geschäftsjahren nach Inkrafttreten dieser Verordnung die Wertberichtigungen gemäss Artikel 27 Absatz 1 als Gesamt- oder Teilbetrag global als Minusposition in den Aktiven ausweisen. Die FINMA regelt die Einzelheiten.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -494,7 +517,8 @@
 "exact": false
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -553,7 +577,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -606,7 +631,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -623,7 +649,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -635,7 +662,8 @@
 "by": [],
 "circulars": [
 "2025/04"
-]
+],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -652,7 +680,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -671,7 +700,8 @@
 ],
 "circulars": [
 "2025/04"
-]
+],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -724,7 +754,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -753,7 +784,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -782,7 +814,8 @@
 "exact": false
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -847,7 +880,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -924,7 +958,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -961,7 +996,8 @@
 ],
 "circulars": [
 "2025/04"
-]
+],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -971,7 +1007,8 @@
 "sentence": "Die FINMA kann entsprechende Ausführungsbestimmungen erlassen.",
 "text": "Zusätzlich zu der Begrenzung nach Absatz 1 am Schwellenwert 1 kann eine Bank Schuldinstrumente zur Verlusttragung bei Insolvenzmassnahmen nach Artikel 33 Absatz 1bis bis zu 5 Prozent des harten Kernkapitals halten, ohne diese von eigenen Eigenkapitalbestandteilen abzuziehen. Die FINMA kann entsprechende Ausführungsbestimmungen erlassen.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -988,7 +1025,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1000,7 +1038,8 @@
 "by": [],
 "circulars": [
 "2025/04"
-]
+],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1035,7 +1074,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1045,7 +1085,8 @@
 "sentence": "Die FINMA kann technische Ausführungsbestimmungen erlassen zur Berechnung des Kreditäquivalents im Fall einer gesetzlichen oder vertraglichen Verrechnung nach Artikel 61 Absatz 1 Buchstabe a, an der mehr als zwei Parteien beteiligt sind.",
 "text": "Die FINMA kann technische Ausführungsbestimmungen erlassen zur Berechnung des Kreditäquivalents im Fall einer gesetzlichen oder vertraglichen Verrechnung nach Artikel 61 Absatz 1 Buchstabe a, an der mehr als zwei Parteien beteiligt sind.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1064,7 +1105,8 @@
 ],
 "circulars": [
 "2019/01"
-]
+],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1081,7 +1123,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1098,7 +1141,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1115,7 +1159,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1132,7 +1177,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1149,7 +1195,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1172,7 +1219,8 @@
 "exact": false
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1207,7 +1255,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1230,7 +1279,8 @@
 "exact": false
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1253,7 +1303,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1276,7 +1327,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1305,7 +1357,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1334,7 +1387,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1357,7 +1411,8 @@
 "exact": false
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1374,7 +1429,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1403,7 +1459,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1420,7 +1477,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1437,7 +1495,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1454,7 +1513,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1471,7 +1531,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1494,7 +1555,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1523,7 +1585,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1546,7 +1609,8 @@
 "exact": false
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1593,7 +1657,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1610,7 +1675,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1627,7 +1693,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1644,7 +1711,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1654,7 +1722,8 @@
 "sentence": "Die FINMA regelt Ausnahmen, soweit dies für eine angemessene Bemessung der Klumpenrisiken und anderer grosser Kreditrisiken im Rahmen der Risikoverteilung erforderlich ist.",
 "text": "Sie stützt sich für die Meldungen auf den gemäss den Rechnungslegungsvorschriften der FINMA erstellten Abschluss. Die FINMA regelt Ausnahmen, soweit dies für eine angemessene Bemessung der Klumpenrisiken und anderer grosser Kreditrisiken im Rahmen der Risikoverteilung erforderlich ist.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1667,7 +1736,8 @@
 "circulars": [
 "2013/07",
 "2025/04"
-]
+],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1677,7 +1747,8 @@
 "sentence": "Die FINMA erlässt technische Ausführungsbestimmungen.",
 "text": "Die Positionswerte für Wertpapierfinanzierungsgeschäfte, die im Banken- oder im Handelsbuch gehalten werden, sind nach dem einfachen oder dem umfassenden Ansatz (Art. 62) zu berechnen; Modellansätze dürfen nicht verwendet werden. Die FINMA erlässt technische Ausführungsbestimmungen. Sie richtet sich dabei nach dem Basler Mindeststandard zu grossen Risiken (LEX).",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1687,7 +1758,8 @@
 "sentence": "Die FINMA regelt die Berechnung: der Positionen im Handelsbuch;",
 "text": "Die FINMA regelt die Berechnung: der Positionen im Handelsbuch; der Positionen gegenüber zentralen Gegenparteien; der Positionen bei gedeckten Schuldverschreibungen; der Positionen bei kollektiven Kapitalanlagen, Verbriefungen und anderen Investmentstrukturen; sonstiger Positionen.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "ERV",
@@ -1699,7 +1771,8 @@
 "by": [],
 "circulars": [
 "2019/01"
-]
+],
+"wholeAct": []
 },
 {
 "act": "LiqV",
@@ -1711,7 +1784,8 @@
 "by": [],
 "circulars": [
 "2015/02"
-]
+],
+"wholeAct": []
 },
 {
 "act": "LiqV",
@@ -1723,7 +1797,8 @@
 "by": [],
 "circulars": [
 "2015/02"
-]
+],
+"wholeAct": []
 },
 {
 "act": "LiqV",
@@ -1735,7 +1810,8 @@
 "by": [],
 "circulars": [
 "2015/02"
-]
+],
+"wholeAct": []
 },
 {
 "act": "LiqV",
@@ -1747,7 +1823,8 @@
 "by": [],
 "circulars": [
 "2015/02"
-]
+],
+"wholeAct": []
 },
 {
 "act": "LiqV",
@@ -1759,7 +1836,8 @@
 "by": [],
 "circulars": [
 "2015/02"
-]
+],
+"wholeAct": []
 },
 {
 "act": "LiqV",
@@ -1771,7 +1849,8 @@
 "by": [],
 "circulars": [
 "2015/02"
-]
+],
+"wholeAct": []
 },
 {
 "act": "LiqV",
@@ -1783,7 +1862,8 @@
 "by": [],
 "circulars": [
 "2015/02"
-]
+],
+"wholeAct": []
 },
 {
 "act": "LiqV",
@@ -1795,7 +1875,8 @@
 "by": [],
 "circulars": [
 "2015/02"
-]
+],
+"wholeAct": []
 },
 {
 "act": "LiqV",
@@ -1807,7 +1888,8 @@
 "by": [],
 "circulars": [
 "2015/02"
-]
+],
+"wholeAct": []
 },
 {
 "act": "LiqV",
@@ -1819,7 +1901,8 @@
 "by": [],
 "circulars": [
 "2015/02"
-]
+],
+"wholeAct": []
 },
 {
 "act": "LiqV",
@@ -1831,7 +1914,8 @@
 "by": [],
 "circulars": [
 "2015/02"
-]
+],
+"wholeAct": []
 },
 {
 "act": "LiqV",
@@ -1843,7 +1927,8 @@
 "by": [],
 "circulars": [
 "2015/02"
-]
+],
+"wholeAct": []
 },
 {
 "act": "LiqV",
@@ -1855,7 +1940,8 @@
 "by": [],
 "circulars": [
 "2015/02"
-]
+],
+"wholeAct": []
 },
 {
 "act": "LiqV",
@@ -1872,7 +1958,8 @@
 "exact": false
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "LiqV",
@@ -1889,7 +1976,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "LiqV",
@@ -1901,7 +1989,8 @@
 "by": [],
 "circulars": [
 "2015/02"
-]
+],
+"wholeAct": []
 },
 {
 "act": "LiqV",
@@ -1913,7 +2002,8 @@
 "by": [],
 "circulars": [
 "2015/02"
-]
+],
+"wholeAct": []
 },
 {
 "act": "LiqV",
@@ -1923,7 +2013,8 @@
 "sentence": "Die FINMA bestimmt die voneinander abhängigen Verbindlichkeiten und Forderungen, auf die ein ASF- und ein RSF-Faktor von 0 Prozent angewendet werden darf.",
 "text": "Die FINMA bestimmt die voneinander abhängigen Verbindlichkeiten und Forderungen, auf die ein ASF- und ein RSF-Faktor von 0 Prozent angewendet werden darf. Sie berücksichtigt dabei die internationalen Entwicklungen.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "LiqV",
@@ -1933,7 +2024,8 @@
 "sentence": "Die FINMA bestimmt Form und Inhalt der Formulare für den Nachweis der Erfüllung der NSFR (Finanzierungsnachweis).",
 "text": "Die FINMA bestimmt Form und Inhalt der Formulare für den Nachweis der Erfüllung der NSFR (Finanzierungsnachweis). Sie kann für Banken der Kategorien 4 und 5 nach Anhang 3 BankV Erleichterungen vorsehen.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "LiqV",
@@ -1945,7 +2037,8 @@
 "by": [],
 "circulars": [
 "2025/04"
-]
+],
+"wholeAct": []
 },
 {
 "act": "LiqV",
@@ -1957,7 +2050,8 @@
 "by": [],
 "circulars": [
 "2025/04"
-]
+],
+"wholeAct": []
 },
 {
 "act": "LiqV",
@@ -1969,7 +2063,8 @@
 "by": [],
 "circulars": [
 "2025/04"
-]
+],
+"wholeAct": []
 },
 {
 "act": "LiqV",
@@ -1981,7 +2076,8 @@
 "by": [],
 "circulars": [
 "2025/04"
-]
+],
+"wholeAct": []
 },
 {
 "act": "LiqV",
@@ -1998,7 +2094,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "LiqV",
@@ -2008,7 +2105,8 @@
 "sentence": "Die FINMA legt die Frequenz der Einreichung fest.",
 "text": "Die Banken reichen der FINMA regelmässig die für die Beurteilung der Liquiditätsrisiken nach Artikel 25 Absatz 1 notwendige Dokumentation ein. Die FINMA legt die Frequenz der Einreichung fest. Aktualisierungen sind ausserhalb der festgelegten Frequenz einzureichen, wenn Veränderungen eine Überarbeitung notwendig machen oder wenn die FINMA dies verlangt.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "LiqV",
@@ -2018,7 +2116,8 @@
 "sentence": "Die FINMA bestimmt die Form der Berichterstattung.",
 "text": "Die FINMA bestimmt die Form der Berichterstattung.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "GwG",
@@ -2035,7 +2134,8 @@
 "exact": false
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "FINIG",
@@ -2054,7 +2154,8 @@
 ],
 "circulars": [
 "2025/04"
-]
+],
+"wholeAct": []
 },
 {
 "act": "FINIG",
@@ -2071,7 +2172,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "KAG",
@@ -2081,7 +2183,8 @@
 "sentence": "Der Bundesrat kann die FINMA ermächtigen, die Zerlegung oder die Zusammenlegung von Aktien einer Aktienkategorie anzuordnen.",
 "text": "Der Bundesrat kann die FINMA ermächtigen, die Zerlegung oder die Zusammenlegung von Aktien einer Aktienkategorie anzuordnen.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "KAG",
@@ -2098,7 +2201,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "KAG",
@@ -2115,7 +2219,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "KAG",
@@ -2132,7 +2237,8 @@
 "exact": false
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "KAG",
@@ -2142,7 +2248,8 @@
 "sentence": "Die FINMA regelt die Einzelheiten.",
 "text": "Der Bundesrat bestimmt den Prozentsatz. Die FINMA regelt die Einzelheiten.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "KAG",
@@ -2165,7 +2272,8 @@
 "exact": false
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "KAG",
@@ -2212,7 +2320,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "KAG",
@@ -2295,7 +2404,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "FinfraG",
@@ -2314,7 +2424,8 @@
 ],
 "circulars": [
 "2018/02"
-]
+],
+"wholeAct": []
 },
 {
 "act": "FinfraG",
@@ -2324,7 +2435,8 @@
 "sentence": "Er kann die FINMA ermächtigen, im Einvernehmen mit der Elektrizitätskommission in Belangen von beschränkter Tragweite, namentlich in vorwiegend technischen Angelegenheiten, Bestimmungen zu erlassen.",
 "text": "Er kann die FINMA ermächtigen, im Einvernehmen mit der Elektrizitätskommission in Belangen von beschränkter Tragweite, namentlich in vorwiegend technischen Angelegenheiten, Bestimmungen zu erlassen.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "FinfraG",
@@ -2334,7 +2446,8 @@
 "sentence": "Er kann die FINMA ermächtigen, die Anforderungen nach Absatz 2 aufzustellen, soweit dies erforderlich ist, um technologiespezifischen Risiken Rechnung tragen zu können.",
 "text": "Er kann die FINMA ermächtigen, die Anforderungen nach Absatz 2 aufzustellen, soweit dies erforderlich ist, um technologiespezifischen Risiken Rechnung tragen zu können.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "FinfraG",
@@ -2357,7 +2470,8 @@
 "exact": false
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "FinfraG",
@@ -2367,7 +2481,8 @@
 "sentence": "Die FINMA regelt, welche Derivate über einen Handelsplatz oder ein Handelssystem nach Artikel 112 Absatz 1 gehandelt werden müssen.",
 "text": "Die FINMA regelt, welche Derivate über einen Handelsplatz oder ein Handelssystem nach Artikel 112 Absatz 1 gehandelt werden müssen. Sie berücksichtigt dabei: den Grad von deren rechtlicher und operationeller Standardisierung; deren Liquidität; deren Handelsvolumen; die Verfügbarkeit von Preisbildungsinformationen in der jeweiligen Kategorie; die mit ihnen verbundenen Gegenparteirisiken.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "FinfraG",
@@ -2377,7 +2492,8 @@
 "sentence": "Die FINMA bestimmt die Positionslimiten für die einzelnen Warenderivate.",
 "text": "Die FINMA bestimmt die Positionslimiten für die einzelnen Warenderivate.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "FinfraG",
@@ -2550,7 +2666,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "FinfraG",
@@ -2723,7 +2840,8 @@
 "exact": false
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "FinfraG",
@@ -2926,7 +3044,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "FinfraV",
@@ -2945,7 +3064,8 @@
 ],
 "circulars": [
 "2008/04"
-]
+],
+"wholeAct": []
 },
 {
 "act": "FinfraV",
@@ -2955,7 +3075,8 @@
 "sentence": "Die FINMA kann die Einzelheiten dieser Meldungen regeln.",
 "text": "Die FINMA kann die Einzelheiten dieser Meldungen regeln.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "FinfraV",
@@ -2965,7 +3086,8 @@
 "sentence": "Die FINMA regelt die technischen Kriterien, die der Modellansatz oder das Marktmodell erfüllen muss.",
 "text": "Finanzielle Gegenparteien, die einen von der FINMA genehmigten Marktrisiko-Modellansatz nach Artikel 88 der ERV für die Berechnung der nach Risiko gewichteten Positionen oder ein von der FINMA genehmigtes Marktmodell nach den Artikeln 50a–50d der Aufsichtsverordnung vom 9. November 2005 zur Berechnung der Solvabilität im Rahmen des Schweizer Solvenztest (SST) verwenden, können die Ersteinschusszahlung gestützt darauf berechnen, solange sich kein international harmonisiertes, branchenweit anerkanntes Standardmodell etabliert hat. Die FINMA regelt die technischen Kriterien, die der Modellansatz oder das Marktmodell erfüllen muss.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "KKV",
@@ -2975,7 +3097,8 @@
 "sentence": "Die FINMA kann den Inhalt des Fondsvertrags unter Berücksichtigung der internationalen Entwicklungen konkretisieren.",
 "text": "Die FINMA kann den Inhalt des Fondsvertrags unter Berücksichtigung der internationalen Entwicklungen konkretisieren.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "KKV",
@@ -2985,7 +3108,8 @@
 "sentence": "Die FINMA regelt die Einzelheiten.",
 "text": "Die FINMA regelt die Einzelheiten.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "KKV",
@@ -2995,7 +3119,8 @@
 "sentence": "Die FINMA regelt die Einzelheiten.",
 "text": "Die Fondsleitung und die SICAV dürfen für die Verwaltung der kollektiven Kapitalanlagen Tochtergesellschaften einsetzen, deren ausschliesslicher Zweck das Halten von Anlagen für die kollektive Kapitalanlage ist. Die FINMA regelt die Einzelheiten.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "KKV",
@@ -3005,7 +3130,8 @@
 "sentence": "Die FINMA regelt die Einzelheiten.",
 "text": "Die SICAV darf bewegliches und unbewegliches Vermögen erwerben, das für die unmittelbare Ausübung ihrer betrieblichen Tätigkeit unerlässlich ist. Die FINMA regelt die Einzelheiten.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "KKV",
@@ -3015,7 +3141,8 @@
 "sentence": "Die FINMA kann die für einen Effektenfonds zulässigen Anlagen nach dem jeweils geltenden Recht der Europäischen Gemeinschaften konkretisieren.",
 "text": "Die FINMA kann die für einen Effektenfonds zulässigen Anlagen nach dem jeweils geltenden Recht der Europäischen Gemeinschaften konkretisieren.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "KKV",
@@ -3025,7 +3152,8 @@
 "sentence": "Die FINMA regelt die Einzelheiten.",
 "text": "Die FINMA regelt die Einzelheiten.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "KKV",
@@ -3035,7 +3163,8 @@
 "sentence": "Die FINMA regelt die Einzelheiten zu den Anforderungen an die Sicherheiten.",
 "text": "Werden Forderungen aus OTC-Geschäften durch Sicherheiten in Form von liquiden Aktiva abgesichert, so werden diese Forderungen bei der Berechnung des Gegenparteirisikos nicht berücksichtigt. Die FINMA regelt die Einzelheiten zu den Anforderungen an die Sicherheiten. Sie trägt dabei den internationalen Standards Rechnung.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "KKV",
@@ -3045,7 +3174,8 @@
 "sentence": "Die FINMA kann die Einzelheiten regeln.",
 "text": "Die FINMA kann die Einzelheiten regeln.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "KKV",
@@ -3055,7 +3185,8 @@
 "sentence": "Die FINMA regelt die Einzelheiten betreffend die Organisation und die Pflichten des Vertreters ausländischer kollektiver Kapitalanlagen.",
 "text": "Die FINMA regelt die Einzelheiten betreffend die Organisation und die Pflichten des Vertreters ausländischer kollektiver Kapitalanlagen.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "KKV",
@@ -3065,7 +3196,8 @@
 "sentence": "Die FINMA kann insbesondere für die folgenden Dokumente regeln, in welcher Form sie ihr zuzustellen sind: Bewilligungs- und Genehmigungsgesuche nach den Artikeln 13 und 15 KAG sowie dazugehörige Dokumente;",
 "text": "Die FINMA kann insbesondere für die folgenden Dokumente regeln, in welcher Form sie ihr zuzustellen sind: Bewilligungs- und Genehmigungsgesuche nach den Artikeln 13 und 15 KAG sowie dazugehörige Dokumente; Prospekte und Basisinformationsblätter; Meldungen von Änderungen nach Artikel 16 KAG sowie dazugehörige Dokumente; Jahres- und Halbjahresberichte.",
 "by": [],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "FINIV",
@@ -3082,7 +3214,8 @@
 "exact": false
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "FINIV",
@@ -3123,7 +3256,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "FINIV",
@@ -3158,7 +3292,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "FINIV",
@@ -3193,7 +3328,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "FINIV",
@@ -3210,7 +3346,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "FINIV",
@@ -3231,7 +3368,8 @@
 "2017/01",
 "2019/02",
 "2023/01"
-]
+],
+"wholeAct": []
 },
 {
 "act": "FINIV",
@@ -3250,7 +3388,8 @@
 ],
 "circulars": [
 "2008/04"
-]
+],
+"wholeAct": []
 },
 {
 "act": "FINMA-PV",
@@ -3297,7 +3436,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 },
 {
 "act": "FINMA-PV",
@@ -3314,7 +3454,8 @@
 "exact": true
 }
 ],
-"circulars": []
+"circulars": [],
+"wholeAct": []
 }
 ],
 "otherBases": [

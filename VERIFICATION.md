@@ -95,8 +95,13 @@ The second reading is by the same kind of reader as the first, not by a lawyer. 
 
 - That a formal model is the right reading of the statute. The models adopt readings, and each one is stated in its docstring. Theorems prove properties of the model.
 - The classification of norm kinds in `SwissLaw/Gen/Norms.lean`. It is mechanical, from the wording, and serves as an index, not as a claim.
-- External citations whose act could not be identified (68 of 1,931).
+- External citations whose act could not be identified (65 of 1,931).
 - The list of FINMA's rule-making tasks (`tools/finma_tasks.py`). It is a pattern over the wording; every paragraph it lists is quoted in the views so that it can be judged, but a task worded otherwise («obliegt der FINMA», a passive form not covered) is missed.
+- The law of 2027 is the law as Fedlex lists it today. A version not yet in
+  force can still be corrected or republished before that date. The index of
+  act names (`.cache/sr-index.json`) is that of today plus the two new FINMA
+  ordinances: an act repealed by 2027 still counts as known. Which circulars
+  are repealed comes from FINMA's announcements, not from a register.
 - The reading of FINMA's circulars. Their text comes from PDF by
   `pdftotext`; nine circulars have no margin numbers in the text layer, so
   their citations are located by page. A citation the parser cannot settle

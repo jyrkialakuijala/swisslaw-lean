@@ -1,6 +1,6 @@
 #!/bin/sh
 # Regenerate everything derived from the Fedlex XML, in dependency order.
-# Needs the cache: python3 -I tools/fetch.py (and --lang FRA, --lang ITA, --history 3
+# Needs the cache: python3 -I tools/fetch.py (and --lang FRA, --lang ITA, --history 3, --upcoming
 # for the language and version comparisons). Then run lake build and tools/audit.sh.
 set -e
 cd "$(dirname "$0")/.."
@@ -11,6 +11,7 @@ python3 -I tools/norms.py           # rules layer                       → Swis
 python3 -I tools/findings.py        # findings record                   → SwissLaw/Gen/Findings.lean
 python3 -I tools/circulars.py       # FINMA circulars: bases, citations → SwissLaw/Gen/Circulars.lean
 python3 -I tools/finma_tasks.py     # FINMA's tasks and its ordinances  → SwissLaw/Gen/FinmaTasks.lean
+python3 -I tools/upcoming.py        # the law of tools/upcoming.json    → SwissLaw/Gen/Upcoming*.lean
 for a in $(python3 -I -c "import json; print(' '.join(x['abbrev'] for x in json.load(open('tools/acts.json'))))"); do
   python3 -I tools/totext.py "$a" > /dev/null
 done

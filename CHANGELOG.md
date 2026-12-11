@@ -3,6 +3,40 @@
 Versions are tagged in git. Each names the consolidated versions of the source
 texts it was built from (`tools/acts.json`).
 
+## v0.5.0 — 2026-12-11
+
+**The law on 1 January 2027** (`tools/upcoming.py`, `tools/upcoming.json`,
+`SwissLaw/Gen/Upcoming.lean`, `SwissLaw/Gen/Upcoming/`, `sources/upcoming/`,
+the «1 January 2027» tab of `views.html`). The versions of 2027 of the FINMAG,
+BankV, ERV, LiqV, GwV-FINMA, FinfraV and FINMA-GebV, and the new RVV-FINMA and
+LiqV-FINMA, are generated and checked like the law in force and compared with
+it: no citation that resolves today fails, no formalized provision is
+repealed, three are reworded. FINMA circulars 2013/7, 2015/2 and 2019/1 are
+marked as repealed on that date. `tools/fetch.py --upcoming` fetches the XML.
+
+**Formalized for 2027:** BankV Art. 42b (the balances of privileged deposits),
+GwV-FINMA Art. 56 Abs. 2 (doubts about control), ERV Art. 100 Abs. 5bis
+(large positions towards banks), and the new module
+`SwissLaw.LiqV.StableDeposits` (LiqV Art. 16 Abs. 3bis–3ter, LiqV-FINMA
+Art. 46, 47, 50). Each is checked against the text of 2027 and sits next to
+the version in force.
+
+**BV** updated to the version of 8 March 2026 (Art. 99 Abs. 1bis and 2bis:
+the franc and the supply of cash). The project had used the version of
+3 March 2024 (CORRECTIONS.md).
+
+**Resolver:** a cited title that runs past the window read after a citation
+(«… der Verordnung der FINMA vom 6. März 2024 über die Kreditrisiken der
+Banken und Wertpapierhäuser (KreV-FINMA)») is now kept whole up to its
+parenthesis; MarV-FINMA Art. 10 Abs. 2 Bst. b is identified as citing the
+KreV-FINMA. FINMA's task map recognises an ordinance resting on an act as a
+whole.
+
+**Golden numbers:** subdivisions 13,085 → 13,087, amendment events 1,375 →
+1,376, external citations identified 1,863 → 1,866, citations into the acts
+1,382 → 1,385; new: the counts of the law of 2027. The 99 findings are
+unchanged.
+
 ## v0.4.0 — 2026-12-11
 
 Sources added: OffV-FINMA 2026-09-24; HBEV-FINMA 2025-01-01; LROV-FINMA

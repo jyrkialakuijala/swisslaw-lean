@@ -1,0 +1,48 @@
+{
+ "date": "2027-01-01",
+ "note": "The law as it will stand on this date: the versions Fedlex already lists for the project's acts, and acts adopted but not yet in force. Checked by tools/upcoming.py.",
+ "versions": {
+  "FINMAG": "2027-01-01",
+  "BankV": "2027-01-01",
+  "ERV": "2027-01-01",
+  "LiqV": "2027-01-01",
+  "GwV-FINMA": "2027-01-01",
+  "FinfraV": "2027-01-01",
+  "FINMA-GebV": "2027-01-01"
+ },
+ "new": [
+  {
+   "abbrev": "RVV-FINMA",
+   "sr": "952.034.1",
+   "eli": "2026/247",
+   "version": "2027-01-01",
+   "title": "Risikoverteilungsverordnung-FINMA",
+   "fullTitle": "Verordnung der FINMA vom 8. Mai 2026 über die Risikoverteilung der Banken und Wertpapierhäuser (RVV-FINMA)"
+  },
+  {
+   "abbrev": "LiqV-FINMA",
+   "sr": "952.061",
+   "eli": "2026/383",
+   "version": "2027-01-01",
+   "title": "Liquiditätsverordnung-FINMA",
+   "fullTitle": "Verordnung der FINMA vom 24. Juni 2026 über die Liquidität der Banken und Wertpapierhäuser (LiqV-FINMA)"
+  }
+ ],
+ "repealedCirculars": [
+  {
+   "id": "2013/07",
+   "by": "RVV-FINMA",
+   "source": "https://www.finma.ch/en/news/2026/05/20260520-mm-rvv-finma/"
+  },
+  {
+   "id": "2019/01",
+   "by": "RVV-FINMA",
+   "source": "https://www.finma.ch/en/news/2026/05/20260520-mm-rvv-finma/"
+  },
+  {
+   "id": "2015/02",
+   "by": "LiqV-FINMA",
+   "source": "https://www.finma.ch/de/news/2026/07/20260707-mm-liqv-finma/"
+  }
+ ]
+}

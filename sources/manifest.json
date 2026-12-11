@@ -3,11 +3,11 @@
   "abbrev": "BV",
   "sr": "101",
   "eli": "https://fedlex.data.admin.ch/eli/cc/1999/404",
-  "version": "2024-03-03",
+  "version": "2026-03-08",
   "language": "de",
-  "file": "SR-101-BV-de-20240303.txt",
-  "sha256": "bc85b260265b2ff00e62a0688727129880002832a5f755766b984c56b9f34990",
-  "xmlSha256": "4dda9c5f9121594214bce34bb8a3549c289d778fb4f6d0d769176d7950dfe328"
+  "file": "SR-101-BV-de-20260308.txt",
+  "sha256": "2be1f5738b5557ca26af05430d7da0cc2787fa833ecca2515bcbd5f409f25e02",
+  "xmlSha256": "f48642e1e67de38aace68de0a77430d57e0961cd532211d0c2c98d6ba5b3e35c"
  },
  {
   "abbrev": "FINMAG",

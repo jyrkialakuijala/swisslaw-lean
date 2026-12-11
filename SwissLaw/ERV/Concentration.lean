@@ -1,4 +1,5 @@
 import SwissLaw.ERV.Capital
+import SwissLaw.Gen.Upcoming.ERV
 
 /-!
 # Risikoverteilung — Klumpenrisiken (Art. 95–103, 109, 111a, 113, 136 ERV)
@@ -524,6 +525,93 @@ theorem concentration_provisions_in_force :
        ("109", "3"), ("111a", "3"), ("112", "2/h"), ("113", "1"), ("113", "2/a"),
        ("113", "2/b"), ("113", "2/c"), ("136", "1"), ("136", "1bis"), ("136", "2/a"),
        ("136", "2/b"), ("136", "3"), ("136", "4")] = true := by
+  decide +kernel
+
+/-! ## From 1 January 2027: large positions towards banks (Art. 100 Abs. 5bis ERV)
+
+**Art. 100 Abs. 5bis ERV (version of 1 January 2027).** «Die Bank hat der FINMA
+zusätzlich zu den Meldungen nach den Absätzen 4 und 5 grosse Gesamtpositionen
+gegenüber Gegenparteien, die Banken oder Holdinggesellschaften nach Artikel 4
+Absatz 1 Buchstabe b BankV sind, zu melden. Zu melden sind die folgenden
+Gesamtpositionen, die mindestens 10 Millionen Franken oder mindestens 4 Prozent
+des nach den Artikeln 31–40 korrigierten anrechenbaren Kernkapitals der
+meldepflichtigen Bank betragen: 1. gegenüber inländischen Gegenparteien: alle;
+2. gegenüber ausländischen Gegenparteien: die zehn grössten beziehungsweise,
+wenn die meldepflichtige Bank eine systemrelevante Bank ist, die zwanzig
+grössten.» -/
+
+/-- A Gesamtposition towards a bank or a financial holding company. Under
+Abs. 5quater a bank that belongs to a mixed group counts up to its highest
+bank or holding entity; that aggregation is an input. -/
+structure InterbankPosition where
+  counterparty : String
+  domestic : Bool
+  amount : CHF
+  deriving DecidableEq, Repr
+
+/-- The threshold of Abs. 5bis. Reading adopted: the Kernkapital is that of
+Art. 95 Abs. 1, without the narrowing of Art. 136 Abs. 1, which applies to the
+upper limits. -/
+def interbankLarge (b : Bank) (x : CHF) : Bool :=
+  decide (10000000 ≤ x) || decide (atLeastRate x b.tier1 400)
+
+/-- Ziff. 2: ten foreign positions, twenty for a systemically important bank. -/
+def foreignQuota (b : Bank) : Nat := if b.systemic then 20 else 10
+
+/-- What Abs. 5bis asks the bank to report: every large domestic position,
+and the largest foreign ones. Among foreign positions of equal size the order
+of the input decides (*assessment*). -/
+def interbankReport2027 (b : Bank) (ps : List InterbankPosition) : List InterbankPosition :=
+  let large := ps.filter (fun p => interbankLarge b p.amount)
+  large.filter (·.domestic) ++
+    ((large.filter (fun p => !p.domestic)).mergeSort (fun p q => q.amount ≤ p.amount)).take (foreignQuota b)
+
+/-- Ziff. 1: every large domestic position is reported. -/
+theorem domestic_reported (b : Bank) (ps : List InterbankPosition) (p : InterbankPosition)
+    (hp : p ∈ ps) (hd : p.domestic = true) (hl : interbankLarge b p.amount = true) :
+    p ∈ interbankReport2027 b ps := by
+  simp [interbankReport2027, List.mem_append, List.mem_filter, hp, hd, hl]
+
+/-- Only large positions are reported. -/
+theorem reported_large (b : Bank) (ps : List InterbankPosition) (p : InterbankPosition)
+    (h : p ∈ interbankReport2027 b ps) : interbankLarge b p.amount = true := by
+  simp only [interbankReport2027, List.mem_append] at h
+  rcases h with h | h
+  · simp only [List.mem_filter] at h; exact h.1.2
+  · have h' := List.mem_of_mem_take h
+    rw [(List.mergeSort_perm _ _).mem_iff] at h'
+    simp only [List.mem_filter] at h'; exact h'.1.2
+
+/-- Ziff. 2: at most ten foreign positions, twenty for a systemically important
+bank. -/
+theorem foreign_reported_le (b : Bank) (ps : List InterbankPosition) :
+    ((interbankReport2027 b ps).filter (fun p => !p.domestic)).length ≤ foreignQuota b := by
+  simp only [interbankReport2027, List.filter_append, List.length_append]
+  have h0 : ((ps.filter (fun p => interbankLarge b p.amount)).filter (·.domestic)).filter
+      (fun p => !p.domestic) = [] := by
+    apply List.filter_eq_nil_iff.mpr
+    intro a ha
+    simp only [List.mem_filter] at ha
+    simp [ha.2]
+  rw [h0, List.length_nil, Nat.zero_add]
+  exact Nat.le_trans (List.length_filter_le _ _) (List.length_take_le _ _)
+
+-- Bank G, category 3, Kernkapital CHF 200 million: the threshold is 8 million
+-- (4 %); a domestic position of 9 million is reported, one of 7 million is not.
+private def bankG : Bank := { category := .c3, systemic := false, tier1 := 200000000, tier1UsedGoneConcern := 0 }
+#guard (interbankReport2027 bankG [⟨"Bank H", true, 9000000⟩, ⟨"Bank I", true, 7000000⟩]).map
+    (·.counterparty) == ["Bank H"]
+-- Twelve large foreign positions: the ten largest are reported.
+#guard ((interbankReport2027 bankG ((List.range 12).map fun i =>
+    ⟨s!"Bank F{i}", false, 20000000 + i⟩)).map (·.amount)).length == 10
+#guard (interbankReport2027 bankG ((List.range 12).map fun i =>
+    ⟨s!"Bank F{i}", false, 20000000 + i⟩)).all (·.amount ≥ 20000002)
+
+/-- The provisions of 2027 formalized here are in force in the generated
+structure of the ERV of 1 January 2027. -/
+theorem concentration_provisions_2027 :
+    Gen.Upcoming.ERV.act.allInForce
+      [("100", "5bis"), ("100", "5bis/1"), ("100", "5bis/2"), ("100", "5quater")] = true := by
   decide +kernel
 
 end SwissLaw.ERV.Concentration

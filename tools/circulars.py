@@ -167,8 +167,7 @@ def check():
     parsed = {a["abbrev"]: g.parse_act(g.CACHE / f"{a['abbrev']}.xml") for a in acts}
     history = {}   # act → [(version, articles)], oldest first, from the cached earlier versions
     for a in acts:
-        hv = sorted(g.CACHE.glob(f"{a['abbrev']}@*.xml"))
-        history[a["abbrev"]] = [(f.stem.split("@")[1], g.parse_act(f)) for f in hv]
+        history[a["abbrev"]] = [(v, g.parse_act(f)) for v, f in g.earlier_versions(a)]
     notes = json.loads(NOTES.read_text()) if NOTES.exists() else {}
 
     def last_resolved(tgt, target, sub):

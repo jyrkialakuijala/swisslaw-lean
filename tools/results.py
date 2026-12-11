@@ -40,16 +40,21 @@ def manifest(acts):
 
 
 def check():
-    m = json.loads((ROOT / "sources" / "manifest.json").read_text())
-    bad = [e["file"] for e in m if sha(ROOT / "sources" / e["file"]) != e["sha256"]]
-    listed = {e["file"] for e in m}
-    extra = [p.name for p in (ROOT / "sources").glob("*.txt") if p.name not in listed]
-    for b in bad:
-        print(f"manifest: {b} does not match its SHA-256")
-    for x in extra:
-        print(f"manifest: {x} is not listed")
-    print(f"manifest: {len(m) - len(bad)} of {len(m)} source texts match")
-    sys.exit(1 if bad or extra else 0)
+    failed = False
+    for d, what in ((ROOT / "sources", "source texts"), (ROOT / "sources" / "upcoming", "texts of later versions")):
+        if not (d / "manifest.json").exists():
+            continue
+        m = json.loads((d / "manifest.json").read_text())
+        bad = [e["file"] for e in m if sha(d / e["file"]) != e["sha256"]]
+        listed = {e["file"] for e in m}
+        extra = [p.name for p in d.glob("*.txt") if p.name not in listed]
+        for b in bad:
+            print(f"manifest: {b} does not match its SHA-256")
+        for x in extra:
+            print(f"manifest: {x} is not listed")
+        print(f"manifest: {len(m) - len(bad)} of {len(m)} {what} match")
+        failed |= bool(bad or extra)
+    sys.exit(1 if failed else 0)
 
 
 def circulars_counts():
@@ -59,6 +64,18 @@ def circulars_counts():
     cs = json.loads(p.read_text())["circulars"]
     return {"circulars": len(cs), "bases": sum(len(c["bases"]) for c in cs),
             "faults": sum(len(c["faults"]) for c in cs), "imprecise": sum(len(c["imprecise"]) for c in cs)}
+
+
+def upcoming_counts():
+    p = DOCS / "upcoming.json"
+    if not p.exists():
+        return {}
+    u = json.loads(p.read_text())
+    return {"date": u["date"], "acts": len(u["changes"]),
+            "crossNew": len(u["crossNew"]), "circularsNew": len(u["circularsNew"]),
+            "formalizedGone": len(u["formalizedGone"]), "formalizedChanged": len(u["formalizedChanged"]),
+            "formalizedChangedAhead": sum(x["formalizedAhead"] for x in u["formalizedChanged"]),
+            "tasks": u["tasks"]["then"]}
 
 
 def finma_counts():
@@ -105,6 +122,7 @@ def main():
                      for ab, a in json.loads((ROOT / "docs" / "data" / "norms.json").read_text())["acts"].items()},
         "circulars": circulars_counts(),
         "finmaTasks": finma_counts(),
+        "upcoming": upcoming_counts(),
         # Kept apart on purpose: never add these into one number.
         "findings": {b: {f: fam[(f, b)] for f in ["reference", "numbering", "wording", "logic", "outdated"]}
                      for b in ["proved", "mechanical", "reading"]},

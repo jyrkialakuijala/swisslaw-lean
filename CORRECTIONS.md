@@ -3,6 +3,15 @@
 Errors found in published work, and errors caught before publication by the
 project's own checks. Newest first.
 
+## 2026-12-11 (v0.5.0)
+
+- **The BV was out of date.** v0.1.0 to v0.4.0 used the BV of 3 March 2024;
+  the version of 8 March 2026, which adds Art. 99 Abs. 1bis and 2bis (the
+  franc, the supply of cash), had been in force for nine months. No formalized
+  provision and no finding is affected. Fetching every act's versions for the
+  2027 check found it: `tools/fetch.py --upcoming` now reports every version in
+  force that is newer than the one used, and fails.
+
 ## 2026-12-11 (v0.4.0)
 
 ### In v0.3.0

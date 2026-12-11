@@ -90,6 +90,8 @@ disagrees.
 - a diagram of the revision routes of Art. 192–195 BV;
 - FINMA's rule-making tasks, the FINMA ordinances and circulars that name them,
   and the citations in the circulars that do not resolve (see
+  below);
+- the law on 1 January 2027: what the versions already published change (see
   below).
 
 [`docs/findings.html`](docs/findings.html) walks through the findings one at a
@@ -145,7 +147,8 @@ The Federal Council ordinances above them (KKV, FINIV) and FINMA's framework
 (the ordinance to the FINMAG, FINMA-GebV, FINMA-PV, AOV) are included too. «FINMAG-V», «FINMA-PersV», «APV-FINMA», «DatV-FINMA» and
 «PDV-FINMA» are this project's labels for ordinances without an official
 abbreviation. The RVV-FINMA (risk diversification) and LiqV-FINMA (liquidity)
-come into force on 1 January 2027. The pension regulation of FINMA's staff is
+come into force on 1 January 2027; they are checked with the law of that date
+(«The law on 1 January 2027» below). The pension regulation of FINMA's staff is
 in the collection only by reference, as a PDF.
 
 FINMA's circulars (*Rundschreiben*) are not law and not in the federal
@@ -339,7 +342,7 @@ Consolidated versions as listed by Fedlex on 9 December 2026. The data is in
 
 | Act | SR | Version | Articles | Subdivisions | Internal citations | Failing | Citations of other acts | into the 37 acts |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| BV | 101 | 2024-03-03 | 232 | 832 | 40 | 0 | 4 | 0 |
+| BV | 101 | 2026-03-08 | 232 | 834 | 40 | 0 | 4 | 0 |
 | FINMAG | 956.1 | 2025-04-01 | 82 | 321 | 40 | 2 | 28 | 10 |
 | BankG | 952.0 | 2026-10-01 | 117 | 433 | 58 | 0 | 66 | 3 |
 | BankV | 952.02 | 2025-01-01 | 101 | 416 | 46 | 0 | 126 | 110 |
@@ -370,21 +373,21 @@ Consolidated versions as listed by Fedlex on 9 December 2026. The data is in
 | HBEV-FINMA | 952.031.11 | 2025-01-01 | 58 | 185 | 14 | 0 | 54 | 51 |
 | LROV-FINMA | 952.033.11 | 2025-01-01 | 31 | 201 | 32 | 0 | 24 | 21 |
 | KreV-FINMA | 952.033.21 | 2026-10-05 | 157 | 649 | 106 | 0 | 58 | 53 |
-| MarV-FINMA | 952.033.41 | 2025-01-01 | 65 | 301 | 42 | 0 | 45 | 41 |
+| MarV-FINMA | 952.033.41 | 2025-01-01 | 65 | 301 | 42 | 0 | 45 | 44 |
 | InsV-FINMA | 952.05 | 2025-10-01 | 50 | 214 | 24 | 0 | 90 | 39 |
 | APV-FINMA | 956.161.1 | 2025-04-04 | 52 | 186 | 6 | 0 | 20 | 11 |
 | DatV-FINMA | 956.124 | 2023-09-01 | 15 | 62 | 0 | 0 | 2 | 1 |
 | PDV-FINMA | 956.126 | 2021-10-01 | 26 | 49 | 0 | 0 | 1 | 0 |
 | AVO-FINMA | 961.011.1 | 2024-09-01 | 99 | 437 | 31 | 0 | 74 | 2 |
-| **All** | | | **3,208** | **13,085** | **1,840** | **2** | **1,931** | **1,382** |
+| **All** | | | **3,208** | **13,087** | **1,840** | **2** | **1,931** | **1,385** |
 
 The other-act citations break down as follows:
 
 | Citations of other acts | Count |
 | --- | ---: |
 | all | 1,931 |
-| act identified | 1,863 |
-| into the 37 acts, checked in `Gen.CrossRefs` | 1,382 |
+| act identified | 1,866 |
+| into the 37 acts, checked in `Gen.CrossRefs` | 1,385 |
 
 The ordinances name 1,387 delegation norms in their preambles and basis
 lines. Six do not resolve: the KKV basis lines of Art. 36, 40, 85 and 133
@@ -403,13 +406,14 @@ ingress cites an Art. 128 Abs. 2 KAG that does not exist.
 | `SwissLaw.Time` | working days, Easter, holidays, the end and suspension of time limits (Art. 44–46 BGG, paraphrased; Art. 110 Abs. 3 BV) |
 | `SwissLaw.BV.*` | Art. 1, 136–145, 148–159, 165, 175, 192–195: cantons, political rights, majorities, the Federal Assembly, referendums, revision and its routes, logic findings |
 | `SwissLaw.BankG.Licence` | BankG Art. 1–2, BankV Art. 3–6: licence classification, the 20 depositors and the fintech limit of CHF 100 million |
-| `SwissLaw.BankG.DepositProtection` | BankG Art. 37a–37j: the CHF 100 000 privilege, payouts, the system commitment |
+| `SwissLaw.BankG.DepositProtection` | BankG Art. 37a–37j: the CHF 100 000 privilege, payouts, the system commitment; BankV Art. 42b from 2027 |
 | `SwissLaw.BankG.Secrecy` | BankG Art. 47 |
 | `SwissLaw.BankG.Systemic` | BankG Art. 7–10a |
 | `SwissLaw.ERV.Capital`, `.Leverage` | ERV Art. 41–47e, Anhang 8: minimum capital, buffers, the simplified regime |
-| `SwissLaw.ERV.Concentration` | ERV Art. 95–113, 136: large exposures |
+| `SwissLaw.ERV.Concentration` | ERV Art. 95–113, 136: large exposures; from 2027, the reporting of large positions towards banks (Art. 100 Abs. 5bis) |
 | `SwissLaw.ERV.Systemic` | ERV Art. 124–133, 148d: going and gone concern |
 | `SwissLaw.LiqV.Ratios` | LiqV Art. 12–17h: LCR, HQLA caps, NSFR |
+| `SwissLaw.LiqV.StableDeposits` | from 2027: LiqV Art. 16 Abs. 3bis–3ter, LiqV-FINMA Art. 46, 47, 50: stable deposits, the order in which the deposit insurance counts, deposits above CHF 1,5 million |
 | `SwissLaw.FIDLEG.Clients`, `.Conduct` | FIDLEG Art. 3–20: client segments, opting, tests, information duties |
 | `SwissLaw.FIDLEG.Prospectus`, `.Payments` | FIDLEG Art. 25–26, 35–59: conflicts and third-party payments, prospectus and key information document |
 | `SwissLaw.KAG.QualifiedInvestors` | KAG Art. 10 |
@@ -420,7 +424,7 @@ ingress cites an Art. 128 Abs. 2 KAG that does not exist.
 | `SwissLaw.FinfraG.Holdings` | FinfraG Art. 120, 125, 135, 136, 163: disclosure, mandatory offer, opting up and out |
 | `SwissLaw.FinfraG.Derivatives` | FinfraG Art. 97–110, FinfraV Art. 88: counterparties, clearing, reporting, risk mitigation |
 | `SwissLaw.FinfraG.MarketAbuse` | FinfraG Art. 142–143, 154–155 |
-| `SwissLaw.GwG.DueDiligence`, `.Reporting` | GwG Art. 3–10a, GwV Art. 12a–12b, GwV-FINMA thresholds: identification, beneficial owners, reporting, freezing |
+| `SwissLaw.GwG.DueDiligence`, `.Reporting` | GwG Art. 3–10a, GwV Art. 12a–12b, GwV-FINMA thresholds: identification, beneficial owners, reporting, freezing; GwV-FINMA Art. 56 Abs. 2 from 2027 |
 | `SwissLaw.Penal.Table` | 52 sanction clauses across eight acts |
 
 The theorems and definitions can be searched in [docs/api.html](docs/api.html)
@@ -433,7 +437,8 @@ Not yet covered in meaning:
   (Art. 42–135), the Federal Council and the courts (Art. 174–191c);
 - the FIDLEV;
 - most of the KAG and the FinfraV;
-- the FINMA ordinances other than the GwV-FINMA thresholds.
+- the FINMA ordinances other than the GwV-FINMA thresholds and the
+  LiqV-FINMA rules on stable deposits.
 
 ### FINMA's tasks and circulars
 
@@ -468,6 +473,44 @@ acts here is checked against the current version (`SwissLaw/Gen/Circulars.lean`)
 
 Second readings of the cases the parser cannot settle are in
 [data/circulars-notes.json](data/circulars-notes.json).
+
+### The law on 1 January 2027
+
+Fedlex already lists the versions of seven of the acts that enter into force on
+1 January 2027 (FINMAG, BankV, ERV, LiqV, GwV-FINMA, FinfraV, FINMA-GebV), and
+two FINMA ordinances adopted in 2026: the RVV-FINMA on risk diversification and
+the LiqV-FINMA on liquidity. They replace FINMA circulars 2013/7, 2019/1 and
+2015/2, repealed the same day ([tools/upcoming.json](tools/upcoming.json) names
+FINMA's announcements). `tools/upcoming.py` runs the project's checks on the law
+as it will stand and compares the results with the law in force
+([views](docs/views.html#upcoming), [data](docs/data/upcoming.json)). The
+structure of the nine acts is generated in `SwissLaw/Gen/Upcoming/`, their
+text is in `sources/upcoming/`, and the kernel checks the citations into them
+in `SwissLaw/Gen/Upcoming.lean`.
+
+- No citation between the acts that resolves today fails in 2027, and none in
+  the circulars that stay in force. The two failing citations in the FINMAG of
+  2027 fail today too.
+- No formalized provision is repealed. Three are reworded: BankV Art. 42b
+  Abs. 1 and 2 (the balances of privileged deposits are fixed at the time of
+  the protective measure, net of debit interest, fees and withholding tax) and
+  GwV-FINMA Art. 56 Abs. 2 (a declaration on control is required also when
+  there are doubts). The modules formalize both versions, the new one checked
+  against the text of 2027; the 2027 amount is proved never to exceed today's.
+- The LiqV of 2027 says which retail deposits are stable, and the LiqV-FINMA
+  gives the conditions: `SwissLaw.LiqV.StableDeposits` formalizes them, with
+  the order in which the deposit insurance is counted.
+- ERV Art. 100 Abs. 5bis adds a report of large positions towards banks
+  (`SwissLaw.ERV.Concentration`).
+- FINMA's tasks: of 144 paragraphs, FINMA ordinances name 90 (84 today) and
+  circulars alone 8 (25). The LiqV-FINMA rests on the LiqV as a whole
+  and names none of its articles, so 22 liquidity tasks that the circular
+  named are named only that way.
+- The French and Italian texts of 2027 have the structure of the German ones,
+  except for the three Italian differences the LiqV has today; the 73 in the
+  Italian FinfraV and the one in the Italian GwV-FINMA are gone.
+
+Versions further ahead (the BV, ERV and FinfraG of 2029) are not checked.
 
 ## Project
 

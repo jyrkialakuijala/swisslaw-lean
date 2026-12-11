@@ -8,10 +8,11 @@ python3 -I tools/fetch.py              # official Akoma Ntoso XML (German) -> .c
 python3 -I tools/fetch.py --lang FRA   # French, for the language comparison
 python3 -I tools/fetch.py --lang ITA   # Italian
 python3 -I tools/fetch.py --history 3  # the three previous versions of each act
+python3 -I tools/fetch.py --upcoming   # the versions of tools/upcoming.json; fails if an act is out of date
 python3 -I tools/fetch_finma.py        # FINMA's circulars (PDF) -> .cache/finma/, untracked
 python3 -I tools/circulars.py --extract  # their bases and citations -> data/circulars.json
 python3 -I tools/srindex.py            # index of the collection in force -> .cache/sr-index.json
-tools/pipeline.sh                      # generate, enrich, compare, norms, findings, circulars, FINMA tasks, sources, results, explorer
+tools/pipeline.sh                      # generate, enrich, compare, norms, findings, circulars, FINMA tasks, the law of 2027, sources, results, explorer
 lake build
 lake exe vectors > docs/data/vectors.json
 lake exe api > docs/data/api.json

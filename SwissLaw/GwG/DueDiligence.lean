@@ -1,6 +1,7 @@
 import SwissLaw.Money
 import SwissLaw.Gen.GwG
 import SwissLaw.Gen.GwV_FINMA
+import SwissLaw.Gen.Upcoming.GwV_FINMA
 
 /-!
 # Sorgfaltspflichten — Art. 3, 4, 6, 7 und 7a GwG mit der GwV-FINMA
@@ -555,6 +556,53 @@ theorem dueDiligence_finma_provisions_in_force :
        ("51a", "2"), ("51a", "3"), ("52", "1"), ("52", "2"), ("56", "1"), ("56", "2"), ("56", "3"),
        ("56", "4"), ("56", "5"), ("58", "a"), ("58", "b"), ("58", "f"), ("59", "2"), ("59", "3"),
        ("61", "1"), ("61", "2/b"), ("62", ""), ("63", "4"), ("73", "2")] = true := by
+  decide +kernel
+
+/-! ## From 1 January 2027: doubts about control (Art. 56 Abs. 2 GwV-FINMA)
+
+**Art. 56 Abs. 2 GwV-FINMA (version of 1 January 2027).** «Wird die
+Gesellschaft nicht von den Personen nach Absatz 1 kontrolliert oder bestehen
+Zweifel daran, so muss der Finanzintermediär von der Vertragspartei eine
+schriftliche Erklärung darüber einholen, wer die Gesellschaft auf andere Weise
+als Kontrollinhaberin oder als Kontrollinhaber kontrolliert.»
+
+The added words make the second step apply even when 25 % holders exist, as
+soon as there are doubts that they control the company. `doubts` is that
+judgment (*assessment*). Reading adopted: if the declaration then names
+nobody, the 25 % holders of Abs. 1 remain the controlling persons, and only
+without them does Abs. 3 lead to the managing person. -/
+def controllingPersons2027 (stakes : List Stake) (doubts : Bool) (otherControl : List String)
+    (manager : String) : List String :=
+  match (stakes.filter Stake.qualifies).map Stake.name with
+  | [] => if otherControl.isEmpty then [manager] else otherControl
+  | q => if doubts && !otherControl.isEmpty then otherControl else q
+
+/-- Without doubts the version of 2027 names the same persons as the version
+in force. -/
+theorem controllingPersons2027_no_doubts (st : List Stake) (o : List String) (m : String) :
+    controllingPersons2027 st false o m = controllingPersons st o m := by
+  unfold controllingPersons2027 controllingPersons
+  split <;> simp
+
+/-- The cascade of 2027 also always yields somebody. -/
+theorem controllingPersons2027_nonempty (st : List Stake) (d : Bool) (o : List String) (m : String) :
+    controllingPersons2027 st d o m ≠ [] := by
+  unfold controllingPersons2027
+  split
+  · split <;> simp_all
+  · split
+    · simp_all [Bool.and_eq_true]
+    · assumption
+
+-- Person P holds 30 % of the votes, but the company is in fact run through a
+-- shareholder agreement by Person Q. With doubts, the declaration names Q.
+#guard controllingPersons [Stake.mk "Person P" 3000 0] ["Person Q"] "Manager M" == ["Person P"]
+#guard controllingPersons2027 [Stake.mk "Person P" 3000 0] true ["Person Q"] "Manager M" == ["Person Q"]
+
+/-- The provisions of 2027 formalized here are in force in the generated
+structure of the GwV-FINMA of 1 January 2027. -/
+theorem dueDiligence_provisions_2027 :
+    Gen.Upcoming.GwV_FINMA.act.allInForce [("56", "1"), ("56", "2"), ("56", "3")] = true := by
   decide +kernel
 
 end SwissLaw.GwG

@@ -1,11 +1,12 @@
 Bundesverfassung der Schweizerischen Eidgenossenschaft (BV), SR 101
-Consolidated version of 2024-03-03, rendered from the Fedlex Akoma Ntoso XML
+Consolidated version of 2026-03-08, rendered from the Fedlex Akoma Ntoso XML
 (https://fedlex.data.admin.ch/eli/cc/1999/404). Footnotes omitted.
 
 101
 Bundesverfassung der Schweizerischen Eidgenossenschaft
-vom 18. April 1999 (Stand am 3. März 2024)
+vom 18. April 1999 (Stand am 8. März 2026)
 
+Präambel
 Im Namen Gottes des Allmächtigen!
 Das Schweizervolk und die Kantone,
 in der Verantwortung gegenüber der Schöpfung,
@@ -641,7 +642,9 @@ Art. 98 Banken und Versicherungen
 
 Art. 99 Geld- und Währungspolitik
 1 Das Geld- und Währungswesen ist Sache des Bundes; diesem allein steht das Recht zur Ausgabe von Münzen und Banknoten zu.
+1bis Die schweizerische Währung ist der Franken.
 2 Die Schweizerische Nationalbank führt als unabhängige Zentralbank eine Geld- und Währungspolitik, die dem Gesamtinteresse des Landes dient; sie wird unter Mitwirkung und Aufsicht des Bundes verwaltet.
+2bis Die Schweizerische Nationalbank gewährleistet die Bargeldversorgung.
 3 Die Schweizerische Nationalbank bildet aus ihren Erträgen ausreichende Währungsreserven; ein Teil dieser Reserven wird in Gold gehalten.
 4 Der Reingewinn der Schweizerischen Nationalbank geht zu mindestens zwei Dritteln an die Kantone.
 
@@ -1345,7 +1348,7 @@ Die Verlagerung des Gütertransitverkehrs auf die Schiene muss zehn Jahre nach d
 Übergangsbestimmung zu Art. 85 (Pauschale Schwerverkehrsabgabe)
 1 Der Bund erhebt für die Benützung der dem allgemeinen Verkehr geöffneten Strassen auf in- und ausländischen Motorfahrzeugen und Anhängern mit einem Gesamtgewicht von je über 3,5 t eine jährliche Abgabe.
 2 Diese Abgabe beträgt:
-Fr.a. für Lastwagen und Sattelmotorfahrzeuge von– über 3,5 bis 12 t 650– über 12 bis 18 t2000– über 18 bis 26 t3000– über 26 t4000b. für Anhänger von– über 3,5 bis 8 t 650– über 8 bis 10 t1500– über 10 t2000c. für Gesellschaftswagen 650
+Fr. a. für Lastwagen und Sattelmotorfahrzeuge von – über 3,5 bis 12 t 650 – über 12 bis 18 t 2000 – über 18 bis 26 t 3000 – über 26 t 4000 b. für Anhänger von – über 3,5 bis 8 t 650 – über 8 bis 10 t 1500 – über 10 t 2000 c. für Gesellschaftswagen 650
 3 Die Abgabesätze können in der Form eines Bundesgesetzes angepasst werden, sofern die Strassenverkehrskosten dies rechtfertigen.
 4 Ausserdem kann der Bundesrat die Tarifkategorie ab 12 t nach Absatz 2 auf dem Verordnungsweg an allfällige Änderungen der Gewichtskategorien im Strassenverkehrsgesetz vom 19. Dezember 1958 anpassen.
 5 Der Bundesrat bestimmt für Fahrzeuge, die nicht das ganze Jahr in der Schweiz im Verkehr stehen, entsprechend abgestufte Abgabesätze; er berücksichtigt den Erhebungsaufwand.
@@ -1479,8 +1482,8 @@ III
 IV
 1 Dieser Beschluss wird Volk und Ständen zur Abstimmung unterbreitet.
 2 Die Bundesversammlung bestimmt das Inkrafttreten.
-
-Sachverzeichnis
+Die arabischen Zahlen beziehen sich auf die Artikelnummern, römische Ziffern auf die Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998.
+Die Hinweise sind bloss informell und haben keine rechtliche Verbindlichkeit.
 
 A
 – grundlegende Bestimmungen über 164
@@ -1684,7 +1687,7 @@ G
 – Verwirklichung 35
 – Grundrecht 19
 – Zuständigkeiten 62
-– medizinische 117a
+[tab] – medizinische 117a
 
 H
 – amtlicher Informationen 75a
@@ -1781,7 +1784,7 @@ L
 – der Alters-, Hinterlassenen- und Invalidenversicherung 112a
 – der ressourcenstarken Kantone 135
 – staatliche 43a
-– Geld- und Sachleistungen 112, 112b
+[tab] – Geld- und Sachleistungen 112, 112b
 
 M
 – Rechtsgleichheit 8
@@ -1799,11 +1802,11 @@ M
 – Rechtsgleichheit 8
 – Besteuerung 131
 – Verwendung der Mittel aus der Steuer 86, 196 Ziff. 3
-– aus der Alters-, Hinterlassenen- und Invalidenversicherung 112c
-– der Invalidenversicherung 112b
-– finanzielle 47
-– für Ausgleich der Ressourcen 135
-– verfügbare 41
+[tab] – aus der Alters-, Hinterlassenen- und Invalidenversicherung 112c
+[tab] – der Invalidenversicherung 112b
+[tab] – finanzielle 47
+[tab] – für Ausgleich der Ressourcen 135
+[tab] – verfügbare 41
 – der Kantone an der Willensbildung des Bundes 45
 – der Kantone an aussenpolitischen Entscheiden 55
 – Mitwirkungsrechte der Bundesversammlung 184

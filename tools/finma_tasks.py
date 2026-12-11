@@ -77,33 +77,40 @@ def matching_sentence(text):
 EMPLOYER = {"FINMA-PersV"}
 
 
-def main():
-    acts = json.loads((ROOT / "tools" / "acts.json").read_text())
-    finma_ords = [a["abbrev"] for a in acts if a["abbrev"].endswith("-FINMA")]
-    links = json.loads((ROOT / "docs" / "data" / "links.json").read_text())
-
-    # Bases named by the FINMA ordinances: (act, article) → [(ordinance, where, path)].
-    bases = defaultdict(list)
-    for d in links["delegations"]:
-        if d["ordinance"] in finma_ords and d["act"] and d["art"]:
-            bases[(d["act"], d["art"])].append({"ordinance": d["ordinance"], "where": d["where"], "path": d["path"]})
-
-    # Articles FINMA's circulars state as their legal basis: (act, article) → [circular].
+def circular_bases(skip=()):
+    """Articles FINMA's circulars state as their legal basis: (act, article) → [circular]."""
     circ_path = ROOT / "docs" / "data" / "circulars.json"
     circ_bases = defaultdict(list)
     if circ_path.exists():
         for c in json.loads(circ_path.read_text())["circulars"]:
+            if c["id"] in skip:
+                continue
             for b in c["bases"]:
                 for art, _ in b.get("targets", []):
                     if c["id"] not in circ_bases[(b["act"], art)]:
                         circ_bases[(b["act"], art)].append(c["id"])
+    return circ_bases
+
+
+def tasks(acts, parsed, delegations, circ_bases):
+    """The clauses giving FINMA rules to make, with the ordinances and circulars naming
+    them; and the bases of FINMA ordinances no clause covers."""
+    finma_ords = [a["abbrev"] for a in acts if a["abbrev"].endswith("-FINMA")]
+    # Bases named by the FINMA ordinances: (act, article) → [(ordinance, where, path)].
+    bases = defaultdict(list)
+    whole = defaultdict(set)    # act → FINMA ordinances whose ingress names the act, no article
+    for d in delegations:
+        if d["ordinance"] in finma_ords and d["act"] and d["art"]:
+            bases[(d["act"], d["art"])].append({"ordinance": d["ordinance"], "where": d["where"], "path": d["path"]})
+        elif d["ordinance"] in finma_ords and d["act"] and d["where"] == "Ingress":
+            whole[d["act"]].add(d["ordinance"])
 
     clauses = []
     for act in acts:
         ab = act["abbrev"]
         if ab in finma_ords or ab in EMPLOYER:
             continue
-        for a in g.parse_act(g.CACHE / f"{ab}.xml"):
+        for a in parsed[ab]:
             if a.status != "inForce":
                 continue
             # One clause per paragraph: a list is read as its introduction and its items.
@@ -128,13 +135,25 @@ def main():
                 clauses.append({"act": ab, "site": site, "kind": k, "heading": a.heading or "",
                                 "sentence": sent if len(sent) < 500 else sent[:497] + "…",
                                 "text": text if len(text) < 900 else text[:897] + "…", "by": by,
-                                "circulars": circ_bases.get((ab, a.id), [])})
+                                "circulars": circ_bases.get((ab, a.id), []),
+                                # «gestützt auf die Liquiditätsverordnung»: an ordinance resting on
+                                # the whole act, naming no article of it.
+                                "wholeAct": sorted(whole.get(ab, ()))})
 
     # Bases that no detected clause covers: the ordinance rests on a provision whose
     # wording gives FINMA no rule-making task (e.g. a general power of the Federal Council).
     covered = {(c["act"], c["site"].split("/")[0]) for c in clauses}
     other_bases = [{"act": act_art[0], "art": act_art[1], **b} for act_art, bs in sorted(bases.items())
                    for b in bs if act_art not in covered]
+    return finma_ords, clauses, other_bases
+
+
+def main():
+    acts = json.loads((ROOT / "tools" / "acts.json").read_text())
+    links = json.loads((ROOT / "docs" / "data" / "links.json").read_text())
+    parsed = {a["abbrev"]: g.parse_act(g.CACHE / f"{a['abbrev']}.xml") for a in acts
+              if not a["abbrev"].endswith("-FINMA")}
+    finma_ords, clauses, other_bases = tasks(acts, parsed, links["delegations"], circular_bases())
 
     per_act = defaultdict(lambda: {"rules": 0, "authorisable": 0, "named": 0, "circularOnly": 0})
     for c in clauses:

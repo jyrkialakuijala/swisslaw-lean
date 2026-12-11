@@ -1,18 +1,18 @@
 {
   "acts": 37,
   "articles": 3208,
-  "subdivisions": 13085,
+  "subdivisions": 13087,
   "internalCitations": 1840,
   "externalCitations": 1931,
-  "externalCitationsActIdentified": 1863,
-  "citationsIntoFormalizedActs": 1382,
+  "externalCitationsActIdentified": 1866,
+  "citationsIntoFormalizedActs": 1385,
   "delegations": 1387,
   "definedTerms": 62,
-  "amendmentEvents": 1375,
+  "amendmentEvents": 1376,
   "coverage": {
     "BV": {
       "modelled": 65,
-      "inForce": 881
+      "inForce": 883
     },
     "FINMAG": {
       "modelled": 47,
@@ -170,6 +170,22 @@
     "namedByOrdinance": 84,
     "circularOnly": 25,
     "neither": 32
+  },
+  "upcoming": {
+    "date": "2027-01-01",
+    "acts": 9,
+    "crossNew": 0,
+    "circularsNew": 0,
+    "formalizedGone": 0,
+    "formalizedChanged": 3,
+    "formalizedChangedAhead": 3,
+    "tasks": {
+      "clauses": 144,
+      "namedByOrdinance": 90,
+      "circularOnly": 8,
+      "wholeActOnly": 22,
+      "neither": 24
+    }
   },
   "findings": {
     "proved": {

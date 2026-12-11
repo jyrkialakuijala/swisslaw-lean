@@ -8,6 +8,16 @@ import SwissLaw.Gen
 import SwissLaw.Gen.CrossRefs
 import SwissLaw.Gen.Norms
 import SwissLaw.Gen.FinmaTasks
+import SwissLaw.Gen.Upcoming
+import SwissLaw.Gen.Upcoming.BankV
+import SwissLaw.Gen.Upcoming.ERV
+import SwissLaw.Gen.Upcoming.FINMAG
+import SwissLaw.Gen.Upcoming.FINMA_GebV
+import SwissLaw.Gen.Upcoming.FinfraV
+import SwissLaw.Gen.Upcoming.GwV_FINMA
+import SwissLaw.Gen.Upcoming.LiqV
+import SwissLaw.Gen.Upcoming.LiqV_FINMA
+import SwissLaw.Gen.Upcoming.RVV_FINMA
 import SwissLaw.Gen.Circulars
 import SwissLaw.BV.Assembly
 import SwissLaw.BV.Cantons
@@ -43,4 +53,5 @@ import SwissLaw.GwG.Reporting
 import SwissLaw.KAG.Diversification
 import SwissLaw.KAG.QualifiedInvestors
 import SwissLaw.LiqV.Ratios
+import SwissLaw.LiqV.StableDeposits
 import SwissLaw.Penal.Table

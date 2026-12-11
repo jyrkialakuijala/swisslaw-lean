@@ -7,10 +7,10 @@ set_option maxHeartbeats 0
 namespace SwissLaw.Gen.BV
 open SwissLaw.Fedlex
 
-/-- Bundesverfassung der Schweizerischen Eidgenossenschaft (BV, SR 101), consolidated version of 2024-03-03. -/
+/-- Bundesverfassung der Schweizerischen Eidgenossenschaft (BV, SR 101), consolidated version of 2026-03-08. -/
 def act : Act :=
   { short := "BV", sr := "101", eli := "eli/cc/1999/404",
-    version := "2024-03-03",
+    version := "2026-03-08",
     articles := [
       { id := "1", status := .inForce, subs := [] },
       { id := "2", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)] },
@@ -125,7 +125,7 @@ def act : Act :=
       { id := "96", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce)] },
       { id := "97", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)] },
       { id := "98", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)] },
-      { id := "99", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)] },
+      { id := "99", status := .inForce, subs := [("1", .inForce), ("1bis", .inForce), ("2", .inForce), ("2bis", .inForce), ("3", .inForce), ("4", .inForce)] },
       { id := "100", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)] },
       { id := "101", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
       { id := "102", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },

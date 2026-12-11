@@ -8,7 +8,8 @@ A quotation may be abridged with « … » (or «...»): each piece between the
 ellipses must occur, in order, in the same act. Line breaks and spaces are
 normalized, soft hyphens and the narrow no-break space are ignored. A
 quotation is checked against the act the surrounding citation names
-(«Art. 5 Abs. 2 FIDLEG») when it can tell, otherwise against all acts.
+(«Art. 5 Abs. 2 FIDLEG») when it can tell, otherwise against all acts, including
+the versions ahead in sources/upcoming/.
 
 Quotation marks inside quotations are German ‹…› and are kept. Short phrases
 of one or two words are not checked (they are terms, not quotations).
@@ -33,6 +34,11 @@ def sources():
         files = sorted((ROOT / "sources").glob(f"SR-{a['sr']}-{a['abbrev']}-de-*.txt"))
         if files:
             out[a["abbrev"]] = norm(files[-1].read_text(encoding="utf-8"))
+    # The versions ahead (tools/upcoming.py), for the modules that formalize them.
+    up = ROOT / "sources" / "upcoming" / "manifest.json"
+    if up.exists():
+        for e in json.loads(up.read_text()):
+            out[f"{e['abbrev']}@{e['version']}"] = norm((up.parent / e["file"]).read_text(encoding="utf-8"))
     return out
 
 

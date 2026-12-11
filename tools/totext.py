@@ -123,39 +123,44 @@ def render_annex(elem, out):
         render_annex(c, out)
 
 
+def render_text(act, xml):
+    """The plain text of an act's version, as kept under sources/."""
+    root = ET.parse(xml).getroot()
+    ab = act["abbrev"]
+    out = [f"{act['title']} ({ab}), SR {act['sr']}",
+           f"Consolidated version of {act['version']}, rendered from the Fedlex Akoma Ntoso XML",
+           f"(https://fedlex.data.admin.ch/eli/cc/{act['eli']}). Footnotes omitted."]
+    preface = root.find(f".//{A}preface")
+    if preface is not None:
+        out.append("")
+        for p in preface.iter(A + "p"):
+            t = norm_space("".join(text_without_notes(p)))
+            if t:
+                out.append(t)
+    pre = root.find(f".//{A}preamble")
+    if pre is not None:
+        out.append("")
+        for p in pre.iter(A + "p"):
+            t = norm_space("".join(text_without_notes(p)))
+            if t:
+                out.append(t)
+    render(root.find(f".//{A}body"), out)
+    comps = root.find(f".//{A}components")
+    if comps is not None:
+        for comp in comps:
+            out.append("")
+            render_annex(comp, out)
+    return "\n".join(out).strip() + "\n"
+
+
 def main(abbrevs):
     acts = {a["abbrev"]: a for a in json.loads((ROOT / "tools" / "acts.json").read_text())}
     for ab in abbrevs:
         act = acts[ab]
-        root = ET.parse(CACHE / f"{ab}.xml").getroot()
-        out = [f"{act['title']} ({ab}), SR {act['sr']}",
-               f"Consolidated version of {act['version']}, rendered from the Fedlex Akoma Ntoso XML",
-               f"(https://fedlex.data.admin.ch/eli/cc/{act['eli']}). Footnotes omitted."]
-        preface = root.find(f".//{A}preface")
-        if preface is not None:
-            out.append("")
-            for p in preface.iter(A + "p"):
-                t = norm_space("".join(text_without_notes(p)))
-                if t:
-                    out.append(t)
-        pre = root.find(f".//{A}preamble")
-        if pre is not None:
-            out.append("")
-            for p in pre.iter(A + "p"):
-                t = norm_space("".join(text_without_notes(p)))
-                if t:
-                    out.append(t)
-        render(root.find(f".//{A}body"), out)
-        comps = root.find(f".//{A}components")
-        if comps is not None:
-            for comp in comps:
-                out.append("")
-                render_annex(comp, out)
-        text = "\n".join(out).strip() + "\n"
+        text = render_text(act, CACHE / f"{ab}.xml")
         dest = ROOT / "sources" / f"SR-{act['sr']}-{ab}-de-{act['version'].replace('-', '')}.txt"
         dest.write_text(text, encoding="utf-8")
         print(f"{dest.relative_to(ROOT)}: {len(text)} bytes")
-
 
 if __name__ == "__main__":
     main(sys.argv[1:])

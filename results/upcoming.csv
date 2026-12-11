@@ -1,0 +1,10 @@
+kind,citing,site,text,act,article,path,now,then
+formalizedChanged,SwissLaw/BankG/DepositProtection.lean,,,BankV,42b,1,,ahead
+formalizedChanged,SwissLaw/BankG/DepositProtection.lean,,,BankV,42b,2,,ahead
+formalizedChanged,SwissLaw/GwG/DueDiligence.lean,,,GwV-FINMA,56,2,,ahead
+quotation,SwissLaw/BankG/DepositProtection.lean,89,Zur Feststellung der Höhe des nach Artikel 37a Absatz 1 BankG privilegierten Betrags der privilegierten Einlagen werden die einzelnen Saldi einschliesslich der aufgelaufenen Zinsen zugunsten der Einle,BankV,,,,changed
+quotation,SwissLaw/BankG/DepositProtection.lean,109,"Hypotheken, Darlehen oder in anderen Konti vorliegende Überzüge … dürfen nicht berücksichtigt werden",BankV,,,,changed
+quotation,SwissLaw/GwG/DueDiligence.lean,216,"Wird die Gesellschaft nicht von den Personen nach Absatz 1 kontrolliert, so muss der Finanzintermediär von der Vertragspartei eine schriftliche Erklärung darüber einholen, wer die Gesellschaft auf and",GwV-FINMA,,,,changed
+language,LiqV,ITA,subdivision missing in ITA,LiqV,15b,1/a/4,,differs
+language,LiqV,ITA,subdivision missing in ITA,LiqV,15b,1/a/5,,differs
+language,LiqV,ITA,subdivision only in ITA,LiqV,15b,1/a/tab,,differs
