@@ -14,6 +14,8 @@ weisung.txt,Z. 13,Art. 4,BankV,,,earlierAct,"names «Bankenverordnung vom 17. Ma
 weisung.txt,Z. 13,Art. 2 Bst. e,FINIG,2,e,paragraphOmitted,"letter e is in Abs. 1, 2"
 weisung.txt,Z. 13,Art. 7,RVV-FINMA,7,,notYetInForce,in force from 2027-01-01
 weisung.txt,Z. 16,Art. 2 Abs. 1,OR,,,notChecked,SR 220
+weisung.txt,Z. 20,Art. 41a,FinfraG,41a,,failsThen,noArticle on 2029-01-01
+weisung.txt,Z. 20,Art. 32 Abs. 1 Bst. c,ERV,32,1/c,rewordedThen,wording changes on 2029-01-01
 weisung.txt,Z. 16,FINMA-RS 2019/1,FINMA-RS,2019/01,,circularRepealedThen,repealed on 2027-01-01 by the RVV-FINMA
 weisung.txt,Z. 16,FINMA-Rundschreiben 2015/2,FINMA-RS,2015/02,,circularRepealedThen,repealed on 2027-01-01 by the LiqV-FINMA
 weisung.txt,Z. 16,FINMA-RS 13/3,FINMA-RS,2013/03,,circularNotInForce,not among FINMA's circulars in force (data/circulars.json)

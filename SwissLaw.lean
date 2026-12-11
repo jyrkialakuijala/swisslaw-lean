@@ -18,6 +18,10 @@ import SwissLaw.Gen.Upcoming.GwV_FINMA
 import SwissLaw.Gen.Upcoming.LiqV
 import SwissLaw.Gen.Upcoming.LiqV_FINMA
 import SwissLaw.Gen.Upcoming.RVV_FINMA
+import SwissLaw.Gen.Upcoming2029
+import SwissLaw.Gen.Upcoming2029.BV
+import SwissLaw.Gen.Upcoming2029.ERV
+import SwissLaw.Gen.Upcoming2029.FinfraG
 import SwissLaw.Gen.Circulars
 import SwissLaw.BV.Assembly
 import SwissLaw.BV.Cantons
@@ -34,6 +38,7 @@ import SwissLaw.BankG.Secrecy
 import SwissLaw.BankG.Systemic
 import SwissLaw.ERV.Capital
 import SwissLaw.ERV.Concentration
+import SwissLaw.ERV.Software
 import SwissLaw.ERV.Leverage
 import SwissLaw.ERV.Systemic
 import SwissLaw.FIDLEG.Clients

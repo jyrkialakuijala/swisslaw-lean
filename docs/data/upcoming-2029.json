@@ -1,0 +1,148 @@
+{
+ "date": "2029-01-01",
+ "steps": [
+  "2027-01-01",
+  "2029-01-01"
+ ],
+ "baseline": "2027-01-01",
+ "note": "The law on this date as Fedlex already lists it, checked like the law in force and compared with the law of 2027-01-01.",
+ "changes": [
+  {
+   "act": "BV",
+   "sr": "101",
+   "now": "2026-03-08",
+   "then": "2029-01-01",
+   "new": false,
+   "articles": 232,
+   "built": null,
+   "internalFaults": []
+  },
+  {
+   "act": "ERV",
+   "sr": "952.03",
+   "now": "2027-01-01",
+   "then": "2029-01-01",
+   "new": false,
+   "articles": 232,
+   "built": {
+    "why": "AS 2026/207 Ziff. IV Abs. 2: Art. 32 Abs. 1 Bst. c und 2bis sowie 66 Abs. 6 treten am 1. Januar 2029 in Kraft.",
+    "from": [
+     "ERV@2027-01-01.xml",
+     "AS 2026/207"
+    ]
+   },
+   "internalFaults": []
+  },
+  {
+   "act": "FinfraG",
+   "sr": "958.1",
+   "now": "2024-02-01",
+   "then": "2029-01-01",
+   "new": false,
+   "articles": 171,
+   "built": {
+    "why": "AS 2023/731 Ziff. II Abs. 3: in Kraft vom 1. Januar 2024 bis zum 31. Dezember 2028, unless the Federal Council extends it.",
+    "from": [
+     "FinfraG.xml",
+     "FinfraG@2023-01-01.xml"
+    ]
+   },
+   "internalFaults": []
+  }
+ ],
+ "crossNew": [],
+ "crossFixed": [],
+ "circularsRepealed": [],
+ "circularsNew": [],
+ "formalizedGone": [],
+ "formalizedChanged": [],
+ "formalizedAhead": {
+  "ERV": [
+   [
+    "32",
+    "1/c"
+   ],
+   [
+    "32",
+    "2bis"
+   ],
+   [
+    "66",
+    "6"
+   ]
+  ]
+ },
+ "quotesChanged": [],
+ "tasks": {
+  "now": {
+   "clauses": 144,
+   "namedByOrdinance": 90,
+   "circularOnly": 8,
+   "wholeActOnly": 22,
+   "neither": 24
+  },
+  "then": {
+   "clauses": 145,
+   "namedByOrdinance": 91,
+   "circularOnly": 8,
+   "wholeActOnly": 22,
+   "neither": 24
+  },
+  "moves": [
+   {
+    "act": "ERV",
+    "site": "32/2bis",
+    "now": "absent",
+    "then": "ordinance",
+    "by": [
+     "HBEV-FINMA"
+    ],
+    "sentence": "Die FINMA erlässt technische Ausführungsbestimmungen zur aufsichtsrechtlichen Behandlung von Software bei systemrelevanten Banken."
+   }
+  ]
+ },
+ "newActBases": [],
+ "languages": {
+  "summary": {
+   "BV": {
+    "FRA": {
+     "articles": 232,
+     "differences": 0
+    },
+    "ITA": {
+     "articles": 232,
+     "differences": 1
+    }
+   },
+   "ERV": {
+    "FRA": {
+     "articles": 232,
+     "differences": 0
+    },
+    "ITA": {
+     "articles": 232,
+     "differences": 0
+    }
+   },
+   "FinfraG": {
+    "FRA": {
+     "articles": 171,
+     "differences": 0
+    },
+    "ITA": {
+     "articles": 171,
+     "differences": 0
+    }
+   }
+  },
+  "differences": [
+   {
+    "act": "BV",
+    "lang": "ITA",
+    "art": "196",
+    "path": "Z14/2/tab",
+    "what": "subdivision only in ITA"
+   }
+  ]
+ }
+}

@@ -8,8 +8,10 @@ unless --force is given.
   python3 -I tools/fetch.py --lang FRA|ITA [ABBREV ...]     → <abbrev>.FRA.xml
   python3 -I tools/fetch.py --history N [ABBREV ...]        → the N previous versions,
                                                               <abbrev>@<date>.xml
-  python3 -I tools/fetch.py --upcoming                      → the versions and new acts of
-                                                              tools/upcoming.json, <abbrev>@<date>.xml
+  python3 -I tools/fetch.py --upcoming                      → the versions and new acts of each
+                                                              step of tools/upcoming.json, <abbrev>@<date>.xml;
+                                                              those Fedlex has no text of yet are built
+                                                              (tools/consolidate.py)
 """
 import datetime, json, pathlib, sys, urllib.parse, urllib.request
 
@@ -74,24 +76,45 @@ def main(argv):
         # Versions Fedlex lists that the project does not use: newer ones already in force
         # (the act is out of date) and ones up to the date of upcoming.json it does not name.
         today = datetime.date.today().isoformat()
+        steps = up["steps"]
+        last = steps[-1]["date"]
+        named = {}     # act → the versions the steps name
+        for st in steps:
+            for ab, v in st["versions"].items():
+                named.setdefault(ab, set()).add(v)
         stale = []
-        for act in acts:
+        for act in acts + [n for st in steps for n in st["new"]]:
             vs = versions(act)
             now = [v for v in vs if act["version"] < v <= today]
-            ahead = [v for v in vs if today < v <= up["date"]]
-            if now:
+            if now and act in acts:
                 stale.append(f"{act['abbrev']}: version {now[-1]} is in force, the project uses {act['version']}")
-            if ahead and up["versions"].get(act["abbrev"]) != ahead[-1]:
-                stale.append(f"{act['abbrev']}: Fedlex lists {ahead[-1]}, tools/upcoming.json "
-                             f"{up['versions'].get(act['abbrev'], 'nothing')}")
+            for v in (v for v in vs if today < v <= last):
+                if v not in named.get(act["abbrev"], set()) and not any(
+                        n["abbrev"] == act["abbrev"] and n["version"] == v for st in steps for n in st["new"]):
+                    stale.append(f"{act['abbrev']}: Fedlex lists {v}, tools/upcoming.json does not")
         for x in stale:
             print("fetch:", x, file=sys.stderr)
-        todo = [(a, up["versions"][a["abbrev"]]) for a in acts if a["abbrev"] in up["versions"]]
-        todo += [(a, a["version"]) for a in up["new"]]
-        for act, v in todo:
-            for lang in ("DEU", "FRA", "ITA"):
-                path, msg = fetch(act, force, version=v, lang=lang)
-                print(f"{act['abbrev']:10} {v} {lang} {msg}", flush=True)
+        sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+        import consolidate
+        to_build = set()
+        for st in steps:
+            todo = [(a, st["versions"][a["abbrev"]]) for a in acts if a["abbrev"] in st["versions"]]
+            todo += [(a, a["version"]) for a in st["new"]]
+            built = st.get("built", {})
+            for act, v in todo:
+                if act["abbrev"] in built:
+                    # Built until Fedlex publishes it: ask again each time.
+                    if xml_urls(act, v):
+                        print(f"fetch: {act['abbrev']} {v}: Fedlex now publishes this version; remove it from "
+                              f"`built` in tools/upcoming.json and fetch it (--force)", file=sys.stderr)
+                        stale.append(act["abbrev"])
+                    to_build.add((act["abbrev"], v))
+                    continue
+                for lang in ("DEU", "FRA", "ITA"):
+                    path, msg = fetch(act, force, version=v, lang=lang)
+                    print(f"{act['abbrev']:10} {v} {lang} {msg}", flush=True)
+        if to_build:
+            consolidate.main(to_build)
         sys.exit(1 if stale else 0)
     for act in acts:
         if wanted and act["abbrev"] not in wanted:

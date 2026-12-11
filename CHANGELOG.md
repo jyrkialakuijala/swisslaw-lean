@@ -5,6 +5,27 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**The law on 1 January 2029.** `tools/upcoming.json` now lists cumulative
+steps; the 2029 step (BV, ERV, FinfraG) is checked against the law of 2027 and
+has its own structures (`SwissLaw/Gen/Upcoming2029/`), kernel checks
+(`SwissLaw/Gen/Upcoming2029.lean`), data (`docs/data/upcoming-2029.json`) and
+place in the views («The law ahead», with a date switch). The results of 2027
+are unchanged.
+
+**Built consolidations** (`tools/consolidate.py`). Fedlex lists the ERV and
+FinfraG of 2029 without text. The ERV is built from the ERV of 2027 and the
+paragraphs AS 2026 207 puts into force in 2029; the FinfraG from today's,
+without the provisions of AS 2023 731, which is in force until
+31 December 2028, and with Art. 41 from the version before 2024. Marked as
+built in the XML, the data, the manifest and the generated modules;
+`tools/fetch.py --upcoming` reports when Fedlex publishes the real text.
+
+**Formalized for 2029:** `SwissLaw.ERV.Software`, ERV Art. 32 Abs. 1 Bst. c,
+Abs. 2bis and Art. 66 Abs. 6: software of systemically important banks.
+
+**Document checker** reports, for each citation, the first date ahead on which
+it fails or is reworded.
+
 **Document checker** (`tools/check_document.py`). Reads a policy, procedure
 or memo (PDF, Word, text) and checks each citation of a provision and of a
 FINMA circular against the law in force and the law of 1 January 2027: fails

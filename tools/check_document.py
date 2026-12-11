@@ -10,22 +10,22 @@ Every citation «Art. 42b Abs. 1 BankV», «Artikel 3 des Geldwäschereigesetzes
 and the SR index of the acts (tools/generate.py, tools/enrich.py) and checked against:
 
   - the law in force (tools/acts.json): does the provision exist and is it in force?
-  - the law on the date of tools/upcoming.json: does it still exist then, and is its
-    wording changed?
-  - FINMA's circulars in force (data/circulars.json), and those repealed on that date.
+  - the law on each date of tools/upcoming.json (1 January 2027, 1 January 2029): does it
+    still exist then, and is its wording changed?
+  - FINMA's circulars in force (data/circulars.json), and those repealed on those dates.
 
 Reported for each citation that needs a look:
 
   fails now        the article or subdivision does not exist or is repealed today
                    (with the last version, of those cached, in which it resolved)
-  fails <date>     it resolves today but not on the date ahead
-  reworded <date>  it resolves on both dates but its wording changes
+  fails <date>     it resolves today but not on a date ahead (the first is given)
+  reworded <date>  it resolves throughout but its wording changes (the first date is given)
   paragraph omitted «Art. 2 Bst. e» where the letter sits in a paragraph (Art. 2 Abs. 1 Bst. e):
                    imprecise, not failing
   not yet in force it cites an act adopted but not yet in force
   earlier act      it names an earlier act of the same name («Bankenverordnung vom 17. Mai 1972»)
   unknown act      it names, by abbreviation, an act not in force (BEHG, VSB)
-  circular         a FINMA circular that is not in force, or that is repealed on the date ahead
+  circular         a FINMA circular that is not in force, or that is repealed on a date ahead
 
 Citations of acts outside this project's set are counted, not checked. With --all,
 every citation found is listed, including those that resolve and the articles no act
@@ -241,21 +241,18 @@ HEAD = ["document", "at", "text", "act", "article", "path", "finding", "detail"]
 
 
 def check(documents):
-    """([(document, at, text, act, article, path, finding, detail)], tally, date)."""
+    """([(document, at, text, act, article, path, finding, detail)], tally, dates)."""
     acts, up = up_.load()
-    date = up["date"]
-    acts27, xml27, moved = up_.world(acts, up)
-    ours = {a["sr"]: a["abbrev"] for a in acts27}
-    new = {n["abbrev"] for n in up["new"]}
+    steps = up_.worlds(acts, up)     # [(step, ns, world before, world after, acts changed)]
+    dates = [st["date"] for st, *_ in steps]
+    last = steps[-1][3]
+    ours = {a["sr"]: a["abbrev"] for a in last.acts}
+    new_on = {n["abbrev"]: st["date"] for st, *_ in steps for n in st["new"]}
     parsed = {a["abbrev"]: g.parse_act(g.CACHE / f"{a['abbrev']}.xml") for a in acts}
-    parsed27 = {ab: (g.parse_act(xml27[ab]) if ab in moved else parsed[ab]) for ab in xml27}
     history = {a["abbrev"]: None for a in acts}
-    index = json.loads((ROOT / ".cache" / "sr-index.json").read_text())
-    index27 = index + [{"sr": n["sr"], "eli": n["eli"], "abbrev": n["abbrev"], "short": "",
-                        "title": n["fullTitle"]} for n in up["new"]]
-    names = en.Names(index27)
+    names = en.Names(last.index)
     circs = {c["id"]: c for c in json.loads((ROOT / "data" / "circulars.json").read_text())}
-    repealed = {c["id"]: c for c in up.get("repealedCirculars", [])}
+    repealed = {c["id"]: {**c, "date": st["date"]} for st, *_ in steps for c in st.get("repealedCirculars", [])}
 
     def last_resolved(ab, target, sub):
         if history[ab] is None:
@@ -307,26 +304,38 @@ def check(documents):
                 rows.append((doc.name, loc, text, label, "", "", "notChecked", f"SR {act['sr']}"))
                 continue
             cur = parsed.get(ab)
-            for target, sub in en.parse_targets(text, cur if cur is not None else parsed27[ab]):
-                f_now = "notYetInForce" if ab in new else en.check_into(cur, target, sub)[2]
-                f_then = en.check_into(parsed27[ab], target, sub)[2]
+            later = [(st["date"], w.parsed(ab)) for st, _, _, w, _ in steps if ab in w.xml]
+            for target, sub in en.parse_targets(text, cur if cur is not None else later[0][1]):
+                f_now = "notYetInForce" if ab in new_on else en.check_into(cur, target, sub)[2]
+                # The first date ahead on which it fails, and the first on which its wording changes.
+                f_then = next(((d, f) for d, arts in later if (f := en.check_into(arts, target, sub)[2])), None)
+                words_before = wording(cur, target, sub) if cur is not None else None
+                reworded = None
+                for d, arts in later:
+                    w = wording(arts, target, sub)
+                    if words_before is not None and w != words_before:
+                        reworded = d
+                        break
+                    words_before = w
                 paras = paragraph_omitted(cur, target, sub) if f_now == "noSubdivision" else []
                 if paras:
                     tally["paragraphOmitted"] += 1
                     rows.append((doc.name, loc, text, ab, target, sub, "paragraphOmitted",
                                  f"letter {sub} is in Abs. {', '.join(paras)}"))
                     continue
-                if f_now and ab not in new:
+                if f_now and ab not in new_on:
                     lr = last_resolved(ab, target, sub)
+                    ok_on = next((d for d, arts in later if not en.check_into(arts, target, sub)[2]), None)
                     finding = "failsNow"
                     detail = f"{f_now}" + (f"; resolved in the version of {lr}" if lr else "") \
-                        + ("" if f_then else f"; resolves on {date}")
+                        + (f"; resolves on {ok_on}" if ok_on else "")
                 elif f_now:
-                    finding, detail = "notYetInForce", f"in force from {date}" + (f"; {f_then} then" if f_then else "")
+                    finding = "notYetInForce"
+                    detail = f"in force from {new_on[ab]}" + (f"; {f_then[1]} on {f_then[0]}" if f_then else "")
                 elif f_then:
-                    finding, detail = "failsThen", f"{f_then} on {date}"
-                elif ab in moved and wording(cur, target, sub) != wording(parsed27[ab], target, sub):
-                    finding, detail = "rewordedThen", f"wording changes on {date}"
+                    finding, detail = "failsThen", f"{f_then[1]} on {f_then[0]}"
+                elif reworded:
+                    finding, detail = "rewordedThen", f"wording changes on {reworded}"
                 else:
                     finding, detail = "ok", ""
                 tally[finding] += 1
@@ -340,7 +349,8 @@ def check(documents):
                         or CIRCULAR_REPEAL.match(words[m.end():m.end() + 160]):
                     finding, detail = "historical", ""
                 elif cid in repealed:
-                    finding, detail = "circularRepealedThen", f"repealed on {date} by the {repealed[cid]['by']}"
+                    finding, detail = "circularRepealedThen", \
+                        f"repealed on {repealed[cid]['date']} by the {repealed[cid]['by']}"
                 elif cid not in circs:
                     finding, detail = "circularNotInForce", "not among FINMA's circulars in force (data/circulars.json)"
                 else:
@@ -348,7 +358,7 @@ def check(documents):
                 tally["circular:" + finding] += 1
                 rows.append((doc.name, loc, g.norm_space(m.group(0)), "FINMA-RS", cid, "", finding, detail))
 
-    return rows, tally, date
+    return rows, tally, dates
 
 
 def selftest(update=False):
@@ -395,7 +405,8 @@ def main():
     for doc in args.documents:
         if not doc.is_file():
             sys.exit(f"check_document: {doc}: no such file")
-    rows, tally, date = check(args.documents)
+    rows, tally, dates = check(args.documents)
+    ahead = " or ".join(dates)
     flagged = [r for r in rows if r[6] not in ("ok", "none", "historical", "notChecked")]
     show = rows if args.all else flagged
     for r in show:
@@ -406,12 +417,12 @@ def main():
                                                      "paragraphOmitted"))
     circ = sum(v for k, v in tally.items() if k.startswith("circular:"))
     print(f"\ncheck_document: {len(args.documents)} document(s); {checked} provisions checked: "
-          f"{tally['failsNow']} fail now, {tally['failsThen']} fail on {date}, "
-          f"{tally['rewordedThen']} reworded on {date}, {tally['notYetInForce']} not yet in force, "
+          f"{tally['failsNow']} fail now, {tally['failsThen']} fail on {ahead}, "
+          f"{tally['rewordedThen']} reworded on {ahead}, {tally['notYetInForce']} not yet in force, "
           f"{tally['paragraphOmitted']} omit the paragraph; "
           f"{tally['earlierAct']} name an earlier act, {tally['unknownAct']} an act not in force; "
           f"{circ} circular citations, {tally['circular:circularNotInForce']} not in force, "
-          f"{tally['circular:circularRepealedThen']} repealed on {date}; "
+          f"{tally['circular:circularRepealedThen']} repealed on {ahead}; "
           f"{tally['notChecked']} into other acts not checked, {tally['none']} without an act")
     if args.csv:
         with open(args.csv, "w", newline="") as f:
@@ -419,7 +430,7 @@ def main():
             w.writerow(HEAD)
             w.writerows(rows)
     if args.json:
-        args.json.write_text(json.dumps({"date": date, "tally": dict(tally),
+        args.json.write_text(json.dumps({"dates": dates, "tally": dict(tally),
                                          "citations": [dict(zip(HEAD, r)) for r in rows]},
                                         ensure_ascii=False, indent=1) + "\n")
     sys.exit(1 if flagged else 0)

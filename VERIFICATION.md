@@ -102,6 +102,14 @@ The second reading is by the same kind of reader as the first, not by a lawyer. 
   act names (`.cache/sr-index.json`) is that of today plus the two new FINMA
   ordinances: an act repealed by 2027 still counts as known. Which circulars
   are repealed comes from FINMA's announcements, not from a register.
+- The ERV and FinfraG of 2029 are built, not published (`tools/consolidate.py`):
+  Fedlex lists the versions without text. The ERV applies the paragraphs and
+  items AS 2026 207 quotes to the ERV of 2027; the FinfraG removes what AS 2023
+  731 added and restores Art. 41 from the version before 2024, on the reading
+  that the amendment lapses at the end of 2028. If the Federal Council extends
+  it, or the Chancellery consolidates otherwise (marking the lapsed articles as
+  repealed instead of removing them), the published text will differ; both
+  readings make a citation of Art. 41a–41c fail.
 - The reading of FINMA's circulars. Their text comes from PDF by
   `pdftotext`; nine circulars have no margin numbers in the text layer, so
   their citations are located by page. A citation the parser cannot settle

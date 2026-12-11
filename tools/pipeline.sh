@@ -11,7 +11,7 @@ python3 -I tools/norms.py           # rules layer                       → Swis
 python3 -I tools/findings.py        # findings record                   → SwissLaw/Gen/Findings.lean
 python3 -I tools/circulars.py       # FINMA circulars: bases, citations → SwissLaw/Gen/Circulars.lean
 python3 -I tools/finma_tasks.py     # FINMA's tasks and its ordinances  → SwissLaw/Gen/FinmaTasks.lean
-python3 -I tools/upcoming.py        # the law of tools/upcoming.json    → SwissLaw/Gen/Upcoming*.lean
+python3 -I tools/upcoming.py        # the law of each step of tools/upcoming.json → SwissLaw/Gen/Upcoming*.lean
 python3 -I tools/check_document.py --selftest   # the document checker on its invented example
 for a in $(python3 -I -c "import json; print(' '.join(x['abbrev'] for x in json.load(open('tools/acts.json'))))"); do
   python3 -I tools/totext.py "$a" > /dev/null

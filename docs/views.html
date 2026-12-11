@@ -120,7 +120,7 @@ footer { color: var(--mute); font-size: .8rem; padding: 1rem 1.2rem 2rem; }
   <button role="tab" aria-selected="false" data-tab="cantons">Double majority</button>
   <button role="tab" aria-selected="false" data-tab="revision">Revision</button>
   <button role="tab" aria-selected="false" data-tab="finma">FINMA tasks</button>
-  <button role="tab" aria-selected="false" data-tab="upcoming">1 January 2027</button>
+  <button role="tab" aria-selected="false" data-tab="upcoming">The law ahead</button>
   <a href="index.html">Explorer and calculators</a>
   <a href="findings.html">Findings explorer</a>
   <a href="api.html">Theorems</a>
@@ -245,19 +245,22 @@ footer { color: var(--mute); font-size: .8rem; padding: 1rem 1.2rem 2rem; }
 </section>
 <section id="upcoming" class="hidden">
   <h2>The law on <span id="u-date">1 January 2027</span></h2>
-  <p class="src">Fedlex already lists the versions of several acts that enter into force on that date, and two FINMA
-  ordinances adopted in 2026. Each check of this project is run again on the law as it will stand
-  (tools/upcoming.py) and compared with the law in force: the citations within and between the acts, the citations
-  in FINMA's circulars that stay in force, the provisions the hand-written Lean modules formalize, their quotations,
-  and FINMA's rule-making tasks. The structure of the later versions is generated in SwissLaw/Gen/Upcoming/, and the
-  kernel checks the citations into them in SwissLaw/Gen/Upcoming.lean.</p>
+  <div id="u-steps" class="controls" role="group" aria-label="Date"></div>
+  <p class="src">Fedlex already lists the versions of several acts that enter into force on later dates, and two FINMA
+  ordinances adopted in 2026. Each check of this project is run again on the law as it will stand on each date
+  (tools/upcoming.py) and compared with the law of the date before (<span id="u-baseline">the law in force</span>): the
+  citations within and between the acts, the citations in FINMA's circulars that stay in force, the provisions the
+  hand-written Lean modules formalize, their quotations, and FINMA's rule-making tasks. The structure of the later
+  versions is generated in SwissLaw/Gen/Upcoming/ and SwissLaw/Gen/Upcoming2029/, and the kernel checks the citations
+  into them. Where Fedlex lists a version but has not published its text, the version is built from the act that
+  changes it (tools/consolidate.py) and marked as built.</p>
   <div id="u-changes" class="wide"></div>
   <h3>What the checks find</h3>
   <div id="u-summary"></div>
   <h3>Formalized provisions that are reworded</h3>
   <div id="u-formal"></div>
   <h3>FINMA's tasks</h3>
-  <p class="src">With the RVV-FINMA, provisions of the ERV that only a circular named, or none, gain an ordinance that
+  <p class="src" id="u-tasknote">With the RVV-FINMA, provisions of the ERV that only a circular named, or none, gain an ordinance that
   names them. The LiqV-FINMA rests on the LiqV as a whole («gestützt auf … die Liquiditätsverordnung») and names
   no article of it as its basis, so the liquidity tasks that circular 2015/2 named are counted apart.</p>
   <div id="u-tasks" class="wide"></div>

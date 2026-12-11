@@ -66,12 +66,12 @@ def circulars_counts():
             "faults": sum(len(c["faults"]) for c in cs), "imprecise": sum(len(c["imprecise"]) for c in cs)}
 
 
-def upcoming_counts():
-    p = DOCS / "upcoming.json"
+def upcoming_counts(name="upcoming.json"):
+    p = DOCS / name
     if not p.exists():
         return {}
     u = json.loads(p.read_text())
-    return {"date": u["date"], "acts": len(u["changes"]),
+    return {"date": u["date"], "acts": len(u["changes"]), "built": [c["act"] for c in u["changes"] if c.get("built")],
             "crossNew": len(u["crossNew"]), "circularsNew": len(u["circularsNew"]),
             "formalizedGone": len(u["formalizedGone"]), "formalizedChanged": len(u["formalizedChanged"]),
             "formalizedChangedAhead": sum(x["formalizedAhead"] for x in u["formalizedChanged"]),
@@ -123,6 +123,7 @@ def main():
         "circulars": circulars_counts(),
         "finmaTasks": finma_counts(),
         "upcoming": upcoming_counts(),
+        "upcoming2029": upcoming_counts("upcoming-2029.json"),
         # Kept apart on purpose: never add these into one number.
         "findings": {b: {f: fam[(f, b)] for f in ["reference", "numbering", "wording", "logic", "outdated"]}
                      for b in ["proved", "mechanical", "reading"]},

@@ -16,3 +16,6 @@ Art. 2 Bst. e FINIG. Die Risikoverteilung folgt ab 2027 Art. 7 RVV-FINMA.
 6. Klumpenrisiken werden nach FINMA-RS 2019/1 überwacht, die Liquidität nach
 FINMA-Rundschreiben 2015/2, die Prüfung nach FINMA-RS 13/3 (vormals FINMA-RS 05/1).
 Auslegung nach Art. 2 Abs. 1 OR.
+
+7. Der Handel an ausländischen Handelsplätzen setzt deren Anerkennung nach Art. 41a FinfraG voraus.
+Aktivierte Software wird nach Art. 32 Abs. 1 Bst. c ERV vom harten Kernkapital abgezogen.

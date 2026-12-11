@@ -13,10 +13,10 @@ import SwissLaw.Gen.Upcoming.LiqV_FINMA
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0
 
-/-! The law on 2027-01-01: the acts that change or enter into force by then
+/-! The law on 2027-01-01: the acts that change or enter into force on that date
 (`SwissLaw.Gen.Upcoming.<Act>`), and the citations into them, or from them, as they
-will read. Inside this namespace `ERV.act` is the ERV of that date; an act that does
-not change is the one in force (`SwissLaw.Gen.<Act>`). -/
+will read. Each act is named in full: the version of this date, of an earlier step
+(`SwissLaw.Gen.Upcoming…`), or the one in force (`SwissLaw.Gen.<Act>`). -/
 
 namespace SwissLaw.Gen.Upcoming
 open SwissLaw.Fedlex
@@ -28,7 +28,7 @@ def intoBV : List Ref := [
 ]
 
 /-- The ones that will not resolve: exactly these. -/
-theorem intoBV_faults : faults BV.act intoBV = [] := by decide +kernel
+theorem intoBV_faults : faults SwissLaw.Gen.BV.act intoBV = [] := by decide +kernel
 
 /-- Citations of the FINMAG of 2027-01-01 in the acts. -/
 def intoFINMAG : List Ref := [
@@ -142,7 +142,7 @@ def intoFINMAG : List Ref := [
 ]
 
 /-- The ones that will not resolve: exactly these. -/
-theorem intoFINMAG_faults : faults FINMAG.act intoFINMAG = [("FINIG:75/4/e", "Artikel 4, 5 und 15 Absatz 2 Buchstabe a", .repealed), ("FINIG:75/5", "Artikel 15 Absatz 2 Buchstabe a", .repealed)] := by decide +kernel
+theorem intoFINMAG_faults : faults SwissLaw.Gen.Upcoming.FINMAG.act intoFINMAG = [("FINIG:75/4/e", "Artikel 4, 5 und 15 Absatz 2 Buchstabe a", .repealed), ("FINIG:75/5", "Artikel 15 Absatz 2 Buchstabe a", .repealed)] := by decide +kernel
 
 /-- Citations of the FINMAG of 2027-01-01 in the FINMA circulars that stay in force. -/
 def circularsIntoFINMAG : List Ref := [
@@ -289,7 +289,7 @@ def circularsIntoFINMAG : List Ref := [
 ]
 
 /-- The ones that will not resolve: exactly these. -/
-theorem circularsIntoFINMAG_faults : faults FINMAG.act circularsIntoFINMAG = [] := by decide +kernel
+theorem circularsIntoFINMAG_faults : faults SwissLaw.Gen.Upcoming.FINMAG.act circularsIntoFINMAG = [] := by decide +kernel
 
 /-- Citations of the BankG of 2027-01-01 in the acts (only those from an act that changes). -/
 def intoBankG : List Ref := [
@@ -583,7 +583,7 @@ def intoBankG : List Ref := [
 ]
 
 /-- The ones that will not resolve: exactly these. -/
-theorem intoBankG_faults : faults BankG.act intoBankG = [] := by decide +kernel
+theorem intoBankG_faults : faults SwissLaw.Gen.BankG.act intoBankG = [] := by decide +kernel
 
 /-- Citations of the BankV of 2027-01-01 in the acts. -/
 def intoBankV : List Ref := [
@@ -615,7 +615,7 @@ def intoBankV : List Ref := [
 ]
 
 /-- The ones that will not resolve: exactly these. -/
-theorem intoBankV_faults : faults BankV.act intoBankV = [] := by decide +kernel
+theorem intoBankV_faults : faults SwissLaw.Gen.Upcoming.BankV.act intoBankV = [] := by decide +kernel
 
 /-- Citations of the BankV of 2027-01-01 in the FINMA circulars that stay in force. -/
 def circularsIntoBankV : List Ref := [
@@ -698,7 +698,7 @@ def circularsIntoBankV : List Ref := [
 ]
 
 /-- The ones that will not resolve: exactly these. -/
-theorem circularsIntoBankV_faults : faults BankV.act circularsIntoBankV = [] := by decide +kernel
+theorem circularsIntoBankV_faults : faults SwissLaw.Gen.Upcoming.BankV.act circularsIntoBankV = [] := by decide +kernel
 
 /-- Citations of the ERV of 2027-01-01 in the acts. -/
 def intoERV : List Ref := [
@@ -1139,7 +1139,7 @@ def intoERV : List Ref := [
 ]
 
 /-- The ones that will not resolve: exactly these. -/
-theorem intoERV_faults : faults ERV.act intoERV = [] := by decide +kernel
+theorem intoERV_faults : faults SwissLaw.Gen.Upcoming.ERV.act intoERV = [] := by decide +kernel
 
 /-- Citations of the ERV of 2027-01-01 in the FINMA circulars that stay in force. -/
 def circularsIntoERV : List Ref := [
@@ -1209,7 +1209,7 @@ def circularsIntoERV : List Ref := [
 ]
 
 /-- The ones that will not resolve: exactly these. -/
-theorem circularsIntoERV_faults : faults ERV.act circularsIntoERV = [("FINMA-RS 2011/02:Rz 37.1", "Art. 42 Abs. 2 Bst. a, c und f", .noSubdivision), ("FINMA-RS 2011/02:Rz 37.1", "Art. 42 Abs. 2 Bst. a, c und f", .noSubdivision), ("FINMA-RS 2011/02:Rz 37.1", "Art. 42 Abs. 2 Bst. a, c und f", .noSubdivision), ("FINMA-RS 2011/02:Rz 37.1", "Art. 42 Abs. 2 Bst. b, d und e", .noSubdivision), ("FINMA-RS 2011/02:Rz 37.1", "Art. 42 Abs. 2 Bst. b, d und e", .noSubdivision), ("FINMA-RS 2011/02:Rz 37.1", "Art. 42 Abs. 2 Bst. b, d und e", .noSubdivision), ("FINMA-RS 2025/04:Rechtliche Grundlagen", "Art. 7–12, 14–16, 28, 31 Abs. 1, 47b, 91 Abs. 3, 111a, 112", .noSubdivision)] := by decide +kernel
+theorem circularsIntoERV_faults : faults SwissLaw.Gen.Upcoming.ERV.act circularsIntoERV = [("FINMA-RS 2011/02:Rz 37.1", "Art. 42 Abs. 2 Bst. a, c und f", .noSubdivision), ("FINMA-RS 2011/02:Rz 37.1", "Art. 42 Abs. 2 Bst. a, c und f", .noSubdivision), ("FINMA-RS 2011/02:Rz 37.1", "Art. 42 Abs. 2 Bst. a, c und f", .noSubdivision), ("FINMA-RS 2011/02:Rz 37.1", "Art. 42 Abs. 2 Bst. b, d und e", .noSubdivision), ("FINMA-RS 2011/02:Rz 37.1", "Art. 42 Abs. 2 Bst. b, d und e", .noSubdivision), ("FINMA-RS 2011/02:Rz 37.1", "Art. 42 Abs. 2 Bst. b, d und e", .noSubdivision), ("FINMA-RS 2025/04:Rechtliche Grundlagen", "Art. 7–12, 14–16, 28, 31 Abs. 1, 47b, 91 Abs. 3, 111a, 112", .noSubdivision)] := by decide +kernel
 
 /-- Citations of the LiqV of 2027-01-01 in the acts. -/
 def intoLiqV : List Ref := [
@@ -1267,7 +1267,7 @@ def intoLiqV : List Ref := [
 ]
 
 /-- The ones that will not resolve: exactly these. -/
-theorem intoLiqV_faults : faults LiqV.act intoLiqV = [] := by decide +kernel
+theorem intoLiqV_faults : faults SwissLaw.Gen.Upcoming.LiqV.act intoLiqV = [] := by decide +kernel
 
 /-- Citations of the LiqV of 2027-01-01 in the FINMA circulars that stay in force. -/
 def circularsIntoLiqV : List Ref := [
@@ -1282,7 +1282,7 @@ def circularsIntoLiqV : List Ref := [
 ]
 
 /-- The ones that will not resolve: exactly these. -/
-theorem circularsIntoLiqV_faults : faults LiqV.act circularsIntoLiqV = [] := by decide +kernel
+theorem circularsIntoLiqV_faults : faults SwissLaw.Gen.Upcoming.LiqV.act circularsIntoLiqV = [] := by decide +kernel
 
 /-- Citations of the GwG of 2027-01-01 in the acts (only those from an act that changes). -/
 def intoGwG : List Ref := [
@@ -1339,7 +1339,7 @@ def intoGwG : List Ref := [
 ]
 
 /-- The ones that will not resolve: exactly these. -/
-theorem intoGwG_faults : faults GwG.act intoGwG = [] := by decide +kernel
+theorem intoGwG_faults : faults SwissLaw.Gen.GwG.act intoGwG = [] := by decide +kernel
 
 /-- Citations of the GwV of 2027-01-01 in the acts (only those from an act that changes). -/
 def intoGwV : List Ref := [
@@ -1352,7 +1352,7 @@ def intoGwV : List Ref := [
 ]
 
 /-- The ones that will not resolve: exactly these. -/
-theorem intoGwV_faults : faults GwV.act intoGwV = [] := by decide +kernel
+theorem intoGwV_faults : faults SwissLaw.Gen.GwV.act intoGwV = [] := by decide +kernel
 
 /-- Citations of the GwV-FINMA of 2027-01-01 in the FINMA circulars that stay in force. -/
 def circularsIntoGwV_FINMA : List Ref := [
@@ -1364,7 +1364,7 @@ def circularsIntoGwV_FINMA : List Ref := [
 ]
 
 /-- The ones that will not resolve: exactly these. -/
-theorem circularsIntoGwV_FINMA_faults : faults GwV_FINMA.act circularsIntoGwV_FINMA = [] := by decide +kernel
+theorem circularsIntoGwV_FINMA_faults : faults SwissLaw.Gen.Upcoming.GwV_FINMA.act circularsIntoGwV_FINMA = [] := by decide +kernel
 
 /-- Citations of the FINIG of 2027-01-01 in the acts (only those from an act that changes). -/
 def intoFINIG : List Ref := [
@@ -1386,7 +1386,7 @@ def intoFINIG : List Ref := [
 ]
 
 /-- The ones that will not resolve: exactly these. -/
-theorem intoFINIG_faults : faults FINIG.act intoFINIG = [] := by decide +kernel
+theorem intoFINIG_faults : faults SwissLaw.Gen.FINIG.act intoFINIG = [] := by decide +kernel
 
 /-- Citations of the FIDLEG of 2027-01-01 in the acts (only those from an act that changes). -/
 def intoFIDLEG : List Ref := [
@@ -1398,7 +1398,7 @@ def intoFIDLEG : List Ref := [
 ]
 
 /-- The ones that will not resolve: exactly these. -/
-theorem intoFIDLEG_faults : faults FIDLEG.act intoFIDLEG = [] := by decide +kernel
+theorem intoFIDLEG_faults : faults SwissLaw.Gen.FIDLEG.act intoFIDLEG = [] := by decide +kernel
 
 /-- Citations of the KAG of 2027-01-01 in the acts (only those from an act that changes). -/
 def intoKAG : List Ref := [
@@ -1408,7 +1408,7 @@ def intoKAG : List Ref := [
 ]
 
 /-- The ones that will not resolve: exactly these. -/
-theorem intoKAG_faults : faults KAG.act intoKAG = [] := by decide +kernel
+theorem intoKAG_faults : faults SwissLaw.Gen.KAG.act intoKAG = [] := by decide +kernel
 
 /-- Citations of the FinfraG of 2027-01-01 in the acts (only those from an act that changes). -/
 def intoFinfraG : List Ref := [
@@ -1728,7 +1728,7 @@ def intoFinfraG : List Ref := [
 ]
 
 /-- The ones that will not resolve: exactly these. -/
-theorem intoFinfraG_faults : faults FinfraG.act intoFinfraG = [] := by decide +kernel
+theorem intoFinfraG_faults : faults SwissLaw.Gen.FinfraG.act intoFinfraG = [] := by decide +kernel
 
 /-- Citations of the FinfraV of 2027-01-01 in the acts. -/
 def intoFinfraV : List Ref := [
@@ -1745,7 +1745,7 @@ def intoFinfraV : List Ref := [
 ]
 
 /-- The ones that will not resolve: exactly these. -/
-theorem intoFinfraV_faults : faults FinfraV.act intoFinfraV = [] := by decide +kernel
+theorem intoFinfraV_faults : faults SwissLaw.Gen.Upcoming.FinfraV.act intoFinfraV = [] := by decide +kernel
 
 /-- Citations of the FinfraV of 2027-01-01 in the FINMA circulars that stay in force. -/
 def circularsIntoFinfraV : List Ref := [
@@ -1789,7 +1789,7 @@ def circularsIntoFinfraV : List Ref := [
 ]
 
 /-- The ones that will not resolve: exactly these. -/
-theorem circularsIntoFinfraV_faults : faults FinfraV.act circularsIntoFinfraV = [] := by decide +kernel
+theorem circularsIntoFinfraV_faults : faults SwissLaw.Gen.Upcoming.FinfraV.act circularsIntoFinfraV = [] := by decide +kernel
 
 /-- Citations of the FINIV of 2027-01-01 in the acts (only those from an act that changes). -/
 def intoFINIV : List Ref := [
@@ -1797,7 +1797,7 @@ def intoFINIV : List Ref := [
 ]
 
 /-- The ones that will not resolve: exactly these. -/
-theorem intoFINIV_faults : faults FINIV.act intoFINIV = [] := by decide +kernel
+theorem intoFINIV_faults : faults SwissLaw.Gen.FINIV.act intoFINIV = [] := by decide +kernel
 
 /-- Citations of the RelV-FINMA of 2027-01-01 in the acts (only those from an act that changes). -/
 def intoRelV_FINMA : List Ref := [
@@ -1808,7 +1808,7 @@ def intoRelV_FINMA : List Ref := [
 ]
 
 /-- The ones that will not resolve: exactly these. -/
-theorem intoRelV_FINMA_faults : faults RelV_FINMA.act intoRelV_FINMA = [] := by decide +kernel
+theorem intoRelV_FINMA_faults : faults SwissLaw.Gen.RelV_FINMA.act intoRelV_FINMA = [] := by decide +kernel
 
 /-- Citations of the ABV-FINMA of 2027-01-01 in the acts (only those from an act that changes). -/
 def intoABV_FINMA : List Ref := [
@@ -1816,7 +1816,7 @@ def intoABV_FINMA : List Ref := [
 ]
 
 /-- The ones that will not resolve: exactly these. -/
-theorem intoABV_FINMA_faults : faults ABV_FINMA.act intoABV_FINMA = [] := by decide +kernel
+theorem intoABV_FINMA_faults : faults SwissLaw.Gen.ABV_FINMA.act intoABV_FINMA = [] := by decide +kernel
 
 /-- Citations of the KreV-FINMA of 2027-01-01 in the acts (only those from an act that changes). -/
 def intoKreV_FINMA : List Ref := [
@@ -1842,48 +1842,48 @@ def intoKreV_FINMA : List Ref := [
 ]
 
 /-- The ones that will not resolve: exactly these. -/
-theorem intoKreV_FINMA_faults : faults KreV_FINMA.act intoKreV_FINMA = [] := by decide +kernel
+theorem intoKreV_FINMA_faults : faults SwissLaw.Gen.KreV_FINMA.act intoKreV_FINMA = [] := by decide +kernel
 
-/-- The provisions of the BankV the hand-written modules formalize. -/
+/-- The provisions of the BankV the hand-written modules formalize, in force before 2027-01-01. -/
 def formalizedBankV : List (String × String) := [("42a", "1/a"), ("42a", "1/b"), ("42a", "3"), ("42b", "1"), ("42b", "2"), ("42c", "2/a"), ("42c", "2/b"), ("42c", "2/c"), ("42c", "2/d"), ("42c", "2/e"), ("42c", "2/f"), ("42c", "3"), ("42c", "4"), ("42d", "2"), ("42f", ""), ("42h", "2"), ("42i", "2"), ("44", "2"), ("3", ""), ("4", "1/a"), ("4", "1/b"), ("4", "1/c"), ("5", "1"), ("5", "2/a"), ("5", "2/b"), ("5", "2/c"), ("5", "2/d"), ("5", "2/e"), ("5", "2/f/1"), ("5", "2/f/2"), ("5", "2/f/3"), ("5", "3/a"), ("5", "3/b"), ("5", "3/c/1"), ("5", "3/c/2"), ("5", "3/d"), ("5", "3/e"), ("5", "3/f"), ("6", "1/a"), ("6", "1/b"), ("6", "2/a"), ("6", "2/b"), ("6", "2/c"), ("6", "4"), ("42h", "1")]
 
 /-- Those that are not in force in the BankV of 2027-01-01: exactly these. -/
-theorem formalizedBankV_gone : formalizedBankV.filter (fun c => !BankV.act.inForce c.1 c.2) = [] := by decide +kernel
+theorem formalizedBankV_gone : formalizedBankV.filter (fun c => !SwissLaw.Gen.Upcoming.BankV.act.inForce c.1 c.2) = [] := by decide +kernel
 
-/-- The provisions of the ERV the hand-written modules formalize. -/
+/-- The provisions of the ERV the hand-written modules formalize, in force before 2027-01-01. -/
 def formalizedERV : List (String × String) := [("41", "1/a"), ("41", "1/b"), ("41", "1/c"), ("41", "1/cbis"), ("41", "1/d"), ("41", "2"), ("42", "1/a"), ("42", "1/b"), ("42", "2"), ("42", "3"), ("42a", "1"), ("42b", "a"), ("42b", "b"), ("42b", "c"), ("42c", ""), ("43", "1"), ("43", "2"), ("43", "3"), ("44", "1"), ("44a", "1"), ("44a", "2"), ("95", "1"), ("96", "5"), ("97", "1"), ("97", "2/a"), ("97", "2/b"), ("97", "2/c"), ("97", "2/d"), ("98", ""), ("99", "1"), ("99", "2"), ("99", "3"), ("99", "4"), ("100", "4/a"), ("100", "4/b"), ("100", "4/c"), ("101", ""), ("103", "b/1"), ("103", "b/2"), ("103", "b/3"), ("103", "b/4"), ("103", "b/5"), ("103", "b/6"), ("109", "3"), ("111a", "3"), ("112", "2/h"), ("113", "1"), ("113", "2/a"), ("113", "2/b"), ("113", "2/c"), ("136", "1"), ("136", "1bis"), ("136", "2/a"), ("136", "2/b"), ("136", "3"), ("136", "4"), ("47a", ""), ("47b", "1"), ("47b", "1/a"), ("47b", "1/b"), ("47b", "1/c"), ("47b", "2/a"), ("47b", "2/b"), ("47b", "3/a"), ("47b", "3/b"), ("47b", "4/a"), ("47b", "4/b"), ("47c", "a"), ("47c", "b"), ("47c", "c"), ("47d", "3"), ("124", "3/a"), ("124", "3/b"), ("124", "3/c"), ("124", "3/d"), ("124a", "1"), ("124a", "2"), ("124a", "3"), ("126a", "1"), ("127a", "1"), ("128", "2/a"), ("128", "2/b"), ("129", "1"), ("129", "2/a"), ("129", "2/b"), ("129", "3"), ("129", "4"), ("130", "1/a"), ("130", "1/b"), ("130", "2"), ("130", "3"), ("130", "4"), ("131", "a/1"), ("131", "a/2"), ("131", "b/1"), ("131", "b/2"), ("131a", ""), ("131b", ""), ("132", "1"), ("132", "2/a/1"), ("132", "2/a/2"), ("132", "2/a/3"), ("132", "2/b"), ("132", "3"), ("132", "4"), ("132", "6"), ("132a", "1"), ("132a", "2"), ("132b", "a"), ("132b", "b"), ("133", ""), ("148d", "")]
 
 /-- Those that are not in force in the ERV of 2027-01-01: exactly these. -/
-theorem formalizedERV_gone : formalizedERV.filter (fun c => !ERV.act.inForce c.1 c.2) = [] := by decide +kernel
+theorem formalizedERV_gone : formalizedERV.filter (fun c => !SwissLaw.Gen.Upcoming.ERV.act.inForce c.1 c.2) = [] := by decide +kernel
 
-/-- The provisions of the FINMA-GebV the hand-written modules formalize. -/
+/-- The provisions of the FINMA-GebV the hand-written modules formalize, in force before 2027-01-01. -/
 def formalizedFINMA_GebV : List (String × String) := [("8", "4"), ("9", ""), ("13", "2"), ("13", "3"), ("16", "1/b/1"), ("16", "1/b/2"), ("16", "1/b/3")]
 
 /-- Those that are not in force in the FINMA-GebV of 2027-01-01: exactly these. -/
-theorem formalizedFINMA_GebV_gone : formalizedFINMA_GebV.filter (fun c => !FINMA_GebV.act.inForce c.1 c.2) = [] := by decide +kernel
+theorem formalizedFINMA_GebV_gone : formalizedFINMA_GebV.filter (fun c => !SwissLaw.Gen.Upcoming.FINMA_GebV.act.inForce c.1 c.2) = [] := by decide +kernel
 
-/-- The provisions of the FINMAG the hand-written modules formalize. -/
+/-- The provisions of the FINMAG the hand-written modules formalize, in force before 2027-01-01. -/
 def formalizedFINMAG : List (String × String) := [("1", "1"), ("1", "1/a"), ("1", "1/b"), ("1", "1/c"), ("1", "1/d"), ("1", "1/e"), ("1", "1/f"), ("1", "1/g"), ("1", "1/h"), ("1", "1/i"), ("3", "a"), ("3", "b"), ("24", "1"), ("24", "1/a"), ("24", "5"), ("24a", "1"), ("24a", "3"), ("25", "1"), ("29", "1"), ("29", "2"), ("31", "1"), ("31", "2"), ("32", "1"), ("32", "2"), ("33", "1"), ("33", "2"), ("33a", "1"), ("33a", "1/a"), ("33a", "1/b"), ("34", "1"), ("34", "2"), ("35", "1"), ("35", "2"), ("35", "4"), ("35", "5"), ("36", "1"), ("36", "2"), ("36", "3"), ("36", "4"), ("37", "1"), ("37", "2"), ("37", "3"), ("43e", "1"), ("43i", "2"), ("49", "b"), ("50", "1")]
 
 /-- Those that are not in force in the FINMAG of 2027-01-01: exactly these. -/
-theorem formalizedFINMAG_gone : formalizedFINMAG.filter (fun c => !FINMAG.act.inForce c.1 c.2) = [] := by decide +kernel
+theorem formalizedFINMAG_gone : formalizedFINMAG.filter (fun c => !SwissLaw.Gen.Upcoming.FINMAG.act.inForce c.1 c.2) = [] := by decide +kernel
 
-/-- The provisions of the FinfraV the hand-written modules formalize. -/
+/-- The provisions of the FinfraV the hand-written modules formalize, in force before 2027-01-01. -/
 def formalizedFinfraV : List (String × String) := [("86", "2"), ("87", ""), ("88", "1/a"), ("88", "1/b"), ("88", "1/c"), ("88", "1/d"), ("88", "1/e"), ("88", "2"), ("92", "1"), ("92", "3"), ("100a", "1/a"), ("100a", "1/b")]
 
 /-- Those that are not in force in the FinfraV of 2027-01-01: exactly these. -/
-theorem formalizedFinfraV_gone : formalizedFinfraV.filter (fun c => !FinfraV.act.inForce c.1 c.2) = [] := by decide +kernel
+theorem formalizedFinfraV_gone : formalizedFinfraV.filter (fun c => !SwissLaw.Gen.Upcoming.FinfraV.act.inForce c.1 c.2) = [] := by decide +kernel
 
-/-- The provisions of the GwV-FINMA the hand-written modules formalize. -/
+/-- The provisions of the GwV-FINMA the hand-written modules formalize, in force before 2027-01-01. -/
 def formalizedGwV_FINMA : List (String × String) := [("2", "a"), ("2", "d"), ("2", "f"), ("13", "2"), ("13", "3/a"), ("13", "4"), ("13", "4/d"), ("14", "3/a"), ("51", "1/a"), ("51", "1/b"), ("51", "2"), ("51", "3"), ("51a", "1"), ("51a", "2"), ("51a", "3"), ("52", "1"), ("52", "2"), ("56", "1"), ("56", "2"), ("56", "3"), ("56", "4"), ("56", "5"), ("58", "a"), ("58", "b"), ("58", "f"), ("59", "2"), ("59", "3"), ("61", "1"), ("61", "2/b"), ("62", ""), ("63", "4"), ("73", "2")]
 
 /-- Those that are not in force in the GwV-FINMA of 2027-01-01: exactly these. -/
-theorem formalizedGwV_FINMA_gone : formalizedGwV_FINMA.filter (fun c => !GwV_FINMA.act.inForce c.1 c.2) = [] := by decide +kernel
+theorem formalizedGwV_FINMA_gone : formalizedGwV_FINMA.filter (fun c => !SwissLaw.Gen.Upcoming.GwV_FINMA.act.inForce c.1 c.2) = [] := by decide +kernel
 
-/-- The provisions of the LiqV the hand-written modules formalize. -/
+/-- The provisions of the LiqV the hand-written modules formalize, in force before 2027-01-01. -/
 def formalizedLiqV : List (String × String) := [("12", "1"), ("13", "a"), ("13", "b"), ("14", "1"), ("15", "2/a"), ("15", "2/b"), ("15c", "1/a"), ("15c", "1/b"), ("15c", "1/c"), ("15c", "2/a"), ("16", "1"), ("16", "2"), ("17f", "1"), ("17g", "a"), ("17g", "b"), ("17h", "1"), ("17h", "4")]
 
 /-- Those that are not in force in the LiqV of 2027-01-01: exactly these. -/
-theorem formalizedLiqV_gone : formalizedLiqV.filter (fun c => !LiqV.act.inForce c.1 c.2) = [] := by decide +kernel
+theorem formalizedLiqV_gone : formalizedLiqV.filter (fun c => !SwissLaw.Gen.Upcoming.LiqV.act.inForce c.1 c.2) = [] := by decide +kernel
 
 end SwissLaw.Gen.Upcoming

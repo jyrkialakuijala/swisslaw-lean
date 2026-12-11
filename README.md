@@ -172,14 +172,14 @@ python3 -I tools/check_document.py weisung.pdf richtlinie.docx notiz.txt
 reads PDF, Word (body and footnotes) and text files, finds every citation of
 a provision («Art. 42b Abs. 1 BankV», «Artikel 3 des Geldwäschereigesetzes»,
 «GwG Art. 4») and of a FINMA circular («FINMA-RS 2015/2»), and checks each
-against the acts of this project, as in force and as on 1 January 2027. It
-lists each citation that needs a look:
+against the acts of this project, as in force and as on 1 January 2027 and
+1 January 2029. It lists each citation that needs a look:
 
 | Finding | Meaning |
 |---|---|
 | fails now | the article or subdivision does not exist or is repealed; with the last cached version in which it resolved |
-| fails 2027 | resolves today, not on 1 January 2027 |
-| reworded 2027 | resolves on both dates, but the wording changes |
+| fails 2027 / 2029 | resolves today, not on 1 January 2027 or 2029 (the first date is given) |
+| reworded 2027 / 2029 | resolves throughout, but the wording changes (the first date is given) |
 | not yet in force | an act adopted but not yet in force (RVV-FINMA, LiqV-FINMA) |
 | paragraph omitted | «Art. 2 Bst. e» where the letter sits in Abs. 1: imprecise, not failing |
 | earlier act | «der Bankenverordnung vom 17. Mai 1972»: an earlier act of the name |
@@ -446,6 +446,7 @@ ingress cites an Art. 128 Abs. 2 KAG that does not exist.
 | `SwissLaw.BankG.Systemic` | BankG Art. 7–10a |
 | `SwissLaw.ERV.Capital`, `.Leverage` | ERV Art. 41–47e, Anhang 8: minimum capital, buffers, the simplified regime |
 | `SwissLaw.ERV.Concentration` | ERV Art. 95–113, 136: large exposures; from 2027, the reporting of large positions towards banks (Art. 100 Abs. 5bis) |
+| `SwissLaw.ERV.Software` | from 2029: ERV Art. 32 Abs. 1 Bst. c, 2bis, Art. 66 Abs. 6: capitalised software of systemically important banks, deducted by a prudential amortisation over at most three years, the rest weighted at 100 % |
 | `SwissLaw.ERV.Systemic` | ERV Art. 124–133, 148d: going and gone concern |
 | `SwissLaw.LiqV.Ratios` | LiqV Art. 12–17h: LCR, HQLA caps, NSFR |
 | `SwissLaw.LiqV.StableDeposits` | from 2027: LiqV Art. 16 Abs. 3bis–3ter, LiqV-FINMA Art. 46, 47, 50: stable deposits, the order in which the deposit insurance counts, deposits above CHF 1,5 million |
@@ -545,7 +546,43 @@ in `SwissLaw/Gen/Upcoming.lean`.
   except for the three Italian differences the LiqV has today; the 73 in the
   Italian FinfraV and the one in the Italian GwV-FINMA are gone.
 
-Versions further ahead (the BV, ERV and FinfraG of 2029) are not checked.
+### The law on 1 January 2029
+
+`tools/upcoming.json` lists the dates as cumulative steps: the law of 2029 is
+the law of 2027 with the changes of 2029, and it is compared with the law of
+2027 ([data](docs/data/upcoming-2029.json), structure in
+`SwissLaw/Gen/Upcoming2029/`, checks in `SwissLaw/Gen/Upcoming2029.lean`).
+Fedlex lists versions of three acts for that date:
+
+- **ERV.** The amendment of 22 April 2026 (AS 2026 207) puts Art. 32 Abs. 1
+  Bst. c, Abs. 2bis and Art. 66 Abs. 6 into force two years after the rest
+  (Ziff. IV Abs. 2): a systemically important bank no longer deducts software
+  it capitalises from CET1 in full. It deducts only what a prudential
+  amortisation over at most three years runs ahead of the accounting one, and
+  risk-weights the rest at 100 %. `SwissLaw.ERV.Software` formalizes it: the
+  deduction and the amount weighted add up to the book value, the CET1 kept is
+  exactly the amount weighted, and after the prudential period the software is
+  deducted in full, as before.
+- **FinfraG.** The amendment of 17 March 2023 on the recognition of foreign
+  trading venues for Swiss shares (AS 2023 731) is in force «vom 1. Jan. 2024
+  bis zum 31. Dez. 2028». Unless the Federal Council extends it, Art. 41a–41c
+  and 163a lapse and Art. 41 gets its earlier heading back. No act of the
+  project and no circular cites them; a document that does is flagged.
+- **BV.** Art. 127, on the taxation of second homes (AS 2026 212).
+
+Fedlex has not published the text of the ERV and FinfraG of 2029 yet. They are
+built (`tools/consolidate.py`): the ERV from the ERV of 2027 and the paragraphs
+the amendment quotes, the FinfraG from today's FinfraG without the lapsing
+provisions and with Art. 41 from the version before 2024. The data and the
+generated modules say so. `tools/fetch.py --upcoming` asks Fedlex each time and
+reports when the published version can replace the built one.
+
+No citation that resolves in 2027 fails in 2029, and no formalized provision
+changes. Art. 32 Abs. 2bis gives FINMA a new task, technical rules on software
+following Delegated Regulation (EU) 2020/2176. The count puts it among the
+tasks named by an ordinance because the HBEV-FINMA names ERV Art. 32, but only
+Abs. 1 Bst. d and Abs. 2 (in the basis line of its Art. 45): no FINMA ordinance
+names Abs. 2bis yet.
 
 ## Project
 

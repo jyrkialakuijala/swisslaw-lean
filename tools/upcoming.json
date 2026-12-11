@@ -1,48 +1,91 @@
 {
- "date": "2027-01-01",
- "note": "The law as it will stand on this date: the versions Fedlex already lists for the project's acts, and acts adopted but not yet in force. Checked by tools/upcoming.py.",
- "versions": {
-  "FINMAG": "2027-01-01",
-  "BankV": "2027-01-01",
-  "ERV": "2027-01-01",
-  "LiqV": "2027-01-01",
-  "GwV-FINMA": "2027-01-01",
-  "FinfraV": "2027-01-01",
-  "FINMA-GebV": "2027-01-01"
- },
- "new": [
+ "note": "The law as it will stand on this date: the versions Fedlex already lists for the project's acts, and acts adopted but not yet in force. Checked by tools/upcoming.py. Each step is cumulative: it starts from the law of the step before. A version Fedlex lists without text yet is built by tools/consolidate.py (`built`).",
+ "steps": [
   {
-   "abbrev": "RVV-FINMA",
-   "sr": "952.034.1",
-   "eli": "2026/247",
-   "version": "2027-01-01",
-   "title": "Risikoverteilungsverordnung-FINMA",
-   "fullTitle": "Verordnung der FINMA vom 8. Mai 2026 über die Risikoverteilung der Banken und Wertpapierhäuser (RVV-FINMA)"
+   "date": "2027-01-01",
+   "versions": {
+    "FINMAG": "2027-01-01",
+    "BankV": "2027-01-01",
+    "ERV": "2027-01-01",
+    "LiqV": "2027-01-01",
+    "GwV-FINMA": "2027-01-01",
+    "FinfraV": "2027-01-01",
+    "FINMA-GebV": "2027-01-01"
+   },
+   "new": [
+    {
+     "abbrev": "RVV-FINMA",
+     "sr": "952.034.1",
+     "eli": "2026/247",
+     "version": "2027-01-01",
+     "title": "Risikoverteilungsverordnung-FINMA",
+     "fullTitle": "Verordnung der FINMA vom 8. Mai 2026 über die Risikoverteilung der Banken und Wertpapierhäuser (RVV-FINMA)"
+    },
+    {
+     "abbrev": "LiqV-FINMA",
+     "sr": "952.061",
+     "eli": "2026/383",
+     "version": "2027-01-01",
+     "title": "Liquiditätsverordnung-FINMA",
+     "fullTitle": "Verordnung der FINMA vom 24. Juni 2026 über die Liquidität der Banken und Wertpapierhäuser (LiqV-FINMA)"
+    }
+   ],
+   "repealedCirculars": [
+    {
+     "id": "2013/07",
+     "by": "RVV-FINMA",
+     "source": "https://www.finma.ch/en/news/2026/05/20260520-mm-rvv-finma/"
+    },
+    {
+     "id": "2019/01",
+     "by": "RVV-FINMA",
+     "source": "https://www.finma.ch/en/news/2026/05/20260520-mm-rvv-finma/"
+    },
+    {
+     "id": "2015/02",
+     "by": "LiqV-FINMA",
+     "source": "https://www.finma.ch/de/news/2026/07/20260707-mm-liqv-finma/"
+    }
+   ]
   },
   {
-   "abbrev": "LiqV-FINMA",
-   "sr": "952.061",
-   "eli": "2026/383",
-   "version": "2027-01-01",
-   "title": "Liquiditätsverordnung-FINMA",
-   "fullTitle": "Verordnung der FINMA vom 24. Juni 2026 über die Liquidität der Banken und Wertpapierhäuser (LiqV-FINMA)"
-  }
- ],
- "repealedCirculars": [
-  {
-   "id": "2013/07",
-   "by": "RVV-FINMA",
-   "source": "https://www.finma.ch/en/news/2026/05/20260520-mm-rvv-finma/"
-  },
-  {
-   "id": "2019/01",
-   "by": "RVV-FINMA",
-   "source": "https://www.finma.ch/en/news/2026/05/20260520-mm-rvv-finma/"
-  },
-  {
-   "id": "2015/02",
-   "by": "LiqV-FINMA",
-   "source": "https://www.finma.ch/de/news/2026/07/20260707-mm-liqv-finma/"
+   "date": "2029-01-01",
+   "versions": {
+    "BV": "2029-01-01",
+    "ERV": "2029-01-01",
+    "FinfraG": "2029-01-01"
+   },
+   "new": [],
+   "repealedCirculars": [],
+   "built": {
+    "ERV": {
+     "base": "2027-01-01",
+     "amendments": [
+      {
+       "as": "2026/207",
+       "mods": [
+        "mod_u2",
+        "mod_u3"
+       ]
+      }
+     ],
+     "why": "AS 2026/207 Ziff. IV Abs. 2: Art. 32 Abs. 1 Bst. c und 2bis sowie 66 Abs. 6 treten am 1. Januar 2029 in Kraft."
+    },
+    "FinfraG": {
+     "base": "",
+     "lapse": {
+      "as": "2023/731",
+      "remove": [
+       "tit_2/chap_2/sec_1_a",
+       "art_163_a"
+      ],
+      "restore": {
+       "art_41": "2023-01-01"
+      }
+     },
+     "why": "AS 2023/731 Ziff. II Abs. 3: in Kraft vom 1. Januar 2024 bis zum 31. Dezember 2028, unless the Federal Council extends it."
+    }
+   }
   }
  ]
 }

@@ -88,5 +88,60 @@
   "file": "SR-952.061-LiqV-FINMA-de-20270101.txt",
   "sha256": "dffbfcd5bc0cf470e3e54b6e4ed9e32db64f3acbe83c3f8460a07e6ce4c8f130",
   "xmlSha256": "b2d75081ff38b1e54e97c33918a1d328761e59463cd5d2b97e740c1b216c57e3"
+ },
+ {
+  "abbrev": "BV",
+  "sr": "101",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/1999/404",
+  "version": "2029-01-01",
+  "language": "de",
+  "file": "SR-101-BV-de-20290101.txt",
+  "sha256": "b4077bba92d263182dd3fb16c5559bc6df3be7ec55041246149c887f05eebbd0",
+  "xmlSha256": "a1c68ad2b078baee614e8a04332a83d5021935e194886625b98810ddd159af7f"
+ },
+ {
+  "abbrev": "ERV",
+  "sr": "952.03",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/2012/629",
+  "version": "2029-01-01",
+  "language": "de",
+  "file": "SR-952.03-ERV-de-20290101.txt",
+  "sha256": "b770a36c3739e6f909f7470a01ba64191a6cbf810e4617870549132a63293144",
+  "xmlSha256": "a05ef93ee1efe2551a2a90b7ea69a93e11a646f96e52f1ae2aba3ea975518859",
+  "builtFrom": [
+   {
+    "file": "ERV@2027-01-01.xml",
+    "sha256": "fda9fa1ee9aca9d9a5365046704f3676d553e5bf9d2280acb93ed6f29ff4e0c0"
+   },
+   {
+    "file": "oc/2026-207.xml",
+    "sha256": "6b2692f6582e8d721b825d76411f454feca4e7c11708e818309ca6f85f78789f",
+    "as": "2026/207",
+    "mods": [
+     "mod_u2",
+     "mod_u3"
+    ]
+   }
+  ]
+ },
+ {
+  "abbrev": "FinfraG",
+  "sr": "958.1",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/2015/853",
+  "version": "2029-01-01",
+  "language": "de",
+  "file": "SR-958.1-FinfraG-de-20290101.txt",
+  "sha256": "5d9af24253356b2f81bf0e4564b7f7d3661faef374345fa3266ad4a66f45db2f",
+  "xmlSha256": "61133de2738d5c5d050bd67246516447a24df5846898f173584bc7162025d68e",
+  "builtFrom": [
+   {
+    "file": "FinfraG.xml",
+    "sha256": "4a79ae613fe7fdface196c27d0c3a4783accaaea82120947ae8c966e3d530d8d"
+   },
+   {
+    "file": "FinfraG@2023-01-01.xml",
+    "sha256": "53e15a53f9e2dac64187aa597b580ea7ec3072ebc2f47de7c5a37164a246ac09"
+   }
+  ]
  }
 ]
