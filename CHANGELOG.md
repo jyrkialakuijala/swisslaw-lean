@@ -3,6 +3,18 @@
 Versions are tagged in git. Each names the consolidated versions of the source
 texts it was built from (`tools/acts.json`).
 
+## Unreleased
+
+**Document checker** (`tools/check_document.py`). Reads a policy, procedure
+or memo (PDF, Word, text) and checks each citation of a provision and of a
+FINMA circular against the law in force and the law of 1 January 2027: fails
+now, fails then, reworded then, not yet in force, paragraph omitted, earlier
+act, unknown act, circular not in force or repealed. Documents and results
+stay local. Over FINMA's 32 circulars it agrees with `tools/circulars.py` on
+every failing and imprecise citation, and finds 18 citations of circulars no
+longer in force. Regression test: the invented example in
+`data/document-example/` (`--selftest`, run by `tools/pipeline.sh`).
+
 ## v0.5.0 — 2026-12-11
 
 **The law on 1 January 2027** (`tools/upcoming.py`, `tools/upcoming.json`,

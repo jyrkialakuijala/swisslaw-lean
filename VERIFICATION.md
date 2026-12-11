@@ -106,4 +106,13 @@ The second reading is by the same kind of reader as the first, not by a lawyer. 
   `pdftotext`; nine circulars have no margin numbers in the text layer, so
   their citations are located by page. A citation the parser cannot settle
   has a second reading in `data/circulars-notes.json`.
+- The document checker (`tools/check_document.py`). It reads German citations
+  only, and a document's text as `pdftotext` or the Word XML gives it: a
+  citation split by a page break, a table cell or a footnote mark may be
+  missed, and an article whose act it cannot tell is counted, not checked.
+  That a circular is not in force means that it is not in
+  `data/circulars.json`, FINMA's list of circulars in force when it was
+  fetched. A citation it does not flag may still cite the wrong provision:
+  it checks that the provision exists, not that it says what the document
+  claims.
 - That a paragraph no FINMA ordinance names is not carried out: FINMA ordinances often rest on provisions without naming them (the KKV-FINMA names only KAG articles), and FINMA also acts by circular, which is outside the collection.

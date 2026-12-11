@@ -1,0 +1,20 @@
+document,at,text,act,article,path,finding,detail
+weisung.txt,Z. 3,Art. 37a,BankG,37a,,ok,
+weisung.txt,Z. 3,Art. 42b Abs. 1,BankV,42b,1,rewordedThen,wording changes on 2027-01-01
+weisung.txt,Z. 5,Art. 4,GwG,4,,ok,
+weisung.txt,Z. 5,Art. 56 Abs. 2,GwV-FINMA,56,2,rewordedThen,wording changes on 2027-01-01
+weisung.txt,Z. 5,Art. 9 und Art. 10 Abs. 4,GwG,9,,ok,
+weisung.txt,Z. 5,Art. 9 und Art. 10 Abs. 4,GwG,10,4,failsNow,noSubdivision
+weisung.txt,Z. 8,Art. 15,BEHG,,,unknownAct,«BEHG» names no Swiss federal act in force
+weisung.txt,Z. 10,Art. 71b Bst. a,ERV,71b,a,failsThen,noSubdivision on 2027-01-01
+weisung.txt,Z. 10,Art. 10 Abs. 3,GwV-FINMA,10,3,failsThen,repealed on 2027-01-01
+weisung.txt,Z. 10,Art. 100 Abs. 5bis,ERV,100,5bis,failsNow,noSubdivision; resolves on 2027-01-01
+weisung.txt,Z. 10,Art. 76,ERV,76,,failsNow,repealed; resolved in the version of 2024-01-01
+weisung.txt,Z. 13,Art. 4,BankV,,,earlierAct,"names «Bankenverordnung vom 17. Mai 1972», not the act in force (Verordnung vom 30. April 2014 über die Banken und Sparkassen (Bankenverordnung, BankV))"
+weisung.txt,Z. 13,Art. 2 Bst. e,FINIG,2,e,paragraphOmitted,"letter e is in Abs. 1, 2"
+weisung.txt,Z. 13,Art. 7,RVV-FINMA,7,,notYetInForce,in force from 2027-01-01
+weisung.txt,Z. 16,Art. 2 Abs. 1,OR,,,notChecked,SR 220
+weisung.txt,Z. 16,FINMA-RS 2019/1,FINMA-RS,2019/01,,circularRepealedThen,repealed on 2027-01-01 by the RVV-FINMA
+weisung.txt,Z. 16,FINMA-Rundschreiben 2015/2,FINMA-RS,2015/02,,circularRepealedThen,repealed on 2027-01-01 by the LiqV-FINMA
+weisung.txt,Z. 16,FINMA-RS 13/3,FINMA-RS,2013/03,,circularNotInForce,not among FINMA's circulars in force (data/circulars.json)
+weisung.txt,Z. 16,FINMA-RS 05/1,FINMA-RS,2005/01,,historical,

@@ -1,0 +1,18 @@
+Weisung Einlagen und Sorgfaltspflichten (erfundenes Beispiel zum Testen von tools/check_document.py)
+
+1. Privilegierte Einlagen werden nach Art. 37a BankG und Art. 42b Abs. 1 BankV berechnet.
+
+2. Die Feststellung der wirtschaftlich berechtigten Person richtet sich nach GwG Art. 4
+sowie Art. 56 Abs. 2 GwV-FINMA. Die Meldung erfolgt gemäss Art. 9 und Art. 10 Abs. 4 GwG.
+
+3. Effektenhändler erfüllen ihre Pflichten nach Art. 15 BEHG.
+
+4. Interbankpositionen werden nach Art. 71b Bst. a ERV behandelt; siehe auch Art. 10 Abs. 3
+GwV-FINMA und Art. 100 Abs. 5bis ERV. Bis 2024 galt Art. 76 ERV.
+
+5. Früher galt Art. 4 der Bankenverordnung vom 17. Mai 1972 (BankV). Wertpapierhäuser nach
+Art. 2 Bst. e FINIG. Die Risikoverteilung folgt ab 2027 Art. 7 RVV-FINMA.
+
+6. Klumpenrisiken werden nach FINMA-RS 2019/1 überwacht, die Liquidität nach
+FINMA-Rundschreiben 2015/2, die Prüfung nach FINMA-RS 13/3 (vormals FINMA-RS 05/1).
+Auslegung nach Art. 2 Abs. 1 OR.

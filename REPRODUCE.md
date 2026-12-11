@@ -19,6 +19,13 @@ lake exe api > docs/data/api.json
 tools/audit.sh                         # proofs, axioms, quotations, manifest, imports
 ```
 
+The document checker needs the same cache; its regression test is in the pipeline:
+
+```
+python3 -I tools/check_document.py --selftest            # the invented example in data/document-example/
+python3 -I tools/check_document.py .cache/finma/*.pdf    # FINMA's circulars, read as documents
+```
+
 Further checks, each also run in CI unless noted:
 
 ```

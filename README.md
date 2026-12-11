@@ -163,6 +163,41 @@ and control frameworks. Today the link between an internal rule and the
 provision it implements is usually a citation in a document. A Lean model of
 the law can make that link checkable.
 
+**Checking the citations in a document, today**
+
+```sh
+python3 -I tools/check_document.py weisung.pdf richtlinie.docx notiz.txt
+```
+
+reads PDF, Word (body and footnotes) and text files, finds every citation of
+a provision («Art. 42b Abs. 1 BankV», «Artikel 3 des Geldwäschereigesetzes»,
+«GwG Art. 4») and of a FINMA circular («FINMA-RS 2015/2»), and checks each
+against the acts of this project, as in force and as on 1 January 2027. It
+lists each citation that needs a look:
+
+| Finding | Meaning |
+|---|---|
+| fails now | the article or subdivision does not exist or is repealed; with the last cached version in which it resolved |
+| fails 2027 | resolves today, not on 1 January 2027 |
+| reworded 2027 | resolves on both dates, but the wording changes |
+| not yet in force | an act adopted but not yet in force (RVV-FINMA, LiqV-FINMA) |
+| paragraph omitted | «Art. 2 Bst. e» where the letter sits in Abs. 1: imprecise, not failing |
+| earlier act | «der Bankenverordnung vom 17. Mai 1972»: an earlier act of the name |
+| unknown act | an abbreviation of no act in force («Art. 15 BEHG») |
+| circular | a FINMA circular not in force, or repealed on 1 January 2027 |
+
+The documents and the results stay on the machine where it runs: nothing is
+sent anywhere, and `--csv`/`--json` refuse a path inside the repository.
+Citations of acts outside the project's set are counted, not checked; only
+German citations are read. Run over FINMA's 32 circulars, it reports the
+same failing and imprecise citations as `tools/circulars.py`. It also finds
+18 citations, in 8 circulars, of circulars no longer in force: FINMA-RS 2017/7
+nine times, 2013/3 «Prüfwesen» (repealed at the end of 2024) five times, and
+2008/3, 2008/21, 2013/1 and 2015/1 once each. Eleven are in 2015/2 and 2019/1,
+which are repealed on 1 January 2027. Notes of history («vormals FINMA-RS
+08/23», «wird … aufgehoben») are not counted. The invented example in
+`data/document-example/` is its regression test (`--selftest`).
+
 **What becomes possible**
 
 * **Protocols as formal refinements.** An internal procedure can be written in
