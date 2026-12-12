@@ -1,0 +1,569 @@
+{
+ "source": "https://www.bis.org/committees/bcbs/basel-framework/basel-framework.pdf",
+ "retrieved": "2026-12-12",
+ "sha256": "b7203c1ede57fb0a4f3b64545262ae0096837674cea0024dd11b5149b787beef",
+ "standards": {
+  "SCO": {
+   "title": "Scope and deﬁnitions",
+   "chapters": {
+    "10": {
+     "title": "Introduction",
+     "paragraphs": 5
+    },
+    "30": {
+     "title": "Banking, securities and other ﬁnancial subsidiaries",
+     "paragraphs": 7
+    },
+    "40": {
+     "title": "Global systemically important banks",
+     "paragraphs": 35
+    },
+    "50": {
+     "title": "Domestic systemically important banks",
+     "paragraphs": 20
+    },
+    "60": {
+     "title": "Cryptoasset exposures",
+     "paragraphs": 128
+    },
+    "95": {
+     "title": "Glossary and abbreviations",
+     "paragraphs": 0
+    }
+   }
+  },
+  "CAP": {
+   "title": "Deﬁnition of capital",
+   "chapters": {
+    "10": {
+     "title": "Deﬁnition of eligible capital",
+     "paragraphs": 26
+    },
+    "30": {
+     "title": "Regulatory adjustments",
+     "paragraphs": 34
+    },
+    "50": {
+     "title": "Prudent valuation guidance",
+     "paragraphs": 14
+    },
+    "90": {
+     "title": "Transitional arrangements",
+     "paragraphs": 19
+    },
+    "99": {
+     "title": "Application guidance",
+     "paragraphs": 14
+    }
+   }
+  },
+  "RBC": {
+   "title": "Risk-based capital requirements",
+   "chapters": {
+    "20": {
+     "title": "Calculation of minimum risk-based capital requirements",
+     "paragraphs": 14
+    },
+    "25": {
+     "title": "Boundary between the banking book and the trading book",
+     "paragraphs": 34
+    },
+    "30": {
+     "title": "Buﬀers above the regulatory minimum",
+     "paragraphs": 23
+    },
+    "40": {
+     "title": "Systemically important bank buﬀers",
+     "paragraphs": 23
+    },
+    "90": {
+     "title": "Transitional arrangements",
+     "paragraphs": 2
+    }
+   }
+  },
+  "CRE": {
+   "title": "Calculation of RWA for credit risk",
+   "chapters": {
+    "20": {
+     "title": "Standardised approach: individual exposures",
+     "paragraphs": 110
+    },
+    "21": {
+     "title": "Standardised approach: use of external ratings",
+     "paragraphs": 21
+    },
+    "22": {
+     "title": "Standardised approach: credit risk mitigation",
+     "paragraphs": 84
+    },
+    "30": {
+     "title": "IRB approach: overview and asset class deﬁnitions",
+     "paragraphs": 52
+    },
+    "31": {
+     "title": "IRB approach: risk weight functions",
+     "paragraphs": 16
+    },
+    "32": {
+     "title": "IRB approach: risk components",
+     "paragraphs": 67
+    },
+    "33": {
+     "title": "IRB approach: supervisory slotting approach for specialised lending",
+     "paragraphs": 16
+    },
+    "34": {
+     "title": "IRB approach: RWA for purchased receivables",
+     "paragraphs": 12
+    },
+    "35": {
+     "title": "IRB approach: treatment of expected losses and provisions",
+     "paragraphs": 9
+    },
+    "36": {
+     "title": "IRB approach: minimum requirements to use IRB approach",
+     "paragraphs": 148
+    },
+    "40": {
+     "title": "Securitisation: general provisions",
+     "paragraphs": 165
+    },
+    "41": {
+     "title": "Securitisation: standardised approach",
+     "paragraphs": 22
+    },
+    "42": {
+     "title": "Securitisation: External-ratings-based approach (SEC-ERBA)",
+     "paragraphs": 14
+    },
+    "43": {
+     "title": "Securitisation: Internal assessment approach (SEC-IAA)",
+     "paragraphs": 4
+    },
+    "44": {
+     "title": "Securitisation: Internal-ratings-based approach",
+     "paragraphs": 29
+    },
+    "45": {
+     "title": "Securitisations of non-performing loans",
+     "paragraphs": 7
+    },
+    "50": {
+     "title": "Counterparty credit risk deﬁnitions and terminology",
+     "paragraphs": 36
+    },
+    "51": {
+     "title": "Counterparty credit risk overview",
+     "paragraphs": 17
+    },
+    "52": {
+     "title": "Standardised approach to counterparty credit risk",
+     "paragraphs": 77
+    },
+    "53": {
+     "title": "Internal models method for counterparty credit risk",
+     "paragraphs": 71
+    },
+    "54": {
+     "title": "Capital requirements for bank exposures to central counterparties",
+     "paragraphs": 42
+    },
+    "55": {
+     "title": "Counterparty credit risk in the trading book",
+     "paragraphs": 4
+    },
+    "56": {
+     "title": "Minimum haircut ﬂoors for securities ﬁnancing transactions",
+     "paragraphs": 13
+    },
+    "60": {
+     "title": "Equity investments in funds",
+     "paragraphs": 20
+    },
+    "70": {
+     "title": "Capital treatment of unsettled transactions and failed trades",
+     "paragraphs": 12
+    },
+    "90": {
+     "title": "Transition",
+     "paragraphs": 3
+    },
+    "99": {
+     "title": "Application guidance",
+     "paragraphs": 133
+    }
+   }
+  },
+  "MAR": {
+   "title": "Calculation of RWA for market risk",
+   "chapters": {
+    "10": {
+     "title": "Market risk terminology",
+     "paragraphs": 35
+    },
+    "11": {
+     "title": "Deﬁnitions and application of market risk",
+     "paragraphs": 9
+    },
+    "12": {
+     "title": "Deﬁnition of trading desk",
+     "paragraphs": 6
+    },
+    "20": {
+     "title": "Standardised approach: general provisions and structure",
+     "paragraphs": 5
+    },
+    "21": {
+     "title": "Standardised approach: sensitivities-based method",
+     "paragraphs": 101
+    },
+    "22": {
+     "title": "Standardised approach: default risk capital requirement",
+     "paragraphs": 45
+    },
+    "23": {
+     "title": "Standardised approach: residual risk add-on",
+     "paragraphs": 8
+    },
+    "30": {
+     "title": "Internal models approach: general provisions",
+     "paragraphs": 23
+    },
+    "31": {
+     "title": "Internal models approach: model requirements",
+     "paragraphs": 26
+    },
+    "32": {
+     "title": "Internal models approach: backtesting and P&L attribution test requirements",
+     "paragraphs": 45
+    },
+    "33": {
+     "title": "Internal models approach: capital requirements calculation",
+     "paragraphs": 46
+    },
+    "40": {
+     "title": "Simpliﬁed standardised approach",
+     "paragraphs": 86
+    },
+    "50": {
+     "title": "Credit valuation adjustment framework",
+     "paragraphs": 77
+    },
+    "90": {
+     "title": "Transitional arrangements",
+     "paragraphs": 1
+    },
+    "99": {
+     "title": "Guidance on use of the internal models approach",
+     "paragraphs": 22
+    }
+   }
+  },
+  "OPE": {
+   "title": "Calculation of RWA for operational risk",
+   "chapters": {
+    "10": {
+     "title": "Deﬁnitions and application",
+     "paragraphs": 6
+    },
+    "25": {
+     "title": "Standardised approach",
+     "paragraphs": 35
+    }
+   }
+  },
+  "LEV": {
+   "title": "Leverage ratio",
+   "chapters": {
+    "10": {
+     "title": "Deﬁnitions and application",
+     "paragraphs": 2
+    },
+    "20": {
+     "title": "Calculation",
+     "paragraphs": 7
+    },
+    "30": {
+     "title": "Exposure measurement",
+     "paragraphs": 56
+    },
+    "40": {
+     "title": "Leverage ratio requirements for global systemically important banks",
+     "paragraphs": 5
+    },
+    "90": {
+     "title": "Transition",
+     "paragraphs": 2
+    }
+   }
+  },
+  "LCR": {
+   "title": "Liquidity Coverage Ratio",
+   "chapters": {
+    "10": {
+     "title": "Deﬁnitions and application",
+     "paragraphs": 9
+    },
+    "20": {
+     "title": "Calculation",
+     "paragraphs": 8
+    },
+    "30": {
+     "title": "High-quality liquid assets",
+     "paragraphs": 47
+    },
+    "31": {
+     "title": "Alternative liquidity approaches",
+     "paragraphs": 61
+    },
+    "40": {
+     "title": "Cash inﬂows and outﬂows",
+     "paragraphs": 93
+    },
+    "90": {
+     "title": "Transition",
+     "paragraphs": 2
+    },
+    "99": {
+     "title": "Application guidance",
+     "paragraphs": 1
+    }
+   }
+  },
+  "NSF": {
+   "title": "Net stable funding ratio",
+   "chapters": {
+    "10": {
+     "title": "Deﬁnitions and applications",
+     "paragraphs": 6
+    },
+    "20": {
+     "title": "Calculation and reporting",
+     "paragraphs": 3
+    },
+    "30": {
+     "title": "Available and required stable funding",
+     "paragraphs": 37
+    },
+    "99": {
+     "title": "Application guidance",
+     "paragraphs": 6
+    }
+   }
+  },
+  "LEX": {
+   "title": "Large exposures",
+   "chapters": {
+    "10": {
+     "title": "Deﬁnitions and application",
+     "paragraphs": 18
+    },
+    "20": {
+     "title": "Requirements",
+     "paragraphs": 4
+    },
+    "30": {
+     "title": "Exposure measurement",
+     "paragraphs": 59
+    },
+    "40": {
+     "title": "Large exposure rules for global systemically important banks",
+     "paragraphs": 3
+    }
+   }
+  },
+  "MGN": {
+   "title": "Margin requirements",
+   "chapters": {
+    "10": {
+     "title": "Deﬁnitions and application",
+     "paragraphs": 16
+    },
+    "20": {
+     "title": "Requirements",
+     "paragraphs": 44
+    },
+    "90": {
+     "title": "Transition",
+     "paragraphs": 7
+    }
+   }
+  },
+  "SRP": {
+   "title": "Supervisory review process",
+   "chapters": {
+    "10": {
+     "title": "Importance of supervisory review",
+     "paragraphs": 5
+    },
+    "20": {
+     "title": "Four key principles",
+     "paragraphs": 45
+    },
+    "30": {
+     "title": "Risk management",
+     "paragraphs": 52
+    },
+    "31": {
+     "title": "Interest rate risk in the banking book",
+     "paragraphs": 129
+    },
+    "32": {
+     "title": "Credit risk",
+     "paragraphs": 59
+    },
+    "33": {
+     "title": "Market risk",
+     "paragraphs": 9
+    },
+    "35": {
+     "title": "Compensation practices",
+     "paragraphs": 9
+    },
+    "36": {
+     "title": "Risk data aggregation and risk reporting",
+     "paragraphs": 74
+    },
+    "50": {
+     "title": "Liquidity monitoring metrics",
+     "paragraphs": 92
+    },
+    "90": {
+     "title": "Transition",
+     "paragraphs": 2
+    },
+    "98": {
+     "title": "Application guidance on interest rate risk in the banking book",
+     "paragraphs": 63
+    },
+    "99": {
+     "title": "Application guidance",
+     "paragraphs": 10
+    }
+   }
+  },
+  "DIS": {
+   "title": "Disclosure requirements",
+   "chapters": {
+    "10": {
+     "title": "Deﬁnitions and applications",
+     "paragraphs": 30
+    },
+    "20": {
+     "title": "Overview of risk management, key prudential metrics and RWA",
+     "paragraphs": 5
+    },
+    "21": {
+     "title": "Comparison of modelled and standardised RWA",
+     "paragraphs": 2
+    },
+    "25": {
+     "title": "Composition of capital and TLAC",
+     "paragraphs": 5
+    },
+    "26": {
+     "title": "Capital distribution constraints",
+     "paragraphs": 2
+    },
+    "30": {
+     "title": "Links between ﬁnancial statements and regulatory exposures",
+     "paragraphs": 4
+    },
+    "31": {
+     "title": "Asset encumbrance",
+     "paragraphs": 3
+    },
+    "35": {
+     "title": "Remuneration",
+     "paragraphs": 4
+    },
+    "40": {
+     "title": "Credit risk",
+     "paragraphs": 2
+    },
+    "42": {
+     "title": "Counterparty credit risk",
+     "paragraphs": 2
+    },
+    "43": {
+     "title": "Securitisation",
+     "paragraphs": 3
+    },
+    "45": {
+     "title": "Sovereign exposures",
+     "paragraphs": 3
+    },
+    "50": {
+     "title": "Market risk",
+     "paragraphs": 2
+    },
+    "51": {
+     "title": "Credit valuation adjustment risk",
+     "paragraphs": 1
+    },
+    "55": {
+     "title": "Cryptoasset exposures",
+     "paragraphs": 1
+    },
+    "60": {
+     "title": "Operational risk",
+     "paragraphs": 1
+    },
+    "70": {
+     "title": "Interest rate risk in the banking book",
+     "paragraphs": 6
+    },
+    "75": {
+     "title": "Macroprudential supervisory measures",
+     "paragraphs": 3
+    },
+    "80": {
+     "title": "Leverage ratio",
+     "paragraphs": 2
+    },
+    "85": {
+     "title": "Liquidity",
+     "paragraphs": 2
+    },
+    "99": {
+     "title": "Worked examples",
+     "paragraphs": 5
+    }
+   }
+  },
+  "BCP": {
+   "title": "Core Principles for eﬀective banking supervision",
+   "chapters": {
+    "01": {
+     "title": "Foreword",
+     "paragraphs": 5
+    },
+    "02": {
+     "title": "Introduction to the Core Principles",
+     "paragraphs": 21
+    },
+    "10": {
+     "title": "Explanation of certain terms used in the Core Principles",
+     "paragraphs": 1
+    },
+    "20": {
+     "title": "Assessment methodology",
+     "paragraphs": 21
+    },
+    "30": {
+     "title": "Preconditions for eﬀective banking supervision",
+     "paragraphs": 8
+    },
+    "40": {
+     "title": "The Core Principles and assessment criteria",
+     "paragraphs": 67
+    },
+    "98": {
+     "title": "Update on Committee standards, guidelines and sound practices",
+     "paragraphs": 4
+    }
+   }
+  }
+ }
+}

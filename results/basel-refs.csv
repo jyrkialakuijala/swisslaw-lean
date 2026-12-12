@@ -1,0 +1,291 @@
+act,version,site,text,standard,section,status
+ERV,inForce,4/1/f,"Ziffern 30.21, 30.26 und 30.30 des Basler Mindeststandards zur Kapitaldefinition (CAP)",CAP,30.21,ok
+ERV,inForce,4/1/f,"Ziffern 30.21, 30.26 und 30.30 des Basler Mindeststandards zur Kapitaldefinition (CAP)",CAP,30.26,ok
+ERV,inForce,4/1/f,"Ziffern 30.21, 30.26 und 30.30 des Basler Mindeststandards zur Kapitaldefinition (CAP)",CAP,30.30,ok
+ERV,inForce,5/4,Ziffer 25.10 RBC,RBC,25.10,ok
+ERV,inForce,5/5,Ziffer 25.13 RBC,RBC,25.13,ok
+ERV,inForce,5a/2,Ziffer 25.16 RBC,RBC,25.16,ok
+ERV,inForce,6/1,Ziffern 21.2–21.4 des Basler Mindeststandards zur Berechnung der nach Risiko gewichteten Positionen für Kreditrisiken (CRE),CRE,21.2,ok
+ERV,inForce,6/1,Ziffern 21.2–21.4 des Basler Mindeststandards zur Berechnung der nach Risiko gewichteten Positionen für Kreditrisiken (CRE),CRE,21.4,ok
+ERV,inForce,50a/2,Ziffern 30–36 CRE,CRE,30,ok
+ERV,inForce,50a/2,Ziffern 30–36 CRE,CRE,36,ok
+ERV,inForce,57/2,Ziffer 52 CRE,CRE,52,ok
+ERV,inForce,59/1,Ziffer 53 CRE,CRE,53,ok
+ERV,inForce,59a/3,Ziffer 60 CRE,CRE,60,ok
+ERV,inForce,59b/5,Ziffern 40–45 CRE,CRE,40,ok
+ERV,inForce,59b/5,Ziffern 40–45 CRE,CRE,45,ok
+ERV,inForce,70b/3,Ziffer 20.52 CRE,CRE,20.52,ok
+ERV,inForce,71b/f,Ziffer 20.37 CRE,CRE,20.37,ok
+ERV,inForce,77g/1,Ziffer 50 des Basler Mindeststandards zur Berechnung der nach Risiko gewichteten Positionen für Marktrisiken (MAR),MAR,50,ok
+ERV,inForce,77h/2,Ziffer 50 MAR,MAR,50,ok
+ERV,inForce,77j/3,Ziffer 50 MAR,MAR,50,ok
+ERV,inForce,81b/3,Ziffer 11.3 MAR,MAR,11.3,ok
+ERV,inForce,148j,Ziffer 90.1 MAR,MAR,90.1,ok
+ERV,inForce,Anhang 1,Ziffer 10 SCO,SCO,10,ok
+ERV,inForce,Anhang 1,Ziffer 30 SCO,SCO,30,ok
+ERV,inForce,Anhang 1,Ziffer 40 SCO,SCO,40,ok
+ERV,inForce,Anhang 1,Ziffer 50 SCO,SCO,50,ok
+ERV,inForce,Anhang 1,Ziffer 95 SCO,SCO,95,ok
+ERV,inForce,Anhang 1,Ziffer 10 CAP,CAP,10,ok
+ERV,inForce,Anhang 1,Ziffer 30 CAP,CAP,30,ok
+ERV,inForce,Anhang 1,Ziffer 50 CAP,CAP,50,ok
+ERV,inForce,Anhang 1,Ziffer 90 CAP,CAP,90,ok
+ERV,inForce,Anhang 1,Ziffer 99 CAP,CAP,99,ok
+ERV,inForce,Anhang 1,Ziffer 20 RBC,RBC,20,ok
+ERV,inForce,Anhang 1,Ziffer 25 RBC,RBC,25,ok
+ERV,inForce,Anhang 1,Ziffer 30 RBC,RBC,30,ok
+ERV,inForce,Anhang 1,Ziffer 40 RBC,RBC,40,ok
+ERV,inForce,Anhang 1,Ziffer 90 RBC,RBC,90,ok
+ERV,inForce,Anhang 1,Ziffer 20 CRE,CRE,20,ok
+ERV,inForce,Anhang 1,Ziffer 21 CRE,CRE,21,ok
+ERV,inForce,Anhang 1,Ziffer 22 CRE,CRE,22,ok
+ERV,inForce,Anhang 1,Ziffer 30 CRE,CRE,30,ok
+ERV,inForce,Anhang 1,Ziffer 31 CRE,CRE,31,ok
+ERV,inForce,Anhang 1,Ziffer 32 CRE,CRE,32,ok
+ERV,inForce,Anhang 1,Ziffer 33 CRE,CRE,33,ok
+ERV,inForce,Anhang 1,Ziffer 34 CRE,CRE,34,ok
+ERV,inForce,Anhang 1,Ziffer 35 CRE,CRE,35,ok
+ERV,inForce,Anhang 1,Ziffer 36 CRE,CRE,36,ok
+ERV,inForce,Anhang 1,Ziffer 40 CRE,CRE,40,ok
+ERV,inForce,Anhang 1,Ziffer 41 CRE,CRE,41,ok
+ERV,inForce,Anhang 1,Ziffer 42 CRE,CRE,42,ok
+ERV,inForce,Anhang 1,Ziffer 43 CRE,CRE,43,ok
+ERV,inForce,Anhang 1,Ziffer 44 CRE,CRE,44,ok
+ERV,inForce,Anhang 1,Ziffer 45 CRE,CRE,45,ok
+ERV,inForce,Anhang 1,Ziffer 50 CRE,CRE,50,ok
+ERV,inForce,Anhang 1,Ziffer 51 CRE,CRE,51,ok
+ERV,inForce,Anhang 1,Ziffer 52 CRE,CRE,52,ok
+ERV,inForce,Anhang 1,Ziffer 53 CRE,CRE,53,ok
+ERV,inForce,Anhang 1,Ziffer 54 CRE,CRE,54,ok
+ERV,inForce,Anhang 1,Ziffer 55 CRE,CRE,55,ok
+ERV,inForce,Anhang 1,Ziffer 56 CRE,CRE,56,ok
+ERV,inForce,Anhang 1,Ziffer 60 CRE,CRE,60,ok
+ERV,inForce,Anhang 1,Ziffer 70 CRE,CRE,70,ok
+ERV,inForce,Anhang 1,Ziffer 90 CRE,CRE,90,ok
+ERV,inForce,Anhang 1,Ziffer 99 CRE,CRE,99,ok
+ERV,inForce,Anhang 1,Ziffer 10 MAR,MAR,10,ok
+ERV,inForce,Anhang 1,Ziffer 11 MAR,MAR,11,ok
+ERV,inForce,Anhang 1,Ziffer 12 MAR,MAR,12,ok
+ERV,inForce,Anhang 1,Ziffer 20 MAR,MAR,20,ok
+ERV,inForce,Anhang 1,Ziffer 21 MAR,MAR,21,ok
+ERV,inForce,Anhang 1,Ziffer 22 MAR,MAR,22,ok
+ERV,inForce,Anhang 1,Ziffer 23 MAR,MAR,23,ok
+ERV,inForce,Anhang 1,Ziffer 30 MAR,MAR,30,ok
+ERV,inForce,Anhang 1,Ziffer 31 MAR,MAR,31,ok
+ERV,inForce,Anhang 1,Ziffer 32 MAR,MAR,32,ok
+ERV,inForce,Anhang 1,Ziffer 33 MAR,MAR,33,ok
+ERV,inForce,Anhang 1,Ziffer 40 MAR,MAR,40,ok
+ERV,inForce,Anhang 1,Ziffer 50 MAR,MAR,50,ok
+ERV,inForce,Anhang 1,Ziffer 90 MAR,MAR,90,ok
+ERV,inForce,Anhang 1,Ziffer 99 MAR,MAR,99,ok
+ERV,inForce,Anhang 1,Ziffer 10 OPE,OPE,10,ok
+ERV,inForce,Anhang 1,Ziffer 25 OPE,OPE,25,ok
+ERV,inForce,Anhang 1,Ziffer 10 LEV,LEV,10,ok
+ERV,inForce,Anhang 1,Ziffer 20 LEV,LEV,20,ok
+ERV,inForce,Anhang 1,Ziffer 30 LEV,LEV,30,ok
+ERV,inForce,Anhang 1,Ziffer 40 LEV,LEV,40,ok
+ERV,inForce,Anhang 1,Ziffer 90 LEV,LEV,90,ok
+ERV,inForce,Anhang 1,Ziffer 10 LEX,LEX,10,ok
+ERV,inForce,Anhang 1,Ziffer 20 LEX,LEX,20,ok
+ERV,inForce,Anhang 1,Ziffer 30 LEX,LEX,30,ok
+ERV,inForce,Anhang 1,Ziffer 40 LEX,LEX,40,ok
+ERV,inForce,Anhang 1,Ziffer 10 MGN,MGN,10,ok
+ERV,inForce,Anhang 1,Ziffer 20 MGN,MGN,20,ok
+ERV,inForce,Anhang 1,Ziffer 90 MGN,MGN,90,ok
+ERV,inForce,Anhang 1,Ziffer 10 SRP,SRP,10,ok
+ERV,inForce,Anhang 1,Ziffer 20 SRP,SRP,20,ok
+ERV,inForce,Anhang 1,Ziffer 30 SRP,SRP,30,ok
+ERV,inForce,Anhang 1,Ziffer 31 SRP,SRP,31,ok
+ERV,inForce,Anhang 1,Ziffer 32 SRP,SRP,32,ok
+ERV,inForce,Anhang 1,Ziffer 33 SRP,SRP,33,ok
+ERV,inForce,Anhang 1,Ziffer 35 SRP,SRP,35,ok
+ERV,inForce,Anhang 1,Ziffer 36 SRP,SRP,36,ok
+ERV,inForce,Anhang 1,Ziffer 50 SRP,SRP,50,ok
+ERV,inForce,Anhang 1,Ziffer 90 SRP,SRP,90,ok
+ERV,inForce,Anhang 1,Ziffer 98 SRP,SRP,98,ok
+ERV,inForce,Anhang 1,Ziffer 99 SRP,SRP,99,ok
+ERV,inForce,Anhang 1,Ziffer 10 DIS,DIS,10,ok
+ERV,inForce,Anhang 1,Ziffer 20 DIS,DIS,20,ok
+ERV,inForce,Anhang 1,Ziffer 21 DIS,DIS,21,ok
+ERV,inForce,Anhang 1,Ziffer 25 DIS,DIS,25,ok
+ERV,inForce,Anhang 1,Ziffer 26 DIS,DIS,26,ok
+ERV,inForce,Anhang 1,Ziffer 30 DIS,DIS,30,ok
+ERV,inForce,Anhang 1,Ziffer 31 DIS,DIS,31,ok
+ERV,inForce,Anhang 1,Ziffer 35 DIS,DIS,35,ok
+ERV,inForce,Anhang 1,Ziffer 40 DIS,DIS,40,ok
+ERV,inForce,Anhang 1,Ziffer 42 DIS,DIS,42,ok
+ERV,inForce,Anhang 1,Ziffer 43 DIS,DIS,43,ok
+ERV,inForce,Anhang 1,Ziffer 50 DIS,DIS,50,ok
+ERV,inForce,Anhang 1,Ziffer 51 DIS,DIS,51,ok
+ERV,inForce,Anhang 1,Ziffer 60 DIS,DIS,60,ok
+ERV,inForce,Anhang 1,Ziffer 70 DIS,DIS,70,ok
+ERV,inForce,Anhang 1,Ziffer 75 DIS,DIS,75,ok
+ERV,inForce,Anhang 1,Ziffer 80 DIS,DIS,80,ok
+ERV,inForce,Anhang 1,Ziffer 85 DIS,DIS,85,ok
+ERV,inForce,Anhang 1,Ziffer 99 DIS,DIS,99,ok
+ERV,inForce,Anhang 1,Ziffer 01 BCP,BCP,01,ok
+ERV,inForce,Anhang 4a,Ziffern 54.24–54.39 CRE,CRE,54.24,ok
+ERV,inForce,Anhang 4a,Ziffern 54.24–54.39 CRE,CRE,54.39,ok
+LiqV,inForce,17i/3/b,Ziffer 30.37 des Basler Mindeststandards zur Höchstverschuldungsquote (LEV),LEV,30.37,ok
+LiqV,inForce,17j/3,Ziffer 30 LEV,LEV,30,ok
+LiqV,inForce,17j/5,Ziffer 30 LEV,LEV,30,ok
+LiqV,inForce,17m/2,Ziffer 20.1 des Basler Mindeststandards zur Berechnung der nach Risiko gewichteten Positionen für Kreditrisiken (CRE),CRE,20.1,ok
+LiqV,inForce,17m/2,Kapitel 30 LEV,LEV,30,ok
+LiqV,inForce,Anhang 1,Ziffer 10 LCR,LCR,10,ok
+LiqV,inForce,Anhang 1,Ziffer 10 NSF,NSF,10,ok
+OffV-FINMA,inForce,Anhang 2,Ziffer 20 DIS,DIS,20,ok
+OffV-FINMA,inForce,Anhang 2,Ziffer 25 DIS,DIS,25,ok
+OffV-FINMA,inForce,Anhang 2,Ziffer 30 DIS,DIS,30,ok
+OffV-FINMA,inForce,Anhang 2,Ziffer 40 DIS,DIS,40,ok
+OffV-FINMA,inForce,Anhang 2,Ziffer 53.13 des Basler Mindeststandards zur Berechnung der nach Risiko gewichteten Positionen für Kreditrisiken (CRE),CRE,53.13,ok
+OffV-FINMA,inForce,Anhang 2,Ziffer 42 DIS,DIS,42,ok
+OffV-FINMA,inForce,Anhang 2,Ziffer 43 DIS,DIS,43,ok
+OffV-FINMA,inForce,Anhang 2,Ziffer 50 DIS,DIS,50,ok
+OffV-FINMA,inForce,Anhang 2,Ziffer 51 DIS,DIS,51,ok
+OffV-FINMA,inForce,Anhang 2,Ziffer 31 des Basler Mindeststandards zum aufsichtsrechtlichen Prüfprozess (SRP),SRP,31,ok
+OffV-FINMA,inForce,Anhang 2,Ziffer 75 DIS,DIS,75,ok
+OffV-FINMA,inForce,Anhang 2,Ziffer 30.12 des Basler Mindeststandards zu risikobasierten Kapitalanforderungen (RBC),RBC,30.12,ok
+HBEV-FINMA,inForce,2/4,Ziffer 25.13 des Basler Mindeststandards zu risikobasierten Kapitalanforderungen (RBC),RBC,25.13,ok
+HBEV-FINMA,inForce,15/2,Ziffer 25.25 RBC,RBC,25.25,ok
+HBEV-FINMA,inForce,41/2,Ziffer 35.4 des Basler Mindeststandards zur Berechnung der nach Risiko gewichteten Positionen für Kreditrisiken (CRE),CRE,35.4,ok
+LROV-FINMA,inForce,4/2,Ziffer 30.6 des Basler Mindeststandards zur Höchstverschuldungsquote (LEV),LEV,30.6,ok
+LROV-FINMA,inForce,5/b,Ziffer 30.5 LEV,LEV,30.5,ok
+LROV-FINMA,inForce,22/1,Ziffer 40.20 Absatz 2 des Basler Mindeststandards zur Berechnung der nach Risiko gewichteten Positionen für Kreditrisiken (CRE),CRE,40.20,ok
+LROV-FINMA,inForce,23/1,Ziffer 10 des Basler Mindeststandards zur Berechnung der nach Risiko gewichteten Positionen für operationelle Risiken (OPE),OPE,10,ok
+KreV-FINMA,inForce,41/1,Ziffer 53 des Basler Mindeststandards zur Berechnung der nach Risiko gewichteten Positionen für Kreditrisiken (CRE),CRE,53,ok
+KreV-FINMA,inForce,41/2,Ziffer 53 CRE,CRE,53,ok
+KreV-FINMA,inForce,56/1,Ziffern 40–45 CRE,CRE,40,ok
+KreV-FINMA,inForce,56/1,Ziffern 40–45 CRE,CRE,45,ok
+KreV-FINMA,inForce,56/1,Ziffern 32.38–32.59 des Basler Mindeststandards zum aufsichtsrechtlichen Prüfprozess (SRP),SRP,32.38,ok
+KreV-FINMA,inForce,56/1,Ziffern 32.38–32.59 des Basler Mindeststandards zum aufsichtsrechtlichen Prüfprozess (SRP),SRP,32.59,ok
+KreV-FINMA,inForce,57,Ziffern 42.8–42.10 CRE,CRE,42.8,ok
+KreV-FINMA,inForce,57,Ziffern 42.8–42.10 CRE,CRE,42.10,ok
+KreV-FINMA,inForce,58/1/c,Ziffer 44.13 CRE,CRE,44.13,ok
+KreV-FINMA,inForce,58/3,Ziffer 43.4 oder 44.8 CRE,CRE,43.4,ok
+KreV-FINMA,inForce,58/3,Ziffer 43.4 oder 44.8 CRE,CRE,44.8,ok
+KreV-FINMA,inForce,59,Ziffer 40.5 CRE,CRE,40.5,ok
+KreV-FINMA,inForce,92/2,Ziffer 40.5 CRE,CRE,40.5,ok
+KreV-FINMA,inForce,93,Ziffer 40.5 CRE,CRE,40.5,ok
+KreV-FINMA,inForce,96/2,Ziffer 20 des Basler Mindeststandards zu den Margenanforderungen (MGN),MGN,20,ok
+KreV-FINMA,inForce,102/1,Ziffern 32.39 und 32.40 CRE,CRE,32.39,ok
+KreV-FINMA,inForce,102/1,Ziffern 32.39 und 32.40 CRE,CRE,32.40,ok
+KreV-FINMA,inForce,103,Ziffern 32.39–32.41 CRE,CRE,32.39,ok
+KreV-FINMA,inForce,103,Ziffern 32.39–32.41 CRE,CRE,32.41,ok
+KreV-FINMA,inForce,112,Ziffern 30–36 CRE,CRE,30,ok
+KreV-FINMA,inForce,112,Ziffern 30–36 CRE,CRE,36,ok
+KreV-FINMA,inForce,112,Ziffern 32.1 und 32.2 SRP,SRP,32.1,ok
+KreV-FINMA,inForce,112,Ziffern 32.1 und 32.2 SRP,SRP,32.2,ok
+KreV-FINMA,inForce,113,Ziffern 20–22 CRE,CRE,20,ok
+KreV-FINMA,inForce,113,Ziffern 20–22 CRE,CRE,22,ok
+KreV-FINMA,inForce,114/2,Ziffer 30.34 Absatz 1 CRE,CRE,30.34,ok
+KreV-FINMA,inForce,115/1,Ziffer 36 CRE,CRE,36,ok
+KreV-FINMA,inForce,115/1/a,Ziffer 36.9 CRE,CRE,36.9,ok
+KreV-FINMA,inForce,115/1/d,Ziffern 36.50–36.53 CRE,CRE,36.50,ok
+KreV-FINMA,inForce,115/1/d,Ziffern 36.50–36.53 CRE,CRE,36.53,ok
+KreV-FINMA,inForce,115/1/d,Ziffer 32.1 SRP,SRP,32.1,ok
+KreV-FINMA,inForce,117,Ziffern 30.45–30.52 CRE,CRE,30.45,ok
+KreV-FINMA,inForce,117,Ziffern 30.45–30.52 CRE,CRE,30.52,ok
+KreV-FINMA,inForce,118,Ziffer 32.1 SRP,SRP,32.1,ok
+KreV-FINMA,inForce,119/1/a,Ziffern 30.6–30.16 CRE,CRE,30.6,ok
+KreV-FINMA,inForce,119/1/a,Ziffern 30.6–30.16 CRE,CRE,30.16,ok
+KreV-FINMA,inForce,119/1/b,Ziffer 30.17 CRE,CRE,30.17,ok
+KreV-FINMA,inForce,119/1/c,Ziffer 30.18 CRE,CRE,30.18,ok
+KreV-FINMA,inForce,119/1/d,Ziffern 30.19–30.25 CRE,CRE,30.19,ok
+KreV-FINMA,inForce,119/1/d,Ziffern 30.19–30.25 CRE,CRE,30.25,ok
+KreV-FINMA,inForce,119/1/e,Ziffern 30.27–30.31 CRE,CRE,30.27,ok
+KreV-FINMA,inForce,119/1/e,Ziffern 30.27–30.31 CRE,CRE,30.31,ok
+KreV-FINMA,inForce,120/1,Ziffern 30.6–30.16 CRE,CRE,30.6,ok
+KreV-FINMA,inForce,120/1,Ziffern 30.6–30.16 CRE,CRE,30.16,ok
+KreV-FINMA,inForce,120/2,Ziffern 30.15 und 30.16 CRE,CRE,30.15,ok
+KreV-FINMA,inForce,120/2,Ziffern 30.15 und 30.16 CRE,CRE,30.16,ok
+KreV-FINMA,inForce,121,Ziffer 30.17 CRE,CRE,30.17,ok
+KreV-FINMA,inForce,122,Ziffer 30.18 CRE,CRE,30.18,ok
+KreV-FINMA,inForce,124,Ziffer 30.23 CRE,CRE,30.23,ok
+KreV-FINMA,inForce,124/b,Ziffer 30.24 CRE,CRE,30.24,ok
+KreV-FINMA,inForce,125/1,Ziffer 31.8 CRE,CRE,31.8,ok
+KreV-FINMA,inForce,125/2,Ziffer 31.9 CRE,CRE,31.9,ok
+KreV-FINMA,inForce,126/2,Ziffer 31.11 CRE,CRE,31.11,ok
+KreV-FINMA,inForce,126/3,Ziffer 31.11 CRE,CRE,31.11,ok
+KreV-FINMA,inForce,126/4,Ziffer 33.4 CRE,CRE,33.4,ok
+KreV-FINMA,inForce,126/5/a,Ziffer 30.16 CRE,CRE,30.16,ok
+KreV-FINMA,inForce,126/5/b,Ziffer 33.7 CRE,CRE,33.7,ok
+KreV-FINMA,inForce,127/2,Ziffern 60.18–60.20 CRE,CRE,60.18,ok
+KreV-FINMA,inForce,127/2,Ziffern 60.18–60.20 CRE,CRE,60.20,ok
+KreV-FINMA,inForce,128/1,Ziffer 34.4 CRE,CRE,34.4,ok
+KreV-FINMA,inForce,128/3,Ziffer 34.4 CRE,CRE,34.4,ok
+KreV-FINMA,inForce,128/5,Ziffer 34.12 CRE,CRE,34.12,ok
+KreV-FINMA,inForce,129,Ziffer 32.7 CRE,CRE,32.7,ok
+KreV-FINMA,inForce,131/1,"Ziffern 32.8, 36.129-36.132 CRE",CRE,32.8,ok
+KreV-FINMA,inForce,131/1,"Ziffern 32.8, 36.129-36.132 CRE",CRE,36.129,ok
+KreV-FINMA,inForce,131/1,"Ziffern 32.8, 36.129-36.132 CRE",CRE,36.132,ok
+KreV-FINMA,inForce,131/3,Ziffern 36.143–36.145 CRE,CRE,36.143,ok
+KreV-FINMA,inForce,131/3,Ziffern 36.143–36.145 CRE,CRE,36.145,ok
+KreV-FINMA,inForce,132,Ziffer 32.23 CRE,CRE,32.23,ok
+KreV-FINMA,inForce,133/3,Ziffer 31.6 CRE,CRE,31.6,ok
+KreV-FINMA,inForce,133/3,Ziffern 32.44–32.54 CRE,CRE,32.44,ok
+KreV-FINMA,inForce,133/3,Ziffern 32.44–32.54 CRE,CRE,32.54,ok
+KreV-FINMA,inForce,133/4,Ziffer 32.47 CRE,CRE,32.47,ok
+KreV-FINMA,inForce,134,Ziffer 32.46 CRE,CRE,32.46,ok
+KreV-FINMA,inForce,134/a,Ziffern 32.51 und 32.52 CRE,CRE,32.51,ok
+KreV-FINMA,inForce,134/a,Ziffern 32.51 und 32.52 CRE,CRE,32.52,ok
+KreV-FINMA,inForce,135/1,Ziffer 33.10 CRE,CRE,33.10,ok
+KreV-FINMA,inForce,135/3,Ziffer 35 CRE,CRE,35,ok
+KreV-FINMA,inForce,136/1,Ziffer 36.68 CRE,CRE,36.68,ok
+KreV-FINMA,inForce,136/2,Ziffer 36.68 CRE,CRE,36.68,ok
+KreV-FINMA,inForce,136/3,Ziffer 36.86 CRE,CRE,36.86,ok
+KreV-FINMA,inForce,146,Ziffer 54.24 CRE,CRE,54.24,ok
+KreV-FINMA,inForce,155/2,Ziffer 50.5 Absatz 2 des Basler Mindeststandards zur Berechnung der nach Risiko gewichteten Positionen für Marktrisiken (MAR),MAR,50.5,ok
+KreV-FINMA,inForce,155/3/a,Ziffer 50 MAR,MAR,50,ok
+KreV-FINMA,inForce,155/3/b,Ziffern 25.30–25.34 des Basler Mindeststandards zu risikobasierten Kapitalanforderungen (RBC),RBC,25.30,ok
+KreV-FINMA,inForce,155/3/b,Ziffern 25.30–25.34 des Basler Mindeststandards zu risikobasierten Kapitalanforderungen (RBC),RBC,25.34,ok
+KreV-FINMA,inForce,155/3/c,Ziffer 51.12 CRE,CRE,51.12,ok
+KreV-FINMA,inForce,156/2,Ziffer 50.16 MAR,MAR,50.16,ok
+MarV-FINMA,inForce,21,Ziffer 40.21 des Basler Mindeststandards zur Berechnung der nach Risiko gewichteten Positionen für Marktrisiken (MAR),MAR,40.21,ok
+MarV-FINMA,inForce,35/4,Ziffer 40.67 MAR,MAR,40.67,ok
+MarV-FINMA,inForce,53/1,Ziffern 10 und 20–23 MAR,MAR,10,ok
+MarV-FINMA,inForce,53/1,Ziffern 10 und 20–23 MAR,MAR,20,ok
+MarV-FINMA,inForce,53/1,Ziffern 10 und 20–23 MAR,MAR,23,ok
+MarV-FINMA,inForce,53/2,Ziffer 22.7 MAR,MAR,22.7,ok
+MarV-FINMA,inForce,54,Ziffer 21.35 MAR,MAR,21.35,ok
+MarV-FINMA,inForce,55/1,Ziffer 21.36 MAR,MAR,21.36,ok
+MarV-FINMA,inForce,55/2,Ziffer 21.36 Absatz 3 MAR,MAR,21.36,ok
+MarV-FINMA,inForce,55/2,Ziff. 21.77 MAR,MAR,21.77,ok
+MarV-FINMA,inForce,55/4/a,Ziffer 21.35 MAR,MAR,21.35,ok
+MarV-FINMA,inForce,56,Ziffern 21.35 und 21.36 MAR,MAR,21.35,ok
+MarV-FINMA,inForce,56,Ziffern 21.35 und 21.36 MAR,MAR,21.36,ok
+MarV-FINMA,inForce,57,Ziffer 22.8 MAR,MAR,22.8,ok
+MarV-FINMA,inForce,57,Ziffer 22.24 MAR,MAR,22.24,ok
+MarV-FINMA,inForce,58,"Ziffern 10–12, 30–33, 90 und 99 MAR",MAR,10,ok
+MarV-FINMA,inForce,58,"Ziffern 10–12, 30–33, 90 und 99 MAR",MAR,12,ok
+MarV-FINMA,inForce,58,"Ziffern 10–12, 30–33, 90 und 99 MAR",MAR,30,ok
+MarV-FINMA,inForce,58,"Ziffern 10–12, 30–33, 90 und 99 MAR",MAR,33,ok
+MarV-FINMA,inForce,58,"Ziffern 10–12, 30–33, 90 und 99 MAR",MAR,90,ok
+MarV-FINMA,inForce,58,"Ziffern 10–12, 30–33, 90 und 99 MAR",MAR,99,ok
+MarV-FINMA,inForce,58,Ziffer 33 des Basler Mindeststandards zum aufsichtsrechtlichen Prüfprozess (SRP),SRP,33,ok
+MarV-FINMA,inForce,59/1,Ziffer 31.11 Absatz 1 MAR,MAR,31.11,ok
+MarV-FINMA,inForce,60/1/b/3,Ziffer 12 MAR,MAR,12,ok
+MarV-FINMA,inForce,60/1/c,"Ziffern 10–12, 30–33, 90 und 99 MAR",MAR,10,ok
+MarV-FINMA,inForce,60/1/c,"Ziffern 10–12, 30–33, 90 und 99 MAR",MAR,12,ok
+MarV-FINMA,inForce,60/1/c,"Ziffern 10–12, 30–33, 90 und 99 MAR",MAR,30,ok
+MarV-FINMA,inForce,60/1/c,"Ziffern 10–12, 30–33, 90 und 99 MAR",MAR,33,ok
+MarV-FINMA,inForce,60/1/c,"Ziffern 10–12, 30–33, 90 und 99 MAR",MAR,90,ok
+MarV-FINMA,inForce,60/1/c,"Ziffern 10–12, 30–33, 90 und 99 MAR",MAR,99,ok
+MarV-FINMA,inForce,60/1/c,Ziffer 33 SRP,SRP,33,ok
+MarV-FINMA,inForce,63/1/b,Ziffer 12 MAR,MAR,12,ok
+MarV-FINMA,inForce,63/1/c,Ziffer 32 MAR,MAR,32,ok
+MarV-FINMA,inForce,63/2/a,Ziffer 32 MAR,MAR,32,ok
+MarV-FINMA,inForce,63/2/b,Ziffer 33.44 MAR,MAR,33.44,ok
+MarV-FINMA,inForce,64,Ziffer 30.16 MAR,MAR,30.16,ok
+ERV,2027-01-01,71b/1/f,Ziffer 20.37 CRE,CRE,20.37,ok
+LiqV,2027-01-01,Anhang 1,Ziffer 20 LCR,LCR,20,ok
+LiqV,2027-01-01,Anhang 1,Ziffer 30 LCR,LCR,30,ok
+LiqV,2027-01-01,Anhang 1,Ziffer 31 LCR,LCR,31,ok
+LiqV,2027-01-01,Anhang 1,Ziffer 40 LCR,LCR,40,ok
+LiqV,2027-01-01,Anhang 1,Ziffer 90 LCR,LCR,90,ok
+LiqV,2027-01-01,Anhang 1,Ziffer 99 LCR,LCR,99,ok
+LiqV,2027-01-01,Anhang 1,Ziffer 20 NSF,NSF,20,ok
+LiqV,2027-01-01,Anhang 1,Ziffer 30 NSF,NSF,30,ok
+LiqV,2027-01-01,Anhang 1,Ziffer 99 NSF,NSF,99,ok
+RVV-FINMA,2027-01-01,10/2,Ziffern 30.17–30.18 des Basler Mindeststandards zu grossen Risiken (LEX),LEX,30.17,ok
+RVV-FINMA,2027-01-01,10/2,Ziffern 30.17–30.18 des Basler Mindeststandards zu grossen Risiken (LEX),LEX,30.18,ok
+RVV-FINMA,2027-01-01,13/3,Ziffer 30.28 LEX,LEX,30.28,ok

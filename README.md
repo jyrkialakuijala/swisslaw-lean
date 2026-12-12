@@ -326,6 +326,13 @@ capture:
      One fails: OffV-FINMA Anhang 2 cites «Anhang 2 Ziffern 1.1.1 und 2.1.12
      LiqV»; LiqV Anhang 2 has no Ziff. 2.1.12. The French text reads «2.1.1»,
      the stable deposits of small businesses; the Italian has «2.1.12» too.
+   - `SwissLaw/Gen/BaselRefs.lean` (from `tools/basel_refs.py`) checks the 290
+     citations of sections of the Basel standards («Ziffer 30.28 LEX»,
+     «Ziffern 30.21, 30.26 und 30.30 des Basler Mindeststandards zur
+     Kapitaldefinition (CAP)») in the acts in force and the law ahead against
+     a registry of the Basel Framework (`data/basel-registry.json`: 14
+     standards, 123 chapters, 3438 paragraphs, read from the consolidated PDF
+     of bis.org). All resolve.
    - `SwissLaw/Gen/CrossRefs.lean` (from `tools/enrich.py`) does the same for
      citations of *other* acts. An act is identified by its abbreviation,
      short title or date against an index of the whole collection in force.
