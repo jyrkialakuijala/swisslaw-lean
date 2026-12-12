@@ -111,7 +111,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 92 | That concordance as data, used by the document checker — **done** (`tools/check_document.py`) | M |
 | 93 | BV Art. 127 of 2029 (AS 2026 212): its effect on the formalized provisions, recorded — **done** (`BV.Competences`) | S |
 | 94 | The dated steps as a calendar file (iCalendar) — **done** (`tools/calendar_ics.py`) | S |
-| 95 | The view explains a built consolidation and links to the amending act | S |
+| 95 | The view explains a built consolidation and links to the amending act — **done** (`tools/upcoming.py`, `docs/views.js`) | S |
 
 ## C. Structural layer
 

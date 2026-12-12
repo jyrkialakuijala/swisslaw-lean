@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**The view explains a built consolidation** (`tools/upcoming.py`, `docs/views.js`, ROADMAP 95). For a version Fedlex lists without its text, the data and the law-ahead view now say how `tools/consolidate.py` built it (the base version and the amendment instructions applied, or the provisions that lapse and the article restored), link the amending act on Fedlex, list the articles changed and give the builder's record on amendments Fedlex has since published (84 of 86 provisions). `#upcoming/2029-01-01` opens the view on that step.
+
 **The dated steps as a calendar file** (`tools/calendar_ics.py`, `docs/data/law-ahead.ics`, ROADMAP 94). An iCalendar file (RFC 5545, reproducible) with an event for each step of the law ahead (the acts changed and brought, the circulars repealed), the open consultation, and each stage of FINMA's announced projects over the quarter given. Linked from the law-ahead view.
 
 **BV Art. 127 of 2029 recorded** (`BV.Competences`, ROADMAP 93). The BV of 1 January 2029 (AS 2026 212) adds Art. 127 Abs. 2bis: the cantons may depart from the principles of Abs. 2 for property taxes on second homes mainly used by their owners, if neither the Confederation nor the cantons tax their rental value. Formalized (`mayDeviate`; proved false while either taxes the rental value, and under the text in force). Effect on the formalized provisions: none; the table of competences cites Art. 127 Abs. 3, unchanged, and the kernel checks both paragraphs in the text of 2029.

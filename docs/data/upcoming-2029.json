@@ -26,10 +26,26 @@
    "articles": 232,
    "built": {
     "why": "AS 2026/207 Ziff. IV Abs. 2: Art. 32 Abs. 1 Bst. c und 2bis sowie 66 Abs. 6 treten am 1. Januar 2029 in Kraft.",
+    "method": "amended",
+    "how": "the version of 2027-01-01 with the amendment instructions of AS 2026/207 that take effect on this date",
     "from": [
      "ERV@2027-01-01.xml",
      "AS 2026/207"
-    ]
+    ],
+    "amending": [
+     {
+      "as": "2026/207",
+      "url": "https://www.fedlex.admin.ch/eli/oc/2026/207/de"
+     }
+    ],
+    "articles": [
+     "32",
+     "66"
+    ],
+    "builderTests": {
+     "provisions": 86,
+     "agree": 84
+    }
    },
    "internalFaults": []
   },
@@ -42,10 +58,29 @@
    "articles": 171,
    "built": {
     "why": "AS 2023/731 Ziff. II Abs. 3: in Kraft vom 1. Januar 2024 bis zum 31. Dezember 2028, unless the Federal Council extends it.",
+    "method": "lapse",
+    "how": "the version in force without the provisions whose validity ends, with Art. 41 as in the version of 2023-01-01",
     "from": [
      "FinfraG.xml",
      "FinfraG@2023-01-01.xml"
-    ]
+    ],
+    "amending": [
+     {
+      "as": "2023/731",
+      "url": "https://www.fedlex.admin.ch/eli/oc/2023/731/de"
+     }
+    ],
+    "articles": [
+     "41",
+     "41a",
+     "41b",
+     "41c",
+     "163a"
+    ],
+    "builderTests": {
+     "provisions": 86,
+     "agree": 84
+    }
    },
    "internalFaults": []
   }

@@ -405,9 +405,7 @@ def run_step(k, step, ns, base, then, moved, all_steps, src_texts, manifest, bui
         "changes": [{"act": ab, "sr": by27[ab]["sr"], "now": base.by[ab]["version"] if ab in base.by else "",
                      "then": by27[ab]["version"], "new": ab not in parsed,
                      "articles": len(parsed27[ab]),
-                     "built": ({"why": step["built"][ab].get("why", ""),
-                                "from": [s.get("as") and f"AS {s['as']}" or s["file"]
-                                         for s in built_info[then.xml[ab].name]["from"]]}
+                     "built": (built_explained(ab, step["built"][ab], built_info[then.xml[ab].name])
                                if ab in step.get("built", {}) else None),
                      "internalFaults": [{"site": s, "text": t, "fault": f, "new": (s, t) in internal_new[ab]}
                                         for s, t, f in internal[ab][1]]}
@@ -441,6 +439,40 @@ def run_step(k, step, ns, base, then, moved, all_steps, src_texts, manifest, bui
           f"{len(circ_new)} circular citations newly fail; {len(formal_gone)} formalized provisions repealed, "
           f"{len(formal_changed)} reworded ({sum(x['formalizedAhead'] for x in formal_changed)} formalized ahead), "
           f"{len(quotes_changed)} quotations change; tasks {tally(cl_now)} → {tally(cl27)}")
+
+
+def eli_article(eid):
+    """«art_41_a» → «41a»."""
+    m = re.fullmatch(r"art_(\d+)(?:_([a-z]+))?", eid)
+    return m.group(1) + (m.group(2) or "") if m else None
+
+
+def built_explained(ab, spec, info):
+    """How tools/consolidate.py built a version Fedlex has not published: from which
+    version, by which act (with its Fedlex address), changing which articles, and how the
+    builder fared on the amendments whose result Fedlex has published."""
+    amending = [a["as"] for a in spec.get("amendments", [])] + ([spec["lapse"]["as"]] if "lapse" in spec else [])
+    tests = {}
+    rec = ROOT / "results" / "builder-tests.json"
+    if rec.exists():
+        for r in json.loads(rec.read_text()).values():
+            d = r.get("DEU", {})
+            tests["provisions"] = tests.get("provisions", 0) + d.get("provisions", 0)
+            tests["agree"] = tests.get("agree", 0) + d.get("agree", 0)
+    arts = sorted({a for a in map(eli_article, (c.split("/")[0] for c in info.get("changed", []))) if a},
+                  key=lambda x: (int(re.match(r"\d+", x).group()), x))
+    if "lapse" in spec:
+        how = ("the version in force without the provisions whose validity ends"
+               + "".join(f", with Art. {eli_article(k)} as in the version of {v}" for k, v in spec["lapse"].get("restore", {}).items()))
+        method = "lapse"
+    else:
+        how = (f"the version of {spec['base'] or 'today'} with the amendment instructions of "
+               + ", ".join(f"AS {a}" for a in amending) + " that take effect on this date")
+        method = "amended"
+    return {"why": spec.get("why", ""), "method": method, "how": how,
+            "from": [s.get("as") and f"AS {s['as']}" or s["file"] for s in info["from"]],
+            "amending": [{"as": a, "url": f"https://www.fedlex.admin.ch/eli/oc/{a}/de"} for a in amending],
+            "articles": arts, "builderTests": tests}
 
 
 def main():

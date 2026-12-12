@@ -811,7 +811,7 @@ async function main() {
     async upcoming(which) {
       const first = await load("upcoming");
       const steps = first.steps || [first.date];
-      const date = which || steps[0];
+      const date = which || (steps.includes(pending.upcoming) ? pending.upcoming : steps[0]);
       const u = date === steps[0] ? first : await load("upcoming-" + date.slice(0, 4));
       const row = (cells, th) => el("tr", {}, ...cells.map((v) => el(th ? "th" : "td", {}, v instanceof Node ? v : String(v))));
       const long = (iso) => new Date(iso + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
@@ -820,6 +820,19 @@ async function main() {
         onclick: () => render.upcoming(d) }, long(d))));
       const before = u.baseline ? "the law of " + long(u.baseline) : "the law in force";
       $("u-baseline").textContent = before;
+      // A version Fedlex has not published: how it was built, from what, by which act.
+      function builtNote(c) {
+        const b = c.built, t = b.builderTests || {};
+        const links = (b.amending || []).flatMap((a, i) => [i ? ", " : "", el("a", { href: a.url, rel: "noopener" }, "AS " + a.as)]);
+        return el("div", { class: "by" },
+          el("p", {}, el("strong", {}, `${c.act} of ${c.then}: built, not published by Fedlex yet. `),
+            `Fedlex lists the version but not its text, so tools/consolidate.py builds it: ${b.how || ""}. `,
+            ...(links.length ? [b.method === "lapse" ? "The act whose provisions lapse: " : "Amending act: ", ...links, ". "] : []),
+            b.why ? `Why this date: ${b.why} ` : "",
+            (b.articles || []).length ? `Articles changed: ${b.articles.map((a) => "Art. " + a).join(", ")}. ` : "",
+            t.provisions ? `On the amendments whose result Fedlex has published, the builder gives the published text for ${t.agree} of ${t.provisions} provisions (results/builder-tests.json). ` : "",
+            "When Fedlex publishes the text, tools/fetch.py --upcoming takes it instead."));
+      }
       $("u-tasknote").hidden = date !== steps[0];
       $("u-changes").replaceChildren(el("table", { class: "data" },
         row(["Act", "SR", u.baseline ? "Before" : "In force now", "From", "Articles", "Its own citations that fail"], true),
@@ -827,7 +840,7 @@ async function main() {
           c.built ? el("span", {}, c.then + " ", el("span", { class: "mute" }, "(built: " + c.built.from.join(" + ") + ")")) : c.then,
           c.articles,
           c.internalFaults.length ? c.internalFaults.map((f) => `Art. ${f.site} «${f.text.length > 40 ? f.text.slice(0, 40) + "…" : f.text}»` + (f.new ? " (new)" : " (fails today too)")).join("; ") : "none"]))),
-        ...u.changes.filter((c) => c.built).map((c) => el("p", { class: "by" }, `${c.act}: ${c.built.why}`)));
+        ...u.changes.filter((c) => c.built).map((c) => builtNote(c)));
       const path = (p) => p ? " " + p.split("/").map((s, i) => /^\d/.test(s) ? (i ? "Ziff. " : "Abs. ") + s : "Bst. " + s).join(" ") : "";
       const lang = Object.entries(u.languages.summary).flatMap(([a, v]) => Object.entries(v).filter(([, x]) => x.differences).map(([l, x]) => `${a} ${l === "FRA" ? "French" : "Italian"}: ${x.differences}`));
       const items = [

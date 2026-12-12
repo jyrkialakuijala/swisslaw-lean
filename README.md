@@ -704,7 +704,10 @@ Fedlex has not published the text of the ERV and FinfraG of 2029 yet. They are
 built (`tools/consolidate.py`): the ERV from the ERV of 2027 and the paragraphs
 the amendment quotes, the FinfraG from today's FinfraG without the lapsing
 provisions and with Art. 41 from the version before 2024. The data and the
-generated modules say so. `tools/fetch.py --upcoming` asks Fedlex each time and
+generated modules say so, and the view ([views](docs/views.html#upcoming/2029-01-01))
+explains each built version: from which version, by which act (linked to
+Fedlex), the articles it changes, and how the builder fares on the amendments
+whose result Fedlex has published. `tools/fetch.py --upcoming` asks Fedlex each time and
 reports when the published version can replace the built one.
 
 The builder is tested against amendments whose result Fedlex has published
