@@ -2502,15 +2502,23 @@ def FINIG : List ArticleNorms := [
       { path := "1", kind := .duty, quote := "Die Fondsleitung muss über das verlangte Mindestkapital verfügen. Dieses muss vollständig einbezahlt sein.", modelled := true, models := ["SwissLaw.FINIG.Capital"] },
       { path := "2", kind := .power, quote := "Der Bundesrat regelt die Höhe des Mindestkapitals.", modelled := true, models := ["SwissLaw.FINIG.Capital"] }] },
   { art := "41", norms := [
-      { path := "a", kind := .effect, quote := "in eigenem Namen für Rechnung der Kundinnen und Kunden Effekten handelt;", modelled := true, models := ["SwissLaw.FINIG.Cascade"] },
-      { path := "b", kind := .effect, quote := "für eigene Rechnung kurzfristig mit Effekten handelt, hauptsächlich auf dem Finanzmarkt tätig ist und:", modelled := true, models := ["SwissLaw.FINIG.Cascade"] },
-      { path := "b/1", kind := .effect, quote := "dadurch die Funktionsfähigkeit des Finanzmarkts gefährden könnte, oder", modelled := true, models := ["SwissLaw.FINIG.Cascade"] },
-      { path := "b/2", kind := .effect, quote := "als Mitglied eines Handelsplatzes tätig ist, oder", modelled := true, models := ["SwissLaw.FINIG.Cascade"] },
-      { path := "b/3", kind := .effect, quote := "ein organisiertes Handelssystem nach Artikel 42 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015 betreibt; oder", modelled := true, models := ["SwissLaw.FINIG.Cascade"] },
-      { path := "c", kind := .effect, quote := "für eigene Rechnung kurzfristig mit Effekten handelt und öffentlich dauernd oder auf Anfrage Kurse für einzelne Effekten stellt (Market Maker).", modelled := true, models := ["SwissLaw.FINIG.Cascade"] }] },
+      { path := "a", kind := .effect, quote := "in eigenem Namen für Rechnung der Kundinnen und Kunden Effekten handelt;", modelled := true, models := ["SwissLaw.FINIG.Cascade", "SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "b", kind := .effect, quote := "für eigene Rechnung kurzfristig mit Effekten handelt, hauptsächlich auf dem Finanzmarkt tätig ist und:", modelled := true, models := ["SwissLaw.FINIG.Cascade", "SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "b/1", kind := .effect, quote := "dadurch die Funktionsfähigkeit des Finanzmarkts gefährden könnte, oder", modelled := true, models := ["SwissLaw.FINIG.Cascade", "SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "b/2", kind := .effect, quote := "als Mitglied eines Handelsplatzes tätig ist, oder", modelled := true, models := ["SwissLaw.FINIG.Cascade", "SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "b/3", kind := .effect, quote := "ein organisiertes Handelssystem nach Artikel 42 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015 betreibt; oder", modelled := true, models := ["SwissLaw.FINIG.Cascade", "SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "c", kind := .effect, quote := "für eigene Rechnung kurzfristig mit Effekten handelt und öffentlich dauernd oder auf Anfrage Kurse für einzelne Effekten stellt (Market Maker).", modelled := true, models := ["SwissLaw.FINIG.Cascade", "SwissLaw.FINIG.SecuritiesFirms"] }] },
+  { art := "44", norms := [
+      { path := "1", kind := .permission, quote := "Das Wertpapierhaus kann insbesondere:", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "1/a", kind := .duty, quote := "im Rahmen seiner Tätigkeit nach Artikel 41 für die Kundinnen und Kunden selber oder bei Dritten Konten zur Abwicklung des Handels mit Effekten führen;", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "1/b", kind := .permission, quote := "Effekten der Kundinnen und Kunden bei sich oder in eigenem Namen bei Dritten aufbewahren;", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "1/c", kind := .permission, quote := "gewerbsmässig Effekten, die von Dritten ausgegeben worden sind, fest oder in Kommission übernehmen und öffentlich auf dem Primärmarkt anbieten;", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "1/d", kind := .permission, quote := "gewerbsmässig selbst Derivate schaffen, die es für eigene oder fremde Rechnung öffentlich auf dem Primärmarkt anbietet.", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "2", kind := .permission, quote := "Es darf im Umfang seiner Tätigkeit nach Absatz 1 Buchstabe a gewerbsmässig Publikumseinlagen entgegennehmen.", modelled := false, models := [] },
+      { path := "3", kind := .power, quote := "Der Bundesrat kann Vorschriften über die Verwendung von Publikumseinlagen erlassen.", modelled := false, models := [] }] },
   { art := "45", norms := [
-      { path := "1", kind := .duty, quote := "Wertpapierhäuser müssen über das verlangte Mindestkapital verfügen. Dieses muss vollständig einbezahlt sein.", modelled := true, models := ["SwissLaw.FINIG.Capital"] },
-      { path := "2", kind := .power, quote := "Die FINMA kann Wertpapierhäusern in Form von Personengesellschaften erlauben, anstelle des Mindestkapitals angemessene Sicherheiten zu leisten.", modelled := true, models := ["SwissLaw.FINIG.Capital"] },
+      { path := "1", kind := .duty, quote := "Wertpapierhäuser müssen über das verlangte Mindestkapital verfügen. Dieses muss vollständig einbezahlt sein.", modelled := true, models := ["SwissLaw.FINIG.Capital", "SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "2", kind := .power, quote := "Die FINMA kann Wertpapierhäusern in Form von Personengesellschaften erlauben, anstelle des Mindestkapitals angemessene Sicherheiten zu leisten.", modelled := true, models := ["SwissLaw.FINIG.Capital", "SwissLaw.FINIG.SecuritiesFirms"] },
       { path := "3", kind := .power, quote := "Der Bundesrat regelt die Höhe des Mindestkapitals und der Sicherheiten.", modelled := true, models := ["SwissLaw.FINIG.Capital"] }] },
   { art := "69", norms := [
       { path := "1", kind := .penalty, quote := "Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:", modelled := false, models := [] },
@@ -2527,8 +2535,8 @@ def FINIG : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem FINIG_covers : covers FINIG.act FINIG = true := by decide +kernel
 
-/-- 58 of the 86 entries are read by a formal model. -/
-theorem FINIG_modelled : modelledCount FINIG = 58 ∧ normCount FINIG = 86 := by decide +kernel
+/-- 63 of the 93 entries are read by a formal model. -/
+theorem FINIG_modelled : modelledCount FINIG = 63 ∧ normCount FINIG = 93 := by decide +kernel
 
 /-- Relations the FINIG states between its provisions. -/
 def FINIGOverrides : List Override := [
@@ -3365,14 +3373,76 @@ def FINIV : List ArticleNorms := [
   { art := "31", norms := [
       { path := "1", kind := .effect, quote := "Angemessene Sicherheiten liegen vor, wenn die massgeblichen Bestimmungen betreffend Eigenmittel eingehalten werden.", modelled := false, models := [] },
       { path := "2", kind := .permission, quote := "An die Hälfte der Eigenmittel angerechnet werden können Berufshaftpflichtversicherungen, soweit sie die Risiken des Geschäftsmodells decken.", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
-      { path := "3", kind := .power, quote := "Die FINMA regelt die Einzelheiten zur Berufshaftpflichtversicherung, insbesondere betreffend Laufzeit, Kündigungsfrist, die Höhe des Versicherungsschutzes, die zu deckenden Berufshaftungsrisiken und …", modelled := false, models := [] }] }
+      { path := "3", kind := .power, quote := "Die FINMA regelt die Einzelheiten zur Berufshaftpflichtversicherung, insbesondere betreffend Laufzeit, Kündigungsfrist, die Höhe des Versicherungsschutzes, die zu deckenden Berufshaftungsrisiken und …", modelled := false, models := [] }] },
+  { art := "65", norms := [
+      { path := "1", kind := .duty, quote := "Wertpapierhäuser im Sinne von Artikel 41 Buchstabe a FINIG üben ihre Tätigkeit gewerbsmässig aus, wenn sie direkt oder indirekt für mehr als 20 Kundinnen und Kunden Konten führen oder Effekten …", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "2", kind := .effect, quote := "Nicht als Kundinnen oder Kunden im Sinne von Artikel 41 Buchstabe a FINIG gelten:", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "2/a", kind := .effect, quote := "in- und ausländische Banken und Wertpapierhäuser oder andere staatlich beaufsichtigte Unternehmen;", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "2/b", kind := .effect, quote := "Aktionärinnen und Aktionäre oder Gesellschafterinnen und Gesellschafter mit einer qualifizierten Beteiligung und mit ihnen wirtschaftlich oder familiär verbundene Personen;", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "2/c", kind := .effect, quote := "institutionelle Anleger mit professioneller Tresorerie.", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "3", kind := .effect, quote := "Die Tätigkeit für Einrichtungen und Personen nach Artikel 2 Absatz 2 Buchstaben a, b, d und e FINIG wird für die Beurteilung der Gewerbsmässigkeit nicht berücksichtigt.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Eine mögliche Gefährdung der Funktionsfähigkeit des Finanzmarkts im Sinne von Artikel 41 Buchstabe b Ziffer 1 FINIG liegt vor, wenn Effektenhandelsgeschäfte durchgeführt werden, deren Gesamtvolumen 5 …", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "5", kind := .effect, quote := "Als Mitglied eines Handelsplatzes im Sinne von Artikel 41 Buchstabe b Ziffer 2 FINIG ist tätig, wer als direkter Teilnehmer eines Handelsplatzes zugelassen ist.", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "6", kind := .exemption, quote := "Ein Wertpapierhaus stellt Kurse im Sinne von Artikel 41 Buchstabe c FINIG öffentlich, wenn sie nach Artikel 3 Buchstaben g und h FIDLEG Teil eines Angebots sind, das sich an das Publikum richtet. …", modelled := false, models := [] },
+      { path := "7", kind := .effect, quote := "Nicht als Wertpapierhäuser gelten Fondsleitungen.", modelled := false, models := [] }] },
+  { art := "66", norms := [
+      { path := "1", kind := .duty, quote := "Wertpapierhäuser müssen durch eine Person vertreten werden können, die Wohnsitz in der Schweiz hat. Diese Person muss Mitglied des Organs für die Geschäftsführung oder des Organs für die Oberleitung, …", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "2", kind := .duty, quote := "Das Organ für die Geschäftsführung muss aus mindestens zwei Personen bestehen.", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "3", kind := .prohibition, quote := "Kundenhändler und Market-Maker im Sinne von Artikel 41 Buchstaben a und c FINIG müssen ein besonderes Organ für die Oberleitung, Aufsicht und Kontrolle bestimmen. Dessen Mitglieder dürfen nicht dem …", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "4", kind := .power, quote := "Die FINMA kann in begründeten Fällen von diesen Anforderungen Erleichterungen gewähren oder Verschärfungen anordnen.", modelled := false, models := [] },
+      { path := "5", kind := .power, quote := "Die FINMA regelt die Anforderungen an die Offenlegung von Informationen über die Organisation, einschliesslich Informationen über die Vergütungen.", modelled := false, models := [] }] },
+  { art := "68", norms := [
+      { path := "1", kind := .duty, quote := "Wertpapierhäuser müssen über ein angemessen ausgestattetes Risikomanagement und eine wirksame interne Kontrolle verfügen, die insbesondere die Compliance gewährleisten.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Sie regeln die Grundzüge des Risikomanagements und bestimmen ihre Risikotoleranz.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Sie trennen die Funktionen des Risikomanagements und der Compliance funktional und hierarchisch von den operativen Geschäftseinheiten, insbesondere von der Funktion des Handels.", modelled := false, models := [] },
+      { path := "4", kind := .duty, quote := "Kundenhändler und Market-Maker im Sinne von Artikel 41 Buchstaben a und c FINIG bestimmen eine von der Geschäftsführung unabhängige interne Revision. Diese muss über ausreichend Ressourcen sowie …", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "5", kind := .power, quote := "Die FINMA kann in begründeten Fällen von diesen Anforderungen Erleichterungen gewähren oder Verschärfungen anordnen.", modelled := false, models := [] },
+      { path := "6", kind := .power, quote := "Die FINMA regelt die Anforderungen an die Offenlegung von Informationen über die Risiken, insbesondere über das Risikomanagement.", modelled := false, models := [] }] },
+  { art := "69", norms := [
+      { path := "1", kind := .duty, quote := "Das Mindestkapital von Wertpapierhäusern muss mindestens 1,5 Millionen Franken betragen und voll einbezahlt sein. Es ist dauernd einzuhalten.", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "2", kind := .fiction, quote := "Bei Sacheinlagegründungen sind der Wert der eingebrachten Aktiven und der Umfang der Passiven durch eine zugelassene Prüfgesellschaft zu überprüfen. Dies gilt auch bei der Umwandlung eines …", modelled := false, models := [] },
+      { path := "3", kind := .fiction, quote := "Für Wertpapierhäuser in Form einer Personengesellschaft gelten als Kapital:", modelled := false, models := [] },
+      { path := "3/a", kind := .fiction, quote := "die Kapitalkonten; und", modelled := false, models := [] },
+      { path := "3/b", kind := .fiction, quote := "die Guthaben der unbeschränkt haftenden Gesellschafterinnen und Gesellschafter.", modelled := false, models := [] },
+      { path := "4", kind := .permission, quote := "Die Guthaben nach Absatz 3 können nur an das Mindestkapital angerechnet werden, sofern aus einer Erklärung hervorgeht, dass:", modelled := false, models := [] },
+      { path := "4/a", kind := .permission, quote := "sie im Falle einer Liquidation, eines Konkurses oder eines Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen; und", modelled := false, models := [] },
+      { path := "4/b", kind := .permission, quote := "sich das Wertpapierhaus verpflichtet hat:", modelled := false, models := [] },
+      { path := "4/b/1", kind := .permission, quote := "sie weder mit eigenen Forderungen zu verrechnen noch mit eigenen Vermögenswerten sicherzustellen,", modelled := false, models := [] },
+      { path := "4/b/2", kind := .permission, quote := "keinen der Kapitalbestandteile ohne vorgängige Zustimmung der Prüfgesellschaft so weit herabzusetzen, dass das Mindestkapital unterschritten wird.", modelled := false, models := [] },
+      { path := "5", kind := .effect, quote := "Die Erklärung nach Absatz 4 ist unwiderruflich. Sie ist schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, abzugeben und bei der Prüfgesellschaft zu hinterlegen.", modelled := false, models := [] },
+      { path := "6", kind := .power, quote := "Die FINMA kann Wertpapierhäusern in Form einer Personengesellschaft gestatten, anstelle eines Mindestkapitals nach den Absätzen 3 und 4 eine Sicherheit von mindestens 1,5 Millionen Franken zu …", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "7", kind := .permission, quote := "In begründeten Fällen kann die FINMA ein höheres Mindestkapital verlangen.", modelled := false, models := [] }] },
+  { art := "70", norms := [
+      { path := "1", kind := .duty, quote := "Wertpapierhäuser, die selbst keine Konten nach Artikel 44 Absatz 1 Buchstabe a FINIG führen, haben dauernd Eigenmittel von mindestens einem Viertel der Fixkosten der letzten Jahresrechnung, höchstens …", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "2", kind := .effect, quote := "Als Fixkosten gelten:", modelled := false, models := [] },
+      { path := "2/a", kind := .effect, quote := "Personalaufwand;", modelled := false, models := [] },
+      { path := "2/b", kind := .effect, quote := "betrieblicher Geschäftsaufwand;", modelled := false, models := [] },
+      { path := "2/c", kind := .effect, quote := "Abschreibungen auf dem Anlagevermögen;", modelled := false, models := [] },
+      { path := "2/d", kind := .effect, quote := "Aufwand für Wertberichtigungen, Rückstellungen und Verluste.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Der Teil des Personalaufwandes, der ausschliesslich vom Geschäftsergebnis abhängig ist oder auf den kein Rechtsanspruch besteht, ist vom Personalaufwand abzuziehen.", modelled := false, models := [] },
+      { path := "4", kind := .duty, quote := "Wertpapierhäuser, die selbst Konten nach Artikel 44 Absatz 1 Buchstabe a FINIG führen, haben die Bestimmungen der ERV einzuhalten.", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] }] },
+  { art := "70a", norms := [
+      { path := "1", kind := .permission, quote := "Wertpapierhäuser können an die Eigenmittel nach Artikel 70 Absätze 1–3 anrechnen:", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "1/a", kind := .permission, quote := "das einbezahlte Gesellschaftskapital und bei Personengesellschaften zusätzlich die alternativen Kapitalinstrumente;", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "1/b", kind := .permission, quote := "die offenen Reserven;", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "1/c", kind := .permission, quote := "den Gewinnvortrag;", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "1/d", kind := .permission, quote := "den Quartalsgewinn nach Abzug des geschätzten Gewinnausschüttungsanteils;", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "1/e", kind := .permission, quote := "nachrangige Anleihen, die nur mit Zustimmung der FINMA rückzahlbar sind.", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "2", kind := .permission, quote := "Die Mittel nach Absatz 1 Buchstaben a–c können vollständig angerechnet werden.", modelled := false, models := [] },
+      { path := "3", kind := .permission, quote := "Der Quartalsgewinn kann, nach Abzug des geschätzten Gewinnausschüttungsanteils, zu 70 Prozent angerechnet werden, sofern eine vollständige Erfolgsrechnung nach den auf Artikel 42 der Bankenverordnung …", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "4", kind := .effect, quote := "Von den anrechenbaren Eigenmitteln nach Absatz 1 Buchstaben a–d vollständig abzuziehen sind:", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "4/a", kind := .effect, quote := "der Verlustvortrag und der Verlust des laufenden Geschäftsjahres;", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "4/b", kind := .effect, quote := "der Wert allfälliger Beteiligungen im Rahmen der Einzelinstitutsberechnung;", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "4/c", kind := .effect, quote := "der Goodwill, einschliesslich etwaiger Goodwill, der bei der Bewertung von wesentlichen Beteiligungen an Unternehmen des Finanzbereichs ausserhalb des Konsolidierungskreises einbezogen wurde, und …", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "4/d", kind := .effect, quote := "latente Steueransprüche («Deferred Tax Assets, DTA»), deren Realisierung von der zukünftigen Rentabilität abhängt, wobei eine Verrechnung mit entsprechenden latenten Steuerverpflichtungen innerhalb …", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
+      { path := "5", kind := .permission, quote := "Übersteigen die Eigenmittel gemäss Absatz 1 Buchstaben a–d nach den Abzügen gemäss Absatz 4 1,5 Millionen Franken, so dürfen für den darüber liegenden Betrag die nachrangigen Anleihen zu 40 Prozent …", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] }] }
 ]
 
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem FINIV_covers : covers FINIV.act FINIV = true := by decide +kernel
 
-/-- 32 of the 50 entries are read by a formal model. -/
-theorem FINIV_modelled : modelledCount FINIV = 32 ∧ normCount FINIV = 50 := by decide +kernel
+/-- 60 of the 106 entries are read by a formal model. -/
+theorem FINIV_modelled : modelledCount FINIV = 60 ∧ normCount FINIV = 106 := by decide +kernel
 
 /-- The rules of the FINIV-FINMA articles the meaning layer cites. -/
 def FINIV_FINMA : List ArticleNorms := [

@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Securities firms** (`SwissLaw.FINIG.SecuritiesFirms`, ROADMAP 51). New finding FINIV-70a-5-forty: the French text caps subordinated bonds at 40 % of the excess over 1.5 million, while the German and Italian also read as a 40 % weight on the bonds.
+
 **Portfolio managers and trustees** (`SwissLaw.FINIG.PortfolioManagers`, ROADMAP 50), the first module on the FINIV and FINIV-FINMA. Proved that insurance never replaces more than half the own funds (`half_needed`), that a firm can be small for one test and large for the other (`both_at_once`), and the middle band in which neither applies.
 
 **Prospectus review periods** (`SwissLaw.FIDLEG.ReviewPeriods`, ROADMAP 49). Reading adopted: «Kalendertage» are counted plainly; the VwVG reading is computed alongside and proved to differ around Christmas (27 December against 12 January).

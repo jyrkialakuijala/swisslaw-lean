@@ -458,5 +458,14 @@
   "site": "77",
   "theorem": "FIDLEG.Ombuds.optIn_need_not_join",
   "summary": "Art. 77 exempts providers serving only professional or institutional clients «nach Artikel 4 Absätze 3 und 4», i.e. by statutory class. A professional client that has opted in to retail treatment (Art. 5 Abs. 5) still counts for the exemption, so a provider serving only such clients need not join an ombuds office; conversely one serving only opted-out clients (professional by Art. 5 Abs. 1) must join."
+ },
+ {
+  "id": "FINIV-70a-5-forty",
+  "family": "wording",
+  "basis": "proved",
+  "act": "FINIV",
+  "site": "70a/5",
+  "theorem": "FINIG.SecuritiesFirms.readings_differ",
+  "summary": "FINIV Art. 70a Abs. 5 lets subordinated bonds of securities firms count above 1.5 million of core own funds. The French caps them at «40 % du montant excédentaire»; the German «für den darüber liegenden Betrag … zu 40 Prozent» and the Italian «in ragione del 40 per cento» also read as a 40 % weight on the bonds. With 2.5 million of core funds and 3 million of bonds the readings give 2.9 and 3.5 million."
  }
 ]

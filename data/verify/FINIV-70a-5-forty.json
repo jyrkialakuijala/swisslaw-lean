@@ -1,0 +1,9 @@
+{
+ "id": "FINIV-70a-5-forty",
+ "verdict": "confirmed",
+ "checked": [
+  "FINIV Art. 70a Abs. 5 (German, French, Italian), version in force 2025-01-01"
+ ],
+ "note": "DE «Übersteigen die Eigenmittel gemäss Absatz 1 Buchstaben a–d nach den Abzügen gemäss Absatz 4 1,5 Millionen Franken, so dürfen für den darüber liegenden Betrag die nachrangigen Anleihen zu 40 Prozent angerechnet werden.» FR «les emprunts subordonnés peuvent être pris en compte à raison de 40 % du montant excédentaire». IT «per l’importo eccedente possono essere computati i prestiti postergati in ragione del 40 per cento».",
+ "counterReading": "The German and Italian can be read in line with the French: «für den darüber liegenden Betrag» names the base of the 40 %, so the bonds count up to 40 % of the excess. Read so, the three texts agree and the finding is one of drafting, not of substance; the module computes both (`eligibleFr`, `eligibleWeighted`)."
+}

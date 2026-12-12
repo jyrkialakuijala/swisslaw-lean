@@ -514,6 +514,7 @@ ingress cites an Art. 128 Abs. 2 KAG that does not exist.
 | `SwissLaw.FINMAG.Supervision` | FINMAG Art. 3, 29–37: supervised persons, measures |
 | `SwissLaw.FINIG.Cascade`, `.Capital` | FINIG Art. 6, 11, 22–24: licence cascade, de minimis, capital |
 | `SwissLaw.FINIG.PortfolioManagers` | FINIG Art. 20–23 with FINIV Art. 19–31 and FINIV-FINMA Art. 1–3: when the activity is commercial, qualified managers (five years, 40 hours), the size bands for a supervisory body and for relief from independent risk control, subordinated loans amortised over five years, professional liability insurance for up to half the own funds net of the deductible |
+| `SwissLaw.FINIG.SecuritiesFirms` | FINIG Art. 41–46 with FINIV Art. 65–70a: the three kinds of securities firm and when each is commercial, the organisation required of client dealers and market makers, 1.5 million of capital, own funds of a quarter of fixed costs up to 20 million, and eligible own funds with the 40 % rule for subordinated bonds read two ways |
 | `SwissLaw.FinfraG.Holdings` | FinfraG Art. 120, 125, 135, 136, 163: disclosure, mandatory offer, opting up and out |
 | `SwissLaw.FinfraG.Derivatives` | FinfraG Art. 97–110, FinfraV Art. 88: counterparties, clearing, reporting, risk mitigation |
 | `SwissLaw.FinfraG.MarketAbuse` | FinfraG Art. 142–143, 154–155 |
