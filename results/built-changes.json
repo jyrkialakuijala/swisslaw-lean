@@ -1,0 +1,96 @@
+{
+ "ERV@2029-01-01": {
+  "FRA": [
+   "art_32",
+   "art_32/para_1",
+   "art_32/para_1/lbl_c",
+   "art_32/para_2_bis",
+   "art_66",
+   "art_66/para_6"
+  ],
+  "ITA": [
+   "art_32",
+   "art_32/para_1",
+   "art_32/para_1/lbl_c",
+   "art_32/para_2_bis",
+   "art_66",
+   "art_66/para_6"
+  ],
+  "DEU": [
+   "art_32",
+   "art_32/para_1",
+   "art_32/para_1/lbl_c",
+   "art_32/para_2_bis",
+   "art_66",
+   "art_66/para_6"
+  ]
+ },
+ "FinfraG@2029-01-01": {
+  "FRA": [
+   "art_163_a",
+   "art_163_a/para",
+   "art_41",
+   "art_41_a",
+   "art_41_a/para_1",
+   "art_41_a/para_1/lbl_a",
+   "art_41_a/para_1/lbl_b",
+   "art_41_a/para_2",
+   "art_41_a/para_2/lbl_a",
+   "art_41_a/para_2/lbl_b",
+   "art_41_a/para_2/lbl_c",
+   "art_41_a/para_3",
+   "art_41_b",
+   "art_41_b/para_1",
+   "art_41_b/para_1/lbl_a",
+   "art_41_b/para_1/lbl_b",
+   "art_41_b/para_2",
+   "art_41_c",
+   "art_41_c/para_1",
+   "art_41_c/para_2"
+  ],
+  "ITA": [
+   "art_163_a",
+   "art_163_a/para",
+   "art_41",
+   "art_41_a",
+   "art_41_a/para_1",
+   "art_41_a/para_1/lbl_a",
+   "art_41_a/para_1/lbl_b",
+   "art_41_a/para_2",
+   "art_41_a/para_2/lbl_a",
+   "art_41_a/para_2/lbl_b",
+   "art_41_a/para_2/lbl_c",
+   "art_41_a/para_3",
+   "art_41_b",
+   "art_41_b/para_1",
+   "art_41_b/para_1/lbl_a",
+   "art_41_b/para_1/lbl_b",
+   "art_41_b/para_2",
+   "art_41_c",
+   "art_41_c/para_1",
+   "art_41_c/para_2"
+  ],
+  "DEU": [
+   "art_163_a",
+   "art_163_a/para",
+   "art_41",
+   "art_41_a",
+   "art_41_a/para_1",
+   "art_41_a/para_1/lbl_a",
+   "art_41_a/para_1/lbl_b",
+   "art_41_a/para_2",
+   "art_41_a/para_2/lbl_a",
+   "art_41_a/para_2/lbl_b",
+   "art_41_a/para_2/lbl_c",
+   "art_41_a/para_3",
+   "art_41_b",
+   "art_41_b/para_1",
+   "art_41_b/para_1/lbl_a",
+   "art_41_b/para_1/lbl_b",
+   "art_41_b/para_2",
+   "art_41_c",
+   "art_41_c/para_1",
+   "art_41_c/para_2"
+  ]
+ }
+}

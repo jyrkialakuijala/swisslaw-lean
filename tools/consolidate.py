@@ -306,19 +306,52 @@ def build(act, date, spec, lang):
     return out, sources
 
 
+def changed(base, out):
+    """The eIds of articles, paragraphs and items whose text differs between two versions,
+    or that only one of them has."""
+    def texts(path):
+        return {e: flat(el) for e, (el, _) in index(ET.parse(path).getroot()).items()
+                if el.tag in (A + "article", A + "paragraph", A + "item")}
+    a, b = texts(base), texts(out)
+    return sorted(e for e in a.keys() | b.keys() if a.get(e) != b.get(e))
+
+
 def main(only=None):
     acts = {a["abbrev"]: a for a in json.loads((ROOT / "tools" / "acts.json").read_text())}
     up = json.loads((ROOT / "tools" / "upcoming.json").read_text())
     built = json.loads(BUILT.read_text()) if BUILT.exists() else {}
+    disagree = []
     for step in up["steps"]:
         for ab, spec in step.get("built", {}).items():
             if only is not None and (ab, step["date"]) not in only:
                 continue
+            per_lang = {}
             for lang in LANGS:
                 out, src = build(acts[ab], step["date"], spec, lang)
-                built[out.name] = {"date": step["date"], "from": src, "sha256": sha(out)}
-                print(f"{ab:10} {step['date']} {lang} built from {', '.join(s['file'] for s in src)}", flush=True)
+                per_lang[lang] = changed(CACHE / src[0]["file"], out)
+                built[out.name] = {"date": step["date"], "from": src, "sha256": sha(out),
+                                   "changed": per_lang[lang]}
+                print(f"{ab:10} {step['date']} {lang} built from {', '.join(s['file'] for s in src)}; "
+                      f"{len(per_lang[lang])} provisions changed", flush=True)
+            # The French and Italian builds must change the same provisions as the German one.
+            for lang in ("FRA", "ITA"):
+                if per_lang[lang] != per_lang["DEU"]:
+                    d, o = set(per_lang["DEU"]), set(per_lang[lang])
+                    disagree.append(f"{ab} {step['date']} {lang}: only German {sorted(d - o)}, "
+                                    f"only {lang} {sorted(o - d)}")
     BUILT.write_text(json.dumps(built, indent=1) + "\n")
+    # What each build changed, per language (committed: results/built-changes.json).
+    summary = {}
+    for name, b in sorted(built.items()):
+        if "changed" in b:
+            ab = re.split(r"[.@]", name)[0]
+            lang = "FRA" if ".FRA@" in name else "ITA" if ".ITA@" in name else "DEU"
+            summary.setdefault(f"{ab}@{b['date']}", {})[lang] = b["changed"]
+    (ROOT / "results" / "built-changes.json").write_text(json.dumps(summary, indent=1) + "\n")
+    for x in disagree:
+        print("consolidate: languages disagree:", x, file=sys.stderr)
+    if disagree:
+        sys.exit(1)
 
 
 SELFTEST_ACT = f"""<akomaNtoso xmlns="{AKN}"><act><body><chapter eId="chap_1">

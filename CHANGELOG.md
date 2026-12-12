@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**French and Italian builds checked** (ROADMAP 73). `tools/consolidate.py` already built the versions of 2029 in all three languages; it now compares what each build changes against its base and fails unless the French and Italian builds change the same provisions as the German one. They do: 6 provisions of the ERV, 20 of the FinfraG (`results/built-changes.json`). Their structure is compared with the German by `tools/upcoming.py` as before (no difference).
+
 **Consolidation builder: repeals, new articles, renumbering** (ROADMAP 72). `tools/consolidate.py` turns a quoted «Aufgehoben» (Abrogé, Abrogato) into the «…» a consolidation prints, inserts a quoted article in printed order or replaces the article of that number, and renames articles and paragraphs listed under `renumber` before the amendments apply. The Fedlex amendments built so far use none of these, so the markup assumed for them is that of the structured amendments (AS 2026 207) and is checked by `--selftest` on an invented act (in CI); the existing built versions come out byte for byte the same.
 
 **Fedlex watch** (ROADMAP 71). `tools/watch_fedlex.py` asks Fedlex for the consolidated versions of every act and of the acts of the steps ahead, and reports versions in force newer than the ones used and versions ahead that no step names; a weekly workflow opens or updates an issue with the report.
