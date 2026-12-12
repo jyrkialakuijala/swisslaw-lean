@@ -15,10 +15,10 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 1 | BV Art. 36: the conditions for restricting a fundamental right (legal basis, public interest, proportionality, core content) as a predicate over a described measure — **done** (`BV.FundamentalRights`: `Restriction.defects`) | M |
 | 2 | BV Art. 7–35: the fundamental rights as a typed catalogue, with the bearer (natural or legal person) and the article — **done** (`BV.FundamentalRights.catalogue`; legal persons as a reading) | M |
 | 3 | BV Art. 42–135: a table of federal competences, each with the article that grants it and its kind (exclusive, concurrent, framework) | L |
-| 4 | BV Art. 126: the debt brake as a computation over a cyclical factor | M |
+| 4 | BV Art. 126: the debt brake as a computation over a cyclical factor — **done** (`BV.DebtBrake`) | M |
 | 5 | BV Art. 175: composition of the Federal Council (seven members, regions and language communities) as constraints — **done** (`BV.FederalCouncil`, with Art. 176; Abs. 4 as a report, not a constraint) | S |
-| 6 | BV Art. 196–197: the dated transitional provisions as executable deadlines | M |
-| 7 | Referendum classification in closed form (open item 69 of the 100-item plan) | M |
+| 6 | BV Art. 196–197: the dated transitional provisions as executable deadlines — **done** (`BV.Transitional`; vote dates are inputs) | M |
+| 7 | Referendum classification in closed form (open item 69 of the 100-item plan) — **done** (`referendum_*_iff` in `BV.Referendum`) | M |
 | 8 | BankG Art. 3: the licence conditions as a checklist type linked to the BankV | M |
 | 9 | BankG Art. 3 Abs. 5–6: qualified participations, the notification thresholds of 20, 33 and 50 % | S |
 | 10 | BankG Art. 25–37: the protective and restructuring measures as an ordered set of steps with their conditions | L |

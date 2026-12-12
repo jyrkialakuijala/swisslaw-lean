@@ -441,7 +441,7 @@ ingress cites an Art. 128 Abs. 2 KAG that does not exist.
 | --- | --- |
 | `SwissLaw.Basic`, `SwissLaw.Money` | calendar dates, francs and percentage thresholds (no statute) |
 | `SwissLaw.Time` | working days, Easter, holidays, the end and suspension of time limits (Art. 44–46 BGG, paraphrased; Art. 110 Abs. 3 BV) |
-| `SwissLaw.BV.*` | Art. 1, 4, 7–34, 36, 136–145, 148–159, 165, 175–176, 192–195: cantons, the fundamental rights as a catalogue (bearer, legal persons) and the conditions of Art. 36 for restricting them, the composition of the Federal Council and the rotation of its presidency, political rights, majorities, the Federal Assembly, referendums, revision and its routes, logic findings |
+| `SwissLaw.BV.*` | Art. 1, 4, 7–34, 36, 126, 136–145, 148–159, 165, 175–176, 192–197: cantons, the fundamental rights as a catalogue (bearer, legal persons) and the conditions of Art. 36 for restricting them, the debt brake, the composition of the Federal Council and the rotation of its presidency, the dated transitional provisions as deadlines, the referendum classification in closed form, political rights, majorities, the Federal Assembly, referendums, revision and its routes, logic findings |
 | `SwissLaw.BankG.Licence` | BankG Art. 1–2, BankV Art. 3–6: licence classification, the 20 depositors and the fintech limit of CHF 100 million |
 | `SwissLaw.BankG.DepositProtection` | BankG Art. 37a–37j: the CHF 100 000 privilege, payouts, the system commitment; BankV Art. 42b from 2027 |
 | `SwissLaw.BankG.Secrecy` | BankG Art. 47 |

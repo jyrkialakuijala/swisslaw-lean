@@ -1,5 +1,21 @@
 [
  {
+  "module": "SwissLaw.BV.DebtBrake",
+  "declaration": "(section: Schuldenbremse — Art. 126 BV)",
+  "line": 11,
+  "provisions": [],
+  "reading": "Reading adopted: «unter Berücksichtigung der Wirtschaftslage» is applied as the Federal Act on the Federal Budget (SR 611.0) applies it, by a cyclical factor: the estimated trend of real GDP divided by the real GDP expected for the budget year. The factor is an input given as two numbers; this module does not estimate a trend.",
+  "review": "not reviewed"
+ },
+ {
+  "module": "SwissLaw.BV.DebtBrake",
+  "declaration": "SwissLaw.BV.DebtBrake.toCompensate",
+  "line": 95,
+  "provisions": [],
+  "reading": "Reading adopted: spending below the ceiling in a later year compensates earlier overruns; spending below the ceiling builds no credit for overruns still to come (the statute's compensation account, which also carries credits, is not modelled).",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.BV.FederalCouncil",
   "declaration": "SwissLaw.BV.FederalCouncil.languagesRepresented",
   "line": 42,

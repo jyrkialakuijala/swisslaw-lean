@@ -78,7 +78,7 @@ views. The plan that follows it is [ROADMAP.md](ROADMAP.md). Each item is marked
 | 66 | Executable checkers with JSON | **changed**: one exe, `lake exe swisslaw`, with a `rule` field |
 | 67 | Dates against Python | done (4 200 values) |
 | 68 | Revision routes | done (`BV/RevisionRoutes.lean`) |
-| 69 | Closed-form summaries | partial: the prospectus exemptions, the double majority and the identification thresholds. The referendum classification is not yet in closed form |
+| 69 | Closed-form summaries | done: the prospectus exemptions, the double majority, the identification thresholds and, later (ROADMAP 7), the referendum classification |
 
 ## E. Verification
 

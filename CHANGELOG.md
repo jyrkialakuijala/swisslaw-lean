@@ -20,6 +20,22 @@ language regions) as a report, with a theorem that the two are independent.
 Art. 176 Abs. 2–3: the presidency year by year, and a proof that the
 customary rotation meets the rules for every year.
 
+**The debt brake** (`SwissLaw.BV.DebtBrake`, ROADMAP 4). Art. 126: the ceiling
+from receipts and a cyclical factor (proved: a deficit is allowed in a
+downturn, a surplus required in a boom), the raise of Abs. 3 under Art. 159
+Abs. 3 Bst. c, and the compensation of overruns.
+
+**Transitional deadlines** (`SwissLaw.BV.Transitional`, ROADMAP 6). The 13 dated
+transitional provisions of Art. 196–197 as deadlines, fixed or running from a
+vote (the vote dates are inputs); on the BV's version date all but the two
+taxing powers (to the end of 2035) have run out.
+
+**Referendum in closed form** (ROADMAP 7, item 69 of the 100-item plan).
+`referendum_mandatory_iff`, `referendum_optional_iff`, `referendum_none_iff`.
+
+Fixed: `docs/data/api.json` had not been regenerated for the new BV modules,
+which failed CI on 464e378.
+
 **Design changes from the hazard analysis** (`HazardAnalysis.md`, section 6).
 - `tools/textchecks.py`: over every provision in German, French and Italian,
   doubled words and impossible dates, and the cited articles, percentages and

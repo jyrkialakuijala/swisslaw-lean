@@ -216,6 +216,75 @@ theorem act_mandatory_iff (a : FederalAct) :
   cases a with
   | mk u b v => cases u <;> cases b <;> cases v <;> simp [Enactment.referendum]
 
+/-! ### The classification in closed form (100-item plan, item 69; ROADMAP 7)
+
+Each kind of referendum, characterized by the enactments that fall under it.
+Together the three theorems are the whole table of Art. 140 Abs. 1 and 141
+Abs. 1, as read above. -/
+
+/-- **Mandatory referendum**: a constitutional amendment; an urgent act without
+constitutional basis valid for more than a year; accession to a collective
+security organisation or a supranational community. -/
+theorem referendum_mandatory_iff (e : Enactment) :
+    e.referendum = .mandatory ↔
+      e = .constitutionalAmendment ∨
+      (∃ a : FederalAct, e = .federalAct a ∧ a.urgent = true ∧ a.hasConstitutionalBasis = false ∧
+        a.validityExceedsOneYear = true) ∨
+      (∃ t : Treaty, e = .treaty t ∧ t.accessionToCollectiveSecurityOrSupranational = true) := by
+  cases e with
+  | constitutionalAmendment => simp [Enactment.referendum]
+  | federalAct a =>
+    cases a with | mk u b v => cases u <;> cases b <;> cases v <;> simp [Enactment.referendum]
+  | federalDecree p => cases p <;> simp [Enactment.referendum]
+  | treaty t =>
+    cases t with
+    | mk c u i l => cases c <;> cases u <;> cases i <;> cases l <;> simp [Enactment.referendum]
+  | ordinance => simp [Enactment.referendum]
+
+/-- **Optional referendum**: every federal act that is not urgent, and every
+urgent one valid for more than a year that has a constitutional basis; a
+federal decree where the Constitution or a law provides for it; a treaty of one
+of the three kinds of Art. 141 Abs. 1 Bst. d that is not an accession under
+Art. 140. -/
+theorem referendum_optional_iff (e : Enactment) :
+    e.referendum = .optional ↔
+      (∃ a : FederalAct, e = .federalAct a ∧
+        (a.urgent = false ∨ (a.validityExceedsOneYear = true ∧ a.hasConstitutionalBasis = true))) ∨
+      e = .federalDecree true ∨
+      (∃ t : Treaty, e = .treaty t ∧ t.accessionToCollectiveSecurityOrSupranational = false ∧
+        (t.unlimitedAndNotTerminable = true ∨ t.accessionToInternationalOrganisation = true ∨
+          t.importantLegislativeProvisions = true)) := by
+  cases e with
+  | constitutionalAmendment => simp [Enactment.referendum]
+  | federalAct a =>
+    cases a with | mk u b v => cases u <;> cases b <;> cases v <;> simp [Enactment.referendum]
+  | federalDecree p => cases p <;> simp [Enactment.referendum]
+  | treaty t =>
+    cases t with
+    | mk c u i l => cases c <;> cases u <;> cases i <;> cases l <;> simp [Enactment.referendum]
+  | ordinance => simp [Enactment.referendum]
+
+/-- **No referendum**: an urgent act valid for at most a year; a simple federal
+decree; a treaty of none of the kinds named; an ordinance of the Federal
+Assembly. -/
+theorem referendum_none_iff (e : Enactment) :
+    e.referendum = .none ↔
+      (∃ a : FederalAct, e = .federalAct a ∧ a.urgent = true ∧ a.validityExceedsOneYear = false) ∨
+      e = .federalDecree false ∨
+      (∃ t : Treaty, e = .treaty t ∧ t.accessionToCollectiveSecurityOrSupranational = false ∧
+        t.unlimitedAndNotTerminable = false ∧ t.accessionToInternationalOrganisation = false ∧
+        t.importantLegislativeProvisions = false) ∨
+      e = .ordinance := by
+  cases e with
+  | constitutionalAmendment => simp [Enactment.referendum]
+  | federalAct a =>
+    cases a with | mk u b v => cases u <;> cases b <;> cases v <;> simp [Enactment.referendum]
+  | federalDecree p => cases p <;> simp [Enactment.referendum]
+  | treaty t =>
+    cases t with
+    | mk c u i l => cases c <;> cases u <;> cases i <;> cases l <;> simp [Enactment.referendum]
+  | ordinance => simp [Enactment.referendum]
+
 /-- The Constitution cannot be amended without the double majority. -/
 theorem constitutionalAmendment_needs_double_majority :
     (BallotQuestion.enactment .constitutionalAmendment).requiredMajority

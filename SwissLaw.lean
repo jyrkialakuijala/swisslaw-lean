@@ -25,6 +25,7 @@ import SwissLaw.Gen.Upcoming2029.FinfraG
 import SwissLaw.Gen.Circulars
 import SwissLaw.BV.Assembly
 import SwissLaw.BV.Cantons
+import SwissLaw.BV.DebtBrake
 import SwissLaw.BV.Examples
 import SwissLaw.BV.FederalCouncil
 import SwissLaw.BV.FundamentalRights
@@ -33,6 +34,7 @@ import SwissLaw.BV.Majorities
 import SwissLaw.BV.PoliticalRights
 import SwissLaw.BV.Referendum
 import SwissLaw.BV.Revision
+import SwissLaw.BV.Transitional
 import SwissLaw.BV.RevisionRoutes
 import SwissLaw.BankG.DepositProtection
 import SwissLaw.BankG.Licence

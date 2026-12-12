@@ -11,7 +11,7 @@
   "amendmentEvents": 1376,
   "coverage": {
     "BV": {
-      "modelled": 133,
+      "modelled": 156,
       "inForce": 883
     },
     "FINMAG": {
@@ -161,9 +161,9 @@
   },
   "scrutiny": {
     "BV": {
-      "formalized": 133,
+      "formalized": 156,
       "readForFinding": 0,
-      "mechanicalOnly": 750
+      "mechanicalOnly": 727
     },
     "FINMAG": {
       "formalized": 47,
