@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Output floor** (`SwissLaw.ERV.OutputFloor`, ROADMAP 15). ERV Art. 45a Abs. 3 with the phase-in of Art. 148e, also applied to the IRB mortgage floor of Art. 77 Abs. 2. Proved: the floor rises monotonically with the date; the result is never below the modelled amount; from 2028 it is at least 72.5 % of the standardised amount.
+
 **Comparison with lean-ch-law.** A second Lean project on Swiss law audits all
 federal acts for defects. Following its findings, checked against our sources:
 `tools/textchecks.py` now compares the bound of an amount across languages and

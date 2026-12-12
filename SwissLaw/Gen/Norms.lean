@@ -1423,6 +1423,26 @@ def ERV : List ArticleNorms := [
       { path := "4", kind := .effect, quote := "Die für den erweiterten antizyklischen Puffer massgebende Höhe für die Schweiz entspricht dem nach Artikel 44 für sämtliche Positionen angeordneten antizyklischen Puffer. Ein Puffer nach Artikel 44 …", modelled := false, models := [] },
       { path := "5", kind := .effect, quote := "Ein nach Artikel 44 Absatz 3 auf bestimmte Kreditpositionen beschränkter antizyklischer Puffer ist für den erweiterten antizyklischen Puffer nicht zu berücksichtigen.", modelled := false, models := [] },
       { path := "6", kind := .effect, quote := "Artikel 43 Absätze 2 und 3 gilt sinngemäss.", modelled := false, models := [] }] },
+  { art := "45a", norms := [
+      { path := "1", kind := .duty, quote := "Banken, die einen der folgenden Ansätze verwenden, müssen die nach Risiko gewichteten Positionen zusätzlich nach den Standardansätzen berechnen:", modelled := false, models := [] },
+      { path := "1/a", kind := .duty, quote := "den Expected-Positive-Exposure-Modellansatz (EPE-Modellansatz) zur Berechnung von Kreditäquivalenten von Derivaten und Wertpapierfinanzierungsgeschäften (Art. 59 und 62 Abs. 1 Bst. c);", modelled := false, models := [] },
+      { path := "1/b", kind := .duty, quote := "den auf internen Ratings basierenden Ansatz für Verbriefungen (Internal Ratings-based Approach for Securitisations, SEC-IRBA) (Art. 59b Abs. 2 Bst. b);", modelled := false, models := [] },
+      { path := "1/c", kind := .duty, quote := "den auf interner Beurteilung basierenden Ansatz für Verbriefungen (Internal Assessment Approach for Securitisations, SEC-IAA) (Art. 59b Abs. 2 Bst. d);", modelled := false, models := [] },
+      { path := "1/d", kind := .duty, quote := "den Value-at-Risk-Modellansatz zur Anrechnung von Sicherheiten bei Wertpapierfinanzierungsgeschäften und anderen besicherten Transaktionen (Art. 62 Abs. 3 Bst. b);", modelled := false, models := [] },
+      { path := "1/e", kind := .duty, quote := "den IRB (Art. 77);", modelled := false, models := [] },
+      { path := "1/f", kind := .duty, quote := "den Marktrisiko-Modellansatz (Art. 88).", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Als Standardansätze gelten:", modelled := false, models := [] },
+      { path := "2/a", kind := .effect, quote := "der SA-CCR (Art. 57);", modelled := false, models := [] },
+      { path := "2/b", kind := .effect, quote := "der Standardansatz für Verbriefungen (Standardised Approach for Securitisations, SEC-SA) (Art. 59b Abs. 2 Bst. a) und der auf externen Ratings basierende Ansatz für Verbriefungen (External …", modelled := false, models := [] },
+      { path := "2/c", kind := .effect, quote := "der einfache Ansatz für Wertpapierfinanzierungsgeschäfte und andere besicherte Transaktionen (Art. 62 Abs. 1 Bst. a) und der umfassende Ansatz für Wertpapierfinanzierungsgeschäfte und andere …", modelled := false, models := [] },
+      { path := "2/d", kind := .effect, quote := "der SA-BIZ (Art. 63–73);", modelled := false, models := [] },
+      { path := "2/e", kind := .effect, quote := "die für Risiken von Kreditbewertungsanpassungen bei Derivaten und Wertpapierfinanzierungsgeschäften verwendeten Ansätze (Art. 77g–77j);", modelled := false, models := [] },
+      { path := "2/f", kind := .duty, quote := "der einfache Marktrisiko-Standardansatz (Art. 83–86a) und der Marktrisiko-Standardansatz (Art. 87), wobei Banken, die den Marktrisiko-Modellansatz (Art. 88) verwenden, für die zusätzliche Berechnung …", modelled := false, models := [] },
+      { path := "2/g", kind := .effect, quote := "der Standardansatz für operationelle Risiken (Art. 90–94).", modelled := false, models := [] },
+      { path := "3", kind := .duty, quote := "Banken nach Absatz 1 müssen zur Berechnung der Gesamtheit der nach Risiko gewichteten Positionen den grösseren der beiden folgenden Werte verwenden (Output Floor):", modelled := true, models := ["SwissLaw.ERV.OutputFloor"] },
+      { path := "3/a", kind := .duty, quote := "Wert, der sich aus der Berechnung der nach Risiko gewichteten Positionen nach den von der Bank verwendeten Modell- und Standardansätzen ergibt, unter Berücksichtigung der Vorgaben nach Artikel 77 …", modelled := true, models := ["SwissLaw.ERV.OutputFloor"] },
+      { path := "3/b", kind := .duty, quote := "Wert, der 72,5 Prozent der ausschliesslich nach den Standardansätzen berechneten nach Risiko gewichteten Positionen entspricht.", modelled := true, models := ["SwissLaw.ERV.OutputFloor"] },
+      { path := "4", kind := .effect, quote := "Absatz 3 gilt sowohl auf Stufe des Einzelinstituts als auch auf Stufe der Finanzgruppe und des Finanzkonglomerats.", modelled := true, models := ["SwissLaw.ERV.OutputFloor"] }] },
   { art := "47a", norms := [
       { path := "", kind := .permission, quote := "Banken der Kategorien 4 und 5 nach Anhang 3 BankV können bei der FINMA beantragen, von der Einhaltung der Bestimmungen über die erforderlichen Eigenmittel nach den Artikeln 41–45a dispensiert zu …", modelled := true, models := ["SwissLaw.ERV.Leverage"] }] },
   { art := "47b", norms := [
@@ -1495,6 +1515,15 @@ def ERV : List ArticleNorms := [
       { path := "3", kind := .effect, quote := "Als KMU gelten Unternehmen, die im letzten Geschäftsjahr einen konsolidierten Jahresumsatz von höchstens 75 Millionen Franken erzielten. Gehört das KMU einem Konzern an, so ist der konsolidierte …", modelled := true, models := ["SwissLaw.ERV.RiskWeights"] },
       { path := "4", kind := .permission, quote := "Banken der Kategorien 3–5 nach Anhang 3 BankV können abweichend von Absatz 3 Unternehmen, die über maximal 250 Mitarbeitende verfügen, ungeachtet des konsolidierten Jahresumsatzes als KMU einstufen. …", modelled := true, models := ["SwissLaw.ERV.RiskWeights"] },
       { path := "5", kind := .exemption, quote := "Positionen gegenüber KMU, ausgenommen direkt und indirekt grundpfandgesicherte Positionen, können der Positionsklasse Retailpositionen (Art. 71) zugeordnet werden, wenn sie die Voraussetzungen für …", modelled := false, models := [] }] },
+  { art := "77", norms := [
+      { path := "1", kind := .effect, quote := "Die Banken, die bei der Berechnung der Mindesteigenmittel für Kreditrisiken den IRB anwenden, haben die Wahl zwischen:", modelled := false, models := [] },
+      { path := "1/a", kind := .effect, quote := "dem einfachen IRB (Foundation IRB, F-IRB); oder", modelled := false, models := [] },
+      { path := "1/b", kind := .effect, quote := "dem fortgeschrittenen IRB (Advanced IRB, A-IRB).", modelled := false, models := [] },
+      { path := "2", kind := .duty, quote := "Die Gesamtheit der nach Risiko gewichteten direkt und indirekt grundpfandgesicherten Positionen mit Grundpfand in der Schweiz, die unter Anwendung des IRB berechnet werden, muss mindestens 72,5 …", modelled := true, models := ["SwissLaw.ERV.OutputFloor"] },
+      { path := "3", kind := .effect, quote := "Für direkt und indirekt durch Wohnliegenschaften grundpfandgesicherte Positionen, bei denen das Kreditgeschäft der Bank die Minimalanforderungen nach Artikel 72c Absatz 3 nicht erfüllt, ist das …", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Für ausgefallene Positionen gilt, nach Abzug von Einzelwertberichtigungen sowie Teilausbuchungen, ein Risikogewicht von 100 Prozent.", modelled := false, models := [] },
+      { path := "5", kind := .power, quote := "Die FINMA erlässt technische Ausführungsbestimmungen zum IRB. Sie richtet sich dabei nach dem CRE, kann jedoch zur Berücksichtigung der Praxis der Schweizer Banken Abweichungen vorsehen bei der …", modelled := false, models := [] },
+      { path := "6", kind := .effect, quote := "Bei fehlender Regelung nach dem IRB gelten sinngemäss die Bestimmungen des SA-BIZ.", modelled := false, models := [] }] },
   { art := "95", norms := [
       { path := "1", kind := .effect, quote := "Ein Klumpenrisiko liegt vor, wenn die Gesamtposition gegenüber einer Gegenpartei oder einer Gruppe verbundener Gegenparteien 10 Prozent des nach den Artikeln 31–40 korrigierten anrechenbaren …", modelled := true, models := ["SwissLaw.ERV.Concentration"] },
       { path := "2", kind := .duty, quote := "Banken müssen Klumpenrisiken und andere grosse Kreditrisiken gegenüber einer einzelnen Gegenpartei oder einer Gruppe verbundener Gegenparteien identifizieren, überwachen und entsprechende …", modelled := false, models := [] }] },
@@ -1684,14 +1713,18 @@ def ERV : List ArticleNorms := [
       { path := "3/b", kind := .effect, quote := "einer ausländischen Bank als «Global Systemically Important Bank» nach Absatz 2 Buchstabe b.", modelled := true, models := ["SwissLaw.ERV.Concentration"] },
       { path := "4", kind := .effect, quote := "Im Übrigen gelten die Vorschriften zur Risikoverteilung nach dem 4. Titel.", modelled := true, models := ["SwissLaw.ERV.Concentration"] }] },
   { art := "148d", norms := [
-      { path := "", kind := .effect, quote := "Die Anforderung nach Artikel 132 Absatz 2 Buchstabe b beträgt im Jahr 2025 1,5 Prozent für die Leverage Ratio und 4,5 Prozent für die der RWA-Quote und zusätzlich je die Hälfte der Zuschläge für den …", modelled := true, models := ["SwissLaw.ERV.Systemic"] }] }
+      { path := "", kind := .effect, quote := "Die Anforderung nach Artikel 132 Absatz 2 Buchstabe b beträgt im Jahr 2025 1,5 Prozent für die Leverage Ratio und 4,5 Prozent für die der RWA-Quote und zusätzlich je die Hälfte der Zuschläge für den …", modelled := true, models := ["SwissLaw.ERV.Systemic"] }] },
+  { art := "148e", norms := [
+      { path := "a", kind := .effect, quote := "ab 1. Januar 2025: 60 Prozent;", modelled := true, models := ["SwissLaw.ERV.OutputFloor"] },
+      { path := "b", kind := .effect, quote := "ab 1. Januar 2026: 65 Prozent;", modelled := true, models := ["SwissLaw.ERV.OutputFloor"] },
+      { path := "c", kind := .effect, quote := "ab 1. Januar 2027 bis 31. Dezember 2027: 70 Prozent.", modelled := true, models := ["SwissLaw.ERV.OutputFloor"] }] }
 ]
 
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem ERV_covers : covers ERV.act ERV = true := by decide +kernel
 
-/-- 182 of the 275 entries are read by a formal model. -/
-theorem ERV_modelled : modelledCount ERV = 182 ∧ normCount ERV = 275 := by decide +kernel
+/-- 190 of the 305 entries are read by a formal model. -/
+theorem ERV_modelled : modelledCount ERV = 190 ∧ normCount ERV = 305 := by decide +kernel
 
 /-- Relations the ERV states between its provisions. -/
 def ERVOverrides : List Override := [
