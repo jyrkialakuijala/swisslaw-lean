@@ -30,6 +30,12 @@ transitional provisions of Art. 196–197 as deadlines, fixed or running from a
 vote (the vote dates are inputs); on the BV's version date all but the two
 taxing powers (to the end of 2035) have run out.
 
+**Federal competences** (`SwissLaw.BV.Competences`, ROADMAP 3). Every article
+of Art. 54–135 BV with the kind of competence its wording confers (exclusive,
+legislation, rules, framework, support, …) and the deciding words, quoted and
+checked; a theorem ties the table to the chapter. Whether the cantons may still
+legislate once federal law exists is a function of the kind (a reading).
+
 **Referendum in closed form** (ROADMAP 7, item 69 of the 100-item plan).
 `referendum_mandatory_iff`, `referendum_optional_iff`, `referendum_none_iff`.
 

@@ -25,6 +25,7 @@ import SwissLaw.Gen.Upcoming2029.FinfraG
 import SwissLaw.Gen.Circulars
 import SwissLaw.BV.Assembly
 import SwissLaw.BV.Cantons
+import SwissLaw.BV.Competences
 import SwissLaw.BV.DebtBrake
 import SwissLaw.BV.Examples
 import SwissLaw.BV.FederalCouncil

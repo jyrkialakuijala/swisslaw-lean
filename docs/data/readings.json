@@ -1,5 +1,13 @@
 [
  {
+  "module": "SwissLaw.BV.Competences",
+  "declaration": "SwissLaw.BV.Competences.cantonsMayLegislate",
+  "line": 188,
+  "provisions": [],
+  "reading": "Reading adopted (the usual doctrine on the effect of federal competences): an exclusive competence excludes the cantons from the start; a competence to legislate, comprehensive or subsidiary, excludes them only as far as federal law has been enacted; a framework leaves them the rest once the principles are set; a power to support leaves their own competence untouched; an article leaving the field to the cantons leaves it to them.",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.BV.DebtBrake",
   "declaration": "(section: Schuldenbremse — Art. 126 BV)",
   "line": 11,

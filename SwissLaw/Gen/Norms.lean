@@ -113,20 +113,529 @@ def BV : List ArticleNorms := [
       { path := "2", kind := .duty, quote := "Einschränkungen von Grundrechten müssen durch ein öffentliches Interesse oder durch den Schutz von Grundrechten Dritter gerechtfertigt sein.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
       { path := "3", kind := .duty, quote := "Einschränkungen von Grundrechten müssen verhältnismässig sein.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
       { path := "4", kind := .effect, quote := "Der Kerngehalt der Grundrechte ist unantastbar.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] }] },
+  { art := "54", norms := [
+      { path := "1", kind := .effect, quote := "Die auswärtigen Angelegenheiten sind Sache des Bundes.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Der Bund setzt sich ein für die Wahrung der Unabhängigkeit der Schweiz und für ihre Wohlfahrt; er trägt namentlich bei zur Linderung von Not und Armut in der Welt, zur Achtung der Menschenrechte und …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Er nimmt Rücksicht auf die Zuständigkeiten der Kantone und wahrt ihre Interessen.", modelled := false, models := [] }] },
+  { art := "55", norms := [
+      { path := "1", kind := .effect, quote := "Die Kantone wirken an der Vorbereitung aussenpolitischer Entscheide mit, die ihre Zuständigkeiten oder ihre wesentlichen Interessen betreffen.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .duty, quote := "Der Bund informiert die Kantone rechtzeitig und umfassend und holt ihre Stellungnahmen ein.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Den Stellungnahmen der Kantone kommt besonderes Gewicht zu, wenn sie in ihren Zuständigkeiten betroffen sind. In diesen Fällen wirken die Kantone in geeigneter Weise an internationalen Verhandlungen …", modelled := false, models := [] }] },
+  { art := "56", norms := [
+      { path := "1", kind := .power, quote := "Die Kantone können in ihren Zuständigkeitsbereichen mit dem Ausland Verträge schliessen.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .prohibition, quote := "Diese Verträge dürfen dem Recht und den Interessen des Bundes sowie den Rechten anderer Kantone nicht zuwiderlaufen. Die Kantone haben den Bund vor Abschluss der Verträge zu informieren.", modelled := false, models := [] },
+      { path := "3", kind := .permission, quote := "Mit untergeordneten ausländischen Behörden können die Kantone direkt verkehren; in den übrigen Fällen erfolgt der Verkehr der Kantone mit dem Ausland durch Vermittlung des Bundes.", modelled := false, models := [] }] },
+  { art := "57", norms := [
+      { path := "1", kind := .duty, quote := "Bund und Kantone sorgen im Rahmen ihrer Zuständigkeiten für die Sicherheit des Landes und den Schutz der Bevölkerung.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Sie koordinieren ihre Anstrengungen im Bereich der inneren Sicherheit.", modelled := false, models := [] }] },
+  { art := "58", norms := [
+      { path := "1", kind := .effect, quote := "Die Schweiz hat eine Armee. Diese ist grundsätzlich nach dem Milizprinzip organisiert.", modelled := false, models := [] },
+      { path := "2", kind := .power, quote := "Die Armee dient der Kriegsverhinderung und trägt bei zur Erhaltung des Friedens; sie verteidigt das Land und seine Bevölkerung. Sie unterstützt die zivilen Behörden bei der Abwehr schwerwiegender …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Der Einsatz der Armee ist Sache des Bundes.", modelled := true, models := ["SwissLaw.BV.Competences"] }] },
+  { art := "59", norms := [
+      { path := "1", kind := .duty, quote := "Jeder Schweizer ist verpflichtet, Militärdienst zu leisten. Das Gesetz sieht einen zivilen Ersatzdienst vor.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Für Schweizerinnen ist der Militärdienst freiwillig.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Schweizer, die weder Militär- noch Ersatzdienst leisten, schulden eine Abgabe. Diese wird vom Bund erhoben und von den Kantonen veranlagt und eingezogen.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Der Bund erlässt Vorschriften über den angemessenen Ersatz des Erwerbsausfalls.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "5", kind := .effect, quote := "Personen, die Militär- oder Ersatzdienst leisten und dabei gesundheitlichen Schaden erleiden oder ihr Leben verlieren, haben für sich oder ihre Angehörigen Anspruch auf angemessene Unterstützung des …", modelled := false, models := [] }] },
+  { art := "60", norms := [
+      { path := "1", kind := .effect, quote := "Die Militärgesetzgebung sowie Organisation, Ausbildung und Ausrüstung der Armee sind Sache des Bundes.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "3", kind := .permission, quote := "Der Bund kann militärische Einrichtungen der Kantone gegen angemessene Entschädigung übernehmen.", modelled := false, models := [] }] },
+  { art := "61", norms := [
+      { path := "1", kind := .effect, quote := "Die Gesetzgebung über den zivilen Schutz von Personen und Gütern vor den Auswirkungen bewaffneter Konflikte ist Sache des Bundes.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Der Bund erlässt Vorschriften über den Einsatz des Zivilschutzes bei Katastrophen und in Notlagen.", modelled := false, models := [] },
+      { path := "3", kind := .permission, quote := "Er kann den Schutzdienst für Männer obligatorisch erklären. Für Frauen ist dieser freiwillig.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Der Bund erlässt Vorschriften über den angemessenen Ersatz des Erwerbsausfalls.", modelled := false, models := [] },
+      { path := "5", kind := .effect, quote := "Personen, die Schutzdienst leisten und dabei gesundheitlichen Schaden erleiden oder ihr Leben verlieren, haben für sich oder ihre Angehörigen Anspruch auf angemessene Unterstützung des Bundes.", modelled := false, models := [] }] },
+  { art := "61a", norms := [
+      { path := "1", kind := .duty, quote := "Bund und Kantone sorgen gemeinsam im Rahmen ihrer Zuständigkeiten für eine hohe Qualität und Durchlässigkeit des Bildungsraumes Schweiz.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Sie koordinieren ihre Anstrengungen und stellen ihre Zusammenarbeit durch gemeinsame Organe und andere Vorkehren sicher.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Sie setzen sich bei der Erfüllung ihrer Aufgaben dafür ein, dass allgemein bildende und berufsbezogene Bildungswege eine gleichwertige gesellschaftliche Anerkennung finden.", modelled := false, models := [] }] },
+  { art := "62", norms := [
+      { path := "1", kind := .effect, quote := "Für das Schulwesen sind die Kantone zuständig.", modelled := false, models := [] },
+      { path := "2", kind := .duty, quote := "Sie sorgen für einen ausreichenden Grundschulunterricht, der allen Kindern offensteht. Der Grundschulunterricht ist obligatorisch und untersteht staatlicher Leitung oder Aufsicht. An öffentlichen …", modelled := false, models := [] },
+      { path := "3", kind := .duty, quote := "Die Kantone sorgen für eine ausreichende Sonderschulung aller behinderten Kinder und Jugendlichen bis längstens zum vollendeten 20. Altersjahr.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Kommt auf dem Koordinationsweg keine Harmonisierung des Schulwesens im Bereich des Schuleintrittsalters und der Schulpflicht, der Dauer und Ziele der Bildungsstufen und von deren Übergängen sowie der …", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "5", kind := .effect, quote := "Der Bund regelt den Beginn des Schuljahres.", modelled := false, models := [] },
+      { path := "6", kind := .effect, quote := "Bei der Vorbereitung von Erlassen des Bundes, welche die Zuständigkeit der Kantone betreffen, kommt der Mitwirkung der Kantone besonderes Gewicht zu.", modelled := false, models := [] }] },
+  { art := "63", norms := [
+      { path := "1", kind := .effect, quote := "Der Bund erlässt Vorschriften über die Berufsbildung.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Er fördert ein breites und durchlässiges Angebot im Bereich der Berufsbildung.", modelled := false, models := [] }] },
+  { art := "63a", norms := [
+      { path := "1", kind := .permission, quote := "Der Bund betreibt die Eidgenössischen Technischen Hochschulen. Er kann weitere Hochschulen und andere Institutionen des Hochschulbereichs errichten, übernehmen oder betreiben.", modelled := false, models := [] },
+      { path := "2", kind := .permission, quote := "Er unterstützt die kantonalen Hochschulen und kann an weitere von ihm anerkannte Institutionen des Hochschulbereichs Beiträge entrichten.", modelled := false, models := [] },
+      { path := "3", kind := .duty, quote := "Bund und Kantone sorgen gemeinsam für die Koordination und für die Gewährleistung der Qualitätssicherung im schweizerischen Hochschulwesen. Sie nehmen dabei Rücksicht auf die Autonomie der …", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "4", kind := .power, quote := "Zur Erfüllung ihrer Aufgaben schliessen Bund und Kantone Verträge ab und übertragen bestimmte Befugnisse an gemeinsame Organe. Das Gesetz regelt die Zuständigkeiten, die diesen übertragen werden …", modelled := false, models := [] },
+      { path := "5", kind := .permission, quote := "Erreichen Bund und Kantone auf dem Weg der Koordination die gemeinsamen Ziele nicht, so erlässt der Bund Vorschriften über die Studienstufen und deren Übergänge, über die Weiterbildung und über die …", modelled := false, models := [] }] },
+  { art := "64", norms := [
+      { path := "1", kind := .effect, quote := "Der Bund fördert die wissenschaftliche Forschung und die Innovation.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .permission, quote := "Er kann die Förderung insbesondere davon abhängig machen, dass die Qualitätssicherung und die Koordination sichergestellt sind.", modelled := false, models := [] },
+      { path := "3", kind := .permission, quote := "Er kann Forschungsstätten errichten, übernehmen oder betreiben.", modelled := false, models := [] }] },
+  { art := "64a", norms := [
+      { path := "1", kind := .effect, quote := "Der Bund legt Grundsätze über die Weiterbildung fest.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .permission, quote := "Er kann die Weiterbildung fördern.", modelled := false, models := [] },
+      { path := "3", kind := .power, quote := "Das Gesetz legt die Bereiche und die Kriterien fest.", modelled := false, models := [] }] },
+  { art := "65", norms := [
+      { path := "1", kind := .effect, quote := "Der Bund erhebt die notwendigen statistischen Daten über den Zustand und die Entwicklung von Bevölkerung, Wirtschaft, Gesellschaft, Bildung, Forschung, Raum und Umwelt in der Schweiz.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .duty, quote := "Er kann Vorschriften über die Harmonisierung und Führung amtlicher Register erlassen, um den Erhebungsaufwand möglichst gering zu halten.", modelled := false, models := [] }] },
+  { art := "66", norms := [
+      { path := "1", kind := .permission, quote := "Der Bund kann den Kantonen Beiträge an ihre Aufwendungen für Ausbildungsbeiträge an Studierende von Hochschulen und anderen Institutionen des höheren Bildungswesens gewähren. Er kann die …", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .permission, quote := "Er kann zudem in Ergänzung zu den kantonalen Massnahmen und unter Wahrung der kantonalen Schulhoheit eigene Massnahmen zur Förderung der Ausbildung ergreifen.", modelled := false, models := [] }] },
+  { art := "67", norms := [
+      { path := "1", kind := .effect, quote := "Bund und Kantone tragen bei der Erfüllung ihrer Aufgaben den besonderen Förderungs- und Schutzbedürfnissen von Kindern und Jugendlichen Rechnung.", modelled := false, models := [] },
+      { path := "2", kind := .permission, quote := "Der Bund kann in Ergänzung zu kantonalen Massnahmen die ausserschulische Arbeit mit Kindern und Jugendlichen unterstützen.", modelled := true, models := ["SwissLaw.BV.Competences"] }] },
+  { art := "67a", norms := [
+      { path := "1", kind := .effect, quote := "Bund und Kantone fördern die musikalische Bildung, insbesondere von Kindern und Jugendlichen.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Sie setzen sich im Rahmen ihrer Zuständigkeiten für einen hochwertigen Musikunterricht an Schulen ein. Erreichen die Kantone auf dem Koordinationsweg keine Harmonisierung der Ziele des …", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "3", kind := .effect, quote := "Der Bund legt unter Mitwirkung der Kantone Grundsätze fest für den Zugang der Jugend zum Musizieren und die Förderung musikalisch Begabter.", modelled := false, models := [] }] },
+  { art := "68", norms := [
+      { path := "1", kind := .effect, quote := "Der Bund fördert den Sport, insbesondere die Ausbildung.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Er betreibt eine Sportschule.", modelled := false, models := [] },
+      { path := "3", kind := .permission, quote := "Er kann Vorschriften über den Jugendsport erlassen und den Sportunterricht an Schulen obligatorisch erklären.", modelled := false, models := [] }] },
+  { art := "69", norms := [
+      { path := "1", kind := .effect, quote := "Für den Bereich der Kultur sind die Kantone zuständig.", modelled := false, models := [] },
+      { path := "2", kind := .permission, quote := "Der Bund kann kulturelle Bestrebungen von gesamtschweizerischem Interesse unterstützen sowie Kunst und Musik, insbesondere im Bereich der Ausbildung, fördern.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "3", kind := .effect, quote := "Er nimmt bei der Erfüllung seiner Aufgaben Rücksicht auf die kulturelle und die sprachliche Vielfalt des Landes.", modelled := false, models := [] }] },
+  { art := "70", norms := [
+      { path := "1", kind := .effect, quote := "Die Amtssprachen des Bundes sind Deutsch, Französisch und Italienisch. Im Verkehr mit Personen rätoromanischer Sprache ist auch das Rätoromanische Amtssprache des Bundes.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Die Kantone bestimmen ihre Amtssprachen. Um das Einvernehmen zwischen den Sprachgemeinschaften zu wahren, achten sie auf die herkömmliche sprachliche Zusammensetzung der Gebiete und nehmen Rücksicht …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Bund und Kantone fördern die Verständigung und den Austausch zwischen den Sprachgemeinschaften.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Der Bund unterstützt die mehrsprachigen Kantone bei der Erfüllung ihrer besonderen Aufgaben.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "5", kind := .effect, quote := "Der Bund unterstützt Massnahmen der Kantone Graubünden und Tessin zur Erhaltung und Förderung der rätoromanischen und der italienischen Sprache.", modelled := false, models := [] }] },
+  { art := "71", norms := [
+      { path := "1", kind := .permission, quote := "Der Bund kann die Schweizer Filmproduktion und die Filmkultur fördern.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .permission, quote := "Er kann Vorschriften zur Förderung der Vielfalt und der Qualität des Filmangebots erlassen.", modelled := false, models := [] }] },
+  { art := "72", norms := [
+      { path := "1", kind := .effect, quote := "Für die Regelung des Verhältnisses zwischen Kirche und Staat sind die Kantone zuständig.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .duty, quote := "Bund und Kantone können im Rahmen ihrer Zuständigkeit Massnahmen treffen zur Wahrung des öffentlichen Friedens zwischen den Angehörigen der verschiedenen Religionsgemeinschaften.", modelled := false, models := [] },
+      { path := "3", kind := .prohibition, quote := "Der Bau von Minaretten ist verboten.", modelled := false, models := [] }] },
+  { art := "73", norms := [
+      { path := "", kind := .effect, quote := "Bund und Kantone streben ein auf Dauer ausgewogenes Verhältnis zwischen der Natur und ihrer Erneuerungsfähigkeit einerseits und ihrer Beanspruchung durch den Menschen anderseits an.", modelled := true, models := ["SwissLaw.BV.Competences"] }] },
+  { art := "74", norms := [
+      { path := "1", kind := .effect, quote := "Der Bund erlässt Vorschriften über den Schutz des Menschen und seiner natürlichen Umwelt vor schädlichen oder lästigen Einwirkungen.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .duty, quote := "Er sorgt dafür, dass solche Einwirkungen vermieden werden. Die Kosten der Vermeidung und Beseitigung tragen die Verursacher.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Für den Vollzug der Vorschriften sind die Kantone zuständig, soweit das Gesetz ihn nicht dem Bund vorbehält.", modelled := false, models := [] }] },
+  { art := "75", norms := [
+      { path := "1", kind := .effect, quote := "Der Bund legt Grundsätze der Raumplanung fest. Diese obliegt den Kantonen und dient der zweckmässigen und haushälterischen Nutzung des Bodens und der geordneten Besiedlung des Landes.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Der Bund fördert und koordiniert die Bestrebungen der Kantone und arbeitet mit den Kantonen zusammen.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Bund und Kantone berücksichtigen bei der Erfüllung ihrer Aufgaben die Erfordernisse der Raumplanung.", modelled := false, models := [] }] },
+  { art := "75a", norms := [
+      { path := "1", kind := .effect, quote := "Die Landesvermessung ist Sache des Bundes.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Der Bund erlässt Vorschriften über die amtliche Vermessung.", modelled := false, models := [] },
+      { path := "3", kind := .permission, quote := "Er kann Vorschriften erlassen über die Harmonisierung amtlicher Informationen, welche Grund und Boden betreffen.", modelled := false, models := [] }] },
+  { art := "75b", norms := [
+      { path := "1", kind := .effect, quote := "Der Anteil von Zweitwohnungen am Gesamtbestand der Wohneinheiten und der für Wohnzwecke genutzten Bruttogeschossfläche einer Gemeinde ist auf höchstens 20 Prozent beschränkt.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Das Gesetz verpflichtet die Gemeinden, ihren Erstwohnungsanteilplan und den detaillierten Stand seines Vollzugs alljährlich zu veröffentlichen.", modelled := false, models := [] }] },
+  { art := "76", norms := [
+      { path := "1", kind := .duty, quote := "Der Bund sorgt im Rahmen seiner Zuständigkeiten für die haushälterische Nutzung und den Schutz der Wasservorkommen sowie für die Abwehr schädigender Einwirkungen des Wassers.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Er legt Grundsätze fest über die Erhaltung und die Erschliessung der Wasservorkommen, über die Nutzung der Gewässer zur Energieerzeugung und für Kühlzwecke sowie über andere Eingriffe in den …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Er erlässt Vorschriften über den Gewässerschutz, die Sicherung angemessener Restwassermengen, den Wasserbau, die Sicherheit der Stauanlagen und die Beeinflussung der Niederschläge.", modelled := false, models := [] },
+      { path := "4", kind := .duty, quote := "Über die Wasservorkommen verfügen die Kantone. Sie können für die Wassernutzung in den Schranken der Bundesgesetzgebung Abgaben erheben. Der Bund hat das Recht, die Gewässer für seine …", modelled := false, models := [] },
+      { path := "5", kind := .effect, quote := "Über Rechte an internationalen Wasservorkommen und damit verbundene Abgaben entscheidet der Bund unter Beizug der betroffenen Kantone. Können sich Kantone über Rechte an interkantonalen …", modelled := false, models := [] },
+      { path := "6", kind := .effect, quote := "Der Bund berücksichtigt bei der Erfüllung seiner Aufgaben die Anliegen der Kantone, aus denen das Wasser stammt.", modelled := false, models := [] }] },
+  { art := "77", norms := [
+      { path := "1", kind := .duty, quote := "Der Bund sorgt dafür, dass der Wald seine Schutz‑, Nutz- und Wohlfahrtsfunktionen erfüllen kann.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Er legt Grundsätze über den Schutz des Waldes fest.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "3", kind := .effect, quote := "Er fördert Massnahmen zur Erhaltung des Waldes.", modelled := false, models := [] }] },
+  { art := "78", norms := [
+      { path := "1", kind := .effect, quote := "Für den Natur- und Heimatschutz sind die Kantone zuständig.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Der Bund nimmt bei der Erfüllung seiner Aufgaben Rücksicht auf die Anliegen des Natur- und Heimatschutzes. Er schont Landschaften, Ortsbilder, geschichtliche Stätten sowie Natur- und Kulturdenkmäler; …", modelled := false, models := [] },
+      { path := "3", kind := .permission, quote := "Er kann Bestrebungen des Natur- und Heimatschutzes unterstützen und Objekte von gesamtschweizerischer Bedeutung vertraglich oder durch Enteignung erwerben oder sichern.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Er erlässt Vorschriften zum Schutz der Tier- und Pflanzenwelt und zur Erhaltung ihrer Lebensräume in der natürlichen Vielfalt. Er schützt bedrohte Arten vor Ausrottung.", modelled := false, models := [] },
+      { path := "5", kind := .permission, quote := "Moore und Moorlandschaften von besonderer Schönheit und gesamtschweizerischer Bedeutung sind geschützt. Es dürfen darin weder Anlagen gebaut noch Bodenveränderungen vorgenommen werden. Ausgenommen …", modelled := false, models := [] }] },
+  { art := "79", norms := [
+      { path := "", kind := .effect, quote := "Der Bund legt Grundsätze fest über die Ausübung der Fischerei und der Jagd, insbesondere zur Erhaltung der Artenvielfalt der Fische, der wild lebenden Säugetiere und der Vögel.", modelled := true, models := ["SwissLaw.BV.Competences"] }] },
+  { art := "80", norms := [
+      { path := "1", kind := .effect, quote := "Der Bund erlässt Vorschriften über den Schutz der Tiere.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Er regelt insbesondere:", modelled := false, models := [] },
+      { path := "2/a", kind := .effect, quote := "die Tierhaltung und die Tierpflege;", modelled := false, models := [] },
+      { path := "2/b", kind := .effect, quote := "die Tierversuche und die Eingriffe am lebenden Tier;", modelled := false, models := [] },
+      { path := "2/c", kind := .effect, quote := "die Verwendung von Tieren;", modelled := false, models := [] },
+      { path := "2/d", kind := .effect, quote := "die Einfuhr von Tieren und tierischen Erzeugnissen;", modelled := false, models := [] },
+      { path := "2/e", kind := .effect, quote := "den Tierhandel und die Tiertransporte;", modelled := false, models := [] },
+      { path := "2/f", kind := .effect, quote := "das Töten von Tieren.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Für den Vollzug der Vorschriften sind die Kantone zuständig, soweit das Gesetz ihn nicht dem Bund vorbehält.", modelled := false, models := [] }] },
+  { art := "81", norms := [
+      { path := "", kind := .permission, quote := "Der Bund kann im Interesse des ganzen oder eines grossen Teils des Landes öffentliche Werke errichten und betreiben oder ihre Errichtung unterstützen.", modelled := true, models := ["SwissLaw.BV.Competences"] }] },
+  { art := "81a", norms := [
+      { path := "1", kind := .duty, quote := "Bund und Kantone sorgen für ein ausreichendes Angebot an öffentlichem Verkehr auf Schiene, Strasse, Wasser und mit Seilbahnen in allen Landesgegenden. Die Belange des Schienengüterverkehrs sind dabei …", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Die Kosten des öffentlichen Verkehrs werden zu einem angemessenen Teil durch die von den Nutzerinnen und Nutzern bezahlten Preise gedeckt.", modelled := false, models := [] }] },
+  { art := "82", norms := [
+      { path := "1", kind := .effect, quote := "Der Bund erlässt Vorschriften über den Strassenverkehr.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .duty, quote := "Er übt die Oberaufsicht über die Strassen von gesamtschweizerischer Bedeutung aus; er kann bestimmen, welche Durchgangsstrassen für den Verkehr offen bleiben müssen.", modelled := false, models := [] },
+      { path := "3", kind := .power, quote := "Die Benützung öffentlicher Strassen ist gebührenfrei. Die Bundesversammlung kann Ausnahmen bewilligen.", modelled := false, models := [] }] },
+  { art := "83", norms := [
+      { path := "1", kind := .duty, quote := "Bund und Kantone sorgen für eine ausreichende Strasseninfrastruktur in allen Landesgegenden.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .permission, quote := "Der Bund stellt die Errichtung eines Netzes von Nationalstrassen und dessen Benutzbarkeit sicher. Er baut, betreibt und unterhält die Nationalstrassen. Er trägt die Kosten dafür. Er kann die Aufgabe …", modelled := false, models := [] }] },
+  { art := "84", norms := [
+      { path := "1", kind := .effect, quote := "Der Bund schützt das Alpengebiet vor den negativen Auswirkungen des Transitverkehrs. Er begrenzt die Belastungen durch den Transitverkehr auf ein Mass, das für Menschen, Tiere und Pflanzen sowie ihre …", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .duty, quote := "Der alpenquerende Gütertransitverkehr von Grenze zu Grenze erfolgt auf der Schiene. Der Bundesrat trifft die notwendigen Massnahmen. Ausnahmen sind nur zulässig, wenn sie unumgänglich sind. Sie …", modelled := false, models := [] },
+      { path := "3", kind := .prohibition, quote := "Die Transitstrassen-Kapazität im Alpengebiet darf nicht erhöht werden. Von dieser Beschränkung ausgenommen sind Umfahrungsstrassen, die Ortschaften vom Durchgangsverkehr entlasten.", modelled := false, models := [] }] },
+  { art := "85", norms := [
+      { path := "1", kind := .permission, quote := "Der Bund kann auf dem Schwerverkehr eine leistungs- oder verbrauchsabhängige Abgabe erheben, soweit der Schwerverkehr der Allgemeinheit Kosten verursacht, die nicht durch andere Leistungen oder …", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Der Reinertrag der Abgabe wird zur Deckung von Kosten verwendet, die im Zusammenhang mit dem Landverkehr stehen.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Die Kantone werden am Reinertrag beteiligt. Bei der Bemessung der Anteile sind die besonderen Auswirkungen der Abgabe in Berg- und Randgebieten zu berücksichtigen.", modelled := false, models := [] }] },
+  { art := "85a", norms := [
+      { path := "", kind := .effect, quote := "Der Bund erhebt eine Abgabe für die Benützung der Nationalstrassen durch Motorfahrzeuge und Anhänger, die nicht der Schwerverkehrsabgabe unterstehen.", modelled := true, models := ["SwissLaw.BV.Competences"] }] },
+  { art := "86", norms := [
+      { path := "1", kind := .effect, quote := "Die Nationalstrassen sowie die Beiträge an Massnahmen zur Verbesserung der Verkehrsinfrastruktur in Städten und Agglomerationen im Zusammenhang mit dem Strassenverkehr werden über einen Fonds …", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Dem Fonds werden die folgenden Mittel zugewiesen:", modelled := false, models := [] },
+      { path := "2/a", kind := .effect, quote := "der Reinertrag der Nationalstrassenabgabe nach Artikel 85a;", modelled := false, models := [] },
+      { path := "2/b", kind := .effect, quote := "der Reinertrag der besonderen Verbrauchssteuer nach Artikel 131 Absatz 1 Buchstabe d;", modelled := false, models := [] },
+      { path := "2/c", kind := .effect, quote := "der Reinertrag des Zuschlags nach Artikel 131 Absatz 2 Buchstabe a;", modelled := false, models := [] },
+      { path := "2/d", kind := .effect, quote := "der Reinertrag der Abgabe nach Artikel 131 Absatz 2 Buchstabe b;", modelled := false, models := [] },
+      { path := "2/e", kind := .effect, quote := "ein Anteil des Reinertrags der Verbrauchssteuer auf allen Treibstoffen, ausser den Flugtreibstoffen, nach Artikel 131 Absatz 1 Buchstabe e; der Anteil beträgt je 9 Prozent der Mittel nach Buchstabe c …", modelled := false, models := [] },
+      { path := "2/f", kind := .effect, quote := "in der Regel 10 Prozent des Reinertrags der Verbrauchssteuer auf allen Treibstoffen, ausser den Flugtreibstoffen, nach Artikel 131 Absatz 1 Buchstabe e;", modelled := false, models := [] },
+      { path := "2/g", kind := .effect, quote := "die Erträge zur Kompensation von Mehraufwendungen für neu ins Nationalstrassennetz aufgenommene Strecken aus der Spezialfinanzierung nach Absatz 3 Buchstabe g und aus Beiträgen der Kantone;", modelled := false, models := [] },
+      { path := "2/h", kind := .effect, quote := "weitere vom Gesetz zugewiesene Mittel, die im Zusammenhang mit dem Strassenverkehr stehen.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Für folgende Aufgaben und Aufwendungen im Zusammenhang mit dem Strassenverkehr wird eine Spezialfinanzierung geführt:", modelled := false, models := [] },
+      { path := "3/a", kind := .effect, quote := "Beiträge an Massnahmen zur Förderung des kombinierten Verkehrs und des Transports begleiteter Motorfahrzeuge;", modelled := false, models := [] },
+      { path := "3/b", kind := .effect, quote := "Beiträge an die Kosten für Hauptstrassen;", modelled := false, models := [] },
+      { path := "3/c", kind := .effect, quote := "Beiträge an Schutzbauten gegen Naturgewalten und an Massnahmen des Umwelt- und Landschaftsschutzes, die der Strassenverkehr nötig macht;", modelled := false, models := [] },
+      { path := "3/d", kind := .effect, quote := "allgemeine Beiträge an die kantonalen Kosten für Strassen, die dem Motorfahrzeugverkehr geöffnet sind;", modelled := false, models := [] },
+      { path := "3/e", kind := .effect, quote := "Beiträge an Kantone ohne Nationalstrassen;", modelled := false, models := [] },
+      { path := "3/f", kind := .effect, quote := "Forschung und Verwaltung;", modelled := false, models := [] },
+      { path := "3/g", kind := .effect, quote := "Beiträge an den Fonds nach Absatz 2 Buchstabe g.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Der Spezialfinanzierung wird die Hälfte des Reinertrags der Verbrauchssteuer auf allen Treibstoffen, ausser den Flugtreibstoffen, nach Artikel 131 Absatz 1 Buchstabe e abzüglich der Mittel nach …", modelled := false, models := [] },
+      { path := "5", kind := .effect, quote := "Ist der Bedarf in der Spezialfinanzierung ausgewiesen und soll in der Spezialfinanzierung eine angemessene Rückstellung gebildet werden, so sind Erträge aus der Verbrauchssteuer nach Artikel 131 …", modelled := false, models := [] }] },
+  { art := "87", norms := [
+      { path := "", kind := .effect, quote := "Die Gesetzgebung über den Eisenbahnverkehr, die Seilbahnen, die Schifffahrt sowie über die Luft- und Raumfahrt ist Sache des Bundes.", modelled := true, models := ["SwissLaw.BV.Competences"] }] },
+  { art := "87a", norms := [
+      { path := "1", kind := .effect, quote := "Der Bund trägt die Hauptlast der Finanzierung der Eisenbahninfrastruktur.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Die Eisenbahninfrastruktur wird über einen Fonds finanziert. Dem Fonds werden folgende Mittel zugewiesen:", modelled := false, models := [] },
+      { path := "2/a", kind := .effect, quote := "höchstens zwei Drittel des Ertrags der Schwerverkehrsabgabe nach Artikel 85;", modelled := false, models := [] },
+      { path := "2/b", kind := .effect, quote := "der Ertrag aus der Mehrwertsteuererhöhung nach Artikel 130 Absatz 3bis;", modelled := false, models := [] },
+      { path := "2/c", kind := .effect, quote := "2,0 Prozent der Einnahmen aus der direkten Bundessteuer der natürlichen Personen;", modelled := false, models := [] },
+      { path := "2/d", kind := .effect, quote := "2300 Millionen Franken pro Jahr aus dem allgemeinen Bundeshaushalt; das Gesetz regelt die Indexierung dieses Betrags.", modelled := false, models := [] },
+      { path := "3", kind := .power, quote := "Die Kantone beteiligen sich angemessen an der Finanzierung der Eisenbahninfrastruktur. Das Gesetz regelt die Einzelheiten.", modelled := false, models := [] },
+      { path := "4", kind := .power, quote := "Das Gesetz kann eine ergänzende Finanzierung durch Dritte vorsehen.", modelled := false, models := [] }] },
+  { art := "87b", norms := [
+      { path := "a", kind := .effect, quote := "Beiträge an Umweltschutzmassnahmen, die der Luftverkehr nötig macht;", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "b", kind := .effect, quote := "Beiträge an Sicherheitsmassnahmen zur Abwehr widerrechtlicher Handlungen gegen den Luftverkehr, namentlich von Terroranschlägen und Entführungen, soweit diese Massnahmen nicht staatlichen Behörden …", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "c", kind := .effect, quote := "Beiträge an Massnahmen zur Förderung eines hohen technischen Sicherheitsniveaus im Luftverkehr.", modelled := true, models := ["SwissLaw.BV.Competences"] }] },
+  { art := "88", norms := [
+      { path := "1", kind := .effect, quote := "Der Bund legt Grundsätze über Fuss-, Wander- und Velowegnetze fest.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .permission, quote := "Er kann Massnahmen der Kantone und Dritter zur Anlage und Erhaltung solcher Netze sowie zur Information über diese unterstützen und koordinieren. Dabei wahrt er die Zuständigkeiten der Kantone.", modelled := false, models := [] },
+      { path := "3", kind := .duty, quote := "Er nimmt bei der Erfüllung seiner Aufgaben Rücksicht auf solche Netze. Er ersetzt Wege, die er aufheben muss.", modelled := false, models := [] }] },
+  { art := "89", norms := [
+      { path := "1", kind := .effect, quote := "Bund und Kantone setzen sich im Rahmen ihrer Zuständigkeiten ein für eine ausreichende, breit gefächerte, sichere, wirtschaftliche und umweltverträgliche Energieversorgung sowie für einen sparsamen …", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Der Bund legt Grundsätze fest über die Nutzung einheimischer und erneuerbarer Energien und über den sparsamen und rationellen Energieverbrauch.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "3", kind := .effect, quote := "Der Bund erlässt Vorschriften über den Energieverbrauch von Anlagen, Fahrzeugen und Geräten. Er fördert die Entwicklung von Energietechniken, insbesondere in den Bereichen des Energiesparens und der …", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Für Massnahmen, die den Verbrauch von Energie in Gebäuden betreffen, sind vor allem die Kantone zuständig.", modelled := false, models := [] },
+      { path := "5", kind := .effect, quote := "Der Bund trägt in seiner Energiepolitik den Anstrengungen der Kantone und Gemeinden sowie der Wirtschaft Rechnung; er berücksichtigt die Verhältnisse in den einzelnen Landesgegenden und die …", modelled := false, models := [] }] },
+  { art := "90", norms := [
+      { path := "", kind := .effect, quote := "Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.", modelled := true, models := ["SwissLaw.BV.Competences"] }] },
+  { art := "91", norms := [
+      { path := "1", kind := .effect, quote := "Der Bund erlässt Vorschriften über den Transport und die Lieferung elektrischer Energie.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Die Gesetzgebung über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe ist Sache des Bundes.", modelled := false, models := [] }] },
+  { art := "92", norms := [
+      { path := "1", kind := .effect, quote := "Das Post- und Fernmeldewesen ist Sache des Bundes.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .duty, quote := "Der Bund sorgt für eine ausreichende und preiswerte Grundversorgung mit Post- und Fernmeldediensten in allen Landesgegenden. Die Tarife werden nach einheitlichen Grundsätzen festgelegt.", modelled := false, models := [] }] },
+  { art := "93", norms := [
+      { path := "1", kind := .effect, quote := "Die Gesetzgebung über Radio und Fernsehen sowie über andere Formen der öffentlichen fernmeldetechnischen Verbreitung von Darbietungen und Informationen ist Sache des Bundes.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Radio und Fernsehen tragen zur Bildung und kulturellen Entfaltung, zur freien Meinungsbildung und zur Unterhaltung bei. Sie berücksichtigen die Besonderheiten des Landes und die Bedürfnisse der …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Die Unabhängigkeit von Radio und Fernsehen sowie die Autonomie in der Programmgestaltung sind gewährleistet.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Auf die Stellung und die Aufgabe anderer Medien, vor allem der Presse, ist Rücksicht zu nehmen.", modelled := false, models := [] },
+      { path := "5", kind := .permission, quote := "Programmbeschwerden können einer unabhängigen Beschwerdeinstanz vorgelegt werden.", modelled := false, models := [] }] },
+  { art := "94", norms := [
+      { path := "1", kind := .duty, quote := "Bund und Kantone halten sich an den Grundsatz der Wirtschaftsfreiheit.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Sie wahren die Interessen der schweizerischen Gesamtwirtschaft und tragen mit der privaten Wirtschaft zur Wohlfahrt und zur wirtschaftlichen Sicherheit der Bevölkerung bei.", modelled := false, models := [] },
+      { path := "3", kind := .duty, quote := "Sie sorgen im Rahmen ihrer Zuständigkeiten für günstige Rahmenbedingungen für die private Wirtschaft.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Abweichungen vom Grundsatz der Wirtschaftsfreiheit, insbesondere auch Massnahmen, die sich gegen den Wettbewerb richten, sind nur zulässig, wenn sie in der Bundesverfassung vorgesehen oder durch …", modelled := false, models := [] }] },
+  { art := "95", norms := [
+      { path := "1", kind := .permission, quote := "Der Bund kann Vorschriften erlassen über die Ausübung der privatwirtschaftlichen Erwerbstätigkeit.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .duty, quote := "Er sorgt für einen einheitlichen schweizerischen Wirtschaftsraum. Er gewährleistet, dass Personen mit einer wissenschaftlichen Ausbildung oder mit einem eidgenössischen, kantonalen oder kantonal …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Zum Schutz der Volkswirtschaft, des Privateigentums und der Aktionärinnen und Aktionäre sowie im Sinne einer nachhaltigen Unternehmensführung regelt das Gesetz die im In- oder Ausland kotierten …", modelled := false, models := [] },
+      { path := "3/a", kind := .prohibition, quote := "Die Generalversammlung stimmt jährlich über die Gesamtsumme aller Vergütungen (Geld und Wert der Sachleistungen) des Verwaltungsrates, der Geschäftsleitung und des Beirates ab. Sie wählt jährlich die …", modelled := false, models := [] },
+      { path := "3/b", kind := .permission, quote := "Die Organmitglieder erhalten keine Abgangs- oder andere Entschädigung, keine Vergütung im Voraus, keine Prämie für Firmenkäufe und -verkäufe und keinen zusätzlichen Berater- oder Arbeitsvertrag von …", modelled := false, models := [] },
+      { path := "3/c", kind := .effect, quote := "Die Statuten regeln die Höhe der Kredite, Darlehen und Renten an die Organmitglieder, deren Erfolgs- und Beteiligungspläne und deren Anzahl Mandate ausserhalb des Konzerns sowie die Dauer der …", modelled := false, models := [] },
+      { path := "3/d", kind := .penalty, quote := "Widerhandlung gegen die Bestimmungen nach den Buchstaben a–c wird mit Freiheitsstrafe bis zu drei Jahren und Geldstrafe bis zu sechs Jahresvergütungen bestraft.", modelled := false, models := [] }] },
+  { art := "96", norms := [
+      { path := "1", kind := .effect, quote := "Der Bund erlässt Vorschriften gegen volkswirtschaftlich oder sozial schädliche Auswirkungen von Kartellen und anderen Wettbewerbsbeschränkungen.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .duty, quote := "Er trifft Massnahmen:", modelled := false, models := [] },
+      { path := "2/a", kind := .duty, quote := "zur Verhinderung von Missbräuchen in der Preisbildung durch marktmächtige Unternehmen und Organisationen des privaten und des öffentlichen Rechts;", modelled := false, models := [] },
+      { path := "2/b", kind := .duty, quote := "gegen den unlauteren Wettbewerb.", modelled := false, models := [] }] },
+  { art := "97", norms := [
+      { path := "1", kind := .duty, quote := "Der Bund trifft Massnahmen zum Schutz der Konsumentinnen und Konsumenten.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .permission, quote := "Er erlässt Vorschriften über die Rechtsmittel, welche die Konsumentenorganisationen ergreifen können. Diesen Organisationen stehen im Bereich der Bundesgesetzgebung über den unlauteren Wettbewerb die …", modelled := false, models := [] },
+      { path := "3", kind := .power, quote := "Die Kantone sehen für Streitigkeiten bis zu einem bestimmten Streitwert ein Schlichtungsverfahren oder ein einfaches und rasches Gerichtsverfahren vor. Der Bundesrat legt die Streitwertgrenze fest.", modelled := false, models := [] }] },
+  { art := "98", norms := [
+      { path := "1", kind := .effect, quote := "Der Bund erlässt Vorschriften über das Banken- und Börsenwesen; er trägt dabei der besonderen Aufgabe und Stellung der Kantonalbanken Rechnung.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .permission, quote := "Er kann Vorschriften erlassen über Finanzdienstleistungen in anderen Bereichen.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Er erlässt Vorschriften über das Privatversicherungswesen.", modelled := false, models := [] }] },
+  { art := "99", norms := [
+      { path := "1", kind := .effect, quote := "Das Geld- und Währungswesen ist Sache des Bundes; diesem allein steht das Recht zur Ausgabe von Münzen und Banknoten zu.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "1bis", kind := .effect, quote := "Die schweizerische Währung ist der Franken.", modelled := false, models := [] },
+      { path := "2", kind := .duty, quote := "Die Schweizerische Nationalbank führt als unabhängige Zentralbank eine Geld- und Währungspolitik, die dem Gesamtinteresse des Landes dient; sie wird unter Mitwirkung und Aufsicht des Bundes verwaltet.", modelled := false, models := [] },
+      { path := "2bis", kind := .effect, quote := "Die Schweizerische Nationalbank gewährleistet die Bargeldversorgung.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Die Schweizerische Nationalbank bildet aus ihren Erträgen ausreichende Währungsreserven; ein Teil dieser Reserven wird in Gold gehalten.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Der Reingewinn der Schweizerischen Nationalbank geht zu mindestens zwei Dritteln an die Kantone.", modelled := false, models := [] }] },
+  { art := "100", norms := [
+      { path := "1", kind := .duty, quote := "Der Bund trifft Massnahmen für eine ausgeglichene konjunkturelle Entwicklung, insbesondere zur Verhütung und Bekämpfung von Arbeitslosigkeit und Teuerung.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Er berücksichtigt die wirtschaftliche Entwicklung der einzelnen Landesgegenden. Er arbeitet mit den Kantonen und der Wirtschaft zusammen.", modelled := false, models := [] },
+      { path := "3", kind := .permission, quote := "Im Geld- und Kreditwesen, in der Aussenwirtschaft und im Bereich der öffentlichen Finanzen kann er nötigenfalls vom Grundsatz der Wirtschaftsfreiheit abweichen.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Bund, Kantone und Gemeinden berücksichtigen in ihrer Einnahmen- und Ausgabenpolitik die Konjunkturlage.", modelled := false, models := [] },
+      { path := "5", kind := .permission, quote := "Der Bund kann zur Stabilisierung der Konjunktur vorübergehend auf bundesrechtlichen Abgaben Zuschläge erheben oder Rabatte gewähren. Die abgeschöpften Mittel sind stillzulegen; nach der Freigabe …", modelled := false, models := [] },
+      { path := "6", kind := .permission, quote := "Der Bund kann die Unternehmen zur Bildung von Arbeitsbeschaffungsreserven verpflichten; er gewährt dafür Steuererleichterungen und kann dazu auch die Kantone verpflichten. Nach der Freigabe der …", modelled := false, models := [] }] },
+  { art := "101", norms := [
+      { path := "1", kind := .effect, quote := "Der Bund wahrt die Interessen der schweizerischen Wirtschaft im Ausland.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .duty, quote := "In besonderen Fällen kann er Massnahmen treffen zum Schutz der inländischen Wirtschaft. Er kann nötigenfalls vom Grundsatz der Wirtschaftsfreiheit abweichen.", modelled := false, models := [] }] },
+  { art := "102", norms := [
+      { path := "1", kind := .duty, quote := "Der Bund stellt die Versorgung des Landes mit lebenswichtigen Gütern und Dienstleistungen sicher für den Fall machtpolitischer oder kriegerischer Bedrohungen sowie in schweren Mangellagen, denen die …", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .permission, quote := "Er kann nötigenfalls vom Grundsatz der Wirtschaftsfreiheit abweichen.", modelled := false, models := [] }] },
+  { art := "103", norms := [
+      { path := "", kind := .permission, quote := "Der Bund kann wirtschaftlich bedrohte Landesgegenden unterstützen sowie Wirtschaftszweige und Berufe fördern, wenn zumutbare Selbsthilfemassnahmen zur Sicherung ihrer Existenz nicht ausreichen. Er …", modelled := true, models := ["SwissLaw.BV.Competences"] }] },
+  { art := "104", norms := [
+      { path := "1", kind := .duty, quote := "Der Bund sorgt dafür, dass die Landwirtschaft durch eine nachhaltige und auf den Markt ausgerichtete Produktion einen wesentlichen Beitrag leistet zur:", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "1/a", kind := .duty, quote := "sicheren Versorgung der Bevölkerung;", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "1/b", kind := .duty, quote := "Erhaltung der natürlichen Lebensgrundlagen und zur Pflege der Kulturlandschaft;", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "1/c", kind := .duty, quote := "dezentralen Besiedlung des Landes.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Ergänzend zur zumutbaren Selbsthilfe der Landwirtschaft und nötigenfalls abweichend vom Grundsatz der Wirtschaftsfreiheit fördert der Bund die bodenbewirtschaftenden bäuerlichen Betriebe.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Er richtet die Massnahmen so aus, dass die Landwirtschaft ihre multifunktionalen Aufgaben erfüllt. Er hat insbesondere folgende Befugnisse und Aufgaben:", modelled := false, models := [] },
+      { path := "3/a", kind := .effect, quote := "Er ergänzt das bäuerliche Einkommen durch Direktzahlungen zur Erzielung eines angemessenen Entgelts für die erbrachten Leistungen, unter der Voraussetzung eines ökologischen Leistungsnachweises.", modelled := false, models := [] },
+      { path := "3/b", kind := .effect, quote := "Er fördert mit wirtschaftlich lohnenden Anreizen Produktionsformen, die besonders naturnah, umwelt- und tierfreundlich sind.", modelled := false, models := [] },
+      { path := "3/c", kind := .effect, quote := "Er erlässt Vorschriften zur Deklaration von Herkunft, Qualität, Produktionsmethode und Verarbeitungsverfahren für Lebensmittel.", modelled := false, models := [] },
+      { path := "3/d", kind := .effect, quote := "Er schützt die Umwelt vor Beeinträchtigungen durch überhöhten Einsatz von Düngstoffen, Chemikalien und anderen Hilfsstoffen.", modelled := false, models := [] },
+      { path := "3/e", kind := .permission, quote := "Er kann die landwirtschaftliche Forschung, Beratung und Ausbildung fördern sowie Investitionshilfen leisten.", modelled := false, models := [] },
+      { path := "3/f", kind := .permission, quote := "Er kann Vorschriften zur Festigung des bäuerlichen Grundbesitzes erlassen.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Er setzt dafür zweckgebundene Mittel aus dem Bereich der Landwirtschaft und allgemeine Bundesmittel ein.", modelled := false, models := [] }] },
+  { art := "104a", norms := [
+      { path := "a", kind := .effect, quote := "die Sicherung der Grundlagen für die landwirtschaftliche Produktion, insbesondere des Kulturlandes;", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "b", kind := .effect, quote := "eine standortangepasste und ressourceneffiziente Lebensmittelproduktion;", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "c", kind := .effect, quote := "eine auf den Markt ausgerichtete Land- und Ernährungswirtschaft;", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "d", kind := .effect, quote := "grenzüberschreitende Handelsbeziehungen, die zur nachhaltigen Entwicklung der Land- und Ernährungswirtschaft beitragen;", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "e", kind := .effect, quote := "einen ressourcenschonenden Umgang mit Lebensmitteln.", modelled := true, models := ["SwissLaw.BV.Competences"] }] },
+  { art := "105", norms := [
+      { path := "", kind := .effect, quote := "Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wasser ist Sache des Bundes. Der Bund trägt insbesondere den schädlichen Wirkungen des Alkoholkonsums Rechnung.", modelled := true, models := ["SwissLaw.BV.Competences"] }] },
+  { art := "106", norms := [
+      { path := "1", kind := .effect, quote := "Der Bund erlässt Vorschriften über die Geldspiele; er trägt dabei den Interessen der Kantone Rechnung.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .prohibition, quote := "Für die Errichtung und den Betrieb von Spielbanken ist eine Konzession des Bundes erforderlich. Der Bund berücksichtigt bei der Konzessionserteilung die regionalen Gegebenheiten. Er erhebt eine …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Die Kantone sind zuständig für die Bewilligung und die Beaufsichtigung:", modelled := false, models := [] },
+      { path := "3/a", kind := .exemption, quote := "der Geldspiele, die einer unbegrenzten Zahl Personen offenstehen, an mehreren Orten angeboten werden und derselben Zufallsziehung oder einer ähnlichen Prozedur unterliegen; ausgenommen sind die …", modelled := false, models := [] },
+      { path := "3/b", kind := .effect, quote := "der Sportwetten;", modelled := false, models := [] },
+      { path := "3/c", kind := .effect, quote := "der Geschicklichkeitsspiele.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Die Absätze 2 und 3 finden auch auf die telekommunikationsgestützt durchgeführten Geldspiele Anwendung.", modelled := false, models := [] },
+      { path := "5", kind := .effect, quote := "Bund und Kantone tragen den Gefahren der Geldspiele Rechnung. Sie stellen durch Gesetzgebung und Aufsichtsmassnahmen einen angemessenen Schutz sicher und berücksichtigen dabei die unterschiedlichen …", modelled := false, models := [] },
+      { path := "6", kind := .duty, quote := "Die Kantone stellen sicher, dass die Reinerträge aus den Spielen gemäss Absatz 3 Buchstaben a und b vollumfänglich für gemeinnützige Zwecke, namentlich in den Bereichen Kultur, Soziales und Sport, …", modelled := false, models := [] },
+      { path := "7", kind := .effect, quote := "Der Bund und die Kantone koordinieren sich bei der Erfüllung ihrer Aufgaben. Das Gesetz schafft zu diesem Zweck ein gemeinsames Organ, das hälftig aus Mitgliedern der Vollzugsorgane des Bundes und …", modelled := false, models := [] }] },
+  { art := "107", norms := [
+      { path := "1", kind := .effect, quote := "Der Bund erlässt Vorschriften gegen den Missbrauch von Waffen, Waffenzubehör und Munition.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Er erlässt Vorschriften über die Herstellung, die Beschaffung und den Vertrieb sowie über die Ein‑, Aus‑ und Durchfuhr von Kriegsmaterial.", modelled := false, models := [] }] },
+  { art := "108", norms := [
+      { path := "1", kind := .effect, quote := "Der Bund fördert den Wohnungsbau, den Erwerb von Wohnungs- und Hauseigentum, das dem Eigenbedarf Privater dient, sowie die Tätigkeit von Trägern und Organisationen des gemeinnützigen Wohnungsbaus.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Er fördert insbesondere die Beschaffung und Erschliessung von Land für den Wohnungsbau, die Rationalisierung und die Verbilligung des Wohnungsbaus sowie die Verbilligung der Wohnkosten.", modelled := false, models := [] },
+      { path := "3", kind := .permission, quote := "Er kann Vorschriften erlassen über die Erschliessung von Land für den Wohnungsbau und die Baurationalisierung.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Er berücksichtigt dabei namentlich die Interessen von Familien, Betagten, Bedürftigen und Behinderten.", modelled := false, models := [] }] },
+  { art := "109", norms := [
+      { path := "1", kind := .effect, quote := "Der Bund erlässt Vorschriften gegen Missbräuche im Mietwesen, namentlich gegen missbräuchliche Mietzinse, sowie über die Anfechtbarkeit missbräuchlicher Kündigungen und die befristete Erstreckung von …", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .permission, quote := "Er kann Vorschriften über die Allgemeinverbindlicherklärung von Rahmenmietverträgen erlassen. Solche dürfen nur allgemeinverbindlich erklärt werden, wenn sie begründeten Minderheitsinteressen sowie …", modelled := false, models := [] }] },
   { art := "110", norms := [
-      { path := "1", kind := .permission, quote := "Der Bund kann Vorschriften erlassen über:", modelled := false, models := [] },
-      { path := "1/a", kind := .permission, quote := "den Schutz der Arbeitnehmerinnen und Arbeitnehmer;", modelled := false, models := [] },
-      { path := "1/b", kind := .permission, quote := "das Verhältnis zwischen Arbeitgeber- und Arbeitnehmerseite, insbesondere über die gemeinsame Regelung betrieblicher und beruflicher Angelegenheiten;", modelled := false, models := [] },
-      { path := "1/c", kind := .permission, quote := "die Arbeitsvermittlung;", modelled := false, models := [] },
-      { path := "1/d", kind := .permission, quote := "die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen.", modelled := false, models := [] },
+      { path := "1", kind := .permission, quote := "Der Bund kann Vorschriften erlassen über:", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "1/a", kind := .permission, quote := "den Schutz der Arbeitnehmerinnen und Arbeitnehmer;", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "1/b", kind := .permission, quote := "das Verhältnis zwischen Arbeitgeber- und Arbeitnehmerseite, insbesondere über die gemeinsame Regelung betrieblicher und beruflicher Angelegenheiten;", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "1/c", kind := .permission, quote := "die Arbeitsvermittlung;", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "1/d", kind := .permission, quote := "die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen.", modelled := true, models := ["SwissLaw.BV.Competences"] },
       { path := "2", kind := .permission, quote := "Gesamtarbeitsverträge dürfen nur allgemeinverbindlich erklärt werden, wenn sie begründeten Minderheitsinteressen und regionalen Verschiedenheiten angemessen Rechnung tragen und die Rechtsgleichheit …", modelled := false, models := [] },
       { path := "3", kind := .effect, quote := "Der 1. August ist Bundesfeiertag. Er ist arbeitsrechtlich den Sonntagen gleichgestellt und bezahlt.", modelled := true, models := ["SwissLaw.Time"] }] },
+  { art := "111", norms := [
+      { path := "1", kind := .duty, quote := "Der Bund trifft Massnahmen für eine ausreichende Alters‑, Hinterlassenen- und Invalidenvorsorge. Diese beruht auf drei Säulen, nämlich der eidgenössischen Alters‑, Hinterlassenen- und …", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .duty, quote := "Der Bund sorgt dafür, dass die eidgenössische Alters‑, Hinterlassenen- und Invalidenversicherung sowie die berufliche Vorsorge ihren Zweck dauernd erfüllen können.", modelled := false, models := [] },
+      { path := "3", kind := .permission, quote := "Er kann die Kantone verpflichten, Einrichtungen der eidgenössischen Alters‑, Hinterlassenen- und Invalidenversicherung sowie der beruflichen Vorsorge von der Steuerpflicht zu befreien und den …", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Er fördert in Zusammenarbeit mit den Kantonen die Selbstvorsorge namentlich durch Massnahmen der Steuer- und Eigentumspolitik.", modelled := false, models := [] }] },
+  { art := "112", norms := [
+      { path := "1", kind := .effect, quote := "Der Bund erlässt Vorschriften über die Alters‑, Hinterlassenen- und Invalidenversicherung.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Er beachtet dabei folgende Grundsätze:", modelled := false, models := [] },
+      { path := "2/a", kind := .effect, quote := "Die Versicherung ist obligatorisch.", modelled := false, models := [] },
+      { path := "2/abis", kind := .effect, quote := "Sie gewährt Geld- und Sachleistungen.", modelled := false, models := [] },
+      { path := "2/b", kind := .duty, quote := "Die Renten haben den Existenzbedarf angemessen zu decken.", modelled := false, models := [] },
+      { path := "2/c", kind := .effect, quote := "Die Höchstrente beträgt maximal das Doppelte der Mindestrente.", modelled := false, models := [] },
+      { path := "2/d", kind := .effect, quote := "Die Renten werden mindestens der Preisentwicklung angepasst.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Die Versicherung wird finanziert:", modelled := false, models := [] },
+      { path := "3/a", kind := .effect, quote := "durch Beiträge der Versicherten, wobei die Arbeitgeberinnen und Arbeitgeber für ihre Arbeitnehmerinnen und Arbeitnehmer die Hälfte der Beiträge bezahlen;", modelled := false, models := [] },
+      { path := "3/b", kind := .effect, quote := "durch Leistungen des Bundes.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Die Leistungen des Bundes betragen höchstens die Hälfte der Ausgaben.", modelled := false, models := [] },
+      { path := "5", kind := .effect, quote := "Die Leistungen des Bundes werden in erster Linie aus dem Reinertrag der Tabaksteuer, der Steuer auf gebrannten Wassern und der Abgabe aus dem Betrieb von Spielbanken gedeckt.", modelled := false, models := [] }] },
+  { art := "112a", norms := [
+      { path := "1", kind := .effect, quote := "Bund und Kantone richten Ergänzungsleistungen aus an Personen, deren Existenzbedarf durch die Leistungen der Alters-, Hinterlassenen- und Invalidenversicherung nicht gedeckt ist.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Das Gesetz legt den Umfang der Ergänzungsleistungen sowie die Aufgaben und Zuständigkeiten von Bund und Kantonen fest.", modelled := false, models := [] }] },
+  { art := "112b", norms := [
+      { path := "1", kind := .permission, quote := "Der Bund fördert die Eingliederung Invalider durch die Ausrichtung von Geld- und Sachleistungen. Zu diesem Zweck kann er Mittel der Invalidenversicherung verwenden.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Die Kantone fördern die Eingliederung Invalider, insbesondere durch Beiträge an den Bau und den Betrieb von Institutionen, die dem Wohnen und dem Arbeiten dienen.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Das Gesetz legt die Ziele der Eingliederung und die Grundsätze und Kriterien fest.", modelled := false, models := [] }] },
+  { art := "112c", norms := [
+      { path := "1", kind := .duty, quote := "Die Kantone sorgen für die Hilfe und Pflege von Betagten und Behinderten zu Hause.", modelled := false, models := [] },
+      { path := "2", kind := .permission, quote := "Der Bund unterstützt gesamtschweizerische Bestrebungen zu Gunsten Betagter und Behinderter. Zu diesem Zweck kann er Mittel aus der Alters-, Hinterlassenen- und Invalidenversicherung verwenden.", modelled := true, models := ["SwissLaw.BV.Competences"] }] },
+  { art := "113", norms := [
+      { path := "1", kind := .effect, quote := "Der Bund erlässt Vorschriften über die berufliche Vorsorge.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Er beachtet dabei folgende Grundsätze:", modelled := false, models := [] },
+      { path := "2/a", kind := .effect, quote := "Die berufliche Vorsorge ermöglicht zusammen mit der Alters‑, Hinterlassenen- und Invalidenversicherung die Fortsetzung der gewohnten Lebenshaltung in angemessener Weise.", modelled := false, models := [] },
+      { path := "2/b", kind := .permission, quote := "Die berufliche Vorsorge ist für Arbeitnehmerinnen und Arbeitnehmer obligatorisch; das Gesetz kann Ausnahmen vorsehen.", modelled := false, models := [] },
+      { path := "2/c", kind := .effect, quote := "Die Arbeitgeberinnen und Arbeitgeber versichern ihre Arbeitnehmerinnen und Arbeitnehmer bei einer Vorsorgeeinrichtung; soweit erforderlich, ermöglicht ihnen der Bund, die Arbeitnehmerinnen und …", modelled := false, models := [] },
+      { path := "2/d", kind := .permission, quote := "Selbstständigerwerbende können sich freiwillig bei einer Vorsorgeeinrichtung versichern.", modelled := false, models := [] },
+      { path := "2/e", kind := .permission, quote := "Für bestimmte Gruppen von Selbstständigerwerbenden kann der Bund die berufliche Vorsorge allgemein oder für einzelne Risiken obligatorisch erklären.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Die berufliche Vorsorge wird durch die Beiträge der Versicherten finanziert, wobei die Arbeitgeberinnen und Arbeitgeber mindestens die Hälfte der Beiträge ihrer Arbeitnehmerinnen und Arbeitnehmer …", modelled := false, models := [] },
+      { path := "4", kind := .duty, quote := "Vorsorgeeinrichtungen müssen den bundesrechtlichen Mindestanforderungen genügen; der Bund kann für die Lösung besonderer Aufgaben gesamtschweizerische Massnahmen vorsehen.", modelled := false, models := [] }] },
+  { art := "114", norms := [
+      { path := "1", kind := .effect, quote := "Der Bund erlässt Vorschriften über die Arbeitslosenversicherung.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Er beachtet dabei folgende Grundsätze:", modelled := false, models := [] },
+      { path := "2/a", kind := .effect, quote := "Die Versicherung gewährt angemessenen Erwerbsersatz und unterstützt Massnahmen zur Verhütung und Bekämpfung der Arbeitslosigkeit.", modelled := false, models := [] },
+      { path := "2/b", kind := .permission, quote := "Der Beitritt ist für Arbeitnehmerinnen und Arbeitnehmer obligatorisch; das Gesetz kann Ausnahmen vorsehen.", modelled := false, models := [] },
+      { path := "2/c", kind := .permission, quote := "Selbstständigerwerbende können sich freiwillig versichern.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Die Versicherung wird durch die Beiträge der Versicherten finanziert, wobei die Arbeitgeberinnen und Arbeitgeber für ihre Arbeitnehmerinnen und Arbeitnehmer die Hälfte der Beiträge bezahlen.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Bund und Kantone erbringen bei ausserordentlichen Verhältnissen finanzielle Leistungen.", modelled := false, models := [] },
+      { path := "5", kind := .permission, quote := "Der Bund kann Vorschriften über die Arbeitslosenfürsorge erlassen.", modelled := false, models := [] }] },
+  { art := "115", norms := [
+      { path := "", kind := .effect, quote := "Bedürftige werden von ihrem Wohnkanton unterstützt. Der Bund regelt die Ausnahmen und Zuständigkeiten.", modelled := true, models := ["SwissLaw.BV.Competences"] }] },
+  { art := "116", norms := [
+      { path := "1", kind := .permission, quote := "Der Bund berücksichtigt bei der Erfüllung seiner Aufgaben die Bedürfnisse der Familie. Er kann Massnahmen zum Schutz der Familie unterstützen.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .duty, quote := "Er kann Vorschriften über die Familienzulagen erlassen und eine eidgenössische Familienausgleichskasse führen.", modelled := false, models := [] },
+      { path := "3", kind := .permission, quote := "Er richtet eine Mutterschaftsversicherung ein. Er kann auch Personen zu Beiträgen verpflichten, die nicht in den Genuss der Versicherungsleistungen gelangen können.", modelled := false, models := [] },
+      { path := "4", kind := .permission, quote := "Der Bund kann den Beitritt zu einer Familienausgleichskasse und die Mutterschaftsversicherung allgemein oder für einzelne Bevölkerungsgruppen obligatorisch erklären und seine Leistungen von …", modelled := false, models := [] }] },
+  { art := "117", norms := [
+      { path := "1", kind := .effect, quote := "Der Bund erlässt Vorschriften über die Kranken- und die Unfallversicherung.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .permission, quote := "Er kann die Kranken- und die Unfallversicherung allgemein oder für einzelne Bevölkerungsgruppen obligatorisch erklären.", modelled := false, models := [] }] },
+  { art := "117a", norms := [
+      { path := "1", kind := .duty, quote := "Bund und Kantone sorgen im Rahmen ihrer Zuständigkeiten für eine ausreichende, allen zugängliche medizinische Grundversorgung von hoher Qualität. Sie anerkennen und fördern die Hausarztmedizin als …", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Der Bund erlässt Vorschriften über:", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2/a", kind := .effect, quote := "die Aus- und Weiterbildung für Berufe der medizinischen Grundversorgung und über die Anforderungen zur Ausübung dieser Berufe;", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2/b", kind := .effect, quote := "die angemessene Abgeltung der Leistungen der Hausarztmedizin.", modelled := true, models := ["SwissLaw.BV.Competences"] }] },
+  { art := "117b", norms := [
+      { path := "1", kind := .duty, quote := "Bund und Kantone anerkennen und fördern die Pflege als wichtigen Bestandteil der Gesundheitsversorgung und sorgen für eine ausreichende, allen zugängliche Pflege von hoher Qualität.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .duty, quote := "Sie stellen sicher, dass eine genügende Anzahl diplomierter Pflegefachpersonen für den zunehmenden Bedarf zur Verfügung steht und dass die in der Pflege tätigen Personen entsprechend ihrer Ausbildung …", modelled := false, models := [] }] },
+  { art := "118", norms := [
+      { path := "1", kind := .duty, quote := "Der Bund trifft im Rahmen seiner Zuständigkeiten Massnahmen zum Schutz der Gesundheit.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Er erlässt Vorschriften über:", modelled := false, models := [] },
+      { path := "2/a", kind := .permission, quote := "den Umgang mit Lebensmitteln sowie mit Heilmitteln, Betäubungsmitteln, Organismen, Chemikalien und Gegenständen, welche die Gesundheit gefährden können;", modelled := false, models := [] },
+      { path := "2/b", kind := .prohibition, quote := "die Bekämpfung übertragbarer, stark verbreiteter oder bösartiger Krankheiten von Menschen und Tieren; er verbietet namentlich jede Art von Werbung für Tabakprodukte, die Kinder und Jugendliche …", modelled := false, models := [] },
+      { path := "2/c", kind := .effect, quote := "den Schutz vor ionisierenden Strahlen.", modelled := false, models := [] }] },
+  { art := "118a", norms := [
+      { path := "", kind := .duty, quote := "Bund und Kantone sorgen im Rahmen ihrer Zuständigkeiten für die Berücksichtigung der Komplementärmedizin.", modelled := true, models := ["SwissLaw.BV.Competences"] }] },
+  { art := "118b", norms := [
+      { path := "1", kind := .effect, quote := "Der Bund erlässt Vorschriften über die Forschung am Menschen, soweit der Schutz seiner Würde und seiner Persönlichkeit es erfordert. Er wahrt dabei die Forschungsfreiheit und trägt der Bedeutung der …", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Für die Forschung in Biologie und Medizin mit Personen beachtet er folgende Grundsätze:", modelled := false, models := [] },
+      { path := "2/a", kind := .power, quote := "Jedes Forschungsvorhaben setzt voraus, dass die teilnehmenden oder gemäss Gesetz berechtigten Personen nach hinreichender Aufklärung ihre Einwilligung erteilt haben. Das Gesetz kann Ausnahmen …", modelled := false, models := [] },
+      { path := "2/b", kind := .prohibition, quote := "Die Risiken und Belastungen für die teilnehmenden Personen dürfen nicht in einem Missverhältnis zum Nutzen des Forschungsvorhabens stehen.", modelled := false, models := [] },
+      { path := "2/c", kind := .prohibition, quote := "Mit urteilsunfähigen Personen darf ein Forschungsvorhaben nur durchgeführt werden, wenn gleichwertige Erkenntnisse nicht mit urteilsfähigen Personen gewonnen werden können. Lässt das …", modelled := false, models := [] },
+      { path := "2/d", kind := .duty, quote := "Eine unabhängige Überprüfung des Forschungsvorhabens muss ergeben haben, dass der Schutz der teilnehmenden Personen gewährleistet ist.", modelled := false, models := [] }] },
+  { art := "119", norms := [
+      { path := "1", kind := .effect, quote := "Der Mensch ist vor Missbräuchen der Fortpflanzungsmedizin und der Gentechnologie geschützt.", modelled := false, models := [] },
+      { path := "2", kind := .duty, quote := "Der Bund erlässt Vorschriften über den Umgang mit menschlichem Keim- und Erbgut. Er sorgt dabei für den Schutz der Menschenwürde, der Persönlichkeit und der Familie und beachtet insbesondere folgende …", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2/a", kind := .prohibition, quote := "Alle Arten des Klonens und Eingriffe in das Erbgut menschlicher Keimzellen und Embryonen sind unzulässig.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2/b", kind := .prohibition, quote := "Nichtmenschliches Keim- und Erbgut darf nicht in menschliches Keimgut eingebracht oder mit ihm verschmolzen werden.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2/c", kind := .prohibition, quote := "Die Verfahren der medizinisch unterstützten Fortpflanzung dürfen nur angewendet werden, wenn die Unfruchtbarkeit oder die Gefahr der Übertragung einer schweren Krankheit nicht anders behoben werden …", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2/d", kind := .prohibition, quote := "Die Embryonenspende und alle Arten von Leihmutterschaft sind unzulässig.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2/e", kind := .permission, quote := "Mit menschlichem Keimgut und mit Erzeugnissen aus Embryonen darf kein Handel getrieben werden.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2/f", kind := .permission, quote := "Das Erbgut einer Person darf nur untersucht, registriert oder offenbart werden, wenn die betroffene Person zustimmt oder das Gesetz es vorschreibt.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2/g", kind := .duty, quote := "Jede Person hat Zugang zu den Daten über ihre Abstammung.", modelled := true, models := ["SwissLaw.BV.Competences"] }] },
+  { art := "119a", norms := [
+      { path := "1", kind := .duty, quote := "Der Bund erlässt Vorschriften auf dem Gebiet der Transplantation von Organen, Geweben und Zellen. Er sorgt dabei für den Schutz der Menschenwürde, der Persönlichkeit und der Gesundheit.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Er legt insbesondere Kriterien für eine gerechte Zuteilung von Organen fest.", modelled := false, models := [] },
+      { path := "3", kind := .prohibition, quote := "Die Spende von menschlichen Organen, Geweben und Zellen ist unentgeltlich. Der Handel mit menschlichen Organen ist verboten.", modelled := false, models := [] }] },
+  { art := "120", norms := [
+      { path := "1", kind := .effect, quote := "Der Mensch und seine Umwelt sind vor Missbräuchen der Gentechnologie geschützt.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Der Bund erlässt Vorschriften über den Umgang mit Keim- und Erbgut von Tieren, Pflanzen und anderen Organismen. Er trägt dabei der Würde der Kreatur sowie der Sicherheit von Mensch, Tier und Umwelt …", modelled := true, models := ["SwissLaw.BV.Competences"] }] },
+  { art := "121", norms := [
+      { path := "1", kind := .effect, quote := "Die Gesetzgebung über die Ein- und Ausreise, den Aufenthalt und die Niederlassung von Ausländerinnen und Ausländern sowie über die Gewährung von Asyl ist Sache des Bundes.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .permission, quote := "Ausländerinnen und Ausländer können aus der Schweiz ausgewiesen werden, wenn sie die Sicherheit des Landes gefährden.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Sie verlieren unabhängig von ihrem ausländerrechtlichen Status ihr Aufenthaltsrecht sowie alle Rechtsansprüche auf Aufenthalt in der Schweiz, wenn sie:", modelled := false, models := [] },
+      { path := "3/a", kind := .effect, quote := "wegen eines vorsätzlichen Tötungsdelikts, wegen einer Vergewaltigung oder eines anderen schweren Sexualdelikts, wegen eines anderen Gewaltdelikts wie Raub, wegen Menschenhandels, Drogenhandels oder …", modelled := false, models := [] },
+      { path := "3/b", kind := .effect, quote := "missbräuchlich Leistungen der Sozialversicherungen oder der Sozialhilfe bezogen haben.", modelled := false, models := [] },
+      { path := "4", kind := .permission, quote := "Der Gesetzgeber umschreibt die Tatbestände nach Absatz 3 näher. Er kann sie um weitere Tatbestände ergänzen.", modelled := false, models := [] },
+      { path := "5", kind := .effect, quote := "Ausländerinnen und Ausländer, die nach den Absätzen 3 und 4 ihr Aufenthaltsrecht sowie alle Rechtsansprüche auf Aufenthalt in der Schweiz verlieren, sind von der zuständigen Behörde aus der Schweiz …", modelled := false, models := [] },
+      { path := "6", kind := .effect, quote := "Wer das Einreiseverbot missachtet oder sonstwie illegal in die Schweiz einreist, macht sich strafbar. Der Gesetzgeber erlässt die entsprechenden Bestimmungen.", modelled := false, models := [] }] },
+  { art := "121a", norms := [
+      { path := "1", kind := .effect, quote := "Die Schweiz steuert die Zuwanderung von Ausländerinnen und Ausländern eigenständig.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .permission, quote := "Die Zahl der Bewilligungen für den Aufenthalt von Ausländerinnen und Ausländern in der Schweiz wird durch jährliche Höchstzahlen und Kontingente begrenzt. Die Höchstzahlen gelten für sämtliche …", modelled := false, models := [] },
+      { path := "3", kind := .procedure, quote := "Die jährlichen Höchstzahlen und Kontingente für erwerbstätige Ausländerinnen und Ausländer sind auf die gesamtwirtschaftlichen Interessen der Schweiz unter Berücksichtigung eines Vorranges für …", modelled := false, models := [] },
+      { path := "4", kind := .permission, quote := "Es dürfen keine völkerrechtlichen Verträge abgeschlossen werden, die gegen diesen Artikel verstossen.", modelled := false, models := [] },
+      { path := "5", kind := .power, quote := "Das Gesetz regelt die Einzelheiten.", modelled := false, models := [] }] },
+  { art := "122", norms := [
+      { path := "1", kind := .effect, quote := "Die Gesetzgebung auf dem Gebiet des Zivilrechts und des Zivilprozessrechts ist Sache des Bundes.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Für die Organisation der Gerichte und die Rechtsprechung in Zivilsachen sind die Kantone zuständig, soweit das Gesetz nichts anderes vorsieht.", modelled := false, models := [] }] },
+  { art := "123", norms := [
+      { path := "1", kind := .effect, quote := "Die Gesetzgebung auf dem Gebiet des Strafrechts und des Strafprozessrechts ist Sache des Bundes.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Für die Organisation der Gerichte, die Rechtsprechung in Strafsachen sowie den Straf- und Massnahmenvollzug sind die Kantone zuständig, soweit das Gesetz nichts anderes vorsieht.", modelled := false, models := [] },
+      { path := "3", kind := .permission, quote := "Der Bund kann Vorschriften zum Straf- und Massnahmenvollzug erlassen. Er kann den Kantonen Beiträge gewähren:", modelled := false, models := [] },
+      { path := "3/a", kind := .permission, quote := "für die Errichtung von Anstalten;", modelled := false, models := [] },
+      { path := "3/b", kind := .permission, quote := "für Verbesserungen im Straf- und Massnahmenvollzug;", modelled := false, models := [] },
+      { path := "3/c", kind := .permission, quote := "an Einrichtungen, die erzieherische Massnahmen an Kindern, Jugendlichen und jungen Erwachsenen vollziehen.", modelled := false, models := [] }] },
+  { art := "123a", norms := [
+      { path := "1", kind := .effect, quote := "Wird ein Sexual- oder Gewaltstraftäter in den Gutachten, die für das Gerichtsurteil nötig sind, als extrem gefährlich erachtet und nicht therapierbar eingestuft, ist er wegen des hohen …", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .duty, quote := "Nur wenn durch neue, wissenschaftliche Erkenntnisse erwiesen wird, dass der Täter geheilt werden kann und somit keine Gefahr mehr für die Öffentlichkeit darstellt, können neue Gutachten erstellt …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Alle Gutachten zur Beurteilung der Sexual- und Gewaltstraftäter sind von mindestens zwei voneinander unabhängigen, erfahrenen Fachleuten unter Berücksichtigung aller für die Beurteilung wichtigen …", modelled := false, models := [] }] },
+  { art := "123b", norms := [
+      { path := "", kind := .effect, quote := "Die Verfolgung sexueller oder pornografischer Straftaten an Kindern vor der Pubertät und die Strafe für solche Taten sind unverjährbar.", modelled := true, models := ["SwissLaw.BV.Competences"] }] },
+  { art := "123c", norms := [
+      { path := "", kind := .effect, quote := "Personen, die verurteilt werden, weil sie die sexuelle Unversehrtheit eines Kindes oder einer abhängigen Person beeinträchtigt haben, verlieren endgültig das Recht, eine berufliche oder ehrenamtliche …", modelled := true, models := ["SwissLaw.BV.Competences"] }] },
+  { art := "124", norms := [
+      { path := "", kind := .duty, quote := "Bund und Kantone sorgen dafür, dass Personen, die durch eine Straftat in ihrer körperlichen, psychischen oder sexuellen Unversehrtheit beeinträchtigt worden sind, Hilfe erhalten und angemessen …", modelled := true, models := ["SwissLaw.BV.Competences"] }] },
+  { art := "125", norms := [
+      { path := "", kind := .effect, quote := "Die Gesetzgebung über das Messwesen ist Sache des Bundes.", modelled := true, models := ["SwissLaw.BV.Competences"] }] },
   { art := "126", norms := [
-      { path := "1", kind := .duty, quote := "Der Bund hält seine Ausgaben und Einnahmen auf Dauer im Gleichgewicht.", modelled := false, models := [] },
+      { path := "1", kind := .duty, quote := "Der Bund hält seine Ausgaben und Einnahmen auf Dauer im Gleichgewicht.", modelled := true, models := ["SwissLaw.BV.Competences"] },
       { path := "2", kind := .effect, quote := "Der Höchstbetrag der im Voranschlag zu bewilligenden Gesamtausgaben richtet sich unter Berücksichtigung der Wirtschaftslage nach den geschätzten Einnahmen.", modelled := true, models := ["SwissLaw.BV.DebtBrake"] },
       { path := "3", kind := .permission, quote := "Bei ausserordentlichem Zahlungsbedarf kann der Höchstbetrag nach Absatz 2 angemessen erhöht werden. Über eine Erhöhung beschliesst die Bundesversammlung nach Artikel 159 Absatz 3 Buchstabe c.", modelled := true, models := ["SwissLaw.BV.DebtBrake"] },
       { path := "4", kind := .effect, quote := "Überschreiten die in der Staatsrechnung ausgewiesenen Gesamtausgaben den Höchstbetrag nach Absatz 2 oder 3, so sind die Mehrausgaben in den Folgejahren zu kompensieren.", modelled := true, models := ["SwissLaw.BV.DebtBrake"] },
       { path := "5", kind := .power, quote := "Das Gesetz regelt die Einzelheiten.", modelled := true, models := ["SwissLaw.BV.DebtBrake"] }] },
+  { art := "127", norms := [
+      { path := "1", kind := .effect, quote := "Die Ausgestaltung der Steuern, namentlich der Kreis der Steuerpflichtigen, der Gegenstand der Steuer und deren Bemessung, ist in den Grundzügen im Gesetz selbst zu regeln.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Soweit es die Art der Steuer zulässt, sind dabei insbesondere die Grundsätze der Allgemeinheit und der Gleichmässigkeit der Besteuerung sowie der Grundsatz der Besteuerung nach der wirtschaftlichen …", modelled := false, models := [] },
+      { path := "3", kind := .prohibition, quote := "Die interkantonale Doppelbesteuerung ist untersagt. Der Bund trifft die erforderlichen Massnahmen.", modelled := true, models := ["SwissLaw.BV.Competences"] }] },
+  { art := "128", norms := [
+      { path := "1", kind := .permission, quote := "Der Bund kann eine direkte Steuer erheben:", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "1/a", kind := .permission, quote := "von höchstens 11,5 Prozent auf dem Einkommen der natürlichen Personen;", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "1/b", kind := .permission, quote := "von höchstens 8,5 Prozent auf dem Reinertrag der juristischen Personen;", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Der Bund nimmt bei der Festsetzung der Tarife auf die Belastung durch die direkten Steuern der Kantone und Gemeinden Rücksicht.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Bei der Steuer auf dem Einkommen der natürlichen Personen werden die Folgen der kalten Progression periodisch ausgeglichen.", modelled := false, models := [] },
+      { path := "4", kind := .permission, quote := "Die Steuer wird von den Kantonen veranlagt und eingezogen. Vom Rohertrag der Steuer fallen ihnen mindestens 17 Prozent zu. Der Anteil kann bis auf 15 Prozent gesenkt werden, sofern die Auswirkungen …", modelled := false, models := [] }] },
+  { art := "129", norms := [
+      { path := "1", kind := .effect, quote := "Der Bund legt Grundsätze fest über die Harmonisierung der direkten Steuern von Bund, Kantonen und Gemeinden; er berücksichtigt die Harmonisierungsbestrebungen der Kantone.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .exemption, quote := "Die Harmonisierung erstreckt sich auf Steuerpflicht, Gegenstand und zeitliche Bemessung der Steuern, Verfahrensrecht und Steuerstrafrecht. Von der Harmonisierung ausgenommen bleiben insbesondere die …", modelled := false, models := [] },
+      { path := "3", kind := .permission, quote := "Der Bund kann Vorschriften gegen ungerechtfertigte steuerliche Vergünstigungen erlassen.", modelled := false, models := [] }] },
+  { art := "129a", norms := [
+      { path := "1", kind := .permission, quote := "Der Bund kann für grosse Unternehmensgruppen Vorschriften über eine Besteuerung im Marktstaat und eine Mindestbesteuerung erlassen.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Er orientiert sich dabei an internationalen Standards und Mustervorschriften.", modelled := false, models := [] },
+      { path := "3", kind := .permission, quote := "Er kann zur Wahrung der Interessen der schweizerischen Gesamtwirtschaft abweichen von:", modelled := false, models := [] },
+      { path := "3/a", kind := .permission, quote := "den Grundsätzen der Allgemeinheit und der Gleichmässigkeit der Besteuerung sowie dem Grundsatz der Besteuerung nach der wirtschaftlichen Leistungsfähigkeit gemäss Artikel 127 Absatz 2;", modelled := false, models := [] },
+      { path := "3/b", kind := .permission, quote := "den maximalen Steuersätzen gemäss Artikel 128 Absatz 1;", modelled := false, models := [] },
+      { path := "3/c", kind := .permission, quote := "den Vorschriften über den Vollzug gemäss Artikel 128 Absatz 4 erster Satz;", modelled := false, models := [] },
+      { path := "3/d", kind := .permission, quote := "den Ausnahmen von der Steuerharmonisierung gemäss Artikel 129 Absatz 2 zweiter Satz.", modelled := false, models := [] }] },
+  { art := "130", norms := [
+      { path := "1", kind := .permission, quote := "Der Bund kann auf Lieferungen von Gegenständen und auf Dienstleistungen einschliesslich Eigenverbrauch sowie auf Einfuhren eine Mehrwertsteuer mit einem Normalsatz von höchstens 6,5 Prozent und einem …", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .power, quote := "Das Gesetz kann für die Besteuerung der Beherbergungsleistungen einen Satz zwischen dem reduzierten Satz und dem Normalsatz festlegen.", modelled := false, models := [] },
+      { path := "3", kind := .permission, quote := "Ist wegen der Entwicklung des Altersaufbaus die Finanzierung der Alters-, Hinterlassenen- und Invalidenversicherung nicht mehr gewährleistet, so kann in der Form eines Bundesgesetzes der Normalsatz …", modelled := false, models := [] },
+      { path := "3bis", kind := .effect, quote := "Zur Finanzierung der Eisenbahninfrastruktur werden die Sätze um 0,1 Prozentpunkte erhöht.", modelled := false, models := [] },
+      { path := "3ter", kind := .effect, quote := "Zur Sicherung der Finanzierung der Alters- und Hinterlassenenversicherung erhöht der Bundesrat den Normalsatz um 0,4 Prozentpunkte, den reduzierten Satz und den Sondersatz für Beherbergungsleistungen …", modelled := false, models := [] },
+      { path := "3quater", kind := .effect, quote := "Der Ertrag aus der Erhöhung nach Absatz 3ter wird vollumfänglich dem Ausgleichsfonds der Alters- und Hinterlassenenversicherung zugewiesen.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "5 Prozent des nicht zweckgebundenen Ertrags werden für die Prämienverbilligung in der Krankenversicherung zu Gunsten unterer Einkommensschichten verwendet, sofern nicht durch Gesetz eine andere …", modelled := false, models := [] }] },
+  { art := "131", norms := [
+      { path := "1", kind := .permission, quote := "Der Bund kann besondere Verbrauchssteuern erheben auf:", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "1/a", kind := .permission, quote := "Tabak und Tabakwaren;", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "1/b", kind := .permission, quote := "gebrannten Wassern;", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "1/c", kind := .permission, quote := "Bier;", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "1/d", kind := .permission, quote := "Automobilen und ihren Bestandteilen;", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "1/e", kind := .permission, quote := "Erdöl, anderen Mineralölen, Erdgas und den aus ihrer Verarbeitung gewonnenen Produkten sowie auf Treibstoffen.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .permission, quote := "Er kann zudem erheben:", modelled := false, models := [] },
+      { path := "2/a", kind := .permission, quote := "einen Zuschlag auf der Verbrauchssteuer auf allen Treibstoffen, ausser den Flugtreibstoffen;", modelled := false, models := [] },
+      { path := "2/b", kind := .permission, quote := "eine Abgabe, wenn für das Motorfahrzeug andere Antriebsmittel als Treibstoffe nach Absatz 1 Buchstabe e verwendet werden.", modelled := false, models := [] },
+      { path := "2bis", kind := .effect, quote := "Reichen die Mittel für die Erfüllung der in Artikel 87b vorgesehenen Aufgaben im Zusammenhang mit dem Luftverkehr nicht aus, so erhebt der Bund auf den Flugtreibstoffen einen Zuschlag auf der …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Die Kantone erhalten 10 Prozent des Reinertrags aus der Besteuerung der gebrannten Wasser. Diese Mittel sind zur Bekämpfung der Ursachen und Wirkungen von Suchtproblemen zu verwenden.", modelled := false, models := [] }] },
+  { art := "132", norms := [
+      { path := "1", kind := .exemption, quote := "Der Bund kann auf Wertpapieren, auf Quittungen von Versicherungsprämien und auf anderen Urkunden des Handelsverkehrs eine Stempelsteuer erheben; ausgenommen von der Stempelsteuer sind Urkunden des …", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .permission, quote := "Der Bund kann auf dem Ertrag von beweglichem Kapitalvermögen, auf Lotteriegewinnen und auf Versicherungsleistungen eine Verrechnungssteuer erheben. Vom Steuerertrag fallen 10 Prozent den Kantonen zu.", modelled := false, models := [] }] },
+  { art := "133", norms := [
+      { path := "", kind := .effect, quote := "Die Gesetzgebung über Zölle und andere Abgaben auf dem grenzüberschreitenden Warenverkehr ist Sache des Bundes.", modelled := true, models := ["SwissLaw.BV.Competences"] }] },
+  { art := "134", norms := [
+      { path := "", kind := .prohibition, quote := "Was die Bundesgesetzgebung als Gegenstand der Mehrwertsteuer, der besonderen Verbrauchssteuern, der Stempelsteuer und der Verrechnungssteuer bezeichnet oder für steuerfrei erklärt, dürfen die Kantone …", modelled := true, models := ["SwissLaw.BV.Competences"] }] },
+  { art := "135", norms := [
+      { path := "1", kind := .effect, quote := "Der Bund erlässt Vorschriften über einen angemessenen Finanz- und Lastenausgleich zwischen Bund und Kantonen sowie zwischen den Kantonen.", modelled := true, models := ["SwissLaw.BV.Competences"] },
+      { path := "2", kind := .effect, quote := "Der Finanz- und Lastenausgleich soll insbesondere:", modelled := false, models := [] },
+      { path := "2/a", kind := .effect, quote := "die Unterschiede in der finanziellen Leistungsfähigkeit zwischen den Kantonen verringern;", modelled := false, models := [] },
+      { path := "2/b", kind := .effect, quote := "den Kantonen minimale finanzielle Ressourcen gewährleisten;", modelled := false, models := [] },
+      { path := "2/c", kind := .effect, quote := "übermässige finanzielle Lasten der Kantone auf Grund ihrer geografischtopografischen oder soziodemografischen Bedingungen ausgleichen;", modelled := false, models := [] },
+      { path := "2/d", kind := .effect, quote := "die interkantonale Zusammenarbeit mit Lastenausgleich fördern;", modelled := false, models := [] },
+      { path := "2/e", kind := .effect, quote := "die steuerliche Wettbewerbsfähigkeit der Kantone im nationalen und internationalen Verhältnis erhalten.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Die Mittel für den Ausgleich der Ressourcen werden durch die ressourcenstarken Kantone und den Bund zur Verfügung gestellt. Die Leistungen der ressourcenstarken Kantone betragen mindestens zwei …", modelled := false, models := [] }] },
   { art := "136", norms := [
       { path := "1", kind := .effect, quote := "Die politischen Rechte in Bundessachen stehen allen Schweizerinnen und Schweizern zu, die das 18. Altersjahr zurückgelegt haben und die nicht wegen Geisteskrankheit oder Geistesschwäche entmündigt …", modelled := true, models := ["SwissLaw.BV.PoliticalRights"] },
       { path := "2", kind := .permission, quote := "Sie können an den Nationalratswahlen und an den Abstimmungen des Bundes teilnehmen sowie Volksinitiativen und Referenden in Bundesangelegenheiten ergreifen und unterzeichnen.", modelled := true, models := ["SwissLaw.BV.PoliticalRights"] }] },
@@ -339,8 +848,8 @@ def BV : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem BV_covers : covers BV.act BV = true := by decide +kernel
 
-/-- 156 of the 264 entries are read by a formal model. -/
-theorem BV_modelled : modelledCount BV = 156 ∧ normCount BV = 264 := by decide +kernel
+/-- 291 of the 669 entries are read by a formal model. -/
+theorem BV_modelled : modelledCount BV = 291 ∧ normCount BV = 669 := by decide +kernel
 
 /-- The rules of the FINMAG articles the meaning layer cites. -/
 def FINMAG : List ArticleNorms := [
