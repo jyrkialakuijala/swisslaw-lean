@@ -38,6 +38,7 @@ import SwissLaw.Gen.SameText
 import SwissLaw.Gen.Corrections
 import SwissLaw.Gen.Historical
 import SwissLaw.Gen.Amendments
+import SwissLaw.Gen.Headings
 import SwissLaw.Gen.ValidOn
 import SwissLaw.Gen.Dated
 import SwissLaw.PathCheck

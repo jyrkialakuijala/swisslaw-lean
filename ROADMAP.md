@@ -138,7 +138,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 114 | Editorial corrections (Berichtigungen) detected and recorded — **done** (`tools/corrections.py`, `SwissLaw.Gen.Corrections`) | S |
 | 115 | Repealed acts kept as structures, for historical citations — **done** (`tools/historical.py`: 29 provisions in 6 earlier texts, 5 read from PDF/A, all resolve) | M |
 | 116 | Footnote texts parsed into amendment events with their AS reference — **done** (`tools/amendments.py`: 2389 changes; one adoption day per AS reference; 3 retroactive) | S |
-| 117 | Marginal notes (Sachüberschriften) as part of the structure | S |
+| 117 | Marginal notes (Sachüberschriften) as part of the structure — **done** (`Article.heading`; 2902 notes, the same articles in German, French and Italian) | S |
 | 118 | Cross-references inside annexes | S |
 | 119 | Lists that continue across paragraphs (Bst. after a sentence) parsed exactly | S |
 | 120 | A structural diff that recognizes moved and renumbered articles | M |

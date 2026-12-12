@@ -13,22 +13,22 @@ def act : Act :=
     version := "2020-02-01",
     articles := [
       { id := "1", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce)] },
-      { id := "2", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce)] },
-      { id := "3", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)] },
-      { id := "4", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)] },
-      { id := "5", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
-      { id := "6", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)] },
-      { id := "7", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)] },
-      { id := "8", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
-      { id := "9", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
-      { id := "10", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)] },
-      { id := "11", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce)] },
-      { id := "12", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
-      { id := "13", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)] },
+      { id := "2", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce)], heading := "Aufgaben" },
+      { id := "3", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)], heading := "Internationale Vertretung und Positionierung" },
+      { id := "4", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)], heading := "Zusammenarbeit und Informationsaustausch mit dem EFD" },
+      { id := "5", status := .inForce, subs := [("1", .inForce), ("2", .inForce)], heading := "Regulierungsformen" },
+      { id := "6", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)], heading := "Grundsätze der Regulierung" },
+      { id := "7", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)], heading := "Wirkungsanalysen" },
+      { id := "8", status := .inForce, subs := [("1", .inForce), ("2", .inForce)], heading := "Beteiligung des EFD und der Betroffenen" },
+      { id := "9", status := .inForce, subs := [("1", .inForce), ("2", .inForce)], heading := "Konsultation der mitinteressierten Verwaltungseinheiten" },
+      { id := "10", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)], heading := "Öffentliche Konsultation" },
+      { id := "11", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce)], heading := "Form und Frist öffentlicher Konsultationen; Behandlung von Stellungnahmen" },
+      { id := "12", status := .inForce, subs := [("1", .inForce), ("2", .inForce)], heading := "Anerkennung von Selbstregulierungen" },
+      { id := "13", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)], heading := "Zusammenarbeit und Informationsaustausch mit dem EFD" },
       { id := "14", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)] },
       { id := "15", status := .inForce, subs := [] },
-      { id := "16", status := .inForce, subs := [] },
-      { id := "17", status := .inForce, subs := [] }
+      { id := "16", status := .inForce, subs := [], heading := "Übergangsbestimmung" },
+      { id := "17", status := .inForce, subs := [], heading := "Inkrafttreten" }
     ] }
 
 /-- Citations of provisions of this act, as found in its words. -/

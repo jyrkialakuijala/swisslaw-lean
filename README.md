@@ -438,6 +438,12 @@ capture:
      adoption. Exactly three changes take effect before their adoption: the
      FINMA-GebV amendment of 25 March 2009 applies retroactively from
      1 January 2009.
+   - Each article's marginal note (Sachüberschrift) is part of its structure
+     (`Article.heading`): 2902 of the 3847 articles have one. The others
+     stand under a section heading that names their subject.
+     `SwissLaw/Gen/Headings.lean` (from `tools/headings.py`) sets the French
+     and Italian notes beside the German one. The kernel proves for every act
+     that the three texts give a marginal note to the same articles.
    - `SwissLaw/Gen/CrossRefs.lean` (from `tools/enrich.py`) does the same for
      citations of *other* acts. An act is identified by its abbreviation,
      short title or date against an index of the whole collection in force.

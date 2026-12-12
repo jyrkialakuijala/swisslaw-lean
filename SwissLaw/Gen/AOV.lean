@@ -13,22 +13,22 @@ def act : Act :=
     version := "2020-01-01",
     articles := [
       { id := "1", status := .inForce, subs := [] },
-      { id := "2", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("2/e", .inForce), ("2/f", .inForce)] },
-      { id := "3", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("4", .inForce)] },
-      { id := "4", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce)] },
-      { id := "5", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
-      { id := "6", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
-      { id := "7", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)] },
-      { id := "8", status := .inForce, subs := [] },
-      { id := "9", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
-      { id := "10", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
-      { id := "11", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)] },
-      { id := "12", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
-      { id := "13", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("3", .inForce)] },
-      { id := "14", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce)] },
-      { id := "15", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce), ("3", .inForce)] },
-      { id := "16", status := .inForce, subs := [] },
-      { id := "17", status := .inForce, subs := [] }
+      { id := "2", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("2/e", .inForce), ("2/f", .inForce)], heading := "Gesuch" },
+      { id := "3", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("4", .inForce)], heading := "Rechtsform und Aufgaben" },
+      { id := "4", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce)], heading := "Gewähr und Unabhängigkeit" },
+      { id := "5", status := .inForce, subs := [("1", .inForce), ("2", .inForce)], heading := "Finanzielle Mittel" },
+      { id := "6", status := .inForce, subs := [("1", .inForce), ("2", .inForce)], heading := "Reserven" },
+      { id := "7", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)], heading := "Darlehen des Bundes" },
+      { id := "8", status := .inForce, subs := [], heading := "Rechnungslegung" },
+      { id := "9", status := .inForce, subs := [("1", .inForce), ("2", .inForce)], heading := "Mitgliederlisten" },
+      { id := "10", status := .inForce, subs := [("1", .inForce), ("2", .inForce)], heading := "Laufende Aufsicht" },
+      { id := "11", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)], heading := "Meldungen an die FINMA" },
+      { id := "12", status := .inForce, subs := [("1", .inForce), ("2", .inForce)], heading := "Prüfung" },
+      { id := "13", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("3", .inForce)], heading := "Zulassung von Prüfgesellschaften" },
+      { id := "14", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce)], heading := "Zulassung von leitenden Prüferinnen und Prüfern" },
+      { id := "15", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce), ("3", .inForce)], heading := "Weiterbildung" },
+      { id := "16", status := .inForce, subs := [], heading := "Übergangsbestimmung" },
+      { id := "17", status := .inForce, subs := [], heading := "Inkrafttreten" }
     ] }
 
 /-- Citations of provisions of this act, as found in its words. -/

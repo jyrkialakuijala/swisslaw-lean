@@ -12,21 +12,21 @@ def act : Act :=
   { short := "DatV-FINMA", sr := "956.124", eli := "eli/cc/2023/264",
     version := "2023-09-01",
     articles := [
-      { id := "1", status := .inForce, subs := [] },
-      { id := "2", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("3", .inForce)] },
-      { id := "3", status := .inForce, subs := [] },
-      { id := "4", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)] },
-      { id := "5", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("1/f", .inForce), ("1/g", .inForce), ("1/h", .inForce), ("1/i", .inForce), ("1/j", .inForce), ("1/k", .inForce), ("1/l", .inForce), ("1/m", .inForce), ("1/n", .inForce), ("1/o", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce)] },
-      { id := "6", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("1/f", .inForce), ("1/g", .inForce), ("1/h", .inForce), ("2", .inForce), ("3", .inForce)] },
-      { id := "7", status := .inForce, subs := [] },
-      { id := "8", status := .inForce, subs := [] },
-      { id := "9", status := .inForce, subs := [] },
-      { id := "10", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce)] },
-      { id := "11", status := .inForce, subs := [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce), ("h", .inForce), ("i", .inForce), ("j", .inForce), ("k", .inForce), ("l", .inForce), ("m", .inForce)] },
-      { id := "12", status := .inForce, subs := [] },
-      { id := "13", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce)] },
-      { id := "14", status := .inForce, subs := [] },
-      { id := "15", status := .inForce, subs := [] }
+      { id := "1", status := .inForce, subs := [], heading := "Gegenstand" },
+      { id := "2", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("3", .inForce)], heading := "Zuständigkeiten" },
+      { id := "3", status := .inForce, subs := [], heading := "Zuständigkeit" },
+      { id := "4", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)], heading := "Zugriffsrechte" },
+      { id := "5", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("1/f", .inForce), ("1/g", .inForce), ("1/h", .inForce), ("1/i", .inForce), ("1/j", .inForce), ("1/k", .inForce), ("1/l", .inForce), ("1/m", .inForce), ("1/n", .inForce), ("1/o", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce)], heading := "Kategorien bearbeiteter Personendaten" },
+      { id := "6", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("1/f", .inForce), ("1/g", .inForce), ("1/h", .inForce), ("2", .inForce), ("3", .inForce)], heading := "Beschaffung von Personendaten" },
+      { id := "7", status := .inForce, subs := [], heading := "Form der Bekanntgabe von Personendaten" },
+      { id := "8", status := .inForce, subs := [], heading := "Aufbewahrung und Vernichtung der Personendaten" },
+      { id := "9", status := .inForce, subs := [], heading := "Zweck" },
+      { id := "10", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce)], heading := "Zugriffsrechte" },
+      { id := "11", status := .inForce, subs := [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce), ("h", .inForce), ("i", .inForce), ("j", .inForce), ("k", .inForce), ("l", .inForce), ("m", .inForce)], heading := "Inhalt" },
+      { id := "12", status := .inForce, subs := [], heading := "Information der betroffenen Person" },
+      { id := "13", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce)], heading := "Aufbewahrung und Löschung der Daten" },
+      { id := "14", status := .inForce, subs := [], heading := "Aufhebung eines anderen Erlasses" },
+      { id := "15", status := .inForce, subs := [], heading := "Inkrafttreten" }
     ] }
 
 /-- Citations of provisions of this act, as found in its words. -/

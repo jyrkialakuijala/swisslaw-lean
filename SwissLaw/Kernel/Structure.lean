@@ -42,6 +42,9 @@ structure Article where
   id : String
   status : Status
   subs : List (String × Status)
+  /-- The marginal note (Sachüberschrift), «Banken» for BankG Art. 1a; empty when the article
+  has none (it stands under a section heading) or when the text was read without them. -/
+  heading : String := ""
   deriving Repr, Inhabited
 
 /-- One consolidated act, as published on a given date. -/
