@@ -5,6 +5,15 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Fundamental rights** (`SwissLaw.BV.FundamentalRights`, ROADMAP 1–2). The
+rights of Art. 7–34 BV as a catalogue with their bearers and whether a legal
+person can invoke them (a reading, marked as such); a theorem ties the
+catalogue to the chapter, so a new article breaks it until classified. Art. 36
+as a check that names the paragraphs a described restriction fails, with
+theorems: the core content is absolute, a serious restriction needs a law in
+the formal sense, and a danger replaces the legal basis but not the
+justification. Example: an activity ban under Art. 33 FINMAG.
+
 **Design changes from the hazard analysis** (`HazardAnalysis.md`, section 6).
 - `tools/textchecks.py`: over every provision in German, French and Italian,
   doubled words and impossible dates, and the cited articles, percentages and

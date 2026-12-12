@@ -12,8 +12,8 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 
 | # | Item | Size |
 |---|---|---|
-| 1 | BV Art. 36: the conditions for restricting a fundamental right (legal basis, public interest, proportionality, core content) as a predicate over a described measure | M |
-| 2 | BV Art. 7–35: the fundamental rights as a typed catalogue, with the bearer (natural or legal person) and the article | M |
+| 1 | BV Art. 36: the conditions for restricting a fundamental right (legal basis, public interest, proportionality, core content) as a predicate over a described measure — **done** (`BV.FundamentalRights`: `Restriction.defects`) | M |
+| 2 | BV Art. 7–35: the fundamental rights as a typed catalogue, with the bearer (natural or legal person) and the article — **done** (`BV.FundamentalRights.catalogue`; legal persons as a reading) | M |
 | 3 | BV Art. 42–135: a table of federal competences, each with the article that grants it and its kind (exclusive, concurrent, framework) | L |
 | 4 | BV Art. 126: the debt brake as a computation over a cyclical factor | M |
 | 5 | BV Art. 175: composition of the Federal Council (seven members, regions and language communities) as constraints | S |

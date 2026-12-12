@@ -12,6 +12,105 @@ open SwissLaw.Fedlex
 def BV : List ArticleNorms := [
   { art := "1", norms := [
       { path := "", kind := .effect, quote := "Das Schweizervolk und die Kantone Zürich, Bern, Luzern, Uri, Schwyz, Obwalden und Nidwalden, Glarus, Zug, Freiburg, Solothurn, Basel-Stadt und Basel-Landschaft, Schaffhausen, Appenzell Ausserrhoden …", modelled := true, models := ["SwissLaw.BV.Cantons"] }] },
+  { art := "7", norms := [
+      { path := "", kind := .effect, quote := "Die Würde des Menschen ist zu achten und zu schützen.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] }] },
+  { art := "8", norms := [
+      { path := "1", kind := .effect, quote := "Alle Menschen sind vor dem Gesetz gleich.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "2", kind := .prohibition, quote := "Niemand darf diskriminiert werden, namentlich nicht wegen der Herkunft, der Rasse, des Geschlechts, des Alters, der Sprache, der sozialen Stellung, der Lebensform, der religiösen, weltanschaulichen …", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "3", kind := .right, quote := "Mann und Frau sind gleichberechtigt. Das Gesetz sorgt für ihre rechtliche und tatsächliche Gleichstellung, vor allem in Familie, Ausbildung und Arbeit. Mann und Frau haben Anspruch auf gleichen Lohn …", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "4", kind := .effect, quote := "Das Gesetz sieht Massnahmen zur Beseitigung von Benachteiligungen der Behinderten vor.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] }] },
+  { art := "9", norms := [
+      { path := "", kind := .right, quote := "Jede Person hat Anspruch darauf, von den staatlichen Organen ohne Willkür und nach Treu und Glauben behandelt zu werden.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] }] },
+  { art := "10", norms := [
+      { path := "1", kind := .prohibition, quote := "Jeder Mensch hat das Recht auf Leben. Die Todesstrafe ist verboten.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "2", kind := .right, quote := "Jeder Mensch hat das Recht auf persönliche Freiheit, insbesondere auf körperliche und geistige Unversehrtheit und auf Bewegungsfreiheit.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "3", kind := .prohibition, quote := "Folter und jede andere Art grausamer, unmenschlicher oder erniedrigender Behandlung oder Bestrafung sind verboten.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] }] },
+  { art := "11", norms := [
+      { path := "1", kind := .right, quote := "Kinder und Jugendliche haben Anspruch auf besonderen Schutz ihrer Unversehrtheit und auf Förderung ihrer Entwicklung.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "2", kind := .effect, quote := "Sie üben ihre Rechte im Rahmen ihrer Urteilsfähigkeit aus.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] }] },
+  { art := "12", norms := [
+      { path := "", kind := .right, quote := "Wer in Not gerät und nicht in der Lage ist, für sich zu sorgen, hat Anspruch auf Hilfe und Betreuung und auf die Mittel, die für ein menschenwürdiges Dasein unerlässlich sind.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] }] },
+  { art := "13", norms := [
+      { path := "1", kind := .right, quote := "Jede Person hat Anspruch auf Achtung ihres Privat- und Familienlebens, ihrer Wohnung sowie ihres Brief-, Post- und Fernmeldeverkehrs.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "2", kind := .right, quote := "Jede Person hat Anspruch auf Schutz vor Missbrauch ihrer persönlichen Daten.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] }] },
+  { art := "14", norms := [
+      { path := "", kind := .right, quote := "Das Recht auf Ehe und Familie ist gewährleistet.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] }] },
+  { art := "15", norms := [
+      { path := "1", kind := .effect, quote := "Die Glaubens- und Gewissensfreiheit ist gewährleistet.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "2", kind := .duty, quote := "Jede Person hat das Recht, ihre Religion und ihre weltanschauliche Überzeugung frei zu wählen und allein oder in Gemeinschaft mit anderen zu bekennen.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "3", kind := .effect, quote := "Jede Person hat das Recht, einer Religionsgemeinschaft beizutreten oder anzugehören und religiösem Unterricht zu folgen.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "4", kind := .permission, quote := "Niemand darf gezwungen werden, einer Religionsgemeinschaft beizutreten oder anzugehören, eine religiöse Handlung vorzunehmen oder religiösem Unterricht zu folgen.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] }] },
+  { art := "16", norms := [
+      { path := "1", kind := .effect, quote := "Die Meinungs- und Informationsfreiheit ist gewährleistet.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "2", kind := .duty, quote := "Jede Person hat das Recht, ihre Meinung frei zu bilden und sie ungehindert zu äussern und zu verbreiten.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "3", kind := .duty, quote := "Jede Person hat das Recht, Informationen frei zu empfangen, aus allgemein zugänglichen Quellen zu beschaffen und zu verbreiten.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] }] },
+  { art := "17", norms := [
+      { path := "1", kind := .effect, quote := "Die Freiheit von Presse, Radio und Fernsehen sowie anderer Formen der öffentlichen fernmeldetechnischen Verbreitung von Darbietungen und Informationen ist gewährleistet.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "2", kind := .prohibition, quote := "Zensur ist verboten.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "3", kind := .effect, quote := "Das Redaktionsgeheimnis ist gewährleistet.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] }] },
+  { art := "18", norms := [
+      { path := "", kind := .effect, quote := "Die Sprachenfreiheit ist gewährleistet.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] }] },
+  { art := "19", norms := [
+      { path := "", kind := .effect, quote := "Der Anspruch auf ausreichenden und unentgeltlichen Grundschulunterricht ist gewährleistet.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] }] },
+  { art := "20", norms := [
+      { path := "", kind := .effect, quote := "Die Freiheit der wissenschaftlichen Lehre und Forschung ist gewährleistet.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] }] },
+  { art := "21", norms := [
+      { path := "", kind := .effect, quote := "Die Freiheit der Kunst ist gewährleistet.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] }] },
+  { art := "22", norms := [
+      { path := "1", kind := .effect, quote := "Die Versammlungsfreiheit ist gewährleistet.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "2", kind := .duty, quote := "Jede Person hat das Recht, Versammlungen zu organisieren, an Versammlungen teilzunehmen oder Versammlungen fernzubleiben.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] }] },
+  { art := "23", norms := [
+      { path := "1", kind := .effect, quote := "Die Vereinigungsfreiheit ist gewährleistet.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "2", kind := .duty, quote := "Jede Person hat das Recht, Vereinigungen zu bilden, Vereinigungen beizutreten oder anzugehören und sich an den Tätigkeiten von Vereinigungen zu beteiligen.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "3", kind := .permission, quote := "Niemand darf gezwungen werden, einer Vereinigung beizutreten oder anzugehören.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] }] },
+  { art := "24", norms := [
+      { path := "1", kind := .effect, quote := "Schweizerinnen und Schweizer haben das Recht, sich an jedem Ort des Landes niederzulassen.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "2", kind := .duty, quote := "Sie haben das Recht, die Schweiz zu verlassen oder in die Schweiz einzureisen.", modelled := false, models := [] }] },
+  { art := "25", norms := [
+      { path := "1", kind := .prohibition, quote := "Schweizerinnen und Schweizer dürfen nicht aus der Schweiz ausgewiesen werden; sie dürfen nur mit ihrem Einverständnis an eine ausländische Behörde ausgeliefert werden.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "2", kind := .prohibition, quote := "Flüchtlinge dürfen nicht in einen Staat ausgeschafft oder ausgeliefert werden, in dem sie verfolgt werden.", modelled := false, models := [] },
+      { path := "3", kind := .permission, quote := "Niemand darf in einen Staat ausgeschafft werden, in dem ihm Folter oder eine andere Art grausamer und unmenschlicher Behandlung oder Bestrafung droht.", modelled := false, models := [] }] },
+  { art := "26", norms := [
+      { path := "1", kind := .effect, quote := "Das Eigentum ist gewährleistet.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "2", kind := .effect, quote := "Enteignungen und Eigentumsbeschränkungen, die einer Enteignung gleichkommen, werden voll entschädigt.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] }] },
+  { art := "27", norms := [
+      { path := "1", kind := .effect, quote := "Die Wirtschaftsfreiheit ist gewährleistet.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "2", kind := .effect, quote := "Sie umfasst insbesondere die freie Wahl des Berufes sowie den freien Zugang zu einer privatwirtschaftlichen Erwerbstätigkeit und deren freie Ausübung.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] }] },
+  { art := "28", norms := [
+      { path := "1", kind := .effect, quote := "Die Arbeitnehmerinnen und Arbeitnehmer, die Arbeitgeberinnen und Arbeitgeber sowie ihre Organisationen haben das Recht, sich zum Schutz ihrer Interessen zusammenzuschliessen, Vereinigungen zu bilden …", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "2", kind := .effect, quote := "Streitigkeiten sind nach Möglichkeit durch Verhandlung oder Vermittlung beizulegen.", modelled := false, models := [] },
+      { path := "3", kind := .duty, quote := "Streik und Aussperrung sind zulässig, wenn sie Arbeitsbeziehungen betreffen und wenn keine Verpflichtungen entgegenstehen, den Arbeitsfrieden zu wahren oder Schlichtungsverhandlungen zu führen.", modelled := false, models := [] },
+      { path := "4", kind := .power, quote := "Das Gesetz kann bestimmten Kategorien von Personen den Streik verbieten.", modelled := false, models := [] }] },
+  { art := "29", norms := [
+      { path := "1", kind := .procedure, quote := "Jede Person hat in Verfahren vor Gerichts- und Verwaltungsinstanzen Anspruch auf gleiche und gerechte Behandlung sowie auf Beurteilung innert angemessener Frist.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "2", kind := .right, quote := "Die Parteien haben Anspruch auf rechtliches Gehör.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "3", kind := .right, quote := "Jede Person, die nicht über die erforderlichen Mittel verfügt, hat Anspruch auf unentgeltliche Rechtspflege, wenn ihr Rechtsbegehren nicht aussichtslos erscheint. Soweit es zur Wahrung ihrer Rechte …", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] }] },
+  { art := "29a", norms := [
+      { path := "", kind := .permission, quote := "Jede Person hat bei Rechtsstreitigkeiten Anspruch auf Beurteilung durch eine richterliche Behörde. Bund und Kantone können durch Gesetz die richterliche Beurteilung in Ausnahmefällen ausschliessen.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] }] },
+  { art := "30", norms := [
+      { path := "1", kind := .prohibition, quote := "Jede Person, deren Sache in einem gerichtlichen Verfahren beurteilt werden muss, hat Anspruch auf ein durch Gesetz geschaffenes, zuständiges, unabhängiges und unparteiisches Gericht. Ausnahmegerichte …", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "2", kind := .right, quote := "Jede Person, gegen die eine Zivilklage erhoben wird, hat Anspruch darauf, dass die Sache vom Gericht des Wohnsitzes beurteilt wird. Das Gesetz kann einen anderen Gerichtsstand vorsehen.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "3", kind := .power, quote := "Gerichtsverhandlung und Urteilsverkündung sind öffentlich. Das Gesetz kann Ausnahmen vorsehen.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] }] },
+  { art := "31", norms := [
+      { path := "1", kind := .permission, quote := "Die Freiheit darf einer Person nur in den vom Gesetz selbst vorgesehenen Fällen und nur auf die im Gesetz vorgeschriebene Weise entzogen werden.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "2", kind := .right, quote := "Jede Person, der die Freiheit entzogen wird, hat Anspruch darauf, unverzüglich und in einer ihr verständlichen Sprache über die Gründe des Freiheitsentzugs und über ihre Rechte unterrichtet zu …", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "3", kind := .right, quote := "Jede Person, die in Untersuchungshaft genommen wird, hat Anspruch darauf, unverzüglich einer Richterin oder einem Richter vorgeführt zu werden; die Richterin oder der Richter entscheidet, ob die …", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "4", kind := .effect, quote := "Jede Person, der die Freiheit nicht von einem Gericht entzogen wird, hat das Recht, jederzeit ein Gericht anzurufen. Dieses entscheidet so rasch wie möglich über die Rechtmässigkeit des …", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] }] },
+  { art := "32", norms := [
+      { path := "1", kind := .effect, quote := "Jede Person gilt bis zur rechtskräftigen Verurteilung als unschuldig.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "2", kind := .right, quote := "Jede angeklagte Person hat Anspruch darauf, möglichst rasch und umfassend über die gegen sie erhobenen Beschuldigungen unterrichtet zu werden. Sie muss die Möglichkeit haben, die ihr zustehenden …", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "3", kind := .duty, quote := "Jede verurteilte Person hat das Recht, das Urteil von einem höheren Gericht überprüfen zu lassen. Ausgenommen sind die Fälle, in denen das Bundesgericht als einzige Instanz urteilt.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] }] },
+  { art := "33", norms := [
+      { path := "1", kind := .duty, quote := "Jede Person hat das Recht, Petitionen an Behörden zu richten; es dürfen ihr daraus keine Nachteile erwachsen.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "2", kind := .duty, quote := "Die Behörden haben von Petitionen Kenntnis zu nehmen.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] }] },
+  { art := "34", norms := [
+      { path := "1", kind := .effect, quote := "Die politischen Rechte sind gewährleistet.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "2", kind := .effect, quote := "Die Garantie der politischen Rechte schützt die freie Willensbildung und die unverfälschte Stimmabgabe.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] }] },
+  { art := "36", norms := [
+      { path := "1", kind := .duty, quote := "Einschränkungen von Grundrechten bedürfen einer gesetzlichen Grundlage. Schwerwiegende Einschränkungen müssen im Gesetz selbst vorgesehen sein. Ausgenommen sind Fälle ernster, unmittelbarer und nicht …", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "2", kind := .duty, quote := "Einschränkungen von Grundrechten müssen durch ein öffentliches Interesse oder durch den Schutz von Grundrechten Dritter gerechtfertigt sein.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "3", kind := .duty, quote := "Einschränkungen von Grundrechten müssen verhältnismässig sein.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] },
+      { path := "4", kind := .effect, quote := "Der Kerngehalt der Grundrechte ist unantastbar.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] }] },
   { art := "110", norms := [
       { path := "1", kind := .permission, quote := "Der Bund kann Vorschriften erlassen über:", modelled := false, models := [] },
       { path := "1/a", kind := .permission, quote := "den Schutz der Arbeitnehmerinnen und Arbeitnehmer;", modelled := false, models := [] },
@@ -133,8 +232,8 @@ def BV : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem BV_covers : covers BV.act BV = true := by decide +kernel
 
-/-- 65 of the 93 entries are read by a formal model. -/
-theorem BV_modelled : modelledCount BV = 65 ∧ normCount BV = 93 := by decide +kernel
+/-- 128 of the 162 entries are read by a formal model. -/
+theorem BV_modelled : modelledCount BV = 128 ∧ normCount BV = 162 := by decide +kernel
 
 /-- The rules of the FINMAG articles the meaning layer cites. -/
 def FINMAG : List ArticleNorms := [

@@ -1,5 +1,33 @@
 [
  {
+  "module": "SwissLaw.BV.FundamentalRights",
+  "declaration": "SwissLaw.BV.Rights.LegalPersons",
+  "line": 42,
+  "provisions": [],
+  "reading": "Reading adopted: the text does not say. A legal person bears a right whose content does not presuppose a human being (body, conscience, family, a life to be supported); where a right has both kinds of content, `inPart`. This is the common view in the literature, applied article by article; it is a reading, not a rule of the text.",
+  "review": "not reviewed"
+ },
+ {
+  "module": "SwissLaw.BV.FundamentalRights",
+  "declaration": "SwissLaw.BV.Rights.Restriction.legalBasis",
+  "line": 171,
+  "provisions": [
+   "Art. 36 Abs. 1 BV"
+  ],
+  "reading": "Reading adopted: the exception of the third sentence replaces the legal basis of the first two sentences, and nothing else. A measure taken in such a danger must still meet Abs. 2–4.",
+  "review": "not reviewed"
+ },
+ {
+  "module": "SwissLaw.BV.FundamentalRights",
+  "declaration": "SwissLaw.BV.Rights.Restriction.proportionate",
+  "line": 188,
+  "provisions": [
+   "Art. 36 Abs. 3 BV"
+  ],
+  "reading": "Reading adopted: proportionality has the three parts of the case law of the Federal Supreme Court: suitability, necessity and reasonableness. The text names none of them.",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.BV.Referendum",
   "declaration": "SwissLaw.BV.Enactment.referendum",
   "line": 117,

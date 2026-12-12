@@ -26,6 +26,7 @@ import SwissLaw.Gen.Circulars
 import SwissLaw.BV.Assembly
 import SwissLaw.BV.Cantons
 import SwissLaw.BV.Examples
+import SwissLaw.BV.FundamentalRights
 import SwissLaw.BV.Logic
 import SwissLaw.BV.Majorities
 import SwissLaw.BV.PoliticalRights
