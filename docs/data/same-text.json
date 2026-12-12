@@ -1040,6 +1040,7 @@
 ":"
 ]
 ],
+"numbers": [],
 "a_text": "bei der Aktiengesellschaft und bei der Kommanditaktiengesellschaft die von ihnen auf eigenes Risiko gehaltenen Aktien der Gesellschaft",
 "b_text": "bei der Aktiengesellschaft und bei der Kommanditaktiengesellschaft: die von ihnen auf eigenes Risiko gehaltenen Aktien der Gesellschaft"
 },
@@ -1053,6 +1054,7 @@
 ":"
 ]
 ],
+"numbers": [],
 "a_text": "bei der Aktiengesellschaft und bei der Kommanditaktiengesellschaft die von ihnen auf eigenes Risiko gehaltenen Aktien der Gesellschaft",
 "b_text": "bei der Aktiengesellschaft und bei der Kommanditaktiengesellschaft: die von ihnen auf eigenes Risiko gehaltenen Aktien der Gesellschaft"
 },
@@ -1066,6 +1068,7 @@
 ":"
 ]
 ],
+"numbers": [],
 "a_text": "bei der Gesellschaft mit beschränkter Haftung die von ihr auf eigenes Risiko gehaltenen Stammanteile der Gesellschaft",
 "b_text": "bei der Gesellschaft mit beschränkter Haftung: die von ihr auf eigenes Risiko gehaltenen Stammanteile der Gesellschaft"
 },
@@ -1079,6 +1082,7 @@
 ":"
 ]
 ],
+"numbers": [],
 "a_text": "bei der Gesellschaft mit beschränkter Haftung die von ihr auf eigenes Risiko gehaltenen Stammanteile der Gesellschaft",
 "b_text": "bei der Gesellschaft mit beschränkter Haftung: die von ihr auf eigenes Risiko gehaltenen Stammanteile der Gesellschaft"
 },
@@ -1092,6 +1096,7 @@
 ""
 ]
 ],
+"numbers": [],
 "a_text": "in der Schweiz domizilierte Konzernobergesellschaften einer Finanzgruppe oder eines Finanzkonglomerates",
 "b_text": "in der Schweiz domizilierte Konzernobergesellschaften einer Finanzgruppe oder eines Finanzkonglomerats"
 },
@@ -1105,6 +1110,7 @@
 "s"
 ]
 ],
+"numbers": [],
 "a_text": "seinen Zahlungsverpflichtungen auch beim Ausfall des Teilnehmers, gegenüber dem er die grösste Risikoposition aufweist, unter extremen, aber plausiblen Marktbedingungen in allen Währungen nachzukommen",
 "b_text": "seinen Zahlungsverpflichtungen auch beim Ausfall des Teilnehmers, gegenüber dem es die grösste Risikoposition aufweist, unter extremen, aber plausiblen Marktbedingungen in allen Währungen nachzukommen"
 },
@@ -1122,6 +1128,18 @@
 "3"
 ]
 ],
+"numbers": [
+[
+"citation",
+"3",
+"2"
+],
+[
+"citation",
+"4",
+"3"
+]
+],
 "a_text": "im Fall eines vertraglichen Anlagefonds ohne jederzeitige Rückgabemöglichkeit: am Tag nach dem Tag, an dem die Anteile unter Beachtung der vertraglichen oder reglementarischen Rückgabefristen und Termine zurückgegeben werden können, wenn der Fondsvertrag am 30. Tag nach der Publikation nach Absatz 3 oder der Information nach Absatz 4 gekündigt würde",
 "b_text": "im Fall eines vertraglichen Anlagefonds ohne jederzeitige Rückgabemöglichkeit: am Tag nach dem Tag, an dem die Anteile unter Beachtung der vertraglichen oder reglementarischen Rückgabefristen und Termine zurückgegeben werden können, wenn der Fondsvertrag am 30. Tag nach der Publikation nach Absatz 2 oder der Information nach Absatz 3 gekündigt würde"
 },
@@ -1135,6 +1153,7 @@
 ""
 ]
 ],
+"numbers": [],
 "a_text": "eine Gläubigerversammlung einzusetzen und deren Kompetenzen sowie die für die Beschlussfassung notwendigen Präsenz- und Stimmenquoren festzulegen",
 "b_text": "eine Gläubigerversammlung einzusetzen und deren Kompetenzen sowie die für die Beschlussfassung notwendigen Präsenz- und Stimmquoren festzulegen"
 },
@@ -1144,6 +1163,13 @@
 "ratio": 0.993,
 "diff": [
 [
+"1",
+"2"
+]
+],
+"numbers": [
+[
+"citation",
 "1",
 "2"
 ]
@@ -1161,6 +1187,13 @@
 "9"
 ]
 ],
+"numbers": [
+[
+"citation",
+"11",
+"9"
+]
+],
 "a_text": "Zur Durchsetzung von Artikel 11 Absätze 3 und 5 kann die FINMA das Stimmrecht suspendieren, das an Aktien oder Anteile gebunden ist, die von qualifiziert Beteiligten gehalten werden",
 "b_text": "Zur Durchsetzung von Artikel 9 Absätze 3 und 5 kann die FINMA das Stimmrecht suspendieren, das an Aktien oder Anteile gebunden ist, die von qualifiziert Beteiligten gehalten werden"
 },
@@ -1174,6 +1207,7 @@
 "s"
 ]
 ],
+"numbers": [],
 "a_text": "Er legt seine Finanzmittel ausschliesslich in bar oder in liquiden Finanzinstrumenten mit geringem Markt- und Kreditrisiko an",
 "b_text": "Es legt seine Finanzmittel ausschliesslich in bar oder in liquiden Finanzinstrumenten mit geringem Markt- und Kreditrisiko an"
 },
@@ -1187,6 +1221,7 @@
 ""
 ]
 ],
+"numbers": [],
 "a_text": "Für die Geheimhaltung durch die Prüfgesellschaften gilt Artikel 730b Absatz 2 des Obligationenrechts sinngemäss",
 "b_text": "Für die Geheimhaltung durch die Prüfgesellschaft gilt Artikel 730b Absatz 2 des Obligationenrechts sinngemäss"
 },
@@ -1200,6 +1235,7 @@
 "die "
 ]
 ],
+"numbers": [],
 "a_text": "Übertragung von Forderungen und Verpflichtungen sowie von Sicherheiten in Form von Effekten oder anderen Finanzinstrumenten, einschliesslich Barsicherheiten (ohne Bargeld), deren Wert objektiv bestimmbar ist",
 "b_text": "die Übertragung von Forderungen und Verpflichtungen sowie von Sicherheiten in Form von Effekten oder anderen Finanzinstrumenten, einschliesslich Barsicherheiten (ohne Bargeld), deren Wert objektiv bestimmbar ist"
 },
@@ -1217,6 +1253,7 @@
 "s"
 ]
 ],
+"numbers": [],
 "a_text": "Ist dies unmöglich oder nicht praktikabel, so verwendet er ein Zahlungsmittel, das keine oder nur geringe Kredit- und Liquiditätsrisiken aufweist. Er minimiert und überwacht diese Risiken laufend",
 "b_text": "Ist dies unmöglich oder nicht praktikabel, so verwendet es ein Zahlungsmittel, das keine oder nur geringe Kredit- und Liquiditätsrisiken aufweist. Es minimiert und überwacht diese Risiken laufend"
 },
@@ -1230,6 +1267,7 @@
 "die "
 ]
 ],
+"numbers": [],
 "a_text": "freihändige Verwertung von Sicherheiten in Form von Effekten oder anderen Finanzinstrumenten, einschliesslich Barsicherheiten (ohne Bargeld), deren Wert objektiv bestimmbar ist",
 "b_text": "die freihändige Verwertung von Sicherheiten in Form von Effekten oder anderen Finanzinstrumenten, einschliesslich Barsicherheiten (ohne Bargeld), deren Wert objektiv bestimmbar ist"
 },
@@ -1247,6 +1285,18 @@
 "3"
 ]
 ],
+"numbers": [
+[
+"citation",
+"3",
+"2"
+],
+[
+"citation",
+"4",
+"3"
+]
+],
 "a_text": "im Fall eines vertraglichen Anlagefonds mit jederzeitiger Rückgabemöglichkeit: 30 Tage nach der Publikation nach Absatz 3 oder der Information nach Absatz 4",
 "b_text": "im Fall eines vertraglichen Anlagefonds mit jederzeitiger Rückgabemöglichkeit: 30 Tage nach der Publikation nach Absatz 2 oder der Information nach Absatz 3"
 },
@@ -1260,6 +1310,7 @@
 "ben"
 ]
 ],
+"numbers": [],
 "a_text": "unbefristete Verfügungsmacht über fremde Vermögenswerte hat, die zu einem beliebigen Zeitpunkt 5 Millionen Franken überschreiten",
 "b_text": "unbefristete Verfügungsmacht über fremde Vermögenswerte haben, die zu einem beliebigen Zeitpunkt 5 Millionen Franken überschreiten"
 },
@@ -1277,6 +1328,7 @@
 ""
 ]
 ],
+"numbers": [],
 "a_text": "das Derivat-Geschäft einzig zum Zwecke abgeschlossen wurde, die mit den erworbenen Derivaten oder Anlagen im Zusammenhang stehenden Risiken zu eliminieren",
 "b_text": "das Derivategeschäft einzig zum Zweck abgeschlossen wurde, die mit den erworbenen Derivaten oder Anlagen im Zusammenhang stehenden Risiken zu eliminieren"
 },
@@ -1294,6 +1346,7 @@
 "t"
 ]
 ],
+"numbers": [],
 "a_text": "von der Eidgenössischen Revisionsaufsichtsbehörde als Revisorin nach Artikel 6 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005 zugelassen sind",
 "b_text": "von der Eidgenössischen Revisionsaufsichtsbehörde als Revisorin nach Artikel 6 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005 zugelassen ist"
 },
@@ -1311,6 +1364,7 @@
 "t"
 ]
 ],
+"numbers": [],
 "a_text": "von der Eidgenössischen Revisionsaufsichtsbehörde als Revisorin oder Revisor nach Artikel 5 des Revisionsaufsichtsgesetzes zugelassen sind",
 "b_text": "von der Eidgenössischen Revisionsaufsichtsbehörde als Revisorin oder Revisor nach Artikel 5 des Revisionsaufsichtsgesetzes zugelassen ist"
 },
@@ -1336,6 +1390,7 @@
 ""
 ]
 ],
+"numbers": [],
 "a_text": "ihren Zahlungsverpflichtungen auch beim Ausfall des Teilnehmers, gegenüber dem sie die grösste Risikoposition aufweist, unter extremen, aber plausiblen Marktbedingungen in allen Währungen nachzukommen",
 "b_text": "seinen Zahlungsverpflichtungen auch beim Ausfall des Teilnehmers, gegenüber dem es die grösste Risikoposition aufweist, unter extremen, aber plausiblen Marktbedingungen in allen Währungen nachzukommen"
 },
@@ -1357,6 +1412,7 @@
 ";"
 ]
 ],
+"numbers": [],
 "a_text": "Vorsorgeeinrichtungen und andere Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen (Vorsorgeeinrichtungen), patronale Stiftungen (patronale Wohlfahrtsfonds), Arbeitgeber, die das Vermögen ihrer Vorsorgeeinrichtungen verwalten sowie Arbeitgeber- und Arbeitnehmerverbände, die das Vermögen ihrer Verbandseinrichtungen verwalten",
 "b_text": "Vorsorgeeinrichtungen und andere Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen (Vorsorgeeinrichtungen), sowie patronale Stiftungen (patronale Wohlfahrtsfonds); Arbeitgeber, die das Vermögen ihrer Vorsorgeeinrichtungen verwalten; Arbeitgeber- und Arbeitnehmerverbände, die das Vermögen ihrer Verbandseinrichtungen verwalten"
 },
@@ -1374,6 +1430,7 @@
 " von denen"
 ]
 ],
+"numbers": [],
 "a_text": "sie eine wirtschaftliche Einheit bilden oder aufgrund anderer Umstände anzunehmen ist, dass ein oder mehrere der Einzelaufsicht unterstehende Unternehmen rechtlich verpflichtet oder faktisch gezwungen sind, Gruppengesellschaften beizustehen",
 "b_text": "die eine wirtschaftliche Einheit bilden oder von denen aufgrund anderer Umstände anzunehmen ist, dass ein oder mehrere der Einzelaufsicht unterstehende Unternehmen rechtlich verpflichtet oder faktisch gezwungen sind, Gruppengesellschaften beizustehen"
 },
@@ -1391,6 +1448,7 @@
 " von denen"
 ]
 ],
+"numbers": [],
 "a_text": "sie eine wirtschaftliche Einheit bilden oder aufgrund anderer Umstände anzunehmen ist, dass ein oder mehrere der Einzelaufsicht unterstehende Unternehmen rechtlich verpflichtet oder faktisch gezwungen sind, Gruppengesellschaften beizustehen",
 "b_text": "die eine wirtschaftliche Einheit bilden oder von denen aufgrund anderer Umstände anzunehmen ist, dass ein oder mehrere der Einzelaufsicht unterstehende Unternehmen rechtlich verpflichtet oder faktisch gezwungen sind, Gruppengesellschaften beizustehen"
 },
@@ -1404,6 +1462,7 @@
 "Sie müssen "
 ]
 ],
+"numbers": [],
 "a_text": "ihre Jahresrechnung und gegebenenfalls ihre Konzernrechnung von einem staatlich beaufsichtigten Revisionsunternehmen nach den Grundsätzen der ordentlichen Revision des Obligationenrechts (OR) prüfen lassen",
 "b_text": "Sie müssen ihre Jahresrechnung und gegebenenfalls ihre Konzernrechnung von einem staatlich beaufsichtigten Revisionsunternehmen nach den Grundsätzen der ordentlichen Revision des Obligationenrechts (OR) prüfen lassen"
 },
@@ -1429,6 +1488,7 @@
 "en"
 ]
 ],
+"numbers": [],
 "a_text": "pro Kalenderjahr mit mehr als 20 Vertragsparteien Geschäftsbeziehungen aufnimmt, die sich nicht auf eine einmalige Tätigkeit beschränken, oder pro Kalenderjahr mindestens 20 solche Beziehungen unterhält",
 "b_text": "pro Kalenderjahr mit mehr als 20 Vertragsparteien Geschäftsbeziehungen aufnehmen, die sich nicht auf eine einmalige Tätigkeit beschränken, oder pro Kalenderjahr mindestens 20 solche Beziehungen unterhalten"
 },
@@ -1442,6 +1502,7 @@
 " (ZGB)"
 ]
 ],
+"numbers": [],
 "a_text": "Nacherbinnen und -erben und Nachvermächtnisnehmerinnen und -nehmer nach Artikel 488 des Zivilgesetzbuches",
 "b_text": "Nacherbinnen und -erben und Nachvermächtnisnehmerinnen und -nehmer nach Artikel 488 des Zivilgesetzbuches (ZGB)"
 },
@@ -1455,6 +1516,7 @@
 " (ZGB)"
 ]
 ],
+"numbers": [],
 "a_text": "Nacherbinnen und -erben und Nachvermächtnisnehmerinnen und -nehmer nach Artikel 488 des Zivilgesetzbuches",
 "b_text": "Nacherbinnen und -erben und Nachvermächtnisnehmerinnen und -nehmer nach Artikel 488 des Zivilgesetzbuches (ZGB)"
 },
@@ -1472,6 +1534,7 @@
 ""
 ]
 ],
+"numbers": [],
 "a_text": "bei DLT-Handelssystemen, die Dienstleistungen nach Artikel 73a Absatz 1 Buchstabe b oder c FinfraG erbringen",
 "b_text": "für DLT-Handelssysteme, die Dienstleistungen nach Artikel 73a Absatz 1 Buchstabe b oder c FinfraG erbringen"
 },
@@ -1483,6 +1546,13 @@
 [
 "",
 "nach Artikel 42 "
+]
+],
+"numbers": [
+[
+"citation",
+"",
+"nach Artikel 42"
 ]
 ],
 "a_text": "Die FINMA kann Personengesellschaften gestatten, anstelle des Mindestkapitals eine Sicherheit, namentlich eine Bankgarantie oder eine Bareinlage, auf einem Sperrkonto bei einer Bank zu hinterlegen, die dem Mindestkapital entspricht",
@@ -1506,6 +1576,7 @@
 "rier"
 ]
 ],
+"numbers": [],
 "a_text": "das einbezahlte Aktien- und Partizipationskapital bei der Aktien- und der Kommanditaktiengesellschaft und das Stammkapital bei der Gesellschaft mit beschränkter Haftung",
 "b_text": "das liberierte Aktien- und Partizipationskapital bei der Aktien- und der Kommanditaktiengesellschaft und das Stammkapital bei der Gesellschaft mit beschränkter Haftung"
 },
@@ -1519,6 +1590,13 @@
 "nach"
 ],
 [
+"2",
+"3"
+]
+],
+"numbers": [
+[
+"citation",
 "2",
 "3"
 ]
@@ -1552,6 +1630,7 @@
 "r"
 ]
 ],
+"numbers": [],
 "a_text": "Die an einem Finanzinstitut qualifiziert Beteiligten müssen ebenfalls einen guten Ruf geniessen und gewährleisten, dass sich ihr Einfluss nicht zum Schaden einer umsichtigen und soliden Geschäftstätigkeit auswirkt",
 "b_text": "Die an einer Finanzmarktinfrastruktur qualifiziert Beteiligten müssen ebenfalls einen guten Ruf geniessen und gewährleisten, dass sich ihr Einfluss nicht zum Schaden einer umsichtigen und soliden Geschäftstätigkeit auswirkt"
 },
@@ -1569,6 +1648,7 @@
 ""
 ]
 ],
+"numbers": [],
 "a_text": "Die systemrelevante Bank reicht der FINMA jährlich bis zum Ende des zweiten Quartals den Stabilisierungsplan und die für den Abwicklungsplan erforderlichen Informationen ein. Dieselben Dokumente sind auch einzureichen, wenn Veränderungen ihre Überarbeitung notwendig machen oder wenn die FINMA dies verlangt",
 "b_text": "Sie reicht der FINMA jährlich bis zum Ende des zweiten Quartals den Stabilisierungsplan und die für den Abwicklungsplan erforderlichen Informationen ein. Dieselben Dokumente sind auch einzureichen, wenn Veränderungen ihre Überarbeitung notwendig machen oder wenn die FINMA dies verlangt"
 },
@@ -1590,6 +1670,7 @@
 "n"
 ]
 ],
+"numbers": [],
 "a_text": "Sie legt ihre Finanzmittel ausschliesslich in bar oder in liquiden Finanzinstrumenten mit geringem Markt- und Kreditrisiko an",
 "b_text": "Es legt seine Finanzmittel ausschliesslich in bar oder in liquiden Finanzinstrumenten mit geringem Markt- und Kreditrisiko an"
 },
@@ -1611,6 +1692,7 @@
 "ein"
 ]
 ],
+"numbers": [],
 "a_text": "sie im Falle der Liquidation, des Konkurses oder des Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen",
 "b_text": "sie im Falle einer Liquidation, eines Konkurses oder eines Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen"
 },
@@ -1632,6 +1714,7 @@
 "ein"
 ]
 ],
+"numbers": [],
 "a_text": "sie im Falle der Liquidation, des Konkurses oder des Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen",
 "b_text": "sie im Falle einer Liquidation, eines Konkurses oder eines Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen"
 },
@@ -1653,6 +1736,7 @@
 "ein"
 ]
 ],
+"numbers": [],
 "a_text": "sie im Falle der Liquidation, des Konkurses oder des Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen",
 "b_text": "sie im Falle einer Liquidation, eines Konkurses oder eines Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen"
 },
@@ -1682,6 +1766,7 @@
 ""
 ]
 ],
+"numbers": [],
 "a_text": "sie im Falle der Liquidation, des Konkurses oder des Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen",
 "b_text": "im Fall der Liquidation, des Konkurses oder des Nachlassvertrages den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen"
 },
@@ -1707,6 +1792,7 @@
 ""
 ]
 ],
+"numbers": [],
 "a_text": "Für die Prüfberichte zur Rechnungsprüfung gelten die Bestimmungen für die ordentliche Prüfung nach OR sinngemäss",
 "b_text": "Für den Bericht zur Rechnungsprüfung gelten die Bestimmungen für die ordentliche Prüfung nach OR sinngemäss"
 },
@@ -1736,6 +1822,7 @@
 "r"
 ]
 ],
+"numbers": [],
 "a_text": "Die mit der Verwaltung und Geschäftsführung des Finanzinstituts betrauten Personen müssen zudem einen guten Ruf geniessen und die für die Funktion erforderlichen fachlichen Qualifikationen aufweisen",
 "b_text": "Die mit der Verwaltung und Geschäftsführung der Finanzmarktinfrastruktur betrauten Personen müssen zudem einen guten Ruf geniessen und die für die Funktion erforderlichen fachlichen Qualifikationen aufweisen"
 },
@@ -1757,6 +1844,7 @@
 "tinfrastruktur"
 ]
 ],
+"numbers": [],
 "a_text": "Die interne Dokumentation der Bank über die Beschlussfassung und Überwachung der mit Risiko verbundenen Geschäfte ist so auszugestalten, dass sie der Prüfgesellschaft erlaubt, sich ein zuverlässiges Urteil über die Geschäftstätigkeit zu bilden",
 "b_text": "Die interne Dokumentation der Finanzmarktinfrastruktur über die Beschlussfassung und Überwachung der mit Risiko verbundenen Geschäfte ist so auszugestalten, dass sie der Prüfgesellschaft erlaubt, sich ein zuverlässiges Urteil über die Geschäftstätigkeit zu bilden"
 },
@@ -1778,6 +1866,7 @@
 "s"
 ]
 ],
+"numbers": [],
 "a_text": "Sind sämtliche Aktiven verwertet und alle die Feststellung der Aktiv- und Passiv-masse betreffenden Prozesse erledigt, so erstellen die Konkursliquidatoren die abschliessende Verteilungsliste sowie die Schlussrechnung und unterbreiten beide der FINMA zur Genehmigung. Prozesse aus Abtretung von Rechtsansprüchen nach Artikel 260 SchKG bleiben unberücksichtigt",
 "b_text": "Sind sämtliche Aktiven verwertet und alle die Feststellung der Aktiv- und Passiv-masse betreffenden Prozesse erledigt, so erstellen die Konkursliquidatorinnen oder Konkursliquidatoren die abschliessende Verteilungsliste sowie die Schlussrechnung und unterbreiten diese der FINMA zur Genehmigung. Prozesse aus Abtretung von Rechtsansprüchen nach Artikel 260 SchKG bleiben unberücksichtigt"
 },
@@ -1791,6 +1880,7 @@
 "Aktien, d"
 ]
 ],
+"numbers": [],
 "a_text": "sie an einer Börse oder an einem anderen geregelten, dem Publikum offen stehenden Markt gehandelt werden",
 "b_text": "Aktien, die an einer Börse oder an einem anderen geregelten, dem Publikum offen stehenden Markt gehandelt werden"
 },
@@ -1820,6 +1910,7 @@
 "r"
 ]
 ],
+"numbers": [],
 "a_text": "Die mit der Geschäftsführung des Finanzinstituts betrauten Personen müssen an einem Ort Wohnsitz haben, von dem aus sie die Geschäftsführung tatsächlich ausüben können",
 "b_text": "Die mit der Geschäftsführung der Finanzmarktinfrastruktur betrauten Personen müssen an einem Ort Wohnsitz haben, von dem aus sie die Geschäftsführung tatsächlich ausüben können"
 },
@@ -1833,6 +1924,7 @@
 ""
 ]
 ],
+"numbers": [],
 "a_text": "Wird eine vollstreckbare Verfügung der FINMA nach vorgängiger Mahnung innert der angesetzten Frist nicht befolgt, so kann die FINMA auf Kosten der säumigen Partei die angeordnete Handlung selber vornehmen oder vornehmen lassen",
 "b_text": "Wird eine vollstreckbare Verfügung der FINMA nach vorgängiger Mahnung innert der angesetzten Frist nicht befolgt, so kann die FINMA auf Kosten der säumigen Partei die angeordnete Handlung selber vornehmen"
 },
@@ -1846,6 +1938,7 @@
 ""
 ]
 ],
+"numbers": [],
 "a_text": "Der Prüfbericht über die ergänzende Prüfung muss die Resultate der Prüfung umfassend, eindeutig und objektiv darstellen. Die leitende Prüferin oder der leitende Prüfer sowie eine weitere Prüferin oder ein weiterer Prüfer mit Zeichnungsberechtigung bestätigen dies mit ihren Unterschriften",
 "b_text": "Der Prüfbericht muss die Resultate der Prüfung umfassend, eindeutig und objektiv darstellen. Die leitende Prüferin oder der leitende Prüfer sowie eine weitere Prüferin oder ein weiterer Prüfer mit Zeichnungsberechtigung bestätigen dies mit ihren Unterschriften"
 },
@@ -1867,6 +1960,7 @@
 "an"
 ]
 ],
+"numbers": [],
 "a_text": "Die Kapitalkonten und die Guthaben der unbeschränkt haftenden Gesellschafterinnen und Gesellschafter können nur dem Kapital zugerechnet werden, sofern aus einer Erklärung hervorgeht, dass",
 "b_text": "Die Kapitalkonten und die Guthaben der unbeschränkt haftenden Gesellschafterinnen und Gesellschafter können nur an das Mindestkapital angerechnet werden, sofern aus einer Erklärung hervorgeht, dass"
 },
@@ -1888,6 +1982,7 @@
 "an"
 ]
 ],
+"numbers": [],
 "a_text": "Die Kapitalkonten und die Guthaben der unbeschränkt haftenden Gesellschafterinnen und Gesellschafter können nur dem Kapital zugerechnet werden, sofern aus einer Erklärung hervorgeht, dass",
 "b_text": "Die Kapitalkonten und die Guthaben der unbeschränkt haftenden Gesellschafterinnen und Gesellschafter können nur an das Mindestkapital angerechnet werden, sofern aus einer Erklärung hervorgeht, dass"
 },
@@ -1909,6 +2004,13 @@
 "14"
 ]
 ],
+"numbers": [
+[
+"citation",
+"den Artikeln 22b und 22c,",
+"Artikel 14,"
+]
+],
 "a_text": "Weiterbildungen nach den Artikeln 22b und 22c, einschliesslich solcher unter Nutzung neuer Informationstechnologien und Fernkurse, müssen mindestens folgende Kriterien erfüllen",
 "b_text": "Weiterbildungen nach Artikel 14, einschliesslich solcher unter Nutzung neuer Informationstechnologien und Fernkurse, müssen mindestens folgende Kriterien erfüllen"
 },
@@ -1926,6 +2028,7 @@
 "cht"
 ]
 ],
+"numbers": [],
 "a_text": "Lässt sich der Umfang der einzuziehenden Vermögenswerte nicht oder nur mit unverhältnismässigem Aufwand ermitteln, so kann die FINMA ihn schätzen",
 "b_text": "Lässt sich der Umfang der einzuziehenden Vermögenswerte nicht oder nur mit unverhältnismässigem Aufwand ermitteln, so kann das Gericht ihn schätzen"
 },
@@ -1943,6 +2046,7 @@
 " oder DLT-Handelssystem"
 ]
 ],
+"numbers": [],
 "a_text": "Geschäfte in Effekten, die an einem Handelsplatz in der Schweiz zum Handel zugelassen sind, und in daraus abgeleiteten Derivaten, sofern dem Handelsplatz die zu meldenden Tatsachen gestützt auf eine Vereinbarung nach Artikel 32 Absatz 3 FinfraG oder im Rahmen eines Informationsaustausches zwischen der FINMA und der zuständigen ausländischen Aufsichtsbehörde regelmässig mitgeteilt werden, wenn",
 "b_text": "Geschäfte in Effekten, die an einem Handelsplatz oder DLT-Handelssystem in der Schweiz zum Handel zugelassen sind, und in daraus abgeleiteten Derivaten, sofern dem Handelsplatz oder DLT-Handelssystem die zu meldenden Tatsachen gestützt auf eine Vereinbarung nach Artikel 32 Absatz 3 FinfraG oder im Rahmen eines Informationsaustausches zwischen der FINMA und der zuständigen ausländischen Aufsichtsbehörde regelmässig mitgeteilt werden, wenn"
 },
@@ -1974,6 +2078,13 @@
 [
 "l 24a GwG",
 "n"
+]
+],
+"numbers": [
+[
+"citation",
+"nach Artikel 24a GwG",
+"im Bereich der Aufsichtsorganisationen"
 ]
 ],
 "a_text": "Eine Prüfgesellschaft ist für die Haftungsrisiken ausreichend versichert, wenn sie zur Deckung ihrer Haftpflicht aus Prüfungen nach Artikel 24a GwG über eine Versicherung für Vermögensschäden oder über eine gleichwertige finanzielle Sicherheit verfügt. Die Deckungssumme, die für alle Schadenfälle eines Jahres zur Verfügung steht, muss mindestens 250 000 Franken betragen",
@@ -2009,6 +2120,23 @@
 "en"
 ]
 ],
+"numbers": [
+[
+"citation",
+"5 erfolgen,",
+"4 in Kraft treten,"
+],
+[
+"citation",
+"3",
+"2"
+],
+[
+"citation",
+"4",
+"3"
+]
+],
 "a_text": "Dauert die vertragliche oder reglementarische Kündigungsfrist länger als 30 Tage, so kann der Vollzug früher als nach Absatz 5 erfolgen, wenn sämtliche Anlegerinnen und Anleger schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, zustimmen, frühestens aber 30 Tage nach der Publikation nach Absatz 3 oder der Information nach Absatz 4",
 "b_text": "Dauert die vertragliche oder reglementarische Kündigungsfrist länger als 30 Tage, so können die Änderungen früher als nach Absatz 4 in Kraft treten, wenn sämtliche Anlegerinnen und Anleger schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, zustimmen, frühestens aber 30 Tage nach der Publikation nach Absatz 2 oder der Information nach Absatz 3"
 },
@@ -2034,6 +2162,7 @@
 "r"
 ]
 ],
+"numbers": [],
 "a_text": "Das ausländische Finanzinstitut darf die Zweigniederlassung erst zur Eintragung ins Handelsregister anmelden, wenn ihm die FINMA die Bewilligung zu ihrer Errichtung erteilt hat",
 "b_text": "Die ausländische Bank darf die Zweigniederlassung erst zur Eintragung ins Handelsregister anmelden, wenn ihr die FINMA die Bewilligung zu ihrer Errichtung erteilt hat"
 },
@@ -2067,6 +2196,7 @@
 ""
 ]
 ],
+"numbers": [],
 "a_text": "Die Meldung, die eine Finanzmarktinfrastruktur der FINMA machen muss, bevor sie im Ausland tätig wird, muss alle zur Beurteilung der Tätigkeit nötigen Angaben und Unterlagen enthalten, namentlich",
 "b_text": "Die Meldung, die ein Finanzinstitut der FINMA machen muss, bevor es im Ausland tätig wird, muss alle zur Beurteilung der Tätigkeit nötigen Angaben und Unterlagen enthalten, namentlich"
 },
@@ -2088,6 +2218,7 @@
 "e kein"
 ]
 ],
+"numbers": [],
 "a_text": "bei DLT-Handelssystemen, die Dienstleistungen nach Artikel 73a Absatz 1 Buchstabe b oder c FinfraG erbringen",
 "b_text": "für DLT-Handelssysteme, die keine Dienstleistungen nach Artikel 73a Absatz 1 Buchstabe b oder c FinfraG erbringen"
 },
@@ -2113,6 +2244,7 @@
 " im Einzelfall"
 ]
 ],
+"numbers": [],
 "a_text": "Der Bundesrat kann für ausländische kollektive Anlagen ein vereinfachtes und beschleunigtes Genehmigungsverfahren vorsehen, sofern solche Anlagen bereits von einer ausländischen Aufsichtsbehörde genehmigt wurden und das Gegenrecht gewährleistet ist",
 "b_text": "Die FINMA kann im Einzelfall für ausländische kollektive Anlagen ein vereinfachtes und beschleunigtes Genehmigungsverfahren vorsehen, sofern solche Anlagen bereits von einer ausländischen Aufsichtsbehörde genehmigt wurden und das Gegenrecht gewährleistet ist"
 },
@@ -2130,6 +2262,7 @@
 ""
 ]
 ],
+"numbers": [],
 "a_text": "Die Meldepflicht gilt sowohl für Geschäfte, die auf eigene Rechnung, als auch auf Rechnung der Kundinnen und Kunden getätigt werden",
 "b_text": "Sie gilt sowohl für Geschäfte, die auf eigene Rechnung, als auch auf Rechnung der Kundinnen und Kunden getätigt werden"
 },
@@ -2163,6 +2296,7 @@
 "B"
 ]
 ],
+"numbers": [],
 "a_text": "Zweigniederlassungen können ihre Jahresrechnungen und Zwischenabschlüsse nach den Vorschriften erstellen, die auf das ausländische Finanzinstitut Anwendung finden, soweit sie den internationalen Standards zur Rechnungslegung genügen",
 "b_text": "Die Zweigniederlassung kann ihre Jahresrechnungen und Zwischenabschlüsse nach den Vorschriften erstellen, die auf die ausländische Bank Anwendung finden, soweit sie den internationalen Standards zur Rechnungslegung genügen"
 },
@@ -2180,6 +2314,7 @@
 " des Finanzinstituts"
 ]
 ],
+"numbers": [],
 "a_text": "Die mit der Verwaltung und der Geschäftsführung betrauten Personen müssen zudem einen guten Ruf geniessen und die für die Funktion erforderlichen fachlichen Qualifikationen aufweisen",
 "b_text": "Die mit der Verwaltung und Geschäftsführung des Finanzinstituts betrauten Personen müssen zudem einen guten Ruf geniessen und die für die Funktion erforderlichen fachlichen Qualifikationen aufweisen"
 },
@@ -2193,6 +2328,7 @@
 " des Finanzinstituts"
 ]
 ],
+"numbers": [],
 "a_text": "Die mit der Geschäftsführung betrauten Personen müssen an einem Ort Wohnsitz haben, von dem aus sie die Geschäftsführung tatsächlich ausüben können",
 "b_text": "Die mit der Geschäftsführung des Finanzinstituts betrauten Personen müssen an einem Ort Wohnsitz haben, von dem aus sie die Geschäftsführung tatsächlich ausüben können"
 },
@@ -2226,6 +2362,7 @@
 "r"
 ]
 ],
+"numbers": [],
 "a_text": "Jede Person hat der FINMA Meldung zu erstatten, bevor sie direkt oder indirekt eine qualifizierte Beteiligung nach Absatz 4 an einem Finanzinstitut erwirbt oder veräussert. Diese Meldepflicht besteht auch, wenn eine qualifizierte Beteiligung so vergrössert oder verkleinert wird, dass die Schwellen von 20, 33 oder 50 Prozent des Kapitals oder der Stimmen erreicht, über- oder unterschritten werden",
 "b_text": "Jede Person hat der FINMA Meldung zu erstatten, bevor sie direkt oder indirekt eine qualifizierte Beteiligung nach Absatz 4 an einer nach schweizerischem Recht organisierten Finanzmarktinfrastruktur erwirbt oder veräussert. Diese Meldepflicht besteht auch, wenn eine qualifizierte Beteiligung so vergrössert oder verkleinert wird, dass die Schwellen von 20, 33 oder 50 Prozent des Kapitals oder der Stimmen erreicht, über- oder unterschritten werden"
 },
@@ -2251,6 +2388,7 @@
 ""
 ]
 ],
+"numbers": [],
 "a_text": "Die Erklärung nach Absatz 3 ist unwiderruflich. Sie ist schriftlich oder in anderer Form, die den Nachweis durch Text ermöglicht, abzugeben und bei einer zugelassenen Prüfgesellschaft zu hinterlegen",
 "b_text": "Die Erklärung nach Absatz 3 ist unwiderruflich. Sie ist schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, abzugeben und bei der Prüfgesellschaft zu hinterlegen"
 },
@@ -2264,6 +2402,7 @@
 "die ausländische Bank "
 ]
 ],
+"numbers": [],
 "a_text": "hinreichend organisiert ist und über genügend finanzielle Mittel und qualifiziertes Personal verfügt, um in der Schweiz eine Zweigniederlassung zu betreiben",
 "b_text": "die ausländische Bank hinreichend organisiert ist und über genügend finanzielle Mittel und qualifiziertes Personal verfügt, um in der Schweiz eine Zweigniederlassung zu betreiben"
 },
@@ -2285,6 +2424,7 @@
 "k"
 ]
 ],
+"numbers": [],
 "a_text": "anzunehmen ist, dass das ausländische Finanzinstitut rechtlich verpflichtet oder faktisch gezwungen ist, einem solchen Unternehmen beizustehen",
 "b_text": "anzunehmen ist, dass die ausländische Bank rechtlich verpflichtet oder faktisch gezwungen ist, einem solchen Unternehmen beizustehen"
 },
@@ -2298,6 +2438,7 @@
 "oder DLT-Handelssystem "
 ]
 ],
+"numbers": [],
 "a_text": "Die Aufzeichnungspflicht gilt auch für Aufträge und Geschäfte in Derivaten, die aus Effekten abgeleitet werden, die an einem Handelsplatz zum Handel zugelassen sind",
 "b_text": "Die Aufzeichnungspflicht gilt auch für Aufträge und Geschäfte in Derivaten, die aus Effekten abgeleitet werden, die an einem Handelsplatz oder DLT-Handelssystem zum Handel zugelassen sind"
 },
@@ -2311,6 +2452,7 @@
 "SICAV"
 ]
 ],
+"numbers": [],
 "a_text": "Die geschäftsführenden Personen der Fondsleitung und der Depotbank müssen von der jeweils anderen Gesellschaft unabhängig sein",
 "b_text": "Die geschäftsführenden Personen der SICAV und der Depotbank müssen von der jeweils anderen Gesellschaft unabhängig sein"
 },
@@ -2340,6 +2482,7 @@
 ""
 ]
 ],
+"numbers": [],
 "a_text": "Bei Sacheinlagegründungen sind der Wert der eingebrachten Aktiven und der Umfang der Passiven durch eine zugelassene Prüfgesellschaft zu überprüfen. Dies gilt auch bei der Umwandlung eines bestehenden Unternehmens in eine Finanzmarktinfrastruktur",
 "b_text": "Bei Sacheinlagegründungen sind der Wert der eingebrachten Aktiven und der Umfang der Passiven durch eine zugelassene Prüfgesellschaft zu überprüfen. Dies gilt auch bei der Umwandlung eines bestehenden Unternehmens in ein Wertpapierhaus"
 },
@@ -2373,6 +2516,7 @@
 "r"
 ]
 ],
+"numbers": [],
 "a_text": "Die Prüfgesellschaft muss den Kurzbericht rechtzeitig vor Publikation des Jahresberichts erstatten. Er ist von der zuständigen leitenden Prüferin oder dem zuständigen leitenden Prüfer und einer oder einem weiteren zeichnungsberechtigten Mitarbeitenden der Prüfgesellschaft zu unterzeichnen",
 "b_text": "Die Prüfgesellschaft erstattet die Kurzberichte rechtzeitig vor Publikation der Jahresberichte. Sie sind von der zuständigen leitenden Prüferin oder vom zuständigen leitenden Prüfer und einer oder einem weiteren zeichnungsberechtigten Mitarbeitenden der Prüfgesellschaft zu unterzeichnen"
 },
@@ -2394,6 +2538,7 @@
 "zinstituts"
 ]
 ],
+"numbers": [],
 "a_text": "Die Vertretung einer ausländischen Bank, die Finanzdienstleistungen nach Artikel 3 Buchstabe c FIDLEG erbringt, muss",
 "b_text": "Die Vertretung eines ausländischen Finanzinstituts, die Finanzdienstleistungen nach Artikel 3 Buchstabe c FIDLEG erbringt, muss"
 },
@@ -2411,6 +2556,7 @@
 ", der BankV"
 ]
 ],
+"numbers": [],
 "a_text": "Diese Zweigniederlassungen müssen die Voraussetzungen des FINIG und dieser Verordnung gemeinsam erfüllen. Es genügt ein Prüfbericht",
 "b_text": "Diese Zweigniederlassungen müssen die Voraussetzungen des BankG, der BankV und dieser Verordnung gemeinsam erfüllen. Es genügt ein Prüfbericht"
 },
@@ -2432,6 +2578,7 @@
 "tinfrastruktur"
 ]
 ],
+"numbers": [],
 "a_text": "Die Bank muss ihren Geschäftsbereich in den Statuten, den Gesellschaftsverträgen oder den Reglementen sachlich und geografisch genau umschreiben",
 "b_text": "Die Finanzmarktinfrastruktur muss ihren Geschäftsbereich in den Statuten, den Gesellschaftsverträgen oder den Reglementen sachlich und geografisch genau umschreiben"
 },
@@ -2449,6 +2596,7 @@
 "es"
 ]
 ],
+"numbers": [],
 "a_text": "Die Anordnung der Konkursliquidation hat die Wirkungen einer Konkurseröffnung nach den Artikeln 197-220 SchKG",
 "b_text": "Die Anordnung des Konkurses hat die Wirkungen einer Konkurseröffnung nach den Artikeln 197-220 SchKG"
 },
@@ -2462,6 +2610,7 @@
 ""
 ]
 ],
+"numbers": [],
 "a_text": "der Finanzintermediär eine Unternehmensgrösse von fünf oder weniger Vollzeitstellen oder einen jährlichen Bruttoertrag von weniger als 2 Millionen Franken aufweist",
 "b_text": "eine Unternehmensgrösse von fünf oder weniger Vollzeitstellen oder einen jährlichen Bruttoertrag von weniger als 2 Millionen Franken aufweist"
 },
@@ -2475,6 +2624,7 @@
 "oder DLT-Handelssystem "
 ]
 ],
+"numbers": [],
 "a_text": "Die Meldepflicht gilt auch für Geschäfte in Derivaten, die aus Effekten abgeleitet werden, die an einem Handelsplatz zum Handel zugelassen sind",
 "b_text": "Die Meldepflicht gilt auch für Geschäfte in Derivaten, die aus Effekten abgeleitet werden, die an einem Handelsplatz oder DLT-Handelssystem zum Handel zugelassen sind"
 },
@@ -2504,6 +2654,7 @@
 "ein"
 ]
 ],
+"numbers": [],
 "a_text": "sie im Falle der Liquidation, des Konkurses oder des Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen",
 "b_text": "die Darlehen im Falle einer Liquidation, eines Konkurses oder eines Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen"
 },
@@ -2533,6 +2684,7 @@
 "ein"
 ]
 ],
+"numbers": [],
 "a_text": "sie im Falle der Liquidation, des Konkurses oder des Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen",
 "b_text": "die Darlehen im Falle einer Liquidation, eines Konkurses oder eines Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen"
 },
@@ -2562,6 +2714,7 @@
 "ein"
 ]
 ],
+"numbers": [],
 "a_text": "sie im Falle der Liquidation, des Konkurses oder des Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen",
 "b_text": "die Darlehen im Falle einer Liquidation, eines Konkurses oder eines Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen"
 },
@@ -2579,6 +2732,7 @@
 ""
 ]
 ],
+"numbers": [],
 "a_text": "Die FINMA kann Einheiten, die zwar systemrelevante Funktionen ausüben, deren direkter Anteil an den inländischen systemrelevanten Funktionen der Finanzgruppe insgesamt fünf Prozent aber nicht übersteigt oder deren Bedeutung für die Fortführung der inländischen systemrelevanten Funktionen der Finanzgruppe auf andere Weise gering ist, im Einzelfall ausnehmen",
 "b_text": "Die FINMA kann Einheiten, deren direkter Anteil an den inländischen systemrelevanten Funktionen der Finanzgruppe insgesamt fünf Prozent nicht übersteigt oder deren Bedeutung für die Fortführung der inländischen systemrelevanten Funktionen der Finanzgruppe auf andere Weise gering ist, im Einzelfall ausnehmen"
 },
@@ -2590,6 +2744,13 @@
 [
 "",
 " Artikel 179octies sowie"
+]
+],
+"numbers": [
+[
+"citation",
+"",
+"Artikel 179octies sowie"
 ]
 ],
 "a_text": "Vorbehalten bleiben die eidgenössischen und kantonalen Bestimmungen über die Zeugnispflicht und über die Auskunftspflicht gegenüber einer Behörde",
@@ -2605,6 +2766,13 @@
 " Artikel 179octies sowie"
 ]
 ],
+"numbers": [
+[
+"citation",
+"",
+"Artikel 179octies sowie"
+]
+],
 "a_text": "Vorbehalten bleiben die eidgenössischen und kantonalen Bestimmungen über die Zeugnispflicht und über die Auskunftspflicht gegenüber einer Behörde",
 "b_text": "Vorbehalten bleiben Artikel 179octies sowie die eidgenössischen und kantonalen Bestimmungen über die Zeugnispflicht und über die Auskunftspflicht gegenüber einer Behörde"
 },
@@ -2616,6 +2784,13 @@
 [
 "",
 " Artikel 179octies sowie"
+]
+],
+"numbers": [
+[
+"citation",
+"",
+"Artikel 179octies sowie"
 ]
 ],
 "a_text": "Vorbehalten bleiben die eidgenössischen und kantonalen Bestimmungen über die Zeugnispflicht und über die Auskunftspflicht gegenüber einer Behörde",
@@ -2631,6 +2806,7 @@
 " am Finanzinstitut oder"
 ]
 ],
+"numbers": [],
 "a_text": "Angaben über Nationalität, Wohnsitz, qualifizierte Beteiligungen an anderen Gesellschaften und hängige Gerichts- und Verwaltungsverfahren",
 "b_text": "Angaben über Nationalität, Wohnsitz, qualifizierte Beteiligungen am Finanzinstitut oder an anderen Gesellschaften und hängige Gerichts- und Verwaltungsverfahren"
 },
@@ -2644,6 +2820,7 @@
 " am Finanzinstitut oder"
 ]
 ],
+"numbers": [],
 "a_text": "Angaben über Nationalität, Wohnsitz, qualifizierte Beteiligungen an anderen Gesellschaften und hängige Gerichts- und Verwaltungsverfahren",
 "b_text": "Angaben über Nationalität, Wohnsitz, qualifizierte Beteiligungen am Finanzinstitut oder an anderen Gesellschaften und hängige Gerichts- und Verwaltungsverfahren"
 },
@@ -2657,6 +2834,7 @@
 " am Finanzinstitut oder"
 ]
 ],
+"numbers": [],
 "a_text": "Angaben über Nationalität, Wohnsitz, qualifizierte Beteiligungen an anderen Gesellschaften und hängige Gerichts- und Verwaltungsverfahren",
 "b_text": "Angaben über Nationalität, Wohnsitz, qualifizierte Beteiligungen am Finanzinstitut oder an anderen Gesellschaften und hängige Gerichts- und Verwaltungsverfahren"
 },
@@ -2678,6 +2856,7 @@
 ""
 ]
 ],
+"numbers": [],
 "a_text": "unbefristete Verfügungsmacht über fremde Vermögenswerte hat, die zu einem beliebigen Zeitpunkt 5 Millionen Franken überschreiten",
 "b_text": "unbefristete Verfügungsmacht über fremde DLT-Effekten hat, die zu einem beliebigen Zeitpunkt 5 Millionen Franken überschreiten"
 },
@@ -2707,6 +2886,7 @@
 ""
 ]
 ],
+"numbers": [],
 "a_text": "Die Banken, Finanzgruppen und Finanzkonglomerate haben eine von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9a Absatz 1 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005 zugelassene Prüfgesellschaft mit einer Prüfung nach Artikel 24 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007 zu beauftragen",
 "b_text": "Die Pfandbriefzentralen haben eine von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9a Absatz 1 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005 zugelassene Prüfgesellschaft mit einer Prüfung nach Artikel 24 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007 zu beauftragen"
 },
@@ -2740,6 +2920,7 @@
 "tr"
 ]
 ],
+"numbers": [],
 "a_text": "sie im Falle einer Liquidation, eines Konkurses oder eines Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen",
 "b_text": "im Fall der Liquidation, des Konkurses oder des Nachlassvertrages den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen"
 },
@@ -2773,6 +2954,7 @@
 "tr"
 ]
 ],
+"numbers": [],
 "a_text": "sie im Falle einer Liquidation, eines Konkurses oder eines Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen",
 "b_text": "im Fall der Liquidation, des Konkurses oder des Nachlassvertrages den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen"
 },
@@ -2806,6 +2988,7 @@
 "tr"
 ]
 ],
+"numbers": [],
 "a_text": "sie im Falle einer Liquidation, eines Konkurses oder eines Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen",
 "b_text": "im Fall der Liquidation, des Konkurses oder des Nachlassvertrages den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen"
 },
@@ -2819,6 +3002,7 @@
 "Vermögensverwalter und Trustees müssen "
 ]
 ],
+"numbers": [],
 "a_text": "über ein angemessen ausgestattetes Risikomanagement und eine wirksame interne Kontrolle verfügen, die unter anderem die Einhaltung der rechtlichen und unternehmensinternen Vorschriften gewährleistet (Compliance)",
 "b_text": "Vermögensverwalter und Trustees müssen über ein angemessen ausgestattetes Risikomanagement und eine wirksame interne Kontrolle verfügen, die unter anderem die Einhaltung der rechtlichen und unternehmensinternen Vorschriften gewährleistet (Compliance)"
 },
@@ -2836,6 +3020,7 @@
 " der Finanzmarktinfrastruktur"
 ]
 ],
+"numbers": [],
 "a_text": "Die mit der Verwaltung und der Geschäftsführung betrauten Personen müssen zudem einen guten Ruf geniessen und die für die Funktion erforderlichen fachlichen Qualifikationen aufweisen",
 "b_text": "Die mit der Verwaltung und Geschäftsführung der Finanzmarktinfrastruktur betrauten Personen müssen zudem einen guten Ruf geniessen und die für die Funktion erforderlichen fachlichen Qualifikationen aufweisen"
 },
@@ -2853,6 +3038,7 @@
 ""
 ]
 ],
+"numbers": [],
 "a_text": "die an ihnen qualifiziert Beteiligten einen guten Ruf geniessen und gewährleisten, dass sich ihr Einfluss nicht zum Schaden einer umsichtigen und soliden Geschäftstätigkeit auswirkt",
 "b_text": "die qualifiziert Beteiligten einen guten Ruf geniessen und sich ihr Einfluss nicht zum Schaden einer umsichtigen und soliden Geschäftstätigkeit auswirkt"
 },
@@ -2886,6 +3072,7 @@
 "r"
 ]
 ],
+"numbers": [],
 "a_text": "Die Zweigniederlassung übermittelt die Kopie des Prüfberichts der Stelle des ausländischen Finanzinstituts, die für die Geschäftstätigkeit der Zweigniederlassung zuständig ist",
 "b_text": "Die Zweigniederlassung übermittelt eine Kopie des Prüfberichts an diejenige Stelle der ausländischen Bank, die für die Geschäftstätigkeit der Zweigniederlassung zuständig ist"
 },
@@ -2899,6 +3086,7 @@
 " der Finanzmarktinfrastruktur"
 ]
 ],
+"numbers": [],
 "a_text": "Die mit der Geschäftsführung betrauten Personen müssen an einem Ort Wohnsitz haben, von dem aus sie die Geschäftsführung tatsächlich ausüben können",
 "b_text": "Die mit der Geschäftsführung der Finanzmarktinfrastruktur betrauten Personen müssen an einem Ort Wohnsitz haben, von dem aus sie die Geschäftsführung tatsächlich ausüben können"
 },
@@ -2932,6 +3120,7 @@
 "n"
 ]
 ],
+"numbers": [],
 "a_text": "Vermögensverwalter und Trustees müssen über ein angemessen ausgestattetes Risikomanagement und eine wirksame interne Kontrolle verfügen, die unter anderem die Einhaltung der rechtlichen und unternehmensinternen Vorschriften gewährleistet (Compliance)",
 "b_text": "Verwalter von Kollektivvermögen müssen über ein angemessen ausgestattetes Risikomanagement und eine wirksame interne Kontrolle verfügen, die insbesondere die Einhaltung der rechtlichen und unternehmensinternen Vorschriften gewährleistet (Compliance)"
 },
@@ -2945,6 +3134,7 @@
 ""
 ]
 ],
+"numbers": [],
 "a_text": "Gewerbsmässigkeit im Sinne dieses Gesetzes ist gegeben, wenn eine selbstständige, auf dauernden Erwerb ausgerichtete wirtschaftliche Tätigkeit vorliegt",
 "b_text": "Gewerbsmässigkeit ist gegeben, wenn eine selbstständige, auf dauernden Erwerb ausgerichtete wirtschaftliche Tätigkeit vorliegt"
 },
@@ -2966,6 +3156,7 @@
 " die"
 ]
 ],
+"numbers": [],
 "a_text": "Die Aufzeichnungspflicht gilt sowohl für Geschäfte, die auf eigene Rechnung, als auch für Geschäfte, die auf Rechnung der Kundinnen und Kunden getätigt werden",
 "b_text": "Sie gilt sowohl für die Geschäfte, die auf eigene Rechnung, als auch für Geschäfte, die auf Rechnung der Kundinnen und Kunden getätigt werden"
 },
@@ -2983,6 +3174,7 @@
 ""
 ]
 ],
+"numbers": [],
 "a_text": "die Vorschriften zur Dokumentation und Aufbewahrung der Unterlagen nach Artikel 730c des Obligationenrechts (OR) unabhängig von ihrer Rechtsform einhält",
 "b_text": "die Vorschriften zur Dokumentation und Aufbewahrung der Unterlagen nach Artikel 730c OR unabhängig von ihrer Rechtsform einhält"
 },
@@ -3004,6 +3196,7 @@
 "r"
 ]
 ],
+"numbers": [],
 "a_text": "Die Banken müssen einzeln und auf konsolidierter Basis über angemessene Eigenmittel und Liquidität verfügen",
 "b_text": "Wertpapierhäuser müssen einzeln und auf konsolidierter Basis über angemessene Eigenmittel und Liquidität verfügen"
 },
@@ -3037,6 +3230,7 @@
 "zu"
 ]
 ],
+"numbers": [],
 "a_text": "Anspruch auf die Bewilligung hat, wer die Voraussetzungen dieses Abschnitts und die für die einzelnen Finanzinstitute anwendbaren besonderen Voraussetzungen erfüllt",
 "b_text": "Anspruch auf die Bewilligung hat, wer die Voraussetzungen dieses Abschnitts und die für die einzelnen Finanzmarktinfrastrukturen anwendbaren zusätzlichen Voraussetzungen erfüllt"
 },
@@ -3070,6 +3264,7 @@
 " müssen ebenfalls"
 ]
 ],
+"numbers": [],
 "a_text": "die an ihnen qualifiziert Beteiligten einen guten Ruf geniessen und gewährleisten, dass sich ihr Einfluss nicht zum Schaden einer umsichtigen und soliden Geschäftstätigkeit auswirkt",
 "b_text": "Die an einem Finanzinstitut qualifiziert Beteiligten müssen ebenfalls einen guten Ruf geniessen und gewährleisten, dass sich ihr Einfluss nicht zum Schaden einer umsichtigen und soliden Geschäftstätigkeit auswirkt"
 },
@@ -3103,6 +3298,13 @@
 "n"
 ]
 ],
+"numbers": [
+[
+"citation",
+"nach Artikel 24a GwG,",
+"im Bereich der Aufsichtsorganisationen,"
+]
+],
 "a_text": "Eine leitende Prüferin oder ein leitender Prüfer verfügt nach der Zulassung weiterhin über das nötige Fachwissen und die nötige Praxiserfahrung zur Prüfung nach Artikel 24a GwG, wenn sie oder er folgende Nachweise erbringt",
 "b_text": "Eine leitende Prüferin oder ein leitender Prüfer verfügt nach der Zulassung weiterhin über das nötige Fachwissen und die nötige Praxiserfahrung zur Prüfung im Bereich der Aufsichtsorganisationen, wenn sie oder er folgende Nachweise erbringt"
 },
@@ -3128,6 +3330,7 @@
 "ben"
 ]
 ],
+"numbers": [],
 "a_text": "unbefristete Verfügungsmacht über fremde DLT-Effekten hat, die zu einem beliebigen Zeitpunkt 5 Millionen Franken überschreiten",
 "b_text": "unbefristete Verfügungsmacht über fremde Vermögenswerte haben, die zu einem beliebigen Zeitpunkt 5 Millionen Franken überschreiten"
 },
@@ -3161,6 +3364,7 @@
 ""
 ]
 ],
+"numbers": [],
 "a_text": "Bei Derivatgeschäften mit Margenausgleich darf der Maturitätsfaktor nach oben begrenzt werden durch den entsprechenden Maturitätsfaktor für Derivatgeschäfte ohne Margenausgleich. Alternativ dürfen Derivatgeschäfte mit Margenausgleich wie solche Geschäfte ohne Margenausgleich behandelt werden",
 "b_text": "Bei Derivatgeschäften mit Margenausgleich darf das Kreditäquivalent nach oben begrenzt werden durch das entsprechende Kreditäquivalent für Derivatgeschäfte ohne Margenausgleich. Alternativ dürfen Derivatgeschäfte mit Margenausgleich wie solche Geschäfte ohne Margenausgleich behandelt werden"
 },
@@ -3192,6 +3396,13 @@
 [
 "l 24a GwG",
 "n"
+]
+],
+"numbers": [
+[
+"citation",
+"nach Artikel 24a GwG,",
+"im Bereich der Aufsichtsorganisationen,"
 ]
 ],
 "a_text": "Eine leitende Prüferin oder ein leitender Prüfer verfügt über das nötige Fachwissen und die nötige Praxiserfahrung für die Zulassung zur Prüfung nach Artikel 24a GwG, wenn sie oder er folgende Nachweise erbringt",
@@ -3227,6 +3438,7 @@
 "r"
 ]
 ],
+"numbers": [],
 "a_text": "ein Geheimnis offenbart, das ihr oder ihm in der Eigenschaft als Organ, als Angestellte oder Angestellter, als Beauftragte oder Beauftragter oder als Liquidatorin oder Liquidator eines Finanzinstituts anvertraut worden ist oder das sie oder er in dieser Eigenschaft wahrgenommen hat",
 "b_text": "ein Geheimnis offenbart, das ihm oder ihr in seiner oder ihrer Eigenschaft als Organ, Angestellte oder Angestellter, Beauftragte oder Beauftragter oder Liquidatorin oder Liquidator einer Finanzmarktinfrastruktur anvertraut worden ist oder das sie oder er in dieser Eigenschaft wahrgenommen hat"
 },
@@ -3260,6 +3472,7 @@
 "kt"
 ]
 ],
+"numbers": [],
 "a_text": "Verträge über den Kauf, Verkauf oder Transfer von Gütern, Diensten, Rechten oder Zinsen zu einem im Voraus bestimmten Preis und künftigen Datum (Terminhandel)",
 "b_text": "Verträge über den Kauf, Verkauf oder Transfer von Waren, Dienstleistungen, Rechten oder Zinsen zu einem im Voraus bestimmten Preis und einem künftigen Datum (Terminkontrakte)"
 },
@@ -3293,6 +3506,7 @@
 "nisa"
 ]
 ],
+"numbers": [],
 "a_text": "keinen der Kapitalbestandteile gemäss Absatz 2 Buchstaben a und c ohne vorgängige Zustimmung der Prüfgesellschaft so weit herabzusetzen, dass das Mindestkapital unterschritten wird",
 "b_text": "keinen der Kapitalbestandteile nach Absatz 2 Buchstaben a und c ohne vorgängige Zustimmung der Aufsichtsorganisation so weit herabzusetzen, dass das Mindestkapital unterschritten wird"
 },
@@ -3310,6 +3524,7 @@
 "oder DLT-Handelssystem "
 ]
 ],
+"numbers": [],
 "a_text": "Geschäfte in ausländischen Effekten, die an einem Handelsplatz in der Schweiz zum Handel zugelassen sind, und in daraus abgeleiteten Derivaten, die an einem anerkannten ausländischen Handelsplatz getätigt werden",
 "b_text": "Geschäfte in ausländischen Effekten, die an einem Handelsplatz oder DLT-Handelssystem in der Schweiz zum Handel zugelassen sind, und in daraus abgeleiteten Derivaten, die an einem anerkannten ausländischen Handelsplatz oder DLT-Handelssystem getätigt werden"
 },
@@ -3323,6 +3538,7 @@
 ", die ESBK, das EJPD sowie das BAZG"
 ]
 ],
+"numbers": [],
 "a_text": "Er kann die FINMA ermächtigen, in Belangen von beschränkter Tragweite, namentlich in vorwiegend technischen Angelegenheiten, Ausführungsbestimmungen zu erlassen",
 "b_text": "Er kann die FINMA, die ESBK, das EJPD sowie das BAZG ermächtigen, in Belangen von beschränkter Tragweite, namentlich in vorwiegend technischen Angelegenheiten, Ausführungsbestimmungen zu erlassen"
 },
@@ -3352,6 +3568,7 @@
 ""
 ]
 ],
+"numbers": [],
 "a_text": "Als Basler Mindeststandards gelten in dieser Verordnung diejenigen Dokumente des Basler Ausschusses für Bankenaufsicht, die diese Verordnung für massgebend erklärt, insbesondere für die Berechnung der Eigenmittelanforderungen und für die Offenlegungspflichten",
 "b_text": "Als Basler Mindeststandards gelten in dieser Verordnung diejenigen Dokumente des Basler Ausschusses für Bankenaufsicht, die diese Verordnung für massgebend erklärt, insbesondere für die Berechnung der Liquiditätsanforderungen"
 },
@@ -3385,6 +3602,7 @@
 "Persone"
 ]
 ],
+"numbers": [],
 "a_text": "Die Finanzmarktinfrastruktur hat der FINMA innert 60 Tagen nach Abschluss des Geschäftsjahres eine Aufstellung der an ihr qualifiziert Beteiligten einzureichen. Die Aufstellung enthält Angaben über die Identität und die Beteiligungsquote aller am Abschlusstag qualifiziert Beteiligten sowie allfällige Veränderungen gegenüber dem Vorjahr. Über vorher nicht gemeldete Beteiligte sind zusätzlich die Angaben und Unterlagen nach Absatz 1 beizufügen",
 "b_text": "Wertpapierhäuser haben der FINMA innert 60 Tagen nach Abschluss des Geschäftsjahres eine Aufstellung der Personen einzureichen, die eine qualifizierte Beteiligung an ihnen haben. Die Aufstellung enthält Angaben über die Identität und die Beteiligungsquote aller am Abschlusstag qualifiziert Beteiligten sowie allfällige Veränderungen gegenüber dem Vorjahr. Über vorher nicht gemeldete Beteiligte sind zusätzlich die Angaben und Unterlagen nach Absatz 1 beizufügen"
 }

@@ -157,7 +157,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 128 | Ordinances of 2027 that still cite repealed circulars — **done** (none: no text cites a circular by number or margin number; `tools/concordance.py`) | S |
 | 129 | Severity ranking of findings and a triage view — **done** (`tools/explore.py` SEVERITY; filter and order in `docs/findings.html`) | S |
 | 130 | Findings that a later version fixed, closed automatically — **done** (`tools/closed.py`; 11 closed by the version of 1 January 2027) | M |
-| 131 | The same quantity with different values in two acts | M |
+| 131 | The same quantity with different values in two acts — **done** (none: copied wordings differ only in citations; `tools/same_text.py`) | M |
 | 132 | Margin numbers of the repealed circulars that no ordinance takes over | L |
 | 133 | Ordinance rules without a delegation that covers them | M |
 | 134 | Abbreviations used before they are introduced | S |

@@ -11,6 +11,12 @@ audit), which an amendment to one may leave behind in the other. Paragraphs that
 share their first or last eight words) are listed apart, with their differences: copies
 that have drifted apart, or were adapted on purpose.
 
+Where two near copies differ in a number (ROADMAP 131), the number is classified by the
+words around it: `citation` after «Artikel», «Absatz», «Buchstabe», «Ziffer» and the like
+(a copy adapted to its act), `quantity` before «Prozent», «Franken», «Tage», «Jahre» and
+the like (the same rule with another value), `number` otherwise. In the acts in force all
+such differences are citations: no copied wording states another value.
+
 Writes results/same-text.csv, results/near-text.csv, docs/data/same-text.json and SwissLaw/Gen/SameText.lean
 (the groups, with the kernel checking their count and that no site appears twice).
 """
@@ -31,6 +37,30 @@ def norm(w):
     w = re.sub(r"\s([,.;:])", r"\1", w)
     # A list item ends with «;», «,», «.», «:» or «; und» depending on its place in the list.
     return re.sub(r"[,.;:]?(?:\s+(?:und|oder|sowie))?\s*$", "", w)
+
+
+CITING = {"Artikel", "Artikeln", "Art.", "Absatz", "Absätze", "Absätzen", "Abs.", "Buchstabe", "Buchstaben",
+          "Bst.", "Ziffer", "Ziffern", "Ziff.", "Anhang", "und", "bis", "sowie", "oder"}
+UNITS = {"Prozent", "%", "Franken", "Millionen", "Milliarden", "Tage", "Tagen", "Monate", "Monaten", "Jahre",
+         "Jahren", "Wochen", "Stunden", "Personen", "Vollzeitstellen", "Promille"}
+
+
+def numbers(a, b):
+    """The numbers in which two near copies differ, each classified: [(kind, from, to)]."""
+    wa, wb = a.split(), b.split()
+    out = []
+    sm = difflib.SequenceMatcher(None, wa, wb, autojunk=False)
+    for op, i1, i2, j1, j2 in sm.get_opcodes():
+        x, y = " ".join(wa[i1:i2]), " ".join(wb[j1:j2])
+        if op == "equal" or not (re.search(r"\d", x) or re.search(r"\d", y)):
+            continue
+        before = wa[i1 - 1] if i1 else ""
+        after = wa[i2] if i2 < len(wa) else ""
+        kind = ("citation" if before in CITING or re.search(r"\b(Art\.|Artikel|Abs\.|Absatz|Absätze|Buchstabe|Bst\.|Ziff)",
+                                                         x + " " + y) else
+                "quantity" if after.strip(",;.") in UNITS or re.search(r"Prozent|Franken|%", x + " " + y) else "number")
+        out.append((kind, x, y))
+    return out
 
 
 def near(paras):
@@ -54,6 +84,7 @@ def near(paras):
                         diff = [(paras[x][2][i1:i2], paras[y][2][j1:j2]) for op, i1, i2, j1, j2 in sm.get_opcodes() if op != "equal"]
                         out.append({"a": f"{paras[x][0]} {paras[x][1]}", "b": f"{paras[y][0]} {paras[y][1]}",
                                     "ratio": round(sm.ratio(), 3), "diff": diff[:6],
+                                    "numbers": numbers(paras[x][2], paras[y][2]),
                                     "a_text": paras[x][2], "b_text": paras[y][2]})
     return sorted(out, key=lambda r: (-r["ratio"], r["a"], r["b"]))
 
@@ -90,9 +121,10 @@ def main():
     drift = near(paras)
     with open(ROOT / "results" / "near-text.csv", "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
-        w.writerow(["site", "other site", "similarity", "differences"])
+        w.writerow(["site", "other site", "similarity", "differences", "numbers"])
         for r in drift:
-            w.writerow([r["a"], r["b"], r["ratio"], " | ".join(f"«{x}» / «{y}»" for x, y in r["diff"])])
+            w.writerow([r["a"], r["b"], r["ratio"], " | ".join(f"«{x}» / «{y}»" for x, y in r["diff"]),
+                         " | ".join(f"{k}: «{x}» / «{y}»" for k, x, y in r["numbers"])])
     (ROOT / "docs" / "data" / "same-text.json").write_text(
         json.dumps({"same": groups, "near": drift}, ensure_ascii=False, indent=0) + "\n")
     pairs = Counter(" + ".join(gr["acts"]) for gr in groups)
@@ -117,6 +149,12 @@ def main():
     OUT.write_text("\n".join(L), encoding="utf-8")
     print(f"same_text: {len(groups)} wordings recur in two or more acts ({nsites} sites); "
           f"most shared: {pairs.most_common(6)}; {len(drift)} pairs nearly alike")
+    kinds = Counter(k for r in drift for k, _, _ in r["numbers"])
+    print(f"same_text: {sum(1 for r in drift if r['numbers'])} near pairs differ in a number: {dict(kinds)}")
+    for r in drift:
+        for k, x, y in r["numbers"]:
+            if k != "citation":
+                print(f"  {r['a']} / {r['b']}: {k} «{x}» / «{y}»")
 
 
 if __name__ == "__main__":
