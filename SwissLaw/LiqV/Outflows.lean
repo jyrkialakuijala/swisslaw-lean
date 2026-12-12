@@ -45,9 +45,9 @@ open SwissLaw.LiqV
 /-- Secured funding and collateral swaps maturing within 30 days whose
 collateral does not cover short positions (Anhang 2 Ziff. 3). The secured
 funding operations of Ziff. 3.2 and 3.4 are backed by category 2b assets or
-non-HQLA (Ziff. 3.2) or by category 2b assets (Ziff. 3.4). Anhang 2 has no line
-for secured funding backed by assets of category 1 or 2a with counterparties
-other than the SNB; such a transaction is not modelled. -/
+non-HQLA (Ziff. 3.2) or by category 2b assets (Ziff. 3.4). Secured funding backed
+by assets of category 1 or 2a has no line: Art. 15e LiqV unwinds it
+(`securedTreatment`, `secured_unwound_or_covered`). -/
 inductive Secured where
   /-- 3.1: with the SNB, not backed by category 1 or 2a; swaps of assets of
   the same category that are not unwound. -/
@@ -720,5 +720,102 @@ theorem lcr_annex_points :
       [("Anhang 2", "2.5"), ("Anhang 2", "5.6"), ("Anhang 2", "8.1"), ("Anhang 2", "14.1"),
        ("Anhang 2", "15"), ("Anhang 3", "5.1")] = true := by
   decide +kernel
+
+/-! ## Secured funding: unwound, or a line of Anhang 2 Ziff. 3 (ROADMAP 122)
+
+Anhang 2 Ziff. 3 has lines for secured funding backed by category 2b assets or non-HQLA,
+none for funding backed by category 1 or 2a assets. That is no gap. Art. 15e Abs. 1 LiqV:
+«Besicherte Finanzierungsgeschäfte werden glattgestellt, wenn sie den Austausch von HQLA
+beinhalten und innert 30 Kalendertagen fällig werden». Abs. 4: «Nicht glattgestellt wird der
+Austausch von Aktiva der Kategorie 2b». Art. 16 Abs. 7: «Für Positionen, die nach Artikel 15e
+glattzustellen sind, werden keine Mittelzu- oder -abflüsse berücksichtigt».
+
+The lines below transcribe the conditions of Ziff. 3.1, 3.2, 3.4 and 3.7 for secured funding
+(the swaps of 3.3, 3.5 and 3.6 are not funding). Every transaction is unwound or meets a line.
+Two lines meet in one case: 3.4 covers funding backed by 2b «die nicht mit der eigenen
+Zentralregierung, multilateralen Entwicklungsbanken oder inländischen, öffentlich-rechtlichen
+Körperschaften mit einem Risikogewicht von höchstens 20 Prozent als Gegenpartei abgeschlossen
+wurden», which does not exclude the SNB, so funding from the SNB backed by 2b meets 3.1 (0 %)
+and 3.4 (50 %). The LiqV settles that itself, Art. 16 Abs. 4: «Kann eine Position mehreren
+Abflusskategorien zugeordnet werden, so ist diejenige mit der höchsten Abflussrate
+massgebend»: 50 %. LiqV-FINMA Anhang 1 (Art. 30 Abs. 3, from 2027) gives «Transaktionen, die mit
+der SNB oder einer anderen Zentralbank durchgeführt wurden» 0 % for 2b and non-HQLA collateral,
+as the Basel standard does (LCR 40.84). For three cases the two ordinances disagree
+(`secured_levels_disagree`). -/
+
+/-- The counterparty of a secured funding transaction. -/
+inductive FundingParty where
+  | snb
+  /-- A central bank other than the SNB: «einer anderen Zentralbank» (LiqV-FINMA Anhang 1). -/
+  | otherCentralBank
+  /-- The own central government, a multilateral development bank, or a domestic public
+  body with a risk weight of at most 20 % (Ziff. 3.2). -/
+  | publicBody
+  | other
+  deriving DecidableEq, Repr
+
+/-- The collateral: HQLA of category 1, 2a or 2b (Art. 15a, 15b LiqV), or non-HQLA. -/
+inductive Collateral where
+  | cat1 | cat2a | cat2b | nonHqla
+  deriving DecidableEq, Repr
+
+/-- Art. 15e Abs. 1 and 4: unwound when HQLA other than category 2b are exchanged. -/
+def unwound : Collateral → Bool
+  | .cat1 | .cat2a => true
+  | _ => false
+
+/-- Ziff. 3.1: «mit der SNB», backed by 2b or non-HQLA. -/
+def line31 (c : FundingParty) (k : Collateral) : Bool := c == .snb && (k == .cat2b || k == .nonHqla)
+/-- Ziff. 3.2: backed by 2b or non-HQLA, with a public counterparty. -/
+def line32 (c : FundingParty) (k : Collateral) : Bool := c == .publicBody && (k == .cat2b || k == .nonHqla)
+/-- Ziff. 3.4: backed by 2b, the counterparty not a public one. -/
+def line34 (c : FundingParty) (k : Collateral) : Bool := c != .publicBody && k == .cat2b
+/-- Ziff. 3.7: «alle übrigen» backed by non-HQLA. -/
+def line37 (c : FundingParty) (k : Collateral) : Bool := k == .nonHqla && !line31 c k && !line32 c k
+
+/-- The lines a transaction meets, with their rates. -/
+def securedLines (c : FundingParty) (k : Collateral) : List Secured :=
+  (if line31 c k then [.snbOrSameCategory] else []) ++ (if line32 c k then [.publicCounterparty] else []) ++
+  (if line34 c k then [.level2bOther] else []) ++ (if line37 c k then [.nonHqla] else [])
+
+/-- The outflow rate under the LiqV: none when unwound (Art. 16 Abs. 7), otherwise the highest
+rate of the lines it meets (Art. 16 Abs. 4). -/
+def liqvSecuredRate (c : FundingParty) (k : Collateral) : Option BasisPoints :=
+  if unwound k then none else some ((securedLines c k).map securedRate |>.foldl max 0)
+
+/-- The outflow rate under LiqV-FINMA Anhang 1 Ziff. 1 (from 2027): unwound for category 1 or
+2a; 0 % with the SNB or another central bank; otherwise 25 % (public counterparties, 2b or
+non-HQLA), 50 % (2b) or 100 % (non-HQLA). -/
+def finmaSecuredRate (c : FundingParty) (k : Collateral) : Option BasisPoints :=
+  if unwound k then none
+  else if c == .snb || c == .otherCentralBank then some 0
+  else if c == .publicBody then some 2500
+  else if k == .cat2b then some 5000 else some 10000
+
+/-- Every transaction is unwound or meets a line of Ziff. 3, and is unwound exactly when
+backed by category 1 or 2a assets. -/
+theorem secured_unwound_or_covered :
+    ∀ c : FundingParty, ∀ k : Collateral,
+      (unwound k = true ↔ liqvSecuredRate c k = none) ∧
+      (unwound k = false → securedLines c k ≠ []) := by
+  intro c k; cases c <;> cases k <;> decide
+
+/-- The one case two lines meet: funding from the SNB backed by 2b, under 3.1 and 3.4. -/
+theorem secured_overlap :
+    ∀ c : FundingParty, ∀ k : Collateral,
+      (securedLines c k).length ≥ 2 ↔ (c = .snb ∧ k = .cat2b) := by
+  intro c k; cases c <;> cases k <;> decide
+
+/-- Art. 16 Abs. 4 decides the overlap for the higher rate: 50 %. -/
+theorem secured_snb_2b_liqv : liqvSecuredRate .snb .cat2b = some 5000 := by decide
+
+/-- The LiqV and LiqV-FINMA Anhang 1 give the same rate except in exactly three cases:
+funding from the SNB backed by 2b (LiqV 50 %, FINMA 0 %), and funding from another central
+bank backed by 2b (50 % against 0 %) or by non-HQLA (100 % against 0 %). -/
+theorem secured_levels_disagree :
+    ∀ c : FundingParty, ∀ k : Collateral,
+      liqvSecuredRate c k ≠ finmaSecuredRate c k ↔
+        (c = .snb ∧ k = .cat2b) ∨ (c = .otherCentralBank ∧ (k = .cat2b ∨ k = .nonHqla)) := by
+  intro c k; cases c <;> cases k <;> decide
 
 end SwissLaw.LiqV.Lcr

@@ -289,6 +289,32 @@ def assignees (b : Bank) (thr : BasisPoints) (identified : Bool) (stake inAsset 
   else if atThr stake && atThr inAsset then [.underlying]
   else [.underlying, .structure]
 
+/-! ### Art. 19 Abs. 4: one base for both letters (ROADMAP 124)
+
+Abs. 4 Bst. a applies where the stakes are «kleiner als 0,25 Prozent des nach den Artikeln
+31–40 ERV korrigierten anrechenbaren Kernkapitals», Bst. b where they are «mindestens 0,25
+Prozent des nach den Artikeln 31–40 ERV korrigierten Kernkapitals». Bst. b drops
+«anrechenbaren», in German and in French (whose letter b likewise drops the word for anrechenbar);
+the Italian keeps it. It is the one place in the ERV and the RVV-FINMA that says «korrigierten
+Kernkapitals» without «anrechenbaren», which the RVV-FINMA writes eight times, the ERV everywhere. Read as one base,
+the two letters divide the case at the threshold; read as two, a stake between the two
+thresholds falls under neither. `assignees` uses one base. -/
+
+/-- Abs. 4 Bst. a: below the threshold of `base`. -/
+def abs4a (base stake : CHF) (thr : BasisPoints) : Bool := !decide (atLeastRate stake base thr)
+/-- Abs. 4 Bst. b: at or above the threshold of `base`. -/
+def abs4b (base stake : CHF) (thr : BasisPoints) : Bool := decide (atLeastRate stake base thr)
+
+/-- With one base, exactly one of Bst. a and b applies. -/
+theorem abs4_one_base (base stake : CHF) (thr : BasisPoints) :
+    (abs4a base stake thr != abs4b base stake thr) = true := by
+  unfold abs4a abs4b; cases decide (atLeastRate stake base thr) <;> rfl
+
+/-- With two bases, a stake can fall under neither: 3 is 0,3 % of a base of 1000 and
+0,15 % of one of 2000, so it is not below 0,25 % of the first (Bst. a) nor at least
+0,25 % of the second (Bst. b). -/
+theorem abs4_two_bases : abs4a 1000 3 25 = false ∧ abs4b 2000 3 25 = false := by decide
+
 /-- **Art. 20 RVV-FINMA.** «Bei Investmentstrukturen mit gleichem Rang der
 Investorinnen oder Investoren entspricht die Position in einem Vermögenswert dem
 Pro-Rata-Anteil der Bank an einer Investmentstruktur multipliziert mit dem Wert

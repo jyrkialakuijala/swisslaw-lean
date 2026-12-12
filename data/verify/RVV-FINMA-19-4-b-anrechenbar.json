@@ -1,0 +1,12 @@
+{
+ "id": "RVV-FINMA-19-4-b-anrechenbar",
+ "verdict": "confirmed",
+ "checked": [
+  "RVV-FINMA (2027) Art. 19 in German, French and Italian",
+  "all German XML texts: full and bare «korrigierten … Kernkapital»",
+  "ERV (2027): every «korrigiert»",
+  "footnotes of Art. 19"
+ ],
+ "note": "Abs. 2, 3 and 4 a say «korrigierten anrechenbaren Kernkapitals»; 4 b says «korrigierten Kernkapitals». French 4 b lacks «pris en compte», which the other places have; Italian 4 b keeps «computabili». RVV-FINMA has 8 full forms and 1 bare one; across the German texts the full form occurs 55 times and the bare form once. The ERV defines no separate «korrigiertes Kernkapital». No correction note at Abs. 4 b. Abs. 5 replaces the single 0.25 % threshold for Abs. 2–4 alike.",
+ "counterReading": "A deliberately different, more conservative base (Kernkapital after corrections, not limited to the anrechenbare amount). It does not hold: no such base exists in the ERV, the Italian text keeps «computabili», and Abs. 4 a and b are written as a complementary split."
+}

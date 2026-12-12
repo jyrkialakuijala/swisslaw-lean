@@ -254,7 +254,7 @@
  "findings.proved.reference": 22,
  "findings.proved.numbering": 0,
  "findings.proved.wording": 3,
- "findings.proved.logic": 45,
+ "findings.proved.logic": 46,
  "findings.proved.outdated": 0,
  "findings.mechanical.reference": 9,
  "findings.mechanical.numbering": 19,
@@ -263,7 +263,7 @@
  "findings.mechanical.outdated": 20,
  "findings.reading.reference": 1,
  "findings.reading.numbering": 0,
- "findings.reading.wording": 3,
+ "findings.reading.wording": 4,
  "findings.reading.logic": 5,
  "findings.reading.outdated": 1
 }
