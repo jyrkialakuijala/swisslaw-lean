@@ -1,4 +1,5 @@
 import SwissLaw.Gen.BV
+import SwissLaw.Gen.Upcoming2029
 
 /-!
 # Zuständigkeiten — Art. 54–135 BV
@@ -216,5 +217,53 @@ theorem competences_provisions_in_force :
     SwissLaw.Gen.BV.act.allInForce
       [("54", "1"), ("55", "1"), ("56", "1"), ("57", "1"), ("58", "3"), ("59", "4"), ("60", "1"), ("61", "1"), ("61a", "1"), ("62", "4"), ("63", "1"), ("63a", "3"), ("64", "1"), ("64a", "1"), ("65", "1"), ("66", "1"), ("67", "2"), ("67a", "2"), ("68", "1"), ("69", "2"), ("70", "4"), ("71", "1"), ("72", "1"), ("73", ""), ("74", "1"), ("75", "1"), ("75a", "1"), ("75b", "1"), ("76", "1"), ("77", "2"), ("78", "1"), ("79", ""), ("80", "1"), ("81", ""), ("81a", "1"), ("82", "1"), ("83", "1"), ("84", "1"), ("85", "1"), ("85a", ""), ("86", "1"), ("87", ""), ("87a", "1"), ("87b", ""), ("88", "1"), ("89", "2"), ("90", ""), ("91", "1"), ("92", "1"), ("93", "1"), ("94", "1"), ("95", "1"), ("96", "1"), ("97", "1"), ("98", "1"), ("99", "1"), ("100", "1"), ("101", "1"), ("102", "1"), ("103", ""), ("104", "1"), ("104a", ""), ("105", ""), ("106", "1"), ("107", "1"), ("108", "1"), ("109", "1"), ("110", "1"), ("111", "1"), ("112", "1"), ("112a", "1"), ("112b", "1"), ("112c", "2"), ("113", "1"), ("114", "1"), ("115", ""), ("116", "1"), ("117", "1"), ("117a", "2"), ("117b", "1"), ("118", "1"), ("118a", ""), ("118b", "1"), ("119", "2"), ("119a", "1"), ("120", "2"), ("121", "1"), ("121a", "1"), ("122", "1"), ("123", "1"), ("123a", "1"), ("123b", ""), ("123c", ""), ("124", ""), ("125", ""), ("126", "1"), ("127", "3"), ("128", "1"), ("129", "1"), ("129a", "1"), ("130", "1"), ("131", "1"), ("132", "1"), ("133", ""), ("134", ""), ("135", "1")] = true := by
   decide +kernel
+
+/-! ## From 1 January 2029: Art. 127 Abs. 2bis (AS 2026 212)
+
+The BV of 1 January 2029 changes one article, Art. 127 (principles of taxation), by
+a new paragraph. **Art. 127 Abs. 2bis BV (version of 1 January 2029).** «Die Kantone
+können bei Liegenschaftssteuern auf überwiegend selbstgenutzten Zweitliegenschaften
+in den Schranken der Bundesgesetzgebung von den Grundsätzen nach Absatz 2 abweichen,
+sofern der Mietwert von selbstgenutzten Zweitliegenschaften vom Bund und von den
+Kantonen nicht besteuert wird.»
+
+Effect on this table: none. The deciding words of Art. 127, in Abs. 3, are
+unchanged, and so is its kind (`measures`). Abs. 2bis gives the cantons a power
+within a federal frame, under a condition; it allocates nothing to the
+Confederation. No other formalized provision cites Art. 127. -/
+
+/-- The facts Abs. 2bis turns on. -/
+structure SecondHome where
+  /-- «überwiegend selbstgenutzt». -/
+  mainlyOwnUse : Bool
+  /-- The tax is a «Liegenschaftssteuer». -/
+  propertyTax : Bool
+  /-- The rental value of such homes is taxed by the Confederation, by the canton. -/
+  rentalValueTaxedFederal : Bool
+  rentalValueTaxedCantonal : Bool
+  deriving DecidableEq, Repr
+
+/-- **Art. 127 Abs. 2bis BV (2029).** May the canton depart from the principles of
+Abs. 2 (universality, equality, ability to pay) for this tax? `false` under the
+text in force, which has no such paragraph. -/
+def mayDeviate (year2029 : Bool) (h : SecondHome) : Bool :=
+  year2029 && h.mainlyOwnUse && h.propertyTax && !h.rentalValueTaxedFederal && !h.rentalValueTaxedCantonal
+
+/-- If either the Confederation or the canton taxes the rental value, Abs. 2 applies
+in full, in 2029 as today. -/
+theorem no_deviation_while_rental_value_taxed (y : Bool) (h : SecondHome)
+    (ht : h.rentalValueTaxedFederal = true ∨ h.rentalValueTaxedCantonal = true) :
+    mayDeviate y h = false := by
+  unfold mayDeviate; rcases ht with ht | ht <;> simp [ht]
+
+theorem none_before_2029 (h : SecondHome) : mayDeviate false h = false := rfl
+
+/-- The table of kinds holds in 2029 unchanged: Art. 127 keeps its deciding words in
+Abs. 3, and Abs. 2bis is there. -/
+theorem competences_2029 :
+    SwissLaw.Gen.Upcoming2029.BV.act.allInForce [("127", "2bis"), ("127", "3")] = true := by
+  decide +kernel
+
+theorem art127_kind_2029 : kindOf "127" = some .measures := by decide
 
 end SwissLaw.BV.Competences

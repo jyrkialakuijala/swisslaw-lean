@@ -691,7 +691,14 @@ Fedlex lists versions of three acts for that date:
   bis zum 31. Dez. 2028». Unless the Federal Council extends it, Art. 41a–41c
   and 163a lapse and Art. 41 gets its earlier heading back. No act of the
   project and no circular cites them; a document that does is flagged.
-- **BV.** Art. 127, on the taxation of second homes (AS 2026 212).
+- **BV.** Art. 127, on the taxation of second homes (AS 2026 212): a new Abs.
+  2bis lets the cantons depart from the principles of Abs. 2 for property taxes
+  on second homes mainly used by their owners, provided neither the
+  Confederation nor the cantons tax their rental value. Its effect on the
+  formalized provisions, recorded in `BV.Competences`: none. That table cites
+  Art. 127 at Abs. 3, unchanged, and its kind stays the same; Abs. 2bis is
+  formalized there (`mayDeviate`, false while either taxes the rental value).
+  No other module cites Art. 127.
 
 Fedlex has not published the text of the ERV and FinfraG of 2029 yet. They are
 built (`tools/consolidate.py`): the ERV from the ERV of 2027 and the paragraphs
