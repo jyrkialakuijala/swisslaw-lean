@@ -3104,8 +3104,8 @@ def FinfraG : List ArticleNorms := [
       { path := "2", kind := .effect, quote := "Übersteigt eine der nach Absatz 1 berechneten Durchschnittsbruttopositionen einer bestehenden kleinen Nichtfinanziellen Gegenpartei den massgebenden Schwellenwert, so gilt diese Gegenpartei nach vier …", modelled := true, models := ["SwissLaw.FinfraG.Derivatives"] },
       { path := "3", kind := .effect, quote := "Für die Berechnung der Durchschnittsbruttoposition werden Derivatgeschäfte zur Reduzierung von Risiken nicht einberechnet, wenn sie unmittelbar mit der Geschäftstätigkeit oder der Liquiditäts- oder …", modelled := true, models := ["SwissLaw.FinfraG.Derivatives"] }] },
   { art := "99", norms := [
-      { path := "1", kind := .fiction, quote := "Eine Finanzielle Gegenpartei gilt als klein, wenn ihre über 30 Arbeitstage berechnete gleitende Durchschnittsbruttoposition aller ausstehender OTC-Derivatgeschäfte unter dem Schwellenwert liegt.", modelled := true, models := ["SwissLaw.FinfraG.Derivatives"] },
-      { path := "2", kind := .effect, quote := "Übersteigt die Durchschnittsbruttoposition nach Absatz 1 einer bestehenden kleinen Finanziellen Gegenpartei den Schwellenwert, so gilt diese Gegenpartei nach vier Monaten ab dem Zeitpunkt des …", modelled := true, models := ["SwissLaw.FinfraG.Derivatives"] }] },
+      { path := "1", kind := .fiction, quote := "Eine Finanzielle Gegenpartei gilt als klein, wenn ihre über 30 Arbeitstage berechnete gleitende Durchschnittsbruttoposition aller ausstehender OTC-Derivatgeschäfte unter dem Schwellenwert liegt.", modelled := true, models := ["SwissLaw.FinfraG.Derivatives", "SwissLaw.FinfraG.RollingThreshold"] },
+      { path := "2", kind := .effect, quote := "Übersteigt die Durchschnittsbruttoposition nach Absatz 1 einer bestehenden kleinen Finanziellen Gegenpartei den Schwellenwert, so gilt diese Gegenpartei nach vier Monaten ab dem Zeitpunkt des …", modelled := true, models := ["SwissLaw.FinfraG.Derivatives", "SwissLaw.FinfraG.RollingThreshold"] }] },
   { art := "101", norms := [
       { path := "1", kind := .power, quote := "Die FINMA regelt, welche Derivate über eine zentrale Gegenpartei abgerechnet werden müssen. Sie berücksichtigt dabei:", modelled := true, models := ["SwissLaw.FinfraG.Derivatives"] },
       { path := "1/a", kind := .power, quote := "den Grad von deren rechtlicher und operationeller Standardisierung;", modelled := true, models := ["SwissLaw.FinfraG.Derivatives"] },
@@ -3267,7 +3267,15 @@ def FinfraV : List ArticleNorms := [
       { path := "1/c", kind := .effect, quote := "Zinsderivate: 3,3 Milliarden Franken;", modelled := true, models := ["SwissLaw.FinfraG.Derivatives"] },
       { path := "1/d", kind := .effect, quote := "Devisenderivate: 3,3 Milliarden Franken;", modelled := true, models := ["SwissLaw.FinfraG.Derivatives"] },
       { path := "1/e", kind := .effect, quote := "Rohwarenderivate und sonstige Derivate: 3,3 Milliarden Franken.", modelled := true, models := ["SwissLaw.FinfraG.Derivatives"] },
-      { path := "2", kind := .effect, quote := "Für die Durchschnittsbruttoposition aller ausstehenden OTC-Derivatgeschäfte von Finanziellen Gegenparteien gilt ein Schwellenwert von 8 Milliarden Franken auf Stufe Finanz- oder Versicherungsgruppe.", modelled := true, models := ["SwissLaw.FinfraG.Derivatives"] }] },
+      { path := "2", kind := .effect, quote := "Für die Durchschnittsbruttoposition aller ausstehenden OTC-Derivatgeschäfte von Finanziellen Gegenparteien gilt ein Schwellenwert von 8 Milliarden Franken auf Stufe Finanz- oder Versicherungsgruppe.", modelled := true, models := ["SwissLaw.FinfraG.Derivatives", "SwissLaw.FinfraG.RollingThreshold"] }] },
+  { art := "89", norms := [
+      { path := "a", kind := .effect, quote := "Es werden die bei der Berechnung aktuellen Wechselkurse verwendet.", modelled := true, models := ["SwissLaw.FinfraG.RollingThreshold"] },
+      { path := "b", kind := .effect, quote := "Positionen aus OTC-Derivatgeschäften werden eingerechnet, auch wenn sie freiwillig zentral abgerechnet werden.", modelled := true, models := ["SwissLaw.FinfraG.RollingThreshold"] },
+      { path := "c", kind := .effect, quote := "Positionen von vollkonsolidierten Gruppengesellschaften, einschliesslich derjenigen mit Sitz ausserhalb der Schweiz, werden unabhängig vom Sitz der Muttergesellschaft einberechnet, wenn diese …", modelled := true, models := ["SwissLaw.FinfraG.RollingThreshold"] },
+      { path := "d", kind := .effect, quote := "Anpassungen des Nennbetrags während der Laufzeit werden einberechnet, wenn sie vertraglich bereits bei Beginn der Transaktion vorgesehen sind.", modelled := true, models := ["SwissLaw.FinfraG.RollingThreshold"] },
+      { path := "e", kind := .effect, quote := "Die einem Absicherungsgeschäft einer Nichtfinanziellen Gegenpartei in der Kette nachfolgenden Geschäfte gelten ebenfalls als Absicherungsgeschäfte.", modelled := true, models := ["SwissLaw.FinfraG.RollingThreshold"] },
+      { path := "f", kind := .duty, quote := "Eine Verrechnung ist bei entgegengesetzten Positionen in Derivaten erlaubt, die sich auf die gleichen Basisinstrumente beziehen, auf dieselbe Währung lauten und den gleichen Fälligkeitstermin haben. …", modelled := true, models := ["SwissLaw.FinfraG.RollingThreshold"] },
+      { path := "g", kind := .effect, quote := "Derivate, die gemäss Artikel 101 Absatz 3 Buchstabe b FinfraG nicht von der Abrechnungspflicht erfasst sind, werden nicht einberechnet.", modelled := true, models := ["SwissLaw.FinfraG.RollingThreshold"] }] },
   { art := "92", norms := [
       { path := "1", kind := .exemption, quote := "Derivatgeschäfte mit Parteien, die von den Bestimmungen über den Handel mit Derivaten ausgenommen sind, sind von der dem Gesetz unterstellten Gegenpartei zu melden.", modelled := true, models := ["SwissLaw.FinfraG.Derivatives"] },
       { path := "2", kind := .duty, quote := "Unter Vorbehalt von Artikel 104 Absatz 4 FinfraG sind zentral abgerechnete Geschäfte, die über einen Handelsplatz oder über ein organisiertes Handelssystem gehandelt werden, jeweils von derjenigen …", modelled := false, models := [] },
@@ -3286,8 +3294,8 @@ def FinfraV : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem FinfraV_covers : covers FinfraV.act FinfraV = true := by decide +kernel
 
-/-- 17 of the 32 entries are read by a formal model. -/
-theorem FinfraV_modelled : modelledCount FinfraV = 17 ∧ normCount FinfraV = 32 := by decide +kernel
+/-- 24 of the 39 entries are read by a formal model. -/
+theorem FinfraV_modelled : modelledCount FinfraV = 24 ∧ normCount FinfraV = 39 := by decide +kernel
 
 /-- Relations the FinfraV states between its provisions. -/
 def FinfraVOverrides : List Override := [

@@ -1867,7 +1867,7 @@ def formalizedFINMAG : List (String × String) := [("1", "1"), ("1", "1/a"), ("1
 theorem formalizedFINMAG_gone : formalizedFINMAG.filter (fun c => !SwissLaw.Gen.Upcoming.FINMAG.act.inForce c.1 c.2) = [] := by decide +kernel
 
 /-- The provisions of the FinfraV the hand-written modules formalize, in force before 2027-01-01. -/
-def formalizedFinfraV : List (String × String) := [("86", "2"), ("87", ""), ("88", "1/a"), ("88", "1/b"), ("88", "1/c"), ("88", "1/d"), ("88", "1/e"), ("88", "2"), ("92", "1"), ("92", "3"), ("100a", "1/a"), ("100a", "1/b")]
+def formalizedFinfraV : List (String × String) := [("86", "2"), ("87", ""), ("88", "1/a"), ("88", "1/b"), ("88", "1/c"), ("88", "1/d"), ("88", "1/e"), ("88", "2"), ("92", "1"), ("92", "3"), ("100a", "1/a"), ("100a", "1/b"), ("89", "")]
 
 /-- Those that are not in force in the FinfraV of 2027-01-01: exactly these. -/
 theorem formalizedFinfraV_gone : formalizedFinfraV.filter (fun c => !SwissLaw.Gen.Upcoming.FinfraV.act.inForce c.1 c.2) = [] := by decide +kernel

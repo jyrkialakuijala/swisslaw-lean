@@ -522,6 +522,7 @@ ingress cites an Art. 128 Abs. 2 KAG that does not exist.
 | `SwissLaw.FinfraG.Holdings` | FinfraG Art. 120, 125, 135, 136, 163: disclosure, mandatory offer, opting up and out |
 | `SwissLaw.FinfraG.MinimumPrice` | FinfraG Art. 135 Abs. 2 with FinfraV-FINMA Art. 42–43: the minimum price of a mandatory offer as the higher of the 60-day volume-weighted average (or a valuation if illiquid) and the highest price paid in the twelve months before publication, adjusted for other consideration |
 | `SwissLaw.FinfraG.Derivatives` | FinfraG Art. 97–110, FinfraV Art. 88: counterparties, clearing, reporting, risk mitigation |
+| `SwissLaw.FinfraG.RollingThreshold` | FinfraG Art. 99 with FinfraV Art. 88–89: the 30-working-day rolling average of gross OTC derivative positions and the small-counterparty status day by day, with the four months of grace after an excess |
 | `SwissLaw.FinfraG.MarketAbuse` | FinfraG Art. 142–143, 154–155 |
 | `SwissLaw.GwG.DueDiligence`, `.Reporting` | GwG Art. 3–10a, GwV Art. 12a–12b, GwV-FINMA thresholds: identification, beneficial owners, reporting, freezing; GwV-FINMA Art. 56 Abs. 2 from 2027 |
 | `SwissLaw.GwG.Thresholds` | GwV-FINMA: all 29 franc thresholds in one table, each with its article, its comparison word («nicht mehr als», «übersteigen», «erreichen oder übersteigen») and its period; proved the constants used elsewhere equal to the table, every waiver an upper limit and every duty a lower one, and the mixed boundaries of the linked-transaction thresholds |

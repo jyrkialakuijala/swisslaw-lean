@@ -1,0 +1,9 @@
+{
+ "id": "FinfraG-99-2-dip",
+ "verdict": "confirmed",
+ "checked": [
+  "FinfraG Art. 98, 99 (German, French)"
+ ],
+ "note": "FR Art. 99: «1 Une contrepartie financière est considérée comme petite lorsque sa position brute moyenne mobile, calculée sur une période de 30 jours ouvrables, … est inférieure au seuil applicable. 2 Si la position brute moyenne visée à l’al. 1 d’une petite contrepartie financière existante dépasse le seuil, cette contrepartie ne sera plus considérée comme petite à l’expiration d’un délai de quatre mois à compter de la date du dépassement.» Neither text says whether a return below the threshold resets the date of the excess.",
+ "counterReading": "«Zeitpunkt des Übersteigens» may be read as the first excess after the counterparty became small, not reset by short returns below; then the four months run from the first excess and the counterparty loses its status after four months whatever happens in between. The 30-day averaging makes a one-day return below the threshold costly to arrange, which limits the practical effect; the text does not settle it."
+}

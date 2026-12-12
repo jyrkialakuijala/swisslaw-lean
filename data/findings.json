@@ -476,5 +476,14 @@
   "site": "129a",
   "theorem": "KAG.FundTypes.kkv129a_against_kag123",
   "summary": "KKV Art. 129a frees foreign funds offered to opted-out investors (Art. 5 Abs. 1 FIDLEG) under a long-term advisory relationship from Art. 120 Abs. 2 Bst. d KAG (a representative and a paying agent). Art. 123 Abs. 1 KAG still requires a representative for offers to exactly these investors, reserving only Art. 122 (treaties); the ordinance cannot lift a statutory duty, so the relief effectively reaches only the paying agent."
+ },
+ {
+  "id": "FinfraG-99-2-dip",
+  "family": "logic",
+  "basis": "proved",
+  "act": "FinfraG",
+  "site": "99/2",
+  "theorem": "FinfraG.RollingThreshold.dip_restarts_clock",
+  "summary": "Art. 99 Abs. 2 ends small status «nach vier Monaten ab dem Zeitpunkt des Übersteigens», but Abs. 1 makes a counterparty small again on any day its 30-day average is below the threshold. One such day restarts the four months, so a counterparty that dips below just before each four-month mark can stay small indefinitely while above the threshold almost all the time. Art. 98 Abs. 2 has the same structure for non-financial counterparties."
  }
 ]

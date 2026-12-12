@@ -751,6 +751,14 @@
   "review": "not reviewed"
  },
  {
+  "module": "SwissLaw.FinfraG.RollingThreshold",
+  "declaration": "(section: Small financial counterparties over time — FinfraG Art. 99, )",
+  "line": 20,
+  "provisions": [],
+  "reading": "Reading adopted, as in `smallFc`: an average back below the threshold makes the counterparty small under Abs. 1 again, and a later excess starts a new four months. `dip_restarts_clock` shows the consequence.",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.GwG.DueDiligence",
   "declaration": "SwissLaw.GwG.mustIdentify",
   "line": 125,

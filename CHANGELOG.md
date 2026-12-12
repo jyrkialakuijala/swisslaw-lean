@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Small financial counterparties over time** (`SwissLaw.FinfraG.RollingThreshold`, ROADMAP 57). New finding FinfraG-99-2-dip: one day with the average below the threshold restarts the four months, so status can be kept indefinitely.
+
 **Mandatory-offer minimum price** (`SwissLaw.FinfraG.MinimumPrice`, ROADMAP 56). Proved that the rounded-up average covers the turnover, that trading older than 60 days does not move it, and the twelve-month edge for prior purchases.
 
 **L-QIF** (`SwissLaw.KAG.LQIF`, ROADMAP 55). Proved that the L-QIF limits of KKV Art. 126p are exactly those of other funds for alternative investments, and that the start-up periods for minimum assets and for the investment limits both end two years after launch at the latest (absent the limits extension).

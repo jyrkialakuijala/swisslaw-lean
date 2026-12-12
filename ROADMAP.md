@@ -68,7 +68,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 54 | KKV-FINMA: the technical rules of fund accounting that are numeric — **done** (`KAG.FundRisk`) | M |
 | 55 | KAG Art. 118a ff.: the Limited Qualified Investor Fund — **done** (`KAG.LQIF`) | M |
 | 56 | FinfraG Art. 135: the minimum price of a mandatory offer — **done** (`FinfraG.MinimumPrice`) | S |
-| 57 | FinfraV: the threshold of small financial counterparties as a rolling average | M |
+| 57 | FinfraV: the threshold of small financial counterparties as a rolling average — **done** (`FinfraG.RollingThreshold`) | M |
 | 58 | FinfraG: trading venues and organised trading facilities, the duties by kind | M |
 | 59 | FinfraV-FINMA: the numeric rules it adds | M |
 | 60 | FinfraG Art. 41a–41c: the recognition rule for foreign trading venues, before and after the lapse of 2028 | S |

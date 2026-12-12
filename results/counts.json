@@ -67,7 +67,7 @@
       "inForce": 770
     },
     "FinfraV": {
-      "modelled": 17,
+      "modelled": 24,
       "inForce": 813
     },
     "KKV": {
@@ -231,9 +231,9 @@
       "mechanicalOnly": 667
     },
     "FinfraV": {
-      "formalized": 17,
+      "formalized": 24,
       "readForFinding": 0,
-      "mechanicalOnly": 796
+      "mechanicalOnly": 789
     },
     "KKV": {
       "formalized": 98,
@@ -400,7 +400,7 @@
       "reference": 17,
       "numbering": 0,
       "wording": 3,
-      "logic": 43,
+      "logic": 44,
       "outdated": 0
     },
     "mechanical": {

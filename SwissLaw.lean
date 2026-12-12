@@ -87,6 +87,7 @@ import SwissLaw.FinfraG.Derivatives
 import SwissLaw.FinfraG.Holdings
 import SwissLaw.FinfraG.MarketAbuse
 import SwissLaw.FinfraG.MinimumPrice
+import SwissLaw.FinfraG.RollingThreshold
 import SwissLaw.GwG.DueDiligence
 import SwissLaw.GwG.Reporting
 import SwissLaw.GwG.RiskCriteria
