@@ -95,7 +95,7 @@
       "inForce": 53
     },
     "FinfraV-FINMA": {
-      "modelled": 0,
+      "modelled": 5,
       "inForce": 254
     },
     "FINMAG-V": {
@@ -266,9 +266,9 @@
       "mechanicalOnly": 53
     },
     "FinfraV-FINMA": {
-      "formalized": 0,
+      "formalized": 5,
       "readForFinding": 0,
-      "mechanicalOnly": 254
+      "mechanicalOnly": 249
     },
     "FINMAG-V": {
       "formalized": 0,

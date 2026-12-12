@@ -3184,9 +3184,9 @@ def FinfraG : List ArticleNorms := [
       { path := "4", kind := .permission, quote := "Eine Gesellschaft kann jederzeit eine Bestimmung gemäss Absatz 3 in ihre Statuten aufnehmen, sofern dies nicht eine Benachteiligung der Aktionärinnen und Aktionäre im Sinne von Artikel 706 OR bewirkt.", modelled := true, models := ["SwissLaw.FinfraG.Holdings"] }] },
   { art := "135", norms := [
       { path := "1", kind := .duty, quote := "Wer direkt, indirekt oder in gemeinsamer Absprache mit Dritten Beteiligungspapiere erwirbt und damit zusammen mit den Papieren, die er bereits besitzt, den Grenzwert von 33⅓ Prozent der Stimmrechte …", modelled := true, models := ["SwissLaw.FinfraG.Holdings"] },
-      { path := "2", kind := .duty, quote := "Der Preis des Angebots muss mindestens gleich hoch sein wie der höhere der folgenden Beträge:", modelled := true, models := ["SwissLaw.FinfraG.Holdings"] },
-      { path := "2/a", kind := .duty, quote := "der Börsenkurs;", modelled := true, models := ["SwissLaw.FinfraG.Holdings"] },
-      { path := "2/b", kind := .duty, quote := "der höchste Preis, den der Anbieter in den zwölf letzten Monaten für Beteiligungspapiere der Zielgesellschaft bezahlt hat.", modelled := true, models := ["SwissLaw.FinfraG.Holdings"] },
+      { path := "2", kind := .duty, quote := "Der Preis des Angebots muss mindestens gleich hoch sein wie der höhere der folgenden Beträge:", modelled := true, models := ["SwissLaw.FinfraG.Holdings", "SwissLaw.FinfraG.MinimumPrice"] },
+      { path := "2/a", kind := .duty, quote := "der Börsenkurs;", modelled := true, models := ["SwissLaw.FinfraG.Holdings", "SwissLaw.FinfraG.MinimumPrice"] },
+      { path := "2/b", kind := .duty, quote := "der höchste Preis, den der Anbieter in den zwölf letzten Monaten für Beteiligungspapiere der Zielgesellschaft bezahlt hat.", modelled := true, models := ["SwissLaw.FinfraG.Holdings", "SwissLaw.FinfraG.MinimumPrice"] },
       { path := "3", kind := .duty, quote := "Hat die Gesellschaft mehrere Arten von Beteiligungspapieren ausgegeben, so müssen die Preise für die verschiedenen Arten von Beteiligungspapieren in einem angemessenen Verhältnis zueinander stehen.", modelled := false, models := [] },
       { path := "4", kind := .power, quote := "Die FINMA erlässt Bestimmungen über die Angebotspflicht. Die Übernahmekommission hat ein Antragsrecht.", modelled := false, models := [] },
       { path := "5", kind := .permission, quote := "Gibt es hinreichende Anhaltspunkte dafür, dass eine Person ihrer Angebotspflicht nicht nachkommt, so kann die Übernahmekommission bis zur Klärung und gegebenenfalls Erfüllung der Angebotspflicht:", modelled := false, models := [] },
@@ -3805,6 +3805,27 @@ def RelV_FINMAOverrides : List Override := [
 
 /-- The overrides of the RelV-FINMA whose target is not a provision in force: exactly these. -/
 theorem RelV_FINMA_overrides : badOverrides RelV_FINMA.act RelV_FINMAOverrides = [] := by decide +kernel
+
+/-- The rules of the FinfraV-FINMA articles the meaning layer cites. -/
+def FinfraV_FINMA : List ArticleNorms := [
+  { art := "42", norms := [
+      { path := "1", kind := .duty, quote := "Der Preis des Angebots muss für jede Art von Beteiligungspapieren der Zielgesellschaft mindestens dem Börsenkurs entsprechen.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Der Börsenkurs nach Artikel 135 Absatz 2 Buchstabe a FinfraG entspricht dem volumengewichteten Durchschnittskurs der börslichen Abschlüsse der letzten 60 Börsentage vor Veröffentlichung des Angebots …", modelled := true, models := ["SwissLaw.FinfraG.MinimumPrice"] },
+      { path := "3", kind := .duty, quote := "Er ist von den erheblichen Kurseinflüssen durch besondere Ereignisse, wie Dividendenausschüttung oder Kapitaltransaktionen, denen er innerhalb dieses Zeitraums ausgesetzt ist, zu bereinigen. Eine …", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Sind die kotierten Beteiligungspapiere vor der Veröffentlichung des Angebots beziehungsweise der Voranmeldung nicht liquid, so ist eine Unternehmensbewertung durch eine Prüfstelle zu erstellen. Der …", modelled := true, models := ["SwissLaw.FinfraG.MinimumPrice"] }] },
+  { art := "43", norms := [
+      { path := "1", kind := .effect, quote := "Der Preis des vorausgegangenen Erwerbs nach Artikel 135 Absatz 2 Buchstabe b FinfraG entspricht dem höchsten Preis, den die erwerbende Person im Laufe der letzten zwölf Monate vor Veröffentlichung …", modelled := true, models := ["SwissLaw.FinfraG.MinimumPrice"] },
+      { path := "2", kind := .effect, quote := "Er ist für jede Art von Beteiligungspapieren getrennt zu ermitteln. Der Festlegung des angemessenen Verhältnisses zwischen den Preisen mehrerer Arten von Beteiligungspapieren nach Artikel 135 Absatz …", modelled := true, models := ["SwissLaw.FinfraG.MinimumPrice"] },
+      { path := "3", kind := .effect, quote := "Die beim vorausgegangenen Erwerb durch Tausch gegen Effekten erworbenen Beteiligungspapiere der Zielgesellschaft sind zum Wert im Zeitpunkt des Tausches anzurechnen.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Hat die erwerbende oder die veräussernde Person beim vorausgegangenen Erwerb neben den Hauptleistungen andere wesentliche Leistungen erbracht, hat sie insbesondere Sicherheiten oder Sachleistungen …", modelled := true, models := ["SwissLaw.FinfraG.MinimumPrice"] },
+      { path := "5", kind := .duty, quote := "Eine Prüfstelle (Art. 128 FinfraG) hat in ihrem Bericht die Bewertung der Beteiligungspapiere nach Absatz 3 zu prüfen sowie die Angemessenheit der Erhöhung oder der Minderung nach Absatz 4 zu …", modelled := false, models := [] }] }
+]
+
+/-- Every subdivision in force of these articles has exactly one entry. -/
+theorem FinfraV_FINMA_covers : covers FinfraV_FINMA.act FinfraV_FINMA = true := by decide +kernel
+
+/-- 5 of the 9 entries are read by a formal model. -/
+theorem FinfraV_FINMA_modelled : modelledCount FinfraV_FINMA = 5 ∧ normCount FinfraV_FINMA = 9 := by decide +kernel
 
 /-- Relations the FinfraV-FINMA states between its provisions. -/
 def FinfraV_FINMAOverrides : List Override := [
