@@ -42,6 +42,8 @@ GEN = ROOT / "SwissLaw" / "Gen"
 SRC = ROOT / "sources" / "upcoming"
 # `Gen.ERV.act.allInForce [...]`, `Gen.Upcoming.ERV.act…`, `Gen.Upcoming2029.ERV.act…`
 LIST = re.compile(r"Gen\.(?:(Upcoming\d*)\.)?(\w+)\.act\.allInForce\s*\[([^\]]*)\]\s*=\s*true", re.S)
+# The pattern of tools/findings.py for a transitional deadline.
+DEADLINE = re.compile(r"(?:bis (?:zum|spätestens)?|spätestens (?:am|bis)?|innert[^.;]{0,40}?bis)\s*" + en.DATE.pattern)
 PAIR = re.compile(r'\("([^"]*)",\s*"([^"]*)"\)')
 
 
@@ -398,6 +400,21 @@ def run_step(k, step, ns, base, then, moved, all_steps, src_texts, manifest, bui
 
     # Data. ------------------------------------------------------------------------------------
     cited = cmp.cited_by_models()
+    # Deadlines that have passed by the step's date (ROADMAP 135): «bis zum 31. Dezember 2019» in a
+    # changed act. `new` marks one the amendment wrote; the others are carried over unchanged.
+    deadlines = []
+    for ab in moved_sorted:
+        before = {(x.id, p): w for x in parsed.get(ab, []) for p, w, _ in x.texts}
+        for x in parsed27[ab]:
+            if x.status != "inForce":
+                continue
+            for p, w, _ in x.texts:
+                for m in DEADLINE.finditer(w):
+                    d = en.iso(re.search(en.DATE, m.group(0)))
+                    if d < date:
+                        deadlines.append({"act": ab, "site": x.id + ("/" + p if p else ""), "date": d,
+                                          "text": g.norm_space(m.group(0)),
+                                          "new": m.group(0) not in before.get((x.id, p), "")})
     out = {
         "date": date,
         "steps": [s["date"] for s in all_steps],
@@ -425,6 +442,7 @@ def run_step(k, step, ns, base, then, moved, all_steps, src_texts, manifest, bui
         "quotesChanged": quotes_changed,
         "tasks": {"now": tally(cl_now), "then": tally(cl27), "moves": task_moves},
         "newActBases": new_bases,
+        "deadlinesPassed": deadlines,
         "languages": {"summary": lang_sum, "differences": [dict(zip(["act", "lang", "art", "path", "what"], r))
                                                            for r in lang_rows]},
     }
@@ -439,7 +457,9 @@ def run_step(k, step, ns, base, then, moved, all_steps, src_texts, manifest, bui
           f"{len(cross_new)} cross-act citations newly fail ({n_cross} fail in all), {len(cross_fixed)} resolve again, {len(cross_gone)} go with the citation; "
           f"{len(circ_new)} circular citations newly fail; {len(formal_gone)} formalized provisions repealed, "
           f"{len(formal_changed)} reworded ({sum(x['formalizedAhead'] for x in formal_changed)} formalized ahead), "
-          f"{len(quotes_changed)} quotations change; tasks {tally(cl_now)} → {tally(cl27)}")
+          f"{len(quotes_changed)} quotations change; tasks {tally(cl_now)} → {tally(cl27)}; "
+          f"{len(deadlines)} deadlines passed by then in the changed acts, "
+          f"{sum(x['new'] for x in deadlines)} of them written by the amendments")
 
 
 def eli_article(eid):

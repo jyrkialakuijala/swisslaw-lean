@@ -2272,6 +2272,71 @@
    "fault": ""
   }
  ],
+ "deadlinesPassed": [
+  {
+   "act": "BankV",
+   "site": "69/2",
+   "date": "2020-01-01",
+   "text": "spätestens am 1. Januar 2020",
+   "new": false
+  },
+  {
+   "act": "BankV",
+   "site": "69/3",
+   "date": "2019-12-31",
+   "text": "bis zum 31. Dezember 2019",
+   "new": false
+  },
+  {
+   "act": "ERV",
+   "site": "148b/1/a",
+   "date": "2019-12-31",
+   "text": "bis zum 31. Dezember 2019",
+   "new": false
+  },
+  {
+   "act": "ERV",
+   "site": "148b/2/a",
+   "date": "2019-12-31",
+   "text": "bis zum 31. Dezember 2019",
+   "new": false
+  },
+  {
+   "act": "FinfraV",
+   "site": "129/1bis",
+   "date": "2018-12-31",
+   "text": "bis spätestens 31. Dezember 2018",
+   "new": false
+  },
+  {
+   "act": "FinfraV",
+   "site": "129/2",
+   "date": "2017-12-31",
+   "text": "bis zum 31. Dezember 2017",
+   "new": false
+  },
+  {
+   "act": "FinfraV",
+   "site": "133/1",
+   "date": "2021-09-30",
+   "text": "bis zum 30. September 2021",
+   "new": false
+  },
+  {
+   "act": "FinfraV",
+   "site": "133/1bis",
+   "date": "2022-09-30",
+   "text": "bis zum 30. September 2022",
+   "new": false
+  },
+  {
+   "act": "FinfraV",
+   "site": "133/1ter",
+   "date": "2023-09-30",
+   "text": "bis zum 30. September 2023",
+   "new": false
+  }
+ ],
  "languages": {
   "summary": {
    "FINMAG": {

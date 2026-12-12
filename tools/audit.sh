@@ -39,6 +39,7 @@ python3 -I tools/check_steps.py > /dev/null || { echo "audit: a module quotes a 
 python3 -I tools/check_steps.py --selftest > /dev/null || { echo "audit: tools/check_steps.py --selftest failed" >&2; status=1; }
 python3 -I tools/moves.py --selftest > /dev/null || { echo "audit: tools/moves.py --selftest failed" >&2; status=1; }
 python3 -I tools/thresholds.py --selftest > /dev/null || { echo "audit: tools/thresholds.py --selftest failed" >&2; status=1; }
+python3 -I tools/proposals.py --selftest > /dev/null || { echo "audit: tools/proposals.py --selftest failed" >&2; status=1; }
 
 # Every module must be reachable from a root (SwissLaw.lean, Gen.lean, Gen/Dated.lean, Gen/Historical.lean, Gen/Findings.lean).
 missing=$(find SwissLaw -name '*.lean' | sed 's#\.lean$##; s#/#.#g' | sort | while read -r m; do

@@ -300,6 +300,64 @@
   ]
  },
  "newActBases": [],
+ "deadlinesPassed": [
+  {
+   "act": "BV",
+   "site": "196/Z3/2bis",
+   "date": "2018-12-31",
+   "text": "bis zum 31. Dezember 2018",
+   "new": false
+  },
+  {
+   "act": "BV",
+   "site": "196/Z6/2",
+   "date": "2003-12-31",
+   "text": "bis zum 31. Dezember 2003",
+   "new": false
+  },
+  {
+   "act": "BV",
+   "site": "196/Z14/2",
+   "date": "2017-12-31",
+   "text": "bis 31. Dezember 2017",
+   "new": false
+  },
+  {
+   "act": "ERV",
+   "site": "148b/1/a",
+   "date": "2019-12-31",
+   "text": "bis zum 31. Dezember 2019",
+   "new": false
+  },
+  {
+   "act": "ERV",
+   "site": "148b/2/a",
+   "date": "2019-12-31",
+   "text": "bis zum 31. Dezember 2019",
+   "new": false
+  },
+  {
+   "act": "ERV",
+   "site": "148e/c",
+   "date": "2027-12-31",
+   "text": "bis 31. Dezember 2027",
+   "new": false
+  },
+  {
+   "act": "ERV",
+   "site": "148g/1/c",
+   "date": "2027-12-30",
+   "text": "bis 30. Dezember 2027",
+   "new": false
+  },
+  {
+   "act": "ERV",
+   "site": "148g/2/c",
+   "date": "2027-12-30",
+   "text": "bis 30. Dezember 2027",
+   "new": false
+  }
+ ],
  "languages": {
   "summary": {
    "BV": {

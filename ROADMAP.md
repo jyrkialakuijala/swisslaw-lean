@@ -161,9 +161,9 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 132 | Margin numbers of the repealed circulars that no ordinance takes over — **done** (`tools/concordance.py`: 9 of 2015/2's untabled margin numbers are carried all the same, 41 dropped) | L |
 | 133 | Ordinance rules without a delegation that covers them — **done** (`results/finma-bases.csv`; 3 of 101 ingress bases give no rule-making power; finding RelV-FINMA-Ingress-BankV-35-4) | M |
 | 134 | Abbreviations used before they are introduced — **done** (`tools/textchecks.py`; 3, all from later amendments) | S |
-| 135 | Deadlines in the 2027 texts that have already passed | S |
-| 136 | Second readings of the new findings (`data/verify/`) | S |
-| 137 | Findings in a form suited to the publishers' correction channels | S |
+| 135 | Deadlines in the 2027 texts that have already passed — **done** (none new: 9 transitional deadlines carried over; `deadlinesPassed` in `docs/data/upcoming.json`) | S |
+| 136 | Second readings of the new findings (`data/verify/`) — **done** (63 of 63 curated findings; enforced by `tools/findings.py`) | S |
+| 137 | Findings in a form suited to the publishers' correction channels — **done** (`tools/proposals.py` → `results/proposals.md`) | S |
 | 138 | The findings explorer filtered by version and date | S |
 | 139 | Findings per act and year as a chart | S |
 | 140 | The «reading adopted» notes of the modules collected as findings of ambiguity | S |

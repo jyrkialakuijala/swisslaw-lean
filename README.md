@@ -529,6 +529,15 @@ all in `SwissLaw/Gen/Findings.lean`).
 - **Counting:** the bases are never added into one number.
 - **Second reading:** every curated finding has a recorded second reading in
   `data/verify/`. That reading corrected 26 of the first 47 and withdrew 2.
+  The pipeline refuses a curated finding without one; of the 63 now, 36 were
+  confirmed and 27 corrected.
+- **Corrections to propose:** [results/proposals.md](results/proposals.md)
+  lists the open wording, reference and numbering findings by the body that
+  can correct them (`tools/proposals.py`). Errors only in the XML go to
+  Fedlex: 21 of them, where the official PDF writes the word whole or
+  hyphenates only at a line end. The rest go to the issuer: 21 to the Federal
+  Assembly, 29 to the Federal Council, 15 to FINMA. Each has its SR number,
+  version, provision and finding id.
 
 ![Findings by act, family and basis](docs/media/findings.png)
 
@@ -831,6 +840,11 @@ introductions). Of 2013/7's nine, none is carried. Circular 2019/1 has no text
 for its eight. Only numbers, provisions and shares are recorded, never the
 circulars' text.
 
+- No amendment of 2027 writes a deadline that has already passed when it enters
+  into force. The changed acts keep nine transitional deadlines that passed
+  before 2027 (BankV Art. 69 Abs. 2 and 3, ERV Art. 148b, FinfraV Art. 129 and
+  133, the last extended three times to 30 September 2023), unchanged from
+  today's text (`deadlinesPassed` in `docs/data/upcoming.json`).
 - No citation between the acts that resolves today fails in 2027, and none in
   the circulars that stay in force. The two failing citations in the FINMAG of
   2027 fail today too.
