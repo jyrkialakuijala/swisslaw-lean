@@ -49,8 +49,8 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 35 | LiqV Art. 15a–15d: HQLA categories as predicates over an asset description — **done** (`LiqV.Hqla`) | M |
 | 36 | `StableDeposits.allocate` into `Outflows.retailLines`: the deposit-insurance cap allocated across clients before the lines are formed — **done** (`LiqV.RetailAllocation`) | S |
 | 37 | LiqV-FINMA Art. 44, 45, 48, 49, 51: notice, structured products, early withdrawal, precious-metal accounts, medium-term notes as classifiers — **done** (`LiqV.RetailClassifiers`) | S |
-| 38 | LiqV-FINMA Art. 56 Abs. 1: the five conditions for operative deposits as a predicate | S |
-| 39 | LiqV-FINMA Art. 64: netting of derivative flows per counterparty | S |
+| 38 | LiqV-FINMA Art. 56 Abs. 1: the five conditions for operative deposits as a predicate — **done** (`LiqV.OperativeDerivatives`; new finding LiqV-FINMA-56-2-3) | S |
+| 39 | LiqV-FINMA Art. 64: netting of derivative flows per counterparty — **done** (`LiqV.OperativeDerivatives`) | S |
 | 40 | LiqV-FINMA Art. 65: rating-downgrade collateral (three notches) | S |
 | 41 | GwG Art. 6: the triggers of special clarification | S |
 | 42 | GwV-FINMA: the criteria of higher-risk business relationships and transactions | M |

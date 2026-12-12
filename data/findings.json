@@ -243,6 +243,15 @@
   "summary": "LiqV-FINMA Art. 32 Abs. 4 (in force from 1 January 2027): «Ist die LCR in einer wesentlichen Fremdwährung … negativ, so dürfen die Aktiva der entsprechenden Fremdwährung nicht bei der Berechnung der LCR in Franken angerechnet werden.» The 75 % inflow cap does not apply per currency (LiqV Art. 17a Abs. 2), and HQLA are never negative. So the LCR in a currency is negative only when its inflows exceed its outflows, the case where the currency least needs its HQLA. A currency short of liquidity is never caught. Same in French and Italian."
  },
  {
+  "id": "LiqV-FINMA-56-2-3",
+  "family": "logic",
+  "basis": "proved",
+  "act": "LiqV-FINMA",
+  "site": "56/2",
+  "theorem": "LiqV.Operative.abs2_abs3_conflict",
+  "summary": "LiqV-FINMA Art. 56 (in force from 1 January 2027): Abs. 2 «Einlagen anderer Schweizer Banken gelten als operativ, wenn beide Banken vertraglich vereinbart haben …»; Abs. 3 sentence 2 requires institutions providing the services of Anhang 1a Bst. A Ziff. 2 LiqV (which include «Annahme von Einlagen», so every bank) to record «Sichteinlagen von anderen inländischen Banken» as non-operative. For a demand deposit under an Abs. 2 agreement the two disagree. Abs. 6 Bst. c (categories 4 and 5) excepts Abs. 2 agreements expressly; Abs. 3 does not."
+ },
+ {
   "id": "FinfraG-98-exact",
   "family": "logic",
   "basis": "proved",

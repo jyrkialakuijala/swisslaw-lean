@@ -1,0 +1,10 @@
+{
+ "id": "LiqV-FINMA-56-2-3",
+ "verdict": "confirmed",
+ "checked": [
+  "LiqV-FINMA Art. 56 Abs. 2, 3, 6, version of 2027-01-01 (German, French)",
+  "LiqV Anhang 1a Bst. A Ziff. 2.1–2.6 (2027)"
+ ],
+ "note": "FR Abs. 2 «Les dépôts d’autres banques suisses sont considérés comme opérationnels si les deux banques ont convenu contractuellement …»; Abs. 3: «Les établissements financiers qui fournissent des services au sens de l’annexe 1a, let. A, ch. 2, de l’OLiq doivent … comptabiliser les dépôts à vue d’autres banques suisses … » as non-operational. Anhang 1a Bst. A Ziff. 2.1 «Annahme von Einlagen und sonstigen rückzahlbaren Geldern von Kundinnen und Kunden».",
+ "counterReading": "Abs. 3 sentence 2 is the narrower rule (demand deposits only) and can be read to prevail, leaving Abs. 2 for term deposits; the module adopts this reading (`bankDepositOperative`). Alternatively sentence 2 belongs to Abs. 3, which is about banks of categories 1–3 and their internal models, and does not reach banks of categories 4 and 5, for whom Abs. 6 Bst. c keeps the Abs. 2 agreements. On either reading the larger banks cannot use Abs. 2 for demand deposits while the smaller can, which the text does not explain."
+}

@@ -824,6 +824,14 @@
   "review": "not reviewed"
  },
  {
+  "module": "SwissLaw.LiqV.OperativeDerivatives",
+  "declaration": "SwissLaw.LiqV.Operative.bankDepositOperative",
+  "line": 91,
+  "provisions": [],
+  "reading": "Reading adopted: Abs. 3 sentence 2, the narrower rule (demand deposits), prevails; Abs. 2 then governs the other deposits of Swiss banks.",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.LiqV.Outflows",
   "declaration": "SwissLaw.LiqV.Lcr.nonOperativeShare",
   "line": 402,
