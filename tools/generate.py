@@ -292,12 +292,29 @@ def parse_annexes(path):
             art.subs.append((z, "repealed" if gone else "inForce"))
 
         in_tables = {id(p) for t in main.iter(A + "table") for p in t.iter(A + "p")}
+        PARA = (A + "p", A + "listIntroduction")
+        paras = [(e, norm_space("".join(text_without_notes(e)))) for e in main.iter()
+                 if e.tag in PARA and id(e) not in in_tables]
+        nums = [norm_space("".join(text_without_notes(n))) for n in main.iter(A + "num")]
+        # A list that continues after a sentence: «2. Erfolgsrechnung» written as a paragraph
+        # after the points 1.1 … of a list (KKV-FINMA Anhang 2) is point 2 when points 2.x
+        # follow; «B. Als Finanzinstitut gelten auch …» after the points of part A (LiqV
+        # Anhang 1a) is part B when the parts run from A.
+        dotted = {z.group(1) for t in [t for _, t in paras] + nums if (z := ZIFF.match(t)) and "." in z.group(1)}
+        tops = {z.group(1) for _, t in paras if (z := re.match(r"^(\d{1,2})\.\s+[A-ZÄÖÜ]", t))
+                and any(d.startswith(z.group(1) + ".") for d in dotted)}
+        letters = [m.group(1) for _, t in paras if (m := re.match(r"^([A-H])\.\s+[A-ZÄÖÜ]", t))]
+        parts = set(letters) if letters[:1] == ["A"] and len(letters) >= 2 \
+            and letters == [chr(ord("A") + k) for k in range(len(letters))] else set()
         for e in main.iter():
-            if e.tag == A + "p" and id(e) not in in_tables:
+            if e.tag in PARA and id(e) not in in_tables:
+                t = norm_space("".join(text_without_notes(e)))
                 # «1.1 Flüssige Mittel»: a point written as a paragraph (BankV Anhang 1).
-                z = ZIFF.match(norm_space("".join(text_without_notes(e))))
-                if z and "." in z.group(1):
+                z = ZIFF.match(t)
+                if z and ("." in z.group(1) or z.group(1) in tops):
                     add(z.group(1), e)
+                elif (m := re.match(r"^([A-H])\.\s", t)) and m.group(1) in parts:
+                    add(m.group(1), e)
             elif e.tag in (A + "item", A + "level", A + "paragraph", A + "point"):
                 n = e.find(A + "num")
                 z = ZIFF.match(norm_space("".join(text_without_notes(n)))) if n is not None else None

@@ -326,7 +326,11 @@ capture:
    - Its annexes too, each with its numbered points, so that a module can
      prove «Anhang 2 Ziff. 14.1 LiqV» in force: `allInForce [("Anhang 2",
      "14.1")]`. The points are the numbers of the annex's items and levels and
-     the leading numbers of its table cells; an annex Fedlex publishes as a
+     the leading numbers of its table cells and paragraphs. A list that
+     continues after a sentence is read through. «2. Erfolgsrechnung» in
+     KKV-FINMA Anhang 2, a paragraph after points 1.1–1.14, is point 2. The
+     parts B and C of LiqV Anhang 1a follow the points of part A as
+     paragraphs (`PathCheck.continued_lists`). An annex Fedlex publishes as a
      separate document (KKV, LROV-FINMA) is listed without points.
    - The rate tables of LiqV Anhänge 2–5 (outflow and inflow rates, ASF and
      RSF factors) are typed data, `SwissLaw/Gen/AnnexTables.lean` from

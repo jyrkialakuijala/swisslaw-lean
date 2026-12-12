@@ -33,4 +33,15 @@ theorem in_force_wellFormed :
       decide (v.2.version ≥ "2025-01-01") → v.2.pathFaults.isEmpty)) = true := by
   decide +kernel
 
+/-- Points that continue a list after a sentence are read as points: «2. Erfolgsrechnung»
+in KKV-FINMA Anhang 2 is written as a paragraph after the points 1.1 … 1.14, yet points 1,
+2 and 3 are there; so are the parts A, B and C of LiqV Anhang 1a, where B and C follow the
+points of A as paragraphs. -/
+theorem continued_lists :
+    ((SwissLaw.Gen.KKV_FINMA.act.annexes.find? (·.id == "Anhang 2")).map fun a =>
+        (a.subs.map (·.1)).filter fun p => p == "1" || p == "2" || p == "3") = some ["1", "2", "3"] ∧
+    ((SwissLaw.Gen.LiqV.act.annexes.find? (·.id == "Anhang 1a")).map fun a =>
+        (a.subs.map (·.1)).filter fun p => p == "A" || p == "B" || p == "C") = some ["A", "B", "C"] := by
+  decide +kernel
+
 end SwissLaw.PathCheck
