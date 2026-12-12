@@ -100,6 +100,13 @@ to compute about 2,000 cases into `docs/data/vectors.json`.
 on the same inputs. CI fails if the vectors are stale or if a single case
 disagrees.
 
+The generated files are committed, so they must not change between runs when
+the law has not changed. `tools/check_determinism.py` runs the pipeline under
+two Python hash seeds and compares all 245 files it writes. It found two
+outputs that followed a set's iteration order: the act names in
+`docs/data/links.json` and the order of the language findings. Both are now
+sorted.
+
 [`docs/views.html`](docs/views.html) holds the views:
 - the citation graph between the 41 acts;
 - a treemap of each act coloured by formal coverage, with a table per act;

@@ -194,8 +194,8 @@ def bounds(words, lang):
 def compare(ab, de, other, lang):
     """Findings (substitutions) and flags (one-sided differences)."""
     findings, flags = [], []
-    for art in de.keys() & other.keys():
-        for path in de[art].keys() & other[art].keys():
+    for art in sorted(de.keys() & other.keys()):   # a set: sorted, or the order follows PYTHONHASHSEED
+        for path in sorted(de[art].keys() & other[art].keys()):
             w1, w2 = de[art][path], other[art][path]
             for kind, f in (("citation", cited), ("quantity", quantities)):
                 a, b = f(w1, "DE"), f(w2, lang)

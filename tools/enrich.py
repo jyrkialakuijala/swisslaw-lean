@@ -513,7 +513,8 @@ def main():
     links["delegations"] = [dict(zip(["ordinance", "where", "sr", "act", "art", "path", "fault"], x))
                             for x in deleg_rows]
     links["terms"] = terms_json
-    links["names"] = {sr: by_sr[sr]["abbrev"] or by_sr[sr]["short"] for sr in {r[3] for r in ext_rows if r[3]}
+    # Sorted: a set's order changes from run to run (PYTHONHASHSEED), and the file is committed.
+    links["names"] = {sr: by_sr[sr]["abbrev"] or by_sr[sr]["short"] for sr in sorted({r[3] for r in ext_rows if r[3]})
                       if sr in by_sr}
     for name, data in [("links.json", links), ("history.json", history), ("hierarchy.json", hierarchy)]:
         (DOCS / name).write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n",
