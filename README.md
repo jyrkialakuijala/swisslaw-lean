@@ -11,6 +11,24 @@ This is an independent project. It is not an official publication of the
 Confederation, and the flag above marks only the subject matter. The
 authoritative texts are those published on [Fedlex](https://www.fedlex.admin.ch).
 
+## Where this project fits
+
+Several projects now read Swiss law in Lean. Some audit all federal acts for
+defects, broadly and in all three languages
+([lean-ch-law](https://github.com/swissspidy/lean-ch-law),
+[swiss-law-audit](https://github.com/mancap314/swiss-law-audit)). This one goes
+deep in a single field instead: financial-market supervision. It covers the
+FINMA ordinances and the FINMA circulars (*Rundschreiben*) as well as the acts
+and Federal Council ordinances above them. The capital, liquidity and risk rules
+are calculators with test vectors, and the circulars' citations are checked
+against the law they apply.
+
+That makes it the most practical of these projects for economic and research
+institutes to build on: the supervisory rules can be computed, their phase-ins
+are dated, and the rules due in 2027 and 2029 sit beside the law in force.
+[HazardAnalysis.md](HazardAnalysis.md) sets out what the projects learn from
+each other.
+
 Website: <https://jyrkialakuijala.github.io/swisslaw-lean/>: the act explorer
 and calculators, the [findings explorer](https://jyrkialakuijala.github.io/swisslaw-lean/findings.html),
 views and charts, and the theorem search.
@@ -455,6 +473,7 @@ ingress cites an Art. 128 Abs. 2 KAG that does not exist.
 | `SwissLaw.ERV.Software` | from 2029: ERV Art. 32 Abs. 1 Bst. c, 2bis, Art. 66 Abs. 6: capitalised software of systemically important banks, deducted by a prudential amortisation over at most three years, the rest weighted at 100 % |
 | `SwissLaw.ERV.RiskWeights` | ERV Anhang 2, Art. 64–70: the risk weights of the SA-BIZ by position class and rating class, cell by cell; several ratings (Art. 64 Abs. 6), short-term ratings, unrated banks by sub-class, SMEs by turnover or staff |
 | `SwissLaw.ERV.Mortgages` | from 2027: ERV Art. 72a–72e, Anhang 3 Ziff. 3: the loan-to-value ratio, the risk weight by band and use, the fallback weights, subordinated claims, construction loans; proved: no table falls as the ratio rises |
+| `SwissLaw.ERV.OperationalRisk` | ERV Art. 90–94: operational risk under the standardised approach: the business indicator component in three brackets (12 %, 15 %, 18 %), when the internal loss multiplier is one, the loss component (15 × the ten-year average of losses over 25 000 francs) and the minimum capital; the business indicator and a loss-based multiplier are inputs (the formulas of Anhang 5a are images in the source) |
 | `SwissLaw.ERV.OutputFloor` | ERV Art. 45a Abs. 3, Art. 77 Abs. 2, Art. 148e: the output floor and its phase-in (60 % in 2025, 65 %, 70 %, 72.5 % from 2028); proved that the floor never falls over time and that from 2028 the result is at least 72.5 % of the standardised amount |
 | `SwissLaw.ERV.ThresholdDeductions` | ERV Art. 35–40: the threshold deductions from CET1 at 10 % (thresholds 1 and 2) and 15 % (threshold 3) as a calculator; proved that the threshold-3 deduction is the smallest that meets Art. 35 Abs. 4 |
 | `SwissLaw.ERV.Systemic` | ERV Art. 124–133, 148d: going and gone concern |

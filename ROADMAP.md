@@ -27,7 +27,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 13 | ERV Anhang 3 Ziff. 3: mortgage risk weights by loan-to-value band, version of 2027 — **done** (`ERV.Mortgages`) | M |
 | 14 | ERV Art. 31–40: the threshold deductions (10 % and 15 %) as a calculator — **done** (`ERV.ThresholdDeductions`) | M |
 | 15 | ERV: the output floor and its phase-in — **done** (`ERV.OutputFloor`) | M |
-| 16 | ERV: operational risk under the standard approach (business indicator component) | M |
+| 16 | ERV: operational risk under the standard approach (business indicator component) — **done** (`ERV.OperationalRisk`; Anhang 5a formulas are images, so BI is an input) | M |
 | 17 | ERV: the leverage ratio exposure measure, by component | M |
 | 18 | ERV: the countercyclical buffer weighted by jurisdiction | S |
 | 19 | ERV Art. 124–133: the surcharges and rebates of systemically important banks with the parameters of 2027 | M |

@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Operational risk** (`SwissLaw.ERV.OperationalRisk`, ROADMAP 16). ERV Art. 90–94: business indicator component (Art. 92c) with `bic_mono`, the multiplier rules of Art. 92d (`small_bank_one`, `shortfall_one`), the loss component of Art. 93a Abs. 1 and the minimum capital of Art. 91. The formulas of Anhang 5a are images and missing from the source text, so the business indicator is an input. The README now says where this project fits among the Lean projects on Swiss law: its depth is FINMA's field, ordinances and circulars.
+
 **Output floor** (`SwissLaw.ERV.OutputFloor`, ROADMAP 15). ERV Art. 45a Abs. 3 with the phase-in of Art. 148e, also applied to the IRB mortgage floor of Art. 77 Abs. 2. Proved: the floor rises monotonically with the date; the result is never below the modelled amount; from 2028 it is at least 72.5 % of the standardised amount.
 
 **Comparison with lean-ch-law.** A second Lean project on Swiss law audits all

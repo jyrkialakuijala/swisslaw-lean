@@ -279,6 +279,26 @@
   "review": "not reviewed"
  },
  {
+  "module": "SwissLaw.ERV.OperationalRisk",
+  "declaration": "SwissLaw.ERV.OperationalRisk.multiplier",
+  "line": 71,
+  "provisions": [
+   "Art. 92d ERV"
+  ],
+  "reading": "Reading adopted: Abs. 5 lets FINMA set a higher multiplier «im Einzelfall»; that discretion is not modelled.",
+  "review": "not reviewed"
+ },
+ {
+  "module": "SwissLaw.ERV.OperationalRisk",
+  "declaration": "SwissLaw.ERV.OperationalRisk.lossComponent",
+  "line": 114,
+  "provisions": [
+   "Art. 93a Abs. 1 ERV"
+  ],
+  "reading": "Reading adopted: the average is taken over ten years, or over the years supplied when fewer are available (the five-year exception of Art. 93 Abs. 1 Bst. b).",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.ERV.Systemic",
   "declaration": "SwissLaw.ERV.Systemic.BucketRow",
   "line": 87,

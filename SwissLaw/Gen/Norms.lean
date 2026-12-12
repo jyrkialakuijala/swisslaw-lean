@@ -1524,6 +1524,41 @@ def ERV : List ArticleNorms := [
       { path := "4", kind := .effect, quote := "Für ausgefallene Positionen gilt, nach Abzug von Einzelwertberichtigungen sowie Teilausbuchungen, ein Risikogewicht von 100 Prozent.", modelled := false, models := [] },
       { path := "5", kind := .power, quote := "Die FINMA erlässt technische Ausführungsbestimmungen zum IRB. Sie richtet sich dabei nach dem CRE, kann jedoch zur Berücksichtigung der Praxis der Schweizer Banken Abweichungen vorsehen bei der …", modelled := false, models := [] },
       { path := "6", kind := .effect, quote := "Bei fehlender Regelung nach dem IRB gelten sinngemäss die Bestimmungen des SA-BIZ.", modelled := false, models := [] }] },
+  { art := "90", norms := [
+      { path := "1", kind := .duty, quote := "Die Mindesteigenmittel, die zur Unterlegung der operationellen Risiken vorliegen müssen, sind nach dem Standardansatz für operationelle Risiken zu berechnen.", modelled := true, models := ["SwissLaw.ERV.OperationalRisk"] },
+      { path := "2", kind := .effect, quote := "Der Standardansatz basiert auf folgenden Kennzahlen:", modelled := true, models := ["SwissLaw.ERV.OperationalRisk"] },
+      { path := "2/a", kind := .effect, quote := "Geschäftsindikator (Business Indicator, BI);", modelled := true, models := ["SwissLaw.ERV.OperationalRisk"] },
+      { path := "2/b", kind := .effect, quote := "Geschäftsindikatorkomponente (Business Indicator Component, BIC);", modelled := true, models := ["SwissLaw.ERV.OperationalRisk"] },
+      { path := "2/c", kind := .effect, quote := "interner Verlustmultiplikator (Internal Loss Multiplier, ILM);", modelled := true, models := ["SwissLaw.ERV.OperationalRisk"] },
+      { path := "2/d", kind := .effect, quote := "Verlustkomponente (Loss Component, LC).", modelled := true, models := ["SwissLaw.ERV.OperationalRisk"] },
+      { path := "3", kind := .power, quote := "Die FINMA erlässt technische Ausführungsbestimmungen. Sie richtet sich dabei nach dem Basler Mindeststandard zur Berechnung der nach Risiko gewichteten Positionen für operationelle Risiken (OPE).", modelled := false, models := [] }] },
+  { art := "91", norms := [
+      { path := "", kind := .duty, quote := "Nach dem Standardansatz ergeben sich die Mindesteigenmittel, die zur Unterlegung der operationellen Risiken vorliegen müssen, aus der Multiplikation der Geschäftsindikatorkomponente mit dem internen …", modelled := true, models := ["SwissLaw.ERV.OperationalRisk"] }] },
+  { art := "92c", norms := [
+      { path := "a", kind := .effect, quote := "12 Prozent multipliziert mit dem Betrag des Geschäftsindikators bis maximal 1,25 Milliarden Franken;", modelled := true, models := ["SwissLaw.ERV.OperationalRisk"] },
+      { path := "b", kind := .effect, quote := "15 Prozent multipliziert mit dem Betrag des Geschäftsindikators, der 1,25 Milliarden Franken übersteigt, bis maximal 37,5 Milliarden Franken;", modelled := true, models := ["SwissLaw.ERV.OperationalRisk"] },
+      { path := "c", kind := .effect, quote := "18 Prozent multipliziert mit dem Betrag des Geschäftsindikators, der 37,5 Milliarden Franken übersteigt.", modelled := true, models := ["SwissLaw.ERV.OperationalRisk"] }] },
+  { art := "92d", norms := [
+      { path := "1", kind := .duty, quote := "Banken mit einem Geschäftsindikator von über 1,25 Milliarden Franken müssen den internen Verlustmultiplikator auf der Basis von internen Verlustdaten berechnen. Der interne Verlustmultiplikator …", modelled := true, models := ["SwissLaw.ERV.OperationalRisk"] },
+      { path := "2", kind := .duty, quote := "Der interne Verlustmultiplikator muss jährlich auf der Basis der Jahresendinformationen berechnet werden. In den Fällen nach Artikel 93a Absätze 2–4 ist eine unterjährige Neuberechnung erforderlich.", modelled := false, models := [] },
+      { path := "3", kind := .duty, quote := "Konsolidierungspflichtige Finanzgruppen mit einem konsolidierten Geschäftsindikator von über 1,25 Milliarden Franken müssen die Mindesteigenmittel unter Berücksichtigung interner Verlustdaten aller …", modelled := false, models := [] },
+      { path := "4", kind := .duty, quote := "Für Banken mit einem Geschäftsindikator von höchstens 1,25 Milliarden Franken ist der interne Verlustmultiplikator gleich eins. Die Bank kann den internen Verlustmultiplikator mit Bewilligung der …", modelled := true, models := ["SwissLaw.ERV.OperationalRisk"] },
+      { path := "5", kind := .power, quote := "Für Banken, die den internen Verlustmultiplikator auf der Basis von internen Verlustdaten berechnen und die Anforderungen an die internen Verlustdaten nach Artikel 93, an die Berechnung der …", modelled := true, models := ["SwissLaw.ERV.OperationalRisk"] }] },
+  { art := "93", norms := [
+      { path := "1", kind := .effect, quote := "Zur Berechnung der Verlustkomponente sind Verlustdaten zu erheben, die folgende Anforderungen erfüllen:", modelled := true, models := ["SwissLaw.ERV.OperationalRisk"] },
+      { path := "1/a", kind := .effect, quote := "Sie umfassen die operationellen Verluste, einschliesslich der mit Marktrisiken verbundenen operationellen Verluste sowie der mit Kreditrisiken verbundenen operationellen Verluste, die nicht durch die …", modelled := false, models := [] },
+      { path := "1/b", kind := .effect, quote := "Sie decken einen Zeitraum von zehn Jahren ab; verwendet eine Bank neu Verlustdaten zur Berechnung der Mindesteigenmittel, so genügt ausnahmsweise ein Zeitraum von fünf Jahren, sofern keine …", modelled := true, models := ["SwissLaw.ERV.OperationalRisk"] },
+      { path := "1/c", kind := .effect, quote := "Sie decken sämtliche wesentlichen Aktivitäten und Positionen der gesamten Bank ab.", modelled := false, models := [] },
+      { path := "1/d", kind := .effect, quote := "Die Nettoverluste der den Verlustdaten zugrunde liegenden Verlustereignisse betragen jeweils mehr als 25 000 Franken.", modelled := true, models := ["SwissLaw.ERV.OperationalRisk"] },
+      { path := "1/e", kind := .effect, quote := "Sie umfassen neben den Bruttoverlustbeträgen noch weitere relevante Informationen zu den Verlustereignissen in einem Detaillierungsgrad, der der Höhe des Bruttoverlusts angemessen ist.", modelled := false, models := [] },
+      { path := "2", kind := .duty, quote := "Die Bank muss das jeweilige Buchungsdatum der einzelnen Verluste verwenden.", modelled := true, models := ["SwissLaw.ERV.OperationalRisk"] },
+      { path := "3", kind := .effect, quote := "Durch ein Ereignis oder mehrere miteinander verbundene Ereignisse verursachte Verluste, die über mehrere Jahre in der Rechnungslegung verbucht werden, sind im Verlustdatensatz gemäss diesen …", modelled := true, models := ["SwissLaw.ERV.OperationalRisk"] },
+      { path := "4", kind := .duty, quote := "Die Bank muss Prozesse für die Sicherstellung der Vollständigkeit und Genauigkeit der Verlustdaten sowie der regelmässigen und unabhängigen Überprüfung dieser Daten festlegen und dokumentieren.", modelled := false, models := [] }] },
+  { art := "93a", norms := [
+      { path := "1", kind := .effect, quote := "Die Verlustkomponente entspricht dem Fünfzehnfachen des durchschnittlichen jährlichen Verlusts der Bank aufgrund von operationellen Risiken der vergangenen zehn Jahre.", modelled := true, models := ["SwissLaw.ERV.OperationalRisk"] },
+      { path := "2", kind := .duty, quote := "Verluste aus neu übernommenen oder aus einem Firmenzusammenschluss stammenden Geschäftstätigkeiten müssen für die Berechnung der Verlustkomponente berücksichtigt werden.", modelled := false, models := [] },
+      { path := "3", kind := .permission, quote := "Die Bank kann ein Verlustereignis von mehr als 10 Prozent des für die Verlustberechnung relevanten durchschnittlichen jährlichen Verlusts der Bank von der Berechnung der Verlustkomponente …", modelled := false, models := [] },
+      { path := "4", kind := .duty, quote := "Ein Ausschluss muss klar begründet sein. Die Bank muss der FINMA den Ausschluss mitteilen.", modelled := false, models := [] }] },
   { art := "95", norms := [
       { path := "1", kind := .effect, quote := "Ein Klumpenrisiko liegt vor, wenn die Gesamtposition gegenüber einer Gegenpartei oder einer Gruppe verbundener Gegenparteien 10 Prozent des nach den Artikeln 31–40 korrigierten anrechenbaren …", modelled := true, models := ["SwissLaw.ERV.Concentration"] },
       { path := "2", kind := .duty, quote := "Banken müssen Klumpenrisiken und andere grosse Kreditrisiken gegenüber einer einzelnen Gegenpartei oder einer Gruppe verbundener Gegenparteien identifizieren, überwachen und entsprechende …", modelled := false, models := [] }] },
@@ -1723,8 +1758,8 @@ def ERV : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem ERV_covers : covers ERV.act ERV = true := by decide +kernel
 
-/-- 190 of the 305 entries are read by a formal model. -/
-theorem ERV_modelled : modelledCount ERV = 190 ∧ normCount ERV = 305 := by decide +kernel
+/-- 209 of the 334 entries are read by a formal model. -/
+theorem ERV_modelled : modelledCount ERV = 209 ∧ normCount ERV = 334 := by decide +kernel
 
 /-- Relations the ERV states between its provisions. -/
 def ERVOverrides : List Override := [

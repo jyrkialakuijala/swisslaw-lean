@@ -50,6 +50,7 @@ import SwissLaw.ERV.Software
 import SwissLaw.ERV.LargeExposurePositions
 import SwissLaw.ERV.Leverage
 import SwissLaw.ERV.Mortgages
+import SwissLaw.ERV.OperationalRisk
 import SwissLaw.ERV.OutputFloor
 import SwissLaw.ERV.RiskWeights
 import SwissLaw.ERV.Systemic
