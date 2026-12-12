@@ -342,6 +342,14 @@ capture:
      their SR 0.x number. «Genfer Abkommen vom 12. August 1949» names four
      treaties and is left unresolved. The kernel proves that none of the
      citations is taken for a domestic act.
+   - `SwissLaw/Gen/DefinedTerms.lean` (from `tools/defined_terms.py`) lists
+     595 terms defined in 41 acts. They come from «Begriffe» articles (67),
+     short forms in parentheses (440), «Als … gilt» (86) and «im Folgenden»
+     (2), each with its uses in the act and in its ordinances. 213 terms are
+     used nowhere else. 27 short forms are used in an article before the one
+     that introduces them. For example, KAG uses «KmGK» from Art. 9 but
+     introduces it only in Art. 98, and FinfraV-FINMA uses «Offenlegungsstelle»
+     from Art. 18 but introduces it in Art. 27.
    - `SwissLaw/Gen/CrossRefs.lean` (from `tools/enrich.py`) does the same for
      citations of *other* acts. An act is identified by its abbreviation,
      short title or date against an index of the whole collection in force.

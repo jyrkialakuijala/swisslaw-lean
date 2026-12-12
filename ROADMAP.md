@@ -123,7 +123,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 99 | Citations into annexes resolved («Anhang 3 Ziff. 3.1 ERV») — **done** (`tools/annex_refs.py`, `SwissLaw.Gen.AnnexRefs`) | M |
 | 100 | Citations of the Basel standards (LEX 30.28, CRE 36.131) resolved against a registry of their sections — **done** (`tools/basel_refs.py`, `SwissLaw.Gen.BaselRefs`) | M |
 | 101 | Citations of EU and foreign law as a class of their own — **done** (`tools/foreign_refs.py`, `SwissLaw.Gen.ForeignRefs`) | S |
-| 102 | Defined terms in the ordinances («im Folgenden:», definition articles) | M |
+| 102 | Defined terms in the ordinances («im Folgenden:», definition articles) — **done** (`tools/defined_terms.py`, `SwissLaw.Gen.DefinedTerms`) | M |
 | 103 | Term pairs across German, French and Italian | M |
 | 104 | Delegations no ordinance exercises | M |
 | 105 | Identical paragraphs across acts | S |
