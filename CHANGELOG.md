@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**One bank record** (`SwissLaw.Bank`, ROADMAP 65). The module records are projections of one `Bank`, so Tier 1, balance sheet and category agree by construction; proved that a bank reaching three category-3 thresholds never qualifies for the small-bank regime.
+
 **Delegation bounds** (`SwissLaw.DelegationBounds`, ROADMAP 64, open item 62). Three ordinance figures proved within their acts; finding FINIV-31-2-half: liability insurance under FINIV Art. 31 Abs. 2 lets own funds fall to half the statutory quarter of fixed costs.
 
 **Ordinance figures as parameters** (`SwissLaw.Params`, ROADMAP 63, open item 60). A change of any registered figure now breaks the register entry, its tie theorem and the quote check together.

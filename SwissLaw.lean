@@ -117,3 +117,4 @@ import SwissLaw.OffV.Disclosure
 import SwissLaw.Penal.Table
 import SwissLaw.Params
 import SwissLaw.DelegationBounds
+import SwissLaw.Bank
