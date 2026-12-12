@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Trading-book positions** (`SwissLaw.ERV.TradingBookPositions`, ROADMAP 23). RVV-FINMA Art. 7–10 (from 2027): `positions` per holding and approach, `towards` per counterparty, Art. 9 as `effectiveApproach`. Proved `approach_matters_only_for_securities`, `cln_twice`, `soldProtection_le`, `mapped_sovereign_left_out`.
+
 **Large-exposure check of a book** (`SwissLaw.ERV.LargeExposureCheck`, ROADMAP 22). Joins `ERV.LargeExposurePositions` (the parts of a total position under the RVV-FINMA) to `ERV.Concentration` (the limits of the ERV): `check`, `violations`, `largeExposures`. Proved `check_length`, `checkOne_violation_large` and `violation_in_large`.
 
 **Software in the capital ratios** (`SwissLaw.ERV.SoftwareCapital`, ROADMAP 21). Connects `ERV.Software` to `ERV.Capital` over a list of software assets. Proved `deducted_split` (full deduction = 2029 deduction + amount weighted) and `minimum_kept`: since the CET1 regained equals the positions added at 100 %, every requirement of Art. 42 and 42c that was met stays met.

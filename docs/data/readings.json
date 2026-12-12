@@ -363,6 +363,16 @@
   "review": "not reviewed"
  },
  {
+  "module": "SwissLaw.ERV.TradingBookPositions",
+  "declaration": "SwissLaw.ERV.Positions.Trading.positions",
+  "line": 81,
+  "provisions": [
+   "Art. 7–8 and 10 RVV-FINMA"
+  ],
+  "reading": "Reading adopted: under the standard and model approaches the market-risk side of derivatives (Art. 8 Abs. 2–5) is replaced by LEX 30.18, whose values are supplied in the same form; the functions therefore differ by approach only for securities.",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.ERV.Transitional",
   "declaration": "SwissLaw.ERV.Transitional.equityWeight",
   "line": 56,
