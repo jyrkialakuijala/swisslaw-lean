@@ -1,0 +1,10 @@
+{
+ "id": "LiqV-Anhang4-equity-6-12",
+ "verdict": "confirmed",
+ "checked": [
+  "LiqV Anhang 4 Ziff. 1.2, 5.1–5.5, 6.1–6.6 (German, French, Italian)",
+  "LiqV Anhang 4, version of 2027-01-01"
+ ],
+ "note": "1.2 «Eigenkapitalinstrumente, die nicht unter die ASF-Kategorie 1.1 fallen, mit einer effektiven Restlaufzeit … von einem Jahr oder mehr»; 5.3 «Alle übrigen Einlagen sowie Aufnahmen unbesicherter und besicherter Mittel … mit einer Restlaufzeit von mindestens sechs Monaten und weniger als einem Jahr»; 6.1 «Alle Verbindlichkeiten und Eigenkapitalinstrumente mit einer Restlaufzeit von weniger als sechs Monaten». FR 6.1 «Tous les engagements et instruments de fonds propres ayant une durée résiduelle inférieure à six mois»; IT 6.1 «Tutti gli impegni e strumenti di capitale proprio con una durata residua effettiva inferiore a sei mesi».",
+ "counterReading": "An item without a category is not weighted, so its contribution to the ASF is 0, the same as under the 0 % catch-all of the Basel standard («all other liabilities and equity not included in the above categories»). The gap therefore changes no ratio; it matters to a classifier that must place every item, and to reports that list the category. An instrument that is legally a liability (e.g. a Tier 2 bond excluded from 1.1 because less than a year remains) can instead be read as a borrowing under 5.3."
+}

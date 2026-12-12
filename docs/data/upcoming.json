@@ -159,6 +159,20 @@
    "path": "2",
    "module": "SwissLaw/GwG/DueDiligence.lean",
    "formalizedAhead": true
+  },
+  {
+   "act": "LiqV",
+   "art": "17l",
+   "path": "1",
+   "module": "SwissLaw/LiqV/Nsfr.lean",
+   "formalizedAhead": false
+  },
+  {
+   "act": "LiqV",
+   "art": "17p",
+   "path": "2",
+   "module": "SwissLaw/LiqV/Nsfr.lean",
+   "formalizedAhead": false
   }
  ],
  "formalizedAhead": {
@@ -791,6 +805,12 @@
    "module": "SwissLaw/GwG/DueDiligence.lean",
    "line": 216,
    "quote": "Wird die Gesellschaft nicht von den Personen nach Absatz 1 kontrolliert, so muss der Finanzintermediär von der Vertragspartei eine schriftliche Erklärung darüber einholen, wer die Gesellschaft auf andere Weise als Kontrollinhaberin oder als Kontrollinhaber kontrolliert."
+  },
+  {
+   "act": "LiqV",
+   "module": "SwissLaw/LiqV/Nsfr.lean",
+   "line": 296,
+   "quote": "a. die einzelnen … klar identifizierbar sind; b. die Laufzeit und der Grundbetrag … identisch sind; c. die … Verbindlichkeit mit der entsprechenden abhängigen Forderung übereinstimmt; und d. die Gegenpartei einer Forderung nicht mit der Gegenpartei einer Verbindlichkeit identisch ist."
   }
  ],
  "tasks": {

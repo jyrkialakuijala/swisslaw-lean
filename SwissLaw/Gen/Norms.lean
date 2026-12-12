@@ -1962,24 +1962,64 @@ def LiqV : List ArticleNorms := [
       { path := "1", kind := .effect, quote := "Mit der Finanzierungsquote (Net Stable Funding Ratio, NSFR) soll sichergestellt werden, dass die stabile Finanzierung einer Bank über einen einjährigen Zeithorizont dauernd gewährleistet ist.", modelled := true, models := ["SwissLaw.LiqV.Ratios"] },
       { path := "2", kind := .effect, quote := "Die Finanzierung ist stabil, wenn die Aktiva sowie die Ausserbilanzpositionen nach Anhang 5 Ziffern 8, 9.1 und 9.2 dauerhaft und tragfähig finanziert sind.", modelled := false, models := [] }] },
   { art := "17g", norms := [
-      { path := "a", kind := .effect, quote := "der verfügbaren stabilen Finanzierung (Available Stable Funding, ASF) im Zähler;", modelled := true, models := ["SwissLaw.LiqV.Ratios"] },
-      { path := "b", kind := .effect, quote := "der erforderlichen stabilen Finanzierung (Required Stable Funding, RSF) im Nenner.", modelled := true, models := ["SwissLaw.LiqV.Ratios"] }] },
+      { path := "a", kind := .effect, quote := "der verfügbaren stabilen Finanzierung (Available Stable Funding, ASF) im Zähler;", modelled := true, models := ["SwissLaw.LiqV.Nsfr", "SwissLaw.LiqV.Ratios"] },
+      { path := "b", kind := .effect, quote := "der erforderlichen stabilen Finanzierung (Required Stable Funding, RSF) im Nenner.", modelled := true, models := ["SwissLaw.LiqV.Nsfr", "SwissLaw.LiqV.Ratios"] }] },
   { art := "17h", norms := [
-      { path := "1", kind := .effect, quote := "Die Bank erfüllt die Anforderungen an die NSFR, wenn der Quotient nach Artikel 17g mindestens 1 ist.", modelled := true, models := ["SwissLaw.LiqV.Ratios"] },
+      { path := "1", kind := .effect, quote := "Die Bank erfüllt die Anforderungen an die NSFR, wenn der Quotient nach Artikel 17g mindestens 1 ist.", modelled := true, models := ["SwissLaw.LiqV.Nsfr", "SwissLaw.LiqV.Ratios"] },
       { path := "2", kind := .effect, quote := "Die NSFR ist auf Stufe Finanzgruppe und auf Stufe Einzelinstitut für die Gesamtheit der Positionen nach den Artikeln 17k und 17m über sämtliche Währungen umgerechnet in Schweizerfranken zu erfüllen.", modelled := false, models := [] },
       { path := "3", kind := .permission, quote := "Für Einzelinstitute, die zu einer Finanzgruppe gehören, kann die FINMA zulassen, dass:", modelled := false, models := [] },
       { path := "3/a", kind := .permission, quote := "die Anforderungen an die NSFR aggregiert über mehrere in der Schweiz domizilierte Einzelinstitute erfüllt werden; oder", modelled := false, models := [] },
       { path := "3/b", kind := .permission, quote := "überschüssige Finanzierung eines in der Schweiz domizilierten Einzelinstituts für ein anderes in der Schweiz domiziliertes Einzelinstitut angerechnet wird.", modelled := false, models := [] },
       { path := "4", kind := .duty, quote := "Die Einzelinstitute nach Absatz 3, die in der Schweiz domiziliert sind, müssen jedoch eigenständig mindestens eine NSFR von 0,8 aufweisen.", modelled := true, models := ["SwissLaw.LiqV.Ratios"] },
       { path := "5", kind := .duty, quote := "Einzelinstitute mit wesentlichen inländischen systemrelevanten Funktionen müssen in jedem Fall auch eigenständig die NSFR erfüllen.", modelled := false, models := [] },
-      { path := "6", kind := .effect, quote := "Artikel 14 Absätze 3–6 gilt sinngemäss.", modelled := false, models := [] }] }
+      { path := "6", kind := .effect, quote := "Artikel 14 Absätze 3–6 gilt sinngemäss.", modelled := false, models := [] }] },
+  { art := "17j", norms := [
+      { path := "1", kind := .effect, quote := "Verbindlichkeiten aus Derivatgeschäften berechnen sich anhand der negativen Wiederbeschaffungswerte der ausstehenden Kontrakte zum Marktpreis.", modelled := true, models := ["SwissLaw.LiqV.Nsfr"] },
+      { path := "2", kind := .effect, quote := "Forderungen aus Derivatgeschäften berechnen sich anhand der positiven Wiederbeschaffungswerte der ausstehenden Kontrakte zum Marktpreis.", modelled := true, models := ["SwissLaw.LiqV.Nsfr"] },
+      { path := "3", kind := .effect, quote := "Bestehen Verrechnungsvereinbarungen zwischen der Bank und ihrer Gegenpartei, die die Bedingungen nach Ziffer 30 LEV in der Fassung nach Anhang 1 Ziffer 7 ERV erfüllen, so sind für die durch diese …", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Bei der Berechnung der Verbindlichkeiten aus Derivatgeschäften sind die in Form von Nachschusszahlungen hinterlegten Sicherheiten unabhängig von der Art der Sicherheit vom Betrag des negativen …", modelled := true, models := ["SwissLaw.LiqV.Nsfr"] },
+      { path := "5", kind := .permission, quote := "Bei der Berechnung der Forderungen aus Derivatgeschäften dürfen keine erhaltenen Sicherheiten vom Betrag des positiven Wiederbeschaffungswerts abgezogen werden, es sei denn, die Bank hat Sicherheiten …", modelled := true, models := ["SwissLaw.LiqV.Nsfr"] }] },
+  { art := "17k", norms := [
+      { path := "1", kind := .effect, quote := "Der Betrag der ASF berechnet sich, indem:", modelled := true, models := ["SwissLaw.LiqV.Nsfr"] },
+      { path := "1/a", kind := .effect, quote := "die Buchwerte der Verbindlichkeiten und des Eigenkapitals den ASF-Kategorien nach Anhang 4 zugewiesen und durch Multiplikation mit dem jeweiligen ASF-Faktor gewichtet werden; und", modelled := true, models := ["SwissLaw.LiqV.Nsfr"] },
+      { path := "1/b", kind := .effect, quote := "die nach Buchstabe a gewichteten Buchwerte über alle ASF-Kategorien addiert werden.", modelled := true, models := ["SwissLaw.LiqV.Nsfr"] },
+      { path := "2", kind := .effect, quote := "Der Buchwert von Eigenkapitalinstrumenten und Verbindlichkeiten, die anrechenbare Eigenmittel nach den Artikeln 21–30 ERV sind, bestimmt sich nach dem Wert vor Anwendung der Korrekturen nach den …", modelled := false, models := [] }] },
+  { art := "17l", norms := [
+      { path := "1", kind := .effect, quote := "Bestehen bei Eigenkapitalinstrumenten und Verbindlichkeiten für die Anlegerinnen und Anleger oder die Gläubigerinnen und Gläubiger Optionen auf Kündigung, vorzeitigen Rückkauf oder Auflösung, so ist …", modelled := true, models := ["SwissLaw.LiqV.Nsfr"] },
+      { path := "2", kind := .effect, quote := "Besteht die Markterwartung von Anlegerinnen und Anlegern oder Gläubigerinnen und Gläubigern, dass die Bank namentlich aus Reputationsgründen Optionen zum Rückkauf von Eigenkapitalinstrumenten und von …", modelled := false, models := [] },
+      { path := "3", kind := .permission, quote := "Bestehen Verlängerungsoptionen, so ist davon auszugehen, dass weder die Bank noch die Anlegerinnen und Anleger oder die Gläubigerinnen und Gläubiger sie ausüben. Verlängerungsoptionen der Bank können …", modelled := true, models := ["SwissLaw.LiqV.Nsfr"] },
+      { path := "4", kind := .duty, quote := "Für langfristige Verbindlichkeiten mit gestaffelten Fälligkeiten muss nur der Teil, der innerhalb eines Jahres fällig wird, der ASF-Kategorie mit einer Restlaufzeit von weniger als einem Jahr …", modelled := false, models := [] },
+      { path := "5", kind := .effect, quote := "Kann ein Eigenkapitalinstrument oder eine Verbindlichkeit mehreren ASF-Kategorien zugeordnet werden, so ist die Kategorie mit dem niedrigsten ASF-Faktor massgebend.", modelled := true, models := ["SwissLaw.LiqV.Nsfr"] }] },
+  { art := "17m", norms := [
+      { path := "1", kind := .effect, quote := "Der Betrag der RSF berechnet sich, indem:", modelled := true, models := ["SwissLaw.LiqV.Nsfr"] },
+      { path := "1/a", kind := .effect, quote := "die Buchwerte der Aktiva und Ausserbilanzpositionen den RSF-Kategorien nach Anhang 5 zugewiesen und durch Multiplikation mit dem jeweiligen RSF-Faktor gewichtet werden; und", modelled := true, models := ["SwissLaw.LiqV.Nsfr"] },
+      { path := "1/b", kind := .effect, quote := "die nach Buchstabe a gewichteten Buchwerte über alle RSF-Kategorien addiert werden.", modelled := true, models := ["SwissLaw.LiqV.Nsfr"] },
+      { path := "2", kind := .effect, quote := "Der Buchwert der Aktiva und Ausserbilanzpositionen berechnet sich nach ihrem im Abschluss ausgewiesenen Wert. Wertberichtigungen sind nach Ziffer 20.1 des Basler Mindeststandards zur Berechnung der …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Bei der Berechnung des Buchwerts von lastenfreien Hypothekarforderungen für Wohnliegenschaften nach Anhang 5 Ziffern 5.1 und 5.1a sind die als Sicherheiten für Pfandbriefdarlehen nach dem PfG …", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Bei der Berechnung des Buchwerts von belasteten Hypothekarforderungen und der Dauer ihrer Belastung ist vom Buchwert und der Restlaufzeit der zu sichernden Pfandbriefdarlehen auszugehen.", modelled := false, models := [] },
+      { path := "5", kind := .power, quote := "Die FINMA erlässt Ausführungsbestimmungen zu den Berechnungen nach den Absätzen 3 und 4.", modelled := false, models := [] },
+      { path := "6", kind := .permission, quote := "Sie kann auf Antrag der SNB die RSF-Faktoren von bestimmten Geschäften temporär reduzieren, soweit damit einer massgeblichen Erschwerung der Umsetzung der Geldpolitik entgegengewirkt werden kann.", modelled := false, models := [] }] },
+  { art := "17n", norms := [
+      { path := "1", kind := .effect, quote := "Für die Bestimmung der Restlaufzeit von Aktiva und Ausserbilanzpositionen ist die vertraglich vereinbarte Laufzeit massgeblich.", modelled := true, models := ["SwissLaw.LiqV.Nsfr"] },
+      { path := "2", kind := .effect, quote := "Bestehen für die Gegenparteien oder die Schuldnerinnen und Schuldner Optionen auf Laufzeitverlängerung, so ist davon auszugehen, dass die Optionen ausgeübt werden. Beginnt die Laufzeitverlängerung ab …", modelled := true, models := ["SwissLaw.LiqV.Nsfr"] },
+      { path := "3", kind := .effect, quote := "Besteht die Markterwartung von Gegenparteien oder Schuldnerinnen und Schuldnern, dass die Bank namentlich aus Reputationsgründen Optionen auf Laufzeitverlängerung ausübt, so sind die Aktiva und …", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Bestehen Optionen auf vorzeitige Kündigung oder Rückzahlung, so ist davon auszugehen, dass die Bank, die Gegenparteien oder die Schuldnerinnen und Schuldner sie nicht ausüben.", modelled := true, models := ["SwissLaw.LiqV.Nsfr"] },
+      { path := "5", kind := .permission, quote := "Bei Tilgungsdarlehen, Ratenkrediten und Annuitätendarlehen darf nur der Teil, der innerhalb eines Jahres fällig wird, der RSF-Kategorie mit einer Restlaufzeit von weniger als einem Jahr zugewiesen …", modelled := false, models := [] },
+      { path := "6", kind := .effect, quote := "Kann ein Aktivum oder eine Ausserbilanzposition mehreren RSF-Kategorien zugeordnet werden, so ist die Kategorie mit dem höchsten RSF-Faktor massgebend.", modelled := true, models := ["SwissLaw.LiqV.Nsfr"] }] },
+  { art := "17p", norms := [
+      { path := "1", kind := .power, quote := "Die FINMA bestimmt die voneinander abhängigen Verbindlichkeiten und Forderungen, auf die ein ASF- und ein RSF-Faktor von 0 Prozent angewendet werden darf. Sie berücksichtigt dabei die internationalen …", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Die Anwendung eines ASF- und eines RSF-Faktors von 0 Prozent ist nur zulässig, wenn:", modelled := true, models := ["SwissLaw.LiqV.Nsfr"] },
+      { path := "2/a", kind := .effect, quote := "die einzelnen voneinander abhängigen Forderungen und Verbindlichkeiten klar identifizierbar sind;", modelled := true, models := ["SwissLaw.LiqV.Nsfr"] },
+      { path := "2/b", kind := .effect, quote := "die Laufzeit und der Grundbetrag der voneinander abhängigen Verbindlichkeiten und Forderungen identisch sind;", modelled := true, models := ["SwissLaw.LiqV.Nsfr"] },
+      { path := "2/c", kind := .effect, quote := "die aus der erhaltenen Finanzierung entstandene Verbindlichkeit mit der entsprechenden abhängigen Forderung übereinstimmt; und", modelled := true, models := ["SwissLaw.LiqV.Nsfr"] },
+      { path := "2/d", kind := .effect, quote := "die Gegenpartei einer Forderung nicht mit der Gegenpartei einer Verbindlichkeit identisch ist.", modelled := true, models := ["SwissLaw.LiqV.Nsfr"] }] }
 ]
 
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem LiqV_covers : covers LiqV.act LiqV = true := by decide +kernel
 
-/-- 20 of the 65 entries are read by a formal model. -/
-theorem LiqV_modelled : modelledCount LiqV = 20 ∧ normCount LiqV = 65 := by decide +kernel
+/-- 42 of the 99 entries are read by a formal model. -/
+theorem LiqV_modelled : modelledCount LiqV = 42 ∧ normCount LiqV = 99 := by decide +kernel
 
 /-- Relations the LiqV states between its provisions. -/
 def LiqVOverrides : List Override := [

@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**NSFR calculator** (`SwissLaw.LiqV.Nsfr`, ROADMAP 31). Computes the ASF and RSF that `LiqV.Ratios` takes as inputs. New logic finding `LiqV-Anhang4-equity-6-12`: an equity instrument outside ASF 1.1 with six to twelve months left fits no ASF category (no effect on the ratio, as an unweighted item adds nothing); second reading in data/verify/. Art. 17l Abs. 1 and 17p change on 1 January 2027 (SNB liquidity support; interdependent «weitere Aktiva und Passiva»); the modelled rules are unaffected, and `upcoming.formalizedChanged` now counts them.
+
 **Disclosure tables** (`SwissLaw.OffV.Disclosure`, ROADMAP 30), the first module on the OffV-FINMA. The table of Anhang 1 is generated from the source text row by row. Proved that every mandatory table has a frequency in every column it must, and that no model-approach table is asked of banks under partial disclosure. New logic finding `OffV-FINMA-7-4-CCA`: Art. 7 Abs. 4 asks banks of categories 1 and 2 for table CCA at least half-yearly, Anhang 1 asks non-systemic banks of categories 1–3 for it once a year; second reading in data/verify/.
 
 **Trading book or banking book** (`SwissLaw.ERV.BookBoundary`, ROADMAP 29), the first module on the HBEV-FINMA. `classify`, `reclassificationAllowed`, `surcharge`; proved `banking_list_stays`, `barrier_banking`, `no_deviation_h_i`, `purpose_trading`, `no_relief`, `market_event_forbidden`.
