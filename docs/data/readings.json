@@ -723,7 +723,7 @@
  {
   "module": "SwissLaw.ERV.Systemic",
   "declaration": "SwissLaw.ERV.Systemic.BucketRow",
-  "line": 87,
+  "line": 96,
   "provisions": [],
   "reading": "Reading adopted [ERV Art. 129 Abs. 3]: Art. 129 Abs. 3 assigns banks to steps (buckets) «die deren Marktanteil und Gesamtengagement entsprechen», with surcharges. A table whose surcharges rise from bucket to bucket is encoded as its increments; this encoding makes the surcharge a sum of the increments of all buckets reached.",
   "tag": "ERV Art. 129 Abs. 3",

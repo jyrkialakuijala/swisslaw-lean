@@ -8,15 +8,27 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      # Actions, the elan installer and the Lean toolchain are pinned by hash (ROADMAP 186):
+      # a moved tag or a replaced release cannot change what CI runs.
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683  # v4.2.2
 
-      - name: Install elan
+      - name: Install elan (v4.5.0, checked by SHA-256)
         run: |
-          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o elan-init.sh
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/v4.5.0/elan-init.sh -o elan-init.sh
+          echo "a620ff1641616222c8d37c54845492004bb84d6877cdbc944dd65c1aa685bf53  elan-init.sh" | sha256sum -c -
           sh elan-init.sh -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
 
-      - uses: actions/cache@v4
+      - name: Install the toolchain of lean-toolchain and check its binaries by SHA-256
+        run: |
+          elan toolchain install "$(cat lean-toolchain)"
+          test "$(cat lean-toolchain)" = "leanprover/lean4:v4.36.0"
+          cd "$HOME/.elan/toolchains/leanprover--lean4---v4.36.0/bin"
+          printf '%s\n' \
+            "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00  lean" \
+            "42678ccbc2605e2f892540dc7236e009fdd1224e823d104dfd72725d2f1a52d2  lake" | sha256sum -c -
+
+      - uses: actions/cache@5a3ec84eff668545956fd18022155c47e93e2684  # v4.2.3
         with:
           path: .lake
           key: lake-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-${{ github.sha }}

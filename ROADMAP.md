@@ -214,15 +214,15 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 175 | The software deduction and the CET1 ratio of `ERV.Capital` proved consistent — **done** (`counted_once`, `cet1_rate_kept`, `cet1_not_lower`) | S |
 | 176 | Mutation tests for the new modules (from 10 mutants to 30) — **done** (33 mutations, all caught; 9 survivors pinned) | S |
 | 177 | Mutation tests for the Python tools | M |
-| 178 | A check that every definition has at least one worked example | S |
+| 178 | A check that every definition has at least one worked example — **done** (`tools/worked_examples.py`, a list that may only shrink; 815 of 1162 reached) | S |
 | 179 | A register of every «reading adopted», each with its alternative — **changed**: the register is done (`tools/readings.py`, 58 readings, in CI); the alternatives are 180 | M |
 | 180 | Each alternative reading executable, with the cases where the results differ | M |
-| 181 | The rounding direction of each rule proved to be the cautious one where the docstring says so | S |
+| 181 | The rounding direction of each rule proved to be the cautious one where the docstring says so — **done** (`*_cautious` theorems in Money, Systemic, OutputFloor, ThresholdDeductions, Software) | S |
 | 182 | Quotations in French and Italian checked like the German ones | S |
 | 183 | A second implementation of selected calculators for differential tests | M |
 | 184 | A lint for unused hypotheses and unused definitions | S |
-| 185 | Slow theorems reported with their kernel time | S |
-| 186 | The toolchain pinned by hash in CI | S |
+| 185 | Slow theorems reported with their kernel time — **done** (`tools/slow_theorems.py`; on demand) | S |
+| 186 | The toolchain pinned by hash in CI — **done** (actions, elan installer and toolchain binaries by hash) | S |
 | 187 | Golden numbers for the examples of the new modules | S |
 | 188 | Dates of entry into force checked against the AS publications | M |
 | 189 | Generated texts compared with a second rendering of Fedlex | M |

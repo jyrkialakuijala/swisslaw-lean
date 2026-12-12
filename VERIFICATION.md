@@ -23,6 +23,42 @@ recount, which needs the downloaded XML.
 | `tools/check_independent.py` | LCR (Basel formula, exact fractions), netting by rank (min cut), software deduction (exact fractions) and every outflow rate of Anhang 2 LiqV (an agent's transcription of the statute) against the Lean vectors | 1 465 |
 | `SwissLaw/Time.lean` | `ofDays ∘ toDays` is the identity on every day 1950–2099; Easter lies in 22 March – 25 April for 1583–2299 (kernel) | 54 787 days, 717 years |
 
+## Slow theorems and the pinned toolchain
+
+`tools/slow_theorems.py` runs Lean's profiler on every module and lists the declarations that take
+longest. It is not run in CI and writes nothing into the repository, since timings vary from run
+to run.
+
+On the reference machine the library spends 1221 s on 339 steps over half a second. The slowest
+are the language-variant checks of `Gen/TermPairs` (129 s and 110 s), the calendar's range
+theorems in `Time.lean` (about 70 s each), and the path checks of `PathCheck.lean` (70 s and 64 s).
+
+CI pins what it runs by hash:
+- the actions, by commit;
+- the elan installer, by SHA-256 of release v4.5.0;
+- the `lean` and `lake` binaries of the toolchain named in `lean-toolchain`, by SHA-256.
+
+A moved tag or a replaced release fails the build instead of changing it.
+
+## Rounding
+
+The modules that say they round in the cautious direction prove it (ROADMAP 181):
+- `rateOfCeil_cautious` (Money), and `ppmOfCeil_cautious` and `pctOf_cautious` (ERV.Systemic): never below the exact amount, less than a franc above it;
+- `rwa_cautious` (ERV.OutputFloor): never below the floor share of the standardised amount;
+- `threshold1_cautious`, `threshold2_cautious` and `deduction1_cautious` (ERV.ThresholdDeductions): thresholds never above 10 % of their base, and the deduction never below the exact share;
+- `prudential_cautious` (ERV.Software): never below the straight-line amount.
+
+## Worked examples
+
+`tools/worked_examples.py` (in `tools/audit.sh`) counts the definitions reached by an `example`,
+`#guard` or `#eval` with concrete figures. A definition counts as reached if an example names it,
+or names a definition that uses it. Theorems do not count. 815 of 1162 definitions are reached.
+
+The other 347 are listed in `data/worked-examples-missing.txt`, and the list may only shrink. A
+new definition without an example fails the audit, and so does one that gains an example while
+still listed. Matching is by the short name, so two definitions of the same name in different
+modules count as one, which can overstate the reach slightly.
+
 ## Mutation test
 
 `tools/mutate.py` changes one statutory constant or comparison at a time. Examples:

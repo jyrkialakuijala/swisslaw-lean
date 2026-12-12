@@ -56,6 +56,13 @@ theorem floor_mono {d e : Date} (h : d ≤ e) : floorPermille d ≤ floorPermill
 /-- The result is never below the modelled amount. -/
 theorem rwa_ge_modelled (on : Date) (m s : CHF) : m ≤ rwa on m s := Nat.le_max_left _ _
 
+/-- **Rounded up, the cautious direction**: the result is never below the exact floor share of
+the standardised amount, on any date. -/
+theorem rwa_cautious (on : Date) (m s : CHF) : s * floorPermille on ≤ 1000 * rwa on m s := by
+  unfold rwa
+  have := Nat.le_max_right m ((s * floorPermille on + 999) / 1000)
+  omega
+
 /-- From 2028, at least 72.5 % of the standardised amount. -/
 theorem rwa_ge_floor (on : Date) (h : ¬ on < ⟨2028, 1, 1⟩) (m s : CHF) :
     s * 725 ≤ rwa on m s * 1000 := by

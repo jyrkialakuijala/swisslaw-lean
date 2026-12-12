@@ -5,6 +5,12 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Worked examples, cautious rounding, slow theorems, a pinned toolchain** (ROADMAP 178, 181, 185, 186).
+- `tools/worked_examples.py` (in the audit) counts the definitions an `example`, `#guard` or `#eval` reaches, directly or through a definition that uses them: 815 of 1162. The other 347 are listed in `data/worked-examples-missing.txt`, and the list may only shrink, so a new rule without a worked example fails the audit.
+- Where a module says it rounds in the cautious direction, a theorem now proves it against the exact amount: `rateOfCeil`, the ppm amounts of ERV.Systemic, the output floor, the threshold deductions, and the prudential amortisation of software.
+- `tools/slow_theorems.py` profiles every module and lists the slowest declarations. The library takes 1221 s on steps over half a second, the language-variant checks of `Gen/TermPairs` 239 s of it. It runs on demand and writes nothing into the repository.
+- CI pins the actions by commit, the elan installer by SHA-256 of v4.5.0, and the `lean` and `lake` binaries of the toolchain by SHA-256.
+
 **33 mutations** (ROADMAP 176). `tools/mutate.py` gains 23 mutations in the modules added since the first round: LCR caps and haircuts, the NSFR floor, outflow rates, software, covered bonds, CCP margins, look-through, capital layers, operational risk, licence capital, cash thresholds, derivatives and offer thresholds, and others. Nine survived at first, so nothing pinned them.
 - The four in rules now have worked examples from the statute: the stand-alone NSFR floor of 0,8, Anhang 2 Ziff. 5.7 and 8.1.4 on a million francs, a bankruptcy-remote margin, and the 2 % look-through threshold of category 3.
 - Five constants no rule uses yet are pinned to the statute's figure (the countercyclical cap, the corporate fine cap, the sandbox cap, FINMA-GebV's flat base, the seven-day payout deadlines).

@@ -72,6 +72,19 @@ def prudential (a : Asset) (p : Nat) : CHF :=
 /-- «der nach Artikel 32 Absatz 2bis aufsichtsrechtlich begrenzte Buchwert». -/
 def limitedBookValue (a : Asset) (p : Nat) : CHF := a.cost - prudential a p
 
+/-- **Rounded up, the larger deduction**: the prudential amortisation is never below the exact
+straight-line amount (capped at the cost). -/
+theorem prudential_cautious (a : Asset) (p : Nat) (hp : 0 < p) :
+    min (p * a.cost) (a.cost * a.months) ≤ p * prudential a p := by
+  unfold prudential
+  rw [if_neg (by omega)]
+  have h1 := Nat.div_add_mod (a.cost * a.months + p - 1) p
+  have h2 := Nat.mod_lt (a.cost * a.months + p - 1) hp
+  have h3 : p * min a.cost ((a.cost * a.months + p - 1) / p) =
+      min (p * a.cost) (p * ((a.cost * a.months + p - 1) / p)) := (Nat.mul_min_mul_left _ _ _).symm
+  rw [h3]
+  omega
+
 /-! ## Deduction and risk weight for a systemically important bank (from 2029) -/
 
 /-- **Art. 32 Abs. 2bis ERV (2029).** «Verbuchen systemrelevante Banken Software in der

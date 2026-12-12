@@ -65,6 +65,12 @@ theorem atLeastRate_iff_rateOfCeil_le (part whole : Nat) (r : BasisPoints) :
     atLeastRate part whole r ↔ rateOfCeil r whole ≤ part := by
   exact le_mul_iff_ceil part (r * whole)
 
+/-- **`rateOfCeil` rounds in the cautious direction** (ROADMAP 181): never below the exact amount,
+and less than a franc above it. -/
+theorem rateOfCeil_cautious (r : BasisPoints) (whole : Nat) :
+    r * whole ≤ 10000 * rateOfCeil r whole ∧ 10000 * rateOfCeil r whole < r * whole + 10000 := by
+  unfold rateOfCeil; omega
+
 /-- A higher rate is harder to meet. -/
 theorem atLeastRate_anti {part whole : Nat} {r s : BasisPoints} (hrs : r ≤ s)
     (h : atLeastRate part whole s) : atLeastRate part whole r := by

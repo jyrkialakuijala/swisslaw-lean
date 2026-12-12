@@ -40,6 +40,7 @@ python3 -I tools/check_steps.py --selftest > /dev/null || { echo "audit: tools/c
 python3 -I tools/moves.py --selftest > /dev/null || { echo "audit: tools/moves.py --selftest failed" >&2; status=1; }
 python3 -I tools/thresholds.py --selftest > /dev/null || { echo "audit: tools/thresholds.py --selftest failed" >&2; status=1; }
 python3 -I tools/rng.py --selftest > /dev/null || { echo "audit: tools/rng.py --selftest failed" >&2; status=1; }
+python3 -I tools/worked_examples.py > /dev/null || { echo "audit: tools/worked_examples.py failed (a definition without a worked example, or the list to shrink)" >&2; status=1; }
 python3 -I tools/proposals.py --selftest > /dev/null || { echo "audit: tools/proposals.py --selftest failed" >&2; status=1; }
 python3 -I tools/readings.py --selftest > /dev/null || { echo "audit: tools/readings.py --selftest failed" >&2; status=1; }
 

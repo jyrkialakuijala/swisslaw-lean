@@ -38,6 +38,15 @@ def ppmOfCeil (rate : Ppm) (whole : Nat) : CHF := (rate * whole + 999999) / 1000
 /-- `p` percent of a rate, rounded up. -/
 def pctOf (p : Nat) (rate : Ppm) : Ppm := (p * rate + 99) / 100
 
+/-- Rounded up, as the module says: never below the exact amount, less than a franc above. -/
+theorem ppmOfCeil_cautious (rate : Ppm) (whole : Nat) :
+    rate * whole ≤ 1000000 * ppmOfCeil rate whole ∧ 1000000 * ppmOfCeil rate whole < rate * whole + 1000000 := by
+  unfold ppmOfCeil; omega
+
+/-- A share of a rate, rounded up: never below the exact share. -/
+theorem pctOf_cautious (p : Nat) (rate : Ppm) : p * rate ≤ 100 * pctOf p rate := by
+  unfold pctOf; omega
+
 /-- A requirement in both dimensions of Art. 128 Abs. 2. -/
 structure Pair where
   /-- Leverage Ratio: in ppm of the Gesamtengagement (Art. 42a). -/

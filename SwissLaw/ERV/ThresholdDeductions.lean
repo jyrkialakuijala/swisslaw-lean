@@ -94,6 +94,28 @@ def rwa250 : CHF := (i.below2 - i.deduction3) * 5 / 2
 
 end Inputs
 
+/-! ### The cautious direction (ROADMAP 181)
+
+The module rounds the thresholds down and the deductions up. Each lemma compares a rounded
+figure with the exact one: a threshold is never above 10 % of its base, and the deduction at
+threshold 1 is never below the exact share. -/
+
+theorem threshold1_cautious (i : Inputs) : 10 * i.threshold1 ≤ i.cet1 := by
+  unfold Inputs.threshold1 tenPct; omega
+
+theorem threshold2_cautious (i : Inputs) :
+    10 * i.threshold2 ≤ i.cet1 - i.deduction32_4 - i.deduction1Cet1 := by
+  unfold Inputs.threshold2 tenPct; omega
+
+theorem deduction1_cautious (i : Inputs) (h : 0 < i.smallHoldings) :
+    excess i.smallHoldings i.threshold1 * i.smallHoldingsCet1 ≤ i.smallHoldings * i.deduction1Cet1 := by
+  unfold Inputs.deduction1Cet1
+  rw [if_neg (by omega)]
+  have := Nat.div_add_mod (excess i.smallHoldings i.threshold1 * i.smallHoldingsCet1 + i.smallHoldings - 1)
+    i.smallHoldings
+  have := Nat.mod_lt (excess i.smallHoldings i.threshold1 * i.smallHoldingsCet1 + i.smallHoldings - 1) h
+  omega
+
 /-- The deduction at threshold 3 achieves what Art. 35 Abs. 4 requires: what is
 left of the three items is at most 15 % of the final CET1 — provided the CET1
 before the deduction covers the items. -/
