@@ -28,42 +28,90 @@
     {
      "rz": "1",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "partly",
+      "act": "ERV",
+      "site": "111a/1",
+      "share": 0.53
+     }
     },
     {
      "rz": "2",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "ERV",
+      "site": "111a/2",
+      "share": 0.24
+     }
     },
     {
      "rz": "3",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "ERV",
+      "site": "77g/1",
+      "share": 0.21
+     }
     },
     {
      "rz": "4",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "RVV-FINMA",
+      "site": "30",
+      "share": 0.2
+     }
     },
     {
      "rz": "5",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "RVV-FINMA",
+      "site": "6/1",
+      "share": 0.1
+     }
     },
     {
      "rz": "6",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "ERV",
+      "site": "77g/1",
+      "share": 0.29
+     }
     },
     {
      "rz": "7",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "partly",
+      "act": "ERV",
+      "site": "96/5",
+      "share": 0.56
+     }
     },
     {
      "rz": "8",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "ERV",
+      "site": "102",
+      "share": 0.28
+     }
     },
     {
      "rz": "9",
@@ -96,7 +144,13 @@
     {
      "rz": "13",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "ERV",
+      "site": "102",
+      "share": 0.13
+     }
     },
     {
      "rz": "14",
@@ -155,7 +209,13 @@
     {
      "rz": "1",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV-FINMA",
+      "site": "5/5/a",
+      "share": 0.24
+     }
     },
     {
      "rz": "2",
@@ -188,7 +248,13 @@
     {
      "rz": "6",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "carried",
+      "act": "LiqV-FINMA",
+      "site": "2/2",
+      "share": 0.77
+     }
     },
     {
      "rz": "7",
@@ -200,22 +266,46 @@
     {
      "rz": "8",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV-FINMA",
+      "site": "16/5",
+      "share": 0.35
+     }
     },
     {
      "rz": "8.1",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "partly",
+      "act": "LiqV-FINMA",
+      "site": "40/6",
+      "share": 0.54
+     }
     },
     {
      "rz": "9",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV-FINMA",
+      "site": "8/4",
+      "share": 0.25
+     }
     },
     {
      "rz": "10",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV",
+      "site": "Anhang 2",
+      "share": 0.12
+     }
     },
     {
      "rz": "11",
@@ -225,7 +315,13 @@
     {
      "rz": "12",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV-FINMA",
+      "site": "40/6",
+      "share": 0.2
+     }
     },
     {
      "rz": "13",
@@ -356,7 +452,13 @@
     {
      "rz": "31",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV",
+      "site": "7/1",
+      "share": 0.12
+     }
     },
     {
      "rz": "32",
@@ -368,7 +470,13 @@
     {
      "rz": "33",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "short",
+      "act": "LiqV-FINMA",
+      "site": "7",
+      "share": 0.25
+     }
     },
     {
      "rz": "34",
@@ -387,17 +495,35 @@
     {
      "rz": "36",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV-FINMA",
+      "site": "9/3",
+      "share": 0.21
+     }
     },
     {
      "rz": "37",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "short",
+      "act": "LiqV-FINMA",
+      "site": "90/1",
+      "share": 0.17
+     }
     },
     {
      "rz": "38",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV",
+      "site": "7/2",
+      "share": 0.17
+     }
     },
     {
      "rz": "39",
@@ -430,12 +556,24 @@
     {
      "rz": "43",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "short",
+      "act": "LiqV-FINMA",
+      "site": "8/3",
+      "share": 0.29
+     }
     },
     {
      "rz": "44",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV-FINMA",
+      "site": "17/2/b",
+      "share": 0.21
+     }
     },
     {
      "rz": "45",
@@ -447,7 +585,13 @@
     {
      "rz": "46",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV-FINMA",
+      "site": "13/3",
+      "share": 0.2
+     }
     },
     {
      "rz": "47",
@@ -480,7 +624,13 @@
     {
      "rz": "51",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV",
+      "site": "8",
+      "share": 0.27
+     }
     },
     {
      "rz": "59",
@@ -513,32 +663,68 @@
     {
      "rz": "63",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV-FINMA",
+      "site": "3/1/i",
+      "share": 0.27
+     }
     },
     {
      "rz": "64",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV",
+      "site": "6/3",
+      "share": 0.19
+     }
     },
     {
      "rz": "65",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "short",
+      "act": "LiqV",
+      "site": "8",
+      "share": 0.4
+     }
     },
     {
      "rz": "66",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "short",
+      "act": "LiqV",
+      "site": "20a/5",
+      "share": 0.5
+     }
     },
     {
      "rz": "67",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV",
+      "site": "28a/4",
+      "share": 0.18
+     }
     },
     {
      "rz": "68",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV",
+      "site": "9/3",
+      "share": 0.18
+     }
     },
     {
      "rz": "69",
@@ -550,7 +736,13 @@
     {
      "rz": "70",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV-FINMA",
+      "site": "8/4",
+      "share": 0.2
+     }
     },
     {
      "rz": "71",
@@ -562,7 +754,13 @@
     {
      "rz": "72",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "short",
+      "act": "LiqV-FINMA",
+      "site": "99/1",
+      "share": 1.0
+     }
     },
     {
      "rz": "73",
@@ -574,12 +772,24 @@
     {
      "rz": "74",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "partly",
+      "act": "LiqV-FINMA",
+      "site": "13/2/a",
+      "share": 0.43
+     }
     },
     {
      "rz": "75",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV-FINMA",
+      "site": "4/5",
+      "share": 0.29
+     }
     },
     {
      "rz": "76",
@@ -624,7 +834,13 @@
     {
      "rz": "82",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "short",
+      "act": "LiqV-FINMA",
+      "site": "15",
+      "share": 0.5
+     }
     },
     {
      "rz": "83",
@@ -650,7 +866,13 @@
     {
      "rz": "86",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV-FINMA",
+      "site": "94/4",
+      "share": 0.07
+     }
     },
     {
      "rz": "87",
@@ -775,7 +997,13 @@
     {
      "rz": "103",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV-FINMA",
+      "site": "9/3",
+      "share": 0.22
+     }
     },
     {
      "rz": "104",
@@ -829,7 +1057,13 @@
     {
      "rz": "111",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV",
+      "site": "12/1",
+      "share": 0.29
+     }
     },
     {
      "rz": "112",
@@ -839,12 +1073,24 @@
     {
      "rz": "113",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV-FINMA",
+      "site": "19/1",
+      "share": 0.33
+     }
     },
     {
      "rz": "114",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV-FINMA",
+      "site": "56/3",
+      "share": 0.22
+     }
     },
     {
      "rz": "115",
@@ -975,7 +1221,13 @@
     {
      "rz": "130",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "carried",
+      "act": "LiqV-FINMA",
+      "site": "24",
+      "share": 0.7
+     }
     },
     {
      "rz": "131",
@@ -987,7 +1239,13 @@
     {
      "rz": "132",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "short",
+      "act": "LiqV-FINMA",
+      "site": "Anhang 2",
+      "share": 0.5
+     }
     },
     {
      "rz": "133",
@@ -1230,7 +1488,13 @@
     {
      "rz": "166.1",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "carried",
+      "act": "LiqV-FINMA",
+      "site": "29/3",
+      "share": 0.78
+     }
     },
     {
      "rz": "167",
@@ -1242,7 +1506,13 @@
     {
      "rz": "168",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV-FINMA",
+      "site": "11/1",
+      "share": 0.33
+     }
     },
     {
      "rz": "169",
@@ -1261,12 +1531,24 @@
     {
      "rz": "171",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "carried",
+      "act": "LiqV-FINMA",
+      "site": "30/2",
+      "share": 0.77
+     }
     },
     {
      "rz": "172",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "carried",
+      "act": "LiqV",
+      "site": "Anhang 2",
+      "share": 0.64
+     }
     },
     {
      "rz": "173",
@@ -1460,12 +1742,24 @@
     {
      "rz": "192",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "partly",
+      "act": "LiqV-FINMA",
+      "site": "46/4",
+      "share": 0.42
+     }
     },
     {
      "rz": "193",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "partly",
+      "act": "LiqV-FINMA",
+      "site": "58/1",
+      "share": 0.56
+     }
     },
     {
      "rz": "194",
@@ -1531,7 +1825,13 @@
     {
      "rz": "199.1",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV-FINMA",
+      "site": "46/3/a/1",
+      "share": 0.11
+     }
     },
     {
      "rz": "199.2",
@@ -1543,22 +1843,46 @@
     {
      "rz": "199.3",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "short",
+      "act": "LiqV-FINMA",
+      "site": "47/4/a",
+      "share": 0.67
+     }
     },
     {
      "rz": "199.4",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "carried",
+      "act": "LiqV-FINMA",
+      "site": "47/4/b",
+      "share": 0.67
+     }
     },
     {
      "rz": "199.5",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "short",
+      "act": "LiqV-FINMA",
+      "site": "47/4/b",
+      "share": 0.5
+     }
     },
     {
      "rz": "199.6",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "partly",
+      "act": "LiqV-FINMA",
+      "site": "47/4/c",
+      "share": 0.57
+     }
     },
     {
      "rz": "200",
@@ -1619,17 +1943,35 @@
     {
      "rz": "206",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "partly",
+      "act": "LiqV",
+      "site": "Anhang 2",
+      "share": 0.4
+     }
     },
     {
      "rz": "207",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV-FINMA",
+      "site": "53/1",
+      "share": 0.38
+     }
     },
     {
      "rz": "208",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV",
+      "site": "Anhang 5",
+      "share": 0.23
+     }
     },
     {
      "rz": "209",
@@ -1674,7 +2016,13 @@
     {
      "rz": "213",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV-FINMA",
+      "site": "56/6/c",
+      "share": 0.29
+     }
     },
     {
      "rz": "214",
@@ -1742,12 +2090,24 @@
     {
      "rz": "226",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "short",
+      "act": "LiqV-FINMA",
+      "site": "94/4",
+      "share": 0.43
+     }
     },
     {
      "rz": "226.1",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV-FINMA",
+      "site": "94/4",
+      "share": 0.18
+     }
     },
     {
      "rz": "226.2",
@@ -1836,7 +2196,13 @@
     {
      "rz": "236",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "partly",
+      "act": "LiqV",
+      "site": "Anhang 3",
+      "share": 0.43
+     }
     },
     {
      "rz": "236.1",
@@ -1855,7 +2221,13 @@
     {
      "rz": "238",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "short",
+      "act": "LiqV-FINMA",
+      "site": "Anhang 3",
+      "share": 0.0
+     }
     },
     {
      "rz": "239",
@@ -1888,7 +2260,13 @@
     {
      "rz": "242",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV",
+      "site": "Anhang 2",
+      "share": 0.38
+     }
     },
     {
      "rz": "245",
@@ -1942,7 +2320,13 @@
     {
      "rz": "245.7",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV-FINMA",
+      "site": "73/1",
+      "share": 0.25
+     }
     },
     {
      "rz": "246",
@@ -2050,17 +2434,35 @@
     {
      "rz": "259",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "partly",
+      "act": "LiqV-FINMA",
+      "site": "65/1",
+      "share": 0.47
+     }
     },
     {
      "rz": "260",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "partly",
+      "act": "LiqV-FINMA",
+      "site": "65/1",
+      "share": 0.53
+     }
     },
     {
      "rz": "261",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "partly",
+      "act": "LiqV-FINMA",
+      "site": "65/1",
+      "share": 0.42
+     }
     },
     {
      "rz": "262",
@@ -2295,22 +2697,46 @@
     {
      "rz": "282",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "partly",
+      "act": "LiqV",
+      "site": "Anhang 2",
+      "share": 0.5
+     }
     },
     {
      "rz": "283",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "carried",
+      "act": "LiqV",
+      "site": "Anhang 2",
+      "share": 0.62
+     }
     },
     {
      "rz": "284",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "short",
+      "act": "LiqV-FINMA",
+      "site": "Anhang 1",
+      "share": 0.75
+     }
     },
     {
      "rz": "285",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "partly",
+      "act": "LiqV",
+      "site": "Anhang 2",
+      "share": 0.53
+     }
     },
     {
      "rz": "285.1",
@@ -2512,7 +2938,13 @@
     {
      "rz": "299",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "partly",
+      "act": "LiqV-FINMA",
+      "site": "32/3/d",
+      "share": 0.42
+     }
     },
     {
      "rz": "300",
@@ -2594,7 +3026,13 @@
     {
      "rz": "311",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV-FINMA",
+      "site": "32/3/b",
+      "share": 0.38
+     }
     },
     {
      "rz": "312",
@@ -2627,12 +3065,24 @@
     {
      "rz": "314.2",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV-FINMA",
+      "site": "75",
+      "share": 0.22
+     }
     },
     {
      "rz": "314.3",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "partly",
+      "act": "LiqV-FINMA",
+      "site": "31/3",
+      "share": 0.4
+     }
     },
     {
      "rz": "315",
@@ -2721,17 +3171,35 @@
     {
      "rz": "325.1",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "carried",
+      "act": "LiqV-FINMA",
+      "site": "31/4",
+      "share": 0.64
+     }
     },
     {
      "rz": "325.2",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV",
+      "site": "26/1",
+      "share": 0.31
+     }
     },
     {
      "rz": "326",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV-FINMA",
+      "site": "73/2",
+      "share": 0.15
+     }
     },
     {
      "rz": "327",
@@ -2743,27 +3211,57 @@
     {
      "rz": "328",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "short",
+      "act": "LiqV",
+      "site": "28a/1",
+      "share": 0.6
+     }
     },
     {
      "rz": "329",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "short",
+      "act": "LiqV-FINMA",
+      "site": "73/1",
+      "share": 0.5
+     }
     },
     {
      "rz": "330",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV-FINMA",
+      "site": "111/2",
+      "share": 0.2
+     }
     },
     {
      "rz": "331",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV",
+      "site": "17b/3",
+      "share": 0.22
+     }
     },
     {
      "rz": "332",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "short",
+      "act": "LiqV",
+      "site": "26/2",
+      "share": 0.57
+     }
     },
     {
      "rz": "333",
@@ -2775,12 +3273,24 @@
     {
      "rz": "334",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV-FINMA",
+      "site": "36/2",
+      "share": 0.21
+     }
     },
     {
      "rz": "335",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "short",
+      "act": "LiqV-FINMA",
+      "site": "Anhang 2",
+      "share": 0.17
+     }
     },
     {
      "rz": "336",
@@ -2813,17 +3323,35 @@
     {
      "rz": "340",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "short",
+      "act": "LiqV-FINMA",
+      "site": "65/1",
+      "share": 0.33
+     }
     },
     {
      "rz": "341",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "short",
+      "act": "LiqV-FINMA",
+      "site": "Anhang 2",
+      "share": 0.17
+     }
     },
     {
      "rz": "341.1",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV-FINMA",
+      "site": "42/2",
+      "share": 0.19
+     }
     },
     {
      "rz": "342",
@@ -2842,7 +3370,13 @@
     {
      "rz": "344",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "partly",
+      "act": "LiqV-FINMA",
+      "site": "73/1",
+      "share": 0.55
+     }
     },
     {
      "rz": "345",
@@ -2868,7 +3402,13 @@
     {
      "rz": "348",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "partly",
+      "act": "LiqV",
+      "site": "15e/1",
+      "share": 0.53
+     }
     },
     {
      "rz": "349",
@@ -2971,7 +3511,13 @@
     {
      "rz": "363",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV-FINMA",
+      "site": "40/2",
+      "share": 0.33
+     }
     },
     {
      "rz": "364",
@@ -2990,7 +3536,13 @@
     {
      "rz": "366",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV",
+      "site": "17h/2",
+      "share": 0.27
+     }
     },
     {
      "rz": "367",
@@ -3002,7 +3554,13 @@
     {
      "rz": "368",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "dropped",
+      "act": "LiqV-FINMA",
+      "site": "30/2",
+      "share": 0.25
+     }
     },
     {
      "rz": "369",
@@ -3196,7 +3754,13 @@
     {
      "rz": "396",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "carried",
+      "act": "LiqV-FINMA",
+      "site": "96/c",
+      "share": 1.0
+     }
     },
     {
      "rz": "397",
@@ -3362,7 +3926,13 @@
     {
      "rz": "420",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "short",
+      "act": "LiqV-FINMA",
+      "site": "109/2",
+      "share": 1.0
+     }
     },
     {
      "rz": "421",
@@ -3480,27 +4050,57 @@
     {
      "rz": "1",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "noText",
+      "act": "",
+      "site": "",
+      "share": 0.0
+     }
     },
     {
      "rz": "2",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "noText",
+      "act": "",
+      "site": "",
+      "share": 0.0
+     }
     },
     {
      "rz": "3",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "noText",
+      "act": "",
+      "site": "",
+      "share": 0.0
+     }
     },
     {
      "rz": "4",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "noText",
+      "act": "",
+      "site": "",
+      "share": 0.0
+     }
     },
     {
      "rz": "5",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "noText",
+      "act": "",
+      "site": "",
+      "share": 0.0
+     }
     },
     {
      "rz": "6",
@@ -4173,12 +4773,24 @@
     {
      "rz": "100",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "noText",
+      "act": "",
+      "site": "",
+      "share": 0.0
+     }
     },
     {
      "rz": "101",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "noText",
+      "act": "",
+      "site": "",
+      "share": 0.0
+     }
     },
     {
      "rz": "102",
@@ -4204,7 +4816,13 @@
     {
      "rz": "105",
      "status": "notCarried",
-     "provisions": []
+     "provisions": [],
+     "closest": {
+      "class": "noText",
+      "act": "",
+      "site": "",
+      "share": 0.0
+     }
     }
    ],
    "counts": {

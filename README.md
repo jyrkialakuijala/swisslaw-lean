@@ -806,6 +806,18 @@ and definitions. Two margin numbers the LiqV-FINMA report assigns do not exist
 in circular 2015/2: Rz 294.5 (to Art. 82) and Rz 391.1 (to Art. 94); the
 circular's blocks end at Rz 294.4 and 391.
 
+The margin numbers the tables leave out were each compared with every provision
+of 2027 that could take them over (the new ordinance, the Federal Council's
+ordinance it implements, the annexes in windows of 80 words). The comparison asks
+what share of the margin number's content words one provision contains. Of
+2015/2's 86, nine are carried all the same, though the table omits them. For
+example, Rz 396 is LiqV-FINMA Art. 96 Bst. c almost word for word, Rz 171 is
+Art. 30 Abs. 2, and Rz 199.4 is Art. 47 Abs. 4 Bst. b. Sixteen are partly
+carried, 41 have no counterpart, and 20 are too short to compare (list
+introductions). Of 2013/7's nine, none is carried. Circular 2019/1 has no text
+for its eight. Only numbers, provisions and shares are recorded, never the
+circulars' text.
+
 - No citation between the acts that resolves today fails in 2027, and none in
   the circulars that stay in force. The two failing citations in the FINMAG of
   2027 fail today too.

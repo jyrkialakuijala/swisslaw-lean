@@ -29,6 +29,18 @@ French and Italian) for a citation of a circular by its number («Rundschreiben 
 cites one; a citation of a replaced circular in a text from 2027 would be an error.
 The converse, the citations of the circulars that stay, read against the texts of 2027,
 is in tools/upcoming.py.
+
+Margin numbers the tables do not carry (ROADMAP 132). For each, `closest()` finds the
+provision of 2027 (the replacing ordinance and the Federal Council's ordinance it implements,
+annexes included) that contains the largest share of its content words:
+
+  carried       at least 60 % of at least eight words: taken over, though the table omits it
+  partly        40 to 60 %
+  dropped       less: no provision of 2027 says the same
+  short         fewer than eight content words (a list introduction, «Aufgehoben»)
+  noText        the circular's text layer has no text for it
+
+Only the margin number, the provision and the share are recorded, never the circular's text.
 """
 import csv, json, pathlib, re, sys
 
@@ -130,6 +142,44 @@ def cited_circulars():
     return out
 
 
+STOP = set("der die das des dem den ein eine einer eines einem einen und oder von mit für auf bei nach über als "
+           "im in zu zur zum nicht sind ist wird werden kann muss gilt sowie diese dieser dieses sie es auch durch "
+           "an aus wenn so dass bzw".split())
+# The ordinances of 2027 a circular's content may have moved to.
+TARGETS = {"LiqV-FINMA": ["LiqV-FINMA", "LiqV"], "RVV-FINMA": ["RVV-FINMA", "ERV"]}
+
+
+def words(t):
+    return {w.lower() for w in re.findall(r"[A-Za-zÄÖÜäöüß]{4,}", t) if w.lower() not in STOP}
+
+
+def closest(by, rzs, cid):
+    """{rz: (class, act, site, share)} for the margin numbers `rzs` of circular `cid`."""
+    import circulars as c
+    import annex_refs
+    texts = dict(c.body(FINMA / f"rs-{cid.replace('/', '-')}.pdf"))
+    sites = []
+    for ab in TARGETS[by]:
+        p = g.CACHE / f"{ab}@2027-01-01.xml"
+        for a in g.parse_act(p):
+            if a.status == "inForce":
+                sites += [(ab, a.id + ("/" + path if path else ""), words(w)) for path, w, _ in a.texts]
+        # An annex is long enough to contain most words of anything: compare windows of 80 words.
+        for k, t in annex_refs.annex_texts(p):
+            ws = t.split()
+            sites += [(ab, k, words(" ".join(ws[i:i + 80]))) for i in range(0, max(1, len(ws) - 40), 40)]
+    out = {}
+    for rz in rzs:
+        ws = words(texts.get("Rz " + rz, ""))
+        if not ws:
+            out[rz] = ("noText", "", "", 0.0)
+            continue
+        share, ab, site = max((len(ws & x[2]) / len(ws), x[0], x[1]) for x in sites)
+        kind = ("short" if len(ws) < 8 else "carried" if share >= 0.6 else "partly" if share >= 0.4 else "dropped")
+        out[rz] = (kind, ab, site, round(share, 2))
+    return out
+
+
 def margins(cid):
     """{rz: [provisions]} of circular cid in order (docs/data/concordance.json), or None if
     no concordance is recorded for it."""
@@ -155,12 +205,25 @@ def main():
             status = "mapped" if prov else ("repealed" if rep else "notCarried")
             margins.append({"rz": r, "status": status, "provisions": prov})
             rows.append({"circular": cid, "rz": r, "status": status, "provisions": "; ".join(prov), "by": c["by"]})
+        near = closest(c["by"], [m["rz"] for m in margins if m["status"] == "notCarried"], cid)
+        for m, row in zip(margins, rows[-len(margins):]):
+            if m["rz"] in near:
+                kind, ab, site, share = near[m["rz"]]
+                m["closest"] = {"class": kind, "act": ab, "site": site, "share": share}
+                row.update({"closest": kind, "closestProvision": f"{ab} {site}".strip(), "share": share})
         n = {s: sum(1 for m in margins if m["status"] == s) for s in ("mapped", "repealed", "notCarried")}
         out.append({"id": cid, "by": c["by"], "margins": margins, "counts": n,
                     "notCarried": [m["rz"] for m in margins if m["status"] == "notCarried"]})
         print(f"concordance: FINMA-RS {cid} → {c['by']}: {len(margins)} margin numbers, {n['mapped']} mapped, "
               f"{n['repealed']} repealed, {n['notCarried']} not carried: "
               + ", ".join(m["rz"] for m in margins if m["status"] == "notCarried"))
+        kinds = {}
+        for m in margins:
+            if "closest" in m:
+                kinds[m["closest"]["class"]] = kinds.get(m["closest"]["class"], 0) + 1
+        print(f"concordance: FINMA-RS {cid}, not carried by the table: {kinds}; carried all the same: "
+              + ", ".join(f"Rz {m['rz']} → {m['closest']['act']} {m['closest']['site']}" for m in margins
+                          if m.get("closest", {}).get("class") == "carried"))
     replaced = {x for o in data["ordinances"] for x in o["circulars"]}
     cites = cited_circulars()
     bad = [c for c in cites if "@2027" in c[0] and (c[1] in replaced or c[1] is None)]
@@ -171,7 +234,7 @@ def main():
         print(f"concordance: the table assigns Rz {a['rz']} of FINMA-RS {a['circular']} to {a['act']} Art. {a['art']}; "
               "the circular has no such margin number")
     with open(ROOT / "results" / "concordance.csv", "w", newline="", encoding="utf-8") as fh:
-        w = csv.DictWriter(fh, ["circular", "rz", "status", "provisions", "by"])
+        w = csv.DictWriter(fh, ["circular", "rz", "status", "provisions", "by", "closest", "closestProvision", "share"])
         w.writeheader()
         w.writerows(rows)
     DOCS.write_text(json.dumps({"sources": [{k: o[k] for k in ("act", "circulars", "source", "sourceTitle", "sha256")}
