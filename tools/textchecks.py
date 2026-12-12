@@ -33,6 +33,12 @@ all three languages, whether formalized or not:
   bounds it from above («höchstens jedoch 20 Millionen Franken») and the other
   from below («ma almeno 20 milioni di franchi»), the difference is a finding.
 
+* abbreviations used before they are introduced: an act introduces «Bankenverordnung
+  vom 30. April 2014 (BankV)» in Art. 14, but an article before it, inserted later,
+  already writes «BankV». The ingress counts, the title does not (it writes «FINMA»
+  for the authority by convention); a quoted name («L-QIF» among protected names)
+  and a pointer to the introducing article («SST-Modell (Art. 9)») are no use.
+
 Not checked: modal verbs. Compared paragraph by paragraph, a German «kann»
 and a French «doit» are mostly in different clauses of a restructured
 sentence: of 60 flags, none of 10 sampled was a real difference. Comparing
@@ -391,6 +397,87 @@ def typography(docs=None, verdicts=None):
     return out
 
 
+# «… vom 30. April 2014 (BankV)», «… (KmGK, Art. 98–109)», «… (OR; SR 220)».
+INTRO = re.compile(r"\(([A-ZÄÖÜ][A-Za-zÄÖÜäöü]*(?:-[A-Za-zÄÖÜäöü]+)*)(?:[;,][^)]*)?\)")
+AKN = "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}"
+
+
+def ingress_text(path):
+    import xml.etree.ElementTree as ET
+    e = ET.parse(path).getroot().find(f".//{AKN}preamble")
+    if e is None:
+        return ""
+    for fn in e.iter(f"{AKN}authorialNote"):
+        fn.clear()
+    return g.norm_space(" ".join(e.itertext()))
+
+
+def amendment_notes():
+    """{(act, article, subdivision): the latest amendment note}, from results/amendment-notes.csv."""
+    p = ROOT / "results" / "amendment-notes.csv"
+    out = {}
+    if p.exists():
+        for r in csv.DictReader(p.open(encoding="utf-8")):
+            if r["kind"] in ("inserted", "amended"):
+                out[(r["act"], r["art"], r["path"])] = r
+    return out
+
+
+def early_abbreviations(ab, path):
+    """[(abbreviation, used at, introduced at, excerpt)] in one version of an act."""
+    seq = [("Ingress", ingress_text(path))]
+    for a in g.parse_act(path):
+        if a.status == "inForce":
+            seq += [(site(a.id, p), w) for p, w, _ in a.texts]
+    first = {}
+    for i, (st, w) in enumerate(seq):
+        for m in INTRO.finditer(w):
+            x = m.group(1)
+            if sum(c.isupper() for c in x) >= 2 and len(x) <= 15:
+                first.setdefault(x, (i, m.start()))
+    out = []
+    for x, (i, pos) in first.items():
+        if x == ab:
+            continue
+        pat = re.compile(r"(?<![\w-])" + re.escape(x) + r"(?![\w-])")
+        intro_art = seq[i][0].split("/")[0]
+        for j in range(i + 1):
+            t = re.sub(r"«[^»]*»", lambda m: " " * len(m.group(0)), seq[j][1])
+            if j == i:
+                t = t[:max(0, pos - 80)]          # not the long form itself
+            m = pat.search(t)
+            if m and not re.match(r"\s*\(Art\. " + re.escape(intro_art) + r"\b", t[m.end():]):
+                out.append((x, seq[j][0], seq[i][0], excerpt(seq[j][1], m.start(), m.end())))
+                break
+    return out
+
+
+def abbreviations():
+    notes = amendment_notes()
+    found = {}
+    for a in acts():
+        ab = a["abbrev"]
+        for p in [g.CACHE / f"{ab}.xml"] + sorted(g.CACHE.glob(f"{ab}@2027-*.xml")):
+            if not p.exists():
+                continue
+            ver = p.stem.split("@")[1] if "@" in p.stem else "now"
+            for x, used, intro, ex in early_abbreviations(ab, p):
+                found.setdefault((ab, x, used, intro), [ex, []])[1].append(ver)
+    out = []
+    for (ab, x, used, intro), (ex, vers) in sorted(found.items()):
+        art, _, path = used.partition("/")
+        iart, _, ipath = intro.partition("/")
+        where = " and ".join("in force" if v == "now" else f"from {v}" for v in vers)
+        n = notes.get((ab, art, path)) or notes.get((ab, art, ""))
+        how = (f"; {cite(art, path)} was {n['kind']} in {n['inForce'][:4]} ({n['as']})"
+               if n and n.get("inForce") else "")
+        out.append({"id": f"{ab}-{used}-DE-abbreviation-{x}", "family": "wording", "basis": "mechanical",
+                    "act": ab, "site": used,
+                    "summary": f"{ab} {cite(art, path)} ({where}) writes «{x}» («{ex}»), which the act "
+                               f"introduces only in {cite(iart, ipath)}{how}."})
+    return out
+
+
 def run():
     findings, flags = [], []
     for a in acts():
@@ -404,6 +491,7 @@ def run():
                 findings += f
                 flags += fl
     findings += typography()
+    findings += abbreviations()
     return findings, flags
 
 

@@ -24,6 +24,9 @@ structure Clause where
   deriving Repr
 
 def clauses : List Clause := [
+  { act := "FINMAG", site := "7/5", kind := .rules, namedBy := [], circulars := ["2008/04", "2008/14", "2008/15", "2008/17", "2008/36", "2010/03", "2011/01", "2011/02", "2013/07", "2013/08", "2015/02", "2016/02", "2016/03", "2016/04", "2017/01", "2017/02", "2017/04", "2017/05", "2017/06", "2018/01", "2018/02", "2018/03", "2018/04", "2019/01", "2019/02", "2020/01", "2023/01", "2025/01", "2025/02", "2025/03", "2025/04", "2026/01"] },
+  { act := "FINMAG", site := "13a/3", kind := .rules, namedBy := ["PDV-FINMA"], circulars := [] },
+  { act := "FINMAG", site := "23/4", kind := .rules, namedBy := ["DatV-FINMA"], circulars := [] },
   { act := "FINMAG", site := "24/4", kind := .authorisable, namedBy := [], circulars := ["2008/14", "2025/01"] },
   { act := "FINMAG", site := "43b/3", kind := .authorisable, namedBy := [], circulars := [] },
   { act := "FINMAG", site := "55/2", kind := .authorisable, namedBy := [], circulars := [] },
@@ -32,6 +35,7 @@ def clauses : List Clause := [
   { act := "BankG", site := "3g/2", kind := .rules, namedBy := ["RelV-FINMA"], circulars := ["2013/07", "2025/04"] },
   { act := "BankG", site := "4/2", kind := .rules, namedBy := [], circulars := ["2011/02", "2013/07", "2015/02", "2019/02", "2025/04"] },
   { act := "BankG", site := "6b/3", kind := .authorisable, namedBy := ["RelV-FINMA", "RelV-FINMA"], circulars := [] },
+  { act := "BankG", site := "28/4", kind := .rules, namedBy := ["InsV-FINMA"], circulars := [] },
   { act := "BankG", site := "28a/3", kind := .rules, namedBy := [], circulars := [] },
   { act := "BankG", site := "34/3", kind := .rules, namedBy := ["InsV-FINMA"], circulars := [] },
   { act := "BankV", site := "12/2bis", kind := .rules, namedBy := ["OffV-FINMA", "InsV-FINMA"], circulars := ["2017/01", "2019/02", "2023/01", "2026/01"] },
@@ -107,6 +111,7 @@ def clauses : List Clause := [
   { act := "LiqV", site := "15e/6", kind := .rules, namedBy := [], circulars := ["2015/02"] },
   { act := "LiqV", site := "17/1", kind := .rules, namedBy := [], circulars := ["2015/02"] },
   { act := "LiqV", site := "17a/3", kind := .rules, namedBy := [], circulars := ["2015/02"] },
+  { act := "LiqV", site := "17a/5", kind := .rules, namedBy := [], circulars := ["2015/02"] },
   { act := "LiqV", site := "17b/5", kind := .rules, namedBy := [], circulars := ["2015/02"] },
   { act := "LiqV", site := "17c/1", kind := .rules, namedBy := [], circulars := ["2015/02"] },
   { act := "LiqV", site := "17d", kind := .rules, namedBy := [], circulars := ["2015/02"] },
@@ -130,6 +135,7 @@ def clauses : List Clause := [
   { act := "KAG", site := "55/3", kind := .rules, namedBy := ["KKV-FINMA"], circulars := [] },
   { act := "KAG", site := "56/3", kind := .rules, namedBy := ["KKV-FINMA"], circulars := [] },
   { act := "KAG", site := "57/3", kind := .rules, namedBy := ["KKV-FINMA"], circulars := [] },
+  { act := "KAG", site := "64/5", kind := .rules, namedBy := [], circulars := [] },
   { act := "KAG", site := "65/3", kind := .rules, namedBy := [], circulars := [] },
   { act := "KAG", site := "71/2", kind := .rules, namedBy := ["KKV-FINMA", "KKV-FINMA"], circulars := [] },
   { act := "KAG", site := "91", kind := .rules, namedBy := ["KKV-FINMA", "KKV-FINMA", "KKV-FINMA", "KKV-FINMA", "KKV-FINMA", "KKV-FINMA"], circulars := [] },
@@ -146,6 +152,7 @@ def clauses : List Clause := [
   { act := "FinfraV", site := "36/4", kind := .rules, namedBy := ["FinfraV-FINMA"], circulars := ["2008/04"] },
   { act := "FinfraV", site := "58h/4", kind := .rules, namedBy := [], circulars := [] },
   { act := "FinfraV", site := "103/5", kind := .rules, namedBy := [], circulars := [] },
+  { act := "KKV", site := "12a/5", kind := .rules, namedBy := [], circulars := [] },
   { act := "KKV", site := "35a/4", kind := .rules, namedBy := [], circulars := [] },
   { act := "KKV", site := "55/7", kind := .rules, namedBy := [], circulars := [] },
   { act := "KKV", site := "68/1", kind := .rules, namedBy := [], circulars := [] },
@@ -159,20 +166,140 @@ def clauses : List Clause := [
   { act := "FINIV", site := "11/1", kind := .rules, namedBy := ["FINIV-FINMA"], circulars := [] },
   { act := "FINIV", site := "31/3", kind := .rules, namedBy := ["FINIV-FINMA", "FINIV-FINMA", "FINIV-FINMA", "FINIV-FINMA", "FINIV-FINMA"], circulars := [] },
   { act := "FINIV", site := "34/4", kind := .rules, namedBy := ["FINIV-FINMA", "FINIV-FINMA", "FINIV-FINMA", "FINIV-FINMA"], circulars := [] },
+  { act := "FINIV", site := "41/9", kind := .rules, namedBy := ["FINIV-FINMA", "FINIV-FINMA", "FINIV-FINMA", "FINIV-FINMA", "FINIV-FINMA", "FINIV-FINMA", "FINIV-FINMA", "FINIV-FINMA"], circulars := [] },
   { act := "FINIV", site := "44/3", kind := .rules, namedBy := ["FINIV-FINMA", "FINIV-FINMA", "FINIV-FINMA", "FINIV-FINMA"], circulars := [] },
+  { act := "FINIV", site := "57/8", kind := .rules, namedBy := ["FINIV-FINMA"], circulars := ["2018/03"] },
   { act := "FINIV", site := "66/5", kind := .rules, namedBy := ["OffV-FINMA"], circulars := [] },
   { act := "FINIV", site := "68/6", kind := .rules, namedBy := ["OffV-FINMA"], circulars := ["2017/01", "2019/02", "2023/01"] },
   { act := "FINIV", site := "74/4", kind := .rules, namedBy := ["FinfraV-FINMA"], circulars := ["2008/04"] },
+  { act := "FINMA-PV", site := "3/1", kind := .rules, namedBy := ["APV-FINMA"], circulars := [] },
   { act := "FINMA-PV", site := "5/5", kind := .rules, namedBy := ["FINIV-FINMA", "FINIV-FINMA", "FINIV-FINMA", "FINIV-FINMA", "FINIV-FINMA", "APV-FINMA"], circulars := [] },
-  { act := "FINMA-PV", site := "10/1", kind := .rules, namedBy := ["APV-FINMA"], circulars := [] }
+  { act := "FINMA-PV", site := "10/1", kind := .rules, namedBy := ["APV-FINMA"], circulars := [] },
+  { act := "FINMA-PV", site := "12", kind := .rules, namedBy := ["APV-FINMA", "APV-FINMA"], circulars := [] },
+  { act := "PfV", site := "14b/2", kind := .rules, namedBy := [], circulars := [] }
 ]
 
-theorem clauses_count : clauses.length = 141 := by decide +kernel
-theorem rules_count : (clauses.filter (·.kind = .rules)).length = 133 := by decide +kernel
-theorem named_count : (clauses.filter (·.namedBy ≠ [])).length = 84 := by decide +kernel
+theorem clauses_count : clauses.length = 153 := by decide +kernel
+theorem rules_count : (clauses.filter (·.kind = .rules)).length = 145 := by decide +kernel
+theorem named_count : (clauses.filter (·.namedBy ≠ [])).length = 91 := by decide +kernel
 /-- Named by a circular but by no FINMA ordinance. -/
-theorem circular_only_count : (clauses.filter (fun c => c.namedBy = [] ∧ c.circulars ≠ [])).length = 25 := by decide +kernel
+theorem circular_only_count : (clauses.filter (fun c => c.namedBy = [] ∧ c.circulars ≠ [])).length = 27 := by decide +kernel
 /-- Named by neither. -/
-theorem unnamed_count : (clauses.filter (fun c => c.namedBy = [] ∧ c.circulars = [])).length = 32 := by decide +kernel
+theorem unnamed_count : (clauses.filter (fun c => c.namedBy = [] ∧ c.circulars = [])).length = 35 := by decide +kernel
+
+/-- Each provision a FINMA ordinance's ingress names as its basis: ordinance, act, article,
+paragraph, and its class (tools/finma_tasks.py, part 3). -/
+def ingress : List (String × String × String × String × String) := [
+  ("GwV-FINMA", "GwG", "17", "", "delegation"),
+  ("KKV-FINMA", "KAG", "55", "3", "delegation"),
+  ("KKV-FINMA", "KAG", "56", "3", "delegation"),
+  ("KKV-FINMA", "KAG", "71", "2", "delegation"),
+  ("KKV-FINMA", "KAG", "91", "", "delegation"),
+  ("KKV-FINMA", "KAG", "128", "2", "fault"),
+  ("FINIV-FINMA", "FINIG", "46", "5", "delegation"),
+  ("FINIV-FINMA", "FINIV", "11", "", "delegation"),
+  ("FINIV-FINMA", "FINIV", "31", "3", "delegation"),
+  ("FINIV-FINMA", "FINIV", "34", "4", "delegation"),
+  ("FINIV-FINMA", "FINIV", "41", "9", "delegation"),
+  ("FINIV-FINMA", "FINIV", "44", "3", "delegation"),
+  ("FINIV-FINMA", "FINIV", "57", "8", "delegation"),
+  ("FINIV-FINMA", "FINMA-PV", "5", "5", "delegation"),
+  ("RelV-FINMA", "BankG", "3g", "", "delegation"),
+  ("RelV-FINMA", "BankG", "6b", "3", "delegation"),
+  ("RelV-FINMA", "BankG", "6b", "4", "sameArticle"),
+  ("RelV-FINMA", "BankV", "27", "1", "delegation"),
+  ("RelV-FINMA", "BankV", "31", "2", "delegation"),
+  ("RelV-FINMA", "BankV", "32", "2", "delegation"),
+  ("RelV-FINMA", "BankV", "35", "4", "caseByCase"),
+  ("RelV-FINMA", "BankV", "36", "3", "delegation"),
+  ("RelV-FINMA", "BankV", "37", "", "delegation"),
+  ("RelV-FINMA", "BankV", "42", "", "delegation"),
+  ("RelV-FINMA", "FINIG", "48", "", "byReference"),
+  ("ABV-FINMA", "BankG", "2", "2", "delegation"),
+  ("FinfraV-FINMA", "FINIG", "51", "2", "delegation"),
+  ("FinfraV-FINMA", "FINIV", "74", "4", "delegation"),
+  ("FinfraV-FINMA", "FinfraG", "39", "2", "delegation"),
+  ("FinfraV-FINMA", "FinfraG", "101", "1", "delegation"),
+  ("FinfraV-FINMA", "FinfraG", "101", "2", "sameArticle"),
+  ("FinfraV-FINMA", "FinfraG", "123", "1", "delegation"),
+  ("FinfraV-FINMA", "FinfraG", "123", "2", "delegation"),
+  ("FinfraV-FINMA", "FinfraG", "135", "4", "delegation"),
+  ("FinfraV-FINMA", "FinfraV", "36", "4", "delegation"),
+  ("OffV-FINMA", "BankV", "12", "5", "delegation"),
+  ("OffV-FINMA", "BankV", "42", "c", "delegation"),
+  ("OffV-FINMA", "ERV", "16", "3", "delegation"),
+  ("OffV-FINMA", "LiqV", "17e", "4", "delegation"),
+  ("OffV-FINMA", "LiqV", "17s", "2", "delegation"),
+  ("OffV-FINMA", "FINIV", "66", "5", "delegation"),
+  ("OffV-FINMA", "FINIV", "68", "6", "delegation"),
+  ("HBEV-FINMA", "ERV", "5", "4", "delegation"),
+  ("HBEV-FINMA", "ERV", "5", "5", "delegation"),
+  ("HBEV-FINMA", "ERV", "5a", "2", "delegation"),
+  ("HBEV-FINMA", "ERV", "5b", "4", "delegation"),
+  ("HBEV-FINMA", "ERV", "15", "", "delegation"),
+  ("HBEV-FINMA", "ERV", "20", "5", "delegation"),
+  ("HBEV-FINMA", "ERV", "21", "2", "delegation"),
+  ("HBEV-FINMA", "ERV", "23", "2", "delegation"),
+  ("HBEV-FINMA", "ERV", "27", "4bis", "delegation"),
+  ("HBEV-FINMA", "ERV", "30", "4", "delegation"),
+  ("HBEV-FINMA", "ERV", "31", "2/b", "sameArticle"),
+  ("HBEV-FINMA", "ERV", "31", "3", "delegation"),
+  ("LROV-FINMA", "ERV", "42a", "2", "delegation"),
+  ("LROV-FINMA", "ERV", "90", "3", "delegation"),
+  ("KreV-FINMA", "ERV", "50", "4", "delegation"),
+  ("KreV-FINMA", "ERV", "57", "2", "delegation"),
+  ("KreV-FINMA", "ERV", "58", "2", "delegation"),
+  ("KreV-FINMA", "ERV", "59", "1", "delegation"),
+  ("KreV-FINMA", "ERV", "59a", "3", "delegation"),
+  ("KreV-FINMA", "ERV", "59b", "5", "delegation"),
+  ("KreV-FINMA", "ERV", "61", "3", "delegation"),
+  ("KreV-FINMA", "ERV", "62", "7", "delegation"),
+  ("KreV-FINMA", "ERV", "63", "4", "delegation"),
+  ("KreV-FINMA", "ERV", "63a", "3", "delegation"),
+  ("KreV-FINMA", "ERV", "69", "4", "delegation"),
+  ("KreV-FINMA", "ERV", "70b", "3", "delegation"),
+  ("KreV-FINMA", "ERV", "72b", "8", "delegation"),
+  ("KreV-FINMA", "ERV", "72c", "4", "delegation"),
+  ("KreV-FINMA", "ERV", "72d", "2", "delegation"),
+  ("KreV-FINMA", "ERV", "72g", "", "delegation"),
+  ("KreV-FINMA", "ERV", "77", "5", "delegation"),
+  ("KreV-FINMA", "ERV", "77b", "4", "delegation"),
+  ("KreV-FINMA", "ERV", "77g", "1", "delegation"),
+  ("KreV-FINMA", "ERV", "77h", "2", "delegation"),
+  ("KreV-FINMA", "ERV", "77j", "3", "delegation"),
+  ("MarV-FINMA", "ERV", "81b", "3", "delegation"),
+  ("MarV-FINMA", "ERV", "83", "4", "delegation"),
+  ("MarV-FINMA", "ERV", "83a", "4", "delegation"),
+  ("MarV-FINMA", "ERV", "85", "3", "delegation"),
+  ("MarV-FINMA", "ERV", "87", "2", "delegation"),
+  ("MarV-FINMA", "ERV", "88", "2", "delegation"),
+  ("InsV-FINMA", "BankG", "28", "4", "delegation"),
+  ("InsV-FINMA", "BankG", "34", "3", "delegation"),
+  ("InsV-FINMA", "BankV", "12", "2bis", "delegation"),
+  ("InsV-FINMA", "VAG", "52a", "4", "outside"),
+  ("InsV-FINMA", "VAG", "54", "3", "outside"),
+  ("InsV-FINMA", "KAG", "138", "3", "caseByCase"),
+  ("InsV-FINMA", "PfG", "42", "", "byReference"),
+  ("InsV-FINMA", "FINIG", "67", "", "byReference"),
+  ("InsV-FINMA", "FinfraG", "88", "1", "byReference"),
+  ("APV-FINMA", "FINMA-PV", "3", "1", "delegation"),
+  ("APV-FINMA", "FINMA-PV", "5", "5", "delegation"),
+  ("APV-FINMA", "FINMA-PV", "10", "1", "delegation"),
+  ("APV-FINMA", "FINMA-PV", "12", "", "delegation"),
+  ("APV-FINMA", "FINMA-PV", "12", "", "delegation"),
+  ("DatV-FINMA", "FINMAG", "23", "4", "delegation"),
+  ("PDV-FINMA", "FINMAG", "13a", "3", "delegation"),
+  ("AVO-FINMA", "VAG", "", "", "outside"),
+  ("AVO-FINMA", "AVO", "", "", "outside")
+]
+
+theorem ingress_count : ingress.length = 101 := by decide +kernel
+/-- The ingress bases that give FINMA no rule-making power: repealed, or a power for the single case. -/
+theorem ingress_without_delegation :
+    (ingress.filter (fun (_, _, _, _, k) => k = "caseByCase" ∨ k = "otherPower" ∨ k = "fault")) =
+      [("KKV-FINMA", "KAG", "128", "2", "fault"),
+       ("RelV-FINMA", "BankV", "35", "4", "caseByCase"),
+       ("InsV-FINMA", "KAG", "138", "3", "caseByCase")] := by
+  decide +kernel
 
 end SwissLaw.Gen.FinmaTasks

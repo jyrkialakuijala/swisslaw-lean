@@ -1,0 +1,18 @@
+{
+ "id": "RelV-FINMA-Ingress-BankV-35-4",
+ "verdict": "corrected",
+ "checked": [
+  "RelV-FINMA ingress in German, French and Italian (Fedlex XML, version of 2020-01-01, the only one): all three name BankV Art. 35 Abs. 4 (al. 4, cpv. 4)",
+  "BankV Art. 35 Abs. 4 in the versions of 2020-01-01, 2025 and 2027 and in French and Italian: quote verbatim right, unchanged since before the RelV-FINMA; it is a power to demand sub-group accounts in justified cases, with no mandate for implementing rules (contrast Art. 31 Abs. 2, 32 Abs. 2, 36 Abs. 3 and 37, which say «in Ausführungsbestimmungen»)",
+  "whole RelV-FINMA text in three languages for Teilkonzern, sous-groupe, comptes consolidés partiels, sottogruppo, conto di gruppo parziale, Obergesellschaft: no hit (only «Teil-Kapitalrückzahlung» / «remboursement partiel» in Art. 26)",
+  "RelV-FINMA references to BankV: Art. 26 and 34 BankV, plus Anhang 1 (9 times) and Anhang 3 (4 times) BankV; nothing on Art. 35",
+  "3. Kapitel Konzernrechnung (Art. 81-97): rules for any Konzernrechnung, none specific to a sub-group",
+  "FINMA consultation draft E-RelV-FINMA of 18 March 2019: identical ingress, including 35 Absatz 4, and no sub-group provision",
+  "FINMA Erläuterungsbericht of 18 March 2019: says only that the ordinance implements the «Verordnungsdelegationen aus der BankV» (notably Art. 42 BankV); never explains the ingress or mentions Teilkonzernrechnung",
+  "FINMA Anhörungsbericht of 31 October 2019: mentions Art. 35 BankV only as a ZHAW request to change the BankV, which FINMA declined as a matter for the Federal Council; nothing on Abs. 4 or the ingress",
+  "draft FINMA-RS 20/xx and final FINMA-RS 2020/1 (English version): no mention of sub-group accounts",
+  "not checked: the tally of 101 ingress bases and the other two findings named in the summary"
+ ],
+ "note": "Independent second reading. The quote, the ingress citation and the core claim hold: BankV Art. 35 Abs. 4 grants a power for the single case, and no provision of the RelV-FINMA in any language mentions or regulates sub-group accounts; FINMA's materials never explain the citation. Two corrections to the summary: (1) «a leftover of a draft that regulated sub-group accounts» is refuted for the only public draft: the consultation draft of 18 March 2019 already had the identical ingress and no sub-group provision either, so the basis was superfluous from the start; replace that alternative with «superfluous from the consultation draft on; FINMA's explanatory and consultation reports do not say why it is cited». (2) «its articles cite BankV only at Art. 26 and 34» should read «its articles cite BankV articles only at Art. 26 and 34 (besides Anhänge 1 and 3 BankV)», since the ordinance refers to BankV annexes 13 times.",
+ "counterReading": "A Teilkonzernrechnung demanded under Art. 35 Abs. 4 BankV is a Konzernrechnung of a sub-group, so the general rules of the 3. Kapitel (Art. 81-97) and Anhang 3 govern how it is drawn up; FINMA may have cited Abs. 4 to make clear that these rules also bind accounts produced on demand, a power to demand implying a power to set the form of compliance. This is weak: those rules rest on Art. 37 and 42 BankV anyway, nothing in the text addresses sub-groups, and a single-case power does not authorise general-abstract rules. At most the citation is harmless surplus, not a defect of the ordinance's validity."
+}

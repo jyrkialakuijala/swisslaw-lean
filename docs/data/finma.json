@@ -20,6 +20,86 @@
 "clauses": [
 {
 "act": "FINMAG",
+"site": "7/5",
+"kind": "rules",
+"heading": "Regulierungsgrundsätze",
+"sentence": "Die FINMA erlässt zur Umsetzung dieser Grundsätze Leitlinien.",
+"text": "Die FINMA erlässt zur Umsetzung dieser Grundsätze Leitlinien. Sie spricht sich dabei mit dem Eidgenössisches Finanzdepartement (EFD) ab.",
+"by": [],
+"circulars": [
+"2008/04",
+"2008/14",
+"2008/15",
+"2008/17",
+"2008/36",
+"2010/03",
+"2011/01",
+"2011/02",
+"2013/07",
+"2013/08",
+"2015/02",
+"2016/02",
+"2016/03",
+"2016/04",
+"2017/01",
+"2017/02",
+"2017/04",
+"2017/05",
+"2017/06",
+"2018/01",
+"2018/02",
+"2018/03",
+"2018/04",
+"2019/01",
+"2019/02",
+"2020/01",
+"2023/01",
+"2025/01",
+"2025/02",
+"2025/03",
+"2025/04",
+"2026/01"
+],
+"wholeAct": []
+},
+{
+"act": "FINMAG",
+"site": "13a/3",
+"kind": "rules",
+"heading": "Datenbearbeitung",
+"sentence": "Die FINMA erlässt Ausführungsbestimmungen über: die Architektur, die Organisation und den Betrieb des Informationssystems oder der Informationssysteme;",
+"text": "Die FINMA erlässt Ausführungsbestimmungen über: die Architektur, die Organisation und den Betrieb des Informationssystems oder der Informationssysteme; die Bearbeitung der Daten, insbesondere die Beschaffung, Aufbewahrung, Archivierung und Vernichtung; die Berechtigungen zur Datenbearbeitung; die Datenkategorien nach Absatz 2; den Schutz und die Sicherheit der Daten.",
+"by": [
+{
+"ordinance": "PDV-FINMA",
+"where": "Ingress",
+"path": "3",
+"exact": true
+}
+],
+"circulars": [],
+"wholeAct": []
+},
+{
+"act": "FINMAG",
+"site": "23/4",
+"kind": "rules",
+"heading": "Datenbearbeitung",
+"sentence": "Die FINMA regelt die Einzelheiten.",
+"text": "Die FINMA regelt die Einzelheiten.",
+"by": [
+{
+"ordinance": "DatV-FINMA",
+"where": "Ingress",
+"path": "4",
+"exact": true
+}
+],
+"circulars": [],
+"wholeAct": []
+},
+{
+"act": "FINMAG",
 "site": "24/4",
 "kind": "authorisable",
 "heading": "Grundsatz",
@@ -150,6 +230,24 @@
 "where": "Ingress",
 "path": "4",
 "exact": false
+}
+],
+"circulars": [],
+"wholeAct": []
+},
+{
+"act": "BankG",
+"site": "28/4",
+"kind": "rules",
+"heading": "Sanierungsverfahren",
+"sentence": "Die FINMA kann das Verfahren näher regeln.",
+"text": "Die FINMA kann das Verfahren näher regeln.",
+"by": [
+{
+"ordinance": "InsV-FINMA",
+"where": "Ingress",
+"path": "4",
+"exact": true
 }
 ],
 "circulars": [],
@@ -1906,6 +2004,19 @@
 },
 {
 "act": "LiqV",
+"site": "17a/5",
+"kind": "rules",
+"heading": "LCR in wesentlichen Fremdwährungen",
+"sentence": "Die FINMA kann zudem Anforderungen an die Erfüllung der LCR in wesentlichen Fremdwährungen festlegen, falls dies zur Umsetzung anerkannter internationaler Standards notwendig ist.",
+"text": "Die FINMA kann zudem Anforderungen an die Erfüllung der LCR in wesentlichen Fremdwährungen festlegen, falls dies zur Umsetzung anerkannter internationaler Standards notwendig ist.",
+"by": [],
+"circulars": [
+"2015/02"
+],
+"wholeAct": []
+},
+{
+"act": "LiqV",
 "site": "17b/5",
 "kind": "rules",
 "heading": "Unterschreiten der LCR",
@@ -2237,6 +2348,17 @@
 "exact": false
 }
 ],
+"circulars": [],
+"wholeAct": []
+},
+{
+"act": "KAG",
+"site": "64/5",
+"kind": "rules",
+"heading": "Schätzungsexpertinnen und Schätzungsexperten",
+"sentence": "Die FINMA kann weitere Anforderungen an die Schätzungsexpertinnen und Schätzungsexperten festlegen und die Schätzungsmethoden umschreiben.",
+"text": "Die FINMA kann weitere Anforderungen an die Schätzungsexpertinnen und Schätzungsexperten festlegen und die Schätzungsmethoden umschreiben.",
+"by": [],
 "circulars": [],
 "wholeAct": []
 },
@@ -3091,6 +3213,17 @@
 },
 {
 "act": "KKV",
+"site": "12a/5",
+"kind": "rules",
+"heading": "Riskmanagement, internes Kontrollsystem und Compliance",
+"sentence": "Die FINMA kann die Einzelheiten des Risikomanagements, der internen Kontrolle und der Compliance regeln.",
+"text": "Die FINMA kann die Einzelheiten des Risikomanagements, der internen Kontrolle und der Compliance regeln.",
+"by": [],
+"circulars": [],
+"wholeAct": []
+},
+{
+"act": "KKV",
 "site": "35a/4",
 "kind": "rules",
 "heading": "Mindestinhalt des Fondsvertrags",
@@ -3297,6 +3430,66 @@
 },
 {
 "act": "FINIV",
+"site": "41/9",
+"kind": "rules",
+"heading": "Risikomanagement und interne Kontrolle",
+"sentence": "Die FINMA regelt die Einzelheiten.",
+"text": "Die FINMA regelt die Einzelheiten.",
+"by": [
+{
+"ordinance": "FINIV-FINMA",
+"where": "Ingress",
+"path": "9",
+"exact": true
+},
+{
+"ordinance": "FINIV-FINMA",
+"where": "Art. 8",
+"path": "9",
+"exact": true
+},
+{
+"ordinance": "FINIV-FINMA",
+"where": "Art. 9",
+"path": "9",
+"exact": true
+},
+{
+"ordinance": "FINIV-FINMA",
+"where": "Art. 10",
+"path": "9",
+"exact": true
+},
+{
+"ordinance": "FINIV-FINMA",
+"where": "Art. 11",
+"path": "9",
+"exact": true
+},
+{
+"ordinance": "FINIV-FINMA",
+"where": "Art. 12",
+"path": "9",
+"exact": true
+},
+{
+"ordinance": "FINIV-FINMA",
+"where": "Art. 13",
+"path": "9",
+"exact": true
+},
+{
+"ordinance": "FINIV-FINMA",
+"where": "Art. 14",
+"path": "9",
+"exact": true
+}
+],
+"circulars": [],
+"wholeAct": []
+},
+{
+"act": "FINIV",
 "site": "44/3",
 "kind": "rules",
 "heading": "Höhe der Eigenmittel",
@@ -3329,6 +3522,26 @@
 }
 ],
 "circulars": [],
+"wholeAct": []
+},
+{
+"act": "FINIV",
+"site": "57/8",
+"kind": "rules",
+"heading": "Risikomanagement und interne Kontrolle",
+"sentence": "Die FINMA regelt die Einzelheiten.",
+"text": "Die FINMA regelt die Einzelheiten.",
+"by": [
+{
+"ordinance": "FINIV-FINMA",
+"where": "Ingress",
+"path": "8",
+"exact": true
+}
+],
+"circulars": [
+"2018/03"
+],
 "wholeAct": []
 },
 {
@@ -3389,6 +3602,24 @@
 "circulars": [
 "2008/04"
 ],
+"wholeAct": []
+},
+{
+"act": "FINMA-PV",
+"site": "3/1",
+"kind": "rules",
+"heading": "Basisprüfung",
+"sentence": "Die FINMA regelt pro Aufsichtsbereich die Prüfgebiete, die Prüfperiodizität und die Prüftiefe.",
+"text": "Die FINMA regelt pro Aufsichtsbereich die Prüfgebiete, die Prüfperiodizität und die Prüftiefe.",
+"by": [
+{
+"ordinance": "APV-FINMA",
+"where": "Ingress",
+"path": "1",
+"exact": true
+}
+],
+"circulars": [],
 "wholeAct": []
 },
 {
@@ -3454,6 +3685,41 @@
 "exact": true
 }
 ],
+"circulars": [],
+"wholeAct": []
+},
+{
+"act": "FINMA-PV",
+"site": "12",
+"kind": "rules",
+"heading": "Fristen",
+"sentence": "Die Fristen für die Berichterstattung werden von der FINMA geregelt.",
+"text": "Die Fristen für die Berichterstattung werden von der FINMA geregelt.",
+"by": [
+{
+"ordinance": "APV-FINMA",
+"where": "Ingress",
+"path": "",
+"exact": true
+},
+{
+"ordinance": "APV-FINMA",
+"where": "Ingress",
+"path": "",
+"exact": true
+}
+],
+"circulars": [],
+"wholeAct": []
+},
+{
+"act": "PfV",
+"site": "14b/2",
+"kind": "rules",
+"heading": "Mindestdeckung",
+"sentence": "Die FINMA kann einen höheren Mindestdeckungsgrad festlegen, insbesondere um erhöhte Risiken im Deckungsstock zu berücksichtigen.",
+"text": "Der unter Berücksichtigung der Belehnungsgrenzen anrechenbare Wert der Darlehensdeckung muss jederzeit mindestens 108 Prozent des Nominalwerts der Darlehen der Pfandbriefzentralen betragen. Die FINMA kann einen höheren Mindestdeckungsgrad festlegen, insbesondere um erhöhte Risiken im Deckungsstock zu berücksichtigen.",
+"by": [],
 "circulars": [],
 "wholeAct": []
 }
@@ -4328,13 +4594,6 @@
 "path": ""
 },
 {
-"act": "BankG",
-"art": "28",
-"ordinance": "InsV-FINMA",
-"where": "Ingress",
-"path": "4"
-},
-{
 "act": "BankV",
 "art": "35",
 "ordinance": "RelV-FINMA",
@@ -4585,104 +4844,6 @@
 "ordinance": "InsV-FINMA",
 "where": "Ingress",
 "path": ""
-},
-{
-"act": "FINIV",
-"art": "41",
-"ordinance": "FINIV-FINMA",
-"where": "Ingress",
-"path": "9"
-},
-{
-"act": "FINIV",
-"art": "41",
-"ordinance": "FINIV-FINMA",
-"where": "Art. 8",
-"path": "9"
-},
-{
-"act": "FINIV",
-"art": "41",
-"ordinance": "FINIV-FINMA",
-"where": "Art. 9",
-"path": "9"
-},
-{
-"act": "FINIV",
-"art": "41",
-"ordinance": "FINIV-FINMA",
-"where": "Art. 10",
-"path": "9"
-},
-{
-"act": "FINIV",
-"art": "41",
-"ordinance": "FINIV-FINMA",
-"where": "Art. 11",
-"path": "9"
-},
-{
-"act": "FINIV",
-"art": "41",
-"ordinance": "FINIV-FINMA",
-"where": "Art. 12",
-"path": "9"
-},
-{
-"act": "FINIV",
-"art": "41",
-"ordinance": "FINIV-FINMA",
-"where": "Art. 13",
-"path": "9"
-},
-{
-"act": "FINIV",
-"art": "41",
-"ordinance": "FINIV-FINMA",
-"where": "Art. 14",
-"path": "9"
-},
-{
-"act": "FINIV",
-"art": "57",
-"ordinance": "FINIV-FINMA",
-"where": "Ingress",
-"path": "8"
-},
-{
-"act": "FINMA-PV",
-"art": "12",
-"ordinance": "APV-FINMA",
-"where": "Ingress",
-"path": ""
-},
-{
-"act": "FINMA-PV",
-"art": "12",
-"ordinance": "APV-FINMA",
-"where": "Ingress",
-"path": ""
-},
-{
-"act": "FINMA-PV",
-"art": "3",
-"ordinance": "APV-FINMA",
-"where": "Ingress",
-"path": "1"
-},
-{
-"act": "FINMAG",
-"art": "13a",
-"ordinance": "PDV-FINMA",
-"where": "Ingress",
-"path": "3"
-},
-{
-"act": "FINMAG",
-"art": "23",
-"ordinance": "DatV-FINMA",
-"where": "Ingress",
-"path": "4"
 },
 {
 "act": "FinfraG",
@@ -5338,15 +5499,15 @@
 ],
 "perAct": {
 "FINMAG": {
-"rules": 0,
+"rules": 3,
 "authorisable": 3,
-"named": 0,
-"circularOnly": 1
+"named": 2,
+"circularOnly": 2
 },
 "BankG": {
-"rules": 6,
+"rules": 7,
 "authorisable": 1,
-"named": 5,
+"named": 6,
 "circularOnly": 1
 },
 "BankV": {
@@ -5362,10 +5523,10 @@
 "circularOnly": 4
 },
 "LiqV": {
-"rules": 26,
+"rules": 27,
 "authorisable": 0,
 "named": 3,
-"circularOnly": 19
+"circularOnly": 20
 },
 "GwG": {
 "rules": 1,
@@ -5380,7 +5541,7 @@
 "circularOnly": 0
 },
 "KAG": {
-"rules": 6,
+"rules": 7,
 "authorisable": 2,
 "named": 6,
 "circularOnly": 0
@@ -5398,22 +5559,838 @@
 "circularOnly": 0
 },
 "KKV": {
-"rules": 10,
+"rules": 11,
 "authorisable": 0,
 "named": 0,
 "circularOnly": 0
 },
 "FINIV": {
-"rules": 7,
+"rules": 9,
 "authorisable": 0,
-"named": 7,
+"named": 9,
 "circularOnly": 0
 },
 "FINMA-PV": {
-"rules": 2,
+"rules": 4,
 "authorisable": 0,
-"named": 2,
+"named": 4,
+"circularOnly": 0
+},
+"PfV": {
+"rules": 1,
+"authorisable": 0,
+"named": 0,
 "circularOnly": 0
 }
+},
+"ingress": [
+{
+"ordinance": "GwV-FINMA",
+"act": "GwG",
+"article": "17",
+"path": "",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "KKV-FINMA",
+"act": "KAG",
+"article": "55",
+"path": "3",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "KKV-FINMA",
+"act": "KAG",
+"article": "56",
+"path": "3",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "KKV-FINMA",
+"act": "KAG",
+"article": "71",
+"path": "2",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "KKV-FINMA",
+"act": "KAG",
+"article": "91",
+"path": "",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "KKV-FINMA",
+"act": "KAG",
+"article": "128",
+"path": "2",
+"class": "fault",
+"text": ""
+},
+{
+"ordinance": "FINIV-FINMA",
+"act": "FINIG",
+"article": "46",
+"path": "5",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "FINIV-FINMA",
+"act": "FINIV",
+"article": "11",
+"path": "",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "FINIV-FINMA",
+"act": "FINIV",
+"article": "31",
+"path": "3",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "FINIV-FINMA",
+"act": "FINIV",
+"article": "34",
+"path": "4",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "FINIV-FINMA",
+"act": "FINIV",
+"article": "41",
+"path": "9",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "FINIV-FINMA",
+"act": "FINIV",
+"article": "44",
+"path": "3",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "FINIV-FINMA",
+"act": "FINIV",
+"article": "57",
+"path": "8",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "FINIV-FINMA",
+"act": "FINMA-PV",
+"article": "5",
+"path": "5",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "RelV-FINMA",
+"act": "BankG",
+"article": "3g",
+"path": "",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "RelV-FINMA",
+"act": "BankG",
+"article": "6b",
+"path": "3",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "RelV-FINMA",
+"act": "BankG",
+"article": "6b",
+"path": "4",
+"class": "sameArticle",
+"text": "Die FINMA kann unter den Voraussetzungen von Absatz 2 die Anwendung der vom Bundesrat anerkannten Standards zur Rechnungslegung im Bereich der Banken einschränken."
+},
+{
+"ordinance": "RelV-FINMA",
+"act": "BankV",
+"article": "27",
+"path": "1",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "RelV-FINMA",
+"act": "BankV",
+"article": "31",
+"path": "2",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "RelV-FINMA",
+"act": "BankV",
+"article": "32",
+"path": "2",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "RelV-FINMA",
+"act": "BankV",
+"article": "35",
+"path": "4",
+"class": "caseByCase",
+"text": "Die FINMA kann in begründeten Fällen die Erstellung einer Teilkonzernrechnung und deren Offenlegung verlangen."
+},
+{
+"ordinance": "RelV-FINMA",
+"act": "BankV",
+"article": "36",
+"path": "3",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "RelV-FINMA",
+"act": "BankV",
+"article": "37",
+"path": "",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "RelV-FINMA",
+"act": "BankV",
+"article": "42",
+"path": "",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "RelV-FINMA",
+"act": "FINIG",
+"article": "48",
+"path": "",
+"class": "byReference",
+"text": "Die Vorschriften des BankG über die Rechnungslegung gelten sinngemäss."
+},
+{
+"ordinance": "ABV-FINMA",
+"act": "BankG",
+"article": "2",
+"path": "2",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "FinfraV-FINMA",
+"act": "FINIG",
+"article": "51",
+"path": "2",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "FinfraV-FINMA",
+"act": "FINIV",
+"article": "74",
+"path": "4",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "FinfraV-FINMA",
+"act": "FinfraG",
+"article": "39",
+"path": "2",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "FinfraV-FINMA",
+"act": "FinfraG",
+"article": "101",
+"path": "1",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "FinfraV-FINMA",
+"act": "FinfraG",
+"article": "101",
+"path": "2",
+"class": "sameArticle",
+"text": "Sie trägt dabei anerkannten internationalen Standards und der ausländischen Rechtsentwicklung Rechnung. Sie kann die Einführung der Abrechnungspflicht nach Derivatkategorie zeitlich staffeln."
+},
+{
+"ordinance": "FinfraV-FINMA",
+"act": "FinfraG",
+"article": "123",
+"path": "1",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "FinfraV-FINMA",
+"act": "FinfraG",
+"article": "123",
+"path": "2",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "FinfraV-FINMA",
+"act": "FinfraG",
+"article": "135",
+"path": "4",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "FinfraV-FINMA",
+"act": "FinfraV",
+"article": "36",
+"path": "4",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "OffV-FINMA",
+"act": "BankV",
+"article": "12",
+"path": "5",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "OffV-FINMA",
+"act": "BankV",
+"article": "42",
+"path": "c",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "OffV-FINMA",
+"act": "ERV",
+"article": "16",
+"path": "3",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "OffV-FINMA",
+"act": "LiqV",
+"article": "17e",
+"path": "4",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "OffV-FINMA",
+"act": "LiqV",
+"article": "17s",
+"path": "2",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "OffV-FINMA",
+"act": "FINIV",
+"article": "66",
+"path": "5",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "OffV-FINMA",
+"act": "FINIV",
+"article": "68",
+"path": "6",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "HBEV-FINMA",
+"act": "ERV",
+"article": "5",
+"path": "4",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "HBEV-FINMA",
+"act": "ERV",
+"article": "5",
+"path": "5",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "HBEV-FINMA",
+"act": "ERV",
+"article": "5a",
+"path": "2",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "HBEV-FINMA",
+"act": "ERV",
+"article": "5b",
+"path": "4",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "HBEV-FINMA",
+"act": "ERV",
+"article": "15",
+"path": "",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "HBEV-FINMA",
+"act": "ERV",
+"article": "20",
+"path": "5",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "HBEV-FINMA",
+"act": "ERV",
+"article": "21",
+"path": "2",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "HBEV-FINMA",
+"act": "ERV",
+"article": "23",
+"path": "2",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "HBEV-FINMA",
+"act": "ERV",
+"article": "27",
+"path": "4bis",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "HBEV-FINMA",
+"act": "ERV",
+"article": "30",
+"path": "4",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "HBEV-FINMA",
+"act": "ERV",
+"article": "31",
+"path": "2/b",
+"class": "sameArticle",
+"text": "dies in dieser Verordnung oder den technischen Ausführungsbestimmungen der FINMA ausdrücklich vorgesehen ist."
+},
+{
+"ordinance": "HBEV-FINMA",
+"act": "ERV",
+"article": "31",
+"path": "3",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "LROV-FINMA",
+"act": "ERV",
+"article": "42a",
+"path": "2",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "LROV-FINMA",
+"act": "ERV",
+"article": "90",
+"path": "3",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "KreV-FINMA",
+"act": "ERV",
+"article": "50",
+"path": "4",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "KreV-FINMA",
+"act": "ERV",
+"article": "57",
+"path": "2",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "KreV-FINMA",
+"act": "ERV",
+"article": "58",
+"path": "2",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "KreV-FINMA",
+"act": "ERV",
+"article": "59",
+"path": "1",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "KreV-FINMA",
+"act": "ERV",
+"article": "59a",
+"path": "3",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "KreV-FINMA",
+"act": "ERV",
+"article": "59b",
+"path": "5",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "KreV-FINMA",
+"act": "ERV",
+"article": "61",
+"path": "3",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "KreV-FINMA",
+"act": "ERV",
+"article": "62",
+"path": "7",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "KreV-FINMA",
+"act": "ERV",
+"article": "63",
+"path": "4",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "KreV-FINMA",
+"act": "ERV",
+"article": "63a",
+"path": "3",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "KreV-FINMA",
+"act": "ERV",
+"article": "69",
+"path": "4",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "KreV-FINMA",
+"act": "ERV",
+"article": "70b",
+"path": "3",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "KreV-FINMA",
+"act": "ERV",
+"article": "72b",
+"path": "8",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "KreV-FINMA",
+"act": "ERV",
+"article": "72c",
+"path": "4",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "KreV-FINMA",
+"act": "ERV",
+"article": "72d",
+"path": "2",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "KreV-FINMA",
+"act": "ERV",
+"article": "72g",
+"path": "",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "KreV-FINMA",
+"act": "ERV",
+"article": "77",
+"path": "5",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "KreV-FINMA",
+"act": "ERV",
+"article": "77b",
+"path": "4",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "KreV-FINMA",
+"act": "ERV",
+"article": "77g",
+"path": "1",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "KreV-FINMA",
+"act": "ERV",
+"article": "77h",
+"path": "2",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "KreV-FINMA",
+"act": "ERV",
+"article": "77j",
+"path": "3",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "MarV-FINMA",
+"act": "ERV",
+"article": "81b",
+"path": "3",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "MarV-FINMA",
+"act": "ERV",
+"article": "83",
+"path": "4",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "MarV-FINMA",
+"act": "ERV",
+"article": "83a",
+"path": "4",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "MarV-FINMA",
+"act": "ERV",
+"article": "85",
+"path": "3",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "MarV-FINMA",
+"act": "ERV",
+"article": "87",
+"path": "2",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "MarV-FINMA",
+"act": "ERV",
+"article": "88",
+"path": "2",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "InsV-FINMA",
+"act": "BankG",
+"article": "28",
+"path": "4",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "InsV-FINMA",
+"act": "BankG",
+"article": "34",
+"path": "3",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "InsV-FINMA",
+"act": "BankV",
+"article": "12",
+"path": "2bis",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "InsV-FINMA",
+"act": "VAG",
+"article": "52a",
+"path": "4",
+"class": "outside",
+"text": ""
+},
+{
+"ordinance": "InsV-FINMA",
+"act": "VAG",
+"article": "54",
+"path": "3",
+"class": "outside",
+"text": ""
+},
+{
+"ordinance": "InsV-FINMA",
+"act": "KAG",
+"article": "138",
+"path": "3",
+"class": "caseByCase",
+"text": "Die FINMA kann abweichende Verfügungen und Anordnungen treffen."
+},
+{
+"ordinance": "InsV-FINMA",
+"act": "PfG",
+"article": "42",
+"path": "",
+"class": "byReference",
+"text": "Die Artikel 25–37g des Bankengesetzes vom 8. November 1934 gelten sinngemäss."
+},
+{
+"ordinance": "InsV-FINMA",
+"act": "FINIG",
+"article": "67",
+"path": "",
+"class": "byReference",
+"text": "Die Bestimmungen des BankG über die Massnahmen bei Insolvenzgefahr und den Bankenkonkurs gelten für Fondsleitungen und Wertpapierhäuser sinngemäss. Die Bestimmungen des BankG über die Einlagensicherung und die nachrichtenlosen Vermögenswerte gelten für Wertpapierhäuser nach Artikel 41 Buchstabe a…"
+},
+{
+"ordinance": "InsV-FINMA",
+"act": "FinfraG",
+"article": "88",
+"path": "1",
+"class": "byReference",
+"text": "Für Finanzmarktinfrastrukturen gelten die Artikel 25–37 und 37d–37gquinquies mit Ausnahme von Artikel 37g Absatz 4bis des Bankengesetzes vom 8. November 1934 sinngemäss, sofern das vorliegende Gesetz keine abweichenden Bestimmungen enthält."
+},
+{
+"ordinance": "APV-FINMA",
+"act": "FINMA-PV",
+"article": "3",
+"path": "1",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "APV-FINMA",
+"act": "FINMA-PV",
+"article": "5",
+"path": "5",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "APV-FINMA",
+"act": "FINMA-PV",
+"article": "10",
+"path": "1",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "APV-FINMA",
+"act": "FINMA-PV",
+"article": "12",
+"path": "",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "APV-FINMA",
+"act": "FINMA-PV",
+"article": "12",
+"path": "",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "DatV-FINMA",
+"act": "FINMAG",
+"article": "23",
+"path": "4",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "PDV-FINMA",
+"act": "FINMAG",
+"article": "13a",
+"path": "3",
+"class": "delegation",
+"text": ""
+},
+{
+"ordinance": "AVO-FINMA",
+"act": "VAG",
+"article": "",
+"path": "",
+"class": "outside",
+"text": ""
+},
+{
+"ordinance": "AVO-FINMA",
+"act": "AVO",
+"article": "",
+"path": "",
+"class": "outside",
+"text": ""
 }
+]
 }

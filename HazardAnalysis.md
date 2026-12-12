@@ -230,7 +230,10 @@ analysis».
    over the German articles and annexes, in force and from 2027, and each
    form is compared with the official PDF: 28 hyphens and one split word, 5
    of them in the print too, 13 written whole there (so the XML is wrong), 8
-   at a line end of the print, 3 not located. Unbalanced
+   at a line end of the print, 3 not located. Abbreviations used before
+   the provision that introduces them run over the German articles and
+   ingresses: three, each in a provision a later amendment wrote (LiqV
+   Art. 9 Abs. 1bis «BankV», FINIG Art. 32 «SICAV», FinfraV Art. 58g «OR»). Unbalanced
    brackets and quotation marks are still to do.
 3. **Benchmark** (`data/benchmark/cases.json`, `tools/check_benchmark.py`, in
    CI). It holds 12 cases to report and 4 to stay silent on, among them «dem

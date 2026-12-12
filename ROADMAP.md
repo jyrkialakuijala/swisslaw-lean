@@ -159,8 +159,8 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 130 | Findings that a later version fixed, closed automatically — **done** (`tools/closed.py`; 11 closed by the version of 1 January 2027) | M |
 | 131 | The same quantity with different values in two acts — **done** (none: copied wordings differ only in citations; `tools/same_text.py`) | M |
 | 132 | Margin numbers of the repealed circulars that no ordinance takes over — **done** (`tools/concordance.py`: 9 of 2015/2's untabled margin numbers are carried all the same, 41 dropped) | L |
-| 133 | Ordinance rules without a delegation that covers them | M |
-| 134 | Abbreviations used before they are introduced | S |
+| 133 | Ordinance rules without a delegation that covers them — **done** (`results/finma-bases.csv`; 3 of 101 ingress bases give no rule-making power; finding RelV-FINMA-Ingress-BankV-35-4) | M |
+| 134 | Abbreviations used before they are introduced — **done** (`tools/textchecks.py`; 3, all from later amendments) | S |
 | 135 | Deadlines in the 2027 texts that have already passed | S |
 | 136 | Second readings of the new findings (`data/verify/`) | S |
 | 137 | Findings in a form suited to the publishers' correction channels | S |

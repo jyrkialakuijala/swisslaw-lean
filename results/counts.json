@@ -389,10 +389,10 @@
     "imprecise": 3
   },
   "finmaTasks": {
-    "clauses": 141,
-    "namedByOrdinance": 84,
-    "circularOnly": 25,
-    "neither": 32
+    "clauses": 153,
+    "namedByOrdinance": 91,
+    "circularOnly": 27,
+    "neither": 35
   },
   "upcoming": {
     "date": "2027-01-01",
@@ -404,11 +404,11 @@
     "formalizedChanged": 18,
     "formalizedChangedAhead": 17,
     "tasks": {
-      "clauses": 144,
-      "namedByOrdinance": 90,
-      "circularOnly": 8,
-      "wholeActOnly": 22,
-      "neither": 24
+      "clauses": 156,
+      "namedByOrdinance": 97,
+      "circularOnly": 9,
+      "wholeActOnly": 23,
+      "neither": 27
     }
   },
   "upcoming2029": {
@@ -424,11 +424,11 @@
     "formalizedChanged": 5,
     "formalizedChangedAhead": 0,
     "tasks": {
-      "clauses": 145,
-      "namedByOrdinance": 91,
-      "circularOnly": 8,
-      "wholeActOnly": 22,
-      "neither": 24
+      "clauses": 157,
+      "namedByOrdinance": 98,
+      "circularOnly": 9,
+      "wholeActOnly": 23,
+      "neither": 27
     }
   },
   "findings": {
@@ -442,12 +442,12 @@
     "mechanical": {
       "reference": 9,
       "numbering": 19,
-      "wording": 35,
+      "wording": 38,
       "logic": 0,
       "outdated": 20
     },
     "reading": {
-      "reference": 1,
+      "reference": 2,
       "numbering": 0,
       "wording": 4,
       "logic": 5,

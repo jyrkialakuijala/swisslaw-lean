@@ -1694,18 +1694,18 @@
  ],
  "tasks": {
   "now": {
-   "clauses": 141,
-   "namedByOrdinance": 84,
-   "circularOnly": 25,
+   "clauses": 153,
+   "namedByOrdinance": 91,
+   "circularOnly": 27,
    "wholeActOnly": 0,
-   "neither": 32
+   "neither": 35
   },
   "then": {
-   "clauses": 144,
-   "namedByOrdinance": 90,
-   "circularOnly": 8,
-   "wholeActOnly": 22,
-   "neither": 24
+   "clauses": 156,
+   "namedByOrdinance": 97,
+   "circularOnly": 9,
+   "wholeActOnly": 23,
+   "neither": 27
   },
   "moves": [
    {
@@ -1887,6 +1887,16 @@
      "LiqV-FINMA"
     ],
     "sentence": "Die FINMA regelt: die Konsolidierungsebene, für welche die Ermittlungs- und Überwachungspflicht gilt;"
+   },
+   {
+    "act": "LiqV",
+    "site": "17a/5",
+    "now": "circular",
+    "then": "wholeAct",
+    "by": [
+     "LiqV-FINMA"
+    ],
+    "sentence": "Die FINMA kann zudem Anforderungen an die Erfüllung der LCR in wesentlichen Fremdwährungen festlegen, falls dies zur Umsetzung anerkannter internationaler Standards notwendig ist."
    },
    {
     "act": "LiqV",

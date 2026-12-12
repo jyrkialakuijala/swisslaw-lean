@@ -545,5 +545,14 @@
   "site": "20/1/a",
   "summary": "FINMA-GebV Art. 20 Abs. 1 Bst. a, b and g (unchanged since 2013, in force and from 2027) set the base levy of fund management companies, self-managed SICAVs and managers of collective assets by gross income: 20 000 francs «von mindestens 50 Millionen Franken», 10 000 «zwischen 5 Millionen und 50 Millionen Franken», 5000 «von weniger als 5 Millionen Franken». The French and Italian also say between. Read with both ends, an income of exactly 50 million falls in two bands; read without them, exactly 5 million in none. Only the half-open reading gives every income one band (`FINMAG.FeeSchedule.fund_only_halfOpen`). Reasoning settles it (the express «mindestens 50 Millionen» displaces the loose upper end of «zwischen»), the text does not. Art. 19a Abs. 1 Bst. a writes such a scale unambiguously in German («über 50 Millionen», «25–50 Millionen», «weniger als 25 Millionen»), though its French and Italian say between and must be read with both ends; for central counterparties (Bst. b) the upper band starts at 50 million exactly, for exchanges (Bst. a) only above it.",
   "theorem": "FINMAG.FeeSchedule.fund_only_halfOpen"
+ },
+ {
+  "id": "RelV-FINMA-Ingress-BankV-35-4",
+  "family": "reference",
+  "basis": "reading",
+  "act": "RelV-FINMA",
+  "site": "Ingress",
+  "summary": "The ingress of the RelV-FINMA (in force since 1 January 2020) names BankV Art. 35 Abs. 4 among its bases («gestützt auf … die Artikel 27 Absatz 1, 31 Absatz 2, 32 Absatz 2, 35 Absatz 4, 36 Absatz 3, 37 und 42 der Bankenverordnung»). That paragraph gives FINMA no power to make rules, only a power for the single case: «Die FINMA kann in begründeten Fällen die Erstellung einer Teilkonzernrechnung und deren Offenlegung verlangen». And no provision of the ordinance uses it: none of its German, French or Italian texts mentions a Teilkonzernrechnung (sub-group accounts), and its articles cite BankV articles only at Art. 26 and 34 (besides Anhang 1 and 3). FINMA's consultation draft of March 2019 already had the same ingress and no such rule, and neither the explanatory report nor FINMA-RS 2020/1 mentions sub-group accounts: the basis was superfluous from the start. Of the 101 bases the ingresses of FINMA ordinances name, 87 hold a delegation to FINMA, three are in an article that does, four apply another act «sinngemäss», and four are outside the project; besides this one, KAG Art. 128 Abs. 2 (KKV-FINMA) is repealed (finding KKV-FINMA-Ingress-to-KAG-128-2), and KAG Art. 138 Abs. 3 («abweichende Verfügungen und Anordnungen», InsV-FINMA) is the act's usual power for bankruptcy proceedings.",
+  "theorem": "Gen.FinmaTasks.ingress_without_delegation"
  }
 ]

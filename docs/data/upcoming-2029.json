@@ -273,18 +273,18 @@
  ],
  "tasks": {
   "now": {
-   "clauses": 144,
-   "namedByOrdinance": 90,
-   "circularOnly": 8,
-   "wholeActOnly": 22,
-   "neither": 24
+   "clauses": 156,
+   "namedByOrdinance": 97,
+   "circularOnly": 9,
+   "wholeActOnly": 23,
+   "neither": 27
   },
   "then": {
-   "clauses": 145,
-   "namedByOrdinance": 91,
-   "circularOnly": 8,
-   "wholeActOnly": 22,
-   "neither": 24
+   "clauses": 157,
+   "namedByOrdinance": 98,
+   "circularOnly": 9,
+   "wholeActOnly": 23,
+   "neither": 27
   },
   "moves": [
    {

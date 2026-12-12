@@ -758,6 +758,19 @@ neither. A paragraph neither names is no error: a text may rest on it without
 naming it, or FINMA may not use a power at all. The staff ordinance is left
 out of this map: what it asks FINMA to make are internal staff regulations.
 
+The converse question asks whether every FINMA ordinance rests on a delegation.
+[results/finma-bases.csv](results/finma-bases.csv) classifies each of the 101
+provisions the ingresses of FINMA ordinances name. 87 hold a delegation to
+FINMA, three sit in an article that holds one, four apply another act
+«sinngemäss», and four are in acts outside the project. Every basis line of an
+article names an act its ordinance's ingress names too. Three bases give FINMA
+no power to make rules: KAG Art. 128 Abs. 2 (KKV-FINMA) is repealed; KAG
+Art. 138 Abs. 3 (InsV-FINMA) is the usual power for orders in bankruptcy; and
+BankV Art. 35 Abs. 4 (RelV-FINMA) is a power to demand sub-group accounts in
+the single case, which no provision of the ordinance uses (finding
+RelV-FINMA-Ingress-BankV-35-4). The kernel checks the list
+(`SwissLaw.Gen.FinmaTasks.ingress_without_delegation`).
+
 The 32 circulars in force are read from FINMA's PDFs
 (`tools/fetch_finma.py`, `tools/circulars.py`). Only their numbers, titles,
 dates, stated legal bases and citations are kept, in

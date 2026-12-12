@@ -55,6 +55,10 @@ DETECTORS = {
               "(tools/textchecks.py).",
     "split": "Split participle: a space divides a participle («fällig werden den Beträge»); the official PDF "
              "tells whether the print has it (tools/textchecks.py).",
+    "abbreviation": "Abbreviation before its introduction: the act writes an abbreviation («BankV») in a "
+                    "provision before the one that introduces it with the long form («Bankenverordnung vom "
+                    "30. April 2014 (BankV)»), mostly because the earlier provision was inserted later "
+                    "(tools/textchecks.py).",
     "quantity": "Amounts differ across languages: a percentage or a sum in francs in one version is another "
                 "in the other version, in the same subdivision (tools/textchecks.py).",
 }
