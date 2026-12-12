@@ -89,6 +89,9 @@ def segment(elem):
         return None  # an article with a single, unnumbered paragraph
     m = re.match(r"(?:para|lbl)_(.+)", last)
     if m:
+        if last.startswith("lbl_") and re.match(r"\s*\d+\.\d", own_num(elem) or ""):
+            # A decimal outline «1.1.2» (PfV Art. 20): keep the dots, it is no «Abs. 112».
+            return m.group(1).replace("_", ".")
         return m.group(1).replace("_", "")
     return None
 
@@ -437,7 +440,7 @@ ACT_WORD = (r"(?:Gesetz|Gesetzes|Rechts|Schlusstitels|Übergangsbestimmungen|Reg
 # An article, paragraph or other word after «des/der» is no act: «Artikel 68 Absatz 1 der
 # Positionsklasse Banken».
 OTHER_ACT = re.compile(r"^\s*,?\s*(?:(?:des|der|vom|im|in der|in dem|gemäss dem|gemäss der)\s+(?!vorliegenden)"
-                       r"(?:[a-zäöü]+\s+)?(?:[A-ZÄÖÜ][a-zäöüß]*-\s+(?:und|oder)\s+)?"
+                       r"(?:(?:[a-zäöü]+|Schweizerischen)\s+)?(?:[A-ZÄÖÜ][a-zäöüß]*-\s+(?:und|oder)\s+)?"
                        r"(?=" + ACT_NAME + "|" + ACT_WORD + r")"
                        r"|(?=" + ACT_NAME + r"))")
 # «… des neuen Rechts» in a transitional provision: the citing act as amended.

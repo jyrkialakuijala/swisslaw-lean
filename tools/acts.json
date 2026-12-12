@@ -35,5 +35,8 @@
   {"abbrev": "APV-FINMA",     "sr": "956.161.1",  "eli": "2024/643",         "version": "2025-04-04", "title": "Aufsichtsprüfverordnung FINMA"},
   {"abbrev": "DatV-FINMA",    "sr": "956.124",    "eli": "2023/264",         "version": "2023-09-01", "title": "Datenverordnung FINMA"},
   {"abbrev": "PDV-FINMA",     "sr": "956.126",    "eli": "2021/552",         "version": "2021-10-01", "title": "Personaldatenverordnung FINMA"},
-  {"abbrev": "AVO-FINMA",     "sr": "961.011.1",  "eli": "2024/377",         "version": "2024-09-01", "title": "Versicherungsaufsichtsverordnung FINMA"}
+  {"abbrev": "AVO-FINMA",     "sr": "961.011.1",  "eli": "2024/377",         "version": "2024-09-01", "title": "Versicherungsaufsichtsverordnung FINMA"},
+  {"abbrev": "PfG",           "sr": "211.423.4",  "eli": "47/109_113_57",    "version": "2023-01-01", "title": "Pfandbriefgesetz"},
+  {"abbrev": "PfV",           "sr": "211.423.41", "eli": "47/121_125_70",    "version": "2025-01-01", "title": "Pfandbriefverordnung"},
+  {"abbrev": "BEG",           "sr": "957.1",      "eli": "2009/450",         "version": "2026-10-01", "title": "Bucheffektengesetz"}
 ]

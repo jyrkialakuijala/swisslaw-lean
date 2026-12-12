@@ -4513,4 +4513,98 @@ def AVO_FINMAOverrides : List Override := [
 /-- The overrides of the AVO-FINMA whose target is not a provision in force: exactly these. -/
 theorem AVO_FINMA_overrides : badOverrides AVO_FINMA.act AVO_FINMAOverrides = [] := by decide +kernel
 
+/-- The rules of the PfG articles the meaning layer cites. -/
+def PfG : List ArticleNorms := [
+  { art := "2", norms := [
+      { path := "1", kind := .effect, quote := "Zur Ausübung des Rechtes der Pfandbriefausgabe ist die Ermächtigung des Bundesrates nötig.", modelled := false, models := [] },
+      { path := "2", kind := .duty, quote := "Um die Ermächtigung zu erhalten, muss die Zentrale als Aktiengesellschaft oder Genossenschaft errichtet sein, mindestens fünf Mitglieder zählen, über ein einbezahltes Grund- oder Stammkapital von …", modelled := true, models := ["SwissLaw.PfG.Pfandbrief"] }] },
+  { art := "4", norms := [
+      { path := "1", kind := .effect, quote := "Das Recht, Mitglied der Pfandbriefzentrale der übrigen Banken zu sein, hat jede Kreditanstalt, die ihren Hauptsitz in der Schweiz hat und deren Aktiven nach der letzten, entsprechend den Vorschriften …", modelled := true, models := ["SwissLaw.PfG.Pfandbrief"] },
+      { path := "2", kind := .effect, quote := "Als im inländischen Bodenkreditgeschäft erworbene Forderungen gelten inländische Grundpfandforderungen und inländische Pfandbriefe, ferner durch Faustpfand gesicherte Darlehen mit festen Schuldsummen …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Es steht der Pfandbriefzentrale frei, andere Kreditanstalten, sofern sie ihre Hauptniederlassung in der Schweiz haben, als Mitglieder aufzunehmen.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Die Aufnahmebedingungen werden im übrigen durch die Statuten der Zentrale geregelt.", modelled := false, models := [] }] },
+  { art := "10", norms := [
+      { path := "", kind := .permission, quote := "Die Pfandbriefzentralen dürfen Pfandbriefe nur in solcher Höhe ausgeben, dass der Betrag aller bilanzmässigen Schuldverpflichtungen, einschliesslich der Pfandbriefe, das Fünfzigfache des …", modelled := true, models := ["SwissLaw.PfG.Pfandbrief"] }] },
+  { art := "19", norms := [
+      { path := "1", kind := .duty, quote := "Die Darlehen der Pfandbriefzentralen an ihre Mitglieder und die darauf ausstehenden Zinsen müssen jederzeit durch Grundpfand- oder Faustpfandforderungen der Mitglieder an ihre Schuldner gedeckt sein, …", modelled := true, models := ["SwissLaw.PfG.Pfandbrief"] },
+      { path := "2", kind := .duty, quote := "Die Grundpfänder dieser Forderungen müssen in der Schweiz gelegen sein, die Faustpfänder in inländischen Grundpfandforderungen oder Pfandbriefen bestehen.", modelled := false, models := [] }] },
+  { art := "25", norms := [
+      { path := "1", kind := .permission, quote := "Ist die vorgeschriebene Deckung nicht vollständig vorhanden und lässt sich der Mangel nicht sofort beheben, so ist die Deckung durch an der Börse zugelassene Schuldverschreibungen des Bundes, der …", modelled := true, models := ["SwissLaw.PfG.Pfandbrief"] },
+      { path := "2", kind := .fiction, quote := "Die Artikel 14–23 gelten auch für die Ergänzung der Deckung.", modelled := false, models := [] }] },
+  { art := "26", norms := [
+      { path := "1", kind := .duty, quote := "Kreditanstalten, die nicht Mitglieder einer Pfandbriefzentrale sind, aber Darlehen beziehen wollen, müssen der Pfandbriefzentrale als Pfandbriefdeckung geeignet befundene Grundpfandforderungen und …", modelled := true, models := ["SwissLaw.PfG.Pfandbrief"] },
+      { path := "2", kind := .effect, quote := "Die Pfandbriefzentrale hat die ihr abgelieferten Deckungswerte in ihr Pfandregister einzutragen.", modelled := false, models := [] }] },
+  { art := "34", norms := [
+      { path := "1", kind := .effect, quote := "die auf Grundstücken mit überwiegend landwirtschaftlicher oder forstwirtschaftlicher Nutzung haftenden Grundpfandforderungen bis zu höchstens fünf Sechsteln des Ertragswertes, sofern eine solche …", modelled := true, models := ["SwissLaw.PfG.Pfandbrief"] },
+      { path := "2", kind := .effect, quote := "die auf andern Grundstücken haftenden Grundpfandforderungen bis zu höchstens zwei Dritteln des Verkehrswertes.", modelled := true, models := ["SwissLaw.PfG.Pfandbrief"] }] }
+]
+
+/-- Every subdivision in force of these articles has exactly one entry. -/
+theorem PfG_covers : covers PfG.act PfG = true := by decide +kernel
+
+/-- 8 of the 15 entries are read by a formal model. -/
+theorem PfG_modelled : modelledCount PfG = 8 ∧ normCount PfG = 15 := by decide +kernel
+
+/-- The rules of the PfV articles the meaning layer cites. -/
+def PfV : List ArticleNorms := [
+  { art := "14b", norms := [
+      { path := "1", kind := .duty, quote := "Der Nominalwert der Darlehensdeckung der Mitglieder muss jederzeit mindestens 110 Prozent des Nominalwerts der Darlehen der Pfandbriefzentralen betragen. Sind Grundpfandforderungen im Deckungsstock …", modelled := true, models := ["SwissLaw.PfG.Pfandbrief"] },
+      { path := "2", kind := .duty, quote := "Der unter Berücksichtigung der Belehnungsgrenzen anrechenbare Wert der Darlehensdeckung muss jederzeit mindestens 108 Prozent des Nominalwerts der Darlehen der Pfandbriefzentralen betragen. Die …", modelled := true, models := ["SwissLaw.PfG.Pfandbrief"] }] },
+  { art := "15", norms := [
+      { path := "1", kind := .effect, quote := "Wird in die Deckung eine Forderung mit vorgehenden Pfandrechten (Art. 34 des Gesetzes) eingelegt, so kommt die nachgehende Forderung nur mit einem Abzug von 15 Prozent des Vorganges als Deckung in …", modelled := true, models := ["SwissLaw.PfG.Pfandbrief"] },
+      { path := "2", kind := .effect, quote := "Bestehen neben der als Deckung dienenden Forderung im gleichen Range weitere Forderungen, so ist der Deckungswert innerhalb der betreffenden Pfandstelle ebenfalls um 15 Prozent dieser …", modelled := true, models := ["SwissLaw.PfG.Pfandbrief"] }] },
+  { art := "18", norms := [
+      { path := "1", kind := .duty, quote := "Die beiden Pfandbriefzentralen haben drei Zwischenbilanzen auf die ersten drei Vierteljahresenden des Geschäftsjahres aufzustellen und zur Verfügung von Interessenten zu halten. Eine solche Bilanz …", modelled := false, models := [] },
+      { path := "1/1", kind := .duty, quote := "Aktiven", modelled := false, models := [] },
+      { path := "1/1.1", kind := .duty, quote := "Pfandbriefdeckung:", modelled := false, models := [] },
+      { path := "1/1.1.1", kind := .duty, quote := "Darlehen an Mitglieder", modelled := false, models := [] },
+      { path := "1/1.1.2", kind := .duty, quote := "Darlehen an Nichtmitglieder", modelled := false, models := [] },
+      { path := "1/1.1.3", kind := .duty, quote := "Schuldverschreibungen des Bundes, der Kantone und der Gemeinden", modelled := false, models := [] },
+      { path := "1/1.1.4", kind := .duty, quote := "Geld", modelled := false, models := [] },
+      { path := "1/1.1.5", kind := .duty, quote := "Gülten", modelled := false, models := [] },
+      { path := "1/1.2", kind := .duty, quote := "Freie Aktiven:", modelled := false, models := [] },
+      { path := "1/1.2.1", kind := .duty, quote := "Hypothekaranlagen (andere Gülten, Schuldbriefe, Grundpfandverschreibungen)", modelled := false, models := [] },
+      { path := "1/1.2.2", kind := .duty, quote := "Bei der SNB repofähige Effekten", modelled := false, models := [] },
+      { path := "1/1.2.3", kind := .duty, quote := "Eigene Pfandbriefe", modelled := false, models := [] },
+      { path := "1/1.2.4", kind := .duty, quote := "Obligationen Inland", modelled := false, models := [] },
+      { path := "1/1.2.5", kind := .duty, quote := "Bankendebitoren auf Sicht", modelled := false, models := [] },
+      { path := "1/1.2.6", kind := .duty, quote := "Bankendebitoren auf Zeit", modelled := false, models := [] },
+      { path := "1/1.2.7", kind := .duty, quote := "Kassa, Giroguthaben", modelled := false, models := [] },
+      { path := "1/1.2.8", kind := .duty, quote := "Eigene Liegenschaften", modelled := false, models := [] },
+      { path := "1/1.2.9", kind := .duty, quote := "Zu tilgende Emissionskosten", modelled := false, models := [] },
+      { path := "1/1.2.10", kind := .duty, quote := "Sonstige Aktiven", modelled := false, models := [] },
+      { path := "1/1.3", kind := .duty, quote := "Nicht einbezahltes Aktien- oder Genossenschaftskapital", modelled := false, models := [] },
+      { path := "1/1.4", kind := .duty, quote := "Verlustvortrag", modelled := false, models := [] },
+      { path := "1/1.5", kind := .duty, quote := "Bilanzsumme", modelled := false, models := [] },
+      { path := "1/2", kind := .duty, quote := "Passiven", modelled := false, models := [] },
+      { path := "1/2.1", kind := .duty, quote := "Fremdkapital:", modelled := false, models := [] },
+      { path := "1/2.1.1", kind := .duty, quote := "Pfandbriefanleihen", modelled := false, models := [] },
+      { path := "1/2.1.2", kind := .duty, quote := "Bankenkreditoren auf Sicht", modelled := false, models := [] },
+      { path := "1/2.1.3", kind := .duty, quote := "Bankenkreditoren auf Zeit", modelled := false, models := [] },
+      { path := "1/2.1.4", kind := .duty, quote := "Sonstige Passiven", modelled := false, models := [] },
+      { path := "1/2.2", kind := .duty, quote := "Eigenkapital:", modelled := false, models := [] },
+      { path := "1/2.2.1", kind := .duty, quote := "Aktien- oder Genossenschaftskapital", modelled := false, models := [] },
+      { path := "1/2.2.2", kind := .duty, quote := "Ordentliche Reserve", modelled := false, models := [] },
+      { path := "1/2.2.3", kind := .duty, quote := "Andere Reserven", modelled := false, models := [] },
+      { path := "1/2.2.4", kind := .duty, quote := "Gewinnvortrag", modelled := false, models := [] },
+      { path := "1/2.3", kind := .duty, quote := "Bilanzsumme", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Zum Eigenkapital im Sinne von Artikel 10 des Gesetzes gehören, ausser dem einbezahlten Aktien- oder Genossenschaftskapital, den ausgewiesenen Reserven und dem Aktivsaldo, 75 Prozent des nicht …", modelled := true, models := ["SwissLaw.PfG.Pfandbrief"] },
+      { path := "2bis", kind := .effect, quote := "und 2ter …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Jeder Zwischenbilanz ist beizufügen: die Summe der Jahreszinslast der Pfandbriefe und des Jahreszinsertrages der Pfandbriefdeckung sowie das Verhältnis des Eigenkapitals zum gesamten Fremdkapital.", modelled := false, models := [] }] }
+]
+
+/-- Every subdivision in force of these articles has exactly one entry. -/
+theorem PfV_covers : covers PfV.act PfV = true := by decide +kernel
+
+/-- 5 of the 41 entries are read by a formal model. -/
+theorem PfV_modelled : modelledCount PfV = 5 ∧ normCount PfV = 41 := by decide +kernel
+
+/-- Relations the BEG states between its provisions. -/
+def BEGOverrides : List Override := [
+  { site := "17/5", kind := .reserves, art := "21", path := "" }
+]
+
+/-- The overrides of the BEG whose target is not a provision in force: exactly these. -/
+theorem BEG_overrides : badOverrides BEG.act BEGOverrides = [] := by decide +kernel
+
 end SwissLaw.Gen.Norms

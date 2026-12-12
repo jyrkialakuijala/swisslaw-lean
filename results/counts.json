@@ -1,14 +1,14 @@
 {
-  "acts": 37,
-  "articles": 3208,
-  "subdivisions": 13087,
-  "internalCitations": 1842,
-  "externalCitations": 1929,
-  "externalCitationsActIdentified": 1864,
-  "citationsIntoFormalizedActs": 1383,
-  "delegations": 1387,
-  "definedTerms": 62,
-  "amendmentEvents": 1376,
+  "acts": 40,
+  "articles": 3333,
+  "subdivisions": 13448,
+  "internalCitations": 1870,
+  "externalCitations": 1976,
+  "externalCitationsActIdentified": 1893,
+  "citationsIntoFormalizedActs": 1406,
+  "delegations": 1390,
+  "definedTerms": 67,
+  "amendmentEvents": 1458,
   "coverage": {
     "BV": {
       "modelled": 291,
@@ -157,6 +157,18 @@
     "AVO-FINMA": {
       "modelled": 0,
       "inForce": 457
+    },
+    "PfG": {
+      "modelled": 8,
+      "inForce": 90
+    },
+    "PfV": {
+      "modelled": 5,
+      "inForce": 140
+    },
+    "BEG": {
+      "modelled": 0,
+      "inForce": 169
     }
   },
   "scrutiny": {
@@ -344,6 +356,21 @@
       "formalized": 0,
       "readForFinding": 0,
       "mechanicalOnly": 457
+    },
+    "PfG": {
+      "formalized": 8,
+      "readForFinding": 0,
+      "mechanicalOnly": 82
+    },
+    "PfV": {
+      "formalized": 5,
+      "readForFinding": 0,
+      "mechanicalOnly": 135
+    },
+    "BEG": {
+      "formalized": 0,
+      "readForFinding": 0,
+      "mechanicalOnly": 169
     }
   },
   "circulars": {
@@ -397,7 +424,7 @@
   },
   "findings": {
     "proved": {
-      "reference": 17,
+      "reference": 18,
       "numbering": 0,
       "wording": 3,
       "logic": 45,
@@ -405,7 +432,7 @@
     },
     "mechanical": {
       "reference": 7,
-      "numbering": 16,
+      "numbering": 18,
       "wording": 6,
       "logic": 0,
       "outdated": 20

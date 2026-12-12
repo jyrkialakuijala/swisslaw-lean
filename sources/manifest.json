@@ -368,5 +368,35 @@
   "file": "SR-961.011.1-AVO-FINMA-de-20240901.txt",
   "sha256": "70c567a593a134b2be6ffea62a239b91571bb0c8d3f4797b5a338b1f672a966d",
   "xmlSha256": "c1fbd582065362cebe590c9f3f9770401f11042dcd507d7d7e816f86b93f69e7"
+ },
+ {
+  "abbrev": "PfG",
+  "sr": "211.423.4",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/47/109_113_57",
+  "version": "2023-01-01",
+  "language": "de",
+  "file": "SR-211.423.4-PfG-de-20230101.txt",
+  "sha256": "688be9fe9c56ab9bd5b15ac0d694e82f21a64733078237608b1dc2118cf2ad86",
+  "xmlSha256": "87f2523dc672b77a37bc52169764c23c21d7a8464d3695d29860b5ecd2352607"
+ },
+ {
+  "abbrev": "PfV",
+  "sr": "211.423.41",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/47/121_125_70",
+  "version": "2025-01-01",
+  "language": "de",
+  "file": "SR-211.423.41-PfV-de-20250101.txt",
+  "sha256": "95beaca5563658277f119d18082e5a6299e35e7f79b0cd41e0cff156fe74eafb",
+  "xmlSha256": "fb36ef83c80c5789b545be2f022ef83ef833396b1ba3b9f1ad5d4f51fa76d49e"
+ },
+ {
+  "abbrev": "BEG",
+  "sr": "957.1",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/2009/450",
+  "version": "2026-10-01",
+  "language": "de",
+  "file": "SR-957.1-BEG-de-20261001.txt",
+  "sha256": "729912ba4b3a859ef8253805d736a43441b8009302035e03db737298b5f1d924",
+  "xmlSha256": "777a72a7364e513f69d346390bd8398a5c1f1f23298c18b893d68bbba20b5647"
  }
 ]

@@ -1840,3 +1840,31 @@
 {"act": "AVO-FINMA", "site": "55", "text": "Artikel 40, 41 und 52–54", "art": "52", "path": "", "fault": null}
 {"act": "AVO-FINMA", "site": "55", "text": "Artikel 40, 41 und 52–54", "art": "54", "path": "", "fault": null}
 {"act": "AVO-FINMA", "site": "72", "text": "Artikel 85", "art": "85", "path": "", "fault": null}
+{"act": "PfG", "site": "5/2/a", "text": "Artikeln 11 und 12", "art": "11", "path": "", "fault": null}
+{"act": "PfG", "site": "5/2/a", "text": "Artikeln 11 und 12", "art": "12", "path": "", "fault": null}
+{"act": "PfG", "site": "6/2", "text": "Artikeln 11 und 12", "art": "11", "path": "", "fault": null}
+{"act": "PfG", "site": "6/2", "text": "Artikeln 11 und 12", "art": "12", "path": "", "fault": null}
+{"act": "PfG", "site": "11/1", "text": "Artikel 19", "art": "19", "path": "", "fault": null}
+{"act": "PfG", "site": "11/2", "text": "Artikel 26", "art": "26", "path": "", "fault": null}
+{"act": "PfG", "site": "14", "text": "Artikeln 11 und 12", "art": "11", "path": "", "fault": null}
+{"act": "PfG", "site": "14", "text": "Artikeln 11 und 12", "art": "12", "path": "", "fault": null}
+{"act": "PfG", "site": "14", "text": "Artikel 5 Ziffer 2", "art": "5", "path": "2", "fault": null}
+{"act": "PfG", "site": "25/2", "text": "Artikel 14–23", "art": "14", "path": "", "fault": null}
+{"act": "PfG", "site": "25/2", "text": "Artikel 14–23", "art": "23", "path": "", "fault": null}
+{"act": "PfG", "site": "27", "text": "Artikel 42", "art": "42", "path": "", "fault": null}
+{"act": "PfG", "site": "31", "text": "Artikel 26", "art": "26", "path": "", "fault": null}
+{"act": "PfG", "site": "35", "text": "Artikel 32", "art": "32", "path": "", "fault": null}
+{"act": "PfG", "site": "46/1/a", "text": "Artikel 10", "art": "10", "path": "", "fault": null}
+{"act": "PfV", "site": "21b", "text": "Artikel 21a", "art": "21a", "path": "", "fault": null}
+{"act": "BEG", "site": "2/1bis", "text": "Artikel 31 Absatz 2", "art": "31", "path": "2", "fault": null}
+{"act": "BEG", "site": "2/1bis", "text": "Artikel 31 Absatz 1", "art": "31", "path": "1", "fault": null}
+{"act": "BEG", "site": "8/1/b", "text": "Artikel 7 Absatz 2", "art": "7", "path": "2", "fault": null}
+{"act": "BEG", "site": "12/1/b", "text": "Artikel 21", "art": "21", "path": "", "fault": null}
+{"act": "BEG", "site": "17/5", "text": "Artikel 21", "art": "21", "path": "", "fault": null}
+{"act": "BEG", "site": "23/3", "text": "Artikel 31", "art": "31", "path": "", "fault": null}
+{"act": "BEG", "site": "26/2", "text": "Artikel 25 Absatz 2", "art": "25", "path": "2", "fault": null}
+{"act": "BEG", "site": "29/1", "text": "Artikel 24, 25 oder 26", "art": "24", "path": "", "fault": null}
+{"act": "BEG", "site": "29/1", "text": "Artikel 24, 25 oder 26", "art": "25", "path": "", "fault": null}
+{"act": "BEG", "site": "29/1", "text": "Artikel 24, 25 oder 26", "art": "26", "path": "", "fault": null}
+{"act": "BEG", "site": "29/5", "text": "Artikel 28", "art": "28", "path": "", "fault": null}
+{"act": "BEG", "site": "30/2", "text": "Artikel 25 Absatz 1", "art": "25", "path": "1", "fault": null}

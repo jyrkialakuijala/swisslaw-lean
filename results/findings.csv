@@ -63,6 +63,7 @@ FINMA-GebV-3/1/a-to-FINMAG-15-2/a,reference,proved,FINMA-GebV,3/1/a,«Art. 15 Ab
 FINMA-GebV-3/1/abis-to-FINMAG-15-2/a,reference,proved,FINMA-GebV,3/1/abis,«Art. 15 Abs. 2 Bst. a» cites Art. 15 Abs. 2 Bst. a FINMAG: the provision cited is repealed.,Gen.CrossRefs.intoFINMAG_faults
 FINIV-90-to-BankG-24-,reference,proved,FINIV,90,«Artikel 24» cites Art. 24 BankG: the provision cited is repealed.,Gen.CrossRefs.intoBankG_faults
 ABV-FINMA-2/3-to-BankG-23sexies-,reference,proved,ABV-FINMA,2/3,«Artikel 23sexies» cites Art. 23sexies BankG: the provision cited is repealed.,Gen.CrossRefs.intoBankG_faults
+PfG-3-to-BankG-3-4,reference,proved,PfG,3,«Artikel 3 Absatz 4» cites Art. 3 Abs. 4 BankG: the provision cited is repealed.,Gen.CrossRefs.intoBankG_faults
 GwV-1/ater/2-to-GwG-2-3quater,reference,proved,GwV,1/ater/2,«Artikel 2 Absatz 3quater» cites Art. 2 Abs. 3quater GwG: the article has no such subdivision.,Gen.CrossRefs.intoGwG_faults
 FIDLEV-105/4-to-KAG-24-2,reference,proved,FIDLEV,105/4,«Artikel 24 Absatz 2 und Artikel 120 Absatz 4» cites Art. 24 Abs. 2 KAG: the article has no such subdivision.,Gen.CrossRefs.intoKAG_faults
 FIDLEV-106/4-to-KAG-24-2,reference,proved,FIDLEV,106/4,«Artikel 24 Absatz 2 und Artikel 120 Absatz 4» cites Art. 24 Abs. 2 KAG: the article has no such subdivision.,Gen.CrossRefs.intoKAG_faults
@@ -109,6 +110,8 @@ FinfraV-98-ITA-structure,numbering,mechanical,FinfraV,98,The Italian version of 
 FinfraV-99-ITA-structure,numbering,mechanical,FinfraV,99,The Italian version of Art. 99 is structured differently from the German one: 1 missing; 1/a missing; 1/b missing; 2 missing; 2/a missing; 2/b missing; ….,
 ABV-FINMA-11-ITA-structure,numbering,mechanical,ABV-FINMA,11,The Italian version of Art. 11 is structured differently from the German one: 1 only.,
 ABV-FINMA-14-ITA-structure,numbering,mechanical,ABV-FINMA,14,The Italian version of Art. 14 is structured differently from the German one: a missing; b missing; c missing; d missing; 1 only; 1/a only; ….,
+PfG-5-ITA-structure,numbering,mechanical,PfG,5,The Italian version of Art. 5 is structured differently from the German one: 4 missing.,
+PfV-11-ITA-structure,numbering,mechanical,PfV,11,The Italian version of Art. 11 is structured differently from the German one: 1/a/10 missing.,
 FINMAG-20/1-DE-doubled-gemeinden,wording,mechanical,FINMAG,20/1,"Art. 20 Abs. 1, German version: the word «Gemeinden» is doubled: «… Besteuerung durch den Bund, die Kantone und die Gemeinden Gemeinden befreit.».",
 BankV-48-FRA-doubled-la,wording,mechanical,BankV,48,"Art. 48, French version: the word «la» is doubled: «… l’art. 1b LB transférante les renvoie à la la banque ou la personne visée à l’art. 1b …».",
 BankV-45/3-ITA-doubled-banca,wording,mechanical,BankV,45/3,"Art. 45 Abs. 3, Italian version: the word «banca» is doubled: «… LBCR in vista della liquidazione di una banca banca o persona di cui all’articolo 1b LBCR si …».",

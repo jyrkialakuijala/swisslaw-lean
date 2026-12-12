@@ -119,3 +119,4 @@ import SwissLaw.Params
 import SwissLaw.DelegationBounds
 import SwissLaw.Bank
 import SwissLaw.Units
+import SwissLaw.PfG.Pfandbrief

@@ -34,7 +34,9 @@ def intoBV : List Ref := [
   { site := "KAG:Ingress", text := "Artikel 98 Absätze 1 und 2 und 122 Absatz 1", art := "122", path := "1", artIdx := 146, subIdx := some 0 },
   { site := "FinfraG:Ingress", text := "Artikel 95 und 98 Absätze 1 und 2", art := "95", path := "", artIdx := 109, subIdx := none },
   { site := "FinfraG:Ingress", text := "Artikel 95 und 98 Absätze 1 und 2", art := "98", path := "1", artIdx := 112, subIdx := some 0 },
-  { site := "FinfraG:Ingress", text := "Artikel 95 und 98 Absätze 1 und 2", art := "98", path := "2", artIdx := 112, subIdx := some 1 }
+  { site := "FinfraG:Ingress", text := "Artikel 95 und 98 Absätze 1 und 2", art := "98", path := "2", artIdx := 112, subIdx := some 1 },
+  { site := "BEG:Ingress", text := "Artikel 98 Absatz 1 und 122 Absatz 1", art := "98", path := "1", artIdx := 112, subIdx := some 0 },
+  { site := "BEG:Ingress", text := "Artikel 98 Absatz 1 und 122 Absatz 1", art := "122", path := "1", artIdx := 146, subIdx := some 0 }
 ]
 
 /-- The ones that will not resolve: exactly these. -/
@@ -292,6 +294,7 @@ def intoERV : List Ref := [
   { site := "MarV-FINMA:55/3", text := "Artikel 5 Absatz 3 Buchstabe c Ziffer 1", art := "5", path := "3/c/1", artIdx := 6, subIdx := some 10 },
   { site := "AVO-FINMA:62/2", text := "Artikel 6 Absätze 1–3", art := "6", path := "1", artIdx := 9, subIdx := some 0 },
   { site := "AVO-FINMA:62/2", text := "Artikel 6 Absätze 1–3", art := "6", path := "3", artIdx := 9, subIdx := some 10 },
+  { site := "PfV:14b/1", text := "Artikel 72d", art := "72d", path := "", artIdx := 106, subIdx := none },
   { site := "RVV-FINMA:4/1", text := "Artikel 111a Absatz 1", art := "111a", path := "1", artIdx := 169, subIdx := some 0 },
   { site := "RVV-FINMA:4/2", text := "Artikeln 31–33 und 35–40", art := "31", path := "", artIdx := 35, subIdx := none },
   { site := "RVV-FINMA:4/2", text := "Artikeln 31–33 und 35–40", art := "33", path := "", artIdx := 38, subIdx := none },
@@ -854,6 +857,9 @@ def intoFinfraG : List Ref := [
   { site := "FINMA-GebV:39b/2", text := "Artikel 159 Absatz 2", art := "159", path := "2", artIdx := 165, subIdx := some 1 },
   { site := "InsV-FINMA:2/1/d", text := "Artikel 2 Buchstabe a", art := "2", path := "a", artIdx := 1, subIdx := some 0 },
   { site := "InsV-FINMA:2/1/d", text := "Artikel 3", art := "3", path := "", artIdx := 2, subIdx := none },
+  { site := "BEG:4/2/d", text := "Artikel 61", art := "61", path := "", artIdx := 60, subIdx := none },
+  { site := "BEG:4/2/g", text := "Artikeln 73a–73f", art := "73a", path := "", artIdx := 73, subIdx := none },
+  { site := "BEG:4/2/g", text := "Artikeln 73a–73f", art := "73f", path := "", artIdx := 78, subIdx := none },
   { site := "FinfraV:1:basis", text := "(Art. 1 und 157 FinfraG)", art := "1", path := "", artIdx := 0, subIdx := none },
   { site := "FinfraV:1:basis", text := "(Art. 1 und 157 FinfraG)", art := "157", path := "", artIdx := 163, subIdx := none },
   { site := "FinfraV:2:basis", text := "(Art. 2 Bst. b und c FinfraG)", art := "2", path := "b", artIdx := 1, subIdx := some 8 },

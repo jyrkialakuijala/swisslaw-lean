@@ -29,7 +29,9 @@ def intoBV : List Ref := [
   { site := "KAG:Ingress", text := "Artikel 98 Absätze 1 und 2 und 122 Absatz 1", art := "122", path := "1", artIdx := 146, subIdx := some 0 },
   { site := "FinfraG:Ingress", text := "Artikel 95 und 98 Absätze 1 und 2", art := "95", path := "", artIdx := 109, subIdx := none },
   { site := "FinfraG:Ingress", text := "Artikel 95 und 98 Absätze 1 und 2", art := "98", path := "1", artIdx := 112, subIdx := some 0 },
-  { site := "FinfraG:Ingress", text := "Artikel 95 und 98 Absätze 1 und 2", art := "98", path := "2", artIdx := 112, subIdx := some 1 }
+  { site := "FinfraG:Ingress", text := "Artikel 95 und 98 Absätze 1 und 2", art := "98", path := "2", artIdx := 112, subIdx := some 1 },
+  { site := "BEG:Ingress", text := "Artikel 98 Absatz 1 und 122 Absatz 1", art := "98", path := "1", artIdx := 112, subIdx := some 0 },
+  { site := "BEG:Ingress", text := "Artikel 98 Absatz 1 und 122 Absatz 1", art := "122", path := "1", artIdx := 146, subIdx := some 0 }
 ]
 
 /-- The citations of the BV from other acts that do not resolve: exactly these. -/
@@ -133,6 +135,10 @@ def intoFINMAG : List Ref := [
   { site := "APV-FINMA:15", text := "Artikel 27 Absatz 2", art := "27", path := "2", artIdx := 29, subIdx := some 1 },
   { site := "APV-FINMA:25/1/a", text := "Artikel 27 Absatz 3", art := "27", path := "3", artIdx := 29, subIdx := some 2 },
   { site := "DatV-FINMA:1", text := "Artikel 1 Absatz 1", art := "1", path := "1", artIdx := 0, subIdx := some 0 },
+  { site := "PfG:38a/1", text := "Artikel 24", art := "24", path := "", artIdx := 25, subIdx := none },
+  { site := "PfG:39", text := "Artikel 33–35 und 37", art := "33", path := "", artIdx := 36, subIdx := none },
+  { site := "PfG:39", text := "Artikel 33–35 und 37", art := "35", path := "", artIdx := 39, subIdx := none },
+  { site := "PfG:39", text := "Artikel 33–35 und 37", art := "37", path := "", artIdx := 41, subIdx := none },
   { site := "FINMAG-V:Ingress", text := "Artikel 55", art := "55", path := "", artIdx := 75, subIdx := none },
   { site := "FINMA-GebV:Ingress", text := "Artikel 15 und 55", art := "15", path := "", artIdx := 15, subIdx := none },
   { site := "FINMA-GebV:Ingress", text := "Artikel 15 und 55", art := "55", path := "", artIdx := 75, subIdx := none },
@@ -312,6 +318,9 @@ def intoBankG : List Ref := [
   { site := "APV-FINMA:27", text := "Artikeln 3b–3g", art := "3g", path := "", artIdx := 13, subIdx := none },
   { site := "APV-FINMA:29/e", text := "Artikel 1b", art := "1b", path := "", artIdx := 2, subIdx := none },
   { site := "APV-FINMA:37/1", text := "Artikel 1b", art := "1b", path := "", artIdx := 2, subIdx := none },
+  { site := "PfG:3", text := "Artikel 3 Absatz 4", art := "3", path := "4", artIdx := 6, subIdx := some 8 },
+  { site := "PfG:42", text := "Artikel 25–37g", art := "25", path := "", artIdx := 56, subIdx := none },
+  { site := "PfG:42", text := "Artikel 25–37g", art := "37g", path := "", artIdx := 83, subIdx := none },
   { site := "BankV:2:basis", text := "(Art. 1 Abs. 1 BankG)", art := "1", path := "1", artIdx := 0, subIdx := some 0 },
   { site := "BankV:3:basis", text := "(Art. 1 Abs. 2 BankG)", art := "1", path := "2", artIdx := 0, subIdx := some 1 },
   { site := "BankV:3a:basis", text := "(Art. 2bis BankG)", art := "2bis", path := "", artIdx := 5, subIdx := none },
@@ -498,7 +507,7 @@ def intoBankG : List Ref := [
 ]
 
 /-- The citations of the BankG from other acts that do not resolve: exactly these. -/
-theorem intoBankG_faults : faults BankG.act intoBankG = [("FINIV:90", "Artikel 24", .repealed), ("ABV-FINMA:2/3", "Artikel 23sexies", .repealed)] := by decide +kernel
+theorem intoBankG_faults : faults BankG.act intoBankG = [("FINIV:90", "Artikel 24", .repealed), ("ABV-FINMA:2/3", "Artikel 23sexies", .repealed), ("PfG:3", "Artikel 3 Absatz 4", .repealed)] := by decide +kernel
 
 /-- Citations of the BankV in the other acts. -/
 def intoBankV : List Ref := [
@@ -714,6 +723,7 @@ def intoERV : List Ref := [
   { site := "MarV-FINMA:55/3", text := "Artikel 5 Absatz 3 Buchstabe c Ziffer 1", art := "5", path := "3/c/1", artIdx := 6, subIdx := some 10 },
   { site := "AVO-FINMA:62/2", text := "Artikel 6 Absätze 1–3", art := "6", path := "1", artIdx := 9, subIdx := some 0 },
   { site := "AVO-FINMA:62/2", text := "Artikel 6 Absätze 1–3", art := "6", path := "3", artIdx := 9, subIdx := some 10 },
+  { site := "PfV:14b/1", text := "Artikel 72d", art := "72d", path := "", artIdx := 106, subIdx := none },
   { site := "OffV-FINMA:Ingress", text := "Artikel 16 Absatz 3", art := "16", path := "3", artIdx := 19, subIdx := some 2 },
   { site := "HBEV-FINMA:Ingress", text := "Artikel 5 Absätze 4 und 5, 5a Absatz 2, 5b Absatz 4, 15, 20 Absatz 5, 21 Absatz 2, 23 Absatz 2, 27 Absatz 4bis, 30 Absatz 4, 31 Absatz 2 Buchstabe b und Absatz 3", art := "5", path := "4", artIdx := 6, subIdx := some 18 },
   { site := "HBEV-FINMA:Ingress", text := "Artikel 5 Absätze 4 und 5, 5a Absatz 2, 5b Absatz 4, 15, 20 Absatz 5, 21 Absatz 2, 23 Absatz 2, 27 Absatz 4bis, 30 Absatz 4, 31 Absatz 2 Buchstabe b und Absatz 3", art := "5", path := "5", artIdx := 6, subIdx := some 19 },
@@ -1239,6 +1249,8 @@ def intoFINIG : List Ref := [
   { site := "InsV-FINMA:2/1/c", text := "Artikel 52 Absatz 1", art := "52", path := "1", artIdx := 52, subIdx := some 0 },
   { site := "InsV-FINMA:20/2/a", text := "Artikel 41 Buchstabe a", art := "41", path := "a", artIdx := 41, subIdx := some 0 },
   { site := "InsV-FINMA:22/2/a", text := "Artikel 40", art := "40", path := "", artIdx := 40, subIdx := none },
+  { site := "BEG:4/2/b", text := "Artikel 41", art := "41", path := "", artIdx := 41, subIdx := none },
+  { site := "BEG:4/2/c", text := "Artikel 32", art := "32", path := "", artIdx := 31, subIdx := none },
   { site := "ERV:Ingress", text := "Artikel 46 Absatz 3 und 72", art := "46", path := "3", artIdx := 46, subIdx := some 2 },
   { site := "ERV:Ingress", text := "Artikel 46 Absatz 3 und 72", art := "72", path := "", artIdx := 73, subIdx := none },
   { site := "LiqV:Ingress", text := "Artikel 46 Absatz 3 und 72", art := "46", path := "3", artIdx := 46, subIdx := some 2 },
@@ -2282,6 +2294,9 @@ def intoFinfraG : List Ref := [
   { site := "FINMA-GebV:39b/2", text := "Artikel 159 Absatz 2", art := "159", path := "2", artIdx := 168, subIdx := some 1 },
   { site := "InsV-FINMA:2/1/d", text := "Artikel 2 Buchstabe a", art := "2", path := "a", artIdx := 1, subIdx := some 0 },
   { site := "InsV-FINMA:2/1/d", text := "Artikel 3", art := "3", path := "", artIdx := 2, subIdx := none },
+  { site := "BEG:4/2/d", text := "Artikel 61", art := "61", path := "", artIdx := 63, subIdx := none },
+  { site := "BEG:4/2/g", text := "Artikeln 73a–73f", art := "73a", path := "", artIdx := 76, subIdx := none },
+  { site := "BEG:4/2/g", text := "Artikeln 73a–73f", art := "73f", path := "", artIdx := 81, subIdx := none },
   { site := "FinfraV:1:basis", text := "(Art. 1 und 157 FinfraG)", art := "1", path := "", artIdx := 0, subIdx := none },
   { site := "FinfraV:1:basis", text := "(Art. 1 und 157 FinfraG)", art := "157", path := "", artIdx := 166, subIdx := none },
   { site := "FinfraV:2:basis", text := "(Art. 2 Bst. b und c FinfraG)", art := "2", path := "b", artIdx := 1, subIdx := some 8 },
@@ -2766,5 +2781,30 @@ def intoKreV_FINMA : List Ref := [
 
 /-- The citations of the KreV-FINMA from other acts that do not resolve: exactly these. -/
 theorem intoKreV_FINMA_faults : faults KreV_FINMA.act intoKreV_FINMA = [] := by decide +kernel
+
+/-- Citations of the PfG in the other acts. -/
+def intoPfG : List Ref := [
+  { site := "InsV-FINMA:9", text := "Artikel 40 Absatz 1 oder 40a Absatz 2", art := "40", path := "1", artIdx := 41, subIdx := some 0 },
+  { site := "InsV-FINMA:9", text := "Artikel 40 Absatz 1 oder 40a Absatz 2", art := "40a", path := "2", artIdx := 42, subIdx := some 1 },
+  { site := "InsV-FINMA:22/2/b", text := "Artikel 40a Absatz 1", art := "40a", path := "1", artIdx := 42, subIdx := some 0 },
+  { site := "InsV-FINMA:27/6", text := "Artikel 40a Absatz 3", art := "40a", path := "3", artIdx := 42, subIdx := some 2 },
+  { site := "InsV-FINMA:39/1/c", text := "Artikel 40a Absatz 2", art := "40a", path := "2", artIdx := 42, subIdx := some 1 },
+  { site := "InsV-FINMA:Ingress", text := "Artikel 42", art := "42", path := "", artIdx := 44, subIdx := none }
+]
+
+/-- The citations of the PfG from other acts that do not resolve: exactly these. -/
+theorem intoPfG_faults : faults PfG.act intoPfG = [] := by decide +kernel
+
+/-- Citations of the BEG in the other acts. -/
+def intoBEG : List Ref := [
+  { site := "BankG:37d", text := "Artikeln 17 und 18", art := "17", path := "", artIdx := 19, subIdx := none },
+  { site := "BankG:37d", text := "Artikeln 17 und 18", art := "18", path := "", artIdx := 20, subIdx := none },
+  { site := "BankG:37d", text := "Artikel 19", art := "19", path := "", artIdx := 21, subIdx := none },
+  { site := "InsV-FINMA:22/2/a", text := "Artikel 17", art := "17", path := "", artIdx := 19, subIdx := none },
+  { site := "InsV-FINMA:39/1/d", text := "Artikel 17 Absatz 3", art := "17", path := "3", artIdx := 19, subIdx := some 5 }
+]
+
+/-- The citations of the BEG from other acts that do not resolve: exactly these. -/
+theorem intoBEG_faults : faults BEG.act intoBEG = [] := by decide +kernel
 
 end SwissLaw.Gen.CrossRefs

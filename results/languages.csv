@@ -92,3 +92,8 @@ ABV-FINMA,ITA,14,1/a,subdivision only in ITA
 ABV-FINMA,ITA,14,1/b,subdivision only in ITA
 ABV-FINMA,ITA,14,1/c,subdivision only in ITA
 ABV-FINMA,ITA,14,1/d,subdivision only in ITA
+PfG,FRA,46,1/tab,subdivision missing in FRA
+PfG,ITA,5,4,subdivision missing in ITA
+PfG,ITA,46,1/tab,subdivision missing in ITA
+PfV,ITA,11,1/a/10,subdivision missing in ITA
+PfV,ITA,11,1/a/tab,subdivision only in ITA

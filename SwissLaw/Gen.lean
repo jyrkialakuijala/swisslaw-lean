@@ -36,3 +36,6 @@ import SwissLaw.Gen.APV_FINMA
 import SwissLaw.Gen.DatV_FINMA
 import SwissLaw.Gen.PDV_FINMA
 import SwissLaw.Gen.AVO_FINMA
+import SwissLaw.Gen.PfG
+import SwissLaw.Gen.PfV
+import SwissLaw.Gen.BEG
