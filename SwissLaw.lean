@@ -86,6 +86,7 @@ import SwissLaw.KAG.Diversification
 import SwissLaw.KAG.QualifiedInvestors
 import SwissLaw.LiqV.Ratios
 import SwissLaw.LiqV.RetailAllocation
+import SwissLaw.LiqV.RetailClassifiers
 import SwissLaw.LiqV.StableDeposits
 import SwissLaw.LiqV.ForeignCurrency
 import SwissLaw.LiqV.Horizon90

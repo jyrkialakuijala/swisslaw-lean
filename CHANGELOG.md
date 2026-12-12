@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Special retail funding** (`SwissLaw.LiqV.RetailClassifiers`, ROADMAP 37): five LiqV-FINMA rules that move a funding item into another outflow class or change its reported maturity.
+
 **Insurance cap across clients** (`SwissLaw.LiqV.RetailAllocation`, ROADMAP 36). Computes what `Lcr.retailLines` took as the input `withinCap`. Reading adopted: within each bucket, clients in the order given (the text sets none).
 
 **HQLA categories** (`SwissLaw.LiqV.Hqla`, ROADMAP 35). `level` decides the category of an asset; `value` applies the haircuts of Art. 15b Abs. 4 and 6. The 2027 text (Art. 15a Abs. 1 Bst. dbis, Abs. 2bis) is modelled ahead of 1 January 2027 behind `v2027`; proved `widening_2027`. The FINMA's designation of 2b assets and the requirements of Art. 15d are inputs.
