@@ -816,13 +816,20 @@ One plan comes before its basis: the HBEV-FINMA revision is to carry out ERV Art
 32 Abs. 2bis and is planned for the first quarter of 2028, but that paragraph
 enters into force on 1 January 2029.
 
-Each of the 1296 provisions the Lean modules formalize has a timeline
-(`tools/timeline.py`, [view](docs/views.html#timeline)): the amendments of its
-article from the footnotes, its wording in every cached version and in the law
-ahead, and the drafts that would change it. The day its wording in force applies
-from is exact for 143 of them (the cached versions show the change and the
-article has a single amendment in that interval) and an upper bound for the
-others; 11 change in the law ahead and 45 in the consultation draft.
+Each of the 1326 provisions the Lean modules formalize has a timeline
+(`tools/timeline.py`, [view](docs/views.html#timeline)). It shows the
+amendments from the footnotes, its wording in every cached version and in the
+law ahead, and the drafts that would change it. The footnotes are read per
+subdivision (`docs/data/history.json`: «2/c», or empty for the article as a
+whole), so a timeline lists only the amendments of the provision, of what
+contains it, or of what it contains, not those of a sibling paragraph. The day
+its wording in force applies from is exact for 146 provisions: the cached
+versions show the change and a single amendment falls in that interval. For
+the others it is an upper bound. Where no amendment concerns the provision, its
+wording is as old as the article, and the article's earliest amendment bounds
+it. This tightens 98 bounds; BV Art. 112 Abs. 1 dates from before the 2008
+vote that amended its Abs. 2–4. 23 provisions change in the law ahead and 45
+in a consultation draft.
 `SwissLaw/Gen/Timeline.lean` proves every timeline in order.
 
 «Valid on» a date: `python3 -I tools/valid_on.py --on 2027-03-01` lists, for every

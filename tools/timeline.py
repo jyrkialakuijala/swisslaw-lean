@@ -7,7 +7,8 @@ For each provision the hand-written modules formalize (their `Gen.<Act>.act.allI
 lists), the events from four sources, oldest first:
 
 * `amended`, `inserted`, `repealed`, …: the amendments the act's footnotes record for the
-  article (docs/data/history.json): adopted, in force, AS reference;
+  provision, for the article or subdivision containing it, or for a subdivision inside it
+  (docs/data/history.json, per subdivision): adopted, in force, AS reference;
 * `text`: each version of the act in the cache (the earlier ones, the one in force) and of
   the law ahead (tools/upcoming.json), with the provision's status there (absent, in force,
   repealed) and whether its wording differs from the version before;
@@ -49,6 +50,12 @@ def ldate(s):
     return f"⟨{int(y)}, {int(m)}, {int(d)}⟩"
 
 
+def concerns(ev_path, path):
+    """An amendment at `ev_path` («2/c»; empty for the article) concerns the provision at `path`."""
+    return (not ev_path or not path or ev_path == path or path.startswith(ev_path + "/")
+            or ev_path.startswith(path + "/"))
+
+
 def main():
     acts = json.loads((ROOT / "tools" / "acts.json").read_text())
     by = {a["abbrev"]: a for a in acts}
@@ -80,10 +87,17 @@ def main():
     out, rows = [], []
     for (ab, art, path), mods in sorted(modules.items()):
         now = by[ab]["version"]
-        evs = []
+        evs, seen = [], set()
         for e in events_by_art.get((ab, art), []):
-            evs.append({"date": e.get("inForce") or e.get("adopted") or "", "kind": e["kind"],
-                        "adopted": e.get("adopted", ""), "as": e.get("as", "")})
+            # Only the amendments of the provision, of what contains it or of what it
+            # contains: not those of a sibling paragraph.
+            if not concerns(e.get("path", ""), path):
+                continue
+            ev = {"date": e.get("inForce") or e.get("adopted") or "", "kind": e["kind"],
+                  "adopted": e.get("adopted", ""), "as": e.get("as", "")}
+            if tuple(ev.values()) not in seen:
+                seen.add(tuple(ev.values()))
+                evs.append(ev)
         prev, texts = None, []
         for d, arts, which in versions[ab]:
             text, status = wording(arts, art, path)
@@ -101,23 +115,45 @@ def main():
         # and S > lo, the version before the run if there is one. Every change of the
         # provision is an amendment of its article, so S is the day of one of the article's
         # amendments in (lo, hi] if there is one; it is known exactly when there is just one
-        # and lo exists. Otherwise the latest of them (or hi) is an upper bound.
+        # and lo exists. Otherwise the latest of them (or hi) is an upper bound. Amendments
+        # are recorded per subdivision: those of a sibling paragraph do not count.
         text_now = next(wording(arts, art, path)[0] for d, arts, w in versions[ab] if w == "inForce")
-        lo, run = "", []
+        lo, lo_status, run = "", "", []
         for d, arts, w in versions[ab]:
             if w == "ahead":
                 break
-            if wording(arts, art, path)[0] == text_now:
+            text, status = wording(arts, art, path)
+            if text == text_now:
                 run.append(d)
             else:
-                lo, run = d, []
+                lo, lo_status, run = d, status, []
         hi = run[0] if run else now
-        cands = sorted({e["date"] for e in evs if e["kind"] != "proposed" and e["date"]
+        # When the provision has no address in the version before (inserting «Abs. 2» turns
+        # the letters of a single paragraph into «1/a»), the amendment that gave it one may
+        # be a sibling's: then every amendment of the article counts.
+        pool = evs if lo_status != "absent" else [
+            {"date": e.get("inForce") or e.get("adopted") or "", "kind": e["kind"]} for e in events_by_art.get((ab, art), [])]
+        cands = sorted({e["date"] for e in pool if e["kind"] != "proposed" and e["date"]
                         and lo < e["date"] <= hi})
+        if lo and not cands:
+            # The wording changed, but no footnote of the provision says when (GwG Art. 9
+            # Abs. 1 on 1 Oct. 2026, footnoted only at Abs. 1quater, 1sexies and 2): the
+            # amendment's footnote stands at a sibling, so every amendment of the article counts.
+            cands = sorted({d for e in events_by_art.get((ab, art), [])
+                            if (d := e.get("inForce") or e.get("adopted") or "") and lo < d <= hi})
+        # No amendment concerns the provision before hi: its wording is as old as the
+        # article (an insertion of the provision would be an amendment concerning it), so
+        # the article's earliest amendment of any subdivision is an upper bound as well.
+        others = sorted(e.get("inForce") or e.get("adopted") or "" for e in events_by_art.get((ab, art), [])
+                        if (e.get("inForce") or e.get("adopted")) and (e.get("inForce") or e.get("adopted")) <= hi)
         if lo and len(cands) == 1:
             since, at_latest = cands[0], False
+        elif cands:
+            since, at_latest = cands[-1], True
+        elif not any(e["kind"] != "proposed" and e["date"] and e["date"] <= hi for e in evs) and others:
+            since, at_latest = min(hi, others[0]), True
         else:
-            since, at_latest = (cands[-1] if cands else hi), True
+            since, at_latest = hi, True
         nxt = next((x["date"] for x in texts if x["which"] == "ahead" and x["changed"]), "")
         out.append({"act": ab, "art": art, "path": path, "modules": sorted(mods), "since": since,
                     "sinceAtLatest": at_latest, "nextChange": nxt, "events": dated})

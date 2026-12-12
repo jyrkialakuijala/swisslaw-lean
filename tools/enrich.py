@@ -15,7 +15,8 @@ Run after tools/generate.py (and tools/srindex.py for the act names):
 3. Defined terms: the terms of every «Begriffe» article, with where they are
    used in the act and in its ordinances.
 4. Amendment history: each footnote «Eingefügt durch / Fassung gemäss /
-   Aufgehoben durch … in Kraft seit …» becomes a dated event.
+   Aufgehoben durch … in Kraft seit …» becomes a dated event of the article and of the
+   subdivision it stands in («Abs. 2 Bst. c»: path «2/c»; empty for the article as a whole).
 5. The hierarchy of titles, chapters and sections, for the treemap.
 
 Outputs: SwissLaw/Gen/CrossRefs.lean, results/external-refs.csv,
@@ -435,10 +436,20 @@ def main():
         ab = act["abbrev"]
         events = []
         body = roots[ab].find(f".//{A}body")
+        def notes(elem, path):
+            """(path, note) of every footnote under elem: the path of the subdivision it stands in."""
+            for c in elem:
+                if c.tag == A + "authorialNote":
+                    yield path, c
+                    continue
+                seg = g.segment(c) if c.tag in (A + "paragraph", A + "item", A + "point", A + "level",
+                                                 A + "subdivision", A + "blockList") else None
+                yield from notes(c, f"{path}/{seg}".lstrip("/") if seg else path)
+
         for e in body.iter(A + "article"):
             aid = g.article_ids(e)[0]
             seen = set()
-            for n in e.iter(A + "authorialNote"):
+            for path, n in notes(e, ""):
                 t = g.norm_space("".join(n.itertext()))
                 kind = ("inserted" if t.startswith("Eingefügt") else "amended" if t.startswith("Fassung")
                         else "repealed" if t.startswith("Aufgehoben") else "vote" if t.startswith("Angenommen")
@@ -448,14 +459,14 @@ def main():
                 vom = DATE.search(t)
                 force = re.search(r"(?:in Kraft seit|mit Wirkung (?:seit|ab))\s+" + DATE.pattern, t)
                 asref = re.search(r"AS\s+(\d{4})\s+(\d+)", t)
-                ev = {"art": aid, "kind": kind, "adopted": iso(vom) if vom else "",
+                ev = {"art": aid, "path": path, "kind": kind, "adopted": iso(vom) if vom else "",
                       "inForce": iso(re.search(DATE, force.group(0))) if force else "",
                       "as": f"AS {asref.group(1)} {asref.group(2)}" if asref else ""}
                 key = tuple(ev.values())
                 if key not in seen:
                     seen.add(key)
                     events.append(ev)
-        history[ab] = sorted(events, key=lambda x: (x["inForce"] or x["adopted"], x["art"]))
+        history[ab] = sorted(events, key=lambda x: (x["inForce"] or x["adopted"], x["art"], x["path"]))
 
     # 5. hierarchy -----------------------------------------------------------
     def tree(elem):

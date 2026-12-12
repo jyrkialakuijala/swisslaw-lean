@@ -48,7 +48,11 @@ def main():
     acts = list(hist)
     counts = {ab: {} for ab in acts}
     for ab, events in hist.items():
+        seen = set()     # one event per article and amending act, however many subdivisions it touched
         for e in events:
+            if (e["art"], e["as"], e["inForce"]) in seen:
+                continue
+            seen.add((e["art"], e["as"], e["inForce"]))
             if e["inForce"][:4].isdigit() and e["kind"] in ("inserted", "amended", "repealed"):
                 y = int(e["inForce"][:4])
                 counts[ab][y] = counts[ab].get(y, 0) + 1

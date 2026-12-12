@@ -127,7 +127,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 103 | Term pairs across German, French and Italian — **done** (`tools/term_pairs.py`, `SwissLaw.Gen.TermPairs`) | M |
 | 104 | Delegations no ordinance exercises — **done** (`tools/council_tasks.py`, `SwissLaw.Gen.CouncilTasks`) | M |
 | 105 | Identical paragraphs across acts — **done** (`tools/same_text.py`, `SwissLaw.Gen.SameText`) | S |
-| 106 | Amendment history per paragraph, not per article | M |
+| 106 | Amendment history per paragraph, not per article — **done** (`tools/enrich.py` history per subdivision, `tools/timeline.py`) | M |
 | 107 | All consolidations since 2020, not the last three | M |
 | 108 | A typed path in the kernel instead of strings like `"2/c/1"` | M |
 | 109 | `allInForce` checks: faster kernel decision for long lists | S |

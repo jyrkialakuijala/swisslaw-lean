@@ -201,13 +201,17 @@ export function wordDiff(before, after) {
   return out;
 }
 
-/** Amendment events per act and year. */
+/** Amendment events per act and year (per article; history.json records them per subdivision). */
 export function timelineData(history, acts) {
   const rows = [], all = [];
   let undated = 0;
   for (const act of acts) {
-    const years = new Map();
+    const years = new Map(), seen = new Set();
     for (const e of history[act] || []) {
+      // One event per article and amending act, however many subdivisions it touched.
+      const k = `${e.art}|${e.as}|${e.inForce}|${e.adopted}`;
+      if (seen.has(k)) continue;
+      seen.add(k);
       const d = e.inForce || e.adopted;
       if (!d) { undated++; continue; }
       const y = +d.slice(0, 4);
