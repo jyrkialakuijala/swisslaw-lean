@@ -93,7 +93,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 74 | When Fedlex publishes a version that was built, compare the two and record the differences as a test of the builder — **done** (`tools/builder_test.py`, `data/builder-tests.json`) | S |
 | 75 | An alternative world of 2029 in which the Federal Council extends FinfraG Art. 41a–41c — **done** (`FinfraG.ForeignVenues`, `lapseWith`) | S |
 | 76 | Consultation drafts as a non-binding «proposed» step, kept apart from adopted law — **done** (`tools/proposed.py`, `SwissLaw/Gen/Proposed.lean`) | L |
-| 77 | FINMA's announced circular revisions as dated steps | M |
+| 77 | FINMA's announced circular revisions as dated steps — **done** (`tools/finma_projects.py`, `SwissLaw/Gen/FinmaProjects.lean`) | M |
 | 78 | Side-by-side text of each changed provision in the view of the law ahead | M |
 | 79 | A timeline per formalized provision: every version and its dates | M |
 | 80 | A check that every in-force theorem names the step whose text the module formalizes | S |

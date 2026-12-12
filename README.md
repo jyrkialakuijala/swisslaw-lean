@@ -698,6 +698,18 @@ repeals is present, and lists the 45 formalized provisions it would change
 (BankG Art. 3, 9, 10, 25–33, 37a–37i, FINMAG Art. 29–35), each in force now.
 The list is in `results/proposed.json`.
 
+FINMA's announced projects are dated steps of their own, plans and not law
+(`tools/finma_projects.py`, `data/finma-projects.json`, from FINMA's overview of
+1 September 2026): eight projects, seven with a planned entry quarter, from the
+revised circular on video and online identification (Q4/26) to the revised
+interest-rate circular and HBEV-FINMA (Q1/28). `SwissLaw/Gen/FinmaProjects.lean`
+proves that each project's stages come in order, and that the two projects
+replacing circulars by ordinances (LiqV-FINMA for RS 2015/2, RVV-FINMA for RS
+2019/1 and 2013/7) are planned for the day the law ahead repeals those circulars.
+One plan comes before its basis: the HBEV-FINMA revision is to carry out ERV Art.
+32 Abs. 2bis and is planned for the first quarter of 2028, but that paragraph
+enters into force on 1 January 2029.
+
 Once a week a scheduled job (`.github/workflows/fedlex-watch.yml`) runs
 `tools/watch_fedlex.py`, which asks Fedlex for the versions of every act and
 opens an issue (or updates the open one) when a version in force is newer than

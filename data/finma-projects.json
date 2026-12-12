@@ -1,0 +1,23 @@
+{"asOf": "2026-09-01",
+ "source": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/4dokumentation/rundschreiben/finanzmarktregulierung-vorhaben.pdf?la=de",
+ "title": "Regulierungsprojekte der FINMA, Stand und Ausblick 1. September 2026",
+ "expect": {"beforeBasis": [["hbev-finma", "ERV", "32", "2bis"]]},
+ "projects": [
+  {"id": "video-id", "title": "Video- und Online-Identifizierung", "sector": "Sektorübergreifend", "instrument": "circular",
+   "circulars": ["2016/07"], "ordinance": "", "consultation": "Q4/25", "adoption": "Q3/26", "entry": "Q4/26", "delegations": []},
+  {"id": "gwv-finma", "title": "Geldwäscherei", "sector": "Sektorübergreifend", "instrument": "ordinance",
+   "circulars": [], "ordinance": "GwV-FINMA", "consultation": "Q2/26", "adoption": "Q4/26", "entry": "Q1/27", "delegations": []},
+  {"id": "direktuebermittlung", "title": "Direktübermittlung", "sector": "Sektorübergreifend", "instrument": "circular",
+   "circulars": ["2017/06"], "ordinance": "", "consultation": "Q3/26", "adoption": "Q1/27", "entry": "Q2/27", "delegations": []},
+  {"id": "liquiditaet", "title": "Liquiditätsanforderungen", "sector": "Banken", "instrument": "ordinance",
+   "circulars": ["2015/02"], "ordinance": "LiqV-FINMA", "consultation": "Q3/25", "adoption": "Q2/26", "entry": "Q1/27", "delegations": []},
+  {"id": "risikoverteilung", "title": "Risikoverteilung", "sector": "Banken", "instrument": "ordinance",
+   "circulars": ["2019/01", "2013/07"], "ordinance": "RVV-FINMA", "consultation": "Q3/25", "adoption": "Q2/26", "entry": "Q1/27", "delegations": []},
+  {"id": "zinsrisiken", "title": "Zinsrisiken", "sector": "Banken", "instrument": "circular",
+   "circulars": ["2019/02"], "ordinance": "", "consultation": "Q4/26", "adoption": "Q1/27", "entry": "Q1/28", "delegations": []},
+  {"id": "hbev-finma", "title": "Vorsichtige Bewertung von Fair-Value Positionen und Eigenmittelunterlegung von Software", "sector": "Banken", "instrument": "ordinance",
+   "circulars": [], "ordinance": "HBEV-FINMA", "consultation": "Q2/27", "adoption": "Q4/27", "entry": "Q1/28",
+   "delegations": [["ERV", "5b", "4"], ["ERV", "32", "1/c"], ["ERV", "32", "2bis"]]},
+  {"id": "versicherungsvermittlung", "title": "Versicherungsvermittlung", "sector": "Versicherungen", "instrument": "circular",
+   "circulars": [], "ordinance": "", "consultation": "", "adoption": "", "entry": "", "delegations": []}
+ ]}
