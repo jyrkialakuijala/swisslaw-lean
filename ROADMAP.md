@@ -51,7 +51,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 37 | LiqV-FINMA Art. 44, 45, 48, 49, 51: notice, structured products, early withdrawal, precious-metal accounts, medium-term notes as classifiers — **done** (`LiqV.RetailClassifiers`) | S |
 | 38 | LiqV-FINMA Art. 56 Abs. 1: the five conditions for operative deposits as a predicate — **done** (`LiqV.OperativeDerivatives`; new finding LiqV-FINMA-56-2-3) | S |
 | 39 | LiqV-FINMA Art. 64: netting of derivative flows per counterparty — **done** (`LiqV.OperativeDerivatives`) | S |
-| 40 | LiqV-FINMA Art. 65: rating-downgrade collateral (three notches) | S |
+| 40 | LiqV-FINMA Art. 65: rating-downgrade collateral (three notches) — **done** (`LiqV.RatingTriggers`) | S |
 | 41 | GwG Art. 6: the triggers of special clarification | S |
 | 42 | GwV-FINMA: the criteria of higher-risk business relationships and transactions | M |
 | 43 | GwG Art. 2a: politically exposed persons, including the 18-month rule for domestic PEPs | S |

@@ -84,6 +84,7 @@ import SwissLaw.GwG.DueDiligence
 import SwissLaw.GwG.Reporting
 import SwissLaw.KAG.Diversification
 import SwissLaw.KAG.QualifiedInvestors
+import SwissLaw.LiqV.RatingTriggers
 import SwissLaw.LiqV.Ratios
 import SwissLaw.LiqV.RetailAllocation
 import SwissLaw.LiqV.RetailClassifiers

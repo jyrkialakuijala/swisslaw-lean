@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Rating-downgrade triggers** (`SwissLaw.LiqV.RatingTriggers`, ROADMAP 40). Reading adopted: a trigger the current rating already reaches is no longer contingent.
+
 **Operative deposits and derivative netting** (`SwissLaw.LiqV.OperativeDerivatives`, ROADMAP 38 and 39). New logic finding `LiqV-FINMA-56-2-3`: Art. 56 Abs. 2 makes another Swiss bank's deposits operative by agreement, Abs. 3 sentence 2 makes its demand deposits non-operative for every bank; Abs. 6 Bst. c excepts the agreements for small banks, Abs. 3 does not. Second reading in data/verify/.
 
 **Special retail funding** (`SwissLaw.LiqV.RetailClassifiers`, ROADMAP 37): five LiqV-FINMA rules that move a funding item into another outflow class or change its reported maturity.
