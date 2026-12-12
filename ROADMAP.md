@@ -118,7 +118,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | # | Item | Size |
 |---|---|---|
 | 96 | Annexes in the generated structures (Ziffern), so that a module can cite «Anhang 2 Ziff. 14.1 LiqV» in its in-force theorem — **done** (`Act.annexes`, `tools/generate.py`) | M |
-| 97 | Annex rate tables extracted as typed data | M |
+| 97 | Annex rate tables extracted as typed data — **done** (`tools/annex_tables.py`, `SwissLaw.Gen.AnnexTables`) | M |
 | 98 | `LiqV.Outflows.rate` and `inflowRate` checked against the extracted tables of Anhänge 2 and 3 | S |
 | 99 | Citations into annexes resolved («Anhang 3 Ziff. 3.1 ERV») | M |
 | 100 | Citations of the Basel standards (LEX 30.28, CRE 36.131) resolved against a registry of their sections | M |

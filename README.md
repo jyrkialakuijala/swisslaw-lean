@@ -304,6 +304,11 @@ capture:
      "14.1")]`. The points are the numbers of the annex's items and levels and
      the leading numbers of its table cells; an annex Fedlex publishes as a
      separate document (KKV, LROV-FINMA) is listed without points.
+   - The rate tables of LiqV Anhänge 2–5 (outflow and inflow rates, ASF and
+     RSF factors) are typed data, `SwissLaw/Gen/AnnexTables.lean` from
+     `tools/annex_tables.py`: per row its Ziffer, words and rate, in force and
+     of 2027. The kernel checks that every row is a point of the annex, and
+     that no rate changes in 2027 (the words of six rows do).
    - Every citation of the same act found in the words («Artikel 126 Absatz
      3») is a value carrying the position of its target.
    - Per act, the kernel checks:
