@@ -250,8 +250,8 @@ def main():
                 and not any(x[1] for x in r["article"]["lines"])]
     if unmarked:
         raise SystemExit(f"explore.py: cited subdivision not found in the text: {unmarked}")
-    # Most severe first; within a level, the order of the record.
-    out.sort(key=lambda r: LEVELS.index(r["severity"]))
+    # Open before closed (tools/closed.py), most severe first; within that, the order of the record.
+    out.sort(key=lambda r: (r.get("status") == "closed", LEVELS.index(r["severity"])))
     (ROOT / "docs" / "data" / "explore.json").write_text(
         json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     print(f"explore.json: {len(out)} findings; severity "

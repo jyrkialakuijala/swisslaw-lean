@@ -100,6 +100,7 @@ kbd { font: 11px ui-monospace, monospace; border: 1px solid var(--line); border-
       <div class="row" id="fam" role="group" aria-label="Family"><span class="lbl">Family</span></div>
       <div class="row" id="bas" role="group" aria-label="Basis"><span class="lbl">Basis</span></div>
       <div class="row" id="sev" role="group" aria-label="Severity"><span class="lbl">Severity</span></div>
+      <div class="row" id="sta" role="group" aria-label="Status"><span class="lbl">Status</span></div>
       <div class="count"><span id="count"></span><button id="reset" hidden>Clear filters</button></div>
     </div>
     <ol class="list" id="list" role="listbox" aria-label="Findings" tabindex="0"></ol>
@@ -123,6 +124,12 @@ const FAMILIES = ["reference", "numbering", "wording", "logic", "outdated"];
 const BASES = ["proved", "mechanical", "reading"];
 // Severity for triage (tools/explore.py, SEVERITY); the data comes sorted by it.
 const LEVELS = ["high", "medium", "low"];
+// Closed: a later version no longer has what the finding shows (tools/closed.py).
+const STATUSES = ["open", "closed"];
+const STATUS_TEXT = {
+  open: "Open: the text has it today and no version ahead fixes it.",
+  closed: "Closed: a version already published for a later date no longer has it.",
+};
 const LEVEL_TEXT = {
   high: "High: the finding can change a legal result.",
   medium: "Medium: the text misleads, but a careful reader gets the result right.",
@@ -160,7 +167,7 @@ function cite(act, site) {
 
 const all = await (await fetch("data/explore.json")).json();
 const acts = [...new Set(all.map((f) => f.act))];
-const state = { q: "", act: "", fam: new Set(), bas: new Set(), sev: new Set(), id: null, full: false };
+const state = { q: "", act: "", fam: new Set(), bas: new Set(), sev: new Set(), sta: new Set(), id: null, full: false };
 
 // ------------------------------------------------------------ URL state
 function readUrl() {
@@ -170,6 +177,7 @@ function readUrl() {
   state.fam = new Set((p.get("family") || "").split(",").filter(Boolean));
   state.bas = new Set((p.get("basis") || "").split(",").filter(Boolean));
   state.sev = new Set((p.get("severity") || "").split(",").filter(Boolean));
+  state.sta = new Set((p.get("status") || "").split(",").filter(Boolean));
   state.id = decodeURIComponent(location.hash.slice(1)) || null;
 }
 function writeUrl() {
@@ -179,6 +187,7 @@ function writeUrl() {
   if (state.fam.size) p.set("family", [...state.fam].join(","));
   if (state.bas.size) p.set("basis", [...state.bas].join(","));
   if (state.sev.size) p.set("severity", [...state.sev].join(","));
+  if (state.sta.size) p.set("status", [...state.sta].join(","));
   const s = p.toString();
   history.replaceState(null, "", (s ? "?" + s : location.pathname) + (state.id ? "#" + encodeURIComponent(state.id) : ""));
 }
@@ -192,6 +201,7 @@ function matches(f, skip) {
   if (skip !== "fam" && state.fam.size && !state.fam.has(f.family)) return false;
   if (skip !== "bas" && state.bas.size && !state.bas.has(f.basis)) return false;
   if (skip !== "sev" && state.sev.size && !state.sev.has(f.severity)) return false;
+  if (skip !== "sta" && state.sta.size && !state.sta.has(f.status)) return false;
   if (state.q) {
     const h = HAY.get(f.id);
     if (!state.q.toLowerCase().split(/\s+/).filter(Boolean).every((w) => h.includes(w))) return false;
@@ -205,17 +215,17 @@ $("act").replaceChildren(el("option", { value: "" }, "All acts"), ...acts.map((a
 const chips = (box, values, set, key, colorOf) => {
   box.querySelectorAll("button").forEach((b) => b.remove());
   for (const v of values) {
-    const field = { fam: "family", bas: "basis", sev: "severity" }[key];
+    const field = { fam: "family", bas: "basis", sev: "severity", sta: "status" }[key];
     const n = all.filter((f) => matches(f, key) && f[field] === v).length;
     box.append(el("button", { class: "chip", "aria-pressed": set.has(v), style: colorOf ? `--c:${colorOf(v)}` : null,
-      title: { fam: FAMILY_TEXT, bas: BASIS_TEXT, sev: LEVEL_TEXT }[key][v],
+      title: { fam: FAMILY_TEXT, bas: BASIS_TEXT, sev: LEVEL_TEXT, sta: STATUS_TEXT }[key][v],
       onclick: () => { set.has(v) ? set.delete(v) : set.add(v); state.id = null; render(); } },
       colorOf ? el("span", { class: "dot", style: `--c:${colorOf(v)}` }) : null, v, el("span", { class: "n" }, String(n))));
   }
 };
 $("q").oninput = (e) => { state.q = e.target.value; render(); };
 $("act").onchange = (e) => { state.act = e.target.value; state.id = null; render(); };
-$("reset").onclick = () => { state.q = ""; state.act = ""; state.fam.clear(); state.bas.clear(); state.sev.clear(); $("q").value = ""; render(); };
+$("reset").onclick = () => { state.q = ""; state.act = ""; state.fam.clear(); state.bas.clear(); state.sev.clear(); state.sta.clear(); $("q").value = ""; render(); };
 
 // ------------------------------------------------------------ list
 function render() {
@@ -223,14 +233,16 @@ function render() {
   chips($("fam"), FAMILIES, state.fam, "fam", color);
   chips($("bas"), BASES, state.bas, "bas");
   chips($("sev"), LEVELS, state.sev, "sev");
+  chips($("sta"), STATUSES, state.sta, "sta");
   const list = shown();
   if (!list.some((f) => f.id === state.id)) state.id = list[0]?.id ?? null;
   $("count").textContent = list.length === all.length ? `${all.length} findings` : `${list.length} of ${all.length} findings`;
-  $("reset").hidden = !(state.q || state.act || state.fam.size || state.bas.size || state.sev.size);
+  $("reset").hidden = !(state.q || state.act || state.fam.size || state.bas.size || state.sev.size || state.sta.size);
   $("list").replaceChildren(...(list.length ? list.map((f) => el("li", { role: "option", id: "li-" + f.id, "aria-selected": f.id === state.id,
       onclick: () => select(f.id) },
     el("div", { class: "cite" }, el("span", { class: "dot", style: `--c:${color(f.family)}` }), cite(f.act, f.site),
-      el("span", { class: "badge" }, f.basis), el("span", { class: "badge sev-" + f.severity }, f.severity)),
+      el("span", { class: "badge" }, f.basis), el("span", { class: "badge sev-" + f.severity }, f.severity),
+      f.status === "closed" ? el("span", { class: "badge confirmed" }, "fixed " + f.closedIn) : null),
     el("div", { class: "sum" }, f.summary))) : [el("li", { class: "empty" }, "No finding matches.")]));
   writeUrl();
   detail();
@@ -280,11 +292,14 @@ function detail() {
       el("span", { class: "dot", style: `--c:${color(f.family)}` }), cap(f.family),
       el("span", { class: "badge" }, f.basis),
       el("span", { class: "badge sev-" + f.severity, title: LEVEL_TEXT[f.severity] }, "severity: " + f.severity),
+      f.status === "closed" ? el("span", { class: "badge confirmed", title: STATUS_TEXT.closed },
+        `closed: the version of ${f.closedIn} fixes it`) : null,
       v ? el("span", { class: "badge " + v.verdict }, "second reading: " + v.verdict) : null,
       el("span", { style: "margin-left:.6rem" }, el("code", {}, f.id))),
     el("p", { class: "summary" }, f.summary),
     el("p", { class: "meta" }, FAMILY_TEXT[f.family], " ", BASIS_TEXT[f.basis], " ",
-      `Severity ${f.severity}: ${f.severityWhy}.`),
+      `Severity ${f.severity}: ${f.severityWhy}.`,
+      f.status === "closed" ? ` Closed by the version of ${f.closedIn}: ${f.closedWhy}. The finding stays, since it is true of the text in force today.` : ""),
 
     el("h3", {}, "The text"),
     lawText(f),

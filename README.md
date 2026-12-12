@@ -146,7 +146,11 @@ search. Severity comes from a short table of rules in `tools/explore.py`.
 gap, a citation that leads to the wrong provision, or language versions
 that differ on a number. «Medium» means the text misleads but a careful
 reader gets the result right. «Low» covers editorial slips and spent
-deadlines. Each finding names the rule that ranked it, and each shows the
+deadlines. Each finding names the rule that ranked it. A finding that a
+version already published for a later date fixes is marked closed and listed
+last (`tools/closed.py`): the words it quotes are gone there, or the
+language versions now agree. It stays in the record, since it is true of the
+text in force. Each finding shows the
 cited article with the subdivision marked, the Lean theorem as written with a
 link to its line, the detector for mechanical ones, and the second reading.
 The keys <kbd>j</kbd> and <kbd>k</kbd> step through the list, and every

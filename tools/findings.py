@@ -15,13 +15,15 @@ each proved one naming its theorem) is merged with the mechanical ones, the
 citation faults (results/ref-faults.csv) and the cross-act faults
 (docs/data/links.json). Outputs: SwissLaw/Gen/Findings.lean (every finding,
 proved ones with their theorem as evidence), results/findings.csv and
-docs/data/findings.json.
+docs/data/findings.json. Each finding carries its status: «closed» with the
+version that fixes it, by tools/closed.py, or «open».
 """
 import csv, json, re, sys, xml.etree.ElementTree as ET
 
 sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
 import generate as g  # noqa: E402
 import textchecks  # noqa: E402
+import closed  # noqa: E402
 from enrich import DATE, iso  # noqa: E402
 
 ROOT, A = g.ROOT, g.A
@@ -225,6 +227,13 @@ def main():
     rows += mechanical(acts)
     rows += sorted(language_findings(), key=lambda r: r["id"])   # stable from run to run
     rows += textchecks.run()[0]
+    # Closed by a later version (tools/closed.py): kept, with the version that fixes it.
+    later = closed.later_versions()
+    for r in rows:
+        state, date, why = closed.status(r, later)
+        r["status"] = state
+        if state == "closed":
+            r["closedIn"], r["closedWhy"] = date, why
     ids = [r["id"] for r in rows]
     dups = {i for i in ids if ids.count(i) > 1}
     if dups:
@@ -241,15 +250,18 @@ def main():
     (ROOT / "SwissLaw" / "Gen" / "Findings.lean").write_text("\n".join(L) + "\n")
     with open(ROOT / "results" / "findings.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["id", "family", "basis", "act", "site", "summary", "theorem"])
+        w.writerow(["id", "family", "basis", "act", "site", "summary", "theorem", "status", "closedIn"])
         for r in rows:
-            w.writerow([r["id"], r["family"], r["basis"], r["act"], r["site"], r["summary"], r.get("theorem", "")])
+            w.writerow([r["id"], r["family"], r["basis"], r["act"], r["site"], r["summary"], r.get("theorem", ""),
+                        r["status"], r.get("closedIn", "")])
     (ROOT / "docs" / "data" / "findings.json").write_text(
         json.dumps(rows, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     from collections import Counter
     c = Counter((r["family"], r["basis"]) for r in rows)
     for k in sorted(c):
         print(f"{k[0]:10} {k[1]:10} {c[k]}")
+    shut = [r for r in rows if r["status"] == "closed"]
+    print(f"findings: {len(shut)} closed by a later version: " + ", ".join(f"{r['id']} ({r['closedIn']})" for r in shut))
 
 
 if __name__ == "__main__":
