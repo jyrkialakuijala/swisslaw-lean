@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Threshold deductions** (`SwissLaw.ERV.ThresholdDeductions`, ROADMAP 14). ERV Art. 35–40 as a calculator: threshold 1 for holdings of at most 10 % (deducted pro rata, Art. 37 Abs. 2), threshold 2 for significant holdings, MSR and DTA separately, threshold 3 as the fixed point of Art. 35 Abs. 4, and the 250 % weight of the remainder. Proved: the threshold-3 deduction leaves at most 15 % of the final CET1, and is the smallest that does.
+
 **Mortgage risk weights** (`SwissLaw.ERV.Mortgages`, ROADMAP 13). The ERV of 2027: the loan-to-value ratio of Art. 72a (rounded up), the bands of Anhang 3 Ziff. 3.1–3.4, the weights of Art. 72c Abs. 5 when the conditions are not met, the factor 1.25 for subordinated claims capped by Abs. 5, and construction loans (Art. 72e). Proved: every table rises with the ratio; a subordinated claim never weighs less.
 
 **SA-BIZ risk weights** (`SwissLaw.ERV.RiskWeights`, ROADMAP 12). ERV Anhang 2 cell by cell (the same in 2025 and 2027; checked against the source rows), with the rules choosing a cell: two lowest of several ratings (Art. 64 Abs. 6), short-term ratings and their floors (Art. 64a), the 30 % for well-capitalised class-A banks (Art. 69 Abs. 1), the SME tests of Art. 70. Proved: every rated row rises with worse ratings.

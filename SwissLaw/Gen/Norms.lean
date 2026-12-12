@@ -1360,6 +1360,28 @@ theorem BankV_overrides : badOverrides BankV.act BankVOverrides = [] := by decid
 
 /-- The rules of the ERV articles the meaning layer cites. -/
 def ERV : List ArticleNorms := [
+  { art := "35", norms := [
+      { path := "1", kind := .effect, quote := "Bei einem Abzug nach Schwellenwert (Threshold Deduction) wird der Anteil, der über dem jeweiligen Schwellenwert 1, 2 oder 3 liegt, vom Kapital abgezogen.", modelled := true, models := ["SwissLaw.ERV.ThresholdDeductions"] },
+      { path := "2", kind := .effect, quote := "Der Schwellenwert 1 entspricht 10 Prozent des harten Kernkapitals nach allen Korrekturen gemäss den Artikeln 31 Absatz 3 und 32 Absätze 1 und 3.", modelled := true, models := ["SwissLaw.ERV.ThresholdDeductions"] },
+      { path := "3", kind := .effect, quote := "Der Schwellenwert 2 entspricht 10 Prozent des harten Kernkapitals nach allen Korrekturen gemäss den Artikeln 31 Absatz 3 und 32 Absätze 1, 3 und 4, einschliesslich eines allfälligen Abzugs vom harten …", modelled := true, models := ["SwissLaw.ERV.ThresholdDeductions"] },
+      { path := "4", kind := .effect, quote := "Der Schwellenwert 3 ist so zu bestimmen, dass nach Berücksichtigung aller regulatorischen Korrekturen, einschliesslich des Abzugs nach diesem Schwellenwert gemäss Artikel 40 Absatz 1, der Restbetrag …", modelled := true, models := ["SwissLaw.ERV.ThresholdDeductions"] }] },
+  { art := "37", norms := [
+      { path := "1", kind := .fiction, quote := "Eine Bank, die an einem Unternehmen des Finanzbereichs höchstens 10 Prozent Beteiligungstitel in der Form harten Kernkapitals hält, zieht von den eigenen Eigenkapitalbestandteilen denjenigen Teil der …", modelled := true, models := ["SwissLaw.ERV.ThresholdDeductions"] },
+      { path := "2", kind := .effect, quote := "Der nach Absatz 1 abzuziehende Betrag wird im entsprechenden Abzugsverfahren aufgeteilt nach dem Verhältnis unter den durch die Bank an den betreffenden Unternehmen des Finanzbereichs gehaltenen …", modelled := true, models := ["SwissLaw.ERV.ThresholdDeductions"] },
+      { path := "2bis", kind := .power, quote := "Zusätzlich zu der Begrenzung nach Absatz 1 am Schwellenwert 1 kann eine Bank Schuldinstrumente zur Verlusttragung bei Insolvenzmassnahmen nach Artikel 33 Absatz 1bis bis zu 5 Prozent des harten …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Der Teil der addierten Bilanzwerte nach Absatz 1, der unter dem Schwellenwert liegt, wird nach Risiko gewichtet. Die Berechnung der nach Risiko gewichteten Positionen erfolgt dabei für jeden …", modelled := false, models := [] }] },
+  { art := "38", norms := [
+      { path := "1", kind := .fiction, quote := "Eine Bank, die an einem Unternehmen des Finanzbereichs über 10 Prozent Beteiligungstitel in der Form harten Kernkapitals hält, hat sämtliche Eigenkapitalinstrumente des zusätzlichen Kernkapitals und …", modelled := false, models := [] },
+      { path := "2", kind := .duty, quote := "Sie muss den Betrag, um den die Summe der Bilanzwerte sämtlicher direkt oder indirekt gehaltener Anteile an hartem Kernkapital solcher Unternehmen ausserhalb des Konsolidierungskreises den …", modelled := true, models := ["SwissLaw.ERV.ThresholdDeductions"] },
+      { path := "3", kind := .effect, quote := "Der nach Absatz 2 ermittelte Betrag unter dem Schwellenwert, wird nach Artikel 40 behandelt.", modelled := false, models := [] }] },
+  { art := "39", norms := [
+      { path := "1", kind := .duty, quote := "Die Bank muss von ihrem harten Kernkapital folgende den Schwellenwert 2 übersteigende Beträge gesondert in Abzug bringen:", modelled := true, models := ["SwissLaw.ERV.ThresholdDeductions"] },
+      { path := "1/a", kind := .duty, quote := "Bedienungsrechte von Hypotheken («Mortgage servicing rights»); und", modelled := true, models := ["SwissLaw.ERV.ThresholdDeductions"] },
+      { path := "1/b", kind := .duty, quote := "latente Steueransprüche («Deferred Tax Assets, DTA») aufgrund zeitlicher Diskrepanzen («temporary differences»).", modelled := true, models := ["SwissLaw.ERV.ThresholdDeductions"] },
+      { path := "2", kind := .effect, quote := "Beträge unter dem Schwellenwert werden nach Artikel 40 behandelt.", modelled := false, models := [] }] },
+  { art := "40", norms := [
+      { path := "1", kind := .duty, quote := "Die sich nach den Verfahren gemäss den Artikeln 38 Absätze 2 und 3 und 39 ergebenden Bilanzwerte, die unterhalb des Schwellenwerts 2 liegen, werden addiert und am Schwellenwert 3 gemessen. Die Bank …", modelled := true, models := ["SwissLaw.ERV.ThresholdDeductions"] },
+      { path := "2", kind := .duty, quote := "Die Bank muss die Beträge der drei Positionen nach den Artikeln 38 Absatz 2 und 39 Absatz 1, die unter dem Schwellenwert 3 liegen, nach dem internationalen Standardansatz für Kreditrisiken (SA-BIZ) …", modelled := true, models := ["SwissLaw.ERV.ThresholdDeductions"] }] },
   { art := "41", norms := [
       { path := "1", kind := .effect, quote := "Die erforderlichen Eigenmittel setzen sich zusammen aus:", modelled := true, models := ["SwissLaw.ERV.Capital"] },
       { path := "1/a", kind := .effect, quote := "den Mindesteigenmitteln;", modelled := true, models := ["SwissLaw.ERV.Capital"] },
@@ -1668,8 +1690,8 @@ def ERV : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem ERV_covers : covers ERV.act ERV = true := by decide +kernel
 
-/-- 170 of the 258 entries are read by a formal model. -/
-theorem ERV_modelled : modelledCount ERV = 170 ∧ normCount ERV = 258 := by decide +kernel
+/-- 182 of the 275 entries are read by a formal model. -/
+theorem ERV_modelled : modelledCount ERV = 182 ∧ normCount ERV = 275 := by decide +kernel
 
 /-- Relations the ERV states between its provisions. -/
 def ERVOverrides : List Override := [

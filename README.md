@@ -455,6 +455,7 @@ ingress cites an Art. 128 Abs. 2 KAG that does not exist.
 | `SwissLaw.ERV.Software` | from 2029: ERV Art. 32 Abs. 1 Bst. c, 2bis, Art. 66 Abs. 6: capitalised software of systemically important banks, deducted by a prudential amortisation over at most three years, the rest weighted at 100 % |
 | `SwissLaw.ERV.RiskWeights` | ERV Anhang 2, Art. 64–70: the risk weights of the SA-BIZ by position class and rating class, cell by cell; several ratings (Art. 64 Abs. 6), short-term ratings, unrated banks by sub-class, SMEs by turnover or staff |
 | `SwissLaw.ERV.Mortgages` | from 2027: ERV Art. 72a–72e, Anhang 3 Ziff. 3: the loan-to-value ratio, the risk weight by band and use, the fallback weights, subordinated claims, construction loans; proved: no table falls as the ratio rises |
+| `SwissLaw.ERV.ThresholdDeductions` | ERV Art. 35–40: the threshold deductions from CET1 at 10 % (thresholds 1 and 2) and 15 % (threshold 3) as a calculator; proved that the threshold-3 deduction is the smallest that meets Art. 35 Abs. 4 |
 | `SwissLaw.ERV.Systemic` | ERV Art. 124–133, 148d: going and gone concern |
 | `SwissLaw.LiqV.Ratios` | LiqV Art. 12–17h: LCR, HQLA caps, NSFR |
 | `SwissLaw.LiqV.StableDeposits` | from 2027: LiqV Art. 16 Abs. 3bis–3ter, LiqV-FINMA Art. 46, 47, 50: stable deposits, the order in which the deposit insurance counts, deposits above CHF 1,5 million |

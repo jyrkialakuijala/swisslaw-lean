@@ -25,7 +25,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 11 | BankV Anhang 3: the supervisory category computed from total assets, assets under management, privileged deposits and required capital, so that every module can derive `Category` instead of taking it as input — **done** (`BankG.Category.category`) | M |
 | 12 | ERV Anhang 2: risk weights by counterparty class and rating class — **done** (`ERV.RiskWeights`) | L |
 | 13 | ERV Anhang 3 Ziff. 3: mortgage risk weights by loan-to-value band, version of 2027 — **done** (`ERV.Mortgages`) | M |
-| 14 | ERV Art. 31–40: the threshold deductions (10 % and 15 %) as a calculator | M |
+| 14 | ERV Art. 31–40: the threshold deductions (10 % and 15 %) as a calculator — **done** (`ERV.ThresholdDeductions`) | M |
 | 15 | ERV: the output floor and its phase-in | M |
 | 16 | ERV: operational risk under the standard approach (business indicator component) | M |
 | 17 | ERV: the leverage ratio exposure measure, by component | M |

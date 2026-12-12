@@ -52,6 +52,7 @@ import SwissLaw.ERV.Leverage
 import SwissLaw.ERV.Mortgages
 import SwissLaw.ERV.RiskWeights
 import SwissLaw.ERV.Systemic
+import SwissLaw.ERV.ThresholdDeductions
 import SwissLaw.FIDLEG.Clients
 import SwissLaw.FIDLEG.Conduct
 import SwissLaw.FIDLEG.Examples
