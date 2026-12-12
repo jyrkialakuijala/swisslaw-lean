@@ -1595,7 +1595,7 @@ def ERV : List ArticleNorms := [
       { path := "3/a", kind := .duty, quote := "Positionen, die nach den Artikeln 31–40 vom Kernkapital abgezogen werden: im Umfang des Abzugs;", modelled := false, models := [] },
       { path := "3/b", kind := .duty, quote := "untertägige Positionen gegenüber Banken.", modelled := false, models := [] },
       { path := "4", kind := .effect, quote := "Positionen, die bei der Berechnung der Mindesteigenmittel mit 1250 Prozent gewichtet werden, sind in die Gesamtposition einzubeziehen.", modelled := false, models := [] },
-      { path := "5", kind := .effect, quote := "Die Gesamtposition gegenüber einer Gruppe verbundener Gegenparteien ergibt sich aus der Summe der Gesamtpositionen gegenüber den einzelnen Gegenparteien.", modelled := true, models := ["SwissLaw.ERV.Concentration"] }] },
+      { path := "5", kind := .effect, quote := "Die Gesamtposition gegenüber einer Gruppe verbundener Gegenparteien ergibt sich aus der Summe der Gesamtpositionen gegenüber den einzelnen Gegenparteien.", modelled := true, models := ["SwissLaw.ERV.Concentration", "SwissLaw.ERV.ConnectedGroups"] }] },
   { art := "97", norms := [
       { path := "1", kind := .permission, quote := "Ein Klumpenrisiko darf höchstens 25 Prozent des nach den Artikeln 31–40 korrigierten anrechenbaren Kernkapitals ausmachen.", modelled := true, models := ["SwissLaw.ERV.Concentration"] },
       { path := "2", kind := .exemption, quote := "Diese Obergrenze gilt nicht für:", modelled := true, models := ["SwissLaw.ERV.Concentration"] },
@@ -1641,8 +1641,8 @@ def ERV : List ArticleNorms := [
       { path := "b/5", kind := .effect, quote := "0,75 am fünften Bankwerktag nach der Liberierung der Emission,", modelled := true, models := ["SwissLaw.ERV.Concentration"] },
       { path := "b/6", kind := .effect, quote := "1 ab und mit dem sechsten Bankwerktag nach der Liberierung der Emission.", modelled := true, models := ["SwissLaw.ERV.Concentration"] }] },
   { art := "109", norms := [
-      { path := "1", kind := .effect, quote := "Als Gruppe verbundener Gegenparteien gelten Gegenparteien:", modelled := false, models := [] },
-      { path := "1/a", kind := .effect, quote := "zwischen denen ein Kontrollverhältnis oder eine wirtschaftliche Abhängigkeit besteht;", modelled := false, models := [] },
+      { path := "1", kind := .effect, quote := "Als Gruppe verbundener Gegenparteien gelten Gegenparteien:", modelled := true, models := ["SwissLaw.ERV.ConnectedGroups"] },
+      { path := "1/a", kind := .effect, quote := "zwischen denen ein Kontrollverhältnis oder eine wirtschaftliche Abhängigkeit besteht;", modelled := true, models := ["SwissLaw.ERV.ConnectedGroups"] },
       { path := "1/b", kind := .effect, quote := "die von derselben Person als Beteiligung gehalten oder durch sie direkt oder indirekt beherrscht werden; oder", modelled := false, models := [] },
       { path := "1/c", kind := .effect, quote := "die ein Konsortium bilden.", modelled := false, models := [] },
       { path := "2", kind := .effect, quote := "Gruppen verbundener Gegenparteien sind als Einheit zu behandeln.", modelled := false, models := [] },
@@ -1800,8 +1800,8 @@ def ERV : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem ERV_covers : covers ERV.act ERV = true := by decide +kernel
 
-/-- 242 of the 370 entries are read by a formal model. -/
-theorem ERV_modelled : modelledCount ERV = 242 ∧ normCount ERV = 370 := by decide +kernel
+/-- 244 of the 370 entries are read by a formal model. -/
+theorem ERV_modelled : modelledCount ERV = 244 ∧ normCount ERV = 370 := by decide +kernel
 
 /-- Relations the ERV states between its provisions. -/
 def ERVOverrides : List Override := [

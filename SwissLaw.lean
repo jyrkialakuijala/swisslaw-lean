@@ -46,6 +46,7 @@ import SwissLaw.BankG.Secrecy
 import SwissLaw.BankG.Systemic
 import SwissLaw.ERV.Capital
 import SwissLaw.ERV.Concentration
+import SwissLaw.ERV.ConnectedGroups
 import SwissLaw.ERV.Countercyclical
 import SwissLaw.ERV.Software
 import SwissLaw.ERV.SoftwareCapital

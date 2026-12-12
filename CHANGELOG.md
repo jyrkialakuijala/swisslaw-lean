@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Groups of connected counterparties** (`SwissLaw.ERV.ConnectedGroups`, ROADMAP 25). `labels`, `groups`; proved `linked_same_group`, `same_group_connected`, `connected_iff` and `in_group_iff` against an inductive `Connected` (reflexive, symmetric, transitive closure of the links).
+
 **Nth-to-default baskets** (`SwissLaw.ERV.NthToDefault`, ROADMAP 24). RVV-FINMA Art. 14 (from 2027), with a kernel-evaluable sort by risk-weighted amount. Proved `first_to_default_all`, `counted_length`, `default_adds_back`, `bought_not_reduced`.
 
 **Trading-book positions** (`SwissLaw.ERV.TradingBookPositions`, ROADMAP 23). RVV-FINMA Art. 7–10 (from 2027): `positions` per holding and approach, `towards` per counterparty, Art. 9 as `effectiveApproach`. Proved `approach_matters_only_for_securities`, `cln_twice`, `soldProtection_le`, `mapped_sovereign_left_out`.
