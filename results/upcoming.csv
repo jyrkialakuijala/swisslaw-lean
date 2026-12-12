@@ -1,12 +1,18 @@
 kind,citing,site,text,act,article,path,before,then
 formalizedChanged,SwissLaw/BankG/DepositProtection.lean,,,BankV,42b,1,,ahead
 formalizedChanged,SwissLaw/BankG/DepositProtection.lean,,,BankV,42b,2,,ahead
+formalizedChanged,SwissLaw/ERV/Changes2027.lean,,,ERV,72a,1,,ahead
+formalizedChanged,SwissLaw/ERV/Changes2027.lean,,,ERV,100,5,,ahead
+formalizedChanged,SwissLaw/ERV/Changes2027.lean,,,ERV,100,6,,ahead
+formalizedChanged,SwissLaw/ERV/Changes2027.lean,,,ERV,115,3,,ahead
 formalizedChanged,SwissLaw/GwG/DueDiligence.lean,,,GwV-FINMA,56,2,,ahead
 formalizedChanged,SwissLaw/LiqV/Hqla.lean,,,LiqV,15a,1,,ahead
 formalizedChanged,SwissLaw/LiqV/Nsfr.lean,,,LiqV,17l,1,,notYet
 formalizedChanged,SwissLaw/LiqV/Nsfr.lean,,,LiqV,17p,2,,notYet
 quotation,SwissLaw/BankG/DepositProtection.lean,89,Zur Feststellung der Höhe des nach Artikel 37a Absatz 1 BankG privilegierten Betrags der privilegierten Einlagen werden die einzelnen Saldi einschliesslich der aufgelaufenen Zinsen zugunsten der Einle,BankV,,,,changed
 quotation,SwissLaw/BankG/DepositProtection.lean,109,"Hypotheken, Darlehen oder in anderen Konti vorliegende Überzüge … dürfen nicht berücksichtigt werden",BankV,,,,changed
+quotation,SwissLaw/ERV/Changes2027.lean,22,Zentralbanken und Zentralregierungen,ERV,,,,changed
+quotation,SwissLaw/ERV/Changes2027.lean,105,ausgenommen Gesamtpositionen gegenüber Zentralbanken und Zentralregierungen,ERV,,,,changed
 quotation,SwissLaw/ERV/SystemicTable.lean,16,Je weitere 215 Milliarden Franken,ERV,,,,changed
 quotation,SwissLaw/ERV/SystemicTable.lean,42,G1 | < 697 Mrd. CHF,ERV,,,,changed
 quotation,SwissLaw/ERV/SystemicTable.lean,42,G2 | < 912 Mrd. CHF,ERV,,,,changed

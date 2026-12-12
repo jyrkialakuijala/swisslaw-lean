@@ -154,6 +154,34 @@
    "formalizedAhead": true
   },
   {
+   "act": "ERV",
+   "art": "72a",
+   "path": "1",
+   "module": "SwissLaw/ERV/Changes2027.lean",
+   "formalizedAhead": true
+  },
+  {
+   "act": "ERV",
+   "art": "100",
+   "path": "5",
+   "module": "SwissLaw/ERV/Changes2027.lean",
+   "formalizedAhead": true
+  },
+  {
+   "act": "ERV",
+   "art": "100",
+   "path": "6",
+   "module": "SwissLaw/ERV/Changes2027.lean",
+   "formalizedAhead": true
+  },
+  {
+   "act": "ERV",
+   "art": "115",
+   "path": "3",
+   "module": "SwissLaw/ERV/Changes2027.lean",
+   "formalizedAhead": true
+  },
+  {
    "act": "GwV-FINMA",
    "art": "56",
    "path": "2",
@@ -274,7 +302,9 @@
     "art": "72a",
     "kind": "reworded",
     "heading": "Direkt und indirekt grundpfandgesicherte Positionen: Belehnungsgrad",
-    "models": [],
+    "models": [
+     "SwissLaw.ERV.Changes2027"
+    ],
     "before": "Der Belehnungsgrad des Grundpfandes ist das Verhältnis zwischen dem ausstehenden Kredit und allen Kreditzusagen einerseits und dem ursprünglichen Belehnungswert des Grundpfandes andererseits. Bei Krediten, die durch mehrere Grundpfänder gesichert sind, teilt die Bank zur Ermittlung des Belehnungsgrades pro Grundpfand den Kreditbetrag mittels eines geeigneten Schlüssels auf die Belehnungswerte der verschiedenen Grundpfänder auf. Bei der Berechnung des Belehnungsgrades werden keine risikomindernden Massnahmen nach Artikel 61 berücksichtigt. Einzige Ausnahme sind verpfändete Kontoguthaben, die zum Netting nach Artikel 61 Absatz 1 Buchstabe a zugelassen sind und deren einziger Zweck die Rückzahlung des Kredits ist. Allfällige gleich- oder vorrangige Forderungen sind bei der Berechnung des Belehnungsgrads einzurechnen.",
     "after": "Der Belehnungsgrad des Grundpfandes ist das Verhältnis zwischen dem ausstehenden Kredit und den noch nicht als Kredit ausgezahlten Teilen aller Kreditzusagen einerseits und dem ursprünglichen Belehnungswert des Grundpfandes andererseits. Bei Krediten, die durch mehrere Grundpfänder gesichert sind, teilt die Bank zur Ermittlung des Belehnungsgrades pro Grundpfand den Kreditbetrag mittels eines geeigneten Schlüssels auf die Belehnungswerte der verschiedenen Grundpfänder auf. Bei der Berechnung des Belehnungsgrades werden keine risikomindernden Massnahmen nach Artikel 61 berücksichtigt. Einzige Ausnahme sind verpfändete Kontoguthaben, die zum Netting nach Artikel 61 Absatz 1 Buchstabe a zugelassen sind und deren einziger Zweck die Rückzahlung des Kredits ist. Allfällige gleich- oder vorrangige Forderungen sind bei der Berechnung des Belehnungsgrads einzurechnen."
    },
@@ -283,6 +313,7 @@
     "kind": "restructured",
     "heading": "Meldung von Klumpenrisiken und anderen grossen Kreditrisiken",
     "models": [
+     "SwissLaw.ERV.Changes2027",
      "SwissLaw.ERV.Concentration"
     ],
     "before": "Die Bank hat ihrem Organ für Oberleitung, Aufsicht und Kontrolle alle bestehenden Klumpenrisiken und anderen grossen Kreditrisiken zu melden: pro Quartal auf Einzelbasis; pro Halbjahr auf konsolidierter Basis. Sie stützt sich für die Meldungen auf den gemäss den Rechnungslegungsvorschriften der FINMA erstellten Abschluss. Die FINMA regelt Ausnahmen, soweit dies für eine angemessene Bemessung der Klumpenrisiken und anderer grosser Kreditrisiken im Rahmen der Risikoverteilung erforderlich ist. Die Meldungen sind jeweils innert sechs Wochen nach Quartals- oder Halbjahresende auf dem von der FINMA festgelegten Formular der bankengesetzlichen Prüfgesellschaft und der FINMA zuzustellen. Für die Meldungen gelten folgende Stichtage: Gesamtposition: letzter Tag des aktuellen Quartals und Halbjahres; Kernkapital: letzter Tag des aktuellen oder vergangenen Quartals und Halbjahres. Zu melden sind namentlich: alle Klumpenrisiken; alle Positionen, die ohne Anwendung der Risikominderung nach Artikel 119 Absatz 1 mindestens 10 Prozent des anrechenbaren Kernkapitals betragen; alle Gesamtpositionen, für die keine Obergrenze gilt und die mindestens 10 Prozent des anrechenbaren Kernkapitals betragen. Zusätzlich pro Jahr zu melden sind die zwanzig grössten Gesamtpositionen, unabhängig davon, ob diese Klumpenrisiken sind oder nicht, ausgenommen Gesamtpositionen gegenüber Zentralbanken und Zentralregierungen. Die Positionen nach den Absätzen 4 und 5 sind als Werte sowohl vor als auch nach Anwendung der Risikominderung nach Artikel 119 Absatz 1 zu melden. Betrifft ein Klumpenrisiko ein Mitglied der Organe oder einen im Sinne von Artikel 3 Absatz 2 Buchstabe cbis BankG qualifiziert Beteiligten der Bank oder eine ihnen nahestehende Person oder Gesellschaft, so ist das Klumpenrisiko in den Meldungen mit dem Sammelbegriff «Organgeschäft» zu kennzeichnen. Betrifft ein Klumpenrisiko eine Gruppengesellschaft, so ist das Klumpenrisiko in den Meldungen mit dem Sammelbegriff «Gruppengeschäft» zu kennzeichnen. Zu melden sind auch diejenigen Teile der Position Gruppengeschäft, die nach den Artikeln 111a Absatz 1 und 112 Absatz 2 Buchstabe d von der Obergrenze ausgenommen sind. Die Prüfgesellschaft beurteilt die zur Sicherstellung der korrekten Ermittlung und Meldung der Risiken implementierten bankinternen Kontrollen und würdigt die Entwicklung der Risiken.",
@@ -303,7 +334,9 @@
     "art": "115",
     "kind": "reworded",
     "heading": "Positionsberechnung bei Transaktionen mit Gegenpartei-Kreditrisiko",
-    "models": [],
+    "models": [
+     "SwissLaw.ERV.Changes2027"
+    ],
     "before": "Die Positionswerte für Derivate und Geschäfte mit langer Abwicklungsdauer, die im Banken- oder im Handelsbuch gehalten werden, sind bezüglich des Gegenpartei-Kreditrisikos nach den Artikeln 57 und 58 zu berechnen. Für nichtlineare Derivate im Handelsbuch sind im Positionswert zusätzlich die Kreditrisiken der zugrunde liegenden Vermögenswerte (Underlyings) unter Annahme eines vollständigen Wertverlusts zu berechnen. Die Positionswerte für Wertpapierfinanzierungsgeschäfte, die im Banken- oder im Handelsbuch gehalten werden, sind nach dem einfachen oder dem umfassenden Ansatz (Art. 62) zu berechnen; Modellansätze dürfen nicht verwendet werden. Die FINMA erlässt technische Ausführungsbestimmungen. Sie richtet sich dabei nach dem Basler Mindeststandard zu grossen Risiken (LEX).",
     "after": "Die Positionswerte für Derivate und Geschäfte mit langer Abwicklungsdauer, die im Banken- oder im Handelsbuch gehalten werden, sind bezüglich des Gegenpartei-Kreditrisikos nach den Artikeln 57 und 58 zu berechnen. Für nichtlineare Derivate im Handelsbuch sind im Positionswert zusätzlich die Kreditrisiken der zugrunde liegenden Vermögenswerte (Underlyings) unter Annahme eines vollständigen Wertverlusts zu berechnen. Die Positionswerte für Wertpapierfinanzierungsgeschäfte, die im Banken- oder im Handelsbuch gehalten werden, sind nach dem einfachen oder dem umfassenden Ansatz (Art. 62) zu berechnen; Modellansätze dürfen nicht verwendet werden. Die FINMA erlässt technische Ausführungsbestimmungen. Sie richtet sich dabei nach dem LEX."
    }
@@ -514,6 +547,10 @@
   "ERV": [
    [
     "100",
+    "5"
+   ],
+   [
+    "100",
     "5bis"
    ],
    [
@@ -529,6 +566,22 @@
     "5quater"
    ],
    [
+    "100",
+    "5ter"
+   ],
+   [
+    "100",
+    "6"
+   ],
+   [
+    "109",
+    "6"
+   ],
+   [
+    "115",
+    "3"
+   ],
+   [
     "129",
     "2"
    ],
@@ -539,6 +592,14 @@
    [
     "129",
     "4"
+   ],
+   [
+    "71b",
+    "1"
+   ],
+   [
+    "71b",
+    "2"
    ],
    [
     "72a",
@@ -1250,6 +1311,18 @@
    "module": "SwissLaw/BankG/DepositProtection.lean",
    "line": 109,
    "quote": "Hypotheken, Darlehen oder in anderen Konti vorliegende Überzüge … dürfen nicht berücksichtigt werden"
+  },
+  {
+   "act": "ERV",
+   "module": "SwissLaw/ERV/Changes2027.lean",
+   "line": 22,
+   "quote": "Zentralbanken und Zentralregierungen"
+  },
+  {
+   "act": "ERV",
+   "module": "SwissLaw/ERV/Changes2027.lean",
+   "line": 105,
+   "quote": "ausgenommen Gesamtpositionen gegenüber Zentralbanken und Zentralregierungen"
   },
   {
    "act": "ERV",

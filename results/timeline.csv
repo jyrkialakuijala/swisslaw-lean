@@ -2510,6 +2510,22 @@ ERV,100,4/c,2025-01-01,amended,,,AS 2024 13
 ERV,100,4/c,2025-01-24,text,inForce,,
 ERV,100,4/c,2027-01-01,text,inForce,,
 ERV,100,4/c,2029-01-01,text,inForce,,
+ERV,100,5,2023-01-01,text,inForce,,
+ERV,100,5,2024-01-01,text,inForce,,
+ERV,100,5,2025-01-01,text,inForce,,
+ERV,100,5,2025-01-01,inserted,,,AS 2024 13
+ERV,100,5,2025-01-01,amended,,,AS 2024 13
+ERV,100,5,2025-01-24,text,inForce,,
+ERV,100,5,2027-01-01,text,inForce,yes,
+ERV,100,5,2029-01-01,text,inForce,,
+ERV,100,6,2023-01-01,text,inForce,,
+ERV,100,6,2024-01-01,text,inForce,,
+ERV,100,6,2025-01-01,text,inForce,,
+ERV,100,6,2025-01-01,inserted,,,AS 2024 13
+ERV,100,6,2025-01-01,amended,,,AS 2024 13
+ERV,100,6,2025-01-24,text,inForce,,
+ERV,100,6,2027-01-01,text,inForce,yes,
+ERV,100,6,2029-01-01,text,inForce,,
 ERV,101,,2023-01-01,text,inForce,,
 ERV,101,,2024-01-01,text,inForce,,
 ERV,101,,2025-01-01,text,inForce,yes,
@@ -2609,6 +2625,13 @@ ERV,113,2/c,2025-01-01,amended,,,AS 2024 13
 ERV,113,2/c,2025-01-24,text,inForce,,
 ERV,113,2/c,2027-01-01,text,inForce,,
 ERV,113,2/c,2029-01-01,text,inForce,,
+ERV,115,3,2023-01-01,text,inForce,,
+ERV,115,3,2024-01-01,text,inForce,,
+ERV,115,3,2025-01-01,text,inForce,yes,
+ERV,115,3,2025-01-01,amended,,,AS 2024 13
+ERV,115,3,2025-01-24,text,inForce,,
+ERV,115,3,2027-01-01,text,inForce,yes,
+ERV,115,3,2029-01-01,text,inForce,,
 ERV,124,3/a,2019-01-01,amended,,,AS 2018 5241
 ERV,124,3/a,2020-01-01,amended,,,AS 2019 4623
 ERV,124,3/a,2020-01-01,inserted,,,AS 2019 4623
@@ -3535,6 +3558,13 @@ ERV,70,4,2025-01-01,amended,,,AS 2024 13
 ERV,70,4,2025-01-24,text,inForce,,
 ERV,70,4,2027-01-01,text,inForce,,
 ERV,70,4,2029-01-01,text,inForce,,
+ERV,72a,1,2023-01-01,text,absent,,
+ERV,72a,1,2024-01-01,text,absent,,
+ERV,72a,1,2025-01-01,text,inForce,yes,
+ERV,72a,1,2025-01-01,inserted,,,AS 2024 13
+ERV,72a,1,2025-01-24,text,inForce,,
+ERV,72a,1,2027-01-01,text,inForce,yes,
+ERV,72a,1,2029-01-01,text,inForce,,
 ERV,72b,1,2023-01-01,text,absent,,
 ERV,72b,1,2024-01-01,text,absent,,
 ERV,72b,1,2025-01-01,text,inForce,yes,

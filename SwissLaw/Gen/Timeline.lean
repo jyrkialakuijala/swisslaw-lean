@@ -406,6 +406,8 @@ def entries : List Entry := [
   ⟨"ERV", "100", "4/a", ⟨2025, 1, 24⟩, ⟨2023, 1, 1⟩, true, none, [⟨2025, 1, 1⟩]⟩,
   ⟨"ERV", "100", "4/b", ⟨2025, 1, 24⟩, ⟨2023, 1, 1⟩, true, none, [⟨2025, 1, 1⟩]⟩,
   ⟨"ERV", "100", "4/c", ⟨2025, 1, 24⟩, ⟨2023, 1, 1⟩, true, none, [⟨2025, 1, 1⟩]⟩,
+  ⟨"ERV", "100", "5", ⟨2025, 1, 24⟩, ⟨2023, 1, 1⟩, true, some ⟨2027, 1, 1⟩, [⟨2025, 1, 1⟩, ⟨2027, 1, 1⟩]⟩,
+  ⟨"ERV", "100", "6", ⟨2025, 1, 24⟩, ⟨2023, 1, 1⟩, true, some ⟨2027, 1, 1⟩, [⟨2025, 1, 1⟩, ⟨2027, 1, 1⟩]⟩,
   ⟨"ERV", "101", "", ⟨2025, 1, 24⟩, ⟨2025, 1, 1⟩, false, none, [⟨2025, 1, 1⟩]⟩,
   ⟨"ERV", "103", "b/1", ⟨2025, 1, 24⟩, ⟨2023, 1, 1⟩, true, none, []⟩,
   ⟨"ERV", "103", "b/2", ⟨2025, 1, 24⟩, ⟨2023, 1, 1⟩, true, none, []⟩,
@@ -421,6 +423,7 @@ def entries : List Entry := [
   ⟨"ERV", "113", "2/a", ⟨2025, 1, 24⟩, ⟨2025, 1, 1⟩, false, none, [⟨2025, 1, 1⟩]⟩,
   ⟨"ERV", "113", "2/b", ⟨2025, 1, 24⟩, ⟨2023, 1, 1⟩, true, none, [⟨2025, 1, 1⟩]⟩,
   ⟨"ERV", "113", "2/c", ⟨2025, 1, 24⟩, ⟨2023, 1, 1⟩, true, none, [⟨2025, 1, 1⟩]⟩,
+  ⟨"ERV", "115", "3", ⟨2025, 1, 24⟩, ⟨2025, 1, 1⟩, false, some ⟨2027, 1, 1⟩, [⟨2025, 1, 1⟩, ⟨2027, 1, 1⟩]⟩,
   ⟨"ERV", "124", "3/a", ⟨2025, 1, 24⟩, ⟨2020, 1, 1⟩, true, none, [⟨2019, 1, 1⟩, ⟨2020, 1, 1⟩]⟩,
   ⟨"ERV", "124", "3/b", ⟨2025, 1, 24⟩, ⟨2020, 1, 1⟩, true, none, [⟨2019, 1, 1⟩, ⟨2020, 1, 1⟩]⟩,
   ⟨"ERV", "124", "3/c", ⟨2025, 1, 24⟩, ⟨2020, 1, 1⟩, true, none, [⟨2019, 1, 1⟩, ⟨2020, 1, 1⟩]⟩,
@@ -549,6 +552,7 @@ def entries : List Entry := [
   ⟨"ERV", "69", "4", ⟨2025, 1, 24⟩, ⟨2025, 1, 1⟩, false, none, [⟨2025, 1, 1⟩]⟩,
   ⟨"ERV", "70", "3", ⟨2025, 1, 24⟩, ⟨2025, 1, 1⟩, false, none, [⟨2025, 1, 1⟩]⟩,
   ⟨"ERV", "70", "4", ⟨2025, 1, 24⟩, ⟨2025, 1, 1⟩, false, none, [⟨2025, 1, 1⟩]⟩,
+  ⟨"ERV", "72a", "1", ⟨2025, 1, 24⟩, ⟨2025, 1, 1⟩, false, some ⟨2027, 1, 1⟩, [⟨2025, 1, 1⟩, ⟨2027, 1, 1⟩]⟩,
   ⟨"ERV", "72b", "1", ⟨2025, 1, 24⟩, ⟨2025, 1, 1⟩, false, none, [⟨2025, 1, 1⟩]⟩,
   ⟨"ERV", "72b", "2", ⟨2025, 1, 24⟩, ⟨2025, 1, 1⟩, false, none, [⟨2025, 1, 1⟩]⟩,
   ⟨"ERV", "72b", "5", ⟨2025, 1, 24⟩, ⟨2025, 1, 1⟩, false, none, [⟨2025, 1, 1⟩]⟩,
@@ -1337,8 +1341,8 @@ version in force, and the next change comes after it. -/
 theorem well_dated : entries.all (fun e => sorted e.changes && decide (e.since ≤ e.version) &&
     (match e.next with | some n => decide (e.version < n) | none => true)) = true := by decide +kernel
 
-/-- 1296 formalized provisions. -/
-theorem count : entries.length = 1296 := by decide +kernel
+/-- 1300 formalized provisions. -/
+theorem count : entries.length = 1300 := by decide +kernel
 
 /-- The entries whose wording changes on a day. -/
 def changingOn (d : Date) : List Entry := entries.filter (fun e => e.next == some d)

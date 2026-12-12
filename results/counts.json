@@ -27,7 +27,7 @@
       "inForce": 440
     },
     "ERV": {
-      "modelled": 294,
+      "modelled": 298,
       "inForce": 1114
     },
     "LiqV": {
@@ -197,9 +197,9 @@
       "mechanicalOnly": 350
     },
     "ERV": {
-      "formalized": 294,
+      "formalized": 298,
       "readForFinding": 0,
-      "mechanicalOnly": 820
+      "mechanicalOnly": 816
     },
     "LiqV": {
       "formalized": 95,
@@ -401,8 +401,8 @@
     "crossNew": 0,
     "circularsNew": 0,
     "formalizedGone": 0,
-    "formalizedChanged": 6,
-    "formalizedChangedAhead": 4,
+    "formalizedChanged": 10,
+    "formalizedChangedAhead": 8,
     "tasks": {
       "clauses": 144,
       "namedByOrdinance": 90,

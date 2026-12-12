@@ -1567,6 +1567,11 @@ def ERV : List ArticleNorms := [
       { path := "3", kind := .effect, quote := "Als KMU gelten Unternehmen, die im letzten Geschäftsjahr einen konsolidierten Jahresumsatz von höchstens 75 Millionen Franken erzielten. Gehört das KMU einem Konzern an, so ist der konsolidierte …", modelled := true, models := ["SwissLaw.ERV.RiskWeights"] },
       { path := "4", kind := .permission, quote := "Banken der Kategorien 3–5 nach Anhang 3 BankV können abweichend von Absatz 3 Unternehmen, die über maximal 250 Mitarbeitende verfügen, ungeachtet des konsolidierten Jahresumsatzes als KMU einstufen. …", modelled := true, models := ["SwissLaw.ERV.RiskWeights"] },
       { path := "5", kind := .exemption, quote := "Positionen gegenüber KMU, ausgenommen direkt und indirekt grundpfandgesicherte Positionen, können der Positionsklasse Retailpositionen (Art. 71) zugeordnet werden, wenn sie die Voraussetzungen für …", modelled := false, models := [] }] },
+  { art := "72a", norms := [
+      { path := "1", kind := .effect, quote := "Der Belehnungsgrad des Grundpfandes ist das Verhältnis zwischen dem ausstehenden Kredit und allen Kreditzusagen einerseits und dem ursprünglichen Belehnungswert des Grundpfandes andererseits.", modelled := true, models := ["SwissLaw.ERV.Changes2027"] },
+      { path := "2", kind := .effect, quote := "Bei Krediten, die durch mehrere Grundpfänder gesichert sind, teilt die Bank zur Ermittlung des Belehnungsgrades pro Grundpfand den Kreditbetrag mittels eines geeigneten Schlüssels auf die …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Bei der Berechnung des Belehnungsgrades werden keine risikomindernden Massnahmen nach Artikel 61 berücksichtigt. Einzige Ausnahme sind verpfändete Kontoguthaben, die zum Netting nach Artikel 61 …", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Allfällige gleich- oder vorrangige Forderungen sind bei der Berechnung des Belehnungsgrads einzurechnen.", modelled := false, models := [] }] },
   { art := "72b", norms := [
       { path := "1", kind := .fiction, quote := "Der ursprüngliche Belehnungswert des Grundpfandes ist im Rahmen der Kreditvergabe bei Neugeschäften und bei Krediterhöhungen festzulegen und während fünf Jahren beizubehalten. Werden die bei einer …", modelled := true, models := ["SwissLaw.ERV.Transitional"] },
       { path := "2", kind := .effect, quote := "Werden während dieser fünf Jahre Änderungen am Grundpfand vorgenommen, die dessen Wert erhöhen, ohne dass der Kredit erhöht wird, so ist eine Erhöhung des Belehnungswerts über den ursprünglichen …", modelled := true, models := ["SwissLaw.ERV.Transitional"] },
@@ -1693,8 +1698,8 @@ def ERV : List ArticleNorms := [
       { path := "4/a", kind := .duty, quote := "alle Klumpenrisiken;", modelled := true, models := ["SwissLaw.ERV.Concentration"] },
       { path := "4/b", kind := .duty, quote := "alle Positionen, die ohne Anwendung der Risikominderung nach Artikel 119 Absatz 1 mindestens 10 Prozent des anrechenbaren Kernkapitals betragen;", modelled := true, models := ["SwissLaw.ERV.Concentration"] },
       { path := "4/c", kind := .duty, quote := "alle Gesamtpositionen, für die keine Obergrenze gilt und die mindestens 10 Prozent des anrechenbaren Kernkapitals betragen.", modelled := true, models := ["SwissLaw.ERV.Concentration"] },
-      { path := "5", kind := .exemption, quote := "Zusätzlich pro Jahr zu melden sind die zwanzig grössten Gesamtpositionen, unabhängig davon, ob diese Klumpenrisiken sind oder nicht, ausgenommen Gesamtpositionen gegenüber Zentralbanken und …", modelled := false, models := [] },
-      { path := "6", kind := .duty, quote := "Die Positionen nach den Absätzen 4 und 5 sind als Werte sowohl vor als auch nach Anwendung der Risikominderung nach Artikel 119 Absatz 1 zu melden.", modelled := false, models := [] },
+      { path := "5", kind := .exemption, quote := "Zusätzlich pro Jahr zu melden sind die zwanzig grössten Gesamtpositionen, unabhängig davon, ob diese Klumpenrisiken sind oder nicht, ausgenommen Gesamtpositionen gegenüber Zentralbanken und …", modelled := true, models := ["SwissLaw.ERV.Changes2027"] },
+      { path := "6", kind := .duty, quote := "Die Positionen nach den Absätzen 4 und 5 sind als Werte sowohl vor als auch nach Anwendung der Risikominderung nach Artikel 119 Absatz 1 zu melden.", modelled := true, models := ["SwissLaw.ERV.Changes2027"] },
       { path := "7", kind := .effect, quote := "Betrifft ein Klumpenrisiko ein Mitglied der Organe oder einen im Sinne von Artikel 3 Absatz 2 Buchstabe cbis BankG qualifiziert Beteiligten der Bank oder eine ihnen nahestehende Person oder …", modelled := false, models := [] },
       { path := "8", kind := .exemption, quote := "Betrifft ein Klumpenrisiko eine Gruppengesellschaft, so ist das Klumpenrisiko in den Meldungen mit dem Sammelbegriff «Gruppengeschäft» zu kennzeichnen. Zu melden sind auch diejenigen Teile der …", modelled := false, models := [] },
       { path := "9", kind := .effect, quote := "Die Prüfgesellschaft beurteilt die zur Sicherstellung der korrekten Ermittlung und Meldung der Risiken implementierten bankinternen Kontrollen und würdigt die Entwicklung der Risiken.", modelled := false, models := [] }] },
@@ -1745,6 +1750,10 @@ def ERV : List ArticleNorms := [
       { path := "2/a", kind := .effect, quote := "gegenüber Kantonen der Ratingklassen 1 und 2 nach Anhang 2: mit einem Satz von 20 Prozent;", modelled := true, models := ["SwissLaw.ERV.Concentration"] },
       { path := "2/b", kind := .effect, quote := "in nach dem Pfandbriefgesetz vom 25. Juni 1930 ausgegebenen inländischen Pfandbriefen: mit einem Satz von 10 Prozent;", modelled := true, models := ["SwissLaw.ERV.Concentration"] },
       { path := "2/c", kind := .effect, quote := "in gedeckten Schuldverschreibungen nach Artikel 118 Absatz 1 Buchstabe c: mit einem Satz von mindestens 20 Prozent.", modelled := true, models := ["SwissLaw.ERV.Concentration"] }] },
+  { art := "115", norms := [
+      { path := "1", kind := .effect, quote := "Die Positionswerte für Derivate und Geschäfte mit langer Abwicklungsdauer, die im Banken- oder im Handelsbuch gehalten werden, sind bezüglich des Gegenpartei-Kreditrisikos nach den Artikeln 57 und 58 …", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Für nichtlineare Derivate im Handelsbuch sind im Positionswert zusätzlich die Kreditrisiken der zugrunde liegenden Vermögenswerte (Underlyings) unter Annahme eines vollständigen Wertverlusts zu …", modelled := false, models := [] },
+      { path := "3", kind := .prohibition, quote := "Die Positionswerte für Wertpapierfinanzierungsgeschäfte, die im Banken- oder im Handelsbuch gehalten werden, sind nach dem einfachen oder dem umfassenden Ansatz (Art. 62) zu berechnen; Modellansätze …", modelled := true, models := ["SwissLaw.ERV.Changes2027"] }] },
   { art := "124", norms := [
       { path := "1", kind := .effect, quote := "Neben den für alle Banken geltenden Anforderungen an die Eigenmittel und die Risikoverteilung nach dem 2.–4. Titel dieser Verordnung gelten für systemrelevante Banken zusätzlich die besonderen …", modelled := false, models := [] },
       { path := "2", kind := .effect, quote := "Die Höhe der besonderen Anforderungen wird auf oberster Stufe der Finanzgruppe bestimmt.", modelled := false, models := [] },
@@ -1869,8 +1878,8 @@ def ERV : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem ERV_covers : covers ERV.act ERV = true := by decide +kernel
 
-/-- 294 of the 430 entries are read by a formal model. -/
-theorem ERV_modelled : modelledCount ERV = 294 ∧ normCount ERV = 430 := by decide +kernel
+/-- 298 of the 437 entries are read by a formal model. -/
+theorem ERV_modelled : modelledCount ERV = 298 ∧ normCount ERV = 437 := by decide +kernel
 
 /-- Relations the ERV states between its provisions. -/
 def ERVOverrides : List Override := [
