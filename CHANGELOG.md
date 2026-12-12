@@ -11,7 +11,9 @@ federal acts for defects. Following its findings, checked against our sources:
 reports KKV Art. 122b, where the Italian «ma almeno 20 milioni» says at least
 and the German «höchstens jedoch 20 Millionen Franken» at most; two benchmark
 cases added (18); the README's «GwV Art. 1a Abs. 2» corrected to Art. 1
-Bst. ater Ziff. 2. ROADMAP section N lists the further ideas (309–313).
+Bst. ater Ziff. 2. ROADMAP section N lists the further ideas (309–315).
+HazardAnalysis.md section 7 draws the hazards, the lessons, the test cases
+(benchmark now 20) and the new approaches from this comparison.
 
 **Threshold deductions** (`SwissLaw.ERV.ThresholdDeductions`, ROADMAP 14). ERV Art. 35–40 as a calculator: threshold 1 for holdings of at most 10 % (deducted pro rata, Art. 37 Abs. 2), threshold 2 for significant holdings, MSR and DTA separately, threshold 3 as the fixed point of Art. 35 Abs. 4, and the 250 % weight of the remainder. Proved: the threshold-3 deduction leaves at most 15 % of the final CET1, and is the smallest that does.
 

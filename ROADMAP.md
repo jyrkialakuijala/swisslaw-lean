@@ -417,3 +417,5 @@ against our sources:
 | 311 | Structural language differences told apart from label markup defects (GwG Art. 12 in Italian has the text of Bst. bbis under a placeholder label) | S |
 | 312 | Calibration: planted false findings that the second reading must reject, and a blind random sample of articles to estimate the share of defects the detectors miss | M |
 | 313 | A benchmark shared with other projects, keyed by SR number, article, path and language | M |
+| 314 | Every site named in the README and the essays checked against the findings record (the README said «GwV Art. 1a Abs. 2» for `1/ater/2`) | S |
+| 315 | Findings graded by consequence: the texts differ, a citation is wrong, the meaning differs, markup, known to Fedlex | M |

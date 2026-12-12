@@ -193,6 +193,28 @@
     "at least"
    ],
    "source": "this project: «minimo fino al 50 per cento» bounds from above, like «bis zu 50 Prozent»"
+  },
+  {
+   "id": "finmag-59-58-one-paragraph",
+   "expect": "report",
+   "act": "FINMAG",
+   "site": "59/1",
+   "contains": [
+    "«Artikel 58 Absatz 1»",
+    "no such subdivision"
+   ],
+   "source": "this project; a paragraph cited in an article that has only one: the edge case a resolver may accept (lean-ch-law does not report it)"
+  },
+  {
+   "id": "gwv-1-ater-3quater",
+   "expect": "report",
+   "act": "GwV",
+   "site": "1/ater/2",
+   "contains": [
+    "3quater",
+    "no such subdivision"
+   ],
+   "source": "this project and lean-ch-law agree that GwG Art. 2 Abs. 3quater is not in the GwG in force; lean-ch-law rates it no error"
   }
  ]
 }

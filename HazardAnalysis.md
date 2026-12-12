@@ -1,4 +1,4 @@
-# Hazard analysis: what two efforts on the same law teach each other
+# Hazard analysis: what several efforts on the same law teach each other
 
 In December 2026 another project,
 [swiss-law-audit](https://github.com/mancap314/swiss-law-audit), set out to find
@@ -261,7 +261,137 @@ analysis».
    and all 58 say «not reviewed». Filling that field is the work of a reader
    who did not write the module.
 
-## 7. In short
+## 7. A third reader: lean-ch-law
+
+A few days later a third project appeared,
+[lean-ch-law](https://github.com/swissspidy/lean-ch-law). Like the second, it
+audits rather than models. It reads the 2 129 federal acts in force in German,
+French and Italian. By its own account it certifies in Lean that 52 035
+citations resolve and that 507 structural faults are what it says they are. It uses the same Lean, no
+Mathlib, the same licence and the same Fedlex sources. About thirty of its
+findings fall in our 37 acts. Most agree with ours, including the cited
+articles that the language versions swap, which we had only just learned to see.
+
+Agreement of this kind is pleasant but tells us little. The disagreements
+taught us something.
+
+### Hazards it revealed
+
+Each is stated with its cause, as in section 2, and with the control that
+answers it.
+
+1. **A number can match while its meaning flips.**
+   - What we missed: KKV Art. 122b holds the organs to «höchstens jedoch 20
+     Millionen Franken»; the Italian says «ma almeno 20 milioni di franchi».
+     Our check of amounts saw 20 million on both sides and was content.
+   - Cause: we compared whether a number was there, not what the text does
+     with it.
+   - Control: the bound of an amount is now compared across languages
+     (`tools/textchecks.py`). The benchmark holds the case, together with an
+     Italian «minimo fino al 50 per cento» that must stay silent, because the
+     nearest word bounds from above.
+2. **«The texts differ» is not «the law is wrong».**
+   - Three of our findings each say something true, at a strength they do not
+     have:
+     - KreV-FINMA Art. 50: the German cites «Artikel 57», the French «art. 56,
+       al. 2, let. a». Both lead to the SA-CCR. The citations differ; the
+       meaning does not.
+     - GwG Art. 12 in Italian: the text of Bst. bbis is there, under a broken
+       label. That is a defect of markup, not of the law.
+     - GwV Art. 1 Bst. ater Ziff. 2: it cites a paragraph that is not in the GwG
+       in force. The other project calls this no error, on the ground that the
+       paragraph has been adopted but is not yet in force. We cannot check that
+       ground from our sources.
+   - Cause: our families say what kind of thing a finding is about, but not
+     what follows from it.
+   - Control: grade findings by consequence (ROADMAP 315), and tell markup from
+     text (311).
+3. **Our prose drifted from our data.**
+   - The record said `1/ater/2`; the README, written by hand, said «Art. 1a
+     Abs. 2». Every check ran on the record; none ran on the prose.
+   - Control: every site named in the README is checked against the record
+     (ROADMAP 314).
+4. **The edge of the corpus looked like safety.**
+   - Citations into acts we do not hold (OR, NBG, VAG) are counted as
+     external and then go unchecked. The other project found BankG Art. 12
+     Abs. 3 citing OR provisions that no longer exist. «We do not hold that
+     act» had quietly become «nothing is wrong there».
+   - Control: check those citations against the SR index (309), and state the
+     number of unchecked targets next to every count of checked ones.
+5. **The one-paragraph article.**
+   - We report that FINMAG Art. 59 and 61 cite «Artikel 58 Absatz 1» and
+     «Absatz 2» of an article that has had a single paragraph since 2018. The
+     other project does not; its resolver seems to accept a numbered paragraph
+     in an article without numbered paragraphs. That is an inference, not a
+     tested fact.
+   - The case is a classic edge for any resolver, so it is now a benchmark
+     case, and it would belong in a benchmark shared between projects.
+6. **Known defects counted again.**
+   - Fedlex footnotes some defects itself («Siehe heute …»). The other project
+     marks such findings as known; we count them like any other.
+   - Control: ROADMAP 310.
+7. **Readers who were trained alike.**
+   - The other project says that its reviews were made by a language model,
+     not by a lawyer. Two readers agree as evidence only to the degree that they
+     are independent. Readers built with the same tools and the same habits
+     share blind spots, and their agreement is weaker evidence than it looks.
+   - Control: send the disagreements, and the readings adopted, to a reader of
+     another kind first (ROADMAP 308).
+
+### What a third reader teaches
+
+- **With two readers, a disagreement is a stalemate; with three, it is a
+  question.** A third reader does not settle a question by majority. The text
+  settles it. What the third reader does is pose the question sharply, at an
+  exact article, in an exact language.
+- **Agreement is cheap and disagreement is precious.** Thirty findings
+  agreed; three disagreements produced every change recorded here. A
+  comparison is worth what its disagreements are worth, so they should be
+  sought out rather than smoothed over.
+- **A finding is a claim, and a claim has a strength.** «These two texts
+  differ», «this citation is wrong» and «the law means something else in
+  Italian» are different claims. A record that cannot say which one it makes
+  will overstate some and understate others.
+- **Patterns can find meaning, and meaning needs patterns.** KKV Art. 122b is
+  a defect of meaning, yet a pattern over words found it. This project models
+  meaning, yet it missed it, because its models cover other provisions. Depth
+  and breadth need each other, and here the breadth found something of
+  meaning.
+- **What is written by hand drifts.** Everything checked by machine stayed
+  right; the one error was in a sentence a person (or a model) wrote. Prose
+  that states facts should be generated from the record, or checked against
+  it.
+- **Credit is part of the method.** The benchmark cases name the project that
+  found them. Done this way, the next project inherits all the earlier ones'
+  experience, and nobody has to rediscover the same edges.
+
+### Test cases it gave
+
+All are in `data/benchmark/cases.json` and run in CI:
+
+| Case | Expect | Why |
+|---|---|---|
+| KKV Art. 122b, Italian bound | report | «höchstens jedoch» against «ma almeno» (found by lean-ch-law) |
+| FinfraV Art. 13 Abs. 1bis, Italian | silent | «minimo fino al 50 per cento» bounds from above |
+| FINMAG Art. 59 Abs. 1 → Art. 58 Abs. 1 | report | a paragraph cited in an article that has only one |
+| GwV Art. 1 Bst. ater Ziff. 2 → GwG Art. 2 Abs. 3quater | report | not in the GwG in force; the other project rates it differently |
+
+### New approaches for building such a system
+
+- **Treat other projects as test oracles.** Keep a benchmark shared between
+  projects, keyed by SR number, article, path and language. Give it graded
+  verdicts: differs, wrong citation, wrong meaning, markup, known (ROADMAP 313).
+- **Calibrate the second reading.** Plant false findings that must be
+  rejected, and estimate the share of defects that is missed from a blind
+  random sample of articles, as the other project does (312).
+- **Generate the prose, or check it.** Any sentence that states a fact about a
+  provision should come from the record, or be tested against it (314).
+- **Account for the boundary.** Say how many citations lead outside what is
+  checked, and check them against the SR index at least (309).
+- **Grade by consequence** (315), and **diversify the readers**: disagreements
+  go first to a reader unlike those that produced them (308).
+
+## 8. In short
 
 - Each way of reading finds what it can see. Depth and breadth are partners,
   not alternatives.
@@ -274,3 +404,9 @@ analysis».
 - A second project on the same subject is the only instrument that measures
   what the first has missed. It deserves gratitude, and its confirmed findings
   deserve a permanent place in our tests.
+- A third reader turns a stalemate into a question for the text. Agreement is
+  cheap; disagreement is where the learning is.
+- A finding should say how strong a claim it makes: that two texts differ is
+  not that the law is wrong.
+- What is written by hand drifts from what is checked by machine; prose that
+  states facts should be generated or tested.
