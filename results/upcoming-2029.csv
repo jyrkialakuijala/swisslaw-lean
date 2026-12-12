@@ -1,12 +1,8 @@
 kind,citing,site,text,act,article,path,before,then
-formalizedChanged,SwissLaw/FinfraG/ForeignVenues.lean,,,FinfraG,41a,1,,notYet
-formalizedChanged,SwissLaw/FinfraG/ForeignVenues.lean,,,FinfraG,41a,2,,notYet
-formalizedChanged,SwissLaw/FinfraG/ForeignVenues.lean,,,FinfraG,41a,3,,notYet
-formalizedChanged,SwissLaw/FinfraG/ForeignVenues.lean,,,FinfraG,41b,1,,notYet
-formalizedChanged,SwissLaw/FinfraG/ForeignVenues.lean,,,FinfraG,41c,2,,notYet
+formalizedChanged,SwissLaw/FinfraG/ForeignVenues.lean,,,FinfraG,41a,1,,ahead
+formalizedChanged,SwissLaw/FinfraG/ForeignVenues.lean,,,FinfraG,41b,1,,ahead
+formalizedChanged,SwissLaw/FinfraG/ForeignVenues.lean,,,FinfraG,41c,2,,ahead
 formalized,SwissLaw/FinfraG/ForeignVenues.lean,,,FinfraG,41a,1,,notInForce
-formalized,SwissLaw/FinfraG/ForeignVenues.lean,,,FinfraG,41a,2,,notInForce
-formalized,SwissLaw/FinfraG/ForeignVenues.lean,,,FinfraG,41a,3,,notInForce
 formalized,SwissLaw/FinfraG/ForeignVenues.lean,,,FinfraG,41b,1,,notInForce
 formalized,SwissLaw/FinfraG/ForeignVenues.lean,,,FinfraG,41c,2,,notInForce
 quotation,SwissLaw/FinfraG/ForeignVenues.lean,82,eine ausländische Börse,FinfraG,,,,changed

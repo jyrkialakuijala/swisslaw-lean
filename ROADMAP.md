@@ -91,7 +91,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 72 | `consolidate.py`: repealed paragraphs, new articles and renumbering — **done** (`tools/consolidate.py`, with `--selftest`) | M |
 | 73 | `consolidate.py`: build and check the French and Italian versions of 2029 too — **done** (`tools/consolidate.py`, `results/built-changes.json`) | S |
 | 74 | When Fedlex publishes a version that was built, compare the two and record the differences as a test of the builder — **done** (`tools/builder_test.py`, `data/builder-tests.json`) | S |
-| 75 | An alternative world of 2029 in which the Federal Council extends FinfraG Art. 41a–41c | S |
+| 75 | An alternative world of 2029 in which the Federal Council extends FinfraG Art. 41a–41c — **done** (`FinfraG.ForeignVenues`, `lapseWith`) | S |
 | 76 | Consultation drafts as a non-binding «proposed» step, kept apart from adopted law | L |
 | 77 | FINMA's announced circular revisions as dated steps | M |
 | 78 | Side-by-side text of each changed provision in the view of the law ahead | M |

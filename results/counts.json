@@ -420,9 +420,9 @@
     ],
     "crossNew": 0,
     "circularsNew": 0,
-    "formalizedGone": 5,
-    "formalizedChanged": 5,
-    "formalizedChangedAhead": 0,
+    "formalizedGone": 3,
+    "formalizedChanged": 3,
+    "formalizedChangedAhead": 3,
     "tasks": {
       "clauses": 145,
       "namedByOrdinance": 91,
