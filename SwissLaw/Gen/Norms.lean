@@ -2721,6 +2721,36 @@ def FIDLEG : List ArticleNorms := [
   { art := "59", norms := [
       { path := "1", kind := .duty, quote := "Kein Basisinformationsblatt muss erstellen, wer Effekten in Form von Aktien einschliesslich Aktien gleichzustellender Effekten, die Beteiligungsrechte verleihen, wie Partizipations- oder …", modelled := true, models := ["SwissLaw.FIDLEG.Prospectus"] },
       { path := "2", kind := .permission, quote := "Dokumente nach ausländischem Recht, die dem Basisinformationsblatt gleichwertig sind, können anstelle eines Basisinformationsblatts verwendet werden.", modelled := true, models := ["SwissLaw.FIDLEG.Prospectus"] }] },
+  { art := "74", norms := [
+      { path := "", kind := .effect, quote := "Streitigkeiten über Rechtsansprüche zwischen der Kundin oder dem Kunden und dem Finanzdienstleister sollen nach Möglichkeit im Rahmen eines Vermittlungsverfahrens durch eine Ombudsstelle erledigt …", modelled := true, models := ["SwissLaw.FIDLEG.Ombuds"] }] },
+  { art := "75", norms := [
+      { path := "1", kind := .duty, quote := "Das Verfahren vor der Ombudsstelle muss unbürokratisch, fair, rasch, unparteiisch und für die Kundin oder den Kunden kostengünstig oder kostenlos sein.", modelled := false, models := [] },
+      { path := "2", kind := .prohibition, quote := "Es ist vertraulich. Im Rahmen des Vermittlungsverfahrens gemachte Aussagen der Parteien sowie die zwischen einer Partei und der Ombudsstelle geführte Korrespondenz dürfen in einem anderen Verfahren …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Die Parteien haben keinen Anspruch auf Einsicht in die Korrespondenz der Ombudsstelle mit der jeweils anderen Partei.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Ein Vermittlungsgesuch ist jederzeit zulässig, wenn:", modelled := true, models := ["SwissLaw.FIDLEG.Ombuds"] },
+      { path := "4/a", kind := .effect, quote := "es nach den im Verfahrensreglement der Ombudsstelle festgelegten Vorgaben oder mit dem von der Ombudsstelle zur Verfügung gestellten Formular eingereicht wurde;", modelled := true, models := ["SwissLaw.FIDLEG.Ombuds"] },
+      { path := "4/b", kind := .duty, quote := "die Kundin oder der Kunde glaubhaft macht, dass sie oder er zuvor den Finanzdienstleister über ihren oder seinen Standpunkt informiert und versucht hat, sich mit ihm zu einigen;", modelled := true, models := ["SwissLaw.FIDLEG.Ombuds"] },
+      { path := "4/c", kind := .effect, quote := "es nicht offensichtlich missbräuchlich ist oder in der gleichen Sache bereits ein Vermittlungsverfahren durchgeführt wurde; und", modelled := true, models := ["SwissLaw.FIDLEG.Ombuds"] },
+      { path := "4/d", kind := .effect, quote := "weder eine Schlichtungsbehörde noch ein Gericht, ein Schiedsgericht oder eine Verwaltungsbehörde mit der Sache befasst ist oder war.", modelled := true, models := ["SwissLaw.FIDLEG.Ombuds"] },
+      { path := "5", kind := .duty, quote := "Das Verfahren wird in der Amtssprache des Bundes durchgeführt, die die Kundin oder der Kunde wählt. Vorbehalten bleiben abweichende Vereinbarungen zwischen den Parteien, soweit sie sich im Rahmen des …", modelled := false, models := [] },
+      { path := "6", kind := .effect, quote := "Die Ombudsstelle würdigt die ihr unterbreiteten Fälle frei und unterliegt keinen Weisungen.", modelled := false, models := [] },
+      { path := "7", kind := .duty, quote := "Die Ombudsstelle trifft die zweckmässigen Massnahmen zur Vermittlung, sofern diese nicht von vornherein aussichtslos erscheint.", modelled := false, models := [] },
+      { path := "8", kind := .permission, quote := "Kann keine Einigung erzielt werden oder erscheint eine solche aussichtslos, so kann die Ombudsstelle den Parteien gestützt auf die ihr vorliegenden Informationen eine eigene tatsächliche und …", modelled := false, models := [] }] },
+  { art := "76", norms := [
+      { path := "1", kind := .effect, quote := "Die Einreichung eines Vermittlungsgesuchs bei einer Ombudsstelle schliesst eine Zivilklage nicht aus und verhindert eine solche nicht.", modelled := true, models := ["SwissLaw.FIDLEG.Ombuds"] },
+      { path := "2", kind := .permission, quote := "Nach Durchführung eines Verfahrens vor einer Ombudsstelle kann die klagende Partei einseitig auf die Durchführung des Schlichtungsverfahrens nach der Zivilprozessordnung verzichten.", modelled := false, models := [] },
+      { path := "3", kind := .procedure, quote := "Die Ombudsstelle beendet das Verfahren, sobald eine Schlichtungsbehörde, ein Gericht, ein Schiedsgericht oder eine Verwaltungsbehörde mit der Sache befasst ist.", modelled := true, models := ["SwissLaw.FIDLEG.Ombuds"] }] },
+  { art := "77", norms := [
+      { path := "", kind := .duty, quote := "Finanzdienstleister, die nicht ausschliesslich gegenüber institutionellen oder professionellen Kunden nach Artikel 4 Absätze 3 und 4 Finanzdienstleistungen erbringen, müssen sich spätestens mit …", modelled := true, models := ["SwissLaw.FIDLEG.Ombuds"] }] },
+  { art := "78", norms := [
+      { path := "1", kind := .duty, quote := "Finanzdienstleister, die von einem Vermittlungsgesuch um Schlichtung bei einer Ombudsstelle betroffen sind, müssen am Verfahren teilnehmen.", modelled := true, models := ["SwissLaw.FIDLEG.Ombuds"] },
+      { path := "2", kind := .effect, quote := "Sie haben Vorladungen, Aufforderungen zur Stellungnahme sowie Auskunftsanfragen der Ombudsstellen fristgerecht nachzukommen.", modelled := false, models := [] }] },
+  { art := "79", norms := [
+      { path := "1", kind := .duty, quote := "Die Finanzdienstleister informieren ihre Kundinnen und Kunden über die Möglichkeit eines Vermittlungsverfahrens durch eine Ombudsstelle:", modelled := true, models := ["SwissLaw.FIDLEG.Ombuds"] },
+      { path := "1/a", kind := .duty, quote := "bei Eingehung einer Geschäftsbeziehung im Rahmen der Informationspflicht nach Artikel 8 Absatz 1 Buchstabe c;", modelled := true, models := ["SwissLaw.FIDLEG.Ombuds"] },
+      { path := "1/b", kind := .duty, quote := "bei einer Zurückweisung eines von der Kundin oder vom Kunden geltend gemachten Rechtsanspruchs; und", modelled := true, models := ["SwissLaw.FIDLEG.Ombuds"] },
+      { path := "1/c", kind := .duty, quote := "jederzeit auf Anfrage.", modelled := true, models := ["SwissLaw.FIDLEG.Ombuds"] },
+      { path := "2", kind := .effect, quote := "Die Information erfolgt in geeigneter Form und beinhaltet Name und Adresse der Ombudsstelle, der sich der Finanzdienstleister angeschlossen hat.", modelled := false, models := [] }] },
   { art := "92", norms := [
       { path := "", kind := .exemption, quote := "Die Artikel 89–91 gelten nicht für nach Artikel 3 FINMAG Beaufsichtigte und für Personen, die für sie tätig sind.", modelled := true, models := ["SwissLaw.Penal.Table"] }] }
 ]
@@ -2728,8 +2758,8 @@ def FIDLEG : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem FIDLEG_covers : covers FIDLEG.act FIDLEG = true := by decide +kernel
 
-/-- 129 of the 161 entries are read by a formal model. -/
-theorem FIDLEG_modelled : modelledCount FIDLEG = 129 ∧ normCount FIDLEG = 161 := by decide +kernel
+/-- 143 of the 185 entries are read by a formal model. -/
+theorem FIDLEG_modelled : modelledCount FIDLEG = 143 ∧ normCount FIDLEG = 185 := by decide +kernel
 
 /-- Relations the FIDLEG states between its provisions. -/
 def FIDLEGOverrides : List Override := [

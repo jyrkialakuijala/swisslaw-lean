@@ -72,6 +72,7 @@ import SwissLaw.FIDLEG.Clients
 import SwissLaw.FIDLEG.Conduct
 import SwissLaw.FIDLEG.Examples
 import SwissLaw.FIDLEG.Fidlev
+import SwissLaw.FIDLEG.Ombuds
 import SwissLaw.FIDLEG.Payments
 import SwissLaw.FIDLEG.Prospectus
 import SwissLaw.FIDLEG.Suitability

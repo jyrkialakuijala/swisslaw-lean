@@ -1,0 +1,9 @@
+{
+ "id": "FIDLEG-77-optin",
+ "verdict": "confirmed",
+ "checked": [
+  "FIDLEG Art. 4, 5, 77 (German, French, Italian)"
+ ],
+ "note": "FR «qui ne fournissent pas exclusivement des prestations à des clients institutionnels ou à des clients professionnels au sens de l’art. 4, al. 3 et 4»; IT «sono eccettuati da tale obbligo quelli che forniscono tali servizi unicamente a clienti professionali o istituzionali ai sensi dell’articolo 4 capoversi 3 e 4». All three name Art. 4 Abs. 3 and 4, not Art. 5.",
+ "counterReading": "The reference to Art. 4 Abs. 3–4 may be read as naming the categories in general, with the segment after any Art. 5 declaration deciding (`mustJoinBySegment`); then opted-in clients count as retail and opted-out ones as professional, and both effects disappear. The wording, identical in three languages, supports the statutory reading the module adopts."
+}

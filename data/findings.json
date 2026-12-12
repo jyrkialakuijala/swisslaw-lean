@@ -449,5 +449,14 @@
   "act": "FinfraG",
   "site": "154/4",
   "summary": "Art. 154 Abs. 4 says only «Mit Busse», with no maximum amount; Art. 106 Abs. 1 StGB supplies 10 000 CHF."
+ },
+ {
+  "id": "FIDLEG-77-optin",
+  "family": "logic",
+  "basis": "proved",
+  "act": "FIDLEG",
+  "site": "77",
+  "theorem": "FIDLEG.Ombuds.optIn_need_not_join",
+  "summary": "Art. 77 exempts providers serving only professional or institutional clients «nach Artikel 4 Absätze 3 und 4», i.e. by statutory class. A professional client that has opted in to retail treatment (Art. 5 Abs. 5) still counts for the exemption, so a provider serving only such clients need not join an ombuds office; conversely one serving only opted-out clients (professional by Art. 5 Abs. 1) must join."
  }
 ]
