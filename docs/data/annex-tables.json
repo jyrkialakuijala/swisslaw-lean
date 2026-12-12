@@ -8,475 +8,572 @@
      "ziff": "1",
      "label": "Einlagen von Privatkundinnen und Privatkunden",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "1.1",
      "label": "Einlagen von Privatkundinnen und Privatkunden umfassen alle Sicht- und Termineinlagen mit einer Restlaufzeit oder Kündigungsfrist von bis zu 30 Kalendertagen. Termineinlagen mit einer Restlaufzeit von mehr als 30 Kalendertagen sind nicht zu berücksichtigen",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "1.1.1",
      "label": "Stabile Einlagen",
      "rate": 500,
-     "rateText": "5"
+     "rateText": "5",
+     "stated": []
     },
     {
      "ziff": "1.1.2",
      "label": "Weniger stabile Einlagen",
      "rate": 1000,
-     "rateText": "10"
+     "rateText": "10",
+     "stated": []
     },
     {
      "ziff": "1.2",
      "label": "Einlagen von Privatkundinnen und Privatkunden grösser als 1.5 Mio. Schweizerfranken. Diese umfassen alle Sicht- und Termineinlagen mit einer Restlaufzeit oder Kündigungsfrist von bis zu 30 Kalendertagen",
      "rate": 2000,
-     "rateText": "20"
+     "rateText": "20",
+     "stated": []
     },
     {
      "ziff": "2",
      "label": "Unbesicherte, von Geschäfts- oder Grosskunden bereitgestellte Finanzmittel",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "2.1",
      "label": "Sicht- und Termineinlagen von Kleinunternehmen mit einer Restlaufzeit oder Kündigungsfrist von bis zu 30 Kalendertagen",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "2.1.1",
      "label": "Stabile Einlagen",
      "rate": 500,
-     "rateText": "5"
+     "rateText": "5",
+     "stated": []
     },
     {
      "ziff": "2.1.2",
      "label": "Weniger stabile Einlagen",
      "rate": 1000,
-     "rateText": "10"
+     "rateText": "10",
+     "stated": []
     },
     {
      "ziff": "2.2",
      "label": "Operative Einlagen im Zusammenhang mit Clearing-, Depot-, und Cash-Management-Dienstleistungen",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "2.2.1",
      "label": "Operative Einlagen aller Gegenparteien, die vollständig durch die Einlagensicherung gedeckt sind",
      "rate": 500,
-     "rateText": "5"
+     "rateText": "5",
+     "stated": []
     },
     {
      "ziff": "2.2.2",
      "label": "Operative Einlagen aller Gegenparteien, die nicht vollständig durch die Einlagensicherung gedeckt sind",
      "rate": 2500,
-     "rateText": "25"
+     "rateText": "25",
+     "stated": []
     },
     {
      "ziff": "2.3",
      "label": "Anrechenbare Einlagen beim Zentralinstitut von Mitgliedern eines Finanzverbundes",
      "rate": 2500,
-     "rateText": "25"
+     "rateText": "25",
+     "stated": []
     },
     {
      "ziff": "2.4",
      "label": "Einlagen von Nicht-Finanzinstituten, Zentralregierungen, Zentralbanken, untergeordneten Gebietskörperschaften und sonstigen öffentlich-rechtlichen Körperschaften und multilateralen Entwicklungsbanken, wenn:",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "2.4.1",
      "label": "die gesamten Einlagen vollständig durch die Einlagensicherung gedeckt sind",
      "rate": 2000,
-     "rateText": "20"
+     "rateText": "20",
+     "stated": []
     },
     {
      "ziff": "2.4.2",
      "label": "die gesamten Einlagen nicht vollständig durch die Einlagensicherung gedeckt sind",
      "rate": 4000,
-     "rateText": "40"
+     "rateText": "40",
+     "stated": []
     },
     {
      "ziff": "2.4.3",
      "label": "diese von Freizügigkeits-, Bank-, oder Anlagestiftungen angelegt werden, welche Einlagen aus Freizügigkeitskonten und Einlagen aus der gebundenen Selbstvorsorge bündeln",
      "rate": 4000,
-     "rateText": "40"
+     "rateText": "40",
+     "stated": []
     },
     {
      "ziff": "2.5",
      "label": "Sicht- und Termineinlagen von Finanzinstituten gemäss Anhang 1 einschliesslich von mit ihnen verbundener Gesellschaften, von allen anderen juristischen Personen und Geschäftskunden wie Pensionskassen mit einer Restlaufzeit oder Kündigungsfrist von bis zu 30 Kalendertagen",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "2.6",
      "label": "Unbesicherte Schuldverschreibungen",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "2.7",
      "label": "Zusätzliche notwendige Einlagen in Zentralbankreserven",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "3",
      "label": "Besicherte Transaktionen und Sicherheitenswaps, die innert 30 Kalendertagen fällig werden, und bei denen die Sicherheiten nicht zur Deckung von Short-Positionen verwendet werden",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "3.1",
      "label": "Besicherte Finanzierungsgeschäfte mit der SNB, die durch Aktiva der Kategorie 2b oder Aktiva, die nicht HQLA sind («Nicht-HQLA»), besichert sind, und Sicherheitenswaps, die den Austausch von Aktiva der gleichen Kategorie beinhalten und nicht glattgestellt werden",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "3.2",
-     "label": "Besicherte Finanzierungsgeschäfte, die durch Aktiva der Kategorie 2b oder Nicht-HQLA besichert sind und deren Gegenpartei:",
-     "rate": null,
-     "rateText": ""
+     "label": "Besicherte Finanzierungsgeschäfte, die durch Aktiva der Kategorie 2b oder Nicht-HQLA besichert sind und deren Gegenpartei: – die eigene Zentralregierung oder multilaterale Entwicklungsbanken sind; oder – inländische untergeordnete Gebietskörperschaften oder sonstige öffentlich-rechtliche Körperschaften mit einem Risikogewicht von höchstens 20 Prozent sind",
+     "rate": 2500,
+     "rateText": "25",
+     "stated": []
     },
     {
      "ziff": "3.3",
      "label": "Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 2b gegen Aktiva der Kategorie 2a beinhalten",
      "rate": 3500,
-     "rateText": "35"
+     "rateText": "35",
+     "stated": []
     },
     {
      "ziff": "3.4",
      "label": "Besicherte Finanzierungsgeschäfte, die durch Aktiva der Kategorie 2b besichert sind und die nicht mit der eigenen Zentralregierung, multilateralen Entwicklungsbanken oder inländischen, öffentlich-rechtlichen Körperschaften mit einem Risikogewicht von höchstens 20 Prozent als Gegenpartei abgeschlossen wurden",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "3.5",
      "label": "Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 2b gegen Aktiva der Kategorie 1 respektive Nicht-HQLA gegen Aktiva der Kategorie 2b beinhalten",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "3.6",
      "label": "Sicherheitenswaps, die den Austausch von Nicht-HQLA gegen Aktiva der Kategorie 2a beinhalten",
      "rate": 8500,
-     "rateText": "85"
+     "rateText": "85",
+     "stated": []
     },
     {
      "ziff": "3.7",
      "label": "Alle übrigen besicherten Finanzierungsgeschäfte, die durch Nicht-HQLA besichert sind und Sicherheitenswaps, die den Austausch von Nicht-HQLA gegen Aktiva der Kategorie 1 beinhalten",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "4",
      "label": "Sicherheitenswaps, wenn die Sicherheiten zur Deckung von Short-Positionen verwendet werden",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "4.1",
      "label": "Sicherheitenswaps, die den Austausch von Aktiva der gleichen Kategorie beinhalten",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "4.2",
      "label": "Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 2a gegen Aktiva der Kategorie 1 beinhalten",
      "rate": 1500,
-     "rateText": "15"
+     "rateText": "15",
+     "stated": []
     },
     {
      "ziff": "4.3",
      "label": "Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 2b gegen Aktiva der Kategorie 2a beinhalten",
      "rate": 3500,
-     "rateText": "35"
+     "rateText": "35",
+     "stated": []
     },
     {
      "ziff": "4.4",
      "label": "Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 2b gegen Aktiva der Kategorie 1 oder Nicht-HQLA gegen Aktiva der Kategorie 2b beinhalten",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "4.5",
      "label": "Sicherheitenswaps, die den Austausch von Nicht-HQLA gegen Aktiva der Kategorie 2a beinhalten",
      "rate": 8500,
-     "rateText": "85"
+     "rateText": "85",
+     "stated": []
     },
     {
      "ziff": "4.6",
      "label": "Sicherheitenswaps, die den Austausch von Nicht-HQLA gegen Aktiva der Kategorie 1 beinhalten",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "5",
      "label": "Derivatgeschäfte und andere Transaktionen",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "5.1",
      "label": "Nettomittelabfluss aus Derivatgeschäften",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "5.2",
      "label": "Erhöhter Liquiditätsbedarf im Zusammenhang mit Rating-Schwellenwerten in Finanzierungs- und Derivatgeschäften und anderen Transaktionen",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "5.3",
      "label": "Erhöhter Liquiditätsbedarf aufgrund überschüssiger Sicherheiten, die von einer Bank im Zusammenhang mit Derivatgeschäften und anderen Transaktionen gehalten werden und die von der Gegenpartei vertraglich jederzeit zurückgerufen werden können",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "5.4",
      "label": "Erhöhter Liquiditätsbedarf im Zusammenhang mit Sicherheiten für Derivatgeschäfte und anderen Transaktionen, die von der meldepflichtigen Bank vertraglich geschuldet sind",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "5.5",
      "label": "Erhöhter Liquiditätsbedarf im Zusammenhang mit Derivatgeschäften und anderen Transaktionen, die eine Substitution der Sicherheiten durch die Gegenpartei mit Aktiva erlauben, die Nicht-HQLA sind",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "5.6",
      "label": "Erhöhter Liquiditätsbedarf aufgrund von Marktwertveränderungen bei Derivatgeschäften und anderen Transaktionen",
      "rate": null,
-     "rateText": "100 % des grössten absoluten Nettomittelflusses von Sicherheiten innert 30 Kalendertagen der letzten 24 Monate oder 100 % nach internem Modellansatz"
+     "rateText": "100 % des grössten absoluten Nettomittelflusses von Sicherheiten innert 30 Kalendertagen der letzten 24 Monate oder 100 % nach internem Modellansatz",
+     "stated": [
+      10000,
+      10000
+     ]
     },
     {
      "ziff": "5.7",
      "label": "Erhöhter Liquiditätsbedarf aufgrund von Bewertungsänderungen auf für Derivatgeschäfte und andere Transaktionen gestellte Sicherheiten, welche nicht Aktiva der Kategorie 1 sind",
      "rate": 2000,
-     "rateText": "20"
+     "rateText": "20",
+     "stated": []
     },
     {
      "ziff": "6",
      "label": "Verlust von Finanzierungsmöglichkeiten bei forderungsunterlegten Wertpapieren (Asset-Backed Securities, ABS), gedeckten Schuldverschreibungen und sonstigen strukturierten Finanzierungsinstrumenten (dies gilt für alle innert 30 Kalendertagen fällig werden den Beträge und zurückgegebenen Vermögenswerte)",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "7",
      "label": "Verlust von Finanzierungsmöglichkeiten aus forderungsbesicherten Geldmarktpapieren (Asset Backed Commercial Papers, ABCP), Zweckgesellschaften (Conduits), Wertpapierfinanzierungs-vehikeln (Securities Investment Vehicles) und anderen ähnlichen Finanzierungsfazilitäten",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "7.1",
      "label": "Innert 30 Kalendertagen fällig werdende Beträge",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "7.2",
      "label": "Andere mögliche Verluste der Finanzierungsmöglichkeit",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "7.3",
      "label": "Eingebettete Optionen in Finanzierungsvereinbarungen, die die Rückgabe von Forderungen oder eine potenzielle Liquiditätsunterstützung innert 30 Tagen vorsehen",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "8",
      "label": "Kredit- und Liquiditätsfazilitäten",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "8.1",
      "label": "Nicht beanspruchter Teil bedingt widerruflicher und unwiderruflicher Kredit- und Liquiditätsfazilitäten sowie synthetisch konstruierter, vergleichbarer Transaktionen:",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "8.1.1",
      "label": "gegenüber Privatkundinnen und Privatkunden und Kleinunternehmen",
      "rate": 500,
-     "rateText": "5"
+     "rateText": "5",
+     "stated": []
     },
     {
      "ziff": "8.1.2",
      "label": "gegenüber Nicht-Finanzinstituten, Zentralregierungen, Zentralbanken, untergeordneten Gebietskörperschaften und sonstigen öffentlich-rechtlichen Körperschaften und multilateralen Entwicklungsbanken",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "8.1.2.1",
      "label": "Kreditfazilitäten",
      "rate": 1000,
-     "rateText": "10"
+     "rateText": "10",
+     "stated": []
     },
     {
      "ziff": "8.1.2.2",
      "label": "Liquiditätsfazilitäten",
      "rate": 3000,
-     "rateText": "30"
+     "rateText": "30",
+     "stated": []
     },
     {
      "ziff": "8.1.3",
      "label": "gegenüber Banken, die der Aufsicht der FINMA oder einer ausländischen LCR-Regulierung unterstehen",
      "rate": 4000,
-     "rateText": "40"
+     "rateText": "40",
+     "stated": []
     },
     {
      "ziff": "8.1.4",
      "label": "gegenüber allen übrigen Finanzinstituten nach Anhang 1 (einschliesslich ausländischer Banken, wenn diese keiner ausländischen LCR-Regulierung unterstehen, Wertpapierhäuser, Versicherungen, Treuhandfirmen sowie Begünstigte)",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "8.1.4.1",
      "label": "Kreditfazilitäten",
      "rate": 4000,
-     "rateText": "40"
+     "rateText": "40",
+     "stated": []
     },
     {
      "ziff": "8.1.4.2",
      "label": "Liquiditätsfazilitäten",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "8.1.5",
      "label": "gegenüber dem Träger der Einlagensicherung in Form einer unwiderruflichen Einzahlungsverpflichtung zur Mittelbeschaffung",
      "rate": 1000,
-     "rateText": "10"
+     "rateText": "10",
+     "stated": []
     },
     {
      "ziff": "8.1.6",
      "label": "gegenüber allen anderen juristischen Personen und Geschäftskunden einschliesslich mit Finanzinstituten verbundener Gesellschaften",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "8.2",
      "label": "Verbindlichkeiten aus unbedingt widerrufbaren, nicht beanspruchten und nicht fest zugesagten Kredit- und Liquiditätsfazilitäten",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "9",
      "label": "Sonstige Eventualverpflichtungen zur Mittelbereitstellung wie Garantien und Akkreditive",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "9.1",
      "label": "Handelsfinanzierung (vergangenheitsbezogener Ansatz)",
      "rate": null,
-     "rateText": "100 Prozent des durchschnittlichen Nettomittelabflusses über das gesamte Portfolio innert 30 Kalendertagen der letzten 24 Monate oder 5 Prozent des ausstehenden Nominalbetrags"
+     "rateText": "100 Prozent des durchschnittlichen Nettomittelabflusses über das gesamte Portfolio innert 30 Kalendertagen der letzten 24 Monate oder 5 Prozent des ausstehenden Nominalbetrags",
+     "stated": [
+      10000,
+      500
+     ]
     },
     {
      "ziff": "9.2",
      "label": "Garantien und Akkreditive, die nicht mit Handelsfinanzierungen zusammenhängen (vergangenheitsbezogener Ansatz)",
      "rate": null,
-     "rateText": "100 Prozent des durchschnittlichen Nettomittelabflusses über das gesamte Portfolio innert 30 Kalendertagen der letzten 24 Monate oder 5 Prozent des ausstehenden Nominalbetrags"
+     "rateText": "100 Prozent des durchschnittlichen Nettomittelabflusses über das gesamte Portfolio innert 30 Kalendertagen der letzten 24 Monate oder 5 Prozent des ausstehenden Nominalbetrags",
+     "stated": [
+      10000,
+      500
+     ]
     },
     {
      "ziff": "9.3",
      "label": "Nicht vertragliche Verpflichtungen wie:",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "9.3.1",
      "label": "Potenzielle Liquiditätsziehungen aus Joint Ventures oder Minderheitsbeteiligungen an Unternehmen",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "9.3.2",
      "label": "Potenzielles Ersuchen um Rückkauf von Schuldtiteln der Bank selbst",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "9.3.3",
      "label": "Potenzielles Ersuchen um Rückkauf von Schuldtiteln von mit der Bank verbundenen Zweckgesellschaften, Wertpapierfinanzierungsvehikeln und von ähnlichen Finanzierungsfazilitäten, welche aufgrund ihrer Strukturierung ein Liquiditätsrisiko auf die Bank transferieren",
      "rate": null,
-     "rateText": "20 Prozent des Betrages der nach 30 Kalendertagen an Finanzierung fällig wird"
+     "rateText": "20 Prozent des Betrages der nach 30 Kalendertagen an Finanzierung fällig wird",
+     "stated": [
+      2000
+     ]
     },
     {
      "ziff": "9.3.4",
      "label": "Strukturierte Produkte sowie synthetisch konstruierte, vergleichbare Produkte mit besonderen Liquiditätsanforderungen, insbesondere Produkte, für die die Bank zusagt, für gute Marktgängigkeit zu sorgen. Ausgeschlossen sind Produkte, die kein Funding der Bank generieren und liquiditätsneutral reduziert werden können",
      "rate": null,
-     "rateText": "5 Prozent des Emissionsvolumens"
+     "rateText": "5 Prozent des Emissionsvolumens",
+     "stated": [
+      500
+     ]
     },
     {
      "ziff": "9.3.5",
      "label": "Verwaltete Geldmarktfonds, die mit dem Ziel bewirtschaftet werden, einen stabilen Wert beizubehalten, wie Constant-Net-Asset-Value-Geldmarktfonds",
      "rate": null,
-     "rateText": "5 Prozent des Emissionsvolumens"
+     "rateText": "5 Prozent des Emissionsvolumens",
+     "stated": [
+      500
+     ]
     },
     {
      "ziff": "9.3.6",
      "label": "Andere nicht vertragliche Verpflichtungen",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "10",
      "label": "Potenzielles Ersuchen um Rückkauf von emittierten Schuldtiteln der Bank selbst mit (Rest-)Laufzeiten von mehr als 30 Tagen über verbundene Wertpapierhändler oder Market Maker",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "11",
      "label": "Short-Positionen von Kundinnen und Kunden, gedeckt durch Sicherheiten anderer Kundinnen und Kunden, die nicht HQLA sind",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "12",
      "label": "Short-Positionen der Bank gedeckt durch besicherte Finanzierungsgeschäfte",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "13",
      "label": "Sonstige vertragliche Mittelabflüsse innert 30 Tagen (wie Abflüsse zur Deckung von ungedeckten Wertpapierfinanzierungen, ungedeckten Short-Positionen, Dividenden oder vertraglichen Zinszahlungen)",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "14",
      "label": "Vertragliche Verpflichtungen, Kreditausleihungen zu erneuern («Rollover»), wenn diese vertraglichen Verpflichtungen nicht bereits in anderen Abflusskategorien erfasst sind:",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "14.1",
      "label": "gegenüber Privatkundinnen und Privatkunden, Kleinunternehmen, Nichtfinanzunternehmen und anderen juristischen Personen einschliesslich mit Finanzinstituten verbundener Gesellschaften",
      "rate": null,
-     "rateText": "100 Prozent, wenn die Differenz zwischen den Abflüssen nach 14.1 und der Hälfte der Zuflüsse gemäss Anhang 3, Ziffer 5.1 und 5.2. positiv ist.0 Prozent, wenn die Differenz zwischen den Abflüssen nach 14.1 und der Hälfte der Zuflüsse gemäss Anhang 3, Ziffer 5.1 und 5.2. negativ ist."
+     "rateText": "100 Prozent, wenn die Differenz zwischen den Abflüssen nach 14.1 und der Hälfte der Zuflüsse gemäss Anhang 3, Ziffer 5.1 und 5.2. positiv ist.0 Prozent, wenn die Differenz zwischen den Abflüssen nach 14.1 und der Hälfte der Zuflüsse gemäss Anhang 3, Ziffer 5.1 und 5.2. negativ ist.",
+     "stated": [
+      10000,
+      0
+     ]
     },
     {
      "ziff": "14.2",
      "label": "gegenüber Finanzinstituten",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "15",
      "label": "Gruppeninterne Mittelabflüsse (nur für Einzelinstitut)",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     }
    ]
   },
@@ -488,115 +585,134 @@
      "ziff": "1",
      "label": "Innert 30 Kalendertagen fällig werdende besicherte Finanzierungsgeschäfte, die durch Sicherheiten nach den Ziffern 1.1−1.6 gedeckt sind, und Sicherheitenswaps, wenn deren Sicherheiten nicht zur Deckung von Short-Positionen verwendet werden",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "1.1",
      "label": "Sicherheitenswaps, die den Austausch von Aktiva der gleichen Kategorie beinhalten und nicht glattgestellt werden",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "1.2",
      "label": "Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 2a gegen Aktiva der Kategorie 2b beinhalten",
      "rate": 3500,
-     "rateText": "35"
+     "rateText": "35",
+     "stated": []
     },
     {
      "ziff": "1.3",
      "label": "Besicherte Finanzierungsgeschäfte, die durch Aktiva der Kategorie 2b besichert sind, und Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 1 gegen Aktiva der Kategorie 2b oder den Austausch von Aktiva der Kategorie 2b gegen Nicht-HQLA beinhalten",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "1.4",
      "label": "Durch Sicherheiten, die Nicht-HQLA sind, gedeckte Margenkredite",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "1.5",
      "label": "Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 2a gegen Nicht-HQLA beinhalten",
      "rate": 8500,
-     "rateText": "85"
+     "rateText": "85",
+     "stated": []
     },
     {
      "ziff": "1.6",
      "label": "Alle übrigen besicherten Finanzierungsgeschäfte, die durch Nicht-HQLA besichert sind, und Sicherheitenswaps, die den Austausch von Kategorie 1 Aktiva gegen Nicht-HQLA beinhalten",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "2",
      "label": "Innert 30 Kalendertagen fällig werdende, besicherte Finanzierungsgeschäfte, Margenkredite und Sicherheitenswaps, wenn die Sicherheiten zur Deckung von Short Positionen verwendet werden",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "3",
      "label": "Der berichtenden Bank gewährte Kredit- und Liquiditätsfazilitäten",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "4",
      "label": "Operative Einlagen bei anderen Finanzinstituten (einschliesslich Einlagen beim Zentralinstitut eines Finanzverbundes)",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "5",
      "label": "Sonstige Zuflüsse nach Gegenpartei",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "5.1",
      "label": "Vertragliche Forderungen gegenüber Privatkundinnen und Privatkunden und Kleinunternehmen",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "5.2",
      "label": "Vertragliche Forderungen gegenüber Nicht-Finanzinstituten und allen anderen juristischen Personen aus anderen Geschäften als den in den obigen Zuflusskategorien aufgeführten",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "5.3",
      "label": "Vertragliche Forderungen gegenüber Finanzinstituten und Zentralbanken aus anderen Geschäften als den in den obigen Zuflusskategorien aufgeführten",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "6",
      "label": "Sonstige vertragliche Mittelzuflüsse innert 30 Kalendertagen",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "6.1",
      "label": "Nettomittelzufluss aus Derivatgeschäften",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "6.2",
      "label": "Vertragliche Zuflüsse aus innert 30 Kalendertagen fällig werdenden Wertpapieren, die nicht HQLA sind und die an keiner anderen Stelle bereits berücksichtigt wurden",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "6.3",
      "label": "Vertraglich vereinbarte, unwiderrufliche und nicht bereits an anderer Stelle berücksichtigte Mittelzuflüsse innert der nächsten 30 Tage",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "7",
      "label": "Gruppeninterne Mittelzuflüsse innert 30 Kalendertagen (nur für Einzelinstitut)",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     }
    ]
   },
@@ -608,115 +724,134 @@
      "ziff": "1.1",
      "label": "Gesamtsumme aus hartem und zusätzlichem Kernkapital sowie aus Ergänzungskapital entsprechend den anrechenbaren Eigenmitteln nach den Artikeln 21–30 ERV, vor Anwendung der Korrekturen nach den Artikeln 31–40 ERV und ohne den Anteil derjenigen Kapitalinstrumente des Ergänzungskapitals, deren Restlaufzeit kürzer als ein Jahr ist",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "1.2",
      "label": "Eigenkapitalinstrumente, die nicht unter die ASF-Kategorie 1.1 fallen, mit einer effektiven Restlaufzeit entsprechend den Bestimmungen von Artikel 17l von einem Jahr oder mehr",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "1.3",
      "label": "Verbindlichkeiten inklusive Termineinlagen sowie Aufnahmen besicherter und unbesicherter Mittel mit einer effektiven Restlaufzeit von einem Jahr oder mehr",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "1.4",
      "label": "Latente Steuerverbindlichkeiten (deferred tax liabilities), wenn das nächstmögliche Datum, an dem eine solche Verbindlichkeit fällig werden könnte, ein Jahr oder mehr in der Zukunft liegt.",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "1.5",
      "label": "Instrumente aus Minderheitsanteilen (minority interests) mit einer effektiven Restlaufzeit von einem Jahr oder mehr",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "2",
      "label": "Stabile Sichteinlagen und Termineinlagen von Privatkundinnen und -kunden sowie Kleinunternehmen mit einer Restlaufzeit von weniger als einem Jahr",
      "rate": 9500,
-     "rateText": "95"
+     "rateText": "95",
+     "stated": []
     },
     {
      "ziff": "3",
      "label": "Weniger stabile Sichteinlagen und Termineinlagen von Privatkundinnen und -kunden sowie Kleinunternehmen mit einer Restlaufzeit von weniger als einem Jahr",
      "rate": 9000,
-     "rateText": "90"
+     "rateText": "90",
+     "stated": []
     },
     {
      "ziff": "4",
      "label": "Einlagen von Banken aus einem genossenschaftlichen Finanzverbund bei ihrem Zentralinstitut, die sich aufgrund gemeinsamer Aufgabenerfüllung und gesetzlicher, statutarischer oder vertraglicher Bedingungen ergeben",
      "rate": 8500,
-     "rateText": "85"
+     "rateText": "85",
+     "stated": []
     },
     {
      "ziff": "5.1",
      "label": "Einlagen von Zentralregierungen, untergeordneten Gebietskörperschaften und sonstigen öffentlich-rechtlichen Körperschaften, multilateralen Entwicklungsbanken, nationalen Entwicklungsbanken sowie Nicht-Finanzinstituten sowie Aufnahmen unbesicherter und besicherter Mittel bei diesen Institutionen, mit einer Restlaufzeit von weniger als einem Jahr",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "5.2",
      "label": "Operative Einlagen",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "5.3",
      "label": "Alle übrigen Einlagen sowie Aufnahmen unbesicherter und besicherter Mittel, die nicht in den vorstehenden ASF-Kategorien enthalten sind, mit einer Restlaufzeit von mindestens sechs Monaten und weniger als einem Jahr, einschliesslich Einlagen von Zentralbanken und Finanzinstituten und Mittelaufnahmen bei diesen",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "5.4",
      "label": "Latente Steuerverbindlichkeiten (deferred tax liabilities), wenn das nächstmögliche Datum, an dem eine solche Verbindlichkeit fällig werden könnte, mindestens sechs Monate und weniger als ein Jahr in der Zukunft liegt",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "5.5",
      "label": "Instrumente aus Minderheitsanteilen (minority interests) mit einer effektiven Restlaufzeit von mindestens sechs Monaten und weniger als einem Jahr",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "6.1",
      "label": "Alle Verbindlichkeiten und Eigenkapitalinstrumente mit einer Restlaufzeit von weniger als sechs Monaten, die nicht in den vorstehenden ASF-Kategorien enthalten sind, einschliesslich Einlagen von Zentralbanken und Finanzinstituten sowie Aufnahmen unbesicherter und besicherter Mittel bei diesen",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "6.2",
      "label": "Verbindlichkeiten ohne feste Laufzeit einschliesslich latenter Steuerverbindlichkeiten (deferred tax liabilities), wenn das nächstmögliche Datum, an dem eine solche Verbindlichkeit fällig werden könnte, weniger als sechs Monate in der Zukunft liegt, und Instrumente aus Minderheitsanteilen (minority interests) mit einer effektiven Restlaufzeit von weniger als sechs Monaten",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "6.3",
      "label": "Verbindlichkeiten aus Derivatgeschäften nach Artikel 17j Absätze 1 und 4 abzüglich Forderungen aus Derivatgeschäften nach Artikel 17j Absätze 2 und 5, wenn die Verbindlichkeiten aus Derivatgeschäften grösser sind als die Forderungen aus Derivatgeschäften",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "6.4",
      "label": "Verbindlichkeiten aus einem nach dem Abschlusstagsprinzip verbuchten Kauf (trade date payables) von Finanzinstrumenten, Devisen und Rohstoffen:",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "6.5",
      "label": "Bei Verbindlichkeiten aus Derivatgeschäften die erhaltenen Sicherheiten aus Ersteinschuss- und Nachschusszahlungen, die nicht mit Forderungen aus Derivatgeschäften verrechnet werden dürfen",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "6.6",
      "label": "Verbindlichkeiten, die nach Artikel 17p von Forderungen abhängig sind",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     }
    ]
   },
@@ -728,217 +863,259 @@
      "ziff": "1.1",
      "label": "Unmittelbar verfügbare Münzen und Banknoten",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "1.2",
      "label": "Zentralbankguthaben einschliesslich:",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "1.3",
      "label": "Alle übrigen Forderungen gegenüber Zentralbanken mit einer Restlaufzeit von weniger als sechs Monaten, insbesondere Forderungen aus Schuldverschreibungen, die von Zentralbanken emittiert wurden",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "1.4",
      "label": "Forderungen aufgrund eines nach dem Abschlusstagsprinzip verbuchten Verkaufs (trade date receivables) von Finanzinstrumenten, Devisen und Rohstoffen:",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "1.5",
      "label": "Forderungen, die nach Artikel 17p von Verbindlichkeiten abhängig sind",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "1.6",
      "label": "Lastenfreie Aktiva der Kategorie 1 nach Artikel 15a, sofern sie nicht unter die RSF-Kategorien 1.1–1.3 fallen",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "1.7",
      "label": "Weniger als sechs Monate belastete Aktiva der Kategorie 1 nach Artikel 15a",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "1.8",
      "label": "Belastete Aktiva der Kategorie 1 nach Artikel 15a im Zusammenhang mit liquiditätszuführenden Operationen von Zentralbanken (aus Sicht der Zentralbank)",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "1.9",
      "label": "Unbedingt widerrufliche Kredit- und Liquiditätsfazilitäten für alle Kundinnen und Kunden",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "2",
      "label": "Unter Vorbehalt der RSF-Kategorie 3.4 lastenfreie und für weniger als sechs Monate belastete Einlagen bei Finanzinstituten sowie Ausleihungen an diese mit einer Restlaufzeit von weniger als sechs Monaten, wenn:",
      "rate": 1000,
-     "rateText": "10"
+     "rateText": "10",
+     "stated": []
     },
     {
      "ziff": "3.1",
      "label": "Lastenfreie Aktiva der Kategorie 2a nach Artikel 15b Absätze 1–4",
      "rate": 1500,
-     "rateText": "15"
+     "rateText": "15",
+     "stated": []
     },
     {
      "ziff": "3.2",
      "label": "Für weniger als sechs Monate belastete Aktiva der Kategorie 2a nach Artikel 15b Absätze 1–4",
      "rate": 1500,
-     "rateText": "15"
+     "rateText": "15",
+     "stated": []
     },
     {
      "ziff": "3.3",
      "label": "Belastete Aktiva der Kategorie 2a nach Artikel 15b im Zusammenhang mit liquiditätszuführenden Operationen von Zentralbanken (aus Sicht der Zentralbank)",
      "rate": 1500,
-     "rateText": "15"
+     "rateText": "15",
+     "stated": []
     },
     {
      "ziff": "3.4",
      "label": "Unter Vorbehalt der RSF-Kategorien 4.4 und 6.6 alle übrigen lastenfreien und für weniger als sechs Monate belasteten Einlagen bei Finanzinstituten sowie Ausleihungen an diese mit einer Restlaufzeit von weniger als sechs Monaten, die nicht unter die RSF-Kategorie 2 fallen",
      "rate": 1500,
-     "rateText": "15"
+     "rateText": "15",
+     "stated": []
     },
     {
      "ziff": "4.1",
      "label": "Lastenfreie und für weniger als sechs Monate belastete Aktiva der Kategorie 2b nach Artikel 15b Absätze 5 und 6",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "4.2",
      "label": "Aktiva, die für mindestens sechs Monate und weniger als ein Jahr belastet sind und einen RSF-Faktor von 50 % oder weniger zugewiesen bekämen, wenn sie lastenfrei wären",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "4.3",
      "label": "Sämtliche Einlagen bei Finanzinstituten, Ausleihungen an diese sowie Forderungen gegenüber Zentralbanken mit einer Restlaufzeit von mindestens sechs Monaten und weniger als einem Jahr",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "4.4",
      "label": "Operative Einlagen bei anderen Finanzinstituten auf die ein ASF-Faktor von 50 % nach ASF-Kategorie 5.2 angewendet wird",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "4.5",
      "label": "Alle übrigen Aktiva mit einer Restlaufzeit von weniger als einem Jahr, welche lastenfrei oder für weniger als ein Jahr belastet sind.",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "5.1",
      "label": "Lastenfreie Hypothekarforderungen für Wohnliegenschaften mit einem Belehnungsgrad von maximal 60 % sowie mit einer Restlaufzeit von einem Jahr oder mehr und einem Risikogewicht von maximal 35 % nach Anhang 3 Ziffern 3.1 und 3.2 ERV in Verbindung mit den Artikeln 66a und 72c Absatz 6 ERV",
      "rate": 6500,
-     "rateText": "65"
+     "rateText": "65",
+     "stated": []
     },
     {
      "ziff": "5.2",
      "label": "Alle übrigen lastenfreien Einlagen sowie Ausleihungen:",
      "rate": 6500,
-     "rateText": "65"
+     "rateText": "65",
+     "stated": []
     },
     {
      "ziff": "5.3",
      "label": "Aktiva, die für weniger als ein Jahr belastet sind und unter die RSF-Kategorien 5.1, 5.1a und 5.2 fielen, wenn sie lastenfrei wären",
      "rate": 6500,
-     "rateText": "65"
+     "rateText": "65",
+     "stated": []
     },
     {
      "ziff": "6.1",
      "label": "In bar, in Wertpapieren oder anderen Aktiva einbezahlte Ersteinschussmargen für Derivatgeschäfte und in bar oder in anderen Aktiva einbezahlte Beträge an den Ausfallfonds einer zentralen Gegenpartei, es sei denn, die in Wertpapieren oder anderen Aktiva einbezahlten Ersteinschussmargen für Derivatgeschäfte erhalten einen höheren RSF-Faktor. In diesem Fall gilt der höhere RSF-Faktor",
      "rate": 8500,
-     "rateText": "85"
+     "rateText": "85",
+     "stated": []
     },
     {
      "ziff": "6.2",
      "label": "Sonstige lastenfreie, nicht notleidende Einlagen sowie Ausleihungen mit einem Risikogewicht von mehr als 35 % nach Anhang 2 oder 3 ERV und mit einer Restlaufzeit von einem Jahr oder mehr, ohne Einlagen bei Finanzinstituten sowie Ausleihungen an diese",
      "rate": 8500,
-     "rateText": "85"
+     "rateText": "85",
+     "stated": []
     },
     {
      "ziff": "6.3",
      "label": "Lastenfreie, nicht ausgefallene Wertpapiere mit einer Restlaufzeit von mindestens einem Jahr, die nicht als HQLA zulässig sind, einschliesslich börsengehandelter Aktien, sofern sie nicht unter die RSF-Kategorie 4.1 fallen",
      "rate": 8500,
-     "rateText": "85"
+     "rateText": "85",
+     "stated": []
     },
     {
      "ziff": "6.4",
      "label": "Physisch gehandelte Rohstoffe einschliesslich Edelmetallen",
      "rate": 8500,
-     "rateText": "85"
+     "rateText": "85",
+     "stated": []
     },
     {
      "ziff": "6.5",
      "label": "Aktiva, die für weniger als ein Jahr belastet sind und unter die RSF-Kategorien 6.1–6.4 fielen, wenn sie lastenfrei wären",
      "rate": 8500,
-     "rateText": "85"
+     "rateText": "85",
+     "stated": []
     },
     {
      "ziff": "6.6",
      "label": "Ausleihungen von Banken aus einem genossenschaftlichen Finanzverbund an ihr Zentralinstitut, die sich aus gemeinsamer Aufgabenerfüllung und gesetzlichen, statutarischen oder vertraglichen Bedingungen ergeben",
      "rate": 8500,
-     "rateText": "85"
+     "rateText": "85",
+     "stated": []
     },
     {
      "ziff": "7.1",
      "label": "Alle Aktiva, die für ein Jahr oder länger belastet sind",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "7.2",
      "label": "Forderungen aus Derivatgeschäften nach Artikel 17j Absätze 2 und 5, abzüglich Verbindlichkeiten aus Derivatgeschäften nach Artikel 17j Absätze 1 und 4, wenn die Forderungen aus Derivatgeschäften grösser sind als die Verbindlichkeiten aus Derivatgeschäften",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "7.3",
      "label": "20 % des Bruttobetrages der Verbindlichkeiten aus Derivatgeschäften nach Artikel 17j Absatz 1 vor Abzug der geleisteten Nachschusszahlungen",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "7.4",
      "label": "Alle übrigen Aktiva, die nicht in den vorstehenden Kategorien enthalten sind, namentlich:",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "7.5",
      "label": "Aktiva, die für weniger als ein Jahr belastet sind und unter die RSF-Kategorien 7.1–7.4 fielen, wenn sie lastenfrei wären",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "8",
      "label": "Bedingt widerrufliche sowie unwiderrufliche Kredit- und Liquiditätsfazilitäten für alle Kundinnen und Kunden",
      "rate": null,
-     "rateText": "5 % des jeweils nicht in Anspruch genommenen Teils"
+     "rateText": "5 % des jeweils nicht in Anspruch genommenen Teils",
+     "stated": [
+      500
+     ]
     },
     {
      "ziff": "9.1",
      "label": "Eventualverpflichtungen im Zusammenhang mit Handelsfinanzierungen",
      "rate": null,
-     "rateText": "0 % des ausstehenden Nominalbetrags"
+     "rateText": "0 % des ausstehenden Nominalbetrags",
+     "stated": [
+      0
+     ]
     },
     {
      "ziff": "9.2",
      "label": "Eventualverpflichtungen aus Garantien und Akkreditiven, die nicht mit Handelsfinanzierungen zusammenhängen",
      "rate": null,
-     "rateText": "5 % des ausstehenden Nominalbetrags"
+     "rateText": "5 % des ausstehenden Nominalbetrags",
+     "stated": [
+      500
+     ]
     }
    ]
   },
@@ -950,475 +1127,572 @@
      "ziff": "1",
      "label": "Einlagen von Privatkundinnen und Privatkunden",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "1.1",
      "label": "Einlagen von Privatkundinnen und Privatkunden bis zu 1,5 Mio. Schweizerfranken sowie Einlagen aus Freizügigkeitskonten und Einlagen aus der gebundenen Selbstvorsorge unabhängig von ihrer Höhe. Diese Einlagen umfassen alle Sicht- und Termineinlagen mit einer Restlaufzeit oder Kündigungsfrist von bis zu 30 Kalendertagen. Termineinlagen mit einer Restlaufzeit von mehr als 30 Kalendertagen sind nicht zu berücksichtigen",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "1.1.1",
      "label": "Stabile Einlagen",
      "rate": 500,
-     "rateText": "5"
+     "rateText": "5",
+     "stated": []
     },
     {
      "ziff": "1.1.2",
      "label": "Weniger stabile Einlagen",
      "rate": 1000,
-     "rateText": "10"
+     "rateText": "10",
+     "stated": []
     },
     {
      "ziff": "1.2",
      "label": "Einlagen von Privatkundinnen und Privatkunden grösser als 1,5 Mio. Schweizerfranken. Diese Einlagen umfassen alle Sicht- und Termineinlagen mit einer Restlaufzeit oder Kündigungsfrist von bis zu 30 Kalendertagen, mit Ausnahme von Einlagen aus Freizügigkeitskonten und Einlagen aus der gebundenen Selbstvorsorge",
      "rate": 2000,
-     "rateText": "20"
+     "rateText": "20",
+     "stated": []
     },
     {
      "ziff": "2",
      "label": "Unbesicherte, von Geschäfts- oder Grosskunden bereitgestellte Finanzmittel",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "2.1",
      "label": "Sicht- und Termineinlagen von Kleinunternehmen mit einer Restlaufzeit oder Kündigungsfrist von bis zu 30 Kalendertagen",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "2.1.1",
      "label": "Stabile Einlagen",
      "rate": 500,
-     "rateText": "5"
+     "rateText": "5",
+     "stated": []
     },
     {
      "ziff": "2.1.2",
      "label": "Weniger stabile Einlagen",
      "rate": 1000,
-     "rateText": "10"
+     "rateText": "10",
+     "stated": []
     },
     {
      "ziff": "2.2",
      "label": "Operative Einlagen im Zusammenhang mit Clearing-, Depot-, und Cash-Management-Dienstleistungen",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "2.2.1",
      "label": "Operative Einlagen aller Gegenparteien, die vollständig durch die Einlagensicherung gedeckt sind",
      "rate": 500,
-     "rateText": "5"
+     "rateText": "5",
+     "stated": []
     },
     {
      "ziff": "2.2.2",
      "label": "Operative Einlagen aller Gegenparteien, die nicht vollständig durch die Einlagensicherung gedeckt sind",
      "rate": 2500,
-     "rateText": "25"
+     "rateText": "25",
+     "stated": []
     },
     {
      "ziff": "2.3",
      "label": "Anrechenbare Einlagen beim Zentralinstitut von Mitgliedern eines Finanzverbundes",
      "rate": 2500,
-     "rateText": "25"
+     "rateText": "25",
+     "stated": []
     },
     {
      "ziff": "2.4",
      "label": "Einlagen von Nicht-Finanzinstituten, Zentralregierungen, Zentralbanken, untergeordneten Gebietskörperschaften und sonstigen öffentlich-rechtlichen Körperschaften und multilateralen Entwicklungsbanken, wenn:",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "2.4.1",
      "label": "die gesamten Einlagen vollständig durch die Einlagensicherung gedeckt sind",
      "rate": 2000,
-     "rateText": "20"
+     "rateText": "20",
+     "stated": []
     },
     {
      "ziff": "2.4.2",
      "label": "die gesamten Einlagen nicht vollständig durch die Einlagensicherung gedeckt sind",
      "rate": 4000,
-     "rateText": "40"
+     "rateText": "40",
+     "stated": []
     },
     {
      "ziff": "2.4.3",
      "label": "diese von Freizügigkeits-, Bank-, oder Anlagestiftungen angelegt werden, welche Einlagen aus Freizügigkeitskonten und Einlagen aus der gebundenen Selbstvorsorge bündeln",
      "rate": 4000,
-     "rateText": "40"
+     "rateText": "40",
+     "stated": []
     },
     {
      "ziff": "2.5",
      "label": "Sicht- und Termineinlagen von Finanzinstituten gemäss Anhang 1 einschliesslich von mit ihnen verbundener Gesellschaften, von allen anderen juristischen Personen und Geschäftskunden wie Pensionskassen mit einer Restlaufzeit oder Kündigungsfrist von bis zu 30 Kalendertagen",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "2.6",
      "label": "Unbesicherte Schuldverschreibungen",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "2.7",
      "label": "Zusätzliche notwendige Einlagen in Zentralbankreserven",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "3",
      "label": "Besicherte Transaktionen und Sicherheitenswaps, die innert 30 Kalendertagen fällig werden, und bei denen die Sicherheiten nicht zur Deckung von Short-Positionen verwendet werden",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "3.1",
      "label": "Besicherte Finanzierungsgeschäfte mit der SNB, die nicht durch Aktiva der Kategorien 1 und 2a besichert sind, und Sicherheitenswaps, die den Austausch von Aktiva der gleichen Kategorie beinhalten und nicht glattgestellt werden",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "3.2",
-     "label": "Besicherte Finanzierungsgeschäfte, die durch Aktiva der Kategorie 2b oder Nicht-HQLA besichert sind und deren Gegenpartei:",
-     "rate": null,
-     "rateText": ""
+     "label": "Besicherte Finanzierungsgeschäfte, die durch Aktiva der Kategorie 2b oder Nicht-HQLA besichert sind und deren Gegenpartei: – die eigene Zentralregierung oder multilaterale Entwicklungsbanken sind; oder – inländische untergeordnete Gebietskörperschaften oder sonstige öffentlich-rechtliche Körperschaften mit einem Risikogewicht von höchstens 20 Prozent sind",
+     "rate": 2500,
+     "rateText": "25",
+     "stated": []
     },
     {
      "ziff": "3.3",
      "label": "Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 2b gegen Aktiva der Kategorie 2a beinhalten",
      "rate": 3500,
-     "rateText": "35"
+     "rateText": "35",
+     "stated": []
     },
     {
      "ziff": "3.4",
      "label": "Besicherte Finanzierungsgeschäfte, die durch Aktiva der Kategorie 2b besichert sind und die nicht mit der eigenen Zentralregierung, multilateralen Entwicklungsbanken oder inländischen, öffentlich-rechtlichen Körperschaften mit einem Risikogewicht von höchstens 20 Prozent als Gegenpartei abgeschlossen wurden",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "3.5",
      "label": "Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 2b gegen Aktiva der Kategorie 1 respektive Nicht-HQLA gegen Aktiva der Kategorie 2b beinhalten",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "3.6",
      "label": "Sicherheitenswaps, die den Austausch von Nicht-HQLA gegen Aktiva der Kategorie 2a beinhalten",
      "rate": 8500,
-     "rateText": "85"
+     "rateText": "85",
+     "stated": []
     },
     {
      "ziff": "3.7",
      "label": "Alle übrigen besicherten Finanzierungsgeschäfte, die durch Nicht-HQLA besichert sind und Sicherheitenswaps, die den Austausch von Nicht-HQLA gegen Aktiva der Kategorie 1 beinhalten",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "4",
      "label": "Sicherheitenswaps, wenn die Sicherheiten zur Deckung von Short-Positionen verwendet werden",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "4.1",
      "label": "Sicherheitenswaps, die den Austausch von Aktiva der gleichen Kategorie beinhalten",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "4.2",
      "label": "Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 2a gegen Aktiva der Kategorie 1 beinhalten",
      "rate": 1500,
-     "rateText": "15"
+     "rateText": "15",
+     "stated": []
     },
     {
      "ziff": "4.3",
      "label": "Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 2b gegen Aktiva der Kategorie 2a beinhalten",
      "rate": 3500,
-     "rateText": "35"
+     "rateText": "35",
+     "stated": []
     },
     {
      "ziff": "4.4",
      "label": "Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 2b gegen Aktiva der Kategorie 1 oder Nicht-HQLA gegen Aktiva der Kategorie 2b beinhalten",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "4.5",
      "label": "Sicherheitenswaps, die den Austausch von Nicht-HQLA gegen Aktiva der Kategorie 2a beinhalten",
      "rate": 8500,
-     "rateText": "85"
+     "rateText": "85",
+     "stated": []
     },
     {
      "ziff": "4.6",
      "label": "Sicherheitenswaps, die den Austausch von Nicht-HQLA gegen Aktiva der Kategorie 1 beinhalten",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "5",
      "label": "Derivatgeschäfte und andere Transaktionen",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "5.1",
      "label": "Nettomittelabfluss aus Derivatgeschäften",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "5.2",
      "label": "Erhöhter Liquiditätsbedarf im Zusammenhang mit Rating-Schwellenwerten in Finanzierungs- und Derivatgeschäften und anderen Transaktionen",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "5.3",
      "label": "Erhöhter Liquiditätsbedarf aufgrund überschüssiger Sicherheiten, die von einer Bank im Zusammenhang mit Derivatgeschäften und anderen Transaktionen gehalten werden und die von der Gegenpartei vertraglich jederzeit zurückgerufen werden können",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "5.4",
      "label": "Erhöhter Liquiditätsbedarf im Zusammenhang mit Sicherheiten für Derivatgeschäfte und anderen Transaktionen, die von der meldepflichtigen Bank vertraglich geschuldet sind",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "5.5",
      "label": "Erhöhter Liquiditätsbedarf im Zusammenhang mit Derivatgeschäften und anderen Transaktionen, die eine Substitution der Sicherheiten durch die Gegenpartei mit Aktiva erlauben, die Nicht-HQLA sind",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "5.6",
      "label": "Erhöhter Liquiditätsbedarf aufgrund von Marktwertveränderungen bei Derivatgeschäften und anderen Transaktionen",
      "rate": null,
-     "rateText": "100 % des grössten absoluten Nettomittelflusses von Sicherheiten innert 30 Kalendertagen der letzten 24 Monate oder 100 % nach internem Modellansatz"
+     "rateText": "100 % des grössten absoluten Nettomittelflusses von Sicherheiten innert 30 Kalendertagen der letzten 24 Monate oder 100 % nach internem Modellansatz",
+     "stated": [
+      10000,
+      10000
+     ]
     },
     {
      "ziff": "5.7",
      "label": "Erhöhter Liquiditätsbedarf aufgrund von Bewertungsänderungen auf für Derivatgeschäfte und andere Transaktionen gestellte Sicherheiten, welche nicht Aktiva der Kategorie 1 sind",
      "rate": 2000,
-     "rateText": "20"
+     "rateText": "20",
+     "stated": []
     },
     {
      "ziff": "6",
      "label": "Verlust von Finanzierungsmöglichkeiten bei forderungsunterlegten Wertpapieren (Asset-Backed Securities, ABS), gedeckten Schuldverschreibungen und sonstigen strukturierten Finanzierungsinstrumenten (dies gilt für alle innert 30 Kalendertagen fällig werden den Beträge und zurückgegebenen Vermögenswerte)",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "7",
      "label": "Verlust von Finanzierungsmöglichkeiten aus forderungsbesicherten Geldmarktpapieren (Asset Backed Commercial Papers, ABCP), Zweckgesellschaften (Conduits), Wertpapierfinanzierungs-vehikeln (Securities Investment Vehicles) und anderen ähnlichen Finanzierungsfazilitäten",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "7.1",
      "label": "Innert 30 Kalendertagen fällig werdende Beträge",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "7.2",
      "label": "Andere mögliche Verluste der Finanzierungsmöglichkeit",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "7.3",
      "label": "Eingebettete Optionen in Finanzierungsvereinbarungen, die die Rückgabe von Forderungen oder eine potenzielle Liquiditätsunterstützung innert 30 Tagen vorsehen",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "8",
      "label": "Kredit- und Liquiditätsfazilitäten",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "8.1",
      "label": "Nicht beanspruchter Teil bedingt widerruflicher und unwiderruflicher Kredit- und Liquiditätsfazilitäten sowie synthetisch konstruierter, vergleichbarer Transaktionen:",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "8.1.1",
      "label": "gegenüber Privatkundinnen und Privatkunden und Kleinunternehmen",
      "rate": 500,
-     "rateText": "5"
+     "rateText": "5",
+     "stated": []
     },
     {
      "ziff": "8.1.2",
      "label": "gegenüber Nicht-Finanzinstituten, Zentralregierungen, Zentralbanken, untergeordneten Gebietskörperschaften und sonstigen öffentlich-rechtlichen Körperschaften und multilateralen Entwicklungsbanken",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "8.1.2.1",
      "label": "Kreditfazilitäten",
      "rate": 1000,
-     "rateText": "10"
+     "rateText": "10",
+     "stated": []
     },
     {
      "ziff": "8.1.2.2",
      "label": "Liquiditätsfazilitäten",
      "rate": 3000,
-     "rateText": "30"
+     "rateText": "30",
+     "stated": []
     },
     {
      "ziff": "8.1.3",
      "label": "gegenüber Banken, die der Aufsicht der FINMA oder einer ausländischen LCR-Regulierung unterstehen",
      "rate": 4000,
-     "rateText": "40"
+     "rateText": "40",
+     "stated": []
     },
     {
      "ziff": "8.1.4",
      "label": "gegenüber allen übrigen Finanzinstituten nach Anhang 1 (einschliesslich ausländischer Banken, wenn diese keiner ausländischen LCR-Regulierung unterstehen, Wertpapierhäuser, Versicherungen, Treuhandfirmen sowie Begünstigte)",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "8.1.4.1",
      "label": "Kreditfazilitäten",
      "rate": 4000,
-     "rateText": "40"
+     "rateText": "40",
+     "stated": []
     },
     {
      "ziff": "8.1.4.2",
      "label": "Liquiditätsfazilitäten",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "8.1.5",
      "label": "gegenüber dem Träger der Einlagensicherung in Form einer unwiderruflichen Einzahlungsverpflichtung zur Mittelbeschaffung",
      "rate": 1000,
-     "rateText": "10"
+     "rateText": "10",
+     "stated": []
     },
     {
      "ziff": "8.1.6",
      "label": "gegenüber allen anderen juristischen Personen und Geschäftskunden einschliesslich mit Finanzinstituten verbundener Gesellschaften",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "8.2",
      "label": "Verbindlichkeiten aus unbedingt widerrufbaren, nicht beanspruchten und nicht fest zugesagten Kredit- und Liquiditätsfazilitäten",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "9",
      "label": "Sonstige Eventualverpflichtungen zur Mittelbereitstellung wie Garantien und Akkreditive",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "9.1",
      "label": "Handelsfinanzierung (vergangenheitsbezogener Ansatz)",
      "rate": null,
-     "rateText": "100 Prozent des durchschnittlichen Nettomittelabflusses über das gesamte Portfolio innert 30 Kalendertagen der letzten 24 Monate oder 5 Prozent des ausstehenden Nominalbetrags"
+     "rateText": "100 Prozent des durchschnittlichen Nettomittelabflusses über das gesamte Portfolio innert 30 Kalendertagen der letzten 24 Monate oder 5 Prozent des ausstehenden Nominalbetrags",
+     "stated": [
+      10000,
+      500
+     ]
     },
     {
      "ziff": "9.2",
      "label": "Garantien und Akkreditive, die nicht mit Handelsfinanzierungen zusammenhängen (vergangenheitsbezogener Ansatz)",
      "rate": null,
-     "rateText": "100 Prozent des durchschnittlichen Nettomittelabflusses über das gesamte Portfolio innert 30 Kalendertagen der letzten 24 Monate oder 5 Prozent des ausstehenden Nominalbetrags"
+     "rateText": "100 Prozent des durchschnittlichen Nettomittelabflusses über das gesamte Portfolio innert 30 Kalendertagen der letzten 24 Monate oder 5 Prozent des ausstehenden Nominalbetrags",
+     "stated": [
+      10000,
+      500
+     ]
     },
     {
      "ziff": "9.3",
      "label": "Nicht vertragliche Verpflichtungen wie:",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "9.3.1",
      "label": "Potenzielle Liquiditätsziehungen aus Joint Ventures oder Minderheitsbeteiligungen an Unternehmen",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "9.3.2",
      "label": "Potenzielles Ersuchen um Rückkauf von Schuldtiteln der Bank selbst",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "9.3.3",
      "label": "Potenzielles Ersuchen um Rückkauf von Schuldtiteln von mit der Bank verbundenen Zweckgesellschaften, Wertpapierfinanzierungsvehikeln und von ähnlichen Finanzierungsfazilitäten, welche aufgrund ihrer Strukturierung ein Liquiditätsrisiko auf die Bank transferieren",
      "rate": null,
-     "rateText": "20 Prozent des Betrages der nach 30 Kalendertagen an Finanzierung fällig wird"
+     "rateText": "20 Prozent des Betrages der nach 30 Kalendertagen an Finanzierung fällig wird",
+     "stated": [
+      2000
+     ]
     },
     {
      "ziff": "9.3.4",
      "label": "Strukturierte Produkte sowie synthetisch konstruierte, vergleichbare Produkte mit besonderen Liquiditätsanforderungen, insbesondere Produkte, für die die Bank zusagt, für gute Marktgängigkeit zu sorgen. Ausgeschlossen sind Produkte, die kein Funding der Bank generieren und liquiditätsneutral reduziert werden können",
      "rate": null,
-     "rateText": "5 Prozent des Emissionsvolumens"
+     "rateText": "5 Prozent des Emissionsvolumens",
+     "stated": [
+      500
+     ]
     },
     {
      "ziff": "9.3.5",
      "label": "Verwaltete Geldmarktfonds, die mit dem Ziel bewirtschaftet werden, einen stabilen Wert beizubehalten, wie Constant-Net-Asset-Value-Geldmarktfonds, ausser wenn eine Unterstützung des Geldmarktfonds durch die Bank durch die Fondsgesetzgebung ausgeschlossen oder anderweitig hinreichend eingeschränkt ist",
      "rate": null,
-     "rateText": "5 Prozent des Emissionsvolumens"
+     "rateText": "5 Prozent des Emissionsvolumens",
+     "stated": [
+      500
+     ]
     },
     {
      "ziff": "9.3.6",
      "label": "Andere nicht vertragliche Verpflichtungen",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "10",
      "label": "Potenzielles Ersuchen um Rückkauf von emittierten Schuldtiteln der Bank selbst mit (Rest-)Laufzeiten von mehr als 30 Tagen über verbundene Wertpapierhändler oder Market Maker",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "11",
      "label": "Short-Positionen von Kundinnen und Kunden, gedeckt durch Sicherheiten anderer Kundinnen und Kunden, die nicht HQLA sind",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "12",
      "label": "Short-Positionen der Bank gedeckt durch besicherte Finanzierungsgeschäfte",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "13",
      "label": "Sonstige vertragliche Mittelabflüsse innert 30 Tagen (wie Abflüsse zur Deckung von ungedeckten Wertpapierfinanzierungen, ungedeckten Short-Positionen, Dividenden oder vertraglichen Zinszahlungen)",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "14",
      "label": "Vertragliche Verpflichtungen, Kreditausleihungen zu erneuern («Rollover»), wenn diese vertraglichen Verpflichtungen nicht bereits in anderen Abflusskategorien erfasst sind:",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "14.1",
      "label": "gegenüber Privatkundinnen und Privatkunden, Kleinunternehmen, Nichtfinanzunternehmen und anderen juristischen Personen einschliesslich mit Finanzinstituten verbundener Gesellschaften",
      "rate": null,
-     "rateText": "100 Prozent, wenn die Differenz zwischen den Abflüssen nach 14.1 und der Hälfte der Zuflüsse gemäss Anhang 3, Ziffer 5.1 und 5.2. positiv ist. 0 Prozent, wenn die Differenz zwischen den Abflüssen nach 14.1 und der Hälfte der Zuflüsse gemäss Anhang 3, Ziffer 5.1 und 5.2. negativ ist."
+     "rateText": "100 Prozent, wenn die Differenz zwischen den Abflüssen nach 14.1 und der Hälfte der Zuflüsse gemäss Anhang 3, Ziffer 5.1 und 5.2. positiv ist. 0 Prozent, wenn die Differenz zwischen den Abflüssen nach 14.1 und der Hälfte der Zuflüsse gemäss Anhang 3, Ziffer 5.1 und 5.2. negativ ist.",
+     "stated": [
+      10000,
+      0
+     ]
     },
     {
      "ziff": "14.2",
      "label": "gegenüber Finanzinstituten",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "15",
      "label": "Gruppeninterne Mittelabflüsse (nur für Einzelinstitut)",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     }
    ]
   },
@@ -1430,115 +1704,134 @@
      "ziff": "1",
      "label": "Innert 30 Kalendertagen fällig werdende besicherte Finanzierungsgeschäfte, die durch Sicherheiten nach den Ziffern 1.1−1.6 gedeckt sind, und Sicherheitenswaps, wenn deren Sicherheiten nicht zur Deckung von Short-Positionen verwendet werden",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "1.1",
      "label": "Sicherheitenswaps, die den Austausch von Aktiva der gleichen Kategorie beinhalten und nicht glattgestellt werden",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "1.2",
      "label": "Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 2a gegen Aktiva der Kategorie 2b beinhalten",
      "rate": 3500,
-     "rateText": "35"
+     "rateText": "35",
+     "stated": []
     },
     {
      "ziff": "1.3",
      "label": "Besicherte Finanzierungsgeschäfte, die durch Aktiva der Kategorie 2b besichert sind, und Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 1 gegen Aktiva der Kategorie 2b oder den Austausch von Aktiva der Kategorie 2b gegen Nicht-HQLA beinhalten",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "1.4",
      "label": "Durch Sicherheiten, die Nicht-HQLA sind, gedeckte Margenkredite",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "1.5",
      "label": "Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 2a gegen Nicht-HQLA beinhalten",
      "rate": 8500,
-     "rateText": "85"
+     "rateText": "85",
+     "stated": []
     },
     {
      "ziff": "1.6",
      "label": "Alle übrigen besicherten Finanzierungsgeschäfte, die durch Nicht-HQLA besichert sind, und Sicherheitenswaps, die den Austausch von Kategorie 1 Aktiva gegen Nicht-HQLA beinhalten",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "2",
      "label": "Innert 30 Kalendertagen fällig werdende, besicherte Finanzierungsgeschäfte, Margenkredite und Sicherheitenswaps, wenn die Sicherheiten zur Deckung von Short Positionen verwendet werden",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "3",
      "label": "Der berichtenden Bank gewährte Kredit- und Liquiditätsfazilitäten",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "4",
      "label": "Operative Einlagen bei anderen Finanzinstituten (einschliesslich Einlagen beim Zentralinstitut eines Finanzverbundes)",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "5",
      "label": "Sonstige Zuflüsse nach Gegenpartei",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "5.1",
      "label": "Vertragliche Forderungen gegenüber Privatkundinnen und Privatkunden und Kleinunternehmen",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "5.2",
      "label": "Vertragliche Forderungen gegenüber Nicht-Finanzinstituten und allen anderen juristischen Personen aus anderen Geschäften als den in den obigen Zuflusskategorien aufgeführten",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "5.3",
      "label": "Vertragliche Forderungen gegenüber Finanzinstituten und Zentralbanken aus anderen Geschäften als den in den obigen Zuflusskategorien aufgeführten",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "6",
      "label": "Sonstige vertragliche Mittelzuflüsse innert 30 Kalendertagen",
      "rate": null,
-     "rateText": ""
+     "rateText": "",
+     "stated": []
     },
     {
      "ziff": "6.1",
      "label": "Nettomittelzufluss aus Derivatgeschäften",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "6.2",
      "label": "Vertragliche Zuflüsse aus innert 30 Kalendertagen fällig werdenden Wertpapieren, die nicht HQLA sind und die an keiner anderen Stelle bereits berücksichtigt wurden",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "6.3",
      "label": "Vertraglich vereinbarte, unwiderrufliche und nicht bereits an anderer Stelle berücksichtigte Mittelzuflüsse innert der nächsten 30 Tage",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "7",
      "label": "Gruppeninterne Mittelzuflüsse innert 30 Kalendertagen (nur für Einzelinstitut)",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     }
    ]
   },
@@ -1550,115 +1843,134 @@
      "ziff": "1.1",
      "label": "Gesamtsumme aus hartem und zusätzlichem Kernkapital sowie aus Ergänzungskapital entsprechend den anrechenbaren Eigenmitteln nach den Artikeln 21–30 ERV, vor Anwendung der Korrekturen nach den Artikeln 31–40 ERV und ohne den Anteil derjenigen Kapitalinstrumente des Ergänzungskapitals, deren Restlaufzeit kürzer als ein Jahr ist",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "1.2",
      "label": "Eigenkapitalinstrumente, die nicht unter die ASF-Kategorie 1.1 fallen, mit einer effektiven Restlaufzeit entsprechend den Bestimmungen von Artikel 17l von einem Jahr oder mehr",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "1.3",
      "label": "Verbindlichkeiten inklusive Termineinlagen sowie Aufnahmen besicherter und unbesicherter Mittel mit einer effektiven Restlaufzeit von einem Jahr oder mehr",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "1.4",
      "label": "Latente Steuerverbindlichkeiten (deferred tax liabilities), wenn das nächstmögliche Datum, an dem eine solche Verbindlichkeit fällig werden könnte, ein Jahr oder mehr in der Zukunft liegt.",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "1.5",
      "label": "Instrumente aus Minderheitsanteilen (minority interests) mit einer effektiven Restlaufzeit von einem Jahr oder mehr",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "2",
      "label": "Stabile Sichteinlagen und Termineinlagen von Privatkundinnen und -kunden sowie Kleinunternehmen mit einer Restlaufzeit von weniger als einem Jahr",
      "rate": 9500,
-     "rateText": "95"
+     "rateText": "95",
+     "stated": []
     },
     {
      "ziff": "3",
      "label": "Weniger stabile Sichteinlagen und Termineinlagen von Privatkundinnen und -kunden sowie Kleinunternehmen mit einer Restlaufzeit von weniger als einem Jahr",
      "rate": 9000,
-     "rateText": "90"
+     "rateText": "90",
+     "stated": []
     },
     {
      "ziff": "4",
      "label": "Einlagen von Banken aus einem genossenschaftlichen Finanzverbund bei ihrem Zentralinstitut, die sich aufgrund gemeinsamer Aufgabenerfüllung und gesetzlicher, statutarischer oder vertraglicher Bedingungen ergeben",
      "rate": 8500,
-     "rateText": "85"
+     "rateText": "85",
+     "stated": []
     },
     {
      "ziff": "5.1",
      "label": "Einlagen von Zentralregierungen, untergeordneten Gebietskörperschaften und sonstigen öffentlich-rechtlichen Körperschaften, multilateralen Entwicklungsbanken, nationalen Entwicklungsbanken sowie Nicht-Finanzinstituten sowie Aufnahmen unbesicherter und besicherter Mittel bei diesen Institutionen, mit einer Restlaufzeit von weniger als einem Jahr",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "5.2",
      "label": "Operative Einlagen",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "5.3",
      "label": "Alle übrigen Einlagen sowie Aufnahmen unbesicherter und besicherter Mittel, die nicht in den vorstehenden ASF-Kategorien enthalten sind, mit einer Restlaufzeit von mindestens sechs Monaten und weniger als einem Jahr, einschliesslich Einlagen von Zentralbanken und Finanzinstituten und Mittelaufnahmen bei diesen",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "5.4",
      "label": "Latente Steuerverbindlichkeiten (deferred tax liabilities), wenn das nächstmögliche Datum, an dem eine solche Verbindlichkeit fällig werden könnte, mindestens sechs Monate und weniger als ein Jahr in der Zukunft liegt",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "5.5",
      "label": "Instrumente aus Minderheitsanteilen (minority interests) mit einer effektiven Restlaufzeit von mindestens sechs Monaten und weniger als einem Jahr",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "6.1",
      "label": "Alle Verbindlichkeiten und Eigenkapitalinstrumente mit einer Restlaufzeit von weniger als sechs Monaten, die nicht in den vorstehenden ASF-Kategorien enthalten sind, einschliesslich Einlagen von Zentralbanken und Finanzinstituten sowie Aufnahmen unbesicherter und besicherter Mittel bei diesen",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "6.2",
      "label": "Verbindlichkeiten ohne feste Laufzeit einschliesslich latenter Steuerverbindlichkeiten (deferred tax liabilities), wenn das nächstmögliche Datum, an dem eine solche Verbindlichkeit fällig werden könnte, weniger als sechs Monate in der Zukunft liegt, und Instrumente aus Minderheitsanteilen (minority interests) mit einer effektiven Restlaufzeit von weniger als sechs Monaten",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "6.3",
      "label": "Verbindlichkeiten aus Derivatgeschäften nach Artikel 17j Absätze 1 und 4 abzüglich Forderungen aus Derivatgeschäften nach Artikel 17j Absätze 2 und 5, wenn die Verbindlichkeiten aus Derivatgeschäften grösser sind als die Forderungen aus Derivatgeschäften",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "6.4",
      "label": "Verbindlichkeiten aus einem nach dem Abschlusstagsprinzip verbuchten Kauf (trade date payables) von Finanzinstrumenten, Devisen und Rohstoffen:",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "6.5",
      "label": "Bei Verbindlichkeiten aus Derivatgeschäften die erhaltenen Sicherheiten aus Ersteinschuss- und Nachschusszahlungen, die nicht mit Forderungen aus Derivatgeschäften verrechnet werden dürfen",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "6.6",
      "label": "Verbindlichkeiten und weitere Passiva, die nach Artikel 17p von Forderungen und weiteren Aktiva abhängig sind",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     }
    ]
   },
@@ -1670,217 +1982,259 @@
      "ziff": "1.1",
      "label": "Unmittelbar verfügbare Münzen und Banknoten",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "1.2",
      "label": "Zentralbankguthaben einschliesslich:",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "1.3",
      "label": "Alle übrigen Forderungen gegenüber Zentralbanken mit einer Restlaufzeit von weniger als sechs Monaten, insbesondere Forderungen aus Schuldverschreibungen, die von Zentralbanken emittiert wurden",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "1.4",
      "label": "Forderungen aufgrund eines nach dem Abschlusstagsprinzip verbuchten Verkaufs (trade date receivables) von Finanzinstrumenten, Devisen und Rohstoffen:",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "1.5",
      "label": "Forderungen und weitere Aktiva, die nach Artikel 17p von Verbindlichkeiten und weiteren Passiva abhängig sind",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "1.6",
      "label": "Lastenfreie Aktiva der Kategorie 1 nach Artikel 15a, sofern sie nicht unter die RSF-Kategorien 1.1–1.3 fallen",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "1.7",
      "label": "Weniger als sechs Monate belastete Aktiva der Kategorie 1 nach Artikel 15a",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "1.8",
      "label": "Belastete Aktiva der Kategorie 1 nach Artikel 15a im Zusammenhang mit liquiditätszuführenden Operationen von Zentralbanken (aus Sicht der Zentralbank)",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "1.9",
      "label": "Unbedingt widerrufliche Kredit- und Liquiditätsfazilitäten für alle Kundinnen und Kunden",
      "rate": 0,
-     "rateText": "0"
+     "rateText": "0",
+     "stated": []
     },
     {
      "ziff": "2",
      "label": "Unter Vorbehalt der RSF-Kategorie 3.4 lastenfreie und für weniger als sechs Monate belastete Einlagen bei Finanzinstituten sowie Ausleihungen an diese mit einer Restlaufzeit von weniger als sechs Monaten, wenn:",
      "rate": 1000,
-     "rateText": "10"
+     "rateText": "10",
+     "stated": []
     },
     {
      "ziff": "3.1",
      "label": "Lastenfreie Aktiva der Kategorie 2a nach Artikel 15b Absätze 1–4",
      "rate": 1500,
-     "rateText": "15"
+     "rateText": "15",
+     "stated": []
     },
     {
      "ziff": "3.2",
      "label": "Für weniger als sechs Monate belastete Aktiva der Kategorie 2a nach Artikel 15b Absätze 1–4",
      "rate": 1500,
-     "rateText": "15"
+     "rateText": "15",
+     "stated": []
     },
     {
      "ziff": "3.3",
      "label": "Belastete Aktiva der Kategorie 2a nach Artikel 15b im Zusammenhang mit liquiditätszuführenden Operationen von Zentralbanken (aus Sicht der Zentralbank)",
      "rate": 1500,
-     "rateText": "15"
+     "rateText": "15",
+     "stated": []
     },
     {
      "ziff": "3.4",
      "label": "Unter Vorbehalt der RSF-Kategorien 4.4 und 6.6 alle übrigen lastenfreien und für weniger als sechs Monate belasteten Einlagen bei Finanzinstituten sowie Ausleihungen an diese mit einer Restlaufzeit von weniger als sechs Monaten, die nicht unter die RSF-Kategorie 2 fallen",
      "rate": 1500,
-     "rateText": "15"
+     "rateText": "15",
+     "stated": []
     },
     {
      "ziff": "4.1",
      "label": "Lastenfreie und für weniger als sechs Monate belastete Aktiva der Kategorie 2b nach Artikel 15b Absätze 5 und 6",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "4.2",
      "label": "Aktiva, die für mindestens sechs Monate und weniger als ein Jahr belastet sind und einen RSF-Faktor von 50 % oder weniger zugewiesen bekämen, wenn sie lastenfrei wären",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "4.3",
      "label": "Sämtliche Einlagen bei Finanzinstituten, Ausleihungen an diese sowie Forderungen gegenüber Zentralbanken mit einer Restlaufzeit von mindestens sechs Monaten und weniger als einem Jahr",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "4.4",
      "label": "Operative Einlagen bei anderen Finanzinstituten auf die ein ASF-Faktor von 50 % nach ASF-Kategorie 5.2 angewendet wird",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "4.5",
      "label": "Alle übrigen Aktiva mit einer Restlaufzeit von weniger als einem Jahr, welche lastenfrei oder für weniger als ein Jahr belastet sind.",
      "rate": 5000,
-     "rateText": "50"
+     "rateText": "50",
+     "stated": []
     },
     {
      "ziff": "5.1",
      "label": "Lastenfreie Hypothekarforderungen für Wohnliegenschaften mit einem Belehnungsgrad von maximal 60 % sowie mit einer Restlaufzeit von einem Jahr oder mehr und einem Risikogewicht von maximal 35 % nach Anhang 3 Ziffern 3.1 und 3.2 ERV in Verbindung mit den Artikeln 66a und 72c Absatz 6 ERV",
      "rate": 6500,
-     "rateText": "65"
+     "rateText": "65",
+     "stated": []
     },
     {
      "ziff": "5.2",
      "label": "Alle übrigen lastenfreien Einlagen sowie Ausleihungen:",
      "rate": 6500,
-     "rateText": "65"
+     "rateText": "65",
+     "stated": []
     },
     {
      "ziff": "5.3",
      "label": "Aktiva, die für weniger als ein Jahr belastet sind und unter die RSF-Kategorien 5.1, 5.1a und 5.2 fielen, wenn sie lastenfrei wären",
      "rate": 6500,
-     "rateText": "65"
+     "rateText": "65",
+     "stated": []
     },
     {
      "ziff": "6.1",
      "label": "In bar, in Wertpapieren oder anderen Aktiva einbezahlte Ersteinschussmargen für Derivatgeschäfte und in bar oder in anderen Aktiva einbezahlte Beträge an den Ausfallfonds einer zentralen Gegenpartei, es sei denn, die in Wertpapieren oder anderen Aktiva einbezahlten Ersteinschussmargen für Derivatgeschäfte erhalten einen höheren RSF-Faktor. In diesem Fall gilt der höhere RSF-Faktor",
      "rate": 8500,
-     "rateText": "85"
+     "rateText": "85",
+     "stated": []
     },
     {
      "ziff": "6.2",
      "label": "Sonstige lastenfreie, nicht notleidende Einlagen sowie Ausleihungen mit einem Risikogewicht von mehr als 35 % nach Anhang 2 oder 3 ERV und mit einer Restlaufzeit von einem Jahr oder mehr, ohne Einlagen bei Finanzinstituten sowie Ausleihungen an diese",
      "rate": 8500,
-     "rateText": "85"
+     "rateText": "85",
+     "stated": []
     },
     {
      "ziff": "6.3",
      "label": "Lastenfreie, nicht ausgefallene Wertpapiere mit einer Restlaufzeit von mindestens einem Jahr, die nicht als HQLA zulässig sind, einschliesslich börsengehandelter Aktien, sofern sie nicht unter die RSF-Kategorie 4.1 fallen",
      "rate": 8500,
-     "rateText": "85"
+     "rateText": "85",
+     "stated": []
     },
     {
      "ziff": "6.4",
      "label": "Physisch gehandelte Rohstoffe einschliesslich Edelmetallen",
      "rate": 8500,
-     "rateText": "85"
+     "rateText": "85",
+     "stated": []
     },
     {
      "ziff": "6.5",
      "label": "Aktiva, die für weniger als ein Jahr belastet sind und unter die RSF-Kategorien 6.1–6.4 fielen, wenn sie lastenfrei wären",
      "rate": 8500,
-     "rateText": "85"
+     "rateText": "85",
+     "stated": []
     },
     {
      "ziff": "6.6",
      "label": "Ausleihungen von Banken aus einem genossenschaftlichen Finanzverbund an ihr Zentralinstitut, die sich aus gemeinsamer Aufgabenerfüllung und gesetzlichen, statutarischen oder vertraglichen Bedingungen ergeben",
      "rate": 8500,
-     "rateText": "85"
+     "rateText": "85",
+     "stated": []
     },
     {
      "ziff": "7.1",
      "label": "Alle Aktiva, die für ein Jahr oder länger belastet sind",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "7.2",
      "label": "Forderungen aus Derivatgeschäften nach Artikel 17j Absätze 2 und 5, abzüglich Verbindlichkeiten aus Derivatgeschäften nach Artikel 17j Absätze 1 und 4, wenn die Forderungen aus Derivatgeschäften grösser sind als die Verbindlichkeiten aus Derivatgeschäften",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "7.3",
      "label": "20 % des Bruttobetrages der Verbindlichkeiten aus Derivatgeschäften nach Artikel 17j Absatz 1 vor Abzug der geleisteten Nachschusszahlungen",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "7.4",
      "label": "Alle übrigen Aktiva, die nicht in den vorstehenden Kategorien enthalten sind, namentlich:",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "7.5",
      "label": "Aktiva, die für weniger als ein Jahr belastet sind und unter die RSF-Kategorien 7.1–7.4 fielen, wenn sie lastenfrei wären",
      "rate": 10000,
-     "rateText": "100"
+     "rateText": "100",
+     "stated": []
     },
     {
      "ziff": "8",
      "label": "Bedingt widerrufliche sowie unwiderrufliche Kredit- und Liquiditätsfazilitäten für alle Kundinnen und Kunden",
      "rate": null,
-     "rateText": "5 % des jeweils nicht in Anspruch genommenen Teils"
+     "rateText": "5 % des jeweils nicht in Anspruch genommenen Teils",
+     "stated": [
+      500
+     ]
     },
     {
      "ziff": "9.1",
      "label": "Eventualverpflichtungen im Zusammenhang mit Handelsfinanzierungen",
      "rate": null,
-     "rateText": "0 % des ausstehenden Nominalbetrags"
+     "rateText": "0 % des ausstehenden Nominalbetrags",
+     "stated": [
+      0
+     ]
     },
     {
      "ziff": "9.2",
      "label": "Eventualverpflichtungen aus Garantien und Akkreditiven, die nicht mit Handelsfinanzierungen zusammenhängen",
      "rate": null,
-     "rateText": "5 % des ausstehenden Nominalbetrags"
+     "rateText": "5 % des ausstehenden Nominalbetrags",
+     "stated": [
+      500
+     ]
     }
    ]
   }

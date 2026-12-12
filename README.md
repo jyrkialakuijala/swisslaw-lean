@@ -308,7 +308,11 @@ capture:
      RSF factors) are typed data, `SwissLaw/Gen/AnnexTables.lean` from
      `tools/annex_tables.py`: per row its Ziffer, words and rate, in force and
      of 2027. The kernel checks that every row is a point of the annex, and
-     that no rate changes in 2027 (the words of six rows do).
+     that no rate changes in 2027 (the words of six rows do). Against them
+     (`LiqV.AnnexCheck`) it checks the rates the modules type by hand: every
+     outflow and inflow class of `LiqV.Lcr` has the rate of its row (or one
+     its words state), every rated row belongs to a class, and the NSFR factor
+     tables of `LiqV.Nsfr` are Anhänge 4 and 5 row for row.
    - Every citation of the same act found in the words («Artikel 126 Absatz
      3») is a value carrying the position of its target.
    - Per act, the kernel checks:

@@ -9,7 +9,9 @@ percent in the last. This reads them from the Fedlex XML, of the version in forc
 1 January 2027, and writes SwissLaw/Gen/AnnexTables.lean:
 
 * one `Row` per point: Ziffer, words, the rate in basis points (`none` where the row
-  states no number: a heading, or a factor given in words), and the rate as written;
+  states no number: a heading, or a factor given in words), the rate as written, and
+  the percentages a rate in words names; a dash row («– inländische … Körperschaften»)
+  that carries a rate gives it to the point it continues;
 * theorems that every Ziffer of a table is a point of the annex in the generated
   structure (`Act.annexes`), and which rows change between the two versions.
 
@@ -32,6 +34,17 @@ VERSIONS = [("", "LiqV.xml", "SwissLaw.Gen.LiqV"), ("2027", "LiqV@2027-01-01.xml
 NUMBER = re.compile(r"^(\d{1,3})(?:,(\d{1,2}))?$")
 
 
+PERCENT = re.compile(r"(?<![\d,])(\d{1,3})(?:,(\d{1,2}))?\s*(?:%|Prozent)")
+
+
+def stated(text):
+    """Every percentage the words of a rate state, in basis points: «100 Prozent des
+    durchschnittlichen Nettomittelabflusses … oder 5 Prozent des … Nominalbetrags»."""
+    if NUMBER.match(text):
+        return []
+    return [int(a) * 100 + int((b or "0").ljust(2, "0")) for a, b in PERCENT.findall(text)]
+
+
 def cell_text(e):
     return g.norm_space("".join(g.text_without_notes(e))) if e is not None else ""
 
@@ -51,15 +64,23 @@ def rows(path, annex):
             if not tds:
                 continue
             first = cell_text(tds[0])
-            m = g.ZIFF.match(first)
-            if not m:
-                continue
-            ziff = m.group(1)
-            label = g.ZIFF.sub("", first, count=1).strip()
             rate_text = cell_text(tds[-1]).replace("[tab]", "").strip() if len(tds) > 1 else ""
             n = NUMBER.match(rate_text)
             rate = int(n.group(1)) * 100 + int((n.group(2) or "0").ljust(2, "0")) if n else None
-            out.append({"ziff": ziff, "label": label, "rate": rate, "rateText": rate_text})
+            m = g.ZIFF.match(first)
+            if not m:
+                # «– inländische untergeordnete Gebietskörperschaften …  25»: a dash row
+                # continues the point above it and may carry its rate.
+                if first.startswith(("–", "-")) and out and out[-1]["rate"] is None and not out[-1]["rateText"]:
+                    out[-1]["label"] += " " + first
+                    if rate_text:
+                        out[-1]["rate"], out[-1]["rateText"] = rate, rate_text
+                        out[-1]["stated"] = stated(rate_text)
+                continue
+            ziff = m.group(1)
+            label = g.ZIFF.sub("", first, count=1).strip()
+            out.append({"ziff": ziff, "label": label, "rate": rate, "rateText": rate_text,
+                        "stated": stated(rate_text)})
         return out
     raise SystemExit(f"annex_tables: {annex} not found in {path.name}")
 
@@ -76,7 +97,9 @@ def main():
                    "factor stated in words) and the rate as written. `…2027`: the version of 1 January 2027.",
                    "-/", "", "namespace SwissLaw.Gen.AnnexTables", "",
                    "structure Row where", "  ziff : String", "  label : String", "  rate : Option Nat",
-                   "  rateText : String", "  deriving Repr, DecidableEq", "",
+                   "  rateText : String",
+                   "  /-- The percentages a rate stated in words names, in basis points. -/",
+                   "  stated : List Nat", "  deriving Repr, DecidableEq", "",
                    "/-- The rate of point `z`, if the table states one. -/",
                    "def rateOf (t : List Row) (z : String) : Option Nat := (t.find? (·.ziff == z)).bind (·.rate)", ""]
     for suffix, xml, gen in VERSIONS:
@@ -88,7 +111,8 @@ def main():
             L.append(f"def {ident} : List Row := [")
             for k, r in enumerate(rs):
                 rate = "none" if r["rate"] is None else f"some {r['rate']}"
-                L.append(f"  ⟨{lstr(r['ziff'])}, {lstr(r['label'])}, {rate}, {lstr(r['rateText'])}⟩"
+                L.append(f"  ⟨{lstr(r['ziff'])}, {lstr(r['label'])}, {rate}, {lstr(r['rateText'])}, "
+                         f"[{', '.join(map(str, r['stated']))}]⟩"
                          + ("," if k < len(rs) - 1 else ""))
             L += ["]", ""]
             pts = ", ".join(f'("{annex}", {lstr(r["ziff"])})' for r in rs)
