@@ -48,6 +48,8 @@ even Mathlib. The whole library checks in seconds.
 - there is no `sorry`, `admit` or `native_decide`;
 - every theorem depends only on Lean's standard axioms;
 - every «…» quotation is in the source texts;
+- every quotation is in the text of a step the module's in-force theorems name
+  (the law in force, 2027 or 2029: `tools/check_steps.py`);
 - the source texts match their manifest and stay under 10 MB;
 - every module is built.
 
