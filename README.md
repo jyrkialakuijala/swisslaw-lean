@@ -677,6 +677,11 @@ provisions and with Art. 41 from the version before 2024. The data and the
 generated modules say so. `tools/fetch.py --upcoming` asks Fedlex each time and
 reports when the published version can replace the built one.
 
+Once a week a scheduled job (`.github/workflows/fedlex-watch.yml`) runs
+`tools/watch_fedlex.py`, which asks Fedlex for the versions of every act and
+opens an issue (or updates the open one) when a version in force is newer than
+the one used, or a version ahead is not yet a step of `tools/upcoming.json`.
+
 No citation that resolves in 2027 fails in 2029, and no formalized provision
 changes. Art. 32 Abs. 2bis gives FINMA a new task, technical rules on software
 following Delegated Regulation (EU) 2020/2176. The count puts it among the

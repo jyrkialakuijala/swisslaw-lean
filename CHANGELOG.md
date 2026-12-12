@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Fedlex watch** (ROADMAP 71). `tools/watch_fedlex.py` asks Fedlex for the consolidated versions of every act and of the acts of the steps ahead, and reports versions in force newer than the ones used and versions ahead that no step names; a weekly workflow opens or updates an issue with the report.
+
 **Money laundering** (`SwissLaw.Penal.MoneyLaundering`, ROADMAP 70). The StGB is among the acts (41 in all); the penal table's categories are now proved against StGB Art. 10 and 103. The generator stops a top-level Ziffer list at a number the article does not have, reads «−» as a range, and takes subdivisions missing from the Fedlex markup from `data/markup-supplements.json`; the language check reads French and Italian bounds placed after the amount. New generated findings: StGB Art. 66 Abs. 2, 172ter Abs. 2 and 333 Abs. 3 cite repealed provisions; the Italian Art. 349g still cites the data protection act of 1992.
 
 **Bank insolvency** (`SwissLaw.BankG.Insolvency`, ROADMAP 69). The roadmap named BIV-FINMA; it was replaced in 2025 by InsV-FINMA, which this module formalizes. Proved that the Art. 39 waterfall conserves the proceeds and that creditors receive anything only once every estate obligation is paid in full.
