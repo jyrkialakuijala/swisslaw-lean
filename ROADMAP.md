@@ -147,7 +147,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 
 | # | Item | Size |
 |---|---|---|
-| 121 | LiqV-FINMA Art. 56: Abs. 3 cites «Anhang 1a Buchstabe A Ziffer 2 LiqV», Abs. 6 Bst. c «Anhang 1a Ziffer 2 LiqV» | S |
+| 121 | LiqV-FINMA Art. 56: Abs. 3 cites «Anhang 1a Buchstabe A Ziffer 2 LiqV», Abs. 6 Bst. c «Anhang 1a Ziffer 2 LiqV» — **done** (same point: every numbered point of Anhang 1a is in part A; `annex1a_points`) | S |
 | 122 | LiqV Anhang 2 Ziff. 3: no line for secured funding backed by category 1 or 2a assets with counterparties other than the SNB | S |
 | 123 | LiqV Anhang 2 Ziff. 14.1: whether the rate applies to the commitments or to the difference | S |
 | 124 | RVV-FINMA Art. 19 Abs. 4 Bst. b says «korrigierten Kernkapitals» where the rest of the article says «korrigierten anrechenbaren Kernkapitals» | S |

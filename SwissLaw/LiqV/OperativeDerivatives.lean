@@ -1,5 +1,6 @@
 import SwissLaw.Money
 import SwissLaw.Gen.Upcoming.LiqV_FINMA
+import SwissLaw.Gen.Upcoming.LiqV
 
 /-!
 # Operative deposits and derivative netting — LiqV-FINMA Art. 56 Abs. 1–3, Art. 64
@@ -173,6 +174,27 @@ example : netInflow [⟨60, 100, true⟩, ⟨50, 20, true⟩] = 30 := by decide
 theorem operative_provisions_in_force :
     SwissLaw.Gen.Upcoming.LiqV_FINMA.act.allInForce
       [("56", "1"), ("56", "2"), ("56", "3"), ("56", "6"), ("64", "1"), ("64", "2")] = true := by
+  decide +kernel
+
+/-! ## The point Abs. 3 and Abs. 6 Bst. c cite (ROADMAP 121)
+
+Abs. 3 cites the services «nach Anhang 1a Buchstabe A Ziffer 2 LiqV», Abs. 6 Bst. c those
+«nach Anhang 1a Ziffer 2 LiqV»; the French and Italian texts differ in the same way. Anhang 1a
+of the LiqV of 2027 has three parts: A, with its numbered points, and B and C, which are a
+sentence each. Every numbered point stands in part A, so «Ziffer 2» without the letter can
+name no other point than «Buchstabe A Ziffer 2»: the two citations are written differently
+and mean the same. -/
+
+/-- The points of Anhang 1a LiqV (2027), in order: part A, its points, then parts B and C. -/
+theorem annex1a_points :
+    ((SwissLaw.Gen.Upcoming.LiqV.act.annexes.find? (·.id == "Anhang 1a")).map fun a => a.subs.map (·.1)) =
+      some ["A", "1", "1.1", "1.1.1", "1.1.2", "1.2", "2", "2.1", "2.2", "2.3", "2.4", "2.5", "2.6",
+        "2.6.1", "2.6.2", "2.6.3", "2.6.4", "2.6.5", "2.6.6", "2.7", "2.8", "2.9", "2.10", "B", "C"] := by
+  decide +kernel
+
+/-- Both citations name a point in force in the LiqV of 2027. -/
+theorem annex1a_point2_in_force :
+    SwissLaw.Gen.Upcoming.LiqV.act.allInForce [("Anhang 1a", "A"), ("Anhang 1a", "2")] = true := by
   decide +kernel
 
 end SwissLaw.LiqV.Operative
