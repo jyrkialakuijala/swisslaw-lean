@@ -125,7 +125,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 101 | Citations of EU and foreign law as a class of their own — **done** (`tools/foreign_refs.py`, `SwissLaw.Gen.ForeignRefs`) | S |
 | 102 | Defined terms in the ordinances («im Folgenden:», definition articles) — **done** (`tools/defined_terms.py`, `SwissLaw.Gen.DefinedTerms`) | M |
 | 103 | Term pairs across German, French and Italian — **done** (`tools/term_pairs.py`, `SwissLaw.Gen.TermPairs`) | M |
-| 104 | Delegations no ordinance exercises | M |
+| 104 | Delegations no ordinance exercises — **done** (`tools/council_tasks.py`, `SwissLaw.Gen.CouncilTasks`) | M |
 | 105 | Identical paragraphs across acts | S |
 | 106 | Amendment history per paragraph, not per article | M |
 | 107 | All consolidations since 2020, not the last three | M |

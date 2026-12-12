@@ -19,6 +19,7 @@ python3 -I tools/recite.py          # independent second reading of citations �
 python3 -I tools/readings.py        # register of readings adopted      → docs/data/readings.json
 python3 -I tools/circulars.py       # FINMA circulars: bases, citations → SwissLaw/Gen/Circulars.lean
 python3 -I tools/finma_tasks.py     # FINMA's tasks and its ordinances  → SwissLaw/Gen/FinmaTasks.lean
+python3 -I tools/council_tasks.py   # delegations to the Federal Council and the ordinances naming them → SwissLaw/Gen/CouncilTasks.lean
 python3 -I tools/upcoming.py        # the law of each step of tools/upcoming.json → SwissLaw/Gen/Upcoming*.lean
 python3 -I tools/proposed.py        # consultation drafts, apart from law → SwissLaw/Gen/Proposed.lean
 python3 -I tools/finma_projects.py  # FINMA's announced projects as dated steps → SwissLaw/Gen/FinmaProjects.lean

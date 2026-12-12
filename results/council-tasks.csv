@@ -1,0 +1,132 @@
+act,site,kind,namedBy,wholeAct,sentence
+FINMAG,15/3,power,FINMA-GebV,,Der Bundesrat kann die Aufteilung der Aufsichtsabgabe in eine fixe Grundabgabe und eine variable Zusatzabgabe vorsehen.
+FINMAG,24/4,task,FINMA-PV,,Der Bundesrat regelt bei der Prüfung gemäss Absatz 1 Buchstabe a die Grundzüge für den Inhalt und die Durchführung der Prüfung sowie die Form der Berichterstattung.
+FINMAG,43b/3,task,AOV,,Der Bundesrat bestimmt Grundzüge und Inhalt der laufenden Aufsicht.
+FINMAG,43c/4,power,,,"Werden mehrere Aufsichtsorganisationen errichtet, so kann der Bundesrat Regeln zur Koordination ihrer Tätigkeiten und zur Unterstellung der durch eine Aufsichtsorganisation Beaufsichtigten erlassen."
+FINMAG,55/1,task,AOV FINMA-GebV FINMA-PV FINMAG-V,,Der Bundesrat erlässt die Ausführungsbestimmungen.
+BankG,1/2,power,BankV,BankV,"Der Bundesrat kann Ausnahmen vorsehen, sofern der Schutz der Einleger gewährleistet ist."
+BankG,1b/2,power,BankV,BankV,Der Bundesrat kann den Betrag nach Absatz 1 unter Berücksichtigung der Wettbewerbs- und Innovationsfähigkeit des Finanzplatzes Schweiz anpassen.
+BankG,2bis/2,task,BankV,BankV,Der Bundesrat regelt die Kriterien zur Beurteilung der Wesentlichkeit.
+BankG,3g/3,power,BankV ERV,BankV,"Der Bundesrat kann Vorschriften erlassen über die finanzielle Ausstattung und die Organisation wesentlicher Gruppengesellschaften nach Artikel 2bis Absatz 1 Buchstabe b, die wesentliche Funktionen für systemrelevante Banken erfüllen."
+BankG,4/2,task,ERV LiqV,BankV,Der Bundesrat bestimmt die Elemente der Eigenmittel und der Liquidität.
+BankG,4/4,task,ERV LiqV,BankV,Der Bundesrat regelt die Ausnahmen.
+BankG,6b/1,task,BankV,BankV,"Der Bundesrat erlässt Ausführungsbestimmungen über die Form, den Inhalt und die Veröffentlichung von Geschäftsberichten und Zwischenabschlüssen."
+BankG,10/4,task,BankV ERV LiqV,BankV,Der Bundesrat regelt nach Anhörung der Nationalbank und der FINMA: die besonderen Anforderungen nach Artikel 9 Absatz 2;
+BankG,30b/6,power,BankV,BankV,"Der Bundesrat kann Schuldinstrumente bezeichnen, die entgegen Absatz 5 Buchstabe b vor einer vollständigen Herabsetzung des Gesellschaftskapitals reduziert werden, soweit diese von einer Kantonalbank herausgegeben werden und eine angemessene nachträgliche Kompensation der Gläubiger vorsehen."
+BankG,37a/7,task,BankV,BankV,Der Bundesrat umschreibt die Einlagen und die Einleger nach Absatz 1 näher.
+BankG,37h/5,power,BankV,BankV,"Der Bundesrat kann die Anforderungen gemäss Absatz 3 Buchstabe b anpassen, sofern besondere Umstände dies erfordern."
+BankG,37h/6,task,BankV,BankV,"Genügt die Selbstregulierung den Anforderungen nach den Absätzen 1−4 nicht, so regelt der Bundesrat die Einlagensicherung in einer Verordnung."
+BankG,37h/7,task,BankV,BankV,Der Bundesrat erlässt die technischen Ausführungsbestimmungen.
+BankG,37l/4,task,BankV,BankV,"Der Bundesrat bestimmt, wann Vermögenswerte als nachrichtenlos gelten."
+BankG,37m/4,task,BankV,BankV,Der Bundesrat regelt die Publikation und Liquidation nachrichtenloser Vermögenswerte.
+GwG,2/5,power,GwV,,Der Bundesrat kann durch Verordnung weitere Ausnahmen von Artikel 2 Absätze 3bis und 3ter vorsehen.
+GwG,2b/2,task,GwV,,Der Bundesrat regelt die Einzelheiten der Erklärung.
+GwG,8a/5,task,GwV,,"Der Bundesrat konkretisiert die Pflichten nach den Absätzen 1 und 2 und legt fest, wie diese zu erfüllen sind."
+GwG,23/7,task,,,Der Bundesrat legt den Inhalt und den Umfang der zu meldenden Informationen fest.
+GwG,41/1,task,GwV,,Der Bundesrat erlässt die zur Umsetzung dieses Gesetzes notwendigen Bestimmungen.
+FINIG,4/2,task,FINIV,FINIV,Der Bundesrat regelt die Kriterien zur Beurteilung der Wesentlichkeit.
+FINIG,7/3,power,FINIV,FINIV,"Der Bundesrat kann zusätzliche Bewilligungsvoraussetzungen festlegen, falls dies zur Umsetzung anerkannter internationaler Standards notwendig ist."
+FINIG,9/3,task,FINIV,FINIV,Der Bundesrat legt die Mindestanforderungen an die Organisation der Finanzinstitute fest und trägt dabei namentlich den unterschiedlichen Geschäftstätigkeiten und Unternehmensgrössen sowie den Risiken der Finanzinstitute Rechnung.
+FINIG,20/3,task,FINIV,FINIV,Der Bundesrat regelt die Einzelheiten.
+FINIG,22/3,task,FINIV,FINIV,Der Bundesrat legt die Mindestbeträge für die Sicherheiten und die Versicherungssumme der Berufshaftpflichtversicherung fest.
+FINIG,24/3,task,FINIV,FINIV,Der Bundesrat regelt die Einzelheiten.
+FINIG,28/3,task,FINIV,FINIV,Der Bundesrat regelt die Höhe des Mindestkapitals und der Sicherheiten.
+FINIG,29/2,task,FINIV,FINIV,Der Bundesrat legt die Höhe der Eigenmittel nach Massgabe der Geschäftstätigkeit und der Risiken fest.
+FINIG,36/2,task,FINIV,FINIV,Der Bundesrat regelt die Höhe des Mindestkapitals.
+FINIG,37/1,task,FINIV,FINIV,Der Bundesrat regelt dieses Verhältnis.
+FINIG,44/3,power,FINIV,FINIV,Der Bundesrat kann Vorschriften über die Verwendung von Publikumseinlagen erlassen.
+FINIG,45/3,task,FINIV,FINIV,Der Bundesrat regelt die Höhe des Mindestkapitals und der Sicherheiten.
+FINIG,46/3,task,ERV FINIV LiqV,FINIV,Der Bundesrat regelt die Anforderungen an die Risikoverteilung.
+FINIG,52/3,power,FINIV,FINIV,"Der Bundesrat kann Staatsverträge abschliessen, die vorsehen, dass Finanzinstitute aus den Vertragsstaaten ohne Bewilligung der FINMA eine Zweigniederlassung eröffnen können, wenn beide Vertragsseiten die jeweilige Regelung der Tätigkeit von Finanzinstituten und die Massnahmen zur Aufsicht als gleichwertig anerkennen."
+FINIG,57,power,,FINIV,"Der Bundesrat kann vorsehen, dass Zweigniederlassungen ausländischer Finanzinstitute von der Einhaltung bestimmter Vorschriften dieses Gesetzes befreit werden."
+FINIG,58/3,power,,FINIV,"Der Bundesrat kann Staatsverträge abschliessen, die vorsehen, dass Finanzinstitute aus den Vertragsstaaten ohne Bewilligung der FINMA eine Vertretung eröffnen können, wenn beide Vertragsseiten die jeweilige Regelung der Tätigkeit von Finanzinstituten und die Massnahmen zur Aufsicht als gleichwertig anerkennen."
+FINIG,60,power,,FINIV,"Der Bundesrat kann vorsehen, dass Vertretungen ausländischer Finanzinstitute von der Einhaltung bestimmter Vorschriften dieses Gesetzes befreit werden."
+FINIG,68/2,power,,FINIV,Der Bundesrat kann die Anforderungen an die Überwachung regeln.
+FINIG,72,task,ERV FINIV LiqV,FINIV,Der Bundesrat erlässt die Ausführungsbestimmungen.
+FIDLEG,16/3,task,FIDLEV,FIDLEV,Der Bundesrat regelt den Mindestinhalt der Informationen nach Absatz 2.
+FIDLEG,17/2,task,FIDLEV,FIDLEV,"Der Bundesrat regelt, wie die Grundsätze nach Absatz 1 zu erfüllen sind, namentlich hinsichtlich der Verfahren und Systeme zur Abwicklung von Kundenaufträgen."
+FIDLEG,25/3,task,FIDLEV,FIDLEV,Der Bundesrat regelt die Einzelheiten;
+FIDLEG,28/2,power,FIDLEV,FIDLEV,"Der Bundesrat kann Kundenberaterinnen und -berater von ausländischen Finanzdienstleistern, die einer prudenziellen Aufsicht unterstehen, von der Registrierungspflicht ausnehmen, wenn sie ihre Dienstleistungen in der Schweiz ausschliesslich gegenüber professionellen oder institutionellen Kunden nach Artikel 4 erbringen."
+FIDLEG,31/6,task,FIDLEV,FIDLEV,"Steht keine private Stelle als Registrierungsstelle zur Verfügung, so bezeichnet der Bundesrat eine Stelle für diese Aufgabe."
+FIDLEG,33/2,task,FIDLEV,FIDLEV,Der Bundesrat regelt die Gebühren.
+FIDLEG,46,task,FIDLEV,FIDLEV,"Der Bundesrat erlässt unter Berücksichtigung der spezifischen Eigenschaften von Emittenten und Effekten ergänzende Bestimmungen, namentlich:"
+FIDLEG,46/a,task,FIDLEV,FIDLEV,"Der Bundesrat erlässt unter Berücksichtigung der spezifischen Eigenschaften von Emittenten und Effekten ergänzende Bestimmungen, namentlich: zum Format des Prospekts und des Basisprospekts, der Zusammenfassung, der endgültigen Bedingungen und der Nachträge;"
+FIDLEG,46/b,task,FIDLEV,FIDLEV,"Der Bundesrat erlässt unter Berücksichtigung der spezifischen Eigenschaften von Emittenten und Effekten ergänzende Bestimmungen, namentlich: zum Inhalt der Zusammenfassung;"
+FIDLEG,46/c,task,FIDLEV,FIDLEV,"Der Bundesrat erlässt unter Berücksichtigung der spezifischen Eigenschaften von Emittenten und Effekten ergänzende Bestimmungen, namentlich: zu den Mindestangaben des Prospekts;"
+FIDLEG,46/d,task,FIDLEV,FIDLEV,"Der Bundesrat erlässt unter Berücksichtigung der spezifischen Eigenschaften von Emittenten und Effekten ergänzende Bestimmungen, namentlich: zu den Dokumenten, auf die verwiesen werden darf."
+FIDLEG,47/1,power,FIDLEV,FIDLEV,"Der Bundesrat kann Erleichterungen von der Prospektpflicht sowie von der Nachtragspflicht für Emittenten festlegen, die zwei der nachstehenden Grössen im letzten Geschäftsjahr nicht überschreiten: Bilanzsumme von 20 Millionen Franken;"
+FIDLEG,48/3,task,,FIDLEV,"Der Bundesrat legt fest, welche Angaben neben dem Fondsreglement im Prospekt aufgeführt werden müssen."
+FIDLEG,51/2,power,FIDLEV,FIDLEV,"Der Bundesrat kann Effekten bezeichnen, deren Prospekt erst nach der Veröffentlichung geprüft werden muss, wenn eine Bank nach dem BankG oder ein Wertpapierhaus nach dem FINIG bestätigt, dass zum Zeitpunkt der Veröffentlichung die wichtigsten Informationen über den Emittenten und die Effekte vorliegen."
+FIDLEG,52/5,task,FIDLEV,FIDLEV,"Steht keine private Stelle als Prüfstelle zur Verfügung, so bezeichnet der Bundesrat eine Stelle für diese Aufgabe."
+FIDLEG,57/2,task,FIDLEV,FIDLEV,Der Bundesrat regelt die Gebühren.
+FIDLEG,58/3,power,FIDLEV,FIDLEV,"Der Bundesrat kann qualifizierte Dritte bezeichnen, denen die Erstellung des Basisinformationsblatts übertragen werden kann."
+FIDLEG,63,task,FIDLEV,FIDLEV,Der Bundesrat erlässt ergänzende Bestimmungen zum Basisinformationsblatt.
+FIDLEG,63/a,task,FIDLEV,FIDLEV,Der Bundesrat erlässt ergänzende Bestimmungen zum Basisinformationsblatt.
+FIDLEG,63/b,task,FIDLEV,FIDLEV,Der Bundesrat erlässt ergänzende Bestimmungen zum Basisinformationsblatt.
+FIDLEG,63/c,task,FIDLEV,FIDLEV,Der Bundesrat erlässt ergänzende Bestimmungen zum Basisinformationsblatt.
+FIDLEG,63/d,task,FIDLEV,FIDLEV,Der Bundesrat erlässt ergänzende Bestimmungen zum Basisinformationsblatt.
+FIDLEG,70/3,task,,FIDLEV,Der Bundesrat regelt die Anforderungen an die Sicherung.
+FIDLEG,93,task,FIDLEV,FIDLEV,Der Bundesrat erlässt die Ausführungsbestimmungen.
+FIDLEG,95/1,power,FIDLEV KKV,FIDLEV,Der Bundesrat kann zur Erfüllung der Anforderungen nach Artikel 6 eine Übergangsfrist vorsehen.
+KAG,7/3,power,KKV,KKV,Der Bundesrat kann die Mindestanzahl der Anlegerinnen und Anleger je nach Rechtsform und Adressatenkreis bestimmen.
+KAG,13/3,power,KKV,KKV,"Der Bundesrat kann Vertreter, die bereits einer anderen gleichwertigen staatlichen Aufsicht unterstehen, von der Bewilligungspflicht befreien."
+KAG,14/1bis,power,KKV,KKV,"Sofern es sich bei finanziellen Garantien um Kapitalanforderungen handelt, kann der Bundesrat höhere Kapitalanforderungen als nach dem Obligationenrecht vorsehen."
+KAG,14/1ter,power,KKV,KKV,"Der Bundesrat kann zusätzliche Bewilligungsvoraussetzungen festlegen, wenn dies anerkannten internationalen Standards entspricht."
+KAG,17,power,KKV,KKV,Der Bundesrat kann für kollektive Kapitalanlagen ein vereinfachtes Bewilligungs- und Genehmigungsverfahren vorsehen.
+KAG,25/3,task,KKV,KKV,"Der Bundesrat legt dessen Höhe fest und die Frist, innerhalb der es geäufnet werden muss."
+KAG,26/3,task,KKV,KKV,Der Bundesrat legt den Mindestinhalt fest.
+KAG,36/2,task,KKV,KKV,"Der Bundesrat legt dessen Höhe fest und die Frist, innerhalb der dieses geäufnet werden muss."
+KAG,37/2,task,,KKV,"Der Bundesrat legt fest, wie hoch die Mindesteinlage im Zeitpunkt der Gründung einer SICAV sein muss."
+KAG,39/1,task,KKV,KKV,Der Bundesrat regelt dieses Verhältnis.
+KAG,56/3,task,KKV,KKV,Der Bundesrat legt den Prozentsatz fest.
+KAG,57/3,task,KKV,KKV,Der Bundesrat legt die Prozentsätze fest.
+KAG,63/4,task,KKV,KKV,Der Bundesrat regelt die Ausnahmekriterien.
+KAG,65/3,task,KKV,KKV,Der Bundesrat bestimmt den Prozentsatz.
+KAG,71/2,task,KKV,KKV,Der Bundesrat legt den Prozentsatz fest.
+KAG,73/4,task,KKV,KKV,Der Bundesrat regelt die Anforderungen für die Tätigkeiten der Depotbank und kann Vorgaben zum Schutz der Wertpapieranlagen einführen.
+KAG,78/3,task,KKV,KKV,Bei kollektiven Kapitalanlagen mit verschiedenen Anteilsklassen regelt der Bundesrat die Einzelheiten.
+KAG,78a/2,power,KKV,KKV,Der Bundesrat kann diese Pflicht weiter präzisieren.
+KAG,81/1,task,KKV,KKV,"Der Bundesrat bestimmt, in welchen Fällen das Fondsreglement im Interesse der Gesamtheit der Anlegerinnen und Anleger einen befristeten Aufschub für die Rückzahlung der Anteile vorsehen kann."
+KAG,105/3,power,,KKV,Der Bundesrat kann den Zwangsausschluss vorschreiben.
+KAG,110/2,task,KKV,KKV,Der Bundesrat regelt dieses Verhältnis.
+KAG,113/3,power,KKV,KKV,Der Bundesrat kann den Zwangsrückkauf vorschreiben.
+KAG,118b/2,task,KKV,KKV,Der Bundesrat regelt die Einzelheiten.
+KAG,118f/1,power,KKV,KKV,"Der Bundesrat kann festlegen, welche Angaben diese Meldungen enthalten müssen."
+KAG,118i/6,task,,KKV,Der Bundesrat regelt die Einzelheiten der Prüfung.
+KAG,118n/3,task,,KKV,Der Bundesrat regelt Anlagetechniken und Anlagebeschränkungen.
+KAG,118p/3,task,,KKV,Der Bundesrat regelt die Ausnahmen von Absatz 1 und die Anforderungen an die Schätzungsexpertinnen und Schätzungsexperten nach Absatz 2.
+KAG,120/3,power,KKV,KKV,"Der Bundesrat kann für ausländische kollektive Anlagen ein vereinfachtes und beschleunigtes Genehmigungsverfahren vorsehen, sofern solche Anlagen bereits von einer ausländischen Aufsichtsbehörde genehmigt wurden und das Gegenrecht gewährleistet ist."
+KAG,126/6,task,KKV,KKV,Der Bundesrat regelt die Einzelheiten.
+KAG,134,task,,KKV,Der Bundesrat regelt die Einzelheiten.
+KAG,145/3,power,,KKV,Der Bundesrat kann die Anforderungen an die Überwachung regeln.
+KAG,152/1,task,,KKV,Der Bundesrat erlässt die Ausführungsbestimmungen.
+FinfraG,3/2,task,FinfraV,FinfraV,Der Bundesrat regelt die Kriterien zur Beurteilung der Wesentlichkeit.
+FinfraG,12/2,task,FinfraV,FinfraV,Der Bundesrat legt die Höhe des Mindestkapitals fest.
+FinfraG,29/3,task,FinfraV,FinfraV,Der Bundesrat regelt unter Berücksichtigung anerkannter internationaler Standards und der ausländischen Rechtsentwicklung: für welche anderen Effekten die Vorhandelstransparenz gilt;
+FinfraG,46/2,task,FinfraV,FinfraV,"Der Bundesrat regelt unter Berücksichtigung anerkannter internationaler Standards und der ausländischen Rechtsentwicklung Ausnahmen von dieser Veröffentlichungspflicht, insbesondere im Zusammenhang mit Geschäften, die ein grosses Volumen aufweisen, oder die von der SNB getätigt werden."
+FinfraG,47/1,power,,FinfraV,"Der Bundesrat kann für Börsen, die dem Handel mit Stromderivaten dienen, und den Handel an diesen Börsen Vorschriften erlassen, die von diesem Gesetz abweichen, um den Besonderheiten des Strommarkts Rechnung zu tragen, insbesondere um das öffentliche Interesse an einer gesicherten Stromversorgung zu wahren."
+FinfraG,51/2,task,FinfraV,FinfraV,Der Bundesrat legt die Höhe der Eigenmittel nach Massgabe der Geschäftstätigkeit und der Risiken fest und bestimmt die Anforderungen an die Risikoverteilung.
+FinfraG,66/2,task,FinfraV,FinfraV,Der Bundesrat legt die Höhe der Eigenmittel nach Massgabe der Geschäftstätigkeit und der Risiken fest und bestimmt die Anforderungen an die Risikoverteilung.
+FinfraG,73c/3,power,FinfraV,FinfraV,Der Bundesrat kann für Teilnehmer nach Absatz 1 Buchstabe e Ausnahmen vorsehen.
+FinfraG,73c/4,task,FinfraV,FinfraV,Der Bundesrat regelt die Einzelheiten betreffend die Zulassung sowie die Pflichten und den Ausschluss von Teilnehmern.
+FinfraG,73f/2,task,FinfraV,FinfraV,Der Bundesrat legt Schwellenwerte fest.
+FinfraG,73f/3,task,FinfraV,FinfraV,Der Bundesrat regelt die Details.
+FinfraG,77/2,task,FinfraV,FinfraV,"Der Bundesrat regelt unter Berücksichtigung anerkannter internationaler Standards den Zugang zu Daten, die Transaktionen von Zentralbanken betreffen."
+FinfraG,78/2,task,FinfraV,FinfraV,"Der Bundesrat regelt unter Berücksichtigung anerkannter internationaler Standards den Zugang zu Daten, die Transaktionen von Zentralbanken betreffen."
+FinfraG,82,power,FinfraV,FinfraV,"Der Bundesrat kann spezifische Pflichten für Zahlungssysteme festlegen, namentlich hinsichtlich Eigenmittel, Risikoverteilung und Liquidität, falls dies zur Umsetzung anerkannter internationaler Standards notwendig ist."
+FinfraG,93/5,power,FinfraV,FinfraV,"Der Bundesrat kann Schweizer Niederlassungen von ausländischen Finanzmarktteilnehmern den Bestimmungen dieses Kapitels unterstellen, wenn sie keiner gleichwertigen Regulierung unterstehen."
+FinfraG,94/4,power,FinfraV,FinfraV,"Der Bundesrat kann Derivate von Bestimmungen dieses Kapitels ausnehmen, wenn dies international anerkannten Standards entspricht."
+FinfraG,100/4,task,FinfraV,FinfraV,"Der Bundesrat bestimmt: für Nichtfinanzielle Gegenparteien, wie die Schwellenwerte für die jeweilige Derivatkategorie berechnet werden und deren Höhe;"
+FinfraG,104/6,task,FinfraV,FinfraV,"Besteht kein Transaktionsregister, so bestimmt der Bundesrat die Stelle, der die Meldung zu erstatten ist."
+FinfraG,105/3,power,FinfraV,FinfraV,Der Bundesrat kann die Meldung weiterer Angaben vorsehen und regelt das Format der Meldung.
+FinfraG,107/3,power,FinfraV,FinfraV,Der Bundesrat kann aus Gründen der Verhältnismässigkeit und unter Berücksichtigung anerkannter internationaler Standards weitere vollumfängliche oder teilweise Ausnahmen vorsehen.
+FinfraG,110/4,task,FinfraV,FinfraV,Der Bundesrat regelt die Anforderungen an den Austausch von Sicherheiten.
+FinfraG,126/5,task,FinfraV,FinfraV,Der Bundesrat regelt die Gebühren.
+FinfraG,142/2,task,FinfraV,FinfraV,"Der Bundesrat erlässt Vorschriften über die zulässige Verwendung von Insiderinformationen, insbesondere im Zusammenhang mit: Effektengeschäften zur Vorbereitung eines öffentlichen Kaufangebots;"
+FinfraG,143/2,task,FinfraV,FinfraV,"Der Bundesrat erlässt Vorschriften über zulässige Verhaltensweisen, insbesondere im Zusammenhang mit: Effektengeschäften zum Zweck der Preisstabilisierung;"
+PfG,8,power,,PfV,Der Bundesrat kann Vorschriften über den Inhalt von Pfandbriefen erlassen.
+PfG,38,task,,PfV,"Der Bundesrat bestimmt, in welcher Form die jährlichen Bilanzen und Gewinn- und Verlustrechnungen sowie die Zwischenbilanzen der Pfandbriefzentralen aufzustellen und zu veröffentlichen sind, welche Einzelangaben sie enthalten und über welche Einzelerscheinungen des Geschäftsbetriebes im Geschäftsberichte erläuternde Aufschlüsse erteilt werden müssen."
+StGB,349e/5,task,,,Der Bundesrat regelt die Einzelheiten.
+StGB,354/5,task,,,"Der Bundesrat regelt die Einzelheiten, insbesondere die Aufbewahrungsdauer der Daten, die ausserhalb von Strafverfahren erfasst worden sind, das Löschverfahren und die Zusammenarbeit mit den Kantonen."
+StGB,386/4,task,,,"Der Bundesrat regelt Inhalt, Ziele und Art der Präventionsmassnahmen."
+StGB,387/1bis,task,,,"Der Bundesrat erlässt die für die Bildung der Eidgenössischen Fachkommission zur Beurteilung der Behandelbarkeit lebenslänglich verwahrter Straftäter (Art. 64c Abs. 1) notwendigen Bestimmungen über die Wahl der Kommissionsmitglieder und deren Entschädigung, über das Verfahren und die Organisation der Kommission."

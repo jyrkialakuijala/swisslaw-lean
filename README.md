@@ -362,6 +362,16 @@ capture:
      the 2016 renaming, at three sites, while its German and Italian use the
      new forms. GwV-FINMA keeps the old names in all three languages, each
      with a footnote giving the new one.
+   - `SwissLaw/Gen/CouncilTasks.lean` (from `tools/council_tasks.py`) does
+     for the Federal Council what `FinmaTasks` does for FINMA. The federal
+     acts give the Council rules to make in 131 clauses: 92 tasks («Der
+     Bundesrat regelt …») and 39 powers («kann … vorsehen»). For 108 of them,
+     a Federal Council ordinance of the project names the article as its
+     basis. 14 tasks are named by none. Four are in StGB, whose ordinances
+     are outside the project. The others are carried out without the basis
+     being named. For example, KKV Art. 54 sets the SICAV minimum deposit
+     that KAG Art. 37 Abs. 2 asks for, but has no basis line. Others are
+     carried out outside the project (GwG Art. 23 Abs. 7).
    - `SwissLaw/Gen/CrossRefs.lean` (from `tools/enrich.py`) does the same for
      citations of *other* acts. An act is identified by its abbreviation,
      short title or date against an index of the whole collection in force.
