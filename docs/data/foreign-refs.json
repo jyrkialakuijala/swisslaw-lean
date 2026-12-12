@@ -1,0 +1,1366 @@
+{
+ "classes": {
+  "foreign": 42,
+  "treaty": 21,
+  "standard": 84,
+  "euLaw": 14,
+  "euAct": 5
+ },
+ "acts": {
+  "ABV-FINMA": 2,
+  "APV-FINMA": 1,
+  "BEG": 5,
+  "BV": 6,
+  "BankG": 3,
+  "BankV": 1,
+  "ERV": 23,
+  "FIDLEG": 1,
+  "FIDLEV": 14,
+  "FINIG": 6,
+  "FINIV": 4,
+  "FinfraG": 4,
+  "FinfraV": 3,
+  "GwG": 2,
+  "GwV-FINMA": 9,
+  "HBEV-FINMA": 2,
+  "KAG": 2,
+  "KKV": 12,
+  "KreV-FINMA": 9,
+  "LROV-FINMA": 3,
+  "LiqV": 9,
+  "MarV-FINMA": 3,
+  "OffV-FINMA": 34,
+  "RelV-FINMA": 1,
+  "StGB": 7
+ },
+ "rows": [
+  {
+   "act": "ABV-FINMA",
+   "site": "1/1",
+   "class": "foreign",
+   "text": "ausländischem Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "ABV-FINMA",
+   "site": "3/2",
+   "class": "treaty",
+   "text": "Staatsvertrag",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "APV-FINMA",
+   "site": "20/3",
+   "class": "foreign",
+   "text": "ausländischem Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "BEG",
+   "site": "11a/6/b",
+   "class": "foreign",
+   "text": "ausländischem Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "BEG",
+   "site": "11b/2",
+   "class": "foreign",
+   "text": "ausländischem Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "BEG",
+   "site": "2/1bis",
+   "class": "foreign",
+   "text": "ausländischem Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "BEG",
+   "site": "3/1bis",
+   "class": "foreign",
+   "text": "ausländischem Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "BEG",
+   "site": "3/1bis",
+   "class": "foreign",
+   "text": "ausländischen Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "BV",
+   "site": "121a/4",
+   "class": "treaty",
+   "text": "völkerrechtlichen Verträge",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "BV",
+   "site": "141/1/d",
+   "class": "treaty",
+   "text": "völkerrechtliche Verträge",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "BV",
+   "site": "141a/1",
+   "class": "treaty",
+   "text": "völkerrechtlichen Vertrags",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "BV",
+   "site": "141a/2",
+   "class": "treaty",
+   "text": "völkerrechtlichen Vertrags",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "BV",
+   "site": "147",
+   "class": "treaty",
+   "text": "völkerrechtlichen Verträgen",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "BV",
+   "site": "166/2",
+   "class": "treaty",
+   "text": "völkerrechtlichen Verträge",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "BankG",
+   "site": "2/3",
+   "class": "treaty",
+   "text": "Staatsverträge",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "BankG",
+   "site": "3quater/1",
+   "class": "treaty",
+   "text": "Staatsverträgen",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "BankG",
+   "site": "4quinquies/1/c",
+   "class": "treaty",
+   "text": "Staatsvertrag",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "BankV",
+   "site": "12/2bis",
+   "class": "foreign",
+   "text": "ausländischem Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "ERV",
+   "site": "115/3",
+   "class": "standard",
+   "text": "Basler Mindeststandard",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "ERV",
+   "site": "124a/1",
+   "class": "standard",
+   "text": "Financial Stability Board",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "ERV",
+   "site": "127a/4",
+   "class": "foreign",
+   "text": "ausländischer Rechtsordnungen",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "ERV",
+   "site": "136/2/b",
+   "class": "standard",
+   "text": "Financial Stability Board",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "ERV",
+   "site": "16/3",
+   "class": "standard",
+   "text": "Basler Mindeststandard",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "ERV",
+   "site": "33/1bis",
+   "class": "foreign",
+   "text": "ausländischer Rechtsordnungen",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "ERV",
+   "site": "4/1/f",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "ERV",
+   "site": "4/1/h/5",
+   "class": "foreign",
+   "text": "ausländischem Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "ERV",
+   "site": "4/1/i",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "ERV",
+   "site": "44a/2",
+   "class": "standard",
+   "text": "Basler Ausschuss",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "ERV",
+   "site": "4a/1",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "ERV",
+   "site": "4a/1",
+   "class": "standard",
+   "text": "Basler Ausschusses",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "ERV",
+   "site": "4a/2",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "ERV",
+   "site": "5/4",
+   "class": "standard",
+   "text": "Basler Mindeststandard",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "ERV",
+   "site": "57/2",
+   "class": "euLaw",
+   "text": "Recht der Europäischen Union",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "ERV",
+   "site": "57/2",
+   "class": "euLaw",
+   "text": "EU",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "ERV",
+   "site": "6/1",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "ERV",
+   "site": "61/4",
+   "class": "euLaw",
+   "text": "EU",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "ERV",
+   "site": "77g/1",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "ERV",
+   "site": "90/3",
+   "class": "standard",
+   "text": "Basler Mindeststandard",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "ERV",
+   "site": "Anhang 1",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "ERV",
+   "site": "Anhang 1",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "ERV",
+   "site": "Anhang 2",
+   "class": "euLaw",
+   "text": "EU",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FIDLEG",
+   "site": "59/2",
+   "class": "foreign",
+   "text": "ausländischem Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FIDLEV",
+   "site": "87",
+   "class": "foreign",
+   "text": "ausländischem Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FIDLEV",
+   "site": "Anhang 1",
+   "class": "foreign",
+   "text": "ausländischen Rechts",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FIDLEV",
+   "site": "Anhang 10",
+   "class": "euAct",
+   "text": "Verordnung (EU) Nr. 1286/2014",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FIDLEV",
+   "site": "Anhang 10",
+   "class": "euAct",
+   "text": "Delegierten Verordnung (EU) 2017/653",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FIDLEV",
+   "site": "Anhang 10",
+   "class": "euAct",
+   "text": "Verordnung (EU) Nr. 1286/2014",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FIDLEV",
+   "site": "Anhang 10",
+   "class": "euAct",
+   "text": "Delegierte Verordnung (EU) 2017/653",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FIDLEV",
+   "site": "Anhang 10",
+   "class": "euAct",
+   "text": "Verordnung (EU) Nr. 1286/2014",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FIDLEV",
+   "site": "Anhang 10",
+   "class": "foreign",
+   "text": "ausländischem Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FIDLEV",
+   "site": "Anhang 2",
+   "class": "foreign",
+   "text": "ausländischen Rechts",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FIDLEV",
+   "site": "Anhang 3",
+   "class": "foreign",
+   "text": "ausländischen Rechts",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FIDLEV",
+   "site": "Anhang 4",
+   "class": "foreign",
+   "text": "ausländischen Rechts",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FIDLEV",
+   "site": "Anhang 5",
+   "class": "foreign",
+   "text": "ausländischen Rechts",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FIDLEV",
+   "site": "Anhang 5",
+   "class": "foreign",
+   "text": "ausländischen Rechts",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FIDLEV",
+   "site": "Anhang 9",
+   "class": "foreign",
+   "text": "ausländischen Rechtsordnung",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FINIG",
+   "site": "14/2",
+   "class": "foreign",
+   "text": "ausländische Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FINIG",
+   "site": "17/2",
+   "class": "treaty",
+   "text": "des Übereinkommens vom 1. Juli 1985 über das auf Trusts anzuwendende Recht und über ihre Anerkennung gewerbsmässig Sondervermögen zugunsten der Begünstigten oder für einen bestimmt",
+   "sr": "0.221.371",
+   "domestic": ""
+  },
+  {
+   "act": "FINIG",
+   "site": "26/2",
+   "class": "foreign",
+   "text": "ausländische Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FINIG",
+   "site": "35/2",
+   "class": "euLaw",
+   "text": "Europäischen Union",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FINIG",
+   "site": "52/3",
+   "class": "treaty",
+   "text": "Staatsverträge",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FINIG",
+   "site": "58/3",
+   "class": "treaty",
+   "text": "Staatsverträge",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FINIV",
+   "site": "36/c",
+   "class": "foreign",
+   "text": "ausländische Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FINIV",
+   "site": "40/2",
+   "class": "foreign",
+   "text": "ausländische Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FINIV",
+   "site": "56/2",
+   "class": "foreign",
+   "text": "ausländische Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FINIV",
+   "site": "76/1",
+   "class": "foreign",
+   "text": "ausländischem Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FinfraG",
+   "site": "125/2",
+   "class": "foreign",
+   "text": "ausländisches Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FinfraG",
+   "site": "125/2/a",
+   "class": "foreign",
+   "text": "ausländischen Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FinfraG",
+   "site": "125/2/b",
+   "class": "foreign",
+   "text": "ausländische Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FinfraG",
+   "site": "95/a",
+   "class": "foreign",
+   "text": "ausländischem Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FinfraV",
+   "site": "75/2",
+   "class": "foreign",
+   "text": "ausländischem Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FinfraV",
+   "site": "81/1",
+   "class": "foreign",
+   "text": "ausländisches Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "FinfraV",
+   "site": "81/3",
+   "class": "foreign",
+   "text": "ausländischen Aufsichtsrecht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "GwG",
+   "site": "41a",
+   "class": "standard",
+   "text": "FATF",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "GwG",
+   "site": "41a",
+   "class": "standard",
+   "text": "FATF",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "GwV-FINMA",
+   "site": "13/2/a",
+   "class": "standard",
+   "text": "FATF",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "GwV-FINMA",
+   "site": "13/2/b",
+   "class": "standard",
+   "text": "FATF",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "GwV-FINMA",
+   "site": "13/2/g",
+   "class": "standard",
+   "text": "FATF",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "GwV-FINMA",
+   "site": "13/3/d",
+   "class": "standard",
+   "text": "FATF",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "GwV-FINMA",
+   "site": "13/3/d",
+   "class": "standard",
+   "text": "FATF",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "GwV-FINMA",
+   "site": "14/2/d",
+   "class": "standard",
+   "text": "FATF",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "GwV-FINMA",
+   "site": "14/3/b",
+   "class": "standard",
+   "text": "FATF",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "GwV-FINMA",
+   "site": "14/3/b",
+   "class": "standard",
+   "text": "FATF",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "GwV-FINMA",
+   "site": "Anhang",
+   "class": "standard",
+   "text": "FATF",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "HBEV-FINMA",
+   "site": "2/4",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "HBEV-FINMA",
+   "site": "41/2",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "KAG",
+   "site": "118g/2/b/2",
+   "class": "foreign",
+   "text": "ausländische Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "KAG",
+   "site": "122",
+   "class": "treaty",
+   "text": "Staatsverträge",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "KKV",
+   "site": "127b",
+   "class": "foreign",
+   "text": "ausländischem Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "KKV",
+   "site": "13a/e",
+   "class": "foreign",
+   "text": "ausländischen Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "KKV",
+   "site": "14/2/c",
+   "class": "treaty",
+   "text": "Staatsverträgen",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "KKV",
+   "site": "35a/3",
+   "class": "foreign",
+   "text": "ausländische Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "KKV",
+   "site": "41/2ter",
+   "class": "foreign",
+   "text": "ausländische Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "KKV",
+   "site": "70/1/e",
+   "class": "euLaw",
+   "text": "Mitgliedstaat der Europäischen Union",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "KKV",
+   "site": "73/2/b",
+   "class": "euLaw",
+   "text": "Richtlinien der Europäischen Union",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "KKV",
+   "site": "74/2/b",
+   "class": "euLaw",
+   "text": "Mitgliedstaates der Europäischen Union",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "KKV",
+   "site": "74/2/d",
+   "class": "euLaw",
+   "text": "Europäischen Union",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "KKV",
+   "site": "74/2/h",
+   "class": "euLaw",
+   "text": "Mitgliedstaat der Europäischen Union",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "KKV",
+   "site": "83/1/c",
+   "class": "euLaw",
+   "text": "Mitgliedstaat der Europäischen Union",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "KKV",
+   "site": "84/5",
+   "class": "euLaw",
+   "text": "Mitgliedstaat der Europäischen Union",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "113",
+   "class": "standard",
+   "text": "Basler Mindeststandard",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "114/1",
+   "class": "standard",
+   "text": "Basler Mindeststandard",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "155/2",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "155/3",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "155/3/b",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "41/1",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "56/1",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "58/1",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "96/2",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "22/1",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "23/1",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "4/2",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "LiqV",
+   "site": "15a/1/c/7",
+   "class": "euLaw",
+   "text": "Europäischen Union",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "LiqV",
+   "site": "17i/3/b",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "LiqV",
+   "site": "17m/2",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "LiqV",
+   "site": "1a/1",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "LiqV",
+   "site": "1a/1",
+   "class": "standard",
+   "text": "Basler Ausschusses",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "LiqV",
+   "site": "1a/2",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "LiqV",
+   "site": "Anhang 1",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "LiqV",
+   "site": "Anhang 1",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "LiqV",
+   "site": "Anhang 8",
+   "class": "euLaw",
+   "text": "Europäischen Union",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "MarV-FINMA",
+   "site": "21",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "MarV-FINMA",
+   "site": "55/5",
+   "class": "foreign",
+   "text": "ausländische Rechtsordnungen",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "MarV-FINMA",
+   "site": "58",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "12/5",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 1",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 2",
+   "class": "foreign",
+   "text": "ausländischem Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 2",
+   "class": "standard",
+   "text": "Basler Mindeststandard",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 2",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 2",
+   "class": "standard",
+   "text": "Basler Mindeststandard",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 2",
+   "class": "standard",
+   "text": "Basler Mindeststandard",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 2",
+   "class": "standard",
+   "text": "Basler Mindeststandard",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 2",
+   "class": "standard",
+   "text": "Basler Mindeststandard",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 2",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 2",
+   "class": "standard",
+   "text": "Basler Mindeststandard",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 2",
+   "class": "standard",
+   "text": "Basler Mindeststandard",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 2",
+   "class": "standard",
+   "text": "Basler Mindeststandard",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 2",
+   "class": "standard",
+   "text": "Basler Mindeststandard",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 2",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 2",
+   "class": "standard",
+   "text": "Basler Mindeststandard",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 2",
+   "class": "standard",
+   "text": "Basler Mindeststandard",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 2",
+   "class": "standard",
+   "text": "Basler Mindeststandard",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 2",
+   "class": "standard",
+   "text": "Financial Stability Board",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 2",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 2",
+   "class": "standard",
+   "text": "Basler Mindeststandard",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 2",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 2",
+   "class": "standard",
+   "text": "Basler Mindeststandard",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 2",
+   "class": "standard",
+   "text": "Basler Mindeststandard",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 2",
+   "class": "standard",
+   "text": "Basler Mindeststandard",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 2",
+   "class": "standard",
+   "text": "Basler Mindeststandard",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 2",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 2",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 2",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 2",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 3",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 3",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 3",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "Anhang 3",
+   "class": "standard",
+   "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "RelV-FINMA",
+   "site": "25/6",
+   "class": "standard",
+   "text": "Basler Ausschusses",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "StGB",
+   "site": "260ter/2",
+   "class": "treaty",
+   "text": "Genfer Abkommen vom 12. August 1949",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "StGB",
+   "site": "3/3",
+   "class": "treaty",
+   "text": "der Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten",
+   "sr": "0.101",
+   "domestic": ""
+  },
+  {
+   "act": "StGB",
+   "site": "327a/e",
+   "class": "foreign",
+   "text": "ausländischen Rechts",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "StGB",
+   "site": "349c/2/b",
+   "class": "treaty",
+   "text": "völkerrechtlichen Vertrag",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "StGB",
+   "site": "355a/2",
+   "class": "treaty",
+   "text": "des Abkommens vom 24. September 2004 zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt",
+   "sr": "0.362.2",
+   "domestic": ""
+  },
+  {
+   "act": "StGB",
+   "site": "355b",
+   "class": "treaty",
+   "text": "des Abkommens vom 24. September 2004 zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt Änderungen des Mandatsbereichs zu vereinbaren",
+   "sr": "0.362.2",
+   "domestic": ""
+  },
+  {
+   "act": "StGB",
+   "site": "84/7",
+   "class": "treaty",
+   "text": "Wiener Übereinkommens vom 24. April 1963 über konsularische Beziehungen sowie andere für die Schweiz verbindliche völkerrechtliche Regeln über den Besuchs- und Briefverkehr",
+   "sr": "0.191.02",
+   "domestic": ""
+  }
+ ]
+}

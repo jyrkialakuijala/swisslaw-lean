@@ -8,6 +8,7 @@ python3 -I tools/generate.py        # structure, internal citations   → SwissL
 python3 -I tools/enrich.py          # other acts, delegations, terms, history, hierarchy
 python3 -I tools/annex_refs.py      # citations into annexes («Anhang 3 Ziff. 3.1 ERV») → SwissLaw/Gen/AnnexRefs.lean
 python3 -I tools/basel_refs.py      # citations of the Basel standards against data/basel-registry.json → SwissLaw/Gen/BaselRefs.lean
+python3 -I tools/foreign_refs.py    # citations of EU and foreign law, treaties, standards → SwissLaw/Gen/ForeignRefs.lean
 python3 -I tools/compare.py         # French and Italian, earlier versions
 python3 -I tools/norms.py           # rules layer                       → SwissLaw/Gen/Norms.lean
 python3 -I tools/findings.py        # findings record (with tools/textchecks.py) → SwissLaw/Gen/Findings.lean

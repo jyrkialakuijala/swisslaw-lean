@@ -132,8 +132,21 @@ LiqV,inForce,17j/5,Ziffer 30 LEV,LEV,30,ok
 LiqV,inForce,17m/2,Ziffer 20.1 des Basler Mindeststandards zur Berechnung der nach Risiko gewichteten Positionen für Kreditrisiken (CRE),CRE,20.1,ok
 LiqV,inForce,17m/2,Kapitel 30 LEV,LEV,30,ok
 LiqV,inForce,Anhang 1,Ziffer 10 LCR,LCR,10,ok
+LiqV,inForce,Anhang 1,Ziffer 20 LCR,LCR,20,ok
+LiqV,inForce,Anhang 1,Ziffer 30 LCR,LCR,30,ok
+LiqV,inForce,Anhang 1,Ziffer 31 LCR,LCR,31,ok
+LiqV,inForce,Anhang 1,Ziffer 40 LCR,LCR,40,ok
+LiqV,inForce,Anhang 1,Ziffer 90 LCR,LCR,90,ok
+LiqV,inForce,Anhang 1,Ziffer 99 LCR,LCR,99,ok
 LiqV,inForce,Anhang 1,Ziffer 10 NSF,NSF,10,ok
+LiqV,inForce,Anhang 1,Ziffer 20 NSF,NSF,20,ok
+LiqV,inForce,Anhang 1,Ziffer 30 NSF,NSF,30,ok
+LiqV,inForce,Anhang 1,Ziffer 99 NSF,NSF,99,ok
+OffV-FINMA,inForce,Anhang 2,Ziffer 30.2 des Basler Mindeststandards zu risikobasierten Kapitalanforderungen (RBC),RBC,30.2,ok
+OffV-FINMA,inForce,Anhang 2,Ziffer 30.7 RBC,RBC,30.7,ok
+OffV-FINMA,inForce,Anhang 2,Ziffer 40 RBC,RBC,40,ok
 OffV-FINMA,inForce,Anhang 2,Ziffer 20 DIS,DIS,20,ok
+OffV-FINMA,inForce,Anhang 2,Ziffern 30 und 40 des Basler Mindeststandards zu risikobasierten Kapitalanforderungen (RBC),RBC,30,ok
 OffV-FINMA,inForce,Anhang 2,Ziffer 25 DIS,DIS,25,ok
 OffV-FINMA,inForce,Anhang 2,Ziffer 30 DIS,DIS,30,ok
 OffV-FINMA,inForce,Anhang 2,Ziffer 40 DIS,DIS,40,ok
@@ -277,15 +290,6 @@ MarV-FINMA,inForce,63/2/a,Ziffer 32 MAR,MAR,32,ok
 MarV-FINMA,inForce,63/2/b,Ziffer 33.44 MAR,MAR,33.44,ok
 MarV-FINMA,inForce,64,Ziffer 30.16 MAR,MAR,30.16,ok
 ERV,2027-01-01,71b/1/f,Ziffer 20.37 CRE,CRE,20.37,ok
-LiqV,2027-01-01,Anhang 1,Ziffer 20 LCR,LCR,20,ok
-LiqV,2027-01-01,Anhang 1,Ziffer 30 LCR,LCR,30,ok
-LiqV,2027-01-01,Anhang 1,Ziffer 31 LCR,LCR,31,ok
-LiqV,2027-01-01,Anhang 1,Ziffer 40 LCR,LCR,40,ok
-LiqV,2027-01-01,Anhang 1,Ziffer 90 LCR,LCR,90,ok
-LiqV,2027-01-01,Anhang 1,Ziffer 99 LCR,LCR,99,ok
-LiqV,2027-01-01,Anhang 1,Ziffer 20 NSF,NSF,20,ok
-LiqV,2027-01-01,Anhang 1,Ziffer 30 NSF,NSF,30,ok
-LiqV,2027-01-01,Anhang 1,Ziffer 99 NSF,NSF,99,ok
 RVV-FINMA,2027-01-01,10/2,Ziffern 30.17–30.18 des Basler Mindeststandards zu grossen Risiken (LEX),LEX,30.17,ok
 RVV-FINMA,2027-01-01,10/2,Ziffern 30.17–30.18 des Basler Mindeststandards zu grossen Risiken (LEX),LEX,30.18,ok
 RVV-FINMA,2027-01-01,13/3,Ziffer 30.28 LEX,LEX,30.28,ok

@@ -326,13 +326,22 @@ capture:
      One fails: OffV-FINMA Anhang 2 cites «Anhang 2 Ziffern 1.1.1 und 2.1.12
      LiqV»; LiqV Anhang 2 has no Ziff. 2.1.12. The French text reads «2.1.1»,
      the stable deposits of small businesses; the Italian has «2.1.12» too.
-   - `SwissLaw/Gen/BaselRefs.lean` (from `tools/basel_refs.py`) checks the 290
+   - `SwissLaw/Gen/BaselRefs.lean` (from `tools/basel_refs.py`) checks the 294
      citations of sections of the Basel standards («Ziffer 30.28 LEX»,
      «Ziffern 30.21, 30.26 und 30.30 des Basler Mindeststandards zur
      Kapitaldefinition (CAP)») in the acts in force and the law ahead against
      a registry of the Basel Framework (`data/basel-registry.json`: 14
      standards, 123 chapters, 3438 paragraphs, read from the consolidated PDF
      of bis.org). All resolve.
+   - `SwissLaw/Gen/ForeignRefs.lean` (from `tools/foreign_refs.py`) treats
+     citations of law that is not Swiss federal law as a class of their own:
+     166 in 25 acts. These are numbered EU instruments («Verordnung (EU)
+     Nr. 1286/2014»), EU or EEA law as a whole, treaties, the law of another
+     state («nach ausländischem Recht»), and international standard setters
+     (the Basel Committee, the FSB, the FATF). Five dated treaties resolve to
+     their SR 0.x number. «Genfer Abkommen vom 12. August 1949» names four
+     treaties and is left unresolved. The kernel proves that none of the
+     citations is taken for a domestic act.
    - `SwissLaw/Gen/CrossRefs.lean` (from `tools/enrich.py`) does the same for
      citations of *other* acts. An act is identified by its abbreviation,
      short title or date against an index of the whole collection in force.

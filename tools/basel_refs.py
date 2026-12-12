@@ -88,7 +88,8 @@ def units(path):
             continue
         m = g.ANNEX_NUM.match(g.norm_space("".join(g.text_without_notes(head))))
         if m:
-            yield "Anhang" + (f" {m.group(1)}" if m.group(1) else ""), g.norm_space("".join(g.text_without_notes(main)))
+            yield "Anhang" + (f" {m.group(1)}" if m.group(1) else ""), g.norm_space(" ".join("".join(g.text_without_notes(e)) for e in main.iter()
+                                                                                       if e.tag in (A + "p", A + "num", A + "heading")))
 
 
 def sections(listed):
