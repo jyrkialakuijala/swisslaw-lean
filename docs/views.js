@@ -900,7 +900,7 @@ async function main() {
   };
 
   // A card with an article's text before and after, the changed words marked.
-  const KIND = { reworded: "reworded", restructured: "restructured", added: "added", repealed: "repealed", reinstated: "reinstated", removed: "removed" };
+  const KIND = { reworded: "reworded", restructured: "restructured", added: "added", repealed: "repealed", reinstated: "reinstated", removed: "removed", moved: "moved" };
   const words = (ops, side, full) => {
     const keep = side === "before" ? "-" : "+";
     const out = [];
@@ -929,7 +929,7 @@ async function main() {
     fill();
     const card = el("article", { class: "diff" + (c.models.length ? " formal" : "") },
       el("h3", {}, el("a", { href: `index.html#${act}/${encodeURIComponent(c.art)}` }, `Art. ${c.art}`), c.heading ? " " + c.heading : "",
-        el("span", { class: "badge" }, KIND[c.kind] || c.kind),
+        el("span", { class: "badge" }, (KIND[c.kind] || c.kind) + (c.from ? ` from Art. ${c.from}` : c.to ? ` → Art. ${c.to}` : "")),
         ...(c.models.length ? [el("span", { class: "badge fault" }, "formalized: " + c.models.join(", "))] : [])),
       cols);
     if (ops.length > 40 && ops.some(([o], i) => o === "=" && i > 40)) {

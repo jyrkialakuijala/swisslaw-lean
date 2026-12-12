@@ -14,6 +14,7 @@ python3 -I tools/term_pairs.py      # defined terms in German, French and Italia
 python3 -I tools/same_text.py       # paragraphs with the same wording in several acts → SwissLaw/Gen/SameText.lean
 python3 -I tools/corrections.py     # editorial corrections (Berichtigungen) → SwissLaw/Gen/Corrections.lean
 python3 -I tools/historical.py      # citations of earlier versions and repealed acts → SwissLaw/Gen/Historical.lean
+python3 -I tools/moves.py           # provisions carried over from a replaced act → SwissLaw/Gen/Moves.lean
 python3 -I tools/amendments.py      # amendment footnotes read in full → SwissLaw/Gen/Amendments.lean
 python3 -I tools/headings.py        # marginal notes in three languages → SwissLaw/Gen/Headings.lean
 python3 -I tools/annex_articles.py  # citations of articles inside annexes → SwissLaw/Gen/AnnexArticleRefs.lean

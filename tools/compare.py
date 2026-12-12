@@ -10,8 +10,8 @@ the German ones. Every difference is either an error in one version or a
 difference in how the versions are tagged.
 
 Successive versions (fetched with `tools/fetch.py --history N`) are compared
-article by article: added, repealed, removed, and changed in their
-subdivisions or wording. The amended provisions are matched against the
+article by article: added, repealed, removed, moved (an article whose words reappear
+under a new number, `moves.article_moves`), and changed in their subdivisions or wording. The amended provisions are matched against the
 provisions the formal models cite, so that the diff page can show which
 theorems a change concerns.
 
@@ -22,6 +22,7 @@ from collections import defaultdict
 
 sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
 import generate as g  # noqa: E402
+import moves  # noqa: E402
 
 ROOT, CACHE = g.ROOT, g.CACHE
 
@@ -96,6 +97,7 @@ def article_changes(a, b, ab, cited, limit=1500, added_text=False):
     restructured one the text before and after (each up to `limit` characters). With
     `added_text`, the text of added, reinstated, repealed and removed articles too."""
     changes = []
+    moved = moves.article_moves(a, b)       # new id → old id: renumbered, not added
     for aid in sorted(set(a) | set(b), key=lambda x: (int(re.match(r"\d*", x).group() or 0), x)):
         x, y = a.get(aid), b.get(aid)
         kind = None
@@ -111,9 +113,15 @@ def article_changes(a, b, ab, cited, limit=1500, added_text=False):
             kind = "restructured"
         elif text_of(x) != text_of(y):
             kind = "reworded"
+        if kind in ("added", "reinstated") and aid in moved:
+            kind = "moved"
         if kind:
             ch = {"art": aid, "kind": kind, "heading": (y or x).heading,
                   "models": sorted(cited.get((ab, aid), []))}
+            if kind == "moved":
+                ch["from"] = moved[aid]
+            if aid in moved.values():
+                ch["to"] = next(k for k, v in moved.items() if v == aid)
             if kind in ("reworded", "restructured") and x and y:
                 ch["before"] = text_of(x)[:limit]
                 ch["after"] = text_of(y)[:limit]

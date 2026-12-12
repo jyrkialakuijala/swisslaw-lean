@@ -70,6 +70,11 @@ MONTH = r"(?:Jan|Feb|März|Apr|Mai|Juni|Juli|Aug|Sept|Okt|Nov|Dez)"
 ITEM = re.compile(r"^(\d+(?:" + SUFFIX + r")?)\.$")
 
 
+def dehyphenate(text):
+    """«Ban- ken» → «Banken»: a word split at a line end. «Ein- und Ausfuhr» keeps its hyphen."""
+    return re.sub(r"(?<=[a-zäöüß])- (?!(?:und|oder|bis|sowie|noch|als)\b)(?=[a-zäöüß])", "", text)
+
+
 def parse(pdf):
     """Articles (generate.Article) with subdivisions and words, from a Fedlex PDF."""
     arts, cur, para, letter, x_letter = [], None, "", "", None
@@ -77,7 +82,7 @@ def parse(pdf):
 
     def flush():
         if cur is not None and text:
-            cur.texts.append(((para + ("/" + letter if letter else "")).strip("/"), g.norm_space(" ".join(text)), ""))
+            cur.texts.append(((para + ("/" + letter if letter else "")).strip("/"), dehyphenate(g.norm_space(" ".join(text))), ""))
         text.clear()
 
     def add(path):

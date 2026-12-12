@@ -430,6 +430,15 @@ capture:
      subdivisions. The six texts become structures in
      `SwissLaw/Gen/Historical/`, and the kernel proves that all 29 provisions
      cited are in force in the text named.
+   - `SwissLaw/Gen/Moves.lean` (from `tools/moves.py`) follows provisions
+     that moved. Swiss amendments rarely renumber: no article of the
+     project's acts has moved between two consolidations since 2020.
+     `tools/compare.py` checks every step and would report one as `moved`.
+     Provisions do move when an act is replaced. Matching paragraph by
+     paragraph, 45 of the 157 paragraphs of the Bankenverordnung of 1972
+     reappear in that of 2014. Art. 7 was split into Art. 9 and 10, and
+     Art. 5 Abs. 2, which ABV-FINMA still cites, is Art. 19 Abs. 2 now. The
+     kernel checks every pair against the two structures.
    - `SwissLaw/Gen/Amendments.lean` (from `tools/amendments.py`) reads every
      amendment footnote in full: 2389 changes, one per change even where a
      footnote records several. Each comes with its kind, which includes terms
