@@ -1,6 +1,7 @@
 import SwissLaw.Money
 import SwissLaw.LiqV.Ratios
 import SwissLaw.Gen.LiqV
+import SwissLaw.Gen.Upcoming.LiqV
 
 /-!
 # The NSFR as a calculator — LiqV Art. 17g–17p, Anhänge 4 and 5
@@ -20,7 +21,7 @@ source text row by row. With them:
 
 The text of Anhänge 4 and 5 differs in the version of 1 January 2027 only in
 the wording of ASF 6.6 and RSF 1.5 (interdependent positions); the factors are
-the same.
+the same. The 2027 changes of Art. 17l Abs. 1 and 17p are formalized at the end.
 
 Finding: an equity instrument outside ASF 1.1 with a residual maturity of at
 least six months and under one year falls in no ASF category. See
@@ -322,6 +323,62 @@ theorem nsfr_provisions_in_force :
       [("17g", ""), ("17h", "1"), ("17j", "1"), ("17j", "2"), ("17j", "4"), ("17j", "5"),
        ("17k", "1"), ("17l", "1"), ("17l", "3"), ("17l", "5"), ("17m", "1"), ("17n", "1"),
        ("17n", "2"), ("17n", "4"), ("17n", "6"), ("17p", "2")] = true := by
+  decide +kernel
+
+/-! ## From 1 January 2027 (Art. 17l Abs. 1, Art. 17p)
+
+**Art. 17l Abs. 1 LiqV (version of 1 January 2027)** adds a sentence: «Bei
+durch die SNB gewährten Liquiditätsunterstützungen kann die FINMA auf Antrag der
+Bank und mit Einverständnis der SNB eine Restlaufzeit von einem Jahr oder mehr
+für anrechenbar erklären.»
+
+**Art. 17p LiqV (version of 1 January 2027)** speaks of «Passiva und Aktiva»
+instead of «Verbindlichkeiten und Forderungen», and Abs. 1 extends FINMA's power
+to «weiteren Passiva und Aktiva». Abs. 2 keeps its four conditions: «a. die
+einzelnen voneinander abhängigen Passiva und Aktiva klar identifizierbar sind;
+b. die Laufzeit und der Grundbetrag der voneinander abhängigen Passiva und Aktiva
+identisch sind; c. das aus der erhaltenen Finanzierung entstandene Passivum mit
+dem entsprechenden abhängigen Aktivum übereinstimmt; und d. die Gegenpartei eines
+Aktivums nicht mit der Gegenpartei eines Passivums identisch ist.» -/
+
+/-- SNB liquidity support (Art. 17l Abs. 1, 2027): `declared` when FINMA, on the
+bank's request and with the SNB's consent, has declared a residual maturity of
+at least a year eligible. -/
+structure SnbSupport where
+  declared : Bool
+  deriving Repr, DecidableEq
+
+/-- **Art. 17l Abs. 1 LiqV (2027).** The residual maturity of a liability, in
+months: as before, and at least twelve for SNB liquidity support FINMA has
+declared eligible. -/
+def liabilityMaturity2027 (o : Options) (snb : Option SnbSupport) : Nat :=
+  match snb with
+  | some ⟨true⟩ => max (liabilityMaturity o) 12
+  | _ => liabilityMaturity o
+
+/-- Without a declaration the rule of 2027 is that in force. -/
+theorem maturity2027_otherwise (o : Options) :
+    liabilityMaturity2027 o none = liabilityMaturity o ∧
+    liabilityMaturity2027 o (some ⟨false⟩) = liabilityMaturity o := ⟨rfl, rfl⟩
+
+/-- With one, the support counts as funding of at least a year (ASF categories
+for one year or more), whatever its contractual term. -/
+theorem maturity2027_declared (o : Options) : 12 ≤ liabilityMaturity2027 o (some ⟨true⟩) :=
+  Nat.le_max_right _ _
+
+example : liabilityMaturity2027 ⟨3, none, none⟩ (some ⟨true⟩) = 12 ∧
+    liabilityMaturity ⟨3, none, none⟩ = 3 := by decide
+
+/-- **Art. 17p Abs. 2 LiqV (2027).** The same four conditions, for assets and
+liabilities. -/
+def zeroFactorAllowed2027 (i : Interdependent) : Bool := zeroFactorAllowed i
+
+theorem zeroFactor_unchanged (i : Interdependent) : zeroFactorAllowed2027 i = zeroFactorAllowed i := rfl
+
+/-- The provisions of 2027 formalized here. -/
+theorem nsfr_provisions_2027 :
+    SwissLaw.Gen.Upcoming.LiqV.act.allInForce
+      [("17l", "1"), ("17p", "1"), ("17p", "2/a"), ("17p", "2/b"), ("17p", "2/c"), ("17p", "2/d")] = true := by
   decide +kernel
 
 end SwissLaw.LiqV.Nsfr

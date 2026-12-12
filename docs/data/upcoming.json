@@ -281,14 +281,14 @@
    "art": "17l",
    "path": "1",
    "module": "SwissLaw/LiqV/Nsfr.lean",
-   "formalizedAhead": false
+   "formalizedAhead": true
   },
   {
    "act": "LiqV",
    "art": "17p",
    "path": "2",
    "module": "SwissLaw/LiqV/Nsfr.lean",
-   "formalizedAhead": false
+   "formalizedAhead": true
   }
  ],
  "provisions": {
@@ -1235,6 +1235,30 @@
     "6"
    ],
    [
+    "17l",
+    "1"
+   ],
+   [
+    "17p",
+    "1"
+   ],
+   [
+    "17p",
+    "2/a"
+   ],
+   [
+    "17p",
+    "2/b"
+   ],
+   [
+    "17p",
+    "2/c"
+   ],
+   [
+    "17p",
+    "2/d"
+   ],
+   [
     "23",
     "1"
    ],
@@ -1616,7 +1640,7 @@
   {
    "act": "LiqV",
    "module": "SwissLaw/LiqV/Nsfr.lean",
-   "line": 296,
+   "line": 297,
    "quote": "a. die einzelnen … klar identifizierbar sind; b. die Laufzeit und der Grundbetrag … identisch sind; c. die … Verbindlichkeit mit der entsprechenden abhängigen Forderung übereinstimmt; und d. die Gegenpartei einer Forderung nicht mit der Gegenpartei einer Verbindlichkeit identisch ist."
   }
  ],

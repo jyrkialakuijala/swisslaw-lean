@@ -49,7 +49,8 @@ even Mathlib. The whole library checks in seconds.
 - every theorem depends only on Lean's standard axioms;
 - every «…» quotation is in the source texts;
 - every quotation is in the text of a step the module's in-force theorems name
-  (the law in force, 2027 or 2029: `tools/check_steps.py`);
+  (the law in force, 2027 or 2029: `tools/check_steps.py`), and a module that
+  quotes a wording a later step changes formalizes that step too;
 - the source texts match their manifest and stay under 10 MB;
 - every module is built.
 
@@ -616,14 +617,13 @@ in force side by side, before and after, with the changed words marked (35 in
   the circulars that stay in force. The two failing citations in the FINMAG of
   2027 fail today too.
 - One formalized provision is repealed, GwV-FINMA Art. 10 Abs. 3, and 17 are
-  reworded. 15 of them are formalized in both versions, the new one checked
-  against the text of 2027: BankV Art. 42b Abs. 1 and 2 (the 2027 privileged
+  reworded. All are formalized in both versions, the new one checked against
+  the text of 2027: BankV Art. 42b Abs. 1 and 2 (the 2027 privileged
   amount is proved never to exceed today's), GwV-FINMA Art. 56 Abs. 2 and the
   other GwV-FINMA changes (`GwG.FinmaChanges2027`), LiqV Art. 15a Abs. 1, the
   ERV changes (`ERV.Changes2027`), FinfraV Art. 62 Abs. 1 Bst. f
   (`FinfraG.RepositoryAccess`) and FINMA-GebV Art. 3 Abs. 1 Bst. a and abis
-  (`FINMAG.Levy`). LiqV Art. 17l Abs. 1 and 17p Abs. 2 (NSFR) are formalized
-  in today's wording only.
+  (`FINMAG.Levy`), and LiqV Art. 17l Abs. 1 and 17p (`LiqV.Nsfr`).
 - Two citations that fail today go in 2027 because the amendment rewrites them:
   FINMA-GebV Art. 3 Abs. 1 Bst. a and abis cite the repealed FINMAG Art. 15
   Abs. 2 Bst. a, and from 2027 cite Bst. abis.

@@ -14,6 +14,10 @@ the wrong step, and so does one that proves only `Gen.Upcoming.ERV.act…` but q
 wording that 2027 no longer has. A step that leaves an act unchanged has the text of the
 step before.
 
+And a module that quotes a wording a later step changes must formalize that step for
+the act as well (an `allInForce` theorem on its structure): until it does, the check
+fails, so a change of the law ahead cannot leave a module quoting a text about to go.
+
 A quotation is attributed to an act as in tools/check_quotes.py (the act named nearest
 before it, else the module's folder). Exit status 1 if a quotation is found only in the
 texts of steps the module does not name.
@@ -56,7 +60,7 @@ def check(verbose=False, override=None):
     ident = {g.lean_ident(a["abbrev"]): a["abbrev"] for a in acts}
     abbrevs = sorted((a["abbrev"] for a in acts), key=len, reverse=True)
     act_re = re.compile(r"\b(" + "|".join(map(re.escape, abbrevs)) + r")\b")
-    bad, checked, modules = [], 0, 0
+    bad, stale, checked, modules = [], [], 0, 0
     for p in sorted((ROOT / "SwissLaw").rglob("*.lean")):
         if "Gen" in p.parts:
             continue
@@ -83,6 +87,15 @@ def check(verbose=False, override=None):
             if not found:
                 continue          # tools/check_quotes.py reports it, or it quotes another act
             checked += 1
+            # A quotation of a step's text that a later step no longer has: the module must
+            # formalize that later step too (it has been updated), or it formalizes a text that
+            # is about to change without saying how.
+            for k, (ns, t) in enumerate(steps[ab]):
+                if k and ns not in found and steps[ab][k - 1][0] in found and ns not in named[ab] \
+                        and set(found) & named[ab]:
+                    line = text[:start].count("\n") + 1
+                    stale.append(f"{p.relative_to(ROOT)}:{line}: «{q[:80]}{'…' if len(q) > 80 else ''}» is not "
+                                 f"in the {ab} text of {ns}; the module does not formalize {ns} for {ab}")
             if not set(found) & named[ab]:
                 line = text[:start].count("\n") + 1
                 label = lambda ns: "in force" if ns is None else ns
@@ -91,7 +104,7 @@ def check(verbose=False, override=None):
                            f"{', '.join(sorted(map(label, named[ab])))}")
             elif verbose:
                 print("ok", p.relative_to(ROOT), ab, q[:50])
-    return bad, checked, modules
+    return bad + stale, checked, modules
 
 
 SELFTEST = ("SwissLaw/BankG/DepositProtection.lean", r"Gen\.Upcoming\.(\w+)\.act\.allInForce", r"Gen.\1.act.allInForce")
@@ -102,9 +115,16 @@ def main():
         path, pat, rep = SELFTEST
         p = ROOT / path
         bad, _, _ = check(override={p: re.sub(pat, rep, p.read_text(encoding="utf-8"))})
-        ok = bool(bad)
-        print(f"{'ok  ' if ok else 'FAIL'} a module proving the law in force but quoting the 2027 text is reported")
-        sys.exit(0 if ok else 1)
+        ok1 = bool(bad)
+        print(f"{'ok  ' if ok1 else 'FAIL'} a module proving the law in force but quoting the 2027 text is reported")
+        # A module quoting a wording that changes in 2027, without its 2027 theorem.
+        p = ROOT / "SwissLaw/LiqV/Nsfr.lean"
+        t = p.read_text(encoding="utf-8")
+        t = re.sub(r"SwissLaw\.Gen\.Upcoming\.LiqV\.act\.allInForce\s*\[[^\]]*\]\s*=\s*true", "True", t)
+        bad, _, _ = check(override={p: t})
+        ok2 = any("does not formalize Upcoming" in x for x in bad)
+        print(f"{'ok  ' if ok2 else 'FAIL'} a module quoting a wording that changes in 2027 without formalizing 2027 is reported")
+        sys.exit(0 if ok1 and ok2 else 1)
     bad, checked, modules = check("--verbose" in sys.argv)
     for b in bad:
         print(b)

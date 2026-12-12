@@ -104,7 +104,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 85 | The FinfraV changes of 2027 — **done** (`FinfraG.RepositoryAccess`) | M |
 | 86 | The FINMA-GebV changes of 2027 in `FINMAG.Levy` — **done** (`FINMAG.Levy`, `crossGone`) | S |
 | 87 | Every worked example run under the parameters of each step, with the differences reported — **done** (`SwissLaw.StepExamples`, `tools/step_params.py`) | M |
-| 88 | CI fails when a quotation of a formalized provision changes in a step until the module is updated | S |
+| 88 | CI fails when a quotation of a formalized provision changes in a step until the module is updated — **done** (`tools/check_steps.py`; `LiqV.Nsfr` updated for 2027) | S |
 | 89 | Unchanged acts shared between steps instead of generated twice | S |
 | 90 | The lag between publication in the AS and the Fedlex consolidation, tracked | S |
 | 91 | Circulars 2013/7, 2015/2 and 2019/1: each margin number mapped to the provision that replaces it | L |
