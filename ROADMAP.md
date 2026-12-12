@@ -134,7 +134,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 110 | Deterministic key order in `docs/data/links.json` (the generator reorders it between runs) — **done** (sorted in `tools/enrich.py` and `tools/textchecks.py`; `tools/check_determinism.py`) | S |
 | 111 | CI regenerates the generated files from a pinned XML snapshot and compares them — **done** (`tools/snapshot.py`, CI step active once the snapshot is published) | M |
 | 112 | The XML snapshot as a release asset with hashes | S |
-| 113 | A minimal published SR index (numbers, titles, abbreviations) | S |
+| 113 | A minimal published SR index (numbers, titles, abbreviations) — **done** (`tools/sr_cited.py`, `docs/data/sr-index.json`) | S |
 | 114 | Editorial corrections (Berichtigungen) detected and recorded | S |
 | 115 | Repealed acts kept as structures, for historical citations | M |
 | 116 | Footnote texts parsed into amendment events with their AS reference | S |

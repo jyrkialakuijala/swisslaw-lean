@@ -107,6 +107,13 @@ outputs that followed a set's iteration order: the act names in
 `docs/data/links.json` and the order of the language findings. Both are now
 sorted.
 
+Every SR number in the results can be followed without asking Fedlex.
+`docs/data/sr-index.json` (`tools/sr_cited.py`) holds the 101 acts the
+project's results refer to, each with its SR number, abbreviation, short
+title, title and ELI. These are the acts of the project and those its acts,
+ordinances and FINMA's circulars cite or rest on, including treaties. The
+index of the whole collection stays in the untracked cache.
+
 The inputs are pinned as well. `tools/snapshot.py --pack` packs the cache the
 generators read into one reproducible archive: the Fedlex XML of every version
 and language, the SR index, FINMA's circulars and the consultation drafts, 313

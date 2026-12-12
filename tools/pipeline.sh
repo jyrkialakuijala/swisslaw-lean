@@ -36,6 +36,7 @@ python3 -I tools/check_document.py --selftest   # the document checker on its in
 for a in $(python3 -I -c "import json; print(' '.join(x['abbrev'] for x in json.load(open('tools/acts.json'))))"); do
   python3 -I tools/totext.py "$a" > /dev/null
 done
+python3 -I tools/sr_cited.py       # the part of the SR index the results refer to → docs/data/sr-index.json
 python3 -I tools/results.py         # counts, JSONL, SQLite, manifest
 python3 -I tools/explore.py         # findings explorer                 → docs/data/explore.json
 python3 -I tools/charts.py          # static charts  → docs/media/

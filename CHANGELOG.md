@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**A minimal published SR index** (`tools/sr_cited.py`, `docs/data/sr-index.json`, ROADMAP 113). The 101 acts the project's results refer to, each with SR number, abbreviation, short title, title and ELI. They are the acts of the project and everything its acts, ordinances and FINMA's circulars cite or rest on, treaties included. Every SR number in the results can be followed without Fedlex. The index of the whole collection stays in the untracked cache, as before.
+
 **CI regenerates the generated files from a pinned snapshot** (`tools/snapshot.py`, `data/snapshot.json`, ROADMAP 111). The pipeline's inputs (313 cached files: Fedlex XML of every version and language, SR index, FINMA circulars, consultation drafts) pack into a reproducible 20 MB archive, with the sha256 of the archive and of every file recorded. Unpacked into an empty cache, the snapshot rebuilds every generated file without the network, identical to a run on the full cache. The CI step unpacks the published archive, reruns the pipeline and fails on any difference; it is skipped until the archive's URL is recorded. `docs/data/links.json` is committed in its now-deterministic order.
 
 **Deterministic outputs** (`tools/check_determinism.py`, ROADMAP 110). The act names in `docs/data/links.json` were written in a set's iteration order, and so were the findings comparing the German text with the French and Italian (`tools/textchecks.py`). Both are now sorted. `tools/check_determinism.py` runs the pipeline under two Python hash seeds and compares all 245 generated files; none differ.

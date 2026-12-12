@@ -5,7 +5,8 @@ Writes .cache/sr-index.json: one entry per consolidated act in force, with its
 SR number, ELI, official abbreviation, short title and title. The citation
 resolver (tools/enrich.py) uses it to identify the act a citation names. It
 stays in the untracked cache: the titles of the whole collection are not this
-project's to republish.
+project's to republish. The entries the project's results refer to are published
+in docs/data/sr-index.json (tools/sr_cited.py).
 
 Usage: python3 -I tools/srindex.py
 """
