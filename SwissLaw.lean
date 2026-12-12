@@ -81,6 +81,7 @@ import SwissLaw.FINIG.Capital
 import SwissLaw.FINIG.Cascade
 import SwissLaw.FINIG.PortfolioManagers
 import SwissLaw.FINIG.SecuritiesFirms
+import SwissLaw.FINMAG.FeeSchedule
 import SwissLaw.FINMAG.Levy
 import SwissLaw.FINMAG.Supervision
 import SwissLaw.FinfraG.Derivatives

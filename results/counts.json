@@ -103,7 +103,7 @@
       "inForce": 58
     },
     "FINMA-GebV": {
-      "modelled": 9,
+      "modelled": 59,
       "inForce": 190
     },
     "FINMA-PV": {
@@ -276,9 +276,9 @@
       "mechanicalOnly": 58
     },
     "FINMA-GebV": {
-      "formalized": 9,
+      "formalized": 59,
       "readForFinding": 0,
-      "mechanicalOnly": 181
+      "mechanicalOnly": 131
     },
     "FINMA-PV": {
       "formalized": 0,

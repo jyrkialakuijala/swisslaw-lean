@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**FINMA fee schedule** (`SwissLaw.FINMAG.FeeSchedule`, ROADMAP 62). The Anhang is generated from the source text; proved every range proper, the item numbers distinct, and that 50 million of balance sheet puts a central counterparty in the upper band but an exchange in the middle one.
+
 **Foreign trading venues before and after 2029** (`SwissLaw.FinfraG.ForeignVenues`, ROADMAP 60). The share-trading recognition of Art. 41a–41c is absent from the text in force from 1 January 2029; `lapse_effect` shows a venue needing it on 31 December 2028 and not a day later.
 
 **FinfraV-FINMA numbers** (`SwissLaw.FinfraG.FinmaNumbers`, ROADMAP 59). Proved that trading book and lending alone can never exceed the 10 % overall cap, so it binds only through settlement positions.

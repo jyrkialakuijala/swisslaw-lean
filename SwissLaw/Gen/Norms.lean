@@ -3954,13 +3954,13 @@ theorem FinfraV_FINMA_overrides : badOverrides FinfraV_FINMA.act FinfraV_FINMAOv
 def FINMA_GebV : List ArticleNorms := [
   { art := "8", norms := [
       { path := "1", kind := .effect, quote := "Für die Gebührenbemessung gelten die Ansätze im Anhang.", modelled := false, models := [] },
-      { path := "2", kind := .effect, quote := "Ist im Anhang ein Rahmen festgelegt, so setzt die FINMA die konkret zu bezahlende Gebühr innerhalb des Rahmens anhand des durchschnittlichen Zeitaufwandes für gleichartige Verrichtungen und der …", modelled := false, models := [] },
-      { path := "3", kind := .effect, quote := "Für Verfügungen, Aufsichtsverfahren, Prüfungen und Dienstleistungen, für die im Anhang kein Ansatz festgelegt ist, bemisst sich die Gebühr nach dem Zeitaufwand und der Bedeutung der Sache für die …", modelled := false, models := [] },
-      { path := "4", kind := .effect, quote := "Der Stundenansatz für die Gebühren beträgt je nach Funktionsstufe der ausführenden Person innerhalb der FINMA und Bedeutung der Sache für die gebührenpflichtige Person 100–500 Franken.", modelled := true, models := ["SwissLaw.FINMAG.Levy"] },
-      { path := "5", kind := .permission, quote := "Für Verfügungen, Aufsichtsverfahren und Prüfungen, die einen aussergewöhnlichen Umfang oder besondere Schwierigkeiten aufweisen, kann die Gebühr anstatt nach dem Ansatz im Anhang nach Zeitaufwand …", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Ist im Anhang ein Rahmen festgelegt, so setzt die FINMA die konkret zu bezahlende Gebühr innerhalb des Rahmens anhand des durchschnittlichen Zeitaufwandes für gleichartige Verrichtungen und der …", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "3", kind := .effect, quote := "Für Verfügungen, Aufsichtsverfahren, Prüfungen und Dienstleistungen, für die im Anhang kein Ansatz festgelegt ist, bemisst sich die Gebühr nach dem Zeitaufwand und der Bedeutung der Sache für die …", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "4", kind := .effect, quote := "Der Stundenansatz für die Gebühren beträgt je nach Funktionsstufe der ausführenden Person innerhalb der FINMA und Bedeutung der Sache für die gebührenpflichtige Person 100–500 Franken.", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule", "SwissLaw.FINMAG.Levy"] },
+      { path := "5", kind := .permission, quote := "Für Verfügungen, Aufsichtsverfahren und Prüfungen, die einen aussergewöhnlichen Umfang oder besondere Schwierigkeiten aufweisen, kann die Gebühr anstatt nach dem Ansatz im Anhang nach Zeitaufwand …", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
       { path := "6", kind := .permission, quote := "Für die Erteilung von telefonischen Auskünften kann die FINMA Mehrwertdienste einrichten.", modelled := false, models := [] }] },
   { art := "9", norms := [
-      { path := "", kind := .power, quote := "Die FINMA kann einen Zuschlag von bis zu 50 Prozent der ordentlichen Gebühr für Verfügungen, Aufsichtsverfahren, Prüfungen und Dienstleistungen erheben, die sie auf Ersuchen hin dringlich oder …", modelled := true, models := ["SwissLaw.FINMAG.Levy"] }] },
+      { path := "", kind := .power, quote := "Die FINMA kann einen Zuschlag von bis zu 50 Prozent der ordentlichen Gebühr für Verfügungen, Aufsichtsverfahren, Prüfungen und Dienstleistungen erheben, die sie auf Ersuchen hin dringlich oder …", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule", "SwissLaw.FINMAG.Levy"] }] },
   { art := "13", norms := [
       { path := "1", kind := .effect, quote := "Die Abgabepflicht beginnt mit der Erteilung der Bewilligung, der Zulassung oder der Anerkennung und endet mit deren Entzug oder mit der Entlassung aus der Aufsicht.", modelled := false, models := [] },
       { path := "2", kind := .effect, quote := "Beginnt oder endet die Abgabepflicht nicht mit dem Rechnungsjahr, so ist die Abgabe pro rata temporis geschuldet.", modelled := true, models := ["SwissLaw.FINMAG.Levy"] },
@@ -3976,14 +3976,79 @@ def FINMA_GebV : List ArticleNorms := [
       { path := "1/b/2", kind := .effect, quote := "10 000 Franken je Wertpapierhaus,", modelled := true, models := ["SwissLaw.FINMAG.Levy"] },
       { path := "1/b/3", kind := .effect, quote := "150 000 Franken pauschal für mehr als zehn nach Artikel 17 Buchstabe a der Bankenverordnung vom 30. April 2014 (BankV) zusammengeschlossene Banken und Wertpapierhäuser;", modelled := true, models := ["SwissLaw.FINMAG.Levy"] },
       { path := "2", kind := .effect, quote := "Die Pfandbriefzentralen entrichten einzig die Grundabgabe.", modelled := false, models := [] },
-      { path := "3", kind := .effect, quote := "Die jährliche Grundabgabe nach Absatz 1 wird um 3000 Franken je Vermögensverwalter oder Trustee erhöht, für den nach Artikel 83 Absatz 1 der Finanzinstitutsverordnung vom 6. November 2019 die …", modelled := false, models := [] }] }
+      { path := "3", kind := .effect, quote := "Die jährliche Grundabgabe nach Absatz 1 wird um 3000 Franken je Vermögensverwalter oder Trustee erhöht, für den nach Artikel 83 Absatz 1 der Finanzinstitutsverordnung vom 6. November 2019 die …", modelled := false, models := [] }] },
+  { art := "19a", norms := [
+      { path := "1", kind := .effect, quote := "Die Grundabgabe für Finanzmarktinfrastrukturen beträgt pro Jahr:", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/a", kind := .effect, quote := "für Börsen und multilaterale Handelssysteme:", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/a/1", kind := .effect, quote := "300 000 Franken je Börse oder multilaterales Handelssystem mit einer Bilanzsumme von über 50 Millionen Franken,", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/a/2", kind := .effect, quote := "100 000 Franken je Börse oder multilaterales Handelssystem mit einer Bilanzsumme von 25–50 Millionen Franken,", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/a/3", kind := .effect, quote := "15 000 Franken je Börse oder multilaterales Handelssystem mit einer Bilanzsumme von weniger als 25 Millionen Franken;", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/b", kind := .effect, quote := "für zentrale Gegenparteien:", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/b/1", kind := .effect, quote := "250 000 Franken je zentrale Gegenpartei mit einer Bilanzsumme von mindestens 50 Millionen Franken,", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/b/2", kind := .effect, quote := "100 000 Franken je zentrale Gegenpartei mit einer Bilanzsumme von weniger als 50 Millionen Franken;", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/c", kind := .effect, quote := "für Zentralverwahrer: 250 000 Franken;", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/d", kind := .effect, quote := "für Transaktionsregister: 60 000 Franken;", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/e", kind := .effect, quote := "für nach Artikel 4 Absatz 2 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015 (FinfraG) von der FINMA bewilligte Zahlungssysteme:", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/e/1", kind := .effect, quote := "100 000 Franken je Zahlungssystem mit einem Bruttoertrag von mindestens 20 Millionen Franken,", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/e/2", kind := .effect, quote := "60 000 Franken je Zahlungssystem mit einem Bruttoertrag von weniger als 20 Millionen Franken;", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/f", kind := .effect, quote := "für DLT-Handelssysteme, die keine Dienstleistungen nach Artikel 73a Absatz 1 Buchstabe b oder c FinfraG erbringen:", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/f/1", kind := .effect, quote := "300 000 Franken je DLT-Handelssystem mit einer Bilanzsumme von über 50 Millionen Franken,", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/f/2", kind := .effect, quote := "100 000 Franken je DLT-Handelssystem mit einer Bilanzsumme von 25–50 Millionen Franken,", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/f/3", kind := .effect, quote := "15 000 Franken je DLT-Handelssystem mit einer Bilanzsumme von weniger als 25 Millionen Franken;", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/g", kind := .effect, quote := "für DLT-Handelssysteme, die Dienstleistungen nach Artikel 73a Absatz 1 Buchstabe b oder c FinfraG erbringen:", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/g/1", kind := .effect, quote := "550 000 Franken je DLT-Handelssystem mit einer Bilanzsumme von über 50 Millionen Franken,", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/g/2", kind := .effect, quote := "225 000 Franken je DLT-Handelssystem mit einer Bilanzsumme von 25–50 Millionen Franken,", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/g/3", kind := .effect, quote := "100 000 Franken je DLT-Handelssystem mit einer Bilanzsumme von weniger als 25 Millionen Franken.", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "2", kind := .effect, quote := "Für kleine DLT-Handelssysteme nach Artikel 58k der Finanzmarktinfrastrukturverordnung vom 25. November 2015 beträgt die Grundabgabe pro Jahr:", modelled := false, models := [] },
+      { path := "2/a", kind := .effect, quote := "wenn sie keine Dienstleistungen nach Artikel 73a Absatz 1 Buchstabe b oder c FinfraG erbringen: 7 500 Franken;", modelled := false, models := [] },
+      { path := "2/b", kind := .effect, quote := "wenn sie Dienstleistungen nach Artikel 73a Absatz 1 Buchstabe b oder c FinfraG erbringen: 50 000 Franken.", modelled := false, models := [] }] },
+  { art := "19e", norms := [
+      { path := "", kind := .effect, quote := "Die Grundabgabe beträgt 3000 Franken je Person nach Artikel 1b BankG pro Jahr.", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] }] },
+  { art := "20", norms := [
+      { path := "1", kind := .effect, quote := "Die Grundabgabe beträgt pro Jahr:", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/a", kind := .effect, quote := "für Fondsleitungen:", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/a/1", kind := .effect, quote := "20 000 Franken je Fondsleitung mit einem Bruttoertrag von mindestens 50 Millionen Franken,", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/a/2", kind := .effect, quote := "10 000 Franken je Fondsleitung mit einem Bruttoertrag zwischen 5 Millionen und 50 Millionen Franken,", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/a/3", kind := .effect, quote := "5000 Franken je Fondsleitung mit einem Bruttoertrag von weniger als 5 Millionen Franken;", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/b", kind := .effect, quote := "für selbstverwaltete Investmentgesellschaften mit variablem Kapital (SICAV):", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/b/1", kind := .effect, quote := "20 000 Franken je selbstverwaltete SICAV mit einem Bruttoertrag von mindestens 50 Millionen Franken,", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/b/2", kind := .effect, quote := "10 000 Franken je selbstverwaltete SICAV mit einem Bruttoertrag zwischen 5 Millionen und 50 Millionen Franken,", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/b/3", kind := .effect, quote := "5000 Franken je selbstverwaltete SICAV mit einem Bruttoertrag von weniger als 5 Millionen Franken;", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/c", kind := .effect, quote := "5000 Franken für fremdverwaltete SICAV, für Kommanditgesellschaften für kollektive Kapitalanlagen und für Investmentgesellschaften mit festem Kapital (SICAF);", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/d", kind := .effect, quote := "5000 Franken für Vertreter ausländischer kollektiver Kapitalanlagen;", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/e", kind := .effect, quote := "600 Franken für schweizerische und für ausländische kollektive Kapitalanlagen pro kollektive Kapitalanlage ohne Teilvermögen oder pro Teilvermögen;", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/g", kind := .effect, quote := "für Verwalter von Kollektivvermögen, die der Aufsicht der FINMA unterstehen:", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/g/1", kind := .effect, quote := "20 000 Franken je Verwalter von Kollektivvermögen mit Bruttoertrag von mindestens 50 Millionen Franken,", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/g/2", kind := .effect, quote := "10 000 Franken je Verwalter von Kollektivvermögen mit Bruttoertrag zwischen 5 Millionen und 50 Millionen Franken,", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/g/3", kind := .effect, quote := "5000 Franken je Verwalter von Kollektivvermögen mit Bruttoertrag von weniger als 5 Millionen Franken;", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/h", kind := .effect, quote := "5000 Franken für Depotbanken schweizerischer kollektiver Kapitalanlagen.", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1bis", kind := .effect, quote := "Verfügt eine Fondsleitung oder ein Verwalter von Kollektivvermögen über eine Zusatzbewilligung als Trustee, so entspricht die Grundabgabe der jährlichen Grundabgabe nach Absatz 1 Buchstabe a oder g …", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "2", kind := .effect, quote := "Die Grundabgabe betreffend schweizerische kollektive Kapitalanlagen wird entrichtet von:", modelled := false, models := [] },
+      { path := "2/a", kind := .effect, quote := "der Fondsleitung für die von ihr verwalteten Anlagefonds;", modelled := false, models := [] },
+      { path := "2/b", kind := .effect, quote := "der SICAV;", modelled := false, models := [] },
+      { path := "2/c", kind := .effect, quote := "der Kommanditgesellschaft für kollektive Kapitalanlagen;", modelled := false, models := [] },
+      { path := "2/d", kind := .effect, quote := "der SICAF.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Die Grundabgabe betreffend ausländische kollektive Kapitalanlagen wird von deren Vertreterinnen und Vertreter entrichtet (Art. 123 Abs. 1 des Kollektivanlagengesetzes vom 23. Juni 2006, KAG). Werden …", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Der Bruttoertrag umfasst sämtliche Erlöse und Erträge nach Artikel 959b des Obligationenrechts.", modelled := false, models := [] }] },
+  { art := "24", norms := [
+      { path := "1", kind := .effect, quote := "Die Grundabgabe beträgt:", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/a", kind := .effect, quote := "6000 Franken je Versicherungsunternehmen;", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/b", kind := .effect, quote := "3000 Franken je Krankenkasse, die nach dem Versicherungsaufsichtsgesetz vom 17. Dezember 2004 (VAG) der FINMA unterstellt ist;", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/c", kind := .effect, quote := "100 000 Franken je Versicherungsgruppe;", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "1/d", kind := .effect, quote := "100 000 Franken je Versicherungskonglomerat.", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
+      { path := "2", kind := .effect, quote := "Die FINMA legt jährlich aufgrund einer proportionalen Zurechnung der von den Versicherungsunternehmen und den Krankenkassen zu tragenden Aufsichtskosten zum Prämienvolumen der einzelnen …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Die Grundabgabe von Versicherungsgruppen und Versicherungskonglomeraten wird vom Unternehmen, welches als Ansprechpartner nach Artikel 191 Absatz 3 der Aufsichtsverordnung vom 9. November 2005 (AVO) …", modelled := false, models := [] }] },
+  { art := "28", norms := [
+      { path := "", kind := .effect, quote := "Die Grundabgabe beträgt 3000 Franken je Selbstregulierungsorganisation.", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] }] },
+  { art := "31a", norms := [
+      { path := "", kind := .effect, quote := "Die Grundabgabe beträgt 3000 Franken je Aufsichtsorganisation und Jahr.", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] }] }
 ]
 
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem FINMA_GebV_covers : covers FINMA_GebV.act FINMA_GebV = true := by decide +kernel
 
-/-- 9 of the 21 entries are read by a formal model. -/
-theorem FINMA_GebV_modelled : modelledCount FINMA_GebV = 9 ∧ normCount FINMA_GebV = 21 := by decide +kernel
+/-- 59 of the 80 entries are read by a formal model. -/
+theorem FINMA_GebV_modelled : modelledCount FINMA_GebV = 59 ∧ normCount FINMA_GebV = 80 := by decide +kernel
 
 /-- Relations the FINMA-PersV states between its provisions. -/
 def FINMA_PersVOverrides : List Override := [
