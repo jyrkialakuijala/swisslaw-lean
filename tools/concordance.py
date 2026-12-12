@@ -21,6 +21,14 @@ SwissLaw/Gen/Concordance.lean, whose theorem checks that every article the table
 is in the ordinance of 1 January 2027.
 
 `margins(circular)` gives each margin number's provisions (used by tools/check_document.py).
+
+The ordinances must not lean on what they replace (ROADMAP 128). `cited_circulars()`
+reads every text in .cache/fedlex (in force, from 2027 and earlier versions, in German,
+French and Italian) for a citation of a circular by its number («Rundschreiben 2015/2»,
+«FINMA-RS 15/2», circulaire or circolare FINMA) or by margin number («Rz 12»). None
+cites one; a citation of a replaced circular in a text from 2027 would be an error.
+The converse, the citations of the circulars that stay, read against the texts of 2027,
+is in tools/upcoming.py.
 """
 import csv, json, pathlib, re, sys
 
@@ -104,6 +112,24 @@ def build():
 _CACHE = None
 
 
+CITE = re.compile(r"(?:Rundschreiben(?: der FINMA)?|FINMA-RS|EBK-RS|[Cc]irculaire(?:-FINMA| FINMA| de la FINMA)?|"
+                  r"[Cc]ircolare(?: FINMA| della FINMA)?)\s+(?:Nr\.\s*)?(\d{2,4})/(\d{1,2})\b|\bRz\.?\s+\d+|\bRandziffer")
+
+
+def cited_circulars():
+    """[(file, circular id or None, words)] of every citation of a circular in the cached texts."""
+    out = []
+    for f in sorted(g.CACHE.glob("*.xml")):
+        text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", f.read_text(encoding="utf-8")))
+        for m in CITE.finditer(text):
+            cid = None
+            if m.group(1):
+                year = m.group(1) if len(m.group(1)) == 4 else "20" + m.group(1)
+                cid = f"{year}/{int(m.group(2)):02d}"
+            out.append((f.name, cid, m.group(0)))
+    return out
+
+
 def margins(cid):
     """{rz: [provisions]} of circular cid in order (docs/data/concordance.json), or None if
     no concordance is recorded for it."""
@@ -135,6 +161,12 @@ def main():
         print(f"concordance: FINMA-RS {cid} → {c['by']}: {len(margins)} margin numbers, {n['mapped']} mapped, "
               f"{n['repealed']} repealed, {n['notCarried']} not carried: "
               + ", ".join(m["rz"] for m in margins if m["status"] == "notCarried"))
+    replaced = {x for o in data["ordinances"] for x in o["circulars"]}
+    cites = cited_circulars()
+    bad = [c for c in cites if "@2027" in c[0] and (c[1] in replaced or c[1] is None)]
+    print(f"concordance: {len(list(g.CACHE.glob('*.xml')))} texts read for citations of circulars: {len(cites)} found")
+    if bad:
+        sys.exit("concordance: texts of 2027 cite replaced circulars: " + "; ".join(f"{a} «{c}»" for a, _, c in bad))
     for a in ABSENT:
         print(f"concordance: the table assigns Rz {a['rz']} of FINMA-RS {a['circular']} to {a['act']} Art. {a['art']}; "
               "the circular has no such margin number")

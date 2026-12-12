@@ -154,7 +154,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 125 | Spacing and hyphenation in the 2027 annexes («fällig werden den», «Wertpapierfinanzierungs-vehikeln»), checked against the official PDF — **done** (`tools/textchecks.py --pdf`; both LiqV forms are in the official PDF) | S |
 | 126 | Thresholds stated inconsistently («weniger als», «bis», «höchstens») for the same quantity across acts — **done** (`tools/thresholds.py`; finding FINMA-GebV-20-1-zwischen; FINIV's opposite ends are style, not conflict) | M |
 | 127 | Amounts and percentages compared across German, French and Italian — **done** (`tools/textchecks.py`, with cited articles; dates still open) | M |
-| 128 | Ordinances of 2027 that still cite repealed circulars | S |
+| 128 | Ordinances of 2027 that still cite repealed circulars — **done** (none: no text cites a circular by number or margin number; `tools/concordance.py`) | S |
 | 129 | Severity ranking of findings and a triage view | S |
 | 130 | Findings that a later version fixed, closed automatically | M |
 | 131 | The same quantity with different values in two acts | M |
