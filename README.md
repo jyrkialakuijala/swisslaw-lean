@@ -140,7 +140,13 @@ pipeline and fails if any generated file differs from the committed one.
   below).
 
 [`docs/findings.html`](docs/findings.html) walks through the findings one at a
-time: filter by act, family and basis, or search; each finding shows the
+time, most severe first: filter by act, family, basis and severity, or
+search. Severity comes from a short table of rules in `tools/explore.py`.
+«High» means the finding can change a legal result: a contradiction, a
+gap, a citation that leads to the wrong provision, or language versions
+that differ on a number. «Medium» means the text misleads but a careful
+reader gets the result right. «Low» covers editorial slips and spent
+deadlines. Each finding names the rule that ranked it, and each shows the
 cited article with the subdivision marked, the Lean theorem as written with a
 link to its line, the detector for mechanical ones, and the second reading.
 The keys <kbd>j</kbd> and <kbd>k</kbd> step through the list, and every

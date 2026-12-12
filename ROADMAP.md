@@ -155,7 +155,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 126 | Thresholds stated inconsistently («weniger als», «bis», «höchstens») for the same quantity across acts — **done** (`tools/thresholds.py`; finding FINMA-GebV-20-1-zwischen; FINIV's opposite ends are style, not conflict) | M |
 | 127 | Amounts and percentages compared across German, French and Italian — **done** (`tools/textchecks.py`, with cited articles; dates still open) | M |
 | 128 | Ordinances of 2027 that still cite repealed circulars — **done** (none: no text cites a circular by number or margin number; `tools/concordance.py`) | S |
-| 129 | Severity ranking of findings and a triage view | S |
+| 129 | Severity ranking of findings and a triage view — **done** (`tools/explore.py` SEVERITY; filter and order in `docs/findings.html`) | S |
 | 130 | Findings that a later version fixed, closed automatically | M |
 | 131 | The same quantity with different values in two acts | M |
 | 132 | Margin numbers of the repealed circulars that no ordinance takes over | L |

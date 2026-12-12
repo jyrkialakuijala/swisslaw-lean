@@ -12,7 +12,9 @@ check it without leaving the page:
 * for a proved finding, the Lean declaration as written (docstring and
   statement, not the proof) and its file and line;
 * for a curated finding, its second reading (data/verify/<id>.json);
-* for a mechanical finding, the detector that raised it.
+* for a mechanical finding, the detector that raised it;
+* a severity for triage (ROADMAP 129), from the rules in `SEVERITY`, with the
+  rule that decided it. The page lists findings by severity.
 
 Writes docs/data/explore.json. Fails if a cited article or theorem cannot be
 found, so the page never shows a finding without its evidence.
@@ -56,6 +58,35 @@ DETECTORS = {
     "quantity": "Amounts differ across languages: a percentage or a sum in francs in one version is another "
                 "in the other version, in the same subdivision (tools/textchecks.py).",
 }
+
+
+# Severity for triage: the first rule that matches decides. Each says why, in the words
+# shown on the page. «high»: the finding can change a legal result. «medium»: the text
+# misleads but a careful reader gets the result right. «low»: editorial.
+SEVERITY = [
+    (lambda f, k: f["family"] == "logic", "high",
+     "the rules as written leave a case open, contradict each other or give an odd result"),
+    (lambda f, k: f["family"] == "reference" and f["basis"] != "mechanical", "high",
+     "a citation leads to the wrong provision or to none"),
+    (lambda f, k: k in ("citation", "quantity", "bound"), "high",
+     "the language versions, equally binding, differ on a number or a cited article"),
+    (lambda f, k: f["family"] == "reference", "medium", "a citation is imprecise or names an earlier act"),
+    (lambda f, k: f["family"] == "wording" and f["basis"] != "mechanical", "medium",
+     "the wording admits a reading the rest of the act does not support"),
+    (lambda f, k: f["family"] == "numbering", "medium",
+     "the designations skip one or differ between the languages, so citations may miss"),
+    (lambda f, k: k in ("term", "earlier-act"), "medium", "the text names a body, term or act that no longer exists"),
+    (lambda f, k: k == "deadline", "low", "a transitional deadline that has passed: spent, not wrong"),
+    (lambda f, k: True, "low", "editorial: spelling, a doubled word or a hyphen; the meaning is clear"),
+]
+LEVELS = ["high", "medium", "low"]
+
+
+def severity(f):
+    """(level, reason) of a finding."""
+    kind = next((k for k in DETECTORS if f["id"].endswith(f"-{k}") or f"-{k}-" in f["id"]), None) \
+        if f["basis"] == "mechanical" else None
+    return next((lvl, why) for test, lvl, why in SEVERITY if test(f, kind))
 
 
 def articles(path):
@@ -211,6 +242,7 @@ def main():
                 missing.append(f"{f['id']}: no detector known")
                 continue
             r["detector"] = DETECTORS[kind]
+        r["severity"], r["severityWhy"] = severity(f)
         out.append(r)
     if missing:
         raise SystemExit("explore.py:\n  " + "\n  ".join(missing))
@@ -218,9 +250,12 @@ def main():
                 and not any(x[1] for x in r["article"]["lines"])]
     if unmarked:
         raise SystemExit(f"explore.py: cited subdivision not found in the text: {unmarked}")
+    # Most severe first; within a level, the order of the record.
+    out.sort(key=lambda r: LEVELS.index(r["severity"]))
     (ROOT / "docs" / "data" / "explore.json").write_text(
         json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
-    print(f"explore.json: {len(out)} findings")
+    print(f"explore.json: {len(out)} findings; severity "
+          + ", ".join(f"{lv} {sum(r['severity'] == lv for r in out)}" for lv in LEVELS))
 
 
 if __name__ == "__main__":

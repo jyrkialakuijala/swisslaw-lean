@@ -46,6 +46,8 @@ ol.list .sum { font-size: .82rem; color: var(--mute); display: -webkit-box; -web
 .badge { display: inline-block; font-size: .72rem; padding: 0 .4rem; border-radius: 3px; border: 1px solid var(--line); color: var(--mute); margin-left: .3rem; font-weight: normal; vertical-align: 1px; }
 .badge.corrected { color: var(--warn); border-color: var(--warn); }
 .badge.confirmed { color: var(--ok); border-color: var(--ok); }
+.badge.sev-high { color: var(--red); border-color: var(--red); }
+.badge.sev-medium { color: var(--warn); border-color: var(--warn); }
 .detail { overflow-y: auto; padding: 1rem 1.6rem 3rem; min-height: 0; }
 .detail > div { max-width: 52rem; }
 .detail h2 { font-size: 1.25rem; margin: .2rem 0 .3rem; }
@@ -97,6 +99,7 @@ kbd { font: 11px ui-monospace, monospace; border: 1px solid var(--line); border-
       <div class="row"><span class="lbl">Act</span><select id="act" aria-label="Act" style="width:auto;flex:1"></select></div>
       <div class="row" id="fam" role="group" aria-label="Family"><span class="lbl">Family</span></div>
       <div class="row" id="bas" role="group" aria-label="Basis"><span class="lbl">Basis</span></div>
+      <div class="row" id="sev" role="group" aria-label="Severity"><span class="lbl">Severity</span></div>
       <div class="count"><span id="count"></span><button id="reset" hidden>Clear filters</button></div>
     </div>
     <ol class="list" id="list" role="listbox" aria-label="Findings" tabindex="0"></ol>
@@ -118,6 +121,13 @@ const el = (tag, attrs = {}, ...kids) => {
 
 const FAMILIES = ["reference", "numbering", "wording", "logic", "outdated"];
 const BASES = ["proved", "mechanical", "reading"];
+// Severity for triage (tools/explore.py, SEVERITY); the data comes sorted by it.
+const LEVELS = ["high", "medium", "low"];
+const LEVEL_TEXT = {
+  high: "High: the finding can change a legal result.",
+  medium: "Medium: the text misleads, but a careful reader gets the result right.",
+  low: "Low: editorial, or a deadline that is spent.",
+};
 const FAMILY_TEXT = {
   reference: "A citation points to a provision that is repealed or does not exist.",
   numbering: "The designations of paragraphs or letters skip one, or the language versions disagree.",
@@ -150,7 +160,7 @@ function cite(act, site) {
 
 const all = await (await fetch("data/explore.json")).json();
 const acts = [...new Set(all.map((f) => f.act))];
-const state = { q: "", act: "", fam: new Set(), bas: new Set(), id: null, full: false };
+const state = { q: "", act: "", fam: new Set(), bas: new Set(), sev: new Set(), id: null, full: false };
 
 // ------------------------------------------------------------ URL state
 function readUrl() {
@@ -159,6 +169,7 @@ function readUrl() {
   state.act = p.get("act") || "";
   state.fam = new Set((p.get("family") || "").split(",").filter(Boolean));
   state.bas = new Set((p.get("basis") || "").split(",").filter(Boolean));
+  state.sev = new Set((p.get("severity") || "").split(",").filter(Boolean));
   state.id = decodeURIComponent(location.hash.slice(1)) || null;
 }
 function writeUrl() {
@@ -167,6 +178,7 @@ function writeUrl() {
   if (state.act) p.set("act", state.act);
   if (state.fam.size) p.set("family", [...state.fam].join(","));
   if (state.bas.size) p.set("basis", [...state.bas].join(","));
+  if (state.sev.size) p.set("severity", [...state.sev].join(","));
   const s = p.toString();
   history.replaceState(null, "", (s ? "?" + s : location.pathname) + (state.id ? "#" + encodeURIComponent(state.id) : ""));
 }
@@ -179,6 +191,7 @@ function matches(f, skip) {
   if (skip !== "act" && state.act && f.act !== state.act) return false;
   if (skip !== "fam" && state.fam.size && !state.fam.has(f.family)) return false;
   if (skip !== "bas" && state.bas.size && !state.bas.has(f.basis)) return false;
+  if (skip !== "sev" && state.sev.size && !state.sev.has(f.severity)) return false;
   if (state.q) {
     const h = HAY.get(f.id);
     if (!state.q.toLowerCase().split(/\s+/).filter(Boolean).every((w) => h.includes(w))) return false;
@@ -192,30 +205,32 @@ $("act").replaceChildren(el("option", { value: "" }, "All acts"), ...acts.map((a
 const chips = (box, values, set, key, colorOf) => {
   box.querySelectorAll("button").forEach((b) => b.remove());
   for (const v of values) {
-    const n = all.filter((f) => matches(f, key) && (key === "fam" ? f.family : f.basis) === v).length;
+    const field = { fam: "family", bas: "basis", sev: "severity" }[key];
+    const n = all.filter((f) => matches(f, key) && f[field] === v).length;
     box.append(el("button", { class: "chip", "aria-pressed": set.has(v), style: colorOf ? `--c:${colorOf(v)}` : null,
-      title: key === "fam" ? FAMILY_TEXT[v] : BASIS_TEXT[v],
+      title: { fam: FAMILY_TEXT, bas: BASIS_TEXT, sev: LEVEL_TEXT }[key][v],
       onclick: () => { set.has(v) ? set.delete(v) : set.add(v); state.id = null; render(); } },
       colorOf ? el("span", { class: "dot", style: `--c:${colorOf(v)}` }) : null, v, el("span", { class: "n" }, String(n))));
   }
 };
 $("q").oninput = (e) => { state.q = e.target.value; render(); };
 $("act").onchange = (e) => { state.act = e.target.value; state.id = null; render(); };
-$("reset").onclick = () => { state.q = ""; state.act = ""; state.fam.clear(); state.bas.clear(); $("q").value = ""; render(); };
+$("reset").onclick = () => { state.q = ""; state.act = ""; state.fam.clear(); state.bas.clear(); state.sev.clear(); $("q").value = ""; render(); };
 
 // ------------------------------------------------------------ list
 function render() {
   $("act").value = state.act;
   chips($("fam"), FAMILIES, state.fam, "fam", color);
   chips($("bas"), BASES, state.bas, "bas");
+  chips($("sev"), LEVELS, state.sev, "sev");
   const list = shown();
   if (!list.some((f) => f.id === state.id)) state.id = list[0]?.id ?? null;
   $("count").textContent = list.length === all.length ? `${all.length} findings` : `${list.length} of ${all.length} findings`;
-  $("reset").hidden = !(state.q || state.act || state.fam.size || state.bas.size);
+  $("reset").hidden = !(state.q || state.act || state.fam.size || state.bas.size || state.sev.size);
   $("list").replaceChildren(...(list.length ? list.map((f) => el("li", { role: "option", id: "li-" + f.id, "aria-selected": f.id === state.id,
       onclick: () => select(f.id) },
     el("div", { class: "cite" }, el("span", { class: "dot", style: `--c:${color(f.family)}` }), cite(f.act, f.site),
-      el("span", { class: "badge" }, f.basis)),
+      el("span", { class: "badge" }, f.basis), el("span", { class: "badge sev-" + f.severity }, f.severity)),
     el("div", { class: "sum" }, f.summary))) : [el("li", { class: "empty" }, "No finding matches.")]));
   writeUrl();
   detail();
@@ -264,10 +279,12 @@ function detail() {
     el("div", { class: "meta" },
       el("span", { class: "dot", style: `--c:${color(f.family)}` }), cap(f.family),
       el("span", { class: "badge" }, f.basis),
+      el("span", { class: "badge sev-" + f.severity, title: LEVEL_TEXT[f.severity] }, "severity: " + f.severity),
       v ? el("span", { class: "badge " + v.verdict }, "second reading: " + v.verdict) : null,
       el("span", { style: "margin-left:.6rem" }, el("code", {}, f.id))),
     el("p", { class: "summary" }, f.summary),
-    el("p", { class: "meta" }, FAMILY_TEXT[f.family], " ", BASIS_TEXT[f.basis]),
+    el("p", { class: "meta" }, FAMILY_TEXT[f.family], " ", BASIS_TEXT[f.basis], " ",
+      `Severity ${f.severity}: ${f.severityWhy}.`),
 
     el("h3", {}, "The text"),
     lawText(f),
