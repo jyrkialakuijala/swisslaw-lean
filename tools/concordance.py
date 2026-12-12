@@ -1,0 +1,164 @@
+#!/usr/bin/env python3
+"""Circulars 2013/7, 2015/2 and 2019/1: each margin number and the provision that replaces it.
+
+  python3 -I tools/concordance.py
+
+On 1 January 2027 the RVV-FINMA replaces FINMA circulars 2013/7 and 2019/1, and the
+LiqV-FINMA circular 2015/2. FINMA's explanatory reports give, for each article of the
+ordinance, the margin numbers (Rz) of the circulars it takes over. data/concordance.json
+records those tables. This reads the margin numbers of each circular (.cache/finma, by
+tools/fetch_finma.py; from the table of contents where the PDF's text layer has none),
+expands the ranges of the tables over them and reports, for every margin number:
+
+  mapped       the articles of the ordinance that take it over
+  repealed     repealed in the circular already («Aufgehoben»)
+  not carried  in no row of the table
+
+A range end that is not a margin number of the circular is an error (a slip in the
+transcription), unless recorded under `absent`: margin numbers the report itself names that the
+circular does not have, checked to stay absent. Writes results/concordance.csv, docs/data/concordance.json and
+SwissLaw/Gen/Concordance.lean, whose theorem checks that every article the tables name
+is in the ordinance of 1 January 2027.
+
+`margins(circular)` gives each margin number's provisions (used by tools/check_document.py).
+"""
+import csv, json, pathlib, re, sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import generate as g  # noqa: E402
+
+ROOT = g.ROOT
+DATA = ROOT / "data" / "concordance.json"
+FINMA = ROOT / ".cache" / "finma"
+DOCS = ROOT / "docs" / "data" / "concordance.json"
+ERRORS, ABSENT = [], []
+TOC = re.compile(r"\s{2}Rz\s+(\d+(?:\.\d+)?)(?:\s*[-–]\s*(\d+(?:\.\d+)?))?\s*$")
+
+
+def rz_key(s):
+    a, _, b = s.partition(".")
+    return (int(a), int(b or 0))
+
+
+def margin_numbers(cid):
+    """[(rz, repealed)] of the circular, in order."""
+    import circulars as c   # needs pdftotext; imported only here
+    path = FINMA / f"rs-{cid.replace('/', '-')}.pdf"
+    body = c.body(path)
+    if body and body[0][0].startswith("Rz "):
+        return [(loc[3:], text.lower().startswith("aufgehoben")) for loc, text in body]
+    # No margin numbers in the text layer: those of the table of contents, 1 to the last.
+    last, seen = 0, False
+    for page in c.pdf_text(path, "-layout").split("\f"):
+        hits = [m for m in map(TOC.search, page.splitlines()) if m and m.start() > 0
+                and page.splitlines()]
+        if seen and not hits:
+            break                   # the pages of the table of contents are over
+        seen = seen or bool(hits)
+        for m in hits:
+            last = max(last, int(float(m.group(2) or m.group(1))))
+    return [(str(k), False) for k in range(1, last + 1)]
+
+
+def expand(spec, rzs, where):
+    """The margin numbers of «2–5, 7, 115–118.1» among rzs."""
+    out = []
+    keys = {r: rz_key(r) for r in rzs}
+    for part in spec.split(","):
+        part = part.strip()
+        lo, _, hi = part.replace("-", "–").partition("–")
+        lo, hi = lo.strip(), (hi.strip() or lo.strip())
+        missing = [end for end in dict.fromkeys((lo, hi)) if end not in keys]
+        if missing:
+            ERRORS.append(f"{where}: Rz {', '.join(missing)} is not a margin number of the circular")
+            continue
+        out += [r for r in rzs if rz_key(lo) <= keys[r] <= rz_key(hi)]
+    return out
+
+
+def build():
+    data = json.loads(DATA.read_text())
+    circ = {}
+    for o in data["ordinances"]:
+        for cid in o["circulars"]:
+            circ[cid] = {"by": o["act"], "rz": margin_numbers(cid), "map": {}}
+    targets = {}
+    for o in data["ordinances"]:
+        for row in o["rows"]:
+            if row["rz"]:
+                targets.setdefault(o["act"], set()).add(row["art"])
+            for cid, xs in row.get("absent", {}).items():
+                rzs = {r for r, _ in circ[cid]["rz"]}
+                for x in xs:
+                    if x in rzs:
+                        ERRORS.append(f"{o['act']} Art. {row['art']}: Rz {x} of FINMA-RS {cid} recorded as absent "
+                                      "is a margin number of the circular")
+                    ABSENT.append({"act": o["act"], "art": row["art"], "circular": cid, "rz": x})
+            for cid, spec in row["rz"].items():
+                rzs = [r for r, _ in circ[cid]["rz"]]
+                for r in expand(spec, rzs, f"{o['act']} Art. {row['art']}, FINMA-RS {cid}"):
+                    circ[cid]["map"].setdefault(r, []).append(f"Art. {row['art']} {o['act']}")
+    return data, circ, targets
+
+
+_CACHE = None
+
+
+def margins(cid):
+    """{rz: [provisions]} of circular cid in order (docs/data/concordance.json), or None if
+    no concordance is recorded for it."""
+    global _CACHE
+    if _CACHE is None:
+        try:
+            _CACHE = {c["id"]: {r["rz"]: r["provisions"] for r in c["margins"]}
+                      for c in json.loads(DOCS.read_text())["circulars"]}
+        except FileNotFoundError:
+            _CACHE = {}
+    return _CACHE.get(cid)
+
+
+def main():
+    data, circ, targets = build()
+    if ERRORS:
+        sys.exit("concordance: " + "\n  ".join(ERRORS))
+    rows, out = [], []
+    for cid, c in sorted(circ.items()):
+        margins = []
+        for r, rep in c["rz"]:
+            prov = c["map"].get(r, [])
+            status = "mapped" if prov else ("repealed" if rep else "notCarried")
+            margins.append({"rz": r, "status": status, "provisions": prov})
+            rows.append({"circular": cid, "rz": r, "status": status, "provisions": "; ".join(prov), "by": c["by"]})
+        n = {s: sum(1 for m in margins if m["status"] == s) for s in ("mapped", "repealed", "notCarried")}
+        out.append({"id": cid, "by": c["by"], "margins": margins, "counts": n,
+                    "notCarried": [m["rz"] for m in margins if m["status"] == "notCarried"]})
+        print(f"concordance: FINMA-RS {cid} → {c['by']}: {len(margins)} margin numbers, {n['mapped']} mapped, "
+              f"{n['repealed']} repealed, {n['notCarried']} not carried: "
+              + ", ".join(m["rz"] for m in margins if m["status"] == "notCarried"))
+    for a in ABSENT:
+        print(f"concordance: the table assigns Rz {a['rz']} of FINMA-RS {a['circular']} to {a['act']} Art. {a['art']}; "
+              "the circular has no such margin number")
+    with open(ROOT / "results" / "concordance.csv", "w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, ["circular", "rz", "status", "provisions", "by"])
+        w.writeheader()
+        w.writerows(rows)
+    DOCS.write_text(json.dumps({"sources": [{k: o[k] for k in ("act", "circulars", "source", "sourceTitle", "sha256")}
+                                            for o in data["ordinances"]], "circulars": out, "absent": ABSENT},
+                               ensure_ascii=False, indent=1) + "\n")
+    # Lean: every article the tables name is in the ordinance of 2027.
+    L = ["-- Generated by tools/concordance.py. Do not edit by hand.", "import SwissLaw.Gen.Upcoming", "",
+         "/-!", "# The concordance of circulars 2013/7, 2015/2 and 2019/1", "",
+         "FINMA's explanatory reports assign the margin numbers of the circulars to the articles",
+         "of the RVV-FINMA and the LiqV-FINMA (data/concordance.json). Every article they name is",
+         "in the ordinance of 1 January 2027.", "-/", "", "namespace SwissLaw.Gen.Concordance", ""]
+    for act, arts in sorted(targets.items()):
+        ident = g.lean_ident(act)
+        lst = ", ".join(f'("{a}", "")' for a in sorted(arts, key=lambda x: (len(x), x)))
+        L += [f"theorem {ident}_targets :", f"    SwissLaw.Gen.Upcoming.{ident}.act.allInForce", f"      [{lst}] = true := by",
+              "  decide +kernel", ""]
+    L += ["end SwissLaw.Gen.Concordance", ""]
+    (ROOT / "SwissLaw" / "Gen" / "Concordance.lean").write_text("\n".join(L), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

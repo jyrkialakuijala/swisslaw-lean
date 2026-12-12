@@ -93,7 +93,9 @@ def body(path):
             cur = [f"S. {no}", []]
             paras.append(cur)
         for ln in pg.splitlines():
-            if PAGE.match(ln) or re.search(r"\bRz\s+\d+(?:\s*[-–]\s*\d+)?\s*$", ln):
+            # A line of the table of contents ends in «Rz 12» or «Rz   2–5»; a line of text that
+            # ends in «gemäss Rz» stands far from its margin number («Rz             198»).
+            if PAGE.match(ln) or re.search(r"\bRz {1,9}\d+(?:\s*[-–]\s*\d+)?\s*$", ln):
                 continue
             text = ln
             if with_rz:

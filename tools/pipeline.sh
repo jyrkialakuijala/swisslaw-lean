@@ -18,6 +18,7 @@ python3 -I tools/upcoming.py        # the law of each step of tools/upcoming.jso
 python3 -I tools/proposed.py        # consultation drafts, apart from law → SwissLaw/Gen/Proposed.lean
 python3 -I tools/finma_projects.py  # FINMA's announced projects as dated steps → SwissLaw/Gen/FinmaProjects.lean
 python3 -I tools/timeline.py        # a timeline per formalized provision → SwissLaw/Gen/Timeline.lean, docs/data/timeline.json
+python3 -I tools/concordance.py     # circulars 2013/7, 2015/2, 2019/1: each margin number and the provision replacing it → results/concordance.csv
 python3 -I tools/valid_on.py        # the version of every act that applies on a day → SwissLaw/Gen/ValidOn.lean
 python3 -I tools/as_lag.py          # the lag between the AS and the Fedlex consolidation → results/as-lag.csv
 python3 -I tools/dated.py           # act structures indexed by date → SwissLaw/Gen/Dated.lean, Gen/Dated/

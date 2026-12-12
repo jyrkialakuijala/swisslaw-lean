@@ -613,6 +613,19 @@ in `SwissLaw/Gen/Upcoming.lean`. The view shows every changed article of an act
 in force side by side, before and after, with the changed words marked (35 in
 2027, 7 in 2029); the articles the Lean modules formalize are flagged.
 
+Each margin number of the three circulars is mapped to the provision that
+replaces it (`tools/concordance.py`, [results/concordance.csv](results/concordance.csv)),
+from FINMA's own concordance tables in the explanatory reports to the two
+ordinances, transcribed in [data/concordance.json](data/concordance.json). The
+tool expands their ranges over the margin numbers of each circular, and the
+kernel checks that every article they name is in the ordinance of 2027
+(`SwissLaw.Gen.Concordance`). Of 2013/7's 17 margin numbers 8 are taken over, of
+2019/1's 105 97, of 2015/2's 486 392 (8 were already repealed); the rest are in
+no row of the tables, among them the circulars' opening margin numbers on purpose
+and definitions. Two margin numbers the LiqV-FINMA report assigns do not exist
+in circular 2015/2: Rz 294.5 (to Art. 82) and Rz 391.1 (to Art. 94); the
+circular's blocks end at Rz 294.4 and 391.
+
 - No citation between the acts that resolves today fails in 2027, and none in
   the circulars that stay in force. The two failing citations in the FINMAG of
   2027 fail today too.

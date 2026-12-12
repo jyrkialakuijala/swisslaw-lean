@@ -1,0 +1,4241 @@
+{
+ "sources": [
+  {
+   "act": "RVV-FINMA",
+   "circulars": [
+    "2013/07",
+    "2019/01"
+   ],
+   "source": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/anhoerungen/laufende-anhoerungen/20250703-rvv-finma/20260520_rvv_finma_erlaeuterungen.pdf",
+   "sourceTitle": "Erläuterungen zur RVV-FINMA, 20. Mai 2026, Ziff. 4.2",
+   "sha256": "c6a68558ae06a95e74150532a0504f179347e6042dd383fefae4333bbfa3064f"
+  },
+  {
+   "act": "LiqV-FINMA",
+   "circulars": [
+    "2015/02"
+   ],
+   "source": "https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/anhoerungen/laufende-anhoerungen/20250703-liqv-finma/20260707_liqv_finma_erl.pdf",
+   "sourceTitle": "Erläuterungsbericht zur LiqV-FINMA, 7. Juli 2026",
+   "sha256": "15f9f975ee880dbea1b16c019d9cbc19dba69ef3f7ed5a8b3a134cd921ded3a3"
+  }
+ ],
+ "circulars": [
+  {
+   "id": "2013/07",
+   "by": "RVV-FINMA",
+   "margins": [
+    {
+     "rz": "1",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "2",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "3",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "4",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "5",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "6",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "7",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "8",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "9",
+     "status": "mapped",
+     "provisions": [
+      "Art. 24 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "10",
+     "status": "mapped",
+     "provisions": [
+      "Art. 4 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "11",
+     "status": "mapped",
+     "provisions": [
+      "Art. 4 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "12",
+     "status": "mapped",
+     "provisions": [
+      "Art. 4 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "13",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "14",
+     "status": "mapped",
+     "provisions": [
+      "Art. 4 RVV-FINMA",
+      "Art. 5 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "15",
+     "status": "mapped",
+     "provisions": [
+      "Art. 4 RVV-FINMA",
+      "Art. 5 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "16",
+     "status": "mapped",
+     "provisions": [
+      "Art. 4 RVV-FINMA",
+      "Art. 5 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "17",
+     "status": "mapped",
+     "provisions": [
+      "Art. 6 RVV-FINMA",
+      "Art. 26 RVV-FINMA"
+     ]
+    }
+   ],
+   "counts": {
+    "mapped": 8,
+    "repealed": 0,
+    "notCarried": 9
+   },
+   "notCarried": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "13"
+   ]
+  },
+  {
+   "id": "2015/02",
+   "by": "LiqV-FINMA",
+   "margins": [
+    {
+     "rz": "1",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "2",
+     "status": "mapped",
+     "provisions": [
+      "Art. 2 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "3",
+     "status": "mapped",
+     "provisions": [
+      "Art. 2 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "4",
+     "status": "mapped",
+     "provisions": [
+      "Art. 2 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "5",
+     "status": "mapped",
+     "provisions": [
+      "Art. 2 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "6",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "7",
+     "status": "mapped",
+     "provisions": [
+      "Art. 2 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "8",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "8.1",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "9",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "10",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "11",
+     "status": "repealed",
+     "provisions": []
+    },
+    {
+     "rz": "12",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "13",
+     "status": "mapped",
+     "provisions": [
+      "Art. 3 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "14",
+     "status": "mapped",
+     "provisions": [
+      "Art. 3 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "15",
+     "status": "mapped",
+     "provisions": [
+      "Art. 3 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "16",
+     "status": "mapped",
+     "provisions": [
+      "Art. 3 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "17",
+     "status": "mapped",
+     "provisions": [
+      "Art. 3 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "18",
+     "status": "mapped",
+     "provisions": [
+      "Art. 3 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "19",
+     "status": "mapped",
+     "provisions": [
+      "Art. 3 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "20",
+     "status": "mapped",
+     "provisions": [
+      "Art. 3 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "21",
+     "status": "mapped",
+     "provisions": [
+      "Art. 3 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "22",
+     "status": "mapped",
+     "provisions": [
+      "Art. 3 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "23",
+     "status": "mapped",
+     "provisions": [
+      "Art. 3 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "24",
+     "status": "mapped",
+     "provisions": [
+      "Art. 3 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "25",
+     "status": "mapped",
+     "provisions": [
+      "Art. 3 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "26",
+     "status": "mapped",
+     "provisions": [
+      "Art. 3 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "27",
+     "status": "mapped",
+     "provisions": [
+      "Art. 4 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "28",
+     "status": "mapped",
+     "provisions": [
+      "Art. 4 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "29",
+     "status": "mapped",
+     "provisions": [
+      "Art. 4 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "30",
+     "status": "mapped",
+     "provisions": [
+      "Art. 7 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "31",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "32",
+     "status": "mapped",
+     "provisions": [
+      "Art. 7 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "33",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "34",
+     "status": "mapped",
+     "provisions": [
+      "Art. 7 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "35",
+     "status": "mapped",
+     "provisions": [
+      "Art. 7 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "36",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "37",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "38",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "39",
+     "status": "mapped",
+     "provisions": [
+      "Art. 8 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "40",
+     "status": "mapped",
+     "provisions": [
+      "Art. 8 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "41",
+     "status": "mapped",
+     "provisions": [
+      "Art. 8 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "42",
+     "status": "mapped",
+     "provisions": [
+      "Art. 8 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "43",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "44",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "45",
+     "status": "mapped",
+     "provisions": [
+      "Art. 8 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "46",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "47",
+     "status": "mapped",
+     "provisions": [
+      "Art. 9 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "48",
+     "status": "mapped",
+     "provisions": [
+      "Art. 9 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "49",
+     "status": "mapped",
+     "provisions": [
+      "Art. 9 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "50",
+     "status": "mapped",
+     "provisions": [
+      "Art. 10 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "51",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "59",
+     "status": "mapped",
+     "provisions": [
+      "Art. 11 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "60",
+     "status": "mapped",
+     "provisions": [
+      "Art. 11 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "61",
+     "status": "mapped",
+     "provisions": [
+      "Art. 11 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "62",
+     "status": "mapped",
+     "provisions": [
+      "Art. 11 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "63",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "64",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "65",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "66",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "67",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "68",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "69",
+     "status": "mapped",
+     "provisions": [
+      "Art. 12 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "70",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "71",
+     "status": "mapped",
+     "provisions": [
+      "Art. 12 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "72",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "73",
+     "status": "mapped",
+     "provisions": [
+      "Art. 13 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "74",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "75",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "76",
+     "status": "repealed",
+     "provisions": []
+    },
+    {
+     "rz": "77",
+     "status": "mapped",
+     "provisions": [
+      "Art. 14 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "78",
+     "status": "mapped",
+     "provisions": [
+      "Art. 14 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "79",
+     "status": "mapped",
+     "provisions": [
+      "Art. 14 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "80",
+     "status": "mapped",
+     "provisions": [
+      "Art. 14 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "81",
+     "status": "mapped",
+     "provisions": [
+      "Art. 14 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "82",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "83",
+     "status": "mapped",
+     "provisions": [
+      "Art. 14 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "84",
+     "status": "mapped",
+     "provisions": [
+      "Art. 13 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "85",
+     "status": "mapped",
+     "provisions": [
+      "Art. 13 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "86",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "87",
+     "status": "mapped",
+     "provisions": [
+      "Art. 13 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "88",
+     "status": "mapped",
+     "provisions": [
+      "Art. 13 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "89",
+     "status": "mapped",
+     "provisions": [
+      "Art. 13 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "89.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 13 LiqV-FINMA",
+      "Art. 38 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "90",
+     "status": "mapped",
+     "provisions": [
+      "Art. 13 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "91",
+     "status": "mapped",
+     "provisions": [
+      "Art. 16 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "92",
+     "status": "mapped",
+     "provisions": [
+      "Art. 16 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "93",
+     "status": "mapped",
+     "provisions": [
+      "Art. 16 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "94",
+     "status": "mapped",
+     "provisions": [
+      "Art. 16 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "95",
+     "status": "mapped",
+     "provisions": [
+      "Art. 16 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "96",
+     "status": "mapped",
+     "provisions": [
+      "Art. 16 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "97",
+     "status": "mapped",
+     "provisions": [
+      "Art. 16 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "98",
+     "status": "mapped",
+     "provisions": [
+      "Art. 16 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "99",
+     "status": "mapped",
+     "provisions": [
+      "Art. 16 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "100",
+     "status": "mapped",
+     "provisions": [
+      "Art. 16 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "101",
+     "status": "mapped",
+     "provisions": [
+      "Art. 16 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "102",
+     "status": "mapped",
+     "provisions": [
+      "Art. 16 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "103",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "104",
+     "status": "mapped",
+     "provisions": [
+      "Art. 17 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "105",
+     "status": "mapped",
+     "provisions": [
+      "Art. 17 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "106",
+     "status": "mapped",
+     "provisions": [
+      "Art. 17 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "107",
+     "status": "mapped",
+     "provisions": [
+      "Art. 17 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "108",
+     "status": "mapped",
+     "provisions": [
+      "Art. 17 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "109",
+     "status": "mapped",
+     "provisions": [
+      "Art. 17 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "110",
+     "status": "mapped",
+     "provisions": [
+      "Art. 17 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "111",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "112",
+     "status": "repealed",
+     "provisions": []
+    },
+    {
+     "rz": "113",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "114",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "115",
+     "status": "mapped",
+     "provisions": [
+      "Art. 18 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "116",
+     "status": "mapped",
+     "provisions": [
+      "Art. 18 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "117",
+     "status": "mapped",
+     "provisions": [
+      "Art. 18 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "118",
+     "status": "mapped",
+     "provisions": [
+      "Art. 18 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "118.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 18 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "119",
+     "status": "mapped",
+     "provisions": [
+      "Art. 19 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "119.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 19 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "119.2",
+     "status": "mapped",
+     "provisions": [
+      "Art. 20 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "120",
+     "status": "mapped",
+     "provisions": [
+      "Art. 21 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "121",
+     "status": "mapped",
+     "provisions": [
+      "Art. 22 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "122",
+     "status": "mapped",
+     "provisions": [
+      "Art. 22 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "123",
+     "status": "mapped",
+     "provisions": [
+      "Art. 22 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "124",
+     "status": "mapped",
+     "provisions": [
+      "Art. 22 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "125",
+     "status": "mapped",
+     "provisions": [
+      "Art. 22 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "126",
+     "status": "mapped",
+     "provisions": [
+      "Art. 23 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "127",
+     "status": "mapped",
+     "provisions": [
+      "Art. 23 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "128",
+     "status": "mapped",
+     "provisions": [
+      "Art. 23 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "129",
+     "status": "mapped",
+     "provisions": [
+      "Art. 24 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "130",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "131",
+     "status": "mapped",
+     "provisions": [
+      "Art. 25 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "132",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "133",
+     "status": "mapped",
+     "provisions": [
+      "Art. 26 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "134",
+     "status": "mapped",
+     "provisions": [
+      "Art. 26 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "135",
+     "status": "mapped",
+     "provisions": [
+      "Art. 26 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "136",
+     "status": "mapped",
+     "provisions": [
+      "Art. 26 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "137",
+     "status": "mapped",
+     "provisions": [
+      "Art. 26 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "138",
+     "status": "mapped",
+     "provisions": [
+      "Art. 26 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "139",
+     "status": "mapped",
+     "provisions": [
+      "Art. 27 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "140",
+     "status": "mapped",
+     "provisions": [
+      "Art. 27 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "141",
+     "status": "mapped",
+     "provisions": [
+      "Art. 27 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "142",
+     "status": "mapped",
+     "provisions": [
+      "Art. 27 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "143",
+     "status": "mapped",
+     "provisions": [
+      "Art. 27 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "144",
+     "status": "mapped",
+     "provisions": [
+      "Art. 27 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "145",
+     "status": "mapped",
+     "provisions": [
+      "Art. 27 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "146",
+     "status": "mapped",
+     "provisions": [
+      "Art. 27 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "147",
+     "status": "mapped",
+     "provisions": [
+      "Art. 27 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "148",
+     "status": "mapped",
+     "provisions": [
+      "Art. 27 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "149",
+     "status": "mapped",
+     "provisions": [
+      "Art. 27 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "150",
+     "status": "mapped",
+     "provisions": [
+      "Art. 27 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "151",
+     "status": "mapped",
+     "provisions": [
+      "Art. 28 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "152",
+     "status": "mapped",
+     "provisions": [
+      "Art. 28 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "153",
+     "status": "mapped",
+     "provisions": [
+      "Art. 27 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "154",
+     "status": "mapped",
+     "provisions": [
+      "Art. 28 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "155",
+     "status": "mapped",
+     "provisions": [
+      "Art. 28 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "156",
+     "status": "mapped",
+     "provisions": [
+      "Art. 28 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "157",
+     "status": "mapped",
+     "provisions": [
+      "Art. 28 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "158",
+     "status": "mapped",
+     "provisions": [
+      "Art. 28 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "159",
+     "status": "mapped",
+     "provisions": [
+      "Art. 28 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "160",
+     "status": "mapped",
+     "provisions": [
+      "Art. 27 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "161",
+     "status": "mapped",
+     "provisions": [
+      "Art. 28 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "162",
+     "status": "mapped",
+     "provisions": [
+      "Art. 28 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "163",
+     "status": "mapped",
+     "provisions": [
+      "Art. 28 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "164",
+     "status": "mapped",
+     "provisions": [
+      "Art. 28 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "165",
+     "status": "mapped",
+     "provisions": [
+      "Art. 28 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "166",
+     "status": "mapped",
+     "provisions": [
+      "Art. 29 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "166.1",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "167",
+     "status": "mapped",
+     "provisions": [
+      "Art. 29 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "168",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "169",
+     "status": "mapped",
+     "provisions": [
+      "Art. 30 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "170",
+     "status": "mapped",
+     "provisions": [
+      "Art. 30 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "171",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "172",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "173",
+     "status": "mapped",
+     "provisions": [
+      "Art. 30 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "173.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 30 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "173.2",
+     "status": "mapped",
+     "provisions": [
+      "Art. 30 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "174",
+     "status": "mapped",
+     "provisions": [
+      "Art. 43 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "175",
+     "status": "mapped",
+     "provisions": [
+      "Art. 43 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "176",
+     "status": "mapped",
+     "provisions": [
+      "Art. 44 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "177",
+     "status": "mapped",
+     "provisions": [
+      "Art. 43 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "177.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 45 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "177.2",
+     "status": "mapped",
+     "provisions": [
+      "Art. 45 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "177.3",
+     "status": "mapped",
+     "provisions": [
+      "Art. 45 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "178",
+     "status": "mapped",
+     "provisions": [
+      "Art. 46 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "179",
+     "status": "mapped",
+     "provisions": [
+      "Art. 46 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "180",
+     "status": "mapped",
+     "provisions": [
+      "Art. 46 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "181",
+     "status": "mapped",
+     "provisions": [
+      "Art. 46 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "182",
+     "status": "mapped",
+     "provisions": [
+      "Art. 46 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "183",
+     "status": "mapped",
+     "provisions": [
+      "Art. 46 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "184",
+     "status": "mapped",
+     "provisions": [
+      "Art. 46 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "185",
+     "status": "mapped",
+     "provisions": [
+      "Art. 46 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "186",
+     "status": "mapped",
+     "provisions": [
+      "Art. 46 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "187",
+     "status": "mapped",
+     "provisions": [
+      "Art. 46 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "187.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 46 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "187.2",
+     "status": "mapped",
+     "provisions": [
+      "Art. 46 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "187.3",
+     "status": "mapped",
+     "provisions": [
+      "Art. 46 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "188",
+     "status": "mapped",
+     "provisions": [
+      "Art. 46 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "189",
+     "status": "mapped",
+     "provisions": [
+      "Art. 46 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "190",
+     "status": "mapped",
+     "provisions": [
+      "Art. 46 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "191",
+     "status": "mapped",
+     "provisions": [
+      "Art. 46 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "192",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "193",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "194",
+     "status": "mapped",
+     "provisions": [
+      "Art. 47 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "194.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 47 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "194.2",
+     "status": "mapped",
+     "provisions": [
+      "Art. 47 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "194.3",
+     "status": "mapped",
+     "provisions": [
+      "Art. 47 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "195",
+     "status": "repealed",
+     "provisions": []
+    },
+    {
+     "rz": "196",
+     "status": "mapped",
+     "provisions": [
+      "Art. 47 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "197",
+     "status": "mapped",
+     "provisions": [
+      "Art. 47 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "198",
+     "status": "mapped",
+     "provisions": [
+      "Art. 47 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "199",
+     "status": "mapped",
+     "provisions": [
+      "Art. 48 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "199.1",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "199.2",
+     "status": "mapped",
+     "provisions": [
+      "Art. 47 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "199.3",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "199.4",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "199.5",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "199.6",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "200",
+     "status": "mapped",
+     "provisions": [
+      "Art. 49 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "200.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 49 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "200.2",
+     "status": "mapped",
+     "provisions": [
+      "Art. 49 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "201",
+     "status": "mapped",
+     "provisions": [
+      "Art. 50 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "202",
+     "status": "mapped",
+     "provisions": [
+      "Art. 50 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "203",
+     "status": "mapped",
+     "provisions": [
+      "Art. 50 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "204",
+     "status": "mapped",
+     "provisions": [
+      "Art. 50 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "205",
+     "status": "mapped",
+     "provisions": [
+      "Art. 51 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "206",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "207",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "208",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "209",
+     "status": "repealed",
+     "provisions": []
+    },
+    {
+     "rz": "210",
+     "status": "mapped",
+     "provisions": [
+      "Art. 53 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "210.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 53 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "211",
+     "status": "mapped",
+     "provisions": [
+      "Art. 54 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "212",
+     "status": "mapped",
+     "provisions": [
+      "Art. 55 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "212.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 52 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "213",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "214",
+     "status": "mapped",
+     "provisions": [
+      "Art. 56 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "219",
+     "status": "mapped",
+     "provisions": [
+      "Art. 56 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "220",
+     "status": "mapped",
+     "provisions": [
+      "Art. 56 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "221",
+     "status": "mapped",
+     "provisions": [
+      "Art. 56 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "222",
+     "status": "mapped",
+     "provisions": [
+      "Art. 56 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "223",
+     "status": "mapped",
+     "provisions": [
+      "Art. 56 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "224",
+     "status": "mapped",
+     "provisions": [
+      "Art. 56 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "224.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 56 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "225",
+     "status": "mapped",
+     "provisions": [
+      "Art. 56 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "226",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "226.1",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "226.2",
+     "status": "mapped",
+     "provisions": [
+      "Art. 56 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "227",
+     "status": "mapped",
+     "provisions": [
+      "Art. 56 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "227.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 56 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "228",
+     "status": "mapped",
+     "provisions": [
+      "Art. 56 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "229",
+     "status": "mapped",
+     "provisions": [
+      "Art. 56 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "230",
+     "status": "mapped",
+     "provisions": [
+      "Art. 56 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "231",
+     "status": "mapped",
+     "provisions": [
+      "Art. 56 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "231.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 56 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "232",
+     "status": "mapped",
+     "provisions": [
+      "Art. 57 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "233",
+     "status": "mapped",
+     "provisions": [
+      "Art. 57 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "234",
+     "status": "mapped",
+     "provisions": [
+      "Art. 57 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "235",
+     "status": "mapped",
+     "provisions": [
+      "Art. 57 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "236",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "236.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 57 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "237",
+     "status": "mapped",
+     "provisions": [
+      "Art. 58 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "238",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "239",
+     "status": "mapped",
+     "provisions": [
+      "Art. 58 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "240",
+     "status": "mapped",
+     "provisions": [
+      "Art. 58 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "240.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 58 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "241",
+     "status": "mapped",
+     "provisions": [
+      "Art. 59 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "242",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "245",
+     "status": "mapped",
+     "provisions": [
+      "Art. 60 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "245.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 60 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "245.2",
+     "status": "mapped",
+     "provisions": [
+      "Art. 60 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "245.3",
+     "status": "mapped",
+     "provisions": [
+      "Art. 60 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "245.4",
+     "status": "mapped",
+     "provisions": [
+      "Art. 60 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "245.5",
+     "status": "mapped",
+     "provisions": [
+      "Art. 60 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "245.6",
+     "status": "mapped",
+     "provisions": [
+      "Art. 60 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "245.7",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "246",
+     "status": "mapped",
+     "provisions": [
+      "Art. 61 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "247",
+     "status": "repealed",
+     "provisions": []
+    },
+    {
+     "rz": "248",
+     "status": "mapped",
+     "provisions": [
+      "Art. 62 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "248.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 62 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "248.2",
+     "status": "mapped",
+     "provisions": [
+      "Art. 63 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "249",
+     "status": "mapped",
+     "provisions": [
+      "Art. 64 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "250",
+     "status": "mapped",
+     "provisions": [
+      "Art. 64 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "251",
+     "status": "mapped",
+     "provisions": [
+      "Art. 64 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "252",
+     "status": "mapped",
+     "provisions": [
+      "Art. 64 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "253",
+     "status": "mapped",
+     "provisions": [
+      "Art. 64 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "254",
+     "status": "mapped",
+     "provisions": [
+      "Art. 64 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "255",
+     "status": "mapped",
+     "provisions": [
+      "Art. 65 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "256",
+     "status": "mapped",
+     "provisions": [
+      "Art. 65 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "257",
+     "status": "mapped",
+     "provisions": [
+      "Art. 65 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "258",
+     "status": "mapped",
+     "provisions": [
+      "Art. 65 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "259",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "260",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "261",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "262",
+     "status": "repealed",
+     "provisions": []
+    },
+    {
+     "rz": "263",
+     "status": "mapped",
+     "provisions": [
+      "Art. 66 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "264",
+     "status": "mapped",
+     "provisions": [
+      "Art. 66 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "265",
+     "status": "mapped",
+     "provisions": [
+      "Art. 66 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "265.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 66 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "265.2",
+     "status": "mapped",
+     "provisions": [
+      "Art. 66 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "266",
+     "status": "repealed",
+     "provisions": []
+    },
+    {
+     "rz": "266.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 67 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "267",
+     "status": "mapped",
+     "provisions": [
+      "Art. 68 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "268",
+     "status": "mapped",
+     "provisions": [
+      "Art. 68 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "269",
+     "status": "mapped",
+     "provisions": [
+      "Art. 68 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "270",
+     "status": "mapped",
+     "provisions": [
+      "Art. 68 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "271",
+     "status": "mapped",
+     "provisions": [
+      "Art. 68 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "272",
+     "status": "mapped",
+     "provisions": [
+      "Art. 69 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "273",
+     "status": "mapped",
+     "provisions": [
+      "Art. 69 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "274",
+     "status": "mapped",
+     "provisions": [
+      "Art. 69 LiqV-FINMA",
+      "Art. 70 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "275",
+     "status": "mapped",
+     "provisions": [
+      "Art. 69 LiqV-FINMA",
+      "Art. 70 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "276",
+     "status": "mapped",
+     "provisions": [
+      "Art. 69 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "277",
+     "status": "mapped",
+     "provisions": [
+      "Art. 69 LiqV-FINMA",
+      "Art. 71 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "277.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 69 LiqV-FINMA",
+      "Art. 71 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "277.2",
+     "status": "mapped",
+     "provisions": [
+      "Art. 69 LiqV-FINMA",
+      "Art. 71 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "277.3",
+     "status": "mapped",
+     "provisions": [
+      "Art. 69 LiqV-FINMA",
+      "Art. 71 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "278",
+     "status": "mapped",
+     "provisions": [
+      "Art. 69 LiqV-FINMA",
+      "Art. 71 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "278.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 69 LiqV-FINMA",
+      "Art. 70 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "278.2",
+     "status": "mapped",
+     "provisions": [
+      "Art. 69 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "278.3",
+     "status": "mapped",
+     "provisions": [
+      "Art. 69 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "278.4",
+     "status": "mapped",
+     "provisions": [
+      "Art. 69 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "278.5",
+     "status": "mapped",
+     "provisions": [
+      "Art. 69 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "281",
+     "status": "mapped",
+     "provisions": [
+      "Art. 69 LiqV-FINMA",
+      "Art. 71 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "281.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 69 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "281.2",
+     "status": "mapped",
+     "provisions": [
+      "Art. 69 LiqV-FINMA",
+      "Art. 70 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "281.3",
+     "status": "mapped",
+     "provisions": [
+      "Art. 72 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "282",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "283",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "284",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "285",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "285.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 73 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "286",
+     "status": "mapped",
+     "provisions": [
+      "Art. 73 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "286.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 73 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "287",
+     "status": "mapped",
+     "provisions": [
+      "Art. 74 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "288",
+     "status": "mapped",
+     "provisions": [
+      "Art. 74 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "289",
+     "status": "mapped",
+     "provisions": [
+      "Art. 74 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "290",
+     "status": "mapped",
+     "provisions": [
+      "Art. 74 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "290.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 74 LiqV-FINMA",
+      "Art. 75 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "291",
+     "status": "mapped",
+     "provisions": [
+      "Art. 74 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "292",
+     "status": "mapped",
+     "provisions": [
+      "Art. 76 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "293",
+     "status": "mapped",
+     "provisions": [
+      "Art. 77 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "294",
+     "status": "mapped",
+     "provisions": [
+      "Art. 78 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "294.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 78 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "294.2",
+     "status": "mapped",
+     "provisions": [
+      "Art. 79 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "294.3",
+     "status": "mapped",
+     "provisions": [
+      "Art. 80 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "294.4",
+     "status": "mapped",
+     "provisions": [
+      "Art. 81 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "295",
+     "status": "mapped",
+     "provisions": [
+      "Art. 83 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "296",
+     "status": "mapped",
+     "provisions": [
+      "Art. 84 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "296.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 84 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "297",
+     "status": "mapped",
+     "provisions": [
+      "Art. 84 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "297.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 84 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "297.2",
+     "status": "mapped",
+     "provisions": [
+      "Art. 84 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "297.3",
+     "status": "mapped",
+     "provisions": [
+      "Art. 84 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "297.4",
+     "status": "mapped",
+     "provisions": [
+      "Art. 84 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "298",
+     "status": "mapped",
+     "provisions": [
+      "Art. 85 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "298.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 85 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "298.2",
+     "status": "mapped",
+     "provisions": [
+      "Art. 86 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "298.3",
+     "status": "mapped",
+     "provisions": [
+      "Art. 86 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "299",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "300",
+     "status": "mapped",
+     "provisions": [
+      "Art. 31 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "301",
+     "status": "mapped",
+     "provisions": [
+      "Art. 31 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "302.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 31 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "303",
+     "status": "mapped",
+     "provisions": [
+      "Art. 32 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "304",
+     "status": "mapped",
+     "provisions": [
+      "Art. 32 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "305",
+     "status": "mapped",
+     "provisions": [
+      "Art. 32 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "306",
+     "status": "mapped",
+     "provisions": [
+      "Art. 32 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "307",
+     "status": "mapped",
+     "provisions": [
+      "Art. 32 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "308",
+     "status": "mapped",
+     "provisions": [
+      "Art. 32 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "309",
+     "status": "mapped",
+     "provisions": [
+      "Art. 32 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "310",
+     "status": "mapped",
+     "provisions": [
+      "Art. 32 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "311",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "312",
+     "status": "mapped",
+     "provisions": [
+      "Art. 32 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "313",
+     "status": "mapped",
+     "provisions": [
+      "Art. 32 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "314",
+     "status": "mapped",
+     "provisions": [
+      "Art. 32 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "314.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 32 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "314.2",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "314.3",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "315",
+     "status": "mapped",
+     "provisions": [
+      "Art. 33 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "316",
+     "status": "mapped",
+     "provisions": [
+      "Art. 33 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "317",
+     "status": "mapped",
+     "provisions": [
+      "Art. 33 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "318",
+     "status": "mapped",
+     "provisions": [
+      "Art. 33 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "319",
+     "status": "mapped",
+     "provisions": [
+      "Art. 33 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "320",
+     "status": "mapped",
+     "provisions": [
+      "Art. 33 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "320.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 33 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "321",
+     "status": "mapped",
+     "provisions": [
+      "Art. 34 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "322",
+     "status": "mapped",
+     "provisions": [
+      "Art. 34 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "323",
+     "status": "mapped",
+     "provisions": [
+      "Art. 34 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "324",
+     "status": "mapped",
+     "provisions": [
+      "Art. 34 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "325",
+     "status": "mapped",
+     "provisions": [
+      "Art. 34 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "325.1",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "325.2",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "326",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "327",
+     "status": "mapped",
+     "provisions": [
+      "Art. 35 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "328",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "329",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "330",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "331",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "332",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "333",
+     "status": "mapped",
+     "provisions": [
+      "Art. 36 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "334",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "335",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "336",
+     "status": "mapped",
+     "provisions": [
+      "Art. 38 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "337",
+     "status": "mapped",
+     "provisions": [
+      "Art. 38 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "338",
+     "status": "mapped",
+     "provisions": [
+      "Art. 38 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "339",
+     "status": "mapped",
+     "provisions": [
+      "Art. 38 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "340",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "341",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "341.1",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "342",
+     "status": "mapped",
+     "provisions": [
+      "Art. 41 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "343",
+     "status": "mapped",
+     "provisions": [
+      "Art. 42 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "344",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "345",
+     "status": "mapped",
+     "provisions": [
+      "Art. 42 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "345.1",
+     "status": "mapped",
+     "provisions": [
+      "Art. 42 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "345.2",
+     "status": "mapped",
+     "provisions": [
+      "Art. 42 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "348",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "349",
+     "status": "mapped",
+     "provisions": [
+      "Art. 42 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "350",
+     "status": "mapped",
+     "provisions": [
+      "Art. 40 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "351",
+     "status": "mapped",
+     "provisions": [
+      "Art. 39 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "352",
+     "status": "mapped",
+     "provisions": [
+      "Art. 39 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "353",
+     "status": "mapped",
+     "provisions": [
+      "Art. 39 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "354",
+     "status": "mapped",
+     "provisions": [
+      "Art. 39 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "355",
+     "status": "mapped",
+     "provisions": [
+      "Art. 39 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "356",
+     "status": "mapped",
+     "provisions": [
+      "Art. 39 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "357",
+     "status": "mapped",
+     "provisions": [
+      "Art. 39 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "358",
+     "status": "mapped",
+     "provisions": [
+      "Art. 39 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "359",
+     "status": "mapped",
+     "provisions": [
+      "Art. 40 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "360",
+     "status": "mapped",
+     "provisions": [
+      "Art. 40 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "361",
+     "status": "mapped",
+     "provisions": [
+      "Art. 40 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "362",
+     "status": "mapped",
+     "provisions": [
+      "Art. 40 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "363",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "364",
+     "status": "mapped",
+     "provisions": [
+      "Art. 87 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "365",
+     "status": "mapped",
+     "provisions": [
+      "Art. 88 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "366",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "367",
+     "status": "mapped",
+     "provisions": [
+      "Art. 89 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "368",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "369",
+     "status": "mapped",
+     "provisions": [
+      "Art. 90 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "370",
+     "status": "mapped",
+     "provisions": [
+      "Art. 90 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "371",
+     "status": "mapped",
+     "provisions": [
+      "Art. 90 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "372",
+     "status": "mapped",
+     "provisions": [
+      "Art. 90 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "373",
+     "status": "mapped",
+     "provisions": [
+      "Art. 90 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "374",
+     "status": "mapped",
+     "provisions": [
+      "Art. 91 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "375",
+     "status": "mapped",
+     "provisions": [
+      "Art. 91 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "376",
+     "status": "mapped",
+     "provisions": [
+      "Art. 91 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "377",
+     "status": "mapped",
+     "provisions": [
+      "Art. 91 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "378",
+     "status": "mapped",
+     "provisions": [
+      "Art. 91 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "379",
+     "status": "mapped",
+     "provisions": [
+      "Art. 91 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "380",
+     "status": "mapped",
+     "provisions": [
+      "Art. 91 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "381",
+     "status": "mapped",
+     "provisions": [
+      "Art. 91 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "382",
+     "status": "mapped",
+     "provisions": [
+      "Art. 92 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "383",
+     "status": "mapped",
+     "provisions": [
+      "Art. 92 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "384",
+     "status": "mapped",
+     "provisions": [
+      "Art. 92 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "385",
+     "status": "mapped",
+     "provisions": [
+      "Art. 92 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "386",
+     "status": "mapped",
+     "provisions": [
+      "Art. 93 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "387",
+     "status": "mapped",
+     "provisions": [
+      "Art. 93 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "388",
+     "status": "mapped",
+     "provisions": [
+      "Art. 93 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "389",
+     "status": "mapped",
+     "provisions": [
+      "Art. 94 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "390",
+     "status": "mapped",
+     "provisions": [
+      "Art. 94 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "391",
+     "status": "mapped",
+     "provisions": [
+      "Art. 94 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "392",
+     "status": "mapped",
+     "provisions": [
+      "Art. 95 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "393",
+     "status": "mapped",
+     "provisions": [
+      "Art. 96 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "394",
+     "status": "mapped",
+     "provisions": [
+      "Art. 96 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "395",
+     "status": "mapped",
+     "provisions": [
+      "Art. 96 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "396",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "397",
+     "status": "mapped",
+     "provisions": [
+      "Art. 97 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "398",
+     "status": "mapped",
+     "provisions": [
+      "Art. 98 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "399",
+     "status": "mapped",
+     "provisions": [
+      "Art. 99 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "400",
+     "status": "mapped",
+     "provisions": [
+      "Art. 100 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "401",
+     "status": "mapped",
+     "provisions": [
+      "Art. 100 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "402",
+     "status": "mapped",
+     "provisions": [
+      "Art. 101 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "403",
+     "status": "mapped",
+     "provisions": [
+      "Art. 102 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "404",
+     "status": "mapped",
+     "provisions": [
+      "Art. 102 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "405",
+     "status": "mapped",
+     "provisions": [
+      "Art. 103 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "406",
+     "status": "mapped",
+     "provisions": [
+      "Art. 103 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "407",
+     "status": "mapped",
+     "provisions": [
+      "Art. 103 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "408",
+     "status": "mapped",
+     "provisions": [
+      "Art. 103 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "409",
+     "status": "mapped",
+     "provisions": [
+      "Art. 103 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "410",
+     "status": "mapped",
+     "provisions": [
+      "Art. 103 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "411",
+     "status": "mapped",
+     "provisions": [
+      "Art. 104 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "412",
+     "status": "mapped",
+     "provisions": [
+      "Art. 105 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "413",
+     "status": "mapped",
+     "provisions": [
+      "Art. 105 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "414",
+     "status": "mapped",
+     "provisions": [
+      "Art. 105 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "415",
+     "status": "mapped",
+     "provisions": [
+      "Art. 105 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "416",
+     "status": "mapped",
+     "provisions": [
+      "Art. 105 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "417",
+     "status": "mapped",
+     "provisions": [
+      "Art. 105 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "418",
+     "status": "mapped",
+     "provisions": [
+      "Art. 105 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "419",
+     "status": "mapped",
+     "provisions": [
+      "Art. 107 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "420",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "421",
+     "status": "mapped",
+     "provisions": [
+      "Art. 108 LiqV-FINMA"
+     ]
+    },
+    {
+     "rz": "422",
+     "status": "mapped",
+     "provisions": [
+      "Art. 109 LiqV-FINMA"
+     ]
+    }
+   ],
+   "counts": {
+    "mapped": 392,
+    "repealed": 8,
+    "notCarried": 86
+   },
+   "notCarried": [
+    "1",
+    "6",
+    "8",
+    "8.1",
+    "9",
+    "10",
+    "12",
+    "31",
+    "33",
+    "36",
+    "37",
+    "38",
+    "43",
+    "44",
+    "46",
+    "51",
+    "63",
+    "64",
+    "65",
+    "66",
+    "67",
+    "68",
+    "70",
+    "72",
+    "74",
+    "75",
+    "82",
+    "86",
+    "103",
+    "111",
+    "113",
+    "114",
+    "130",
+    "132",
+    "166.1",
+    "168",
+    "171",
+    "172",
+    "192",
+    "193",
+    "199.1",
+    "199.3",
+    "199.4",
+    "199.5",
+    "199.6",
+    "206",
+    "207",
+    "208",
+    "213",
+    "226",
+    "226.1",
+    "236",
+    "238",
+    "242",
+    "245.7",
+    "259",
+    "260",
+    "261",
+    "282",
+    "283",
+    "284",
+    "285",
+    "299",
+    "311",
+    "314.2",
+    "314.3",
+    "325.1",
+    "325.2",
+    "326",
+    "328",
+    "329",
+    "330",
+    "331",
+    "332",
+    "334",
+    "335",
+    "340",
+    "341",
+    "341.1",
+    "344",
+    "348",
+    "363",
+    "366",
+    "368",
+    "396",
+    "420"
+   ]
+  },
+  {
+   "id": "2019/01",
+   "by": "RVV-FINMA",
+   "margins": [
+    {
+     "rz": "1",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "2",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "3",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "4",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "5",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "6",
+     "status": "mapped",
+     "provisions": [
+      "Art. 1 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "7",
+     "status": "mapped",
+     "provisions": [
+      "Art. 1 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "8",
+     "status": "mapped",
+     "provisions": [
+      "Art. 1 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "9",
+     "status": "mapped",
+     "provisions": [
+      "Art. 1 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "10",
+     "status": "mapped",
+     "provisions": [
+      "Art. 1 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "11",
+     "status": "mapped",
+     "provisions": [
+      "Art. 2 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "12",
+     "status": "mapped",
+     "provisions": [
+      "Art. 2 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "13",
+     "status": "mapped",
+     "provisions": [
+      "Art. 2 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "14",
+     "status": "mapped",
+     "provisions": [
+      "Art. 2 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "15",
+     "status": "mapped",
+     "provisions": [
+      "Art. 2 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "16",
+     "status": "mapped",
+     "provisions": [
+      "Art. 2 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "17",
+     "status": "mapped",
+     "provisions": [
+      "Art. 2 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "18",
+     "status": "mapped",
+     "provisions": [
+      "Art. 2 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "19",
+     "status": "mapped",
+     "provisions": [
+      "Art. 3 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "20",
+     "status": "mapped",
+     "provisions": [
+      "Art. 1 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "21",
+     "status": "mapped",
+     "provisions": [
+      "Art. 7 RVV-FINMA",
+      "Art. 9 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "22",
+     "status": "mapped",
+     "provisions": [
+      "Art. 7 RVV-FINMA",
+      "Art. 8 RVV-FINMA",
+      "Art. 9 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "23",
+     "status": "mapped",
+     "provisions": [
+      "Art. 7 RVV-FINMA",
+      "Art. 8 RVV-FINMA",
+      "Art. 9 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "24",
+     "status": "mapped",
+     "provisions": [
+      "Art. 7 RVV-FINMA",
+      "Art. 8 RVV-FINMA",
+      "Art. 9 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "25",
+     "status": "mapped",
+     "provisions": [
+      "Art. 7 RVV-FINMA",
+      "Art. 8 RVV-FINMA",
+      "Art. 9 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "26",
+     "status": "mapped",
+     "provisions": [
+      "Art. 7 RVV-FINMA",
+      "Art. 9 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "27",
+     "status": "mapped",
+     "provisions": [
+      "Art. 11 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "28",
+     "status": "mapped",
+     "provisions": [
+      "Art. 12 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "29",
+     "status": "mapped",
+     "provisions": [
+      "Art. 12 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "30",
+     "status": "mapped",
+     "provisions": [
+      "Art. 12 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "31",
+     "status": "mapped",
+     "provisions": [
+      "Art. 12 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "32",
+     "status": "mapped",
+     "provisions": [
+      "Art. 12 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "33",
+     "status": "mapped",
+     "provisions": [
+      "Art. 13 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "34",
+     "status": "mapped",
+     "provisions": [
+      "Art. 13 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "35",
+     "status": "mapped",
+     "provisions": [
+      "Art. 13 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "36",
+     "status": "mapped",
+     "provisions": [
+      "Art. 13 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "37",
+     "status": "mapped",
+     "provisions": [
+      "Art. 13 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "38",
+     "status": "mapped",
+     "provisions": [
+      "Art. 13 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "39",
+     "status": "mapped",
+     "provisions": [
+      "Art. 14 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "40",
+     "status": "mapped",
+     "provisions": [
+      "Art. 14 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "41",
+     "status": "mapped",
+     "provisions": [
+      "Art. 14 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "42",
+     "status": "mapped",
+     "provisions": [
+      "Art. 14 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "43",
+     "status": "mapped",
+     "provisions": [
+      "Art. 14 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "44",
+     "status": "mapped",
+     "provisions": [
+      "Art. 14 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "45",
+     "status": "mapped",
+     "provisions": [
+      "Art. 11 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "46",
+     "status": "mapped",
+     "provisions": [
+      "Art. 15 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "47",
+     "status": "mapped",
+     "provisions": [
+      "Art. 15 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "48",
+     "status": "mapped",
+     "provisions": [
+      "Art. 15 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "49",
+     "status": "mapped",
+     "provisions": [
+      "Art. 15 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "50",
+     "status": "mapped",
+     "provisions": [
+      "Art. 15 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "51",
+     "status": "mapped",
+     "provisions": [
+      "Art. 16 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "52",
+     "status": "mapped",
+     "provisions": [
+      "Art. 17 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "53",
+     "status": "mapped",
+     "provisions": [
+      "Art. 17 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "54",
+     "status": "mapped",
+     "provisions": [
+      "Art. 17 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "55",
+     "status": "mapped",
+     "provisions": [
+      "Art. 17 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "56",
+     "status": "mapped",
+     "provisions": [
+      "Art. 17 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "57",
+     "status": "mapped",
+     "provisions": [
+      "Art. 17 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "58",
+     "status": "mapped",
+     "provisions": [
+      "Art. 17 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "59",
+     "status": "mapped",
+     "provisions": [
+      "Art. 17 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "60",
+     "status": "mapped",
+     "provisions": [
+      "Art. 17 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "61",
+     "status": "mapped",
+     "provisions": [
+      "Art. 17 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "62",
+     "status": "mapped",
+     "provisions": [
+      "Art. 17 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "63",
+     "status": "mapped",
+     "provisions": [
+      "Art. 18 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "64",
+     "status": "mapped",
+     "provisions": [
+      "Art. 18 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "65",
+     "status": "mapped",
+     "provisions": [
+      "Art. 19 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "66",
+     "status": "mapped",
+     "provisions": [
+      "Art. 19 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "67",
+     "status": "mapped",
+     "provisions": [
+      "Art. 19 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "68",
+     "status": "mapped",
+     "provisions": [
+      "Art. 19 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "69",
+     "status": "mapped",
+     "provisions": [
+      "Art. 19 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "70",
+     "status": "mapped",
+     "provisions": [
+      "Art. 19 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "71",
+     "status": "mapped",
+     "provisions": [
+      "Art. 20 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "72",
+     "status": "mapped",
+     "provisions": [
+      "Art. 21 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "73",
+     "status": "mapped",
+     "provisions": [
+      "Art. 21 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "74",
+     "status": "mapped",
+     "provisions": [
+      "Art. 21 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "75",
+     "status": "mapped",
+     "provisions": [
+      "Art. 22 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "76",
+     "status": "mapped",
+     "provisions": [
+      "Art. 22 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "77",
+     "status": "mapped",
+     "provisions": [
+      "Art. 22 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "78",
+     "status": "mapped",
+     "provisions": [
+      "Art. 22 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "79",
+     "status": "mapped",
+     "provisions": [
+      "Art. 23 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "80",
+     "status": "mapped",
+     "provisions": [
+      "Art. 24 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "81",
+     "status": "mapped",
+     "provisions": [
+      "Art. 24 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "82",
+     "status": "mapped",
+     "provisions": [
+      "Art. 24 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "83",
+     "status": "mapped",
+     "provisions": [
+      "Art. 24 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "84",
+     "status": "mapped",
+     "provisions": [
+      "Art. 24 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "85",
+     "status": "mapped",
+     "provisions": [
+      "Art. 24 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "86",
+     "status": "mapped",
+     "provisions": [
+      "Art. 24 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "87",
+     "status": "mapped",
+     "provisions": [
+      "Art. 24 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "88",
+     "status": "mapped",
+     "provisions": [
+      "Art. 24 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "89",
+     "status": "mapped",
+     "provisions": [
+      "Art. 24 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "90",
+     "status": "mapped",
+     "provisions": [
+      "Art. 24 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "91",
+     "status": "mapped",
+     "provisions": [
+      "Art. 25 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "92",
+     "status": "mapped",
+     "provisions": [
+      "Art. 25 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "93",
+     "status": "mapped",
+     "provisions": [
+      "Art. 25 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "94",
+     "status": "mapped",
+     "provisions": [
+      "Art. 25 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "95",
+     "status": "mapped",
+     "provisions": [
+      "Art. 27 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "96",
+     "status": "mapped",
+     "provisions": [
+      "Art. 27 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "97",
+     "status": "mapped",
+     "provisions": [
+      "Art. 29 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "98",
+     "status": "mapped",
+     "provisions": [
+      "Art. 29 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "99",
+     "status": "mapped",
+     "provisions": [
+      "Art. 29 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "100",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "101",
+     "status": "notCarried",
+     "provisions": []
+    },
+    {
+     "rz": "102",
+     "status": "mapped",
+     "provisions": [
+      "Art. 28 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "103",
+     "status": "mapped",
+     "provisions": [
+      "Art. 30 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "104",
+     "status": "mapped",
+     "provisions": [
+      "Art. 31 RVV-FINMA"
+     ]
+    },
+    {
+     "rz": "105",
+     "status": "notCarried",
+     "provisions": []
+    }
+   ],
+   "counts": {
+    "mapped": 97,
+    "repealed": 0,
+    "notCarried": 8
+   },
+   "notCarried": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "100",
+    "101",
+    "105"
+   ]
+  }
+ ],
+ "absent": [
+  {
+   "act": "LiqV-FINMA",
+   "art": "82",
+   "circular": "2015/02",
+   "rz": "294.5"
+  },
+  {
+   "act": "LiqV-FINMA",
+   "art": "94",
+   "circular": "2015/02",
+   "rz": "391.1"
+  }
+ ]
+}
