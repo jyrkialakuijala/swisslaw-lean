@@ -92,6 +92,7 @@ import SwissLaw.GwG.RiskCriteria
 import SwissLaw.GwG.Thresholds
 import SwissLaw.KAG.Diversification
 import SwissLaw.KAG.QualifiedInvestors
+import SwissLaw.KAG.RealEstateFunds
 import SwissLaw.KAG.FundTypes
 import SwissLaw.LiqV.RatingTriggers
 import SwissLaw.LiqV.Ratios

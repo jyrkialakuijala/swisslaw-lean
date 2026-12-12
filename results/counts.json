@@ -71,7 +71,7 @@
       "inForce": 813
     },
     "KKV": {
-      "modelled": 14,
+      "modelled": 44,
       "inForce": 961
     },
     "KKV-FINMA": {
@@ -236,9 +236,9 @@
       "mechanicalOnly": 796
     },
     "KKV": {
-      "formalized": 14,
+      "formalized": 44,
       "readForFinding": 0,
-      "mechanicalOnly": 947
+      "mechanicalOnly": 917
     },
     "KKV-FINMA": {
       "formalized": 0,

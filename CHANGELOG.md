@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Real-estate and other funds** (`SwissLaw.KAG.RealEstateFunds`, ROADMAP 53). Reading adopted: a building with at most 20 % commercial income is residential; Art. 86 Abs. 2 gives no figure for it.
+
 **Fund types and investor access** (`SwissLaw.KAG.FundTypes`, ROADMAP 52). New finding KKV-129a-KAG-123: the ordinance relieves offers to opted-out investors under long-term advice of the representative condition, while Art. 123 Abs. 1 KAG still requires a representative for them.
 
 **Securities firms** (`SwissLaw.FINIG.SecuritiesFirms`, ROADMAP 51). New finding FINIV-70a-5-forty: the French text caps subordinated bonds at 40 % of the excess over 1.5 million, while the German and Italian also read as a 40 % weight on the bonds.

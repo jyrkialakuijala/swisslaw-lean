@@ -511,6 +511,7 @@ ingress cites an Art. 128 Abs. 2 KAG that does not exist.
 | `SwissLaw.KAG.QualifiedInvestors` | KAG Art. 10 |
 | `SwissLaw.KAG.FundTypes` | KAG Art. 7, 10, 40, 98, 110, 118a, 120–123 with KKV Art. 5 and 129a: which investors each legal form may take (contractual fund, SICAV, SICAF, KmGK, single-investor fund, L-QIF with and without direct real estate), and when a foreign fund needs approval or a representative |
 | `SwissLaw.KAG.Diversification` | KKV Art. 78, 82, 83: risk spreading of securities funds; at least 16 issuers, 5 for an index fund |
+| `SwissLaw.KAG.RealEstateFunds` | KKV Art. 86–89, 96, 100: residential, mixed and commercial buildings by commercial income, at least ten properties none above 25 %, the caps by asset class and the joint 40 % cap, encumbrance of a third (half for a time) with credit lines counted, and the borrowing, pledging and exposure limits of other funds |
 | `SwissLaw.FINMAG.Levy` | FINMA-GebV Art. 8, 9, 13, 16: hourly rate, surcharge, refund threshold, base levy |
 | `SwissLaw.FINMAG.Supervision` | FINMAG Art. 3, 29–37: supervised persons, measures |
 | `SwissLaw.FINIG.Cascade`, `.Capital` | FINIG Art. 6, 11, 22–24: licence cascade, de minimis, capital |

@@ -3317,6 +3317,56 @@ def KKV : List ArticleNorms := [
       { path := "2/d", kind := .permission, quote := "Im Fondsreglement sind die Emittenten aufgeführt, bei denen mehr als 35 Prozent des Fondsvermögens angelegt werden können, und die entsprechenden Garanten.", modelled := false, models := [] },
       { path := "3", kind := .effect, quote := "Die FINMA erteilt die Bewilligung, wenn dadurch der Schutz der Anlegerinnen und Anleger nicht gefährdet wird.", modelled := false, models := [] },
       { path := "4", kind := .effect, quote := "Die Anlagen nach diesem Artikel sind bei der Einhaltung der Limite von 40 Prozent nach Artikel 78 Absatz 2 nicht zu berücksichtigen.", modelled := true, models := ["SwissLaw.KAG.Diversification"] }] },
+  { art := "86", norms := [
+      { path := "1", kind := .effect, quote := "Die Anlagen von Immobilienfonds oder Immobilien-SICAV sind im Fondsreglement ausdrücklich zu nennen.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Als Grundstücke nach Artikel 59 Absatz 1 Buchstabe a KAG gelten folgende Grundstücke, die gestützt auf die Anmeldung der Fondsleitung, der SICAV oder der von der SICAV beauftragten Fondsleitung …", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "2/a", kind := .effect, quote := "Wohnbauten;", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "2/b", kind := .effect, quote := "Liegenschaften, die ausschliesslich oder zu einem überwiegenden Teil kommerziellen Zwecken dienen; überwiegend ist der kommerzielle Anteil, wenn der Ertrag daraus mindestens 60 Prozent des …", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "2/c", kind := .effect, quote := "Bauten mit gemischter Nutzung, die sowohl Wohn- als auch kommerziellen Zwecken dienen; eine gemischte Nutzung liegt vor, wenn der Ertrag aus dem kommerziellen Anteil mehr als 20 Prozent, aber weniger …", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "2/d", kind := .effect, quote := "Stockwerkeigentum;", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "2/e", kind := .effect, quote := "Bauland (inkl. Abbruchobjekte) und angefangene Bauten;", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "2/f", kind := .effect, quote := "Baurechtsgrundstücke.", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "2bis", kind := .duty, quote := "Die Grundstücke sind auf den Namen der Fondsleitung oder der SICAV unter Anmerkung der Zugehörigkeit zum Immobilienfonds im Grundbuch eingetragen. Hat der Immobilienfonds oder die SICAV, auf dessen …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Als weitere Anlagen sind zulässig:", modelled := false, models := [] },
+      { path := "3/a", kind := .effect, quote := "Schuldbriefe oder andere vertragliche Grundpfandrechte;", modelled := false, models := [] },
+      { path := "3/b", kind := .effect, quote := "Beteiligungen an und Forderungen gegen Immobiliengesellschaften nach Artikel 59 Absatz 1 Buchstabe b KAG;", modelled := false, models := [] },
+      { path := "3/c", kind := .effect, quote := "Anteile an anderen Immobilienfonds (einschliesslich Real Estate Investment Trusts) sowie Immobilieninvestmentgesellschaften und -zertifikate, die an einer Börse oder an einem anderen geregelten, dem …", modelled := false, models := [] },
+      { path := "3/d", kind := .effect, quote := "ausländische Immobilienwerte gemäss Artikel 59 Absatz 1 Buchstabe d KAG.", modelled := false, models := [] },
+      { path := "3bis", kind := .effect, quote := "Absatz 2bis gilt für Schuldbriefe und andere vertragliche Grundpfandrechte sinngemäss.", modelled := false, models := [] },
+      { path := "4", kind := .duty, quote := "Unbebaute Grundstücke eines Immobilienfonds müssen erschlossen und für eine umgehende Überbauung geeignet sein sowie über eine rechtskräftige Baubewilligung für deren Überbauung verfügen. Mit der …", modelled := false, models := [] }] },
+  { art := "87", norms := [
+      { path := "1", kind := .fiction, quote := "Immobilienfonds müssen ihre Anlagen auf mindestens zehn Grundstücke verteilen. Siedlungen, die nach den gleichen baulichen Grundsätzen erstellt worden sind, sowie aneinander grenzende Parzellen …", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "2", kind := .prohibition, quote := "Der Verkehrswert eines Grundstückes darf nicht mehr als 25 Prozent des Fondsvermögens betragen.", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "3", kind := .effect, quote := "Es gelten folgende Anlagebeschränkungen bezogen auf das Fondsvermögen:", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "3/a", kind := .effect, quote := "Bauland, einschliesslich Abbruchobjekte, und angefangene Bauten bis höchstens 30 Prozent;", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "3/b", kind := .effect, quote := "Baurechtsgrundstücke bis höchstens 30 Prozent;", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "3/c", kind := .effect, quote := "Schuldbriefe und andere vertragliche Grundpfandrechte bis höchstens 10 Prozent;", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "3/d", kind := .effect, quote := "Anteile an anderen Immobilienfonds und Immobilieninvestmentgesellschaften nach Artikel 86 Absatz 3 Buchstabe c bis höchstens 25 Prozent.", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "4", kind := .permission, quote := "Die Anlagen nach Absatz 3 Buchstaben a und b dürfen zusammen höchstens 40 Prozent des Fondsvermögens betragen.", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "5", kind := .power, quote := "Die FINMA kann in begründeten Einzelfällen Abweichungen zulassen.", modelled := false, models := [] }] },
+  { art := "89", norms := [
+      { path := "1", kind := .effect, quote := "Als Verbindlichkeiten gelten aufgenommene Kredite, Verpflichtungen aus dem Geschäftsgang sowie sämtliche Verpflichtungen aus gekündigten Anteilen.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Als kurzfristige festverzinsliche Effekten gelten Forderungsrechte mit einer Laufzeit oder Restlaufzeit bis zu zwölf Monaten.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Als kurzfristig verfügbare Mittel gelten Kasse, Post- und Bankguthaben auf Sicht und Zeit mit Laufzeiten bis zu zwölf Monaten sowie fest zugesagte Kreditlimiten einer Bank bis zu 10 Prozent des …", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] }] },
+  { art := "96", norms := [
+      { path := "1", kind := .prohibition, quote := "Bei der Verpfändung der Grundstücke und der Sicherungsübereignung der Pfandrechte nach Artikel 65 Absatz 2 KAG darf die Belastung aller Grundstücke im Durchschnitt nicht mehr als ein Drittel des …", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "1bis", kind := .permission, quote := "Zur Wahrung der Liquidität kann die Belastung vorübergehend und ausnahmsweise auf die Hälfte des Verkehrswertes erhöht werden, sofern:", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "1bis/a", kind := .permission, quote := "das Fondsreglement dies vorsieht; und", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "1bis/b", kind := .permission, quote := "die Interessen der Anlegerinnen und Anleger gewahrt bleiben.", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "1ter", kind := .effect, quote := "Die Prüfgesellschaft nimmt im Rahmen der Prüfung des Immobilienfonds zu den Voraussetzungen gemäss Absatz 1bis Stellung.", modelled := false, models := [] },
+      { path := "2", kind := .duty, quote := "Lassen die Fondsleitung und die SICAV Bauten erstellen oder führen sie Gebäudesanierungen durch, so dürfen sie für die Zeit der Vorbereitung, des Baus oder der Gebäudesanierung der Ertragsrechnung …", modelled := false, models := [] }] },
+  { art := "100", norms := [
+      { path := "1", kind := .permission, quote := "Übrige Fonds für traditionelle Anlagen dürfen:", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "1/a", kind := .permission, quote := "Kredite in der Höhe von höchstens 25 Prozent des Nettofondsvermögens aufnehmen;", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "1/b", kind := .permission, quote := "höchstens 60 Prozent des Nettofondsvermögens verpfänden oder zur Sicherung übereignen;", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "1/c", kind := .permission, quote := "ein Gesamtengagement von höchstens 225 Prozent des Nettofondsvermögens eingehen;", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "1/d", kind := .permission, quote := "Leerverkäufe tätigen.", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "2", kind := .permission, quote := "Übrige Fonds für alternative Anlagen dürfen:", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "2/a", kind := .permission, quote := "Kredite in der Höhe von höchstens 50 Prozent des Nettofondsvermögens aufnehmen;", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "2/b", kind := .permission, quote := "höchstens 100 Prozent des Nettofondsvermögens verpfänden oder zur Sicherung übereignen;", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "2/c", kind := .permission, quote := "ein Gesamtengagement von höchstens 600 Prozent des Nettofondsvermögens eingehen;", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "2/d", kind := .permission, quote := "Leerverkäufe tätigen.", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "3", kind := .effect, quote := "Das Fondsreglement nennt die Anlagebeschränkungen ausdrücklich. Es regelt zudem Art und Höhe der zulässigen Leerverkäufe.", modelled := false, models := [] }] },
   { art := "129a", norms := [
       { path := "", kind := .duty, quote := "Ausländische kollektive Kapitalanlagen, die qualifizierten Anlegerinnen und Anlegern nach Artikel 5 Absatz 1 des Finanzdienstleistungsgesetzes vom 15. Juni 2018 (FIDLEG) im Rahmen eines auf Dauer …", modelled := true, models := ["SwissLaw.KAG.FundTypes"] }] }
 ]
@@ -3324,8 +3374,8 @@ def KKV : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem KKV_covers : covers KKV.act KKV = true := by decide +kernel
 
-/-- 14 of the 25 entries are read by a formal model. -/
-theorem KKV_modelled : modelledCount KKV = 14 ∧ normCount KKV = 25 := by decide +kernel
+/-- 44 of the 70 entries are read by a formal model. -/
+theorem KKV_modelled : modelledCount KKV = 44 ∧ normCount KKV = 70 := by decide +kernel
 
 /-- Relations the KKV states between its provisions. -/
 def KKVOverrides : List Override := [

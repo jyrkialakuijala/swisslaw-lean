@@ -831,6 +831,16 @@
   "review": "not reviewed"
  },
  {
+  "module": "SwissLaw.KAG.RealEstateFunds",
+  "declaration": "SwissLaw.KAG.RealEstateFunds.classify",
+  "line": 36,
+  "provisions": [
+   "KKV Art. 86 Abs. 2 Bst. b–c"
+  ],
+  "reading": "Reading adopted: a building with at most 20 % commercial income is residential (Bst. a), the text gives no figure for it.",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.LiqV.ForeignCurrency",
   "declaration": "SwissLaw.LiqV.Fx.creditForChf",
   "line": 139,
