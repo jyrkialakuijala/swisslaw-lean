@@ -63,7 +63,7 @@
       "inForce": 600
     },
     "FinfraG": {
-      "modelled": 138,
+      "modelled": 151,
       "inForce": 770
     },
     "FinfraV": {
@@ -226,9 +226,9 @@
       "mechanicalOnly": 568
     },
     "FinfraG": {
-      "formalized": 138,
+      "formalized": 151,
       "readForFinding": 0,
-      "mechanicalOnly": 632
+      "mechanicalOnly": 619
     },
     "FinfraV": {
       "formalized": 24,
@@ -384,8 +384,8 @@
     ],
     "crossNew": 0,
     "circularsNew": 0,
-    "formalizedGone": 0,
-    "formalizedChanged": 0,
+    "formalizedGone": 5,
+    "formalizedChanged": 5,
     "formalizedChangedAhead": 0,
     "tasks": {
       "clauses": 145,

@@ -54,8 +54,75 @@
  "crossFixed": [],
  "circularsRepealed": [],
  "circularsNew": [],
- "formalizedGone": [],
- "formalizedChanged": [],
+ "formalizedGone": [
+  {
+   "act": "FinfraG",
+   "art": "41a",
+   "path": "1",
+   "module": "SwissLaw/FinfraG/ForeignVenues.lean"
+  },
+  {
+   "act": "FinfraG",
+   "art": "41a",
+   "path": "2",
+   "module": "SwissLaw/FinfraG/ForeignVenues.lean"
+  },
+  {
+   "act": "FinfraG",
+   "art": "41a",
+   "path": "3",
+   "module": "SwissLaw/FinfraG/ForeignVenues.lean"
+  },
+  {
+   "act": "FinfraG",
+   "art": "41b",
+   "path": "1",
+   "module": "SwissLaw/FinfraG/ForeignVenues.lean"
+  },
+  {
+   "act": "FinfraG",
+   "art": "41c",
+   "path": "2",
+   "module": "SwissLaw/FinfraG/ForeignVenues.lean"
+  }
+ ],
+ "formalizedChanged": [
+  {
+   "act": "FinfraG",
+   "art": "41a",
+   "path": "1",
+   "module": "SwissLaw/FinfraG/ForeignVenues.lean",
+   "formalizedAhead": false
+  },
+  {
+   "act": "FinfraG",
+   "art": "41a",
+   "path": "2",
+   "module": "SwissLaw/FinfraG/ForeignVenues.lean",
+   "formalizedAhead": false
+  },
+  {
+   "act": "FinfraG",
+   "art": "41a",
+   "path": "3",
+   "module": "SwissLaw/FinfraG/ForeignVenues.lean",
+   "formalizedAhead": false
+  },
+  {
+   "act": "FinfraG",
+   "art": "41b",
+   "path": "1",
+   "module": "SwissLaw/FinfraG/ForeignVenues.lean",
+   "formalizedAhead": false
+  },
+  {
+   "act": "FinfraG",
+   "art": "41c",
+   "path": "2",
+   "module": "SwissLaw/FinfraG/ForeignVenues.lean",
+   "formalizedAhead": false
+  }
+ ],
  "formalizedAhead": {
   "ERV": [
    [
@@ -70,9 +137,22 @@
     "66",
     "6"
    ]
+  ],
+  "FinfraG": [
+   [
+    "41",
+    "1"
+   ]
   ]
  },
- "quotesChanged": [],
+ "quotesChanged": [
+  {
+   "act": "FinfraG",
+   "module": "SwissLaw/FinfraG/ForeignVenues.lean",
+   "line": 82,
+   "quote": "eine ausländische Börse"
+  }
+ ],
  "tasks": {
   "now": {
    "clauses": 144,

@@ -3100,6 +3100,35 @@ def FinfraG : List ArticleNorms := [
       { path := "3", kind := .permission, quote := "Der Handelsplatz kann weitere Einrichtungen als Teilnehmer zulassen, wenn er sicherstellt, dass sie gleichwertige technische und operative Voraussetzungen erfüllen wie Wertpapierhäuser, und diese …", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
       { path := "3/a", kind := .permission, quote := "öffentliche Aufgaben wahrnehmen und für die Wahrnehmung dieser Aufgaben auf eine Teilnahme angewiesen sind; und", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
       { path := "3/b", kind := .permission, quote := "über eine professionelle Tresorerie verfügen.", modelled := true, models := ["SwissLaw.FinfraG.Venues"] }] },
+  { art := "41", norms := [
+      { path := "1", kind := .effect, quote := "Handelsplätze mit Sitz im Ausland haben die Anerkennung der FINMA einzuholen, bevor sie von der FINMA beaufsichtigten Schweizer Teilnehmern direkten Zugang zu ihren Einrichtungen gewähren.", modelled := true, models := ["SwissLaw.FinfraG.ForeignVenues"] },
+      { path := "2", kind := .effect, quote := "Die FINMA erteilt die Anerkennung, wenn:", modelled := false, models := [] },
+      { path := "2/a", kind := .effect, quote := "der ausländische Handelsplatz einer angemessenen Regulierung und Aufsicht untersteht; und", modelled := false, models := [] },
+      { path := "2/b", kind := .effect, quote := "die zuständigen ausländischen Aufsichtsbehörden:", modelled := false, models := [] },
+      { path := "2/b/1", kind := .effect, quote := "keine Einwände gegen die grenzüberschreitende Tätigkeit des ausländischen Handelsplatzes erheben,", modelled := false, models := [] },
+      { path := "2/b/2", kind := .effect, quote := "zusichern, dass sie die FINMA benachrichtigen, wenn sie bei Schweizer Teilnehmern Gesetzesverletzungen oder sonstige Missstände feststellen, und", modelled := false, models := [] },
+      { path := "2/b/3", kind := .effect, quote := "der FINMA Amtshilfe leisten.", modelled := false, models := [] },
+      { path := "3", kind := .fiction, quote := "Ein ausländischer Handelsplatz gilt als anerkannt, wenn die FINMA feststellt, dass:", modelled := false, models := [] },
+      { path := "3/a", kind := .fiction, quote := "der Staat, in dem der Handelsplatz seinen Sitz hat, seine Handelsplätze angemessen reguliert und beaufsichtigt; und", modelled := false, models := [] },
+      { path := "3/b", kind := .fiction, quote := "die Voraussetzungen nach Absatz 2 Buchstabe b erfüllt sind.", modelled := false, models := [] },
+      { path := "4", kind := .power, quote := "Die FINMA kann die Anerkennung verweigern, wenn der Staat, in dem der ausländische Handelsplatz seinen Sitz hat, den Schweizer Handelsplätzen weder tatsächlichen Zugang zu seinen Märkten gewährt noch …", modelled := false, models := [] }] },
+  { art := "41a", norms := [
+      { path := "1", kind := .effect, quote := "Handelsplätze mit Sitz im Ausland bedürfen vorgängig einer Anerkennung der FINMA, wenn:", modelled := true, models := ["SwissLaw.FinfraG.ForeignVenues"] },
+      { path := "1/a", kind := .effect, quote := "an ihnen Beteiligungspapiere von Gesellschaften mit Sitz in der Schweiz gehandelt werden oder sie den Handel mit solchen Beteiligungspapieren anderweitig ermöglichen; und", modelled := true, models := ["SwissLaw.FinfraG.ForeignVenues"] },
+      { path := "1/b", kind := .effect, quote := "die Beteiligungspapiere nach Buchstabe a an einer Börse in der Schweiz kotiert sind oder an einem Schweizer Handelsplatz gehandelt werden.", modelled := true, models := ["SwissLaw.FinfraG.ForeignVenues"] },
+      { path := "2", kind := .effect, quote := "Keine Anerkennung benötigt eine ausländische Börse für den Handel mit Beteiligungspapieren:", modelled := true, models := ["SwissLaw.FinfraG.ForeignVenues"] },
+      { path := "2/a", kind := .effect, quote := "die mit einem vor dem 30. November 2018 erteilten ausdrücklichen Einverständnis von deren Emittent an der betreffenden Börse kotiert oder zum Handel zugelassen sind;", modelled := true, models := ["SwissLaw.FinfraG.ForeignVenues"] },
+      { path := "2/b", kind := .effect, quote := "die an der betreffenden Börse vor dem 30. November 2018 kotiert oder zum Handel zugelassen wurden; und", modelled := true, models := ["SwissLaw.FinfraG.ForeignVenues"] },
+      { path := "2/c", kind := .effect, quote := "deren Emittent an der betreffenden Börse die mit der Kotierung oder Zulassung zum Handel verbundenen Pflichten übernimmt.", modelled := true, models := ["SwissLaw.FinfraG.ForeignVenues"] },
+      { path := "3", kind := .effect, quote := "Die Anerkennung fällt dahin, sobald der Handelsplatz seinen Sitz in einer Jurisdiktion nach Artikel 41c Absatz 2 hat.", modelled := true, models := ["SwissLaw.FinfraG.ForeignVenues"] }] },
+  { art := "41b", norms := [
+      { path := "1", kind := .procedure, quote := "Die FINMA erteilt die Anerkennung auf Gesuch hin, wenn der ausländische Handelsplatz:", modelled := true, models := ["SwissLaw.FinfraG.ForeignVenues"] },
+      { path := "1/a", kind := .procedure, quote := "einer angemessenen Regulierung und Aufsicht untersteht; und", modelled := true, models := ["SwissLaw.FinfraG.ForeignVenues"] },
+      { path := "1/b", kind := .procedure, quote := "seinen Sitz nicht in einer Jurisdiktion hat, die ihre Marktteilnehmer im Handel mit Beteiligungspapieren von Gesellschaften mit Sitz in der Schweiz an Schweizer Handelsplätzen einschränkt und damit …", modelled := true, models := ["SwissLaw.FinfraG.ForeignVenues"] },
+      { path := "2", kind := .permission, quote := "Sie kann einen ausländischen Handelsplatz auch ohne Gesuch anerkennen, wenn er die Anforderungen nach Absatz 1 erfüllt.", modelled := false, models := [] }] },
+  { art := "41c", norms := [
+      { path := "1", kind := .effect, quote := "Die FINMA publiziert eine Liste der anerkannten ausländischen Handelsplätze.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Der Bundesrat publiziert eine Liste der Jurisdiktionen nach Artikel 41b Absatz 1 Buchstabe b.", modelled := true, models := ["SwissLaw.FinfraG.ForeignVenues"] }] },
   { art := "42", norms := [
       { path := "a", kind := .effect, quote := "multilateralen Handel von Effekten oder anderen Finanzinstrumenten, die den Austausch von Angeboten sowie den Vertragsabschluss nach diskretionären Regeln bezweckt;", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
       { path := "b", kind := .effect, quote := "multilateralen Handel von Finanzinstrumenten, die keine Effekten sind, die den Austausch von Angeboten sowie den Vertragsabschluss nach nichtdiskretionären Regeln bezweckt;", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
@@ -3295,8 +3324,8 @@ def FinfraG : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem FinfraG_covers : covers FinfraG.act FinfraG = true := by decide +kernel
 
-/-- 138 of the 214 entries are read by a formal model. -/
-theorem FinfraG_modelled : modelledCount FinfraG = 138 ∧ normCount FinfraG = 214 := by decide +kernel
+/-- 151 of the 239 entries are read by a formal model. -/
+theorem FinfraG_modelled : modelledCount FinfraG = 151 ∧ normCount FinfraG = 239 := by decide +kernel
 
 /-- The rules of the FinfraV articles the meaning layer cites. -/
 def FinfraV : List ArticleNorms := [
