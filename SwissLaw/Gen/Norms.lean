@@ -2098,6 +2098,16 @@ theorem LiqV_overrides : badOverrides LiqV.act LiqVOverrides = [] := by decide +
 
 /-- The rules of the GwG articles the meaning layer cites. -/
 def GwG : List ArticleNorms := [
+  { art := "2a", norms := [
+      { path := "1", kind := .definition, quote := "Als politisch exponierte Person im Sinne dieses Gesetzes gelten:", modelled := true, models := ["SwissLaw.GwG.RiskCriteria"] },
+      { path := "1/a", kind := .definition, quote := "Personen, die im Ausland mit führenden öffentlichen Funktionen betraut sind oder waren, insbesondere Staats- und Regierungschefinnen und ‑chefs, hohe Politikerinnen und Politiker auf nationaler …", modelled := true, models := ["SwissLaw.GwG.RiskCriteria"] },
+      { path := "1/b", kind := .definition, quote := "Personen, die in der Schweiz auf nationaler Ebene mit führenden öffentlichen Funktionen in Politik, Verwaltung, Militär und Justiz betraut sind oder waren sowie Mitglieder des Verwaltungsrates oder …", modelled := true, models := ["SwissLaw.GwG.RiskCriteria"] },
+      { path := "1/c", kind := .definition, quote := "Personen, die in zwischenstaatlichen Organisationen und in internationalen Sportverbänden mit führender Funktion betraut sind oder waren, insbesondere Generalsekretärinnen und Generalsekretäre, …", modelled := true, models := ["SwissLaw.GwG.RiskCriteria"] },
+      { path := "2", kind := .effect, quote := "Als politisch exponierten Personen nahestehend gelten natürliche Personen, die Personen nach Absatz 1 aus familiären, persönlichen oder geschäftlichen Gründen erkennbar nahestehen.", modelled := true, models := ["SwissLaw.GwG.RiskCriteria"] },
+      { path := "3", kind := .effect, quote := "Als wirtschaftlich berechtigte Personen einer operativ tätigen juristischen Person gelten die natürlichen Personen, welche die juristische Person letztendlich dadurch kontrollieren, dass sie direkt …", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Inländische politisch exponierte Personen gelten 18 Monate nach Aufgabe der Funktion nicht mehr als politisch exponiert im Sinne dieses Gesetzes. Die allgemeinen Sorgfaltspflichten der …", modelled := true, models := ["SwissLaw.GwG.RiskCriteria"] },
+      { path := "5", kind := .effect, quote := "Als internationale Sportverbände im Sinne von Absatz 1 Buchstabe c gelten das Internationale Olympische Komitee sowie die von ihm anerkannten nichtstaatlichen Organisationen, die auf globaler Ebene …", modelled := false, models := [] },
+      { path := "6", kind := .effect, quote := "Nicht operative Rechtseinheiten sind juristische Personen, Gesellschaften, Anstalten, Stiftungen, Trusts, Treuhandunternehmen und ähnliche Verbindungen, die nicht zum Zweck des Betriebs oder der …", modelled := false, models := [] }] },
   { art := "3", norms := [
       { path := "1", kind := .duty, quote := "Der Finanzintermediär muss bei der Aufnahme von Geschäftsbeziehungen die Vertragspartei aufgrund eines beweiskräftigen Dokumentes identifizieren. Handelt es sich bei der Vertragspartei um eine …", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] },
       { path := "2", kind := .effect, quote := "Bei Kassageschäften mit einer nicht bereits identifizierten Vertragspartei besteht die Pflicht zur Identifizierung nur, wenn eine oder mehrere Transaktionen, die miteinander verbunden erscheinen, …", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] },
@@ -2118,8 +2128,8 @@ def GwG : List ArticleNorms := [
       { path := "2/b", kind := .duty, quote := "Anhaltspunkte vorliegen, dass Vermögenswerte aus einem Verbrechen oder aus einem qualifizierten Steuervergehen nach Artikel 305bis Ziffer 1bis StGB herrühren, der Verfügungsmacht einer kriminellen …", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] },
       { path := "2/c", kind := .duty, quote := "die Transaktion oder die Geschäftsbeziehung mit einem erhöhten Risiko behaftet ist;", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] },
       { path := "2/d", kind := .duty, quote := "die Daten einer Vertragspartei, einer wirtschaftlich berechtigten oder einer zeichnungsberechtigten Person einer Geschäftsbeziehung oder einer Transaktion mit den Daten übereinstimmen, die dem …", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] },
-      { path := "3", kind := .effect, quote := "Geschäftsbeziehungen zu ausländischen politisch exponierten Personen sowie zu ihnen nahestehenden Personen im Sinne von Artikel 2a Absatz 2 gelten in jedem Fall als Geschäftsbeziehung mit erhöhtem …", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] },
-      { path := "4", kind := .effect, quote := "Geschäftsbeziehungen zu inländischen politisch exponierten Personen und politisch exponierten Personen bei internationalen Organisationen sowie zu ihnen nahestehenden Personen im Sinne von Artikel 2a …", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] }] },
+      { path := "3", kind := .effect, quote := "Geschäftsbeziehungen zu ausländischen politisch exponierten Personen sowie zu ihnen nahestehenden Personen im Sinne von Artikel 2a Absatz 2 gelten in jedem Fall als Geschäftsbeziehung mit erhöhtem …", modelled := true, models := ["SwissLaw.GwG.DueDiligence", "SwissLaw.GwG.RiskCriteria"] },
+      { path := "4", kind := .effect, quote := "Geschäftsbeziehungen zu inländischen politisch exponierten Personen und politisch exponierten Personen bei internationalen Organisationen sowie zu ihnen nahestehenden Personen im Sinne von Artikel 2a …", modelled := true, models := ["SwissLaw.GwG.DueDiligence", "SwissLaw.GwG.RiskCriteria"] }] },
   { art := "7", norms := [
       { path := "1", kind := .duty, quote := "Der Finanzintermediär muss über die getätigten Transaktionen und über die nach diesem Gesetz erforderlichen Abklärungen Belege so erstellen, dass fachkundige Dritte sich ein zuverlässiges Urteil über …", modelled := false, models := [] },
       { path := "1bis", kind := .effect, quote := "Er überprüft die erforderlichen Belege periodisch auf ihre Aktualität und aktualisiert sie bei Bedarf. Die Periodizität, der Umfang und die Art der Überprüfung und der Aktualisierung richten sich …", modelled := false, models := [] },
@@ -2183,8 +2193,8 @@ def GwG : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem GwG_covers : covers GwG.act GwG = true := by decide +kernel
 
-/-- 45 of the 70 entries are read by a formal model. -/
-theorem GwG_modelled : modelledCount GwG = 45 ∧ normCount GwG = 70 := by decide +kernel
+/-- 51 of the 79 entries are read by a formal model. -/
+theorem GwG_modelled : modelledCount GwG = 51 ∧ normCount GwG = 79 := by decide +kernel
 
 /-- Relations the GwG states between its provisions. -/
 def GwGOverrides : List Override := [
@@ -2246,44 +2256,44 @@ def GwV_FINMA : List ArticleNorms := [
       { path := "h", kind := .definition, quote := "Verwalter von Kollektivvermögen: Verwalter von Kollektivvermögen nach Artikel 2 Absatz 1 Buchstabe c des Finanzinstitutsgesetzes vom 15. Juni 2018 (FINIG) in Verbindung mit Artikel 2 Absatz 2 …", modelled := false, models := [] }] },
   { art := "13", norms := [
       { path := "1", kind := .effect, quote := "Der Finanzintermediär entwickelt Kriterien, die auf Geschäftsbeziehungen mit erhöhten Risiken hinweisen.", modelled := false, models := [] },
-      { path := "2", kind := .effect, quote := "Als Kriterien kommen je nach Geschäftsaktivität des Finanzintermediärs insbesondere in Frage:", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] },
-      { path := "2/a", kind := .effect, quote := "Sitz oder Wohnsitz der Vertragspartei, der Kontrollinhaberin, des Kontrollinhabers oder der an Vermögenswerten wirtschaftlich berechtigten Person, namentlich Ansässigkeit in einem von der Financial …", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] },
-      { path := "2/b", kind := .effect, quote := "Art und Ort der Geschäftstätigkeit der Vertragspartei oder der an Vermögenswerten wirtschaftlich berechtigten Person, namentlich bei Geschäftstätigkeit in einem von der FATF als «High Risk» oder …", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] },
-      { path := "2/c", kind := .effect, quote := "Fehlen eines persönlichen Kontakts zur Vertragspartei sowie zur wirtschaftlich berechtigten Person;", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] },
-      { path := "2/d", kind := .effect, quote := "Art der verlangten Dienstleistungen oder Produkte;", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] },
-      { path := "2/e", kind := .effect, quote := "Höhe der eingebrachten Vermögenswerte;", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] },
-      { path := "2/f", kind := .effect, quote := "Höhe der Zu- und Abflüsse von Vermögenswerten;", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] },
-      { path := "2/g", kind := .effect, quote := "Herkunfts- oder Zielland häufiger Zahlungen, namentlich Zahlungen aus einem oder in ein Land, das von der FATF als «High Risk» oder nicht kooperativ betrachtet wird;", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] },
-      { path := "2/h", kind := .effect, quote := "Komplexität der Strukturen, insbesondere durch die Verwendung von mehreren Sitzgesellschaften oder von einer Sitzgesellschaft mit fiduziarischen Aktionären, in einer intransparenten Jurisdiktion, …", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] },
-      { path := "2/i", kind := .effect, quote := "häufige Transaktionen mit erhöhten Risiken.", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] },
-      { path := "2bis", kind := .duty, quote := "Der Finanzintermediär hält aufgrund seiner Risikoanalyse für diese Kriterien je einzeln fest, ob sie für seine Geschäftsaktivitäten relevant sind. Er konkretisiert die relevanten Kriterien in …", modelled := false, models := [] },
-      { path := "3", kind := .effect, quote := "Als Geschäftsbeziehungen mit erhöhtem Risiko gelten in jedem Fall:", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] },
-      { path := "3/a", kind := .effect, quote := "Geschäftsbeziehungen mit ausländischen politisch exponierten Personen;", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] },
-      { path := "3/b", kind := .effect, quote := "Geschäftsbeziehungen mit Personen, die den Personen nach Buchstabe a im Sinne von Artikel 2a Absatz 2 GwG nahestehen;", modelled := false, models := [] },
-      { path := "3/c", kind := .effect, quote := "Geschäftsbeziehungen mit ausländischen Banken, für die ein Schweizer Finanzintermediär Korrespondenzbankgeschäfte abwickelt;", modelled := false, models := [] },
-      { path := "3/d", kind := .effect, quote := "Geschäftsbeziehungen mit Personen, die in einem Land ansässig sind, das von der FATF als «High Risk» oder nicht kooperativ betrachtet wird und bei dem die FATF zu erhöhter Sorgfalt aufruft.", modelled := false, models := [] },
-      { path := "4", kind := .effect, quote := "Als Geschäftsbeziehungen mit erhöhtem Risiko gelten in Zusammenhang mit einem oder mehreren weiteren Risikokriterien:", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] },
-      { path := "4/a", kind := .effect, quote := "Geschäftsbeziehungen mit inländischen politisch exponierten Personen;", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] },
-      { path := "4/b", kind := .effect, quote := "Geschäftsbeziehungen mit politisch exponierten Personen in führenden Funktionen bei zwischenstaatlichen Organisationen;", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] },
-      { path := "4/c", kind := .effect, quote := "Geschäftsbeziehungen mit Personen, die den Personen nach Buchstabe a und b im Sinne von Artikel 2a Absatz 2 GwG nahestehen;", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] },
-      { path := "4/d", kind := .effect, quote := "Geschäftsbeziehungen mit politisch exponierten Personen in führenden Funktionen bei internationalen Sportverbänden;", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] },
-      { path := "4/e", kind := .effect, quote := "Geschäftsbeziehungen mit Personen, die den Personen nach Buchstabe d im Sinne von Artikel 2a Absatz 2 GwG nahestehen.", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] },
-      { path := "5", kind := .fiction, quote := "Die Geschäftsbeziehungen nach den Absätzen 3 Buchstaben a, b und d und 4 gelten als Geschäftsbeziehungen mit erhöhtem Risiko, unabhängig davon, ob die involvierten Personen auftreten als:", modelled := false, models := [] },
-      { path := "5/a", kind := .fiction, quote := "Vertragspartei;", modelled := false, models := [] },
-      { path := "5/b", kind := .fiction, quote := "Kontrollinhaberin oder Kontrollinhaber;", modelled := false, models := [] },
-      { path := "5/c", kind := .fiction, quote := "an Vermögenswerten wirtschaftlich berechtigte Person;", modelled := false, models := [] },
-      { path := "5/d", kind := .fiction, quote := "bevollmächtigte Person.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Als Kriterien kommen je nach Geschäftsaktivität des Finanzintermediärs insbesondere in Frage:", modelled := true, models := ["SwissLaw.GwG.DueDiligence", "SwissLaw.GwG.RiskCriteria"] },
+      { path := "2/a", kind := .effect, quote := "Sitz oder Wohnsitz der Vertragspartei, der Kontrollinhaberin, des Kontrollinhabers oder der an Vermögenswerten wirtschaftlich berechtigten Person, namentlich Ansässigkeit in einem von der Financial …", modelled := true, models := ["SwissLaw.GwG.DueDiligence", "SwissLaw.GwG.RiskCriteria"] },
+      { path := "2/b", kind := .effect, quote := "Art und Ort der Geschäftstätigkeit der Vertragspartei oder der an Vermögenswerten wirtschaftlich berechtigten Person, namentlich bei Geschäftstätigkeit in einem von der FATF als «High Risk» oder …", modelled := true, models := ["SwissLaw.GwG.DueDiligence", "SwissLaw.GwG.RiskCriteria"] },
+      { path := "2/c", kind := .effect, quote := "Fehlen eines persönlichen Kontakts zur Vertragspartei sowie zur wirtschaftlich berechtigten Person;", modelled := true, models := ["SwissLaw.GwG.DueDiligence", "SwissLaw.GwG.RiskCriteria"] },
+      { path := "2/d", kind := .effect, quote := "Art der verlangten Dienstleistungen oder Produkte;", modelled := true, models := ["SwissLaw.GwG.DueDiligence", "SwissLaw.GwG.RiskCriteria"] },
+      { path := "2/e", kind := .effect, quote := "Höhe der eingebrachten Vermögenswerte;", modelled := true, models := ["SwissLaw.GwG.DueDiligence", "SwissLaw.GwG.RiskCriteria"] },
+      { path := "2/f", kind := .effect, quote := "Höhe der Zu- und Abflüsse von Vermögenswerten;", modelled := true, models := ["SwissLaw.GwG.DueDiligence", "SwissLaw.GwG.RiskCriteria"] },
+      { path := "2/g", kind := .effect, quote := "Herkunfts- oder Zielland häufiger Zahlungen, namentlich Zahlungen aus einem oder in ein Land, das von der FATF als «High Risk» oder nicht kooperativ betrachtet wird;", modelled := true, models := ["SwissLaw.GwG.DueDiligence", "SwissLaw.GwG.RiskCriteria"] },
+      { path := "2/h", kind := .effect, quote := "Komplexität der Strukturen, insbesondere durch die Verwendung von mehreren Sitzgesellschaften oder von einer Sitzgesellschaft mit fiduziarischen Aktionären, in einer intransparenten Jurisdiktion, …", modelled := true, models := ["SwissLaw.GwG.DueDiligence", "SwissLaw.GwG.RiskCriteria"] },
+      { path := "2/i", kind := .effect, quote := "häufige Transaktionen mit erhöhten Risiken.", modelled := true, models := ["SwissLaw.GwG.DueDiligence", "SwissLaw.GwG.RiskCriteria"] },
+      { path := "2bis", kind := .duty, quote := "Der Finanzintermediär hält aufgrund seiner Risikoanalyse für diese Kriterien je einzeln fest, ob sie für seine Geschäftsaktivitäten relevant sind. Er konkretisiert die relevanten Kriterien in …", modelled := true, models := ["SwissLaw.GwG.RiskCriteria"] },
+      { path := "3", kind := .effect, quote := "Als Geschäftsbeziehungen mit erhöhtem Risiko gelten in jedem Fall:", modelled := true, models := ["SwissLaw.GwG.DueDiligence", "SwissLaw.GwG.RiskCriteria"] },
+      { path := "3/a", kind := .effect, quote := "Geschäftsbeziehungen mit ausländischen politisch exponierten Personen;", modelled := true, models := ["SwissLaw.GwG.DueDiligence", "SwissLaw.GwG.RiskCriteria"] },
+      { path := "3/b", kind := .effect, quote := "Geschäftsbeziehungen mit Personen, die den Personen nach Buchstabe a im Sinne von Artikel 2a Absatz 2 GwG nahestehen;", modelled := true, models := ["SwissLaw.GwG.RiskCriteria"] },
+      { path := "3/c", kind := .effect, quote := "Geschäftsbeziehungen mit ausländischen Banken, für die ein Schweizer Finanzintermediär Korrespondenzbankgeschäfte abwickelt;", modelled := true, models := ["SwissLaw.GwG.RiskCriteria"] },
+      { path := "3/d", kind := .effect, quote := "Geschäftsbeziehungen mit Personen, die in einem Land ansässig sind, das von der FATF als «High Risk» oder nicht kooperativ betrachtet wird und bei dem die FATF zu erhöhter Sorgfalt aufruft.", modelled := true, models := ["SwissLaw.GwG.RiskCriteria"] },
+      { path := "4", kind := .effect, quote := "Als Geschäftsbeziehungen mit erhöhtem Risiko gelten in Zusammenhang mit einem oder mehreren weiteren Risikokriterien:", modelled := true, models := ["SwissLaw.GwG.DueDiligence", "SwissLaw.GwG.RiskCriteria"] },
+      { path := "4/a", kind := .effect, quote := "Geschäftsbeziehungen mit inländischen politisch exponierten Personen;", modelled := true, models := ["SwissLaw.GwG.DueDiligence", "SwissLaw.GwG.RiskCriteria"] },
+      { path := "4/b", kind := .effect, quote := "Geschäftsbeziehungen mit politisch exponierten Personen in führenden Funktionen bei zwischenstaatlichen Organisationen;", modelled := true, models := ["SwissLaw.GwG.DueDiligence", "SwissLaw.GwG.RiskCriteria"] },
+      { path := "4/c", kind := .effect, quote := "Geschäftsbeziehungen mit Personen, die den Personen nach Buchstabe a und b im Sinne von Artikel 2a Absatz 2 GwG nahestehen;", modelled := true, models := ["SwissLaw.GwG.DueDiligence", "SwissLaw.GwG.RiskCriteria"] },
+      { path := "4/d", kind := .effect, quote := "Geschäftsbeziehungen mit politisch exponierten Personen in führenden Funktionen bei internationalen Sportverbänden;", modelled := true, models := ["SwissLaw.GwG.DueDiligence", "SwissLaw.GwG.RiskCriteria"] },
+      { path := "4/e", kind := .effect, quote := "Geschäftsbeziehungen mit Personen, die den Personen nach Buchstabe d im Sinne von Artikel 2a Absatz 2 GwG nahestehen.", modelled := true, models := ["SwissLaw.GwG.DueDiligence", "SwissLaw.GwG.RiskCriteria"] },
+      { path := "5", kind := .fiction, quote := "Die Geschäftsbeziehungen nach den Absätzen 3 Buchstaben a, b und d und 4 gelten als Geschäftsbeziehungen mit erhöhtem Risiko, unabhängig davon, ob die involvierten Personen auftreten als:", modelled := true, models := ["SwissLaw.GwG.RiskCriteria"] },
+      { path := "5/a", kind := .fiction, quote := "Vertragspartei;", modelled := true, models := ["SwissLaw.GwG.RiskCriteria"] },
+      { path := "5/b", kind := .fiction, quote := "Kontrollinhaberin oder Kontrollinhaber;", modelled := true, models := ["SwissLaw.GwG.RiskCriteria"] },
+      { path := "5/c", kind := .fiction, quote := "an Vermögenswerten wirtschaftlich berechtigte Person;", modelled := true, models := ["SwissLaw.GwG.RiskCriteria"] },
+      { path := "5/d", kind := .fiction, quote := "bevollmächtigte Person.", modelled := true, models := ["SwissLaw.GwG.RiskCriteria"] },
       { path := "6", kind := .effect, quote := "Der Finanzintermediär ermittelt und kennzeichnet intern die Geschäftsbeziehungen mit erhöhten Risiken.", modelled := false, models := [] }] },
   { art := "14", norms := [
       { path := "1", kind := .effect, quote := "Der Finanzintermediär entwickelt Kriterien zur Erkennung von Transaktionen mit erhöhten Risiken.", modelled := false, models := [] },
-      { path := "2", kind := .effect, quote := "Als Kriterien kommen je nach Geschäftsaktivitäten des Finanzintermediärs insbesondere in Frage:", modelled := false, models := [] },
-      { path := "2/a", kind := .effect, quote := "die Höhe der Zu- und Abflüsse von Vermögenswerten;", modelled := false, models := [] },
-      { path := "2/b", kind := .effect, quote := "erhebliche Abweichungen gegenüber den in der Geschäftsbeziehung üblichen Transaktionsarten, -volumina und -frequenzen;", modelled := false, models := [] },
-      { path := "2/c", kind := .effect, quote := "erhebliche Abweichungen gegenüber den in vergleichbaren Geschäftsbeziehungen üblichen Transaktionsarten, -volumina und -frequenzen;", modelled := false, models := [] },
-      { path := "2/d", kind := .effect, quote := "Herkunfts- oder Zielland von Zahlungen, insbesondere bei Zahlungen aus einem oder in ein Land, das von der FATF als «High Risk» oder nicht kooperativ betrachtet wird.", modelled := false, models := [] },
-      { path := "3", kind := .effect, quote := "Als Transaktionen mit erhöhten Risiken gelten in jedem Fall:", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] },
-      { path := "3/a", kind := .effect, quote := "Transaktionen, bei denen am Anfang der Geschäftsbeziehung auf einmal oder gestaffelt Vermögenswerte im Gegenwert von mehr als 100 000 Franken physisch eingebracht werden;", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] },
-      { path := "3/b", kind := .effect, quote := "Zahlungen aus einem oder in ein Land, das von der FATF als «High Risk» oder nicht kooperativ betrachtet wird und bei dem die FATF zu erhöhter Sorgfalt aufruft.", modelled := false, models := [] }] },
+      { path := "2", kind := .effect, quote := "Als Kriterien kommen je nach Geschäftsaktivitäten des Finanzintermediärs insbesondere in Frage:", modelled := true, models := ["SwissLaw.GwG.RiskCriteria"] },
+      { path := "2/a", kind := .effect, quote := "die Höhe der Zu- und Abflüsse von Vermögenswerten;", modelled := true, models := ["SwissLaw.GwG.RiskCriteria"] },
+      { path := "2/b", kind := .effect, quote := "erhebliche Abweichungen gegenüber den in der Geschäftsbeziehung üblichen Transaktionsarten, -volumina und -frequenzen;", modelled := true, models := ["SwissLaw.GwG.RiskCriteria"] },
+      { path := "2/c", kind := .effect, quote := "erhebliche Abweichungen gegenüber den in vergleichbaren Geschäftsbeziehungen üblichen Transaktionsarten, -volumina und -frequenzen;", modelled := true, models := ["SwissLaw.GwG.RiskCriteria"] },
+      { path := "2/d", kind := .effect, quote := "Herkunfts- oder Zielland von Zahlungen, insbesondere bei Zahlungen aus einem oder in ein Land, das von der FATF als «High Risk» oder nicht kooperativ betrachtet wird.", modelled := true, models := ["SwissLaw.GwG.RiskCriteria"] },
+      { path := "3", kind := .effect, quote := "Als Transaktionen mit erhöhten Risiken gelten in jedem Fall:", modelled := true, models := ["SwissLaw.GwG.DueDiligence", "SwissLaw.GwG.RiskCriteria"] },
+      { path := "3/a", kind := .effect, quote := "Transaktionen, bei denen am Anfang der Geschäftsbeziehung auf einmal oder gestaffelt Vermögenswerte im Gegenwert von mehr als 100 000 Franken physisch eingebracht werden;", modelled := true, models := ["SwissLaw.GwG.DueDiligence", "SwissLaw.GwG.RiskCriteria"] },
+      { path := "3/b", kind := .effect, quote := "Zahlungen aus einem oder in ein Land, das von der FATF als «High Risk» oder nicht kooperativ betrachtet wird und bei dem die FATF zu erhöhter Sorgfalt aufruft.", modelled := true, models := ["SwissLaw.GwG.RiskCriteria"] }] },
   { art := "51", norms := [
       { path := "1", kind := .duty, quote := "Der Finanzintermediär muss die Vertragspartei identifizieren, wenn eine oder mehrere Transaktionen, die miteinander verbunden erscheinen, folgenden Betrag erreichen oder übersteigen:", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] },
       { path := "1/a", kind := .duty, quote := "5000 Franken bei Geldwechselgeschäften;", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] },
@@ -2345,8 +2355,8 @@ def GwV_FINMA : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem GwV_FINMA_covers : covers GwV_FINMA.act GwV_FINMA = true := by decide +kernel
 
-/-- 51 of the 94 entries are read by a formal model. -/
-theorem GwV_FINMA_modelled : modelledCount GwV_FINMA = 51 ∧ normCount GwV_FINMA = 94 := by decide +kernel
+/-- 66 of the 94 entries are read by a formal model. -/
+theorem GwV_FINMA_modelled : modelledCount GwV_FINMA = 66 ∧ normCount GwV_FINMA = 94 := by decide +kernel
 
 /-- Relations the GwV-FINMA states between its provisions. -/
 def GwV_FINMAOverrides : List Override := [

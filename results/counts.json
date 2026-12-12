@@ -35,7 +35,7 @@
       "inForce": 304
     },
     "GwG": {
-      "modelled": 45,
+      "modelled": 51,
       "inForce": 386
     },
     "GwV": {
@@ -43,7 +43,7 @@
       "inForce": 233
     },
     "GwV-FINMA": {
-      "modelled": 51,
+      "modelled": 66,
       "inForce": 382
     },
     "FINIG": {
@@ -191,9 +191,9 @@
       "mechanicalOnly": 209
     },
     "GwG": {
-      "formalized": 45,
+      "formalized": 51,
       "readForFinding": 0,
-      "mechanicalOnly": 341
+      "mechanicalOnly": 335
     },
     "GwV": {
       "formalized": 5,
@@ -201,9 +201,9 @@
       "mechanicalOnly": 228
     },
     "GwV-FINMA": {
-      "formalized": 51,
+      "formalized": 66,
       "readForFinding": 0,
-      "mechanicalOnly": 331
+      "mechanicalOnly": 316
     },
     "FINIG": {
       "formalized": 55,

@@ -513,6 +513,7 @@ ingress cites an Art. 128 Abs. 2 KAG that does not exist.
 | `SwissLaw.FinfraG.Derivatives` | FinfraG Art. 97–110, FinfraV Art. 88: counterparties, clearing, reporting, risk mitigation |
 | `SwissLaw.FinfraG.MarketAbuse` | FinfraG Art. 142–143, 154–155 |
 | `SwissLaw.GwG.DueDiligence`, `.Reporting` | GwG Art. 3–10a, GwV Art. 12a–12b, GwV-FINMA thresholds: identification, beneficial owners, reporting, freezing; GwV-FINMA Art. 56 Abs. 2 from 2027 |
+| `SwissLaw.GwG.RiskCriteria` | GwG Art. 2a with GwV-FINMA Art. 13–14: who is a politically exposed person on a given day (domestic PEPs cease 18 months after leaving office, foreign and international ones never), the higher-risk relationships «in jedem Fall» and with further criteria, the roles of Art. 13 Abs. 5, the intermediary's relevant criteria, and higher-risk transactions; proved agreement with `GwG.Profile.higherRisk` |
 | `SwissLaw.Penal.Table` | 52 sanction clauses across eight acts |
 
 The theorems and definitions can be searched in [docs/api.html](docs/api.html)

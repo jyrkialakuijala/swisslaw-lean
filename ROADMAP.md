@@ -52,10 +52,10 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 38 | LiqV-FINMA Art. 56 Abs. 1: the five conditions for operative deposits as a predicate — **done** (`LiqV.OperativeDerivatives`; new finding LiqV-FINMA-56-2-3) | S |
 | 39 | LiqV-FINMA Art. 64: netting of derivative flows per counterparty — **done** (`LiqV.OperativeDerivatives`) | S |
 | 40 | LiqV-FINMA Art. 65: rating-downgrade collateral (three notches) — **done** (`LiqV.RatingTriggers`) | S |
-| 41 | GwG Art. 6: the triggers of special clarification | S |
-| 42 | GwV-FINMA: the criteria of higher-risk business relationships and transactions | M |
-| 43 | GwG Art. 2a: politically exposed persons, including the 18-month rule for domestic PEPs | S |
-| 44 | GwG Art. 9b: termination of the relationship after the reporting period, counted with `Time.lean` | S |
+| 41 | GwG Art. 6: the triggers of special clarification — **done** (`GwG.DueDiligence`: `mustClarify`) | S |
+| 42 | GwV-FINMA: the criteria of higher-risk business relationships and transactions — **done** (`GwG.RiskCriteria`) | M |
+| 43 | GwG Art. 2a: politically exposed persons, including the 18-month rule for domestic PEPs — **done** (`GwG.RiskCriteria`) | S |
+| 44 | GwG Art. 9b: termination of the relationship after the reporting period, counted with `Time.lean` — **done** (`GwG.Reporting`: `mayTerminate`, `timelyTransmission`) | S |
 | 45 | GwV-FINMA: every franc threshold in one parameter table with its source | S |
 | 46 | FIDLEV: client segmentation details, information duties, key information document exemptions | L |
 | 47 | FIDLEG Art. 10–14 with FIDLEV: suitability at portfolio level | M |
