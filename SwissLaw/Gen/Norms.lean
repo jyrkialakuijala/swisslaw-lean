@@ -3296,6 +3296,16 @@ def KKV : List ArticleNorms := [
       { path := "4", kind := .permission, quote := "Das Vermögen einer kollektiven Kapitalanlage kann von einem einzigen Anleger aufgebracht werden (Einanlegerfonds), wenn es sich um einen Anleger im Sinne von Artikel 4 Absatz 3 Buchstabe b, e oder f …", modelled := true, models := ["SwissLaw.KAG.FundTypes"] },
       { path := "5", kind := .effect, quote := "Die Beschränkung des Anlegerkreises auf die Anlegerin oder den Anleger nach Absatz 4 ist in den massgebenden Dokumenten nach Artikel 15 Absatz 1 KAG offenzulegen.", modelled := false, models := [] },
       { path := "6", kind := .effect, quote := "Fondsleitungen, Investmentgesellschaften mit variablem Kapital (SICAV), Kommanditgesellschaften für kollektive Kapitalanlagen (KmGK) und Investmentgesellschaften mit festem Kapital (SICAF) sind bei …", modelled := false, models := [] }] },
+  { art := "72", norms := [
+      { path := "1", kind := .effect, quote := "Derivative Finanzinstrumente sind zulässig, wenn:", modelled := false, models := [] },
+      { path := "1/a", kind := .effect, quote := "ihnen als Basiswerte Anlagen im Sinne von Artikel 70 Absatz 1 Buchstaben a–d, Finanzindizes, Zinssätze, Wechselkurse, Kredite oder Währungen zu Grunde liegen;", modelled := false, models := [] },
+      { path := "1/b", kind := .effect, quote := "die zu Grunde liegenden Basiswerte gemäss Fondsreglement als Anlagen zulässig sind; und", modelled := false, models := [] },
+      { path := "1/c", kind := .effect, quote := "sie an einer Börse oder an einem anderen geregelten, dem Publikum offen stehenden Markt gehandelt werden.", modelled := false, models := [] },
+      { path := "2", kind := .duty, quote := "Bei Geschäften mit OTC-Derivaten (OTC-Geschäften) müssen zusätzlich die folgenden Voraussetzungen erfüllt sein:", modelled := false, models := [] },
+      { path := "2/a", kind := .duty, quote := "Die Gegenpartei ist ein beaufsichtigter, auf dieses Geschäft spezialisierter Finanzintermediär.", modelled := false, models := [] },
+      { path := "2/b", kind := .duty, quote := "Die OTC-Derivate sind täglich handelbar oder eine Rückgabe an den Emittenten ist jederzeit möglich. Zudem sind sie zuverlässig und nachvollziehbar bewertbar.", modelled := false, models := [] },
+      { path := "3", kind := .prohibition, quote := "Das mit derivativen Finanzinstrumenten verbundene Gesamtengagement eines Effektenfonds darf 100 Prozent des Nettofondsvermögens nicht überschreiten. Das Gesamtengagement darf 200 Prozent des …", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "4", kind := .effect, quote := "Warrants sind wie derivative Finanzinstrumente zu behandeln.", modelled := false, models := [] }] },
   { art := "78", norms := [
       { path := "1", kind := .permission, quote := "Die Fondsleitung und die SICAV dürfen einschliesslich der derivativen Finanzinstrumente höchstens 10 Prozent des Fondsvermögens in Effekten oder Geldmarktinstrumenten desselben Emittenten anlegen.", modelled := true, models := ["SwissLaw.KAG.Diversification"] },
       { path := "2", kind := .prohibition, quote := "Der Gesamtwert der Effekten und Geldmarktinstrumente der Emittenten, bei welchen mehr als 5 Prozent des Fondsvermögens angelegt sind, darf 40 Prozent des Fondsvermögens nicht übersteigen. Diese …", modelled := true, models := ["SwissLaw.KAG.Diversification"] }] },
@@ -3374,8 +3384,8 @@ def KKV : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem KKV_covers : covers KKV.act KKV = true := by decide +kernel
 
-/-- 44 of the 70 entries are read by a formal model. -/
-theorem KKV_modelled : modelledCount KKV = 44 ∧ normCount KKV = 70 := by decide +kernel
+/-- 45 of the 79 entries are read by a formal model. -/
+theorem KKV_modelled : modelledCount KKV = 45 ∧ normCount KKV = 79 := by decide +kernel
 
 /-- Relations the KKV states between its provisions. -/
 def KKVOverrides : List Override := [
@@ -3406,6 +3416,108 @@ def KKVOverrides : List Override := [
 
 /-- The overrides of the KKV whose target is not a provision in force: exactly these. -/
 theorem KKV_overrides : badOverrides KKV.act KKVOverrides = [] := by decide +kernel
+
+/-- The rules of the KKV-FINMA articles the meaning layer cites. -/
+def KKV_FINMA : List ArticleNorms := [
+  { art := "6", norms := [
+      { path := "1", kind := .prohibition, quote := "Muss die Fondsleitung oder die SICAV eine Kündigungsfrist einhalten, bevor sie wieder über die ausgeliehenen Effekten rechtlich verfügen kann, so darf sie vom ausleihfähigen Bestand einer Art nicht …", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "2", kind := .permission, quote := "Sichert hingegen der Borger oder der Vermittler der Fondsleitung oder der SICAV vertraglich zu, dass diese noch am gleichen oder am nächsten Bankwerktag wieder rechtlich über die ausgeliehenen …", modelled := true, models := ["SwissLaw.KAG.FundRisk"] }] },
+  { art := "7", norms := [
+      { path := "1", kind := .duty, quote := "Der standardisierte Rahmenvertrag muss einschlägigen internationalen Standards entsprechen.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Im standardisierten Rahmenvertrag sind sowohl die Effektenfonds zu bezeichnen, deren Effekten für die Effektenleihe grundsätzlich zur Verfügung stehen, als auch die Effekten, die von der …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Die Fondsleitung oder die SICAV vereinbart im standardisierten Rahmenvertrag mit dem Borger oder dem Vermittler, dass dieser:", modelled := false, models := [] },
+      { path := "3/a", kind := .effect, quote := "zwecks Sicherstellung des Rückerstattungsanspruchs zugunsten der Fondsleitung oder der SICAV Sicherheiten nach Artikel 51 verpfändet oder zu Eigentum überträgt;", modelled := false, models := [] },
+      { path := "3/b", kind := .effect, quote := "der Fondsleitung oder der SICAV haftet für:", modelled := false, models := [] },
+      { path := "3/b/1", kind := .effect, quote := "die pünktliche und uneingeschränkte Vergütung der während der Effektenleihe anfallenden Erträge,", modelled := false, models := [] },
+      { path := "3/b/2", kind := .effect, quote := "die Geltendmachung anderer Vermögensrechte wie Wandel- und Bezugsrechte, und", modelled := false, models := [] },
+      { path := "3/b/3", kind := .effect, quote := "die vertragskonforme Rückerstattung von Effekten gleicher Art, Menge und Güte;", modelled := false, models := [] },
+      { path := "3/c", kind := .effect, quote := "die Zuteilung der ihm für die Effektenleihe insgesamt verfügbaren Effekten auf die einzelnen Darleiher nach objektiven und nachvollziehbaren Kriterien vornimmt.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Ebenfalls im Rahmenvertrag zu vereinbaren ist, dass:", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "4/a", kind := .effect, quote := "der Wert der Sicherheiten angemessen ist, jederzeit jedoch mindestens 100 Prozent des Verkehrswerts der ausgeliehenen Effekten beträgt;", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "4/b", kind := .permission, quote := "die ausgeliehenen Effekten nicht mit Forderungen des Borgers oder des Vermittlers verrechnet werden dürfen.", modelled := true, models := ["SwissLaw.KAG.FundRisk"] }] },
+  { art := "15", norms := [
+      { path := "1", kind := .prohibition, quote := "Wenn die Fondsleitung oder die SICAV eine Kündigungsfrist einhalten muss, bevor sie wieder über die in Pension gegebenen Effekten rechtlich verfügen kann, so darf sie vom repofähigen Bestand einer …", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "2", kind := .permission, quote := "Sichert hingegen die Gegenpartei beziehungsweise der Vermittler der Fondsleitung oder der SICAV vertraglich zu, dass diese noch am gleichen oder am nächsten Bankwerktag wieder rechtlich über die in …", modelled := false, models := [] }] },
+  { art := "35", norms := [
+      { path := "1", kind := .effect, quote := "Zur Bestimmung des Gesamtengagements eines Effektenfonds mit dem Commitment-Ansatz II hat die Fondsleitung die einzelnen Anrechnungsbeträge der jeweiligen Derivate und Derivat-Komponenten sowie die …", modelled := false, models := [] },
+      { path := "2", kind := .duty, quote := "Der Anrechnungsbetrag für das Gesamtengagement aus Derivaten ist bei Grundformen von Derivaten regelmässig jeweils das Basiswertäquivalent unter Zugrundelegung des Verkehrswerts des Basiswerts der …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Der Anrechnungsbetrag für das Gesamtengagement ergibt sich aus dem Grundengagement aus dem Nettofondsvermögen und der Summe der folgenden absoluten Werte:", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "3/a", kind := .effect, quote := "Anrechnungsbeträge der einzelnen Derivate sowie Derivat-Komponenten gemäss Anhang 1, welche nicht in Verrechnungen nach Artikel 36 einbezogen sind;", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "3/b", kind := .effect, quote := "Anrechnungsbeträge nach den zulässigen Verrechnungen nach Artikel 36; und", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "3/c", kind := .effect, quote := "Anrechnungsbeträge aus zulässigen Anlagetechniken.", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "4", kind := .permission, quote := "Bei der Ermittlung des Anrechnungsbetrages für das Gesamtengagement aus Derivaten nach Absatz 3 dürfen folgende Geschäfte unberücksichtigt bleiben:", modelled := false, models := [] },
+      { path := "4/a", kind := .duty, quote := "Swaps, mit denen die Entwicklung der Basiswerte, welche der Effektenfonds direkt hält, gegen die Entwicklung von anderen Basiswerten getauscht wird (Total Return Swaps), sofern:", modelled := false, models := [] },
+      { path := "4/a/1", kind := .duty, quote := "das Marktrisiko der getauschten Basiswerte aus dem Effektenfonds vollständig eliminiert wird, so dass diese Vermögenswerte keinen Einfluss auf die Veränderung des Wertes des Effektenfonds haben, und", modelled := false, models := [] },
+      { path := "4/a/2", kind := .duty, quote := "der Swap weder Optionsrechte einräumt noch eine Hebelwirkung oder sonstige zusätzliche Marktrisiken, die über die direkte Investition der relevanten Basiswerte hinausgehen, enthält;", modelled := false, models := [] },
+      { path := "4/b", kind := .prohibition, quote := "Derivate, denen entsprechende geldnahe Mittel zugeordnet werden, so dass die Kombination aus Derivat und geldnahen Mitteln äquivalent zu einer direkten Investition in den zugrunde liegenden Basiswert …", modelled := false, models := [] },
+      { path := "5", kind := .duty, quote := "Effektenleihen und Pensionsgeschäfte sind bei der Berechnung des Gesamtengagements zu berücksichtigen, sofern sie durch Wiederanlage von Sicherheiten eine Hebelwirkung auf das Fondsvermögen zur Folge …", modelled := false, models := [] }] },
+  { art := "38", norms := [
+      { path := "1", kind := .effect, quote := "Nach dem Modell-Ansatz schätzt die Fondsleitung oder die SICAV für einen Effektenfonds die Risiken als Value-at-Risk (VaR).", modelled := false, models := [] },
+      { path := "2", kind := .duty, quote := "Das Modell ist eingehend zu dokumentieren. Die Dokumentation muss insbesondere Auskunft geben über die Spezifikation des Risikomess-Modells, das Backtesting und die Stresstests.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Die Fondsleitung oder die SICAV verifiziert periodisch die Angemessenheit des Modells. Die Ergebnisse sind nachvollziehbar zu dokumentieren.", modelled := false, models := [] },
+      { path := "4", kind := .permission, quote := "Der VaR eines Effektenfonds darf das Doppelte des VaR des zu diesem Effektenfonds gehörenden Vergleichsportefeuilles zu keiner Zeit überschreiten (relative VaR-Limite).", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "5", kind := .effect, quote := "Bei der Verwendung des Modell-Ansatzes ist durch die Fondsleitung oder die SICAV eine periodische Berechnung des Brutto-Gesamtengagements aus Derivaten des betreffenden Effektenfonds sicherzustellen.", modelled := false, models := [] }] },
+  { art := "39", norms := [
+      { path := "1", kind := .permission, quote := "Der VaR kann mit Varianz-Kovarianz-Modellen, historischen Simulationen oder Monte-Carlo-Simulationen bestimmt werden. Bei der Wahl des Modells ist die jeweilige Anlagestrategie zu berücksichtigen.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Der VaR ist täglich auf der Basis der Positionen des Vortags zu berechnen. Dabei sind folgende Parameter zu verwenden:", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "2/a", kind := .effect, quote := "ein einseitiges Konfidenzintervall von 99 Prozent;", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "2/b", kind := .effect, quote := "eine Halteperiode von 20 Handelstagen;", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "2/c", kind := .effect, quote := "ein effektiver historischer Beobachtungszeitraum von mindestens einem Jahr (250 Bankwerktage).", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "3", kind := .effect, quote := "Der VaR berücksichtigt Zinsänderungs-, Währungs-, Aktienkurs- und Rohstoffrisiken. Zusätzlich zu berücksichtigen sind:", modelled := false, models := [] },
+      { path := "3/a", kind := .effect, quote := "bei Optionspositionen: die Gamma- und Vega-Risiken;", modelled := false, models := [] },
+      { path := "3/b", kind := .effect, quote := "bei Aktien- und Zinsinstrumenten: die spezifischen Risiken in der Form residualer Risiken;", modelled := false, models := [] },
+      { path := "3/c", kind := .effect, quote := "Ereignis-, Ausfall- und Liquiditätsrisiken im Rahmen von Stresstests.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Die Berechnungen sind nachvollziehbar zu dokumentieren.", modelled := false, models := [] },
+      { path := "5", kind := .effect, quote := "Eine Abweichung vom Konfidenzintervall, von der Halteperiode oder vom Beobachtungszeitraum ist aufgrund aussergewöhnlicher Marktumstände und nach vorgängiger Zustimmung der FINMA möglich.", modelled := true, models := ["SwissLaw.KAG.FundRisk"] }] },
+  { art := "40", norms := [
+      { path := "1", kind := .effect, quote := "Das zu einem Effektenfonds gehörende Vergleichsportefeuille ist ein Vermögen, welches keine Hebelwirkung aufweist und grundsätzlich keine Derivate enthält.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Die Zusammensetzung des Vergleichsportefeuilles entspricht den Angaben im Fondsreglement, im Prospekt und in den wesentlichen Informationen für die Anlegerinnen und Anleger des Effektenfonds, …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Sie ist periodisch, jedoch mindestens quartalsweise zu überprüfen. Die jeweilige Zusammensetzung sowie deren Änderungen sind nachvollziehbar zu dokumentieren.", modelled := false, models := [] },
+      { path := "4", kind := .duty, quote := "Ist im Fondsreglement oder im Prospekt und in den wesentlichen Informationen für die Anlegerinnen und Anleger ein Vergleichsmassstab wie ein Aktienindex als Vergleichsportefeuille definiert, so darf …", modelled := false, models := [] },
+      { path := "4/a", kind := .duty, quote := "derivatfrei sein und keine Hebelwirkung aufweisen;", modelled := false, models := [] },
+      { path := "4/b", kind := .duty, quote := "von einer externen unabhängigen Stelle berechnet werden; und", modelled := false, models := [] },
+      { path := "4/c", kind := .duty, quote := "für die Anlageziele, die Anlagepolitik und die Limiten des Effektenfonds repräsentativ sein.", modelled := false, models := [] },
+      { path := "5", kind := .permission, quote := "Das Vergleichsportefeuille darf Derivate enthalten, wenn:", modelled := false, models := [] },
+      { path := "5/a", kind := .permission, quote := "der Effektenfonds gemäss Fondsreglement oder Prospekt eine Long/Short-Strategie umsetzt und im Vergleichsportefeuille das Short-Exposure durch Derivate dargestellt wird;", modelled := false, models := [] },
+      { path := "5/b", kind := .permission, quote := "der Effektenfonds gemäss Fondsreglement oder Prospekt eine Anlagepolitik mit Währungsabsicherung umsetzt und als Vergleichsmassstab ein währungsabgesichertes Vergleichsportefeuille herangezogen wird.", modelled := false, models := [] },
+      { path := "6", kind := .permission, quote := "Ist es aufgrund der spezifischen Anlageziele und der Anlagepolitik eines Effektenfonds nicht möglich, ein repräsentatives Vergleichsportefeuille zu bilden, so kann mit der FINMA eine VaR-Limite …", modelled := true, models := ["SwissLaw.KAG.FundRisk"] }] },
+  { art := "41", norms := [
+      { path := "1", kind := .effect, quote := "Das Risikomess-Modell ist in Bezug auf seine Prognosegüte zu überprüfen. Dazu sind für einen Effektenfonds täglich die im Verlauf eines Handelstages tatsächlich eingetretenen Wertveränderungen seines …", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Der Vergleich ist nachvollziehbar zu dokumentieren.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Die zu verwendende Stichprobe setzt sich aus den 250 vorangegangenen Beobachtungen zusammen.", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "4", kind := .duty, quote := "Erweist sich im Backtesting das Risikomess-Modell als nicht praxistauglich, so sind unverzüglich die Prüfgesellschaft und die FINMA zu informieren.", modelled := false, models := [] },
+      { path := "5", kind := .duty, quote := "Treten im Backtesting mehr als sechs Ausreisser auf, so sind die Praxistauglichkeit des Risikomess-Modells vertieft abzuklären und die Prüfgesellschaft und die FINMA unverzüglich zu informieren.", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "6", kind := .power, quote := "Die FINMA kann bei Praxisuntauglichkeit eine rasche Behebung allfälliger Modellmängel verlangen und eine weitere Beschränkung des Risikos anordnen.", modelled := false, models := [] }] },
+  { art := "45", norms := [
+      { path := "1", kind := .duty, quote := "Geht die Fondsleitung oder die SICAV mit einem Derivat eine Zahlungsverpflichtung ein, so muss diese dauernd durch geldnahe Mittel nach Artikel 34 Absatz 5 gedeckt sein.", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "2", kind := .effect, quote := "Bei Effektenfonds, auf die der Commitment-Ansatz II oder der Modell-Ansatz angewendet wird, werden zusätzlich als Deckung anerkannt:", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "2/a", kind := .effect, quote := "Forderungswertpapiere und -rechte, deren Restlaufzeit mehr als zwölf Monate beträgt und deren Emittent oder Garant eine hohe Bonität aufweist;", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "2/b", kind := .effect, quote := "Aktien, die an einer Börse oder an einem anderen geregelten, dem Publikum offen stehenden Markt gehandelt werden.", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "3", kind := .duty, quote := "Die Deckung nach Absatz 2 muss jederzeit innerhalb von sieben Bankwerktagen zu flüssigen Mitteln gemacht werden können.", modelled := false, models := [] },
+      { path := "4", kind := .duty, quote := "Aktien dürfen nur mit einem um eine Sicherheitsmarge reduzierten Verkehrswert an die Deckung angerechnet werden. Die Sicherheitsmarge hat der Volatilität der entsprechenden Aktie Rechnung zu tragen …", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "5", kind := .effect, quote := "Kann bei einer Anlage eine Nachschusszahlung fällig werden, so gilt diese als Zahlungsverpflichtung.", modelled := false, models := [] }] },
+  { art := "52", norms := [
+      { path := "a", kind := .fiction, quote := "Sie müssen die Sicherheiten in Bezug auf Länder, Märkte und Emittenten angemessen diversifizieren. Eine angemessene Diversifikation der Emittenten gilt als erreicht, wenn die von einem einzelnen …", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "b", kind := .duty, quote := "Sie müssen die Verfügungsmacht und die Verfügungsbefugnis an den erhaltenen Sicherheiten bei Ausfall der Gegenpartei jederzeit und ohne Einbezug der Gegenpartei oder deren Zustimmung erlangen können.", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "c", kind := .permission, quote := "Sie dürfen Sicherheiten, die ihnen verpfändet oder zu Eigentum übertragen wurden, weder ausleihen, weiterverpfänden, verkaufen, neu anlegen noch im Rahmen eines Pensionsgeschäfts oder als Deckung von …", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "d", kind := .duty, quote := "Nehmen sie für mehr als 30 Prozent des Fondsvermögens Sicherheiten entgegen, so müssen sie sicherstellen, dass die Liquiditätsrisiken angemessen erfasst und überwacht werden können. Hierzu sind …", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "e", kind := .duty, quote := "Sie müssen die Risiken, die mit der Verwaltung der Sicherheiten zusammenhängen, im Rahmen des Riskmanagements berücksichtigen.", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "f", kind := .duty, quote := "Sie müssen in der Lage sein, allfällige nach Verwertung von Sicherheiten ungedeckte Ansprüche denjenigen Effektenfonds zuzuordnen, deren Vermögenswerte Gegenstand der zugrunde liegenden Geschäfte …", modelled := true, models := ["SwissLaw.KAG.FundRisk"] }] },
+  { art := "106", norms := [
+      { path := "1", kind := .effect, quote := "Der Ausgabe- und Rücknahmepreis beziehungsweise der Nettoinventarwert ist in den im Prospekt genannten Printmedien oder elektronischen Plattformen bei jeder Ausgabe und Rücknahme von Anteilen zu …", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Die Preise für Effektenfonds und übrige Fonds sind zudem mindestens zweimal pro Monat zu veröffentlichen.", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "3", kind := .effect, quote := "Für folgende kollektive Kapitalanlagen sind die Preise mindestens einmal pro Monat zu veröffentlichen:", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "3/a", kind := .effect, quote := "Immobilienfonds;", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "3/b", kind := .right, quote := "kollektive Kapitalanlagen, bei denen das Recht auf jederzeitige Rückgabe im Sinne von Artikel 109 Absatz 3 KKV eingeschränkt worden ist.", modelled := true, models := ["SwissLaw.KAG.FundRisk"] },
+      { path := "4", kind := .effect, quote := "Die Wochen und Wochentage, an denen die Publikation nach den Absätzen 2 und 3 stattfindet, sind im Prospekt festzulegen.", modelled := false, models := [] },
+      { path := "5", kind := .effect, quote := "Wird der Nettoinventarwert publiziert, so ist der Hinweis «exklusive Kommissionen» anzufügen.", modelled := false, models := [] }] }
+]
+
+/-- Every subdivision in force of these articles has exactly one entry. -/
+theorem KKV_FINMA_covers : covers KKV_FINMA.act KKV_FINMA = true := by decide +kernel
+
+/-- 34 of the 81 entries are read by a formal model. -/
+theorem KKV_FINMA_modelled : modelledCount KKV_FINMA = 34 ∧ normCount KKV_FINMA = 81 := by decide +kernel
 
 /-- Relations the KKV-FINMA states between its provisions. -/
 def KKV_FINMAOverrides : List Override := [

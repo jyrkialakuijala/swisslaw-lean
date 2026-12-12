@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**KKV-FINMA numbers** (`SwissLaw.KAG.FundRisk`, ROADMAP 54), the first module on the KKV-FINMA. Proved that opposite futures add up in the gross derivative exposure, that more than six outliers in 250 backtests trigger notice and older ones drop out, and that net assets plus 100 % of derivatives never exceed the 200 % ceiling.
+
 **Real-estate and other funds** (`SwissLaw.KAG.RealEstateFunds`, ROADMAP 53). Reading adopted: a building with at most 20 % commercial income is residential; Art. 86 Abs. 2 gives no figure for it.
 
 **Fund types and investor access** (`SwissLaw.KAG.FundTypes`, ROADMAP 52). New finding KKV-129a-KAG-123: the ordinance relieves offers to opted-out investors under long-term advice of the representative condition, while Art. 123 Abs. 1 KAG still requires a representative for them.

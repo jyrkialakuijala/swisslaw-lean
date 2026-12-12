@@ -71,11 +71,11 @@
       "inForce": 813
     },
     "KKV": {
-      "modelled": 44,
+      "modelled": 45,
       "inForce": 961
     },
     "KKV-FINMA": {
-      "modelled": 0,
+      "modelled": 34,
       "inForce": 537
     },
     "FINIV": {
@@ -236,14 +236,14 @@
       "mechanicalOnly": 796
     },
     "KKV": {
-      "formalized": 44,
+      "formalized": 45,
       "readForFinding": 0,
-      "mechanicalOnly": 917
+      "mechanicalOnly": 916
     },
     "KKV-FINMA": {
-      "formalized": 0,
+      "formalized": 34,
       "readForFinding": 0,
-      "mechanicalOnly": 537
+      "mechanicalOnly": 503
     },
     "FINIV": {
       "formalized": 60,
