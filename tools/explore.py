@@ -42,6 +42,12 @@ DETECTORS = {
                  "(tools/findings.py, numbering check).",
     "structure": "Language versions differ: the German, French and Italian texts of the article do not have "
                  "the same subdivisions (tools/compare.py).",
+    "doubled": "Doubled word: the same word stands twice in a row, where the language does not repeat it "
+               "(tools/textchecks.py).",
+    "citation": "Citations differ across languages: the German version cites one article and the other "
+                "version another, in the same subdivision (tools/textchecks.py).",
+    "quantity": "Amounts differ across languages: a percentage or a sum in francs in one version is another "
+                "in the other version, in the same subdivision (tools/textchecks.py).",
 }
 
 

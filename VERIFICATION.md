@@ -69,6 +69,16 @@ The result is in `results/recount.json`.
 
 The suffixes now run to «vicies», longest first, and a suffix that the XML puts at the start of the heading is moved back into the number (`stranded_suffix` in `tools/generate.py`).
 
+## Independent reading of citations
+
+`tools/recite.py` reads the internal citations from the rendered texts in `sources/`, with its own patterns and no code shared with the generator, and compares, article by article, which articles of the same act are cited. It agrees with the generator on 732 of 854 citing articles; the rest are listed in `results/recite.csv`, to be read, not counted as faults. The witness is cruder than the generator, and most differences are its own. Not in CI, because the generator side needs the cache to regenerate.
+
+Its first run found one generator error. In GwV-FINMA Art. 5 Abs. 1, the generator assigned «die Grundsätze nach den Artikeln 7 und 8» to the GwG, because the list introduction names «des GwG und dieser Verordnung». The articles are the chapter «Grundsätze» of the GwV-FINMA itself. An introduction that also names the act itself no longer decides the act.
+
+## Recall benchmark
+
+`data/benchmark/cases.json` lists defects that the findings record must report and readings it must not report. `tools/check_benchmark.py` (in CI) checks the record against them: 12 cases to report (seven of them first found by another project), 4 to stay silent on («dem dem», «en en», a citation another project misattributed). See `HazardAnalysis.md`.
+
 ## Golden numbers
 
 `data/golden.json` records the headline counts of `results/counts.json`: articles, subdivisions, citations, delegations, and findings by family and basis. `tools/check_golden.py` fails when any of them moves, until the change is understood, recorded with `--update` and explained in `CHANGELOG.md`.

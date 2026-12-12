@@ -57,6 +57,14 @@ jobs:
       - name: Golden numbers unchanged
         run: python3 -I tools/check_golden.py
 
+      - name: Recall benchmark (what must be reported is, what must not be is not)
+        run: python3 -I tools/check_benchmark.py
+
+      - name: Register of readings adopted is current
+        run: |
+          python3 -I tools/readings.py
+          git diff --exit-code docs/data/readings.json
+
       - name: Mutation test (each mutated rule breaks a theorem)
         run: python3 -I tools/mutate.py
 

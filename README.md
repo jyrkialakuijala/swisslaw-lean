@@ -310,8 +310,10 @@ capture:
 A structural theorem proves a statement about the text as it was read. It does
 not prove that the reading is right: the generator and its citation recognizer
 are code, checked by tests rather than proofs. An independent recount
-([VERIFICATION.md](VERIFICATION.md)) found one bug in them, now fixed
-([CORRECTIONS.md](CORRECTIONS.md)).
+([VERIFICATION.md](VERIFICATION.md)) found one bug in them, and an
+independent reading of the citations (`tools/recite.py`) another; both are
+fixed ([CORRECTIONS.md](CORRECTIONS.md)). A benchmark of defects the findings
+must report and readings they must not (`data/benchmark/`) runs in CI.
 
 ## Findings
 
@@ -385,7 +387,7 @@ Consolidated versions as listed by Fedlex on 9 December 2026. The data is in
 | LiqV | 952.06 | 2025-01-01 | 68 | 295 | 52 | 0 | 17 | 15 |
 | GwG | 955.0 | 2026-10-01 | 72 | 376 | 105 | 0 | 88 | 23 |
 | GwV | 955.01 | 2026-10-01 | 39 | 224 | 19 | 0 | 86 | 63 |
-| GwV-FINMA | 955.033.0 | 2023-01-01 | 88 | 367 | 62 | 0 | 70 | 65 |
+| GwV-FINMA | 955.033.0 | 2023-01-01 | 88 | 367 | 64 | 0 | 68 | 63 |
 | FINIG | 954.1 | 2026-10-01 | 78 | 244 | 31 | 0 | 37 | 31 |
 | FIDLEG | 950.1 | 2026-10-01 | 96 | 415 | 72 | 0 | 28 | 20 |
 | FIDLEV | 950.11 | 2022-01-01 | 112 | 471 | 13 | 0 | 117 | 100 |
@@ -414,15 +416,15 @@ Consolidated versions as listed by Fedlex on 9 December 2026. The data is in
 | DatV-FINMA | 956.124 | 2023-09-01 | 15 | 62 | 0 | 0 | 2 | 1 |
 | PDV-FINMA | 956.126 | 2021-10-01 | 26 | 49 | 0 | 0 | 1 | 0 |
 | AVO-FINMA | 961.011.1 | 2024-09-01 | 99 | 437 | 31 | 0 | 74 | 2 |
-| **All** | | | **3,208** | **13,087** | **1,840** | **2** | **1,931** | **1,385** |
+| **All** | | | **3,208** | **13,087** | **1,842** | **2** | **1,929** | **1,383** |
 
 The other-act citations break down as follows:
 
 | Citations of other acts | Count |
 | --- | ---: |
-| all | 1,931 |
-| act identified | 1,866 |
-| into the 37 acts, checked in `Gen.CrossRefs` | 1,385 |
+| all | 1,929 |
+| act identified | 1,864 |
+| into the 37 acts, checked in `Gen.CrossRefs` | 1,383 |
 
 The ordinances name 1,387 delegation norms in their preambles and basis
 lines. Six do not resolve: the KKV basis lines of Art. 36, 40, 85 and 133
@@ -613,4 +615,4 @@ names Abs. 2bis yet.
 - [CHANGELOG.md](CHANGELOG.md): versions;
 - [IMPROVEMENTS.md](IMPROVEMENTS.md): the status of the 100-item plan;
 - [ROADMAP.md](ROADMAP.md): the 300-item plan that follows it;
-- [HazardAnalysis.md](HazardAnalysis.md): what two efforts on the same law teach each other.
+- [HazardAnalysis.md](HazardAnalysis.md): what two efforts on the same law teach each other, and the design changes that followed.

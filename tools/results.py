@@ -86,6 +86,27 @@ def finma_counts():
             "neither": sum(not c.get("circulars") and not c["by"] for c in cl)}
 
 
+def scrutiny():
+    norms = json.loads((ROOT / "docs" / "data" / "norms.json").read_text())["acts"]
+    curated = json.loads((ROOT / "data" / "findings.json").read_text())
+    read = {}
+    for f in curated:
+        read.setdefault(f["act"], []).append(f["site"])
+    out = {}
+    for ab, a in norms.items():
+        sites = read.get(ab, [])
+        formalized = readf = 0
+        for n in a["norms"]:
+            s = n["art"] + ("/" + n["path"] if n["path"] else "")
+            if n["models"]:
+                formalized += 1
+            elif any(s == x or s.startswith(x + "/") or x.startswith(s + "/") for x in sites):
+                readf += 1
+        out[ab] = {"formalized": formalized, "readForFinding": readf,
+                   "mechanicalOnly": a["subdivisions"] - formalized - readf}
+    return out
+
+
 def main():
     if "--check" in sys.argv:
         check()
@@ -120,6 +141,10 @@ def main():
         # Rules layer: subdivisions in force read by a formal model, per act.
         "coverage": {ab: {"modelled": sum(1 for n in a["norms"] if n["models"]), "inForce": a["subdivisions"]}
                      for ab, a in json.loads((ROOT / "docs" / "data" / "norms.json").read_text())["acts"].items()},
+        # How closely each subdivision in force was read (HazardAnalysis.md):
+        # formalized by a model; read for a curated finding; only checked
+        # mechanically. «Covered» is not «read».
+        "scrutiny": scrutiny(),
         "circulars": circulars_counts(),
         "finmaTasks": finma_counts(),
         "upcoming": upcoming_counts(),

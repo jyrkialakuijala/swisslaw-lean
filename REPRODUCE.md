@@ -35,6 +35,9 @@ python3 -I tools/check_dates.py        # calendar against Python datetime (needs
 python3 -I tools/check_golden.py       # headline numbers unchanged (data/golden.json)
 python3 -I tools/mutate.py             # each mutated rule breaks a theorem or test
 python3 -I tools/recount.py            # independent recount (needs the cache; not in CI)
+python3 -I tools/check_benchmark.py    # what must be reported is, what must not be is not
+python3 -I tools/readings.py           # register of readings adopted (CI checks it is current)
+python3 -I tools/recite.py             # independent reading of citations (needs regenerated data; not in CI)
 ```
 
 `tools/acts.json` lists each act: abbreviation, SR number, ELI and the date of

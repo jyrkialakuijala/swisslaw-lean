@@ -8,7 +8,10 @@ python3 -I tools/generate.py        # structure, internal citations   → SwissL
 python3 -I tools/enrich.py          # other acts, delegations, terms, history, hierarchy
 python3 -I tools/compare.py         # French and Italian, earlier versions
 python3 -I tools/norms.py           # rules layer                       → SwissLaw/Gen/Norms.lean
-python3 -I tools/findings.py        # findings record                   → SwissLaw/Gen/Findings.lean
+python3 -I tools/findings.py        # findings record (with tools/textchecks.py) → SwissLaw/Gen/Findings.lean
+python3 -I tools/check_benchmark.py # must-report / must-stay-silent cases (data/benchmark)
+python3 -I tools/recite.py          # independent second reading of citations → results/recite.csv
+python3 -I tools/readings.py        # register of readings adopted      → docs/data/readings.json
 python3 -I tools/circulars.py       # FINMA circulars: bases, citations → SwissLaw/Gen/Circulars.lean
 python3 -I tools/finma_tasks.py     # FINMA's tasks and its ordinances  → SwissLaw/Gen/FinmaTasks.lean
 python3 -I tools/upcoming.py        # the law of each step of tools/upcoming.json → SwissLaw/Gen/Upcoming*.lean

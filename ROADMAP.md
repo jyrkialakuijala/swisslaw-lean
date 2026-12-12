@@ -1,7 +1,7 @@
 # The 300-item plan
 
 The [100-item plan](IMPROVEMENTS.md) is complete except for four partial items
-(60, 62, 69, 95), which reappear here. This plan lists 300 further improvements,
+(60, 62, 69, 95), which reappear here. This plan lists 300 further improvements (and, in section M, eight more from the hazard analysis),
 drawn from the state of the repository at the end of 2026: 37 acts, the law of
 2027 and 2029, about 2 200 theorems, the document checker and the views.
 
@@ -153,7 +153,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 124 | RVV-FINMA Art. 19 Abs. 4 Bst. b says «korrigierten Kernkapitals» where the rest of the article says «korrigierten anrechenbaren Kernkapitals» | S |
 | 125 | Spacing and hyphenation in the 2027 annexes («fällig werden den», «Wertpapierfinanzierungs-vehikeln»), checked against the official PDF | S |
 | 126 | Thresholds stated inconsistently («weniger als», «bis», «höchstens») for the same quantity across acts | M |
-| 127 | Amounts and percentages compared across German, French and Italian | M |
+| 127 | Amounts and percentages compared across German, French and Italian — **done** (`tools/textchecks.py`, with cited articles; dates still open) | M |
 | 128 | Ordinances of 2027 that still cite repealed circulars | S |
 | 129 | Severity ranking of findings and a triage view | S |
 | 130 | Findings that a later version fixed, closed automatically | M |
@@ -202,7 +202,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 
 | # | Item | Size |
 |---|---|---|
-| 166 | CI runs the document-checker self-test and the upcoming consistency checks | S |
+| 166 | CI runs the document-checker self-test and the upcoming consistency checks — **changed**: the self-test needs the Fedlex cache, so `tools/pipeline.sh` runs it; CI would need a cached copy of the XML | S |
 | 167 | Random LCR reports compared between Lean and an independent Python implementation | M |
 | 168 | Test vectors for `LiqV.Outflows`, `ERV.LargeExposurePositions` and `ERV.Software` | M |
 | 169 | Netting by rank: `offsetFrom` proved maximal among all admissible assignments | M |
@@ -215,7 +215,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 176 | Mutation tests for the new modules (from 10 mutants to 30) | S |
 | 177 | Mutation tests for the Python tools | M |
 | 178 | A check that every definition has at least one worked example | S |
-| 179 | A register of every «reading adopted», each with its alternative | M |
+| 179 | A register of every «reading adopted», each with its alternative — **changed**: the register is done (`tools/readings.py`, 58 readings, in CI); the alternatives are 180 | M |
 | 180 | Each alternative reading executable, with the cases where the results differ | M |
 | 181 | The rounding direction of each rule proved to be the cautious one where the docstring says so | S |
 | 182 | Quotations in French and Italian checked like the German ones | S |
@@ -367,3 +367,31 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 298 | The pipeline run twice in CI, outputs compared (determinism) | S |
 | 299 | Release automation: tag, build, attach the data | S |
 | 300 | This plan reviewed every quarter, items marked as in the 100-item plan | S |
+
+## M. Design changes from the hazard analysis
+
+[HazardAnalysis.md](HazardAnalysis.md) ends with eight actions. Each is mapped
+here to the items above that carry it further, with new items where none
+existed. Status as of the commit that added this section.
+
+| Action | Status | Items |
+|---|---|---|
+| 1. Compare content across languages, not only structure | done for cited articles, percentages, francs; 4 new divergences found | 127 (done), 182, 301, 302 |
+| 2. General checks of the text on every provision | doubled words and dates done; brackets and quotation marks open | 125, 126, 303 |
+| 3. A benchmark of what must and must not be reported | done, 16 cases, in CI | 157, 304 |
+| 4. An independent witness | `tools/recite.py`: agrees on 732 of 854 citing articles; found one generator misattribution | 183, 305 |
+| 5. Abstention as a tested property | compound words in the document checker's self-test | 157, 166 |
+| 6. Evidence whole | new findings quote the deciding words; older excerpts not reviewed | 306 |
+| 7. Scrutiny per provision | `scrutiny` in `results/counts.json` | 307 |
+| 8. Readings reviewed from the source text | register done, 0 of 58 reviewed | 179 (changed), 180, 190, 308 |
+
+| # | Item | Size |
+|---|---|---|
+| 301 | Modal verbs compared across languages after the sentences are aligned (the word-level check was dropped: 0 of 10 sampled flags real) | M |
+| 302 | The 129 one-sided flags of `results/language-checks.csv` read once, and the checks narrowed by what they show | S |
+| 303 | Unbalanced brackets and quotation marks in all three languages | S |
+| 304 | Every outside finding that is confirmed added to `data/benchmark/`, and every one that is not, as a case to stay silent on | S |
+| 305 | The 122 differences of `results/recite.csv` read and sorted into witness errors and generator errors, until the witness can gate CI | M |
+| 306 | Every finding's excerpt checked to contain the words its summary quotes | S |
+| 307 | The scrutiny levels shown per act on the site, beside the coverage | S |
+| 308 | The 58 readings in `data/readings-review.json` reviewed by someone who did not write the module | M |

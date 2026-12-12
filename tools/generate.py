@@ -499,6 +499,7 @@ def citations(abbrev, arts_by_id, words, intro="", external=None):
         elif OTHER_ACT.match(rest) or PAREN_AFTER_ACT.search(before) or ANNEX_ACT.search(before):
             cls = "other"
         elif intro and INTRO_NAMES_ACT.search(intro) and not re.search(re.escape(abbrev) + r"(?![\w-])", intro) \
+                and not re.search(r"\b(?:dieser Verordnung|dieses Gesetzes)\b", intro) \
                 and not before.rstrip().endswith("("):
             # A list introduced by «… des BankG:» cites that act, unless the citation is a
             # parenthetical cross-reference «(Art. 42i Abs. 1)» within the item.

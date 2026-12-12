@@ -1,0 +1,21 @@
+{
+  "note": "Recall benchmark (HazardAnalysis.md). Each case is a defect, confirmed against the Fedlex XML, that the pipeline must report ('report'), or a reading it must not produce ('silent'). A finding matches a case when its act and site are equal and its summary contains every string of 'contains'. Cases from outside sources name the source; every confirmed outside result is added here.",
+  "cases": [
+    {"id": "finmag-20-doubled", "expect": "report", "act": "FINMAG", "site": "20/1", "contains": ["«Gemeinden» is doubled"], "source": "swiss-law-audit CH00215"},
+    {"id": "bankv-48-fr-doubled", "expect": "report", "act": "BankV", "site": "48", "contains": ["French", "«la» is doubled"], "source": "swiss-law-audit CH00214"},
+    {"id": "bankv-45-it-doubled", "expect": "report", "act": "BankV", "site": "45/3", "contains": ["Italian", "«banca» is doubled"], "source": "swiss-law-audit CH00213"},
+    {"id": "kkv-104-it-doubled", "expect": "report", "act": "KKV", "site": "104/1/a", "contains": ["Italian", "«può» is doubled"], "source": "swiss-law-audit CH00212"},
+    {"id": "bankv-64-it-citation", "expect": "report", "act": "BankV", "site": "64/5", "contains": ["«Artikel 124a»", "«articolo 124»"], "source": "swiss-law-audit CH00157"},
+    {"id": "krev-50-fr-citation", "expect": "report", "act": "KreV-FINMA", "site": "50/1/a", "contains": ["«Artikel 57»", "«art. 56»"], "source": "swiss-law-audit CH00158"},
+    {"id": "persv-32-fr-citation", "expect": "report", "act": "FINMA-PersV", "site": "32/2", "contains": ["«Artikel 30»", "«art. 31»"], "source": "swiss-law-audit CH00159"},
+    {"id": "finiv-90-bankg-24", "expect": "report", "act": "FINIV", "site": "90", "contains": ["Art. 24 BankG", "repealed"], "source": "swiss-law-audit CH00095; this project"},
+    {"id": "erv-73-fr-citation", "expect": "report", "act": "ERV", "site": "73/b", "contains": ["«Artikel 40»", "«art. 39»"], "source": "this project (tools/textchecks.py)"},
+    {"id": "kag-118-fr-citation", "expect": "report", "act": "KAG", "site": "118", "contains": ["«Art. 126»", "«art. 125»"], "source": "this project (tools/textchecks.py)"},
+    {"id": "finiv-34-fr-citation", "expect": "report", "act": "FINIV", "site": "34/1/d", "contains": ["«Artikel 24»", "«art. 20»"], "source": "this project (tools/textchecks.py)"},
+    {"id": "finfrav-finma-30-it-citation", "expect": "report", "act": "FinfraV-FINMA", "site": "30", "contains": ["152", "151"], "source": "this project (tools/textchecks.py)"},
+    {"id": "gwv-finma-40-not-kag", "expect": "silent", "act": "GwV-FINMA", "site": "40", "contains": ["KAG"], "source": "swiss-law-audit CH00118, a misattribution: Art. 40 Abs. 3 cites GwV-FINMA's own Art. 28 and 29"},
+    {"id": "erv-72c-dem-dem", "expect": "silent", "act": "ERV", "site": "72c/1", "contains": ["doubled"], "source": "this project: «mit dem dem Belehnungsgrad … zugewiesenen Risikogewicht» is correct German"},
+    {"id": "lrov-16-dem-dem", "expect": "silent", "act": "LROV-FINMA", "site": "16/1/b/2", "contains": ["doubled"], "source": "this project: an extended attribute, correct German"},
+    {"id": "marv-13-en-en", "expect": "silent", "act": "MarV-FINMA", "site": "13/2/a", "contains": ["doubled"], "source": "this project: «en en appliquant» is correct French"}
+  ]
+}

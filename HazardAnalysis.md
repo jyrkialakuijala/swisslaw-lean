@@ -203,7 +203,65 @@ These follow from the lessons above and are concrete enough to be done.
 8. **Have the readings we adopt reviewed by someone working from the source
    text** (ROADMAP 179, 180, 190).
 
-## 6. In short
+## 6. What we did
+
+What the actions became, and what they found when they were tried. The
+ROADMAP has the same list, item by item, under «Design changes from the hazard
+analysis».
+
+1. **Content across languages** (`tools/textchecks.py`). The cited article
+   numbers, percentages and sums in francs are compared, subdivision by
+   subdivision, between the German version and each of the others. Where each
+   version has a number the other lacks, that is a finding. Where only one side
+   has a number, that is a flag for a second look (`results/language-checks.csv`,
+   129 flags), because the sentences are often just built differently. The
+   check found the three known citation divergences and **four new ones**:
+   - ERV Art. 73 Bst. b (French: 39 for 40);
+   - KAG Art. 118 (French: 125 for 126);
+   - FINIV Art. 34 Abs. 1 Bst. d (French: 20 for 24);
+   - FinfraV-FINMA Art. 30 (Italian: 151 for 152).
+
+   The comparison of modal verbs was tried and dropped. Of 60 flags, none of
+   the ten we read was real: können and pouvoir do not line up word for word,
+   so the sentences must be aligned before that check can mean anything.
+2. **General checks of the text.** Doubled words and impossible dates now run
+   over every provision in all three languages. They found the four known
+   doubled words. Unbalanced brackets and quotation marks are still to do.
+3. **Benchmark** (`data/benchmark/cases.json`, `tools/check_benchmark.py`, in
+   CI). It holds 12 cases to report and 4 to stay silent on, among them «dem
+   dem» and «en en», which the languages allow. The record before these
+   changes met 5 of the 16 cases (1 of the 12 to report); it now meets all 16.
+4. **Independent witness** (`tools/recite.py`). It reads the internal citations
+   from the rendered text with its own patterns and agrees with the generator
+   on 732 of 854 citing articles. Building it already paid off:
+   - its first versions misread «Art. 37gter» as Art. 37g and lost lists that
+     go on after a paragraph;
+   - the generator had assigned «die Grundsätze nach den Artikeln 7 und 8» in
+     GwV-FINMA Art. 5 Abs. 1 to the GwG, because the introduction names
+     «des GwG und dieser Verordnung». It now treats an introduction that also
+     names the act itself as not deciding. That moved exactly that one
+     citation.
+
+   The remaining differences are listed for reading, not counted as faults.
+5. **Abstention.** The document checker's invented example now contains
+   «KAG-Investmentgesellschaften», «GwG-konforme» and «der Weisung zum KAG».
+   The checker assigns none of the three citations to an act, and the
+   self-test holds it to that.
+6. **Evidence whole.** The new findings quote the deciding words in their
+   summaries. Older excerpts have not yet been reviewed for this.
+7. **Scrutiny per provision** (`results/counts.json`, `scrutiny`). Of the
+   13 748 subdivisions in force:
+   - 853 are formalized;
+   - 3 were read for a finding;
+   - 12 892 were only checked mechanically.
+
+   The last number is the honest description of most of the law here.
+8. **Readings** (`tools/readings.py`, `docs/data/readings.json`, in CI). The
+   register lists 58 readings adopted in 27 modules. Each has a review field,
+   and all 58 say «not reviewed». Filling that field is the work of a reader
+   who did not write the module.
+
+## 7. In short
 
 - Each way of reading finds what it can see. Depth and breadth are partners,
   not alternatives.

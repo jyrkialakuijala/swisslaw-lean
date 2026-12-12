@@ -1296,8 +1296,6 @@ def intoGwG : List Ref := [
   { site := "GwV-FINMA:3/1", text := "Artikel 2 Absatz 2 Buchstaben a–d und dquater", art := "2", path := "2/a", artIdx := 1, subIdx := some 5 },
   { site := "GwV-FINMA:3/1", text := "Artikel 2 Absatz 2 Buchstaben a–d und dquater", art := "2", path := "2/d", artIdx := 1, subIdx := some 10 },
   { site := "GwV-FINMA:3/1", text := "Artikel 2 Absatz 2 Buchstaben a–d und dquater", art := "2", path := "2/dquater", artIdx := 1, subIdx := some 13 },
-  { site := "GwV-FINMA:5/1/a", text := "Artikeln 7 und 8", art := "7", path := "", artIdx := 8, subIdx := none },
-  { site := "GwV-FINMA:5/1/a", text := "Artikeln 7 und 8", art := "8", path := "", artIdx := 10, subIdx := none },
   { site := "GwV-FINMA:11/5", text := "Artikel 7a", art := "7a", path := "", artIdx := 9, subIdx := none },
   { site := "GwV-FINMA:13/3/b", text := "Artikel 2a Absatz 2", art := "2a", path := "2", artIdx := 2, subIdx := some 4 },
   { site := "GwV-FINMA:13/4/c", text := "Artikel 2a Absatz 2", art := "2a", path := "2", artIdx := 2, subIdx := some 4 },

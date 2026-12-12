@@ -3,6 +3,18 @@
 Errors found in published work, and errors caught before publication by the
 project's own checks. Newest first.
 
+## 2026-12-12 (unreleased)
+
+- **GwV-FINMA Art. 5 Abs. 1 Bst. a cited the wrong act.** From v0.1.0 the
+  generator assigned «die Grundsätze nach den Artikeln 7 und 8» to the GwG,
+  because the list introduction reads «die folgenden Prinzipien des GwG und
+  dieser Verordnung». The articles are those of the chapter «Grundsätze» of the
+  GwV-FINMA (Art. 7 and 8, prohibited assets and relationships); the GwG's
+  Art. 7 and 8 are on documentation and organisation. An introduction that also
+  names the act itself no longer decides the act. Found by the independent
+  reading of citations (`tools/recite.py`), written after the hazard analysis.
+  Two citations move from external to internal; no finding is affected.
+
 ## 2026-12-11 (v0.5.0)
 
 - **The BV was out of date.** v0.1.0 to v0.4.0 used the BV of 3 March 2024;

@@ -21,6 +21,7 @@ import csv, json, re, sys, xml.etree.ElementTree as ET
 
 sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
 import generate as g  # noqa: E402
+import textchecks  # noqa: E402
 from enrich import DATE, iso  # noqa: E402
 
 ROOT, A = g.ROOT, g.A
@@ -210,6 +211,7 @@ def main():
         r["secondReading"] = verdict
     rows += mechanical(acts)
     rows += language_findings()
+    rows += textchecks.run()[0]
     ids = [r["id"] for r in rows]
     dups = {i for i in ids if ids.count(i) > 1}
     if dups:

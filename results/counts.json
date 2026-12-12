@@ -2,10 +2,10 @@
   "acts": 37,
   "articles": 3208,
   "subdivisions": 13087,
-  "internalCitations": 1840,
-  "externalCitations": 1931,
-  "externalCitationsActIdentified": 1866,
-  "citationsIntoFormalizedActs": 1385,
+  "internalCitations": 1842,
+  "externalCitations": 1929,
+  "externalCitationsActIdentified": 1864,
+  "citationsIntoFormalizedActs": 1383,
   "delegations": 1387,
   "definedTerms": 62,
   "amendmentEvents": 1376,
@@ -159,6 +159,193 @@
       "inForce": 457
     }
   },
+  "scrutiny": {
+    "BV": {
+      "formalized": 65,
+      "readForFinding": 0,
+      "mechanicalOnly": 818
+    },
+    "FINMAG": {
+      "formalized": 47,
+      "readForFinding": 1,
+      "mechanicalOnly": 287
+    },
+    "BankG": {
+      "formalized": 68,
+      "readForFinding": 1,
+      "mechanicalOnly": 377
+    },
+    "BankV": {
+      "formalized": 72,
+      "readForFinding": 0,
+      "mechanicalOnly": 368
+    },
+    "ERV": {
+      "formalized": 150,
+      "readForFinding": 0,
+      "mechanicalOnly": 964
+    },
+    "LiqV": {
+      "formalized": 20,
+      "readForFinding": 0,
+      "mechanicalOnly": 284
+    },
+    "GwG": {
+      "formalized": 45,
+      "readForFinding": 0,
+      "mechanicalOnly": 341
+    },
+    "GwV": {
+      "formalized": 5,
+      "readForFinding": 0,
+      "mechanicalOnly": 228
+    },
+    "GwV-FINMA": {
+      "formalized": 51,
+      "readForFinding": 0,
+      "mechanicalOnly": 331
+    },
+    "FINIG": {
+      "formalized": 55,
+      "readForFinding": 0,
+      "mechanicalOnly": 209
+    },
+    "FIDLEG": {
+      "formalized": 126,
+      "readForFinding": 1,
+      "mechanicalOnly": 307
+    },
+    "FIDLEV": {
+      "formalized": 0,
+      "readForFinding": 0,
+      "mechanicalOnly": 494
+    },
+    "KAG": {
+      "formalized": 8,
+      "readForFinding": 0,
+      "mechanicalOnly": 592
+    },
+    "FinfraG": {
+      "formalized": 103,
+      "readForFinding": 0,
+      "mechanicalOnly": 667
+    },
+    "FinfraV": {
+      "formalized": 17,
+      "readForFinding": 0,
+      "mechanicalOnly": 796
+    },
+    "KKV": {
+      "formalized": 12,
+      "readForFinding": 0,
+      "mechanicalOnly": 949
+    },
+    "KKV-FINMA": {
+      "formalized": 0,
+      "readForFinding": 0,
+      "mechanicalOnly": 537
+    },
+    "FINIV": {
+      "formalized": 0,
+      "readForFinding": 0,
+      "mechanicalOnly": 556
+    },
+    "FINIV-FINMA": {
+      "formalized": 0,
+      "readForFinding": 0,
+      "mechanicalOnly": 110
+    },
+    "RelV-FINMA": {
+      "formalized": 0,
+      "readForFinding": 0,
+      "mechanicalOnly": 356
+    },
+    "ABV-FINMA": {
+      "formalized": 0,
+      "readForFinding": 0,
+      "mechanicalOnly": 53
+    },
+    "FinfraV-FINMA": {
+      "formalized": 0,
+      "readForFinding": 0,
+      "mechanicalOnly": 254
+    },
+    "FINMAG-V": {
+      "formalized": 0,
+      "readForFinding": 0,
+      "mechanicalOnly": 58
+    },
+    "FINMA-GebV": {
+      "formalized": 9,
+      "readForFinding": 0,
+      "mechanicalOnly": 181
+    },
+    "FINMA-PV": {
+      "formalized": 0,
+      "readForFinding": 0,
+      "mechanicalOnly": 40
+    },
+    "AOV": {
+      "formalized": 0,
+      "readForFinding": 0,
+      "mechanicalOnly": 76
+    },
+    "FINMA-PersV": {
+      "formalized": 0,
+      "readForFinding": 0,
+      "mechanicalOnly": 159
+    },
+    "OffV-FINMA": {
+      "formalized": 0,
+      "readForFinding": 0,
+      "mechanicalOnly": 85
+    },
+    "HBEV-FINMA": {
+      "formalized": 0,
+      "readForFinding": 0,
+      "mechanicalOnly": 203
+    },
+    "LROV-FINMA": {
+      "formalized": 0,
+      "readForFinding": 0,
+      "mechanicalOnly": 204
+    },
+    "KreV-FINMA": {
+      "formalized": 0,
+      "readForFinding": 0,
+      "mechanicalOnly": 686
+    },
+    "MarV-FINMA": {
+      "formalized": 0,
+      "readForFinding": 0,
+      "mechanicalOnly": 312
+    },
+    "InsV-FINMA": {
+      "formalized": 0,
+      "readForFinding": 0,
+      "mechanicalOnly": 221
+    },
+    "APV-FINMA": {
+      "formalized": 0,
+      "readForFinding": 0,
+      "mechanicalOnly": 198
+    },
+    "DatV-FINMA": {
+      "formalized": 0,
+      "readForFinding": 0,
+      "mechanicalOnly": 70
+    },
+    "PDV-FINMA": {
+      "formalized": 0,
+      "readForFinding": 0,
+      "mechanicalOnly": 64
+    },
+    "AVO-FINMA": {
+      "formalized": 0,
+      "readForFinding": 0,
+      "mechanicalOnly": 457
+    }
+  },
   "circulars": {
     "circulars": 32,
     "bases": 148,
@@ -217,9 +404,9 @@
       "outdated": 0
     },
     "mechanical": {
-      "reference": 0,
+      "reference": 7,
       "numbering": 16,
-      "wording": 1,
+      "wording": 5,
       "logic": 0,
       "outdated": 20
     },

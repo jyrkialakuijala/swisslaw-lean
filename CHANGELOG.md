@@ -5,6 +5,28 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Design changes from the hazard analysis** (`HazardAnalysis.md`, section 6).
+- `tools/textchecks.py`: over every provision in German, French and Italian,
+  doubled words and impossible dates, and the cited articles, percentages and
+  sums in francs compared across languages. 11 new mechanical findings: four
+  doubled words and seven citation divergences, four of them not known before
+  (ERV Art. 73 Bst. b, KAG Art. 118, FINIV Art. 34 Abs. 1 Bst. d in French;
+  FinfraV-FINMA Art. 30 in Italian). One-sided differences are flags in
+  `results/language-checks.csv`.
+- `data/benchmark/` and `tools/check_benchmark.py` (CI): 16 cases; the
+  record before met 5.
+- `tools/recite.py`: an independent reading of internal citations. It found
+  that GwV-FINMA Art. 5 Abs. 1 Bst. a cites the GwV-FINMA's own Art. 7 and 8,
+  not the GwG's; the generator is corrected. Golden: internal citations
+  1840 → 1842, external 1931 → 1929.
+- Scrutiny per provision in `results/counts.json`: formalized, read for a
+  finding, mechanical only.
+- `tools/readings.py`: the register of the 58 readings adopted
+  (`docs/data/readings.json`, CI checks it is current).
+- The document checker's self-test holds it to abstain on compound words
+  («KAG-Investmentgesellschaften», «GwG-konforme»).
+- ROADMAP section M maps the eight actions to items; 301–308 added.
+
 **The law on 1 January 2029.** `tools/upcoming.json` now lists cumulative
 steps; the 2029 step (BV, ERV, FinfraG) is checked against the law of 2027 and
 has its own structures (`SwissLaw/Gen/Upcoming2029/`), kernel checks
