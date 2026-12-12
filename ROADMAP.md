@@ -80,7 +80,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 66 | Distinct types for francs, basis points and counts, so that a rate cannot be added to an amount — **done** (`Units`) | M |
 | 67 | Pfandbriefgesetz and Pfandbriefverordnung (cited by ERV Art. 113 and the LiqV) — **done** (`PfG.Pfandbrief`; the BEG text is in, its custody rules follow in item 68) | S |
 | 68 | Bucheffektengesetz, the parts on custody — **done** (`BEG.Custody`) | S |
-| 69 | BIV-FINMA (bank insolvency) | S |
+| 69 | BIV-FINMA (bank insolvency) — **done** (`BankG.Insolvency`, on InsV-FINMA, which replaced BIV-FINMA in 2025) | S |
 | 70 | StGB Art. 305bis–305ter, the offences the GwG refers to | S |
 
 ## B. The law ahead

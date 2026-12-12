@@ -139,7 +139,7 @@
       "inForce": 312
     },
     "InsV-FINMA": {
-      "modelled": 0,
+      "modelled": 45,
       "inForce": 221
     },
     "APV-FINMA": {
@@ -333,9 +333,9 @@
       "mechanicalOnly": 306
     },
     "InsV-FINMA": {
-      "formalized": 0,
+      "formalized": 45,
       "readForFinding": 0,
-      "mechanicalOnly": 221
+      "mechanicalOnly": 176
     },
     "APV-FINMA": {
       "formalized": 0,

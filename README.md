@@ -474,6 +474,7 @@ ingress cites an Art. 128 Abs. 2 KAG that does not exist.
 | `SwissLaw.BankG.Resolution` | BankG Art. 25–33: the triggers and the measures the FINMA may order, the approval, rejection and effect of a restructuring plan, the bail-in order of Art. 30b with its preconditions and the 5 % rule for group parents |
 | `SwissLaw.BankG.Category` | BankV Art. 2 Abs. 2–3, Anhang 3: the supervisory category from total assets, assets under management, privileged deposits and minimum capital, as the `ERV.Category` other modules take; proved monotone |
 | `SwissLaw.BankG.DepositProtection` | BankG Art. 37a–37j: the CHF 100 000 privilege, payouts, the system commitment; BankV Art. 42b from 2027 |
+| `SwissLaw.BankG.Insolvency` | InsV-FINMA (successor of BIV-FINMA): scope and the institutions without restructuring, the ten-day rejection period, ex-officio claims, the order of the estate's obligations before creditors (Art. 39), claims not paid out, the ten-year periods, avoidance look-back lengthened by restructuring, and the contracts needing a stay clause (Art. 47) |
 | `SwissLaw.BankG.Secrecy` | BankG Art. 47 |
 | `SwissLaw.BankG.Systemic` | BankG Art. 7–10a |
 | `SwissLaw.ERV.Capital`, `.Leverage` | ERV Art. 41–47e, Anhang 8: minimum capital, buffers, the simplified regime |

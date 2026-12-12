@@ -40,6 +40,7 @@ import SwissLaw.BV.RevisionRoutes
 import SwissLaw.BankG.Category
 import SwissLaw.BankG.DepositProtection
 import SwissLaw.BankG.Licence
+import SwissLaw.BankG.Insolvency
 import SwissLaw.BankG.LicenceConditions
 import SwissLaw.BankG.Resolution
 import SwissLaw.BankG.Secrecy

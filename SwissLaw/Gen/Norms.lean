@@ -4484,6 +4484,89 @@ def MarV_FINMAOverrides : List Override := [
 /-- The overrides of the MarV-FINMA whose target is not a provision in force: exactly these. -/
 theorem MarV_FINMA_overrides : badOverrides MarV_FINMA.act MarV_FINMAOverrides = [] := by decide +kernel
 
+/-- The rules of the InsV-FINMA articles the meaning layer cites. -/
+def InsV_FINMA : List ArticleNorms := [
+  { art := "2", norms := [
+      { path := "1", kind := .effect, quote := "Diese Verordnung gilt für die folgenden Finanzmarktinstitute, soweit die FINMA für deren Sanierung oder Konkurs zuständig ist:", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "1/a", kind := .effect, quote := "Banken nach Artikel 1a BankG, Personen nach Artikel 1b Absatz 1 BankG und Gesellschaften nach Artikel 2bis BankG sowie Zweigniederlassungen von ausländischen Banken nach Artikel 2 Absatz 1 Buchstabe …", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "1/b", kind := .effect, quote := "Pfandbriefzentralen nach dem PfG;", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "1/c", kind := .effect, quote := "Wertpapierhäuser nach Artikel 41 FINIG, Fondsleitungen nach Artikel 32 FINIG und Gesellschaften nach Artikel 4 FINIG sowie Zweigniederlassungen von ausländischen Wertpapierhäusern nach Artikel 52 …", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "1/d", kind := .effect, quote := "Finanzmarktinfrastrukturen nach Artikel 2 Buchstabe a FinfraG sowie Gesellschaften nach Artikel 3 FinfraG;", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "1/e", kind := .effect, quote := "Investmentgesellschaften mit variablem Kapital (SICAV) nach Artikel 36 Absatz 1 KAG mit Ausnahme von Limited Qualified Investor Funds nach Artikel 118a KAG;", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "1/f", kind := .effect, quote := "Kommanditgesellschaften für kollektive Kapitalanlagen (KmGK) nach Artikel 98 KAG mit Ausnahme von Limited Qualified Investor Funds nach Artikel 118a KAG;", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "1/g", kind := .effect, quote := "Investmentgesellschaften mit festem Kapital (SICAF) nach Artikel 110 Absatz 1 KAG;", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "1/h", kind := .effect, quote := "Versicherungsunternehmen nach Artikel 2 Absatz 1 Buchstaben a und b VAG sowie Gesellschaften nach Artikel 2a VAG.", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "2", kind := .effect, quote := "Auf Finanzmarktinstitute nach Absatz 1 Buchstaben e–g sind die Bestimmungen zur Sanierung nicht anwendbar.", modelled := true, models := ["SwissLaw.BankG.Insolvency"] }] },
+  { art := "14", norms := [
+      { path := "1", kind := .exemption, quote := "Die Frist zur Ablehnung des Sanierungsplans nach Artikel 31a BankG oder Artikel 52k VAG beträgt mindestens zehn Tage. Die Übertragung von Passiven und Vertragsverhältnissen und der damit verbundene …", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "2", kind := .duty, quote := "Gläubiger und Gläubigerinnen, die den Sanierungsplan ablehnen wollen, müssen dies schriftlich tun. Sie müssen den Namen, die Adresse, die Höhe der Forderung im Zeitpunkt der Eröffnung des …", modelled := false, models := [] }] },
+  { art := "16", norms := [
+      { path := "1", kind := .effect, quote := "Von Amtes wegen zu berücksichtigen sind:", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "1/a", kind := .effect, quote := "aus dem Grundbuch ersichtliche Forderungen samt dem laufenden Zins; und", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "1/b", kind := .effect, quote := "Forderungen gegen ein Finanzmarktinstitut nach Artikel 2 Absatz 1 Buchstaben a–d und h, die aus den Büchern des Finanzmarktinstituts ersichtlich sind.", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "2", kind := .permission, quote := "Eine Forderung gilt dann als aus den Büchern ersichtlich, wenn die Bücher ordnungsgemäss geführt sind und die Konkursverwaltung ihnen entnehmen kann, dass und in welchem Umfang die Forderung besteht.", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "3", kind := .duty, quote := "Sind die Voraussetzungen nach Absatz 2 nicht erfüllt, so stellt die Konkursverwaltung der FINMA den Antrag, dies im Rahmen des Hinweises nach Artikel 15 Absatz 2 Buchstabe g des Schuldenrufs …", modelled := false, models := [] }] },
+  { art := "27", norms := [
+      { path := "1", kind := .effect, quote := "Die Konkursverwaltung zieht, nötigenfalls auf dem Wege der Zwangsvollstreckung, fällige Forderungen, die zur Konkursmasse gehören, im In- und Ausland ein.", modelled := false, models := [] },
+      { path := "2", kind := .duty, quote := "Die Konkursverwaltung prüft Ansprüche der Konkursmasse auf:", modelled := false, models := [] },
+      { path := "2/a", kind := .duty, quote := "bewegliche Sachen, die sich im Gewahrsam oder Mitgewahrsam einer Drittperson befinden;", modelled := false, models := [] },
+      { path := "2/b", kind := .duty, quote := "Grundstücke, die im Grundbuch auf den Namen einer Drittperson eingetragen sind.", modelled := false, models := [] },
+      { path := "3", kind := .duty, quote := "Die Konkursverwaltung prüft, ob Rechtsgeschäfte nach den Artikeln 285–292 SchKG angefochten werden können. Die Dauer eines vorausgegangenen Sanierungsverfahrens sowie einer vorgängig angeordneten …", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "4", kind := .effect, quote := "Beabsichtigt die Konkursverwaltung, eine bestrittene Forderung oder einen Anspruch nach Absatz 2 oder 3 auf dem Klageweg weiterzuverfolgen, so holt sie von der FINMA die Zustimmung und zweckdienliche …", modelled := false, models := [] },
+      { path := "5", kind := .duty, quote := "Klagt die Konkursverwaltung nicht, so trifft sie eine der folgenden beiden Massnahmen:", modelled := false, models := [] },
+      { path := "5/a", kind := .procedure, quote := "Sie gibt den Gläubigern und Gläubigerinnen die Möglichkeit, nach Artikel 260 Absätze 1 und 2 SchKG die Abtretung des Klagerechts zu verlangen, und setzt ihnen dazu eine angemessene Frist.", modelled := false, models := [] },
+      { path := "5/b", kind := .duty, quote := "Sie verwertet die betreffenden Forderungen und die übrigen Ansprüche.", modelled := false, models := [] },
+      { path := "6", kind := .effect, quote := "Verbleibt nach der vollständigen Rückzahlung von Pfandbriefdarlehen ein Überschuss an Deckung oder ergibt sich im Zusammenhang mit der Übertragung von Darlehen und der Deckung nach Artikel 40a Absatz …", modelled := false, models := [] }] },
+  { art := "39", norms := [
+      { path := "1", kind := .effect, quote := "Aus der Konkursmasse werden vorab und in folgender Reihenfolge gedeckt:", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "1/a", kind := .effect, quote := "Verbindlichkeiten nach Artikel 37 BankG beziehungsweise Artikel 54bbis VAG;", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "1/b", kind := .effect, quote := "Verbindlichkeiten, welche die Konkursmasse während des Konkursverfahrens eingegangen ist;", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "1/c", kind := .effect, quote := "sämtliche Kosten für die Eröffnung und die Durchführung des Konkursverfahrens einschliesslich der Kosten für den Beauftragten nach Artikel 40a Absatz 2 PfG und die durch ihn besorgte Verwaltung von …", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "1/d", kind := .effect, quote := "Verbindlichkeiten gegenüber einer Drittverwahrungsstelle nach Artikel 17 Absatz 3 BEG.", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "2", kind := .effect, quote := "Aus dem Erlös der Verwertung von gebundenen Vermögen von Versicherungsunternehmen und von Teilvermögen von SICAV werden vorab nur die Kosten für die Inventaraufnahme, die Verwaltung und die …", modelled := false, models := [] }] },
+  { art := "40", norms := [
+      { path := "1", kind := .permission, quote := "Die Konkursverwaltung kann Abschlagsverteilungen vorsehen. Sie erstellt dafür eine provisorische Verteilungsliste und unterbreitet diese der FINMA zur Genehmigung.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Die Erstellung, Auflage und Genehmigung der abschliessenden Verteilungsliste und der Schlussrechnung richten sich nach Artikel 37e BankG, Artikel 54c VAG beziehungsweise Artikel 138b KAG.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Nach der Genehmigung der abschliessenden Verteilungsliste und der Schlussrechnung nimmt die Konkursverwaltung die Auszahlungen an die Gläubiger und Gläubigerinnen vor.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Keine Auszahlung erfolgt für Forderungen:", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "4/a", kind := .effect, quote := "deren Bestand oder Höhe nicht abschliessend feststeht;", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "4/b", kind := .effect, quote := "deren Berechtigte nicht definitiv bekannt sind;", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "4/c", kind := .effect, quote := "die teilweise durch nicht verwertete Sicherheiten im Ausland oder durch Sicherheiten nach Artikel 24 Absatz 2 gedeckt sind; oder", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "4/d", kind := .effect, quote := "die voraussichtlich durch eine ausstehende Befriedigung in einem ausländischen Zwangsvollstreckungsverfahren, das mit dem Konkurs in Zusammenhang steht, ganz oder teilweise Deckung erhalten werden.", modelled := true, models := ["SwissLaw.BankG.Insolvency"] }] },
+  { art := "44", norms := [
+      { path := "1", kind := .effect, quote := "Werden innerhalb von zehn Jahren nach Abschluss des Konkursverfahrens Vermögenswerte oder andere Rechtsansprüche neu entdeckt, so nimmt die FINMA das Konkursverfahren ohne weitere Förmlichkeiten …", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "2", kind := .power, quote := "Der Erlös aus der Verwertung der Vermögenswerte oder Rechtsansprüche wird an die Gläubiger und Gläubigerinnen verteilt, die zu Verlust gekommen sind und deren für die Auszahlung notwendige Angaben …", modelled := false, models := [] },
+      { path := "3", kind := .permission, quote := "Ist offensichtlich, dass die durch die Wiederaufnahme des Konkursverfahrens entstehenden Kosten vom zu erwartenden Erlös aus der Verwertung der Vermögenswerte oder Rechtsansprüche nicht gedeckt oder …", modelled := false, models := [] }] },
+  { art := "46", norms := [
+      { path := "1", kind := .power, quote := "Die FINMA bestimmt, wie die Insolvenz- und Geschäftsakten nach Abschluss oder Einstellung des Insolvenzverfahrens aufbewahrt werden müssen.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Die Insolvenzakten sowie die noch vorhandenen Geschäftsakten sind nach Ablauf von zehn Jahren nach Abschluss oder Einstellung des Insolvenzverfahrens auf Anordnung der FINMA zu vernichten.", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "3", kind := .effect, quote := "Vorbehalten bleiben abweichende spezialgesetzliche Aufbewahrungsvorschriften für einzelne Aktenstücke.", modelled := false, models := [] }] },
+  { art := "47", norms := [
+      { path := "1", kind := .effect, quote := "Die Pflicht nach Artikel 12 Absatz 2bis BankV gilt für:", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "1/a", kind := .effect, quote := "Verträge über den Kauf, den Verkauf, die Leihe oder Pensionsgeschäfte in Bezug auf Wertpapiere, Wertrechte oder Bucheffekten und entsprechende Geschäfte bezüglich Indizes, die diese enthalten, sowie …", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "1/b", kind := .effect, quote := "Verträge über den Kauf und Verkauf mit künftiger Lieferung, die Leihe oder Pensionsgeschäfte in Bezug auf Waren und entsprechende Geschäfte bezüglich Indizes, die diese enthalten, sowie Optionen in …", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "1/c", kind := .effect, quote := "Verträge über den Kauf, Verkauf oder Transfer von Waren, Dienstleistungen, Rechten oder Zinsen zu einem im Voraus bestimmten Preis und einem künftigen Datum (Terminkontrakte);", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "1/d", kind := .effect, quote := "Verträge über Swap-Geschäfte bezüglich Zinsen, Devisen, Währungen, Waren sowie Wertpapieren, Wertrechten, Bucheffekten, Wetter, Emissionen oder Inflation und entsprechende Geschäfte bezüglich …", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "1/e", kind := .effect, quote := "Kreditvereinbarungen im Interbankenverhältnis;", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "1/f", kind := .effect, quote := "alle anderen Verträge mit gleicher Wirkung wie diejenigen nach den Buchstaben a–e;", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "1/g", kind := .effect, quote := "Verträge nach den Buchstaben a–f in Form von Rahmenvereinbarungen (Master Agreements);", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "1/h", kind := .effect, quote := "Verträge ausländischer Gruppengesellschaften nach den Buchstaben a–g, sofern eine Bank oder ein Wertpapierhaus mit Sitz in der Schweiz die Erfüllung sicherstellt.", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "2", kind := .exemption, quote := "Die Pflicht nach Artikel 12 Absatz 2bis BankV gilt nicht für:", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "2/a", kind := .exemption, quote := "Verträge, welche die Beendigung oder die Ausübung von Rechten nach Artikel 30a Absatz 1 BankG weder direkt noch indirekt durch eine Massnahme der FINMA nach dem elften Abschnitt BankG begründen;", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "2/b", kind := .exemption, quote := "Verträge, welche direkt oder indirekt über eine Finanzmarktinfrastruktur oder ein organisiertes Handelssystem abgeschlossen oder abgerechnet werden;", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "2/c", kind := .exemption, quote := "Verträge, bei denen eine Zentralbank Gegenpartei ist;", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "2/d", kind := .exemption, quote := "Verträge von Gruppengesellschaften, die nicht im Finanzbereich tätig sind;", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "2/e", kind := .exemption, quote := "Verträge mit Gegenparteien, die keine Unternehmen im Sinne von Artikel 77 der Finanzmarktinfrastrukturverordnung vom 25. November 2015 sind;", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "2/f", kind := .exemption, quote := "Verträge betreffend die Platzierung von Finanzinstrumenten im Markt;", modelled := true, models := ["SwissLaw.BankG.Insolvency"] },
+      { path := "2/g", kind := .exemption, quote := "Änderungen bestehender Verträge, die aufgrund der Vertragsbedingungen ohne weiteres Zutun der Parteien erfolgen.", modelled := true, models := ["SwissLaw.BankG.Insolvency"] }] }
+]
+
+/-- Every subdivision in force of these articles has exactly one entry. -/
+theorem InsV_FINMA_covers : covers InsV_FINMA.act InsV_FINMA = true := by decide +kernel
+
+/-- 45 of the 64 entries are read by a formal model. -/
+theorem InsV_FINMA_modelled : modelledCount InsV_FINMA = 45 ∧ normCount InsV_FINMA = 64 := by decide +kernel
+
 /-- Relations the InsV-FINMA states between its provisions. -/
 def InsV_FINMAOverrides : List Override := [
   { site := "23/3", kind := .appliesByAnalogy, art := "16", path := "2" },
