@@ -723,6 +723,14 @@ article has a single amendment in that interval) and an upper bound for the
 others; 11 change in the law ahead and 45 in the consultation draft.
 `SwissLaw/Gen/Timeline.lean` proves every timeline in order.
 
+«Valid on» a date: `python3 -I tools/valid_on.py --on 2027-03-01` lists, for every
+act, the version Fedlex applies that day and the one the project models.
+`data/versions.json` records the dates of the 445 consolidated versions of the
+43 acts (Fedlex asked on 12 December 2026), and `SwissLaw/Gen/ValidOn.lean`
+gives `versionOn` and `modelledOn` and proves that every modelled version is one
+Fedlex lists, that no act was modelled with an older version on the day Fedlex
+was asked, and that on each step's date the two agree.
+
 Once a week a scheduled job (`.github/workflows/fedlex-watch.yml`) runs
 `tools/watch_fedlex.py`, which asks Fedlex for the versions of every act and
 opens an issue (or updates the open one) when a version in force is newer than

@@ -11,6 +11,7 @@ python3 -I tools/fetch.py --history 3  # the three previous versions of each act
 python3 -I tools/watch_fedlex.py       # versions on Fedlex the project does not use yet (exit 1 if any)
 python3 -I tools/builder_test.py       # the consolidation builder against published versions
 python3 -I tools/proposed.py --fetch   # consultation drafts (needs pdftotext): download and extract again
+python3 -I tools/valid_on.py --fetch   # the dates of every act's consolidated versions (data/versions.json)
 python3 -I tools/fetch.py --upcoming   # the versions of each step of tools/upcoming.json; fails if an act is out of date;
                                        # builds those Fedlex has no text of yet (tools/consolidate.py)
 python3 -I tools/fetch_finma.py        # FINMA's circulars (PDF) -> .cache/finma/, untracked

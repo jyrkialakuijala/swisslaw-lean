@@ -18,6 +18,7 @@ python3 -I tools/upcoming.py        # the law of each step of tools/upcoming.jso
 python3 -I tools/proposed.py        # consultation drafts, apart from law → SwissLaw/Gen/Proposed.lean
 python3 -I tools/finma_projects.py  # FINMA's announced projects as dated steps → SwissLaw/Gen/FinmaProjects.lean
 python3 -I tools/timeline.py        # a timeline per formalized provision → SwissLaw/Gen/Timeline.lean, docs/data/timeline.json
+python3 -I tools/valid_on.py        # the version of every act that applies on a day → SwissLaw/Gen/ValidOn.lean
 python3 -I tools/check_document.py --selftest   # the document checker on its invented example
 for a in $(python3 -I -c "import json; print(' '.join(x['abbrev'] for x in json.load(open('tools/acts.json'))))"); do
   python3 -I tools/totext.py "$a" > /dev/null
