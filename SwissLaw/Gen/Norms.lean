@@ -1553,6 +1553,38 @@ def ERV : List ArticleNorms := [
       { path := "4", kind := .effect, quote := "Für ausgefallene Positionen gilt, nach Abzug von Einzelwertberichtigungen sowie Teilausbuchungen, ein Risikogewicht von 100 Prozent.", modelled := false, models := [] },
       { path := "5", kind := .power, quote := "Die FINMA erlässt technische Ausführungsbestimmungen zum IRB. Sie richtet sich dabei nach dem CRE, kann jedoch zur Berücksichtigung der Praxis der Schweizer Banken Abweichungen vorsehen bei der …", modelled := false, models := [] },
       { path := "6", kind := .effect, quote := "Bei fehlender Regelung nach dem IRB gelten sinngemäss die Bestimmungen des SA-BIZ.", modelled := false, models := [] }] },
+  { art := "83", norms := [
+      { path := "1", kind := .permission, quote := "Eine Bank kann die Mindesteigenmittel zur Unterlegung der Marktrisiken nach dem einfachen Marktrisiko-Standardansatz berechnen, wenn sie die folgenden Voraussetzungen erfüllt:", modelled := true, models := ["SwissLaw.ERV.MarketRiskSimple"] },
+      { path := "1/a", kind := .permission, quote := "Sie ist keine international tätige systemrelevante Bank nach Artikel 124a Absatz 1.", modelled := true, models := ["SwissLaw.ERV.MarketRiskSimple"] },
+      { path := "1/b", kind := .permission, quote := "Sie betreibt keinen Korrelationshandel.", modelled := true, models := ["SwissLaw.ERV.MarketRiskSimple"] },
+      { path := "1/c", kind := .permission, quote := "Sie wendet nicht den Marktrisiko-Standardansatz (Art. 87) oder den Marktrisiko-Modellansatz (Art. 88) an.", modelled := true, models := ["SwissLaw.ERV.MarketRiskSimple"] },
+      { path := "1/d", kind := .permission, quote := "Sie weist keine komplexen Handelsaktivitäten auf.", modelled := true, models := ["SwissLaw.ERV.MarketRiskSimple"] },
+      { path := "2", kind := .permission, quote := "In begründeten Einzelfällen kann die FINMA die Anwendung des Marktrisiko-Standardansatzes anordnen, auch wenn die Bank die Voraussetzungen nach Absatz 1 erfüllt.", modelled := true, models := ["SwissLaw.ERV.MarketRiskSimple"] },
+      { path := "3", kind := .duty, quote := "Banken nach Absatz 1, die keine Kreditderivate im Handelsbuch halten und deren Handelsbuch bestimmte Grenzwerte nicht überschreitet, dürfen die Mindesteigenmittel zur Unterlegung von Zins- und …", modelled := false, models := [] },
+      { path := "4", kind := .power, quote := "Die FINMA legt die Grenzwerte fest.", modelled := false, models := [] },
+      { path := "5", kind := .effect, quote := "Bei der Berechnung der Mindesteigenmittel zur Unterlegung der Marktrisiken auf konsolidierter Basis ist eine Kombination des De-Minimis-Ansatzes mit den Ansätzen nach Artikel 82 Absatz 1 möglich, …", modelled := false, models := [] }] },
+  { art := "83a", norms := [
+      { path := "1", kind := .effect, quote := "Nach dem einfachen Marktrisiko-Standardansatz sind die Mindesteigenmittel wie folgt zu berechnen:", modelled := true, models := ["SwissLaw.ERV.MarketRiskSimple"] },
+      { path := "1/a", kind := .effect, quote := "Die Mindesteigenmittel vor Skalierung zur Unterlegung des Zins-, des Aktienpreis-, des Währungs-, des Goldpreis- und des Rohstoffrisikos werden nach den Artikeln 84–86a berechnet.", modelled := true, models := ["SwissLaw.ERV.MarketRiskSimple"] },
+      { path := "1/b", kind := .effect, quote := "Der Wert nach Buchstabe a pro Risikokategorie wird mit dem Skalierungsfaktor der entsprechenden Risikokategorie multipliziert.", modelled := true, models := ["SwissLaw.ERV.MarketRiskSimple"] },
+      { path := "1/c", kind := .effect, quote := "Die nach Buchstabe b skalierten Werte aller Risikokategorien werden addiert.", modelled := true, models := ["SwissLaw.ERV.MarketRiskSimple"] },
+      { path := "2", kind := .effect, quote := "Bei der Berechnung nach Absatz 1 Buchstabe a sind pro Risikokategorie die entsprechenden Risiken von Optionen zu berücksichtigen.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Der Skalierungsfaktor beträgt für:", modelled := true, models := ["SwissLaw.ERV.MarketRiskSimple"] },
+      { path := "3/a", kind := .effect, quote := "das Zinsrisiko: 1,3;", modelled := true, models := ["SwissLaw.ERV.MarketRiskSimple"] },
+      { path := "3/b", kind := .effect, quote := "das Aktienpreisrisiko: 3,5;", modelled := true, models := ["SwissLaw.ERV.MarketRiskSimple"] },
+      { path := "3/c", kind := .effect, quote := "das Währungs- und das Goldpreisrisiko: 1,2;", modelled := true, models := ["SwissLaw.ERV.MarketRiskSimple"] },
+      { path := "3/d", kind := .effect, quote := "das Rohstoffrisiko: 1,9.", modelled := true, models := ["SwissLaw.ERV.MarketRiskSimple"] },
+      { path := "4", kind := .power, quote := "Die FINMA erlässt technische Ausführungsbestimmungen zur Berechnung der Mindesteigenmittel nach dem einfachen Marktrisiko-Standardansatz. Sie richtet sich dabei nach dem MAR.", modelled := false, models := [] }] },
+  { art := "84", norms := [
+      { path := "1", kind := .effect, quote := "Die Mindesteigenmittel vor Skalierung zur Unterlegung des spezifischen Zinsrisikos der dem Handelsbuch zugeordneten Positionen ergeben sich aus der Multiplikation des absoluten Betrags der …", modelled := true, models := ["SwissLaw.ERV.MarketRiskSimple"] },
+      { path := "2", kind := .duty, quote := "Die Mindesteigenmittel vor Skalierung zur Unterlegung des allgemeinen Zinsrisikos dieser Positionen entsprechen der Summe der pro Währung mittels der Laufzeitmethode oder der Durationsmethode …", modelled := false, models := [] }] },
+  { art := "85", norms := [
+      { path := "1", kind := .effect, quote := "Die Mindesteigenmittel vor Skalierung zur Unterlegung des spezifischen Aktienpreisrisikos der dem Handelsbuch zugeordneten Positionen betragen 8 Prozent der Summe des absoluten Betrags der …", modelled := true, models := ["SwissLaw.ERV.MarketRiskSimple"] },
+      { path := "2", kind := .effect, quote := "Die Mindesteigenmittel vor Skalierung zur Unterlegung des allgemeinen Aktienpreisrisikos dieser Positionen betragen 8 Prozent der Summe des absoluten Betrags der Nettopositionen pro nationalen Markt.", modelled := true, models := ["SwissLaw.ERV.MarketRiskSimple"] },
+      { path := "3", kind := .power, quote := "Die FINMA regelt Kriterien für Aktienindizes, für die abweichende Prozentsätze gelten können, und legt diese Prozentsätze fest. Sie richtet sich dabei nach dem MAR.", modelled := false, models := [] }] },
+  { art := "86", norms := [
+      { path := "1", kind := .effect, quote := "Die Mindesteigenmittel vor Skalierung zur Unterlegung des Währungsrisikos der dem Banken- oder dem Handelsbuch zugeordneten Positionen betragen 8 Prozent der pro Fremdwährung berechneten und in …", modelled := true, models := ["SwissLaw.ERV.MarketRiskSimple"] },
+      { path := "2", kind := .effect, quote := "Die Mindesteigenmittel vor Skalierung zur Unterlegung des Goldpreisrisikos dieser Positionen betragen 8 Prozent des absoluten Betrags der in Franken umgerechneten Nettoposition.", modelled := true, models := ["SwissLaw.ERV.MarketRiskSimple"] }] },
   { art := "90", norms := [
       { path := "1", kind := .duty, quote := "Die Mindesteigenmittel, die zur Unterlegung der operationellen Risiken vorliegen müssen, sind nach dem Standardansatz für operationelle Risiken zu berechnen.", modelled := true, models := ["SwissLaw.ERV.OperationalRisk"] },
       { path := "2", kind := .effect, quote := "Der Standardansatz basiert auf folgenden Kennzahlen:", modelled := true, models := ["SwissLaw.ERV.OperationalRisk"] },
@@ -1803,8 +1835,8 @@ def ERV : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem ERV_covers : covers ERV.act ERV = true := by decide +kernel
 
-/-- 245 of the 372 entries are read by a formal model. -/
-theorem ERV_modelled : modelledCount ERV = 245 ∧ normCount ERV = 372 := by decide +kernel
+/-- 265 of the 399 entries are read by a formal model. -/
+theorem ERV_modelled : modelledCount ERV = 265 ∧ normCount ERV = 399 := by decide +kernel
 
 /-- Relations the ERV states between its provisions. -/
 def ERVOverrides : List Override := [
@@ -3288,6 +3320,37 @@ def KreV_FINMAOverrides : List Override := [
 
 /-- The overrides of the KreV-FINMA whose target is not a provision in force: exactly these. -/
 theorem KreV_FINMA_overrides : badOverrides KreV_FINMA.act KreV_FINMAOverrides = [] := by decide +kernel
+
+/-- The rules of the MarV-FINMA articles the meaning layer cites. -/
+def MarV_FINMA : List ArticleNorms := [
+  { art := "17", norms := [
+      { path := "", kind := .effect, quote := "Als geschlossene Position aus der Verrechnung einer Long- mit einer Shortposition gilt der kleinere der absoluten Beträge dieser Positionen. Ist keine Verrechnung möglich, so hat die geschlossene …", modelled := true, models := ["SwissLaw.ERV.MarketRiskSimple"] }] },
+  { art := "26", norms := [
+      { path := "1", kind := .effect, quote := "Die Mindesteigenmittel vor Skalierung nach Artikel 83a Absatz 1 Buchstabe a ERV zur Unterlegung des allgemeinen Aktienpreisrisikos betragen 8 Prozent der Summe des absoluten Betrags der …", modelled := true, models := ["SwissLaw.ERV.MarketRiskSimple"] },
+      { path := "2", kind := .permission, quote := "Der nationale Markt entspricht dem Aktienmarkt, an dem die Aktieninstrumente des Emittenten kotiert sind. Sind die Aktieninstrumente an mehreren Aktienmärkten kotiert, so gilt der Heimmarkt des …", modelled := false, models := [] }] },
+  { art := "27", norms := [
+      { path := "1", kind := .effect, quote := "Die Mindesteigenmittel vor Skalierung nach Artikel 83a Absatz 1 Buchstabe a ERV zur Unterlegung des spezifischen Aktienpreisrisikos der Positionen mit Aktienpreisrisiken betragen 8 Prozent der Summe …", modelled := false, models := [] },
+      { path := "1/a", kind := .effect, quote := "absoluter Betrag der Nettoposition nach Artikel 51 oder 52 ERV pro Emission;", modelled := false, models := [] },
+      { path := "1/b", kind := .effect, quote := "absoluter Betrag der Nettoposition nach Artikel 51 ERV pro Aktienindex.", modelled := false, models := [] },
+      { path := "2", kind := .permission, quote := "In Abweichung von Absatz 1 kann für einen Aktienindex ein Satz von 2 Prozent verwendet werden, sofern der Index breit genug diversifiziert ist und auf ihn mindestens ein handelbarer Future existiert.", modelled := true, models := ["SwissLaw.ERV.MarketRiskSimple"] },
+      { path := "3", kind := .duty, quote := "Verfolgt die Bank eine Arbitragestrategie mit Aktienindexfutures, so müssen die Mindesteigenmittel nur für eine Seite der Arbitrageposition berechnet werden und es kann für diese Seite der Satz nach …", modelled := false, models := [] },
+      { path := "3/a", kind := .duty, quote := "auf denselben Index lauten, unabhängig von ihren Laufzeiten oder Handelsplätzen; oder", modelled := false, models := [] },
+      { path := "3/b", kind := .duty, quote := "identische Laufzeiten aufweisen und auf ähnliche Indizes lauten.", modelled := false, models := [] },
+      { path := "4", kind := .permission, quote := "Verfolgt die Bank eine Arbitragestrategie mit Futures auf breit genug diversifizierte Indizes auf der einen Seite und einem Aktienkorb auf der anderen Seite, so darf der Satz nach Absatz 2 auch auf …", modelled := false, models := [] },
+      { path := "4/a", kind := .permission, quote := "die Arbitrageposition absichtlich eingegangen wurde und separat überwacht wird; und", modelled := false, models := [] },
+      { path := "4/b", kind := .permission, quote := "die Zusammensetzung des Aktienkorbes mindestens 90 Prozent des in seine fiktiven Bestandteile aufgeteilten Indexes abdeckt.", modelled := false, models := [] }] },
+  { art := "36", norms := [
+      { path := "1", kind := .procedure, quote := "Im vereinfachten Verfahren entsprechen die Mindesteigenmittel vor Skalierung nach Artikel 83a Absatz 1 Buchstabe a ERV pro Rohstoffkategorie der Summe von:", modelled := true, models := ["SwissLaw.ERV.MarketRiskSimple"] },
+      { path := "1/a", kind := .procedure, quote := "15 Prozent des absoluten Betrags der Nettoposition; und", modelled := true, models := ["SwissLaw.ERV.MarketRiskSimple"] },
+      { path := "1/b", kind := .procedure, quote := "3 Prozent der Summe der absoluten Beträge der Long- und der Shortpositionen.", modelled := true, models := ["SwissLaw.ERV.MarketRiskSimple"] },
+      { path := "2", kind := .effect, quote := "Artikel 35 Absatz 1 Buchstabe a gilt sinngemäss.", modelled := false, models := [] }] }
+]
+
+/-- Every subdivision in force of these articles has exactly one entry. -/
+theorem MarV_FINMA_covers : covers MarV_FINMA.act MarV_FINMA = true := by decide +kernel
+
+/-- 6 of the 17 entries are read by a formal model. -/
+theorem MarV_FINMA_modelled : modelledCount MarV_FINMA = 6 ∧ normCount MarV_FINMA = 17 := by decide +kernel
 
 /-- Relations the MarV-FINMA states between its provisions. -/
 def MarV_FINMAOverrides : List Override := [

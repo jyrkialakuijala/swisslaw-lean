@@ -55,6 +55,7 @@ import SwissLaw.ERV.LargeExposureCheck
 import SwissLaw.ERV.LargeExposurePositions
 import SwissLaw.ERV.Leverage
 import SwissLaw.ERV.LeverageExposure
+import SwissLaw.ERV.MarketRiskSimple
 import SwissLaw.ERV.Mortgages
 import SwissLaw.ERV.NthToDefault
 import SwissLaw.ERV.OperationalRisk

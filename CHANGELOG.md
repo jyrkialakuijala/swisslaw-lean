@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Simplified market-risk approach** (`SwissLaw.ERV.MarketRiskSimple`, ROADMAP 28), the first module on the MarV-FINMA. General interest-rate risk and the commodity maturity ladder use annex formulas that are images in the source; their results are inputs. New logic finding `ERV-Anhang5-6-24`: the rows of Anhang 5 («< 6 Monate», «> 6 Monate und < 24 Monate», «> 24 Monate») leave exactly 6 and 24 months uncovered, in all three languages and in the 2027 version; second reading in data/verify/.
+
 **Financial collateral** (`SwissLaw.ERV.Collateral`, ROADMAP 27). KreV-FINMA Art. 85–101 with the haircut table of Anhang 3 Ziff. 4. Two readings adopted: the merged cells of the published table (three values over five maturity bands), and the formula of Ziff. 2, an image in the source, read as the Basel formula its legend describes. Proved `floor_twenty`, `mismatch_twenty`, `haircut_mono`, `haircut_quality`, `adjusted_ge_uncovered`.
 
 **SA-CCR** (`SwissLaw.ERV.SaCcr`, ROADMAP 26), the first module on the KreV-FINMA. What the text states is computed; the formulas of Anhang 1 Ziff. 2–14 and 16–19 are images in the source and enter as inputs (replacement cost, multiplier, maturity factors, deltas of options; partial netting is replaced by the alternative Art. 22 Abs. 2 allows). Proved `walkaway_no_netting`, `eadSpecial_le`, `ead_mono`, `credit_factor_order`, `mpor_ge_five`, `netted_le_gross`.

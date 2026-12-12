@@ -1,0 +1,10 @@
+{
+ "id": "ERV-Anhang5-6-24",
+ "verdict": "confirmed",
+ "checked": [
+  "ERV Anhang 5 (German, French, Italian)",
+  "ERV Anhang 5 version of 2027-01-01"
+ ],
+ "note": "German «< 6 Monate | 0,25 %», «> 6 Monate und < 24 Monate | 1,00 %», «> 24 Monate | 1,60 %», twice (government paper of rating classes 3 and 4, and qualified instruments). French «< 6 mois», «> 6 mois et < 24 mois», «> 24 mois»; Italian «< 6 mesi», «> 6 mesi e < 24 mesi», «> 24 mesi». The ERV of 1 January 2027 is unchanged.",
+ "counterReading": "The rows follow the Basel standard, whose bands are «6 months or less», «greater than 6 and up to and including 24 months» and «exceeding 24 months»; read that way, the strict signs are a transcription slip with no practical effect. The module adopts this reading (`specificRate`)."
+}

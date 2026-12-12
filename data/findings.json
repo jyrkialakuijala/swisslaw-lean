@@ -207,6 +207,15 @@
   "summary": "Anhang 9 Ziff. 2 (Art. 129 Abs. 3): a Gesamtengagement of exactly 1341 billion francs is under the heading of Ziff. 2.1 («bis zu 1341 Milliarden Franken») but in none of its buckets (G4 is «< 1341 Mrd. CHF»), and Ziff. 2.2 begins «über 1341». Same in French and Italian. The version of 1 January 2027 makes G4 «≤ 1591 Mrd. CHF»."
  },
  {
+  "id": "ERV-Anhang5-6-24",
+  "family": "logic",
+  "basis": "proved",
+  "act": "ERV",
+  "site": "84/1",
+  "theorem": "ERV.MarketRiskSimple.gap_at_6_and_24",
+  "summary": "Anhang 5 (Art. 84 Abs. 1): the rates for specific interest-rate risk have rows «< 6 Monate», «> 6 Monate und < 24 Monate» and «> 24 Monate»; a residual maturity of exactly 6 or exactly 24 months meets none. Same in French and Italian, and in the version of 1 January 2027."
+ },
+ {
   "id": "FinfraG-98-exact",
   "family": "logic",
   "basis": "proved",

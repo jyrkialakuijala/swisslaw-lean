@@ -319,6 +319,16 @@
   "review": "not reviewed"
  },
  {
+  "module": "SwissLaw.ERV.MarketRiskSimple",
+  "declaration": "SwissLaw.ERV.MarketRiskSimple.specificRate",
+  "line": 96,
+  "provisions": [
+   "Anhang 5 ERV"
+  ],
+  "reading": "Reading adopted: the maturity bounds are read as in the Basel standard the annex follows: up to and including 6 months, over 6 and up to and including 24 months, over 24 months. An issue of the categories «Übrige» with a rating class not listed (1–4) is treated as unrated.",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.ERV.Mortgages",
   "declaration": "SwissLaw.ERV.Mortgages.constructionWeight",
   "line": 199,

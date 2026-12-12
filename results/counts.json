@@ -27,7 +27,7 @@
       "inForce": 440
     },
     "ERV": {
-      "modelled": 245,
+      "modelled": 265,
       "inForce": 1114
     },
     "LiqV": {
@@ -135,7 +135,7 @@
       "inForce": 686
     },
     "MarV-FINMA": {
-      "modelled": 0,
+      "modelled": 6,
       "inForce": 312
     },
     "InsV-FINMA": {
@@ -181,9 +181,9 @@
       "mechanicalOnly": 350
     },
     "ERV": {
-      "formalized": 245,
+      "formalized": 265,
       "readForFinding": 0,
-      "mechanicalOnly": 869
+      "mechanicalOnly": 849
     },
     "LiqV": {
       "formalized": 20,
@@ -316,9 +316,9 @@
       "mechanicalOnly": 610
     },
     "MarV-FINMA": {
-      "formalized": 0,
+      "formalized": 6,
       "readForFinding": 0,
-      "mechanicalOnly": 312
+      "mechanicalOnly": 306
     },
     "InsV-FINMA": {
       "formalized": 0,
@@ -400,7 +400,7 @@
       "reference": 17,
       "numbering": 0,
       "wording": 2,
-      "logic": 36,
+      "logic": 37,
       "outdated": 0
     },
     "mechanical": {
