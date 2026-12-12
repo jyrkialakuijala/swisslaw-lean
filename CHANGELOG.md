@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Nth-to-default baskets** (`SwissLaw.ERV.NthToDefault`, ROADMAP 24). RVV-FINMA Art. 14 (from 2027), with a kernel-evaluable sort by risk-weighted amount. Proved `first_to_default_all`, `counted_length`, `default_adds_back`, `bought_not_reduced`.
+
 **Trading-book positions** (`SwissLaw.ERV.TradingBookPositions`, ROADMAP 23). RVV-FINMA Art. 7–10 (from 2027): `positions` per holding and approach, `towards` per counterparty, Art. 9 as `effectiveApproach`. Proved `approach_matters_only_for_securities`, `cln_twice`, `soldProtection_le`, `mapped_sovereign_left_out`.
 
 **Large-exposure check of a book** (`SwissLaw.ERV.LargeExposureCheck`, ROADMAP 22). Joins `ERV.LargeExposurePositions` (the parts of a total position under the RVV-FINMA) to `ERV.Concentration` (the limits of the ERV): `check`, `violations`, `largeExposures`. Proved `check_length`, `checkOne_violation_large` and `violation_in_large`.

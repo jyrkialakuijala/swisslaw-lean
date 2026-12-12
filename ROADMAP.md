@@ -35,7 +35,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 21 | `ERV.Software` into `ERV.Capital`: the CET1 after the 2029 deduction feeds the capital ratios — **done** (`ERV.SoftwareCapital`) | S |
 | 22 | `ERV.LargeExposurePositions` into `ERV.Concentration`: one function from a list of counterparties and parts to the limit check of each — **done** (`ERV.LargeExposureCheck`) | S |
 | 23 | RVV-FINMA Art. 7, 9, 10: trading-book positions under the simplified and the full market-risk approaches — **done** (`ERV.TradingBookPositions`) | M |
-| 24 | RVV-FINMA Art. 14: nth-to-default baskets | S |
+| 24 | RVV-FINMA Art. 14: nth-to-default baskets — **done** (`ERV.NthToDefault`) | S |
 | 25 | RVV-FINMA Art. 1–2: groups of connected counterparties computed from links (a union-find), proved to partition the counterparties | M |
 | 26 | KreV-FINMA Art. 3–27: SA-CCR replacement cost and potential future exposure | L |
 | 27 | KreV-FINMA Art. 85–103: collateral, the simple and the comprehensive approach with haircuts | M |

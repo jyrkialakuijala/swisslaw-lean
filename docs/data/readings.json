@@ -309,6 +309,26 @@
   "review": "not reviewed"
  },
  {
+  "module": "SwissLaw.ERV.NthToDefault",
+  "declaration": "SwissLaw.ERV.Positions.NthToDefault.counted",
+  "line": 57,
+  "provisions": [
+   "Art. 14 Bst. b"
+  ],
+  "reading": "Reading adopted: «risikogewichtet kleinsten» orders the names by risk-weighted amount; equal amounts keep the order of the basket.",
+  "review": "not reviewed"
+ },
+ {
+  "module": "SwissLaw.ERV.NthToDefault",
+  "declaration": "SwissLaw.ERV.Positions.NthToDefault.boughtPosition",
+  "line": 83,
+  "provisions": [
+   "Art. 14 Bst. a"
+  ],
+  "reading": "Reading adopted: the provision places the credit equivalent in the position «gegenüber der jeweiligen Schuldnerin oder dem jeweiligen Schuldner»; it is added to the position towards the reference entity, as written.",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.ERV.OperationalRisk",
   "declaration": "SwissLaw.ERV.OperationalRisk.multiplier",
   "line": 71,
