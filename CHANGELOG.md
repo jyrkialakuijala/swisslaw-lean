@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**The GwV-FINMA of 2027 beyond Art. 56** (`GwG.FinmaChanges2027`, ROADMAP 84). Formalized with both versions where a rule changes: Art. 65 Abs. 2 (a supervised intermediary keeping sub-accounts for individual clients must now always declare the beneficial owner; proved that every case requiring a declaration before still does), Art. 10 Abs. 2–3 (the relief for domestic payments for goods and services is repealed; proved the 2027 relief never allows what today's forbids), Art. 37 Abs. 3 and 5 (correspondent banking), Art. 30 (embargo measures; every provision it applies is proved in force in 2027), Art. 9b, and the new editions of the incorporated self-regulation (VSB 27, SVV regulation of 2026) named consistently by Art. 35, 40 and 41.
+
 README: the formalized provisions reworded in 2027 brought up to date (ten, eight formalized in both versions).
 
 **The ERV changes of 2027 mapped to the formalized rules** (`ERV.Changes2027`, ROADMAP 83). Each provision AS 2026 207 changes from 1 January 2027 is listed with the Lean rule it moves. Proved: the 2027 loan-to-value ratio (undrawn parts of commitments only) never exceeds the wording in force read literally; the exemptions from the annual report of the twenty largest positions grow (supranational organisations, counterparties FINMA designates); a foreign covered bond that fails Art. 71b Abs. 1 takes its issuer's weight; for defaulted positions (Anhang 3 Ziff. 5.2–5.3) the part weighted at 100 % or 150 % grows to include the mortgage-covered part. Art. 100 Abs. 5bis–5quater were already formalized ahead; Art. 5b Abs. 4, 109 Abs. 6 and 115 Abs. 3 move no parameter.

@@ -100,7 +100,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 81 | «Valid on»: given a date, the version of every act that applies — **done** (`tools/valid_on.py`, `SwissLaw/Gen/ValidOn.lean`) | M |
 | 82 | Generated act structures indexed by date, one Lean value per act — **done** (`tools/dated.py`, `SwissLaw.Gen.Dated`) | L |
 | 83 | The ERV changes of 2027 mapped to the formalized rules whose parameters change — **done** (`ERV.Changes2027`) | M |
-| 84 | The GwV-FINMA changes of 2027 beyond Art. 56 | S |
+| 84 | The GwV-FINMA changes of 2027 beyond Art. 56 — **done** (`GwG.FinmaChanges2027`) | S |
 | 85 | The FinfraV changes of 2027 | M |
 | 86 | The FINMA-GebV changes of 2027 in `FINMAG.Levy` | S |
 | 87 | Every worked example run under the parameters of each step, with the differences reported | M |

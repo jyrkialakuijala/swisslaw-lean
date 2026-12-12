@@ -43,7 +43,7 @@
       "inForce": 233
     },
     "GwV-FINMA": {
-      "modelled": 92,
+      "modelled": 98,
       "inForce": 382
     },
     "FINIG": {
@@ -217,9 +217,9 @@
       "mechanicalOnly": 228
     },
     "GwV-FINMA": {
-      "formalized": 92,
+      "formalized": 98,
       "readForFinding": 0,
-      "mechanicalOnly": 290
+      "mechanicalOnly": 284
     },
     "FINIG": {
       "formalized": 63,
@@ -400,9 +400,9 @@
     "built": [],
     "crossNew": 0,
     "circularsNew": 0,
-    "formalizedGone": 0,
-    "formalizedChanged": 10,
-    "formalizedChangedAhead": 8,
+    "formalizedGone": 1,
+    "formalizedChanged": 15,
+    "formalizedChangedAhead": 12,
     "tasks": {
       "clauses": 144,
       "namedByOrdinance": 90,

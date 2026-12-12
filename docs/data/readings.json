@@ -809,6 +809,16 @@
   "review": "not reviewed"
  },
  {
+  "module": "SwissLaw.GwG.FinmaChanges2027",
+  "declaration": "SwissLaw.GwG.FinmaChanges2027.reducedData2026",
+  "line": 80,
+  "provisions": [
+   "Art. 10 Abs. 2–3 GwV-FINMA (in force)"
+  ],
+  "reading": "Reading adopted: Abs. 3 lets such a payment use Abs. 2 even when its condition cannot be met.",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.GwG.Reporting",
   "declaration": "SwissLaw.GwG.grounds",
   "line": 78,

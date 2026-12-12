@@ -6246,6 +6246,10 @@ GwV,12b,1/c,2020-01-01,text,absent,,
 GwV,12b,1/c,2021-08-01,text,absent,,
 GwV,12b,1/c,2023-01-01,text,inForce,yes,
 GwV,12b,1/c,2026-10-01,text,inForce,,
+GwV-FINMA,10,3,2020-01-01,amended,,,AS 2018 2691
+GwV-FINMA,10,3,2021-01-01,text,inForce,,
+GwV-FINMA,10,3,2023-01-01,text,inForce,,
+GwV-FINMA,10,3,2027-01-01,text,repealed,yes,
 GwV-FINMA,11,1,2021-01-01,text,inForce,,
 GwV-FINMA,11,1,2021-01-01,repealed,,,AS 2020 5327
 GwV-FINMA,11,1,2021-01-01,inserted,,,AS 2020 5327
@@ -6343,6 +6347,14 @@ GwV-FINMA,2,f,2027-01-01,text,inForce,,
 GwV-FINMA,21,,2021-01-01,text,inForce,,
 GwV-FINMA,21,,2023-01-01,text,inForce,,
 GwV-FINMA,21,,2027-01-01,text,inForce,,
+GwV-FINMA,35,,2020-01-01,amended,,,AS 2018 2691
+GwV-FINMA,35,,2021-01-01,text,inForce,,
+GwV-FINMA,35,,2023-01-01,text,inForce,,
+GwV-FINMA,35,,2027-01-01,text,inForce,yes,
+GwV-FINMA,37,3,2020-01-01,amended,,,AS 2018 2691
+GwV-FINMA,37,3,2021-01-01,text,inForce,,
+GwV-FINMA,37,3,2023-01-01,text,inForce,,
+GwV-FINMA,37,3,2027-01-01,text,inForce,yes,
 GwV-FINMA,40,1,2020-01-01,amended,,,AS 2018 2691
 GwV-FINMA,40,1,2021-01-01,text,inForce,,
 GwV-FINMA,40,1,2023-01-01,text,inForce,,
@@ -6351,6 +6363,10 @@ GwV-FINMA,41,1,2020-01-01,amended,,,AS 2018 2691
 GwV-FINMA,41,1,2021-01-01,text,inForce,,
 GwV-FINMA,41,1,2023-01-01,text,inForce,,
 GwV-FINMA,41,1,2027-01-01,text,inForce,,
+GwV-FINMA,42,1,2021-01-01,text,inForce,,
+GwV-FINMA,42,1,2023-01-01,text,inForce,yes,
+GwV-FINMA,42,1,2023-01-01,amended,,,AS 2022 703
+GwV-FINMA,42,1,2027-01-01,text,inForce,yes,
 GwV-FINMA,51,1,2020-01-01,amended,,,AS 2018 2691
 GwV-FINMA,51,1,2021-01-01,text,inForce,,
 GwV-FINMA,51,1,2023-01-01,text,inForce,,
@@ -6444,6 +6460,12 @@ GwV-FINMA,62,,2027-01-01,text,inForce,,
 GwV-FINMA,63,4,2021-01-01,text,inForce,,
 GwV-FINMA,63,4,2023-01-01,text,inForce,,
 GwV-FINMA,63,4,2027-01-01,text,inForce,,
+GwV-FINMA,65,2/c,2021-01-01,text,inForce,,
+GwV-FINMA,65,2/c,2021-01-01,inserted,,,AS 2020 6355
+GwV-FINMA,65,2/c,2021-01-01,amended,,,AS 2020 5327
+GwV-FINMA,65,2/c,2023-01-01,text,inForce,,
+GwV-FINMA,65,2/c,2023-01-01,amended,,,AS 2022 703
+GwV-FINMA,65,2/c,2027-01-01,text,inForce,yes,
 GwV-FINMA,73,2,2021-01-01,text,inForce,,
 GwV-FINMA,73,2,2023-01-01,text,inForce,,
 GwV-FINMA,73,2,2027-01-01,text,inForce,,

@@ -1070,6 +1070,7 @@ def entries : List Entry := [
   ⟨"GwV", "12b", "1/a", ⟨2026, 10, 1⟩, ⟨2023, 1, 1⟩, true, none, [⟨2023, 1, 1⟩]⟩,
   ⟨"GwV", "12b", "1/b", ⟨2026, 10, 1⟩, ⟨2023, 1, 1⟩, true, none, [⟨2023, 1, 1⟩]⟩,
   ⟨"GwV", "12b", "1/c", ⟨2026, 10, 1⟩, ⟨2023, 1, 1⟩, true, none, [⟨2023, 1, 1⟩]⟩,
+  ⟨"GwV-FINMA", "10", "3", ⟨2023, 1, 1⟩, ⟨2020, 1, 1⟩, true, some ⟨2027, 1, 1⟩, [⟨2020, 1, 1⟩, ⟨2027, 1, 1⟩]⟩,
   ⟨"GwV-FINMA", "11", "1", ⟨2023, 1, 1⟩, ⟨2023, 1, 1⟩, true, none, [⟨2021, 1, 1⟩, ⟨2023, 1, 1⟩]⟩,
   ⟨"GwV-FINMA", "11", "2", ⟨2023, 1, 1⟩, ⟨2021, 1, 1⟩, true, none, [⟨2021, 1, 1⟩]⟩,
   ⟨"GwV-FINMA", "11", "3", ⟨2023, 1, 1⟩, ⟨2021, 1, 1⟩, true, none, [⟨2021, 1, 1⟩]⟩,
@@ -1090,8 +1091,11 @@ def entries : List Entry := [
   ⟨"GwV-FINMA", "2", "d", ⟨2023, 1, 1⟩, ⟨2021, 1, 1⟩, true, none, [⟨2021, 1, 1⟩]⟩,
   ⟨"GwV-FINMA", "2", "f", ⟨2023, 1, 1⟩, ⟨2021, 1, 1⟩, true, none, [⟨2021, 1, 1⟩]⟩,
   ⟨"GwV-FINMA", "21", "", ⟨2023, 1, 1⟩, ⟨2021, 1, 1⟩, true, none, []⟩,
+  ⟨"GwV-FINMA", "35", "", ⟨2023, 1, 1⟩, ⟨2020, 1, 1⟩, true, some ⟨2027, 1, 1⟩, [⟨2020, 1, 1⟩, ⟨2027, 1, 1⟩]⟩,
+  ⟨"GwV-FINMA", "37", "3", ⟨2023, 1, 1⟩, ⟨2020, 1, 1⟩, true, some ⟨2027, 1, 1⟩, [⟨2020, 1, 1⟩, ⟨2027, 1, 1⟩]⟩,
   ⟨"GwV-FINMA", "40", "1", ⟨2023, 1, 1⟩, ⟨2020, 1, 1⟩, true, none, [⟨2020, 1, 1⟩]⟩,
   ⟨"GwV-FINMA", "41", "1", ⟨2023, 1, 1⟩, ⟨2020, 1, 1⟩, true, none, [⟨2020, 1, 1⟩]⟩,
+  ⟨"GwV-FINMA", "42", "1", ⟨2023, 1, 1⟩, ⟨2023, 1, 1⟩, false, some ⟨2027, 1, 1⟩, [⟨2023, 1, 1⟩, ⟨2027, 1, 1⟩]⟩,
   ⟨"GwV-FINMA", "51", "1", ⟨2023, 1, 1⟩, ⟨2020, 1, 1⟩, true, none, [⟨2020, 1, 1⟩]⟩,
   ⟨"GwV-FINMA", "51", "1/a", ⟨2023, 1, 1⟩, ⟨2020, 1, 1⟩, true, none, [⟨2020, 1, 1⟩]⟩,
   ⟨"GwV-FINMA", "51", "1/b", ⟨2023, 1, 1⟩, ⟨2020, 1, 1⟩, true, none, [⟨2020, 1, 1⟩]⟩,
@@ -1116,6 +1120,7 @@ def entries : List Entry := [
   ⟨"GwV-FINMA", "61", "2/b", ⟨2023, 1, 1⟩, ⟨2020, 1, 1⟩, true, none, [⟨2020, 1, 1⟩]⟩,
   ⟨"GwV-FINMA", "62", "", ⟨2023, 1, 1⟩, ⟨2021, 1, 1⟩, true, none, []⟩,
   ⟨"GwV-FINMA", "63", "4", ⟨2023, 1, 1⟩, ⟨2021, 1, 1⟩, true, none, []⟩,
+  ⟨"GwV-FINMA", "65", "2/c", ⟨2023, 1, 1⟩, ⟨2021, 1, 1⟩, true, some ⟨2027, 1, 1⟩, [⟨2021, 1, 1⟩, ⟨2023, 1, 1⟩, ⟨2027, 1, 1⟩]⟩,
   ⟨"GwV-FINMA", "73", "2", ⟨2023, 1, 1⟩, ⟨2021, 1, 1⟩, true, none, []⟩,
   ⟨"HBEV-FINMA", "3", "1", ⟨2025, 1, 1⟩, ⟨2025, 1, 1⟩, true, none, []⟩,
   ⟨"HBEV-FINMA", "3", "2", ⟨2025, 1, 1⟩, ⟨2025, 1, 1⟩, true, none, []⟩,
@@ -1341,8 +1346,8 @@ version in force, and the next change comes after it. -/
 theorem well_dated : entries.all (fun e => sorted e.changes && decide (e.since ≤ e.version) &&
     (match e.next with | some n => decide (e.version < n) | none => true)) = true := by decide +kernel
 
-/-- 1300 formalized provisions. -/
-theorem count : entries.length = 1300 := by decide +kernel
+/-- 1305 formalized provisions. -/
+theorem count : entries.length = 1305 := by decide +kernel
 
 /-- The entries whose wording changes on a day. -/
 def changingOn (d : Date) : List Entry := entries.filter (fun e => e.next == some d)

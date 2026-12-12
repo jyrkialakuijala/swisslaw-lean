@@ -100,6 +100,7 @@ import SwissLaw.FinfraG.MinimumPrice
 import SwissLaw.FinfraG.RollingThreshold
 import SwissLaw.FinfraG.Venues
 import SwissLaw.GwG.DueDiligence
+import SwissLaw.GwG.FinmaChanges2027
 import SwissLaw.GwG.Reporting
 import SwissLaw.GwG.RiskCriteria
 import SwissLaw.GwG.Thresholds

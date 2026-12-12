@@ -6,9 +6,15 @@ formalizedChanged,SwissLaw/ERV/Changes2027.lean,,,ERV,100,5,,ahead
 formalizedChanged,SwissLaw/ERV/Changes2027.lean,,,ERV,100,6,,ahead
 formalizedChanged,SwissLaw/ERV/Changes2027.lean,,,ERV,115,3,,ahead
 formalizedChanged,SwissLaw/GwG/DueDiligence.lean,,,GwV-FINMA,56,2,,ahead
+formalizedChanged,SwissLaw/GwG/FinmaChanges2027.lean,,,GwV-FINMA,10,3,,notYet
+formalizedChanged,SwissLaw/GwG/FinmaChanges2027.lean,,,GwV-FINMA,37,3,,ahead
+formalizedChanged,SwissLaw/GwG/FinmaChanges2027.lean,,,GwV-FINMA,65,2/c,,ahead
+formalizedChanged,SwissLaw/GwG/FinmaChanges2027.lean,,,GwV-FINMA,35,,,ahead
+formalizedChanged,SwissLaw/GwG/FinmaChanges2027.lean,,,GwV-FINMA,42,1,,ahead
 formalizedChanged,SwissLaw/LiqV/Hqla.lean,,,LiqV,15a,1,,ahead
 formalizedChanged,SwissLaw/LiqV/Nsfr.lean,,,LiqV,17l,1,,notYet
 formalizedChanged,SwissLaw/LiqV/Nsfr.lean,,,LiqV,17p,2,,notYet
+formalized,SwissLaw/GwG/FinmaChanges2027.lean,,,GwV-FINMA,10,3,,notInForce
 quotation,SwissLaw/BankG/DepositProtection.lean,89,Zur Feststellung der Höhe des nach Artikel 37a Absatz 1 BankG privilegierten Betrags der privilegierten Einlagen werden die einzelnen Saldi einschliesslich der aufgelaufenen Zinsen zugunsten der Einle,BankV,,,,changed
 quotation,SwissLaw/BankG/DepositProtection.lean,109,"Hypotheken, Darlehen oder in anderen Konti vorliegende Überzüge … dürfen nicht berücksichtigt werden",BankV,,,,changed
 quotation,SwissLaw/ERV/Changes2027.lean,22,Zentralbanken und Zentralregierungen,ERV,,,,changed
@@ -25,6 +31,9 @@ quotation,SwissLaw/ERV/SystemicTable.lean,134,< 1341 Mrd. CHF,ERV,,,,changed
 quotation,SwissLaw/ERV/SystemicTable.lean,135,über 1341 Milliarden Franken,ERV,,,,changed
 quotation,SwissLaw/ERV/SystemicTable.lean,136,Bei einem Gesamtengagement von bis zu 1341 Milliarden Franken,ERV,,,,changed
 quotation,SwissLaw/GwG/DueDiligence.lean,216,"Wird die Gesellschaft nicht von den Personen nach Absatz 1 kontrolliert, so muss der Finanzintermediär von der Vertragspartei eine schriftliche Erklärung darüber einholen, wer die Gesellschaft auf and",GwV-FINMA,,,,changed
+quotation,SwissLaw/GwG/FinmaChanges2027.lean,18,je nach Umständen,GwV-FINMA,,,,changed
+quotation,SwissLaw/GwG/FinmaChanges2027.lean,77,"Bei Zahlungsaufträgen im Inland, die dem Bezahlen von Waren und Dienstleistungen dienen, darf er gemäss Absatz 2 vorgehen, wenn die Einhaltung von Absatz 1 aus technischen Gründen nicht möglich ist.",GwV-FINMA,,,,changed
+quotation,SwissLaw/GwG/FinmaChanges2027.lean,98,"muss er je nach Umständen auch abklären, welche Kontrollen …",GwV-FINMA,,,,changed
 quotation,SwissLaw/LiqV/Nsfr.lean,296,a. die einzelnen … klar identifizierbar sind; b. die Laufzeit und der Grundbetrag … identisch sind; c. die … Verbindlichkeit mit der entsprechenden abhängigen Forderung übereinstimmt; und d. die Gegen,LiqV,,,,changed
 language,LiqV,ITA,subdivision missing in ITA,LiqV,15b,1/a/4,,differs
 language,LiqV,ITA,subdivision missing in ITA,LiqV,15b,1/a/5,,differs

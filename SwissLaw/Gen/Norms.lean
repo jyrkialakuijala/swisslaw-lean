@@ -2263,6 +2263,12 @@ def GwV_FINMA : List ArticleNorms := [
       { path := "f", kind := .definition, quote := "Kontrollinhaberin oder -inhaber: natürliche Personen, die über Stimmen oder Kapital mit mindestens 25 Prozent direkt oder indirekt, allein oder in gemeinsamer Absprache mit Dritten oder auf andere …", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] },
       { path := "g", kind := .definition, quote := "KAG-Investmentgesellschaften: Investmentgesellschaften nach dem Kollektivanlagengesetz vom 23. Juni 2006 (KAG), d. h. Investmentgesellschaften mit variablem Kapital (SICAV), Kommanditgesellschaften …", modelled := false, models := [] },
       { path := "h", kind := .definition, quote := "Verwalter von Kollektivvermögen: Verwalter von Kollektivvermögen nach Artikel 2 Absatz 1 Buchstabe c des Finanzinstitutsgesetzes vom 15. Juni 2018 (FINIG) in Verbindung mit Artikel 2 Absatz 2 …", modelled := false, models := [] }] },
+  { art := "10", norms := [
+      { path := "1", kind := .duty, quote := "Der Finanzintermediär der Auftraggeberin oder des Auftraggebers gibt bei Zahlungsaufträgen den Namen, die Kontonummer und die Adresse der Auftraggeberin oder des Auftraggebers sowie den Namen und die …", modelled := false, models := [] },
+      { path := "2", kind := .permission, quote := "Er kann sich bei Zahlungsaufträgen innerhalb der Schweiz auf die Angabe der Kontonummer oder einer transaktionsbezogenen Referenznummer beschränken, sofern er die übrigen Angaben zur Auftraggeberin, …", modelled := false, models := [] },
+      { path := "3", kind := .prohibition, quote := "Bei Zahlungsaufträgen im Inland, die dem Bezahlen von Waren und Dienstleistungen dienen, darf er gemäss Absatz 2 vorgehen, wenn die Einhaltung von Absatz 1 aus technischen Gründen nicht möglich ist.", modelled := true, models := ["SwissLaw.GwG.FinmaChanges2027"] },
+      { path := "4", kind := .duty, quote := "Der Finanzintermediär informiert die Auftraggeberin oder den Auftraggeber in angemessener Weise über die Weitergabe ihrer oder seiner Angaben im Zahlungsverkehr.", modelled := false, models := [] },
+      { path := "5", kind := .effect, quote := "Der Finanzintermediär der begünstigten Person legt fest, wie er vorgeht, wenn er Zahlungsaufträge erhält, die unvollständige Angaben zur Auftraggeberin oder zum Auftraggeber oder zur begünstigten …", modelled := false, models := [] }] },
   { art := "11", norms := [
       { path := "1", kind := .permission, quote := "Der Finanzintermediär kann in dauernden Geschäftsbeziehungen mit Vertragsparteien im Bereich von Zahlungsmitteln für den bargeldlosen Zahlungsverkehr, die ausschliesslich dem bargeldlosen Bezahlen …", modelled := true, models := ["SwissLaw.GwG.Thresholds"] },
       { path := "1/a", kind := .prohibition, quote := "Es können nicht mehr als 1000 Franken pro Transaktion und 5000 Franken pro Kalenderjahr und Vertragspartei bezahlt werden, allfällige Rückzahlungen des Zahlungsmittels finden nur zugunsten von Konten …", modelled := true, models := ["SwissLaw.GwG.Thresholds"] },
@@ -2336,6 +2342,13 @@ def GwV_FINMA : List ArticleNorms := [
       { path := "3/b", kind := .effect, quote := "Zahlungen aus einem oder in ein Land, das von der FATF als «High Risk» oder nicht kooperativ betrachtet wird und bei dem die FATF zu erhöhter Sorgfalt aufruft.", modelled := true, models := ["SwissLaw.GwG.RiskCriteria", "SwissLaw.GwG.Thresholds"] }] },
   { art := "21", norms := [
       { path := "", kind := .duty, quote := "Bei der Entwicklung von Kriterien, die in Zusammenhang mit dem qualifizierten Steuervergehen auf neue und bestehende Geschäftsbeziehungen mit erhöhten Risiken hinweisen, sowie bei der Ermittlung und …", modelled := true, models := ["SwissLaw.GwG.Thresholds"] }] },
+  { art := "35", norms := [
+      { path := "", kind := .effect, quote := "Für die Identifizierung der Vertragsparteien und die Feststellung der Kontrollinhaberin oder des Kontrollinhabers und der an Vermögenswerten wirtschaftlich berechtigten Person gelten für Banken und …", modelled := true, models := ["SwissLaw.GwG.FinmaChanges2027"] }] },
+  { art := "37", norms := [
+      { path := "1", kind := .effect, quote := "Die allgemeinen Bestimmungen dieser Verordnung gelten mit Ausnahme von Artikel 28 Absatz 2 Buchstabe b auch für Korrespondenzbankbeziehungen.", modelled := false, models := [] },
+      { path := "2", kind := .permission, quote := "Ein Finanzintermediär, der für eine ausländische Bank Korrespondenzbankgeschäfte abwickelt, versichert sich auf geeignete Weise, dass diese keine Geschäftsbeziehungen mit fiktiven Banken eingehen …", modelled := false, models := [] },
+      { path := "3", kind := .duty, quote := "Zusätzlich zu den Abklärungen nach Artikel 15 muss er je nach Umständen auch abklären, welche Kontrollen zur Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung die Vertragspartei vornimmt. …", modelled := true, models := ["SwissLaw.GwG.FinmaChanges2027"] },
+      { path := "4", kind := .duty, quote := "Er stellt sicher, dass die erhaltenen Angaben, die für Zahlungsaufträge erforderlich sind, vollständig sind und weitergeleitet werden. Er regelt das Vorgehen für den Fall, dass er wiederholt …", modelled := false, models := [] }] },
   { art := "40", norms := [
       { path := "1", kind := .duty, quote := "Fondsleitungen nach Artikel 2 Absatz 2 Buchstabe b GwG und KAG-Investmentgesellschaften müssen den Zeichner bei der Zeichnung von nicht börsenkotierten schweizerischen kollektiven Kapitalanlagen …", modelled := true, models := ["SwissLaw.GwG.Thresholds"] },
       { path := "2", kind := .duty, quote := "Sie müssen keine Erklärung über die Kontrollinhaberin, den Kontrollinhaber oder die an Vermögenswerten wirtschaftlich berechtigte Person bei der Zeichnung einholen, wenn der Zeichner ein …", modelled := false, models := [] },
@@ -2348,6 +2361,9 @@ def GwV_FINMA : List ArticleNorms := [
       { path := "1/c", kind := .duty, quote := "der investierte Betrag 15 000 Franken übersteigt.", modelled := true, models := ["SwissLaw.GwG.Thresholds"] },
       { path := "2", kind := .duty, quote := "Sie müssen keine Erklärung über die Kontrollinhaberin, den Kontrollinhaber oder die an Vermögenswerten wirtschaftlich berechtigte Person einholen, wenn der Zeichner ein Finanzintermediär nach Artikel …", modelled := false, models := [] },
       { path := "3", kind := .effect, quote := "Für die Methoden zur Identifizierung der Vertragspartei und zur Feststellung der Kontrollinhaberin oder des Kontrollinhabers und der an Vermögenswerten wirtschaftlich berechtigten Person sowie für …", modelled := false, models := [] }] },
+  { art := "42", norms := [
+      { path := "1", kind := .effect, quote := "Für die Sorgfaltspflichten von Versicherungseinrichtungen gelten in den Bereichen der direkten Lebensversicherung und der Vergabe von Hypothekarkrediten die Bestimmungen des Reglements vom 25. …", modelled := true, models := ["SwissLaw.GwG.FinmaChanges2027"] },
+      { path := "2", kind := .effect, quote := "Vorbehalten sind die Artikel 6 und 20 Absatz 5.", modelled := false, models := [] }] },
   { art := "51", norms := [
       { path := "1", kind := .duty, quote := "Der Finanzintermediär muss die Vertragspartei identifizieren, wenn eine oder mehrere Transaktionen, die miteinander verbunden erscheinen, folgenden Betrag erreichen oder übersteigen:", modelled := true, models := ["SwissLaw.GwG.DueDiligence", "SwissLaw.GwG.Thresholds"] },
       { path := "1/a", kind := .duty, quote := "5000 Franken bei Geldwechselgeschäften;", modelled := true, models := ["SwissLaw.GwG.DueDiligence", "SwissLaw.GwG.Thresholds"] },
@@ -2398,6 +2414,17 @@ def GwV_FINMA : List ArticleNorms := [
       { path := "2/b", kind := .effect, quote := "Fehlen von eigenem Personal.", modelled := false, models := [] },
       { path := "3", kind := .duty, quote := "Qualifiziert der Finanzintermediär die Vertragspartei trotz Vorliegen eines oder beider Anhaltspunkte nach Absatz 2 nicht als Sitzgesellschaft, so hält er den Grund dafür schriftlich fest.", modelled := false, models := [] },
       { path := "4", kind := .effect, quote := "Börsenkotierte Sitzgesellschaften und von solchen Gesellschaften mehrheitlich kontrollierte Tochtergesellschaften haben keine Erklärung über die wirtschaftlich berechtigte Person abzugeben.", modelled := true, models := ["SwissLaw.GwG.DueDiligence"] }] },
+  { art := "65", norms := [
+      { path := "1", kind := .duty, quote := "Keine Erklärung über die wirtschaftlich berechtigte Person muss eingeholt werden, wenn die Vertragspartei:", modelled := false, models := [] },
+      { path := "1/a", kind := .duty, quote := "ein Finanzintermediär im Sinne von Artikel 2 Absatz 2 Buchstabe a oder b–c GwG mit Wohnsitz oder Sitz in der Schweiz ist;", modelled := false, models := [] },
+      { path := "1/b", kind := .duty, quote := "ein Wertpapierhaus nach Artikel 2 Absatz 2 Buchstabe d GwG mit Sitz in der Schweiz ist, das selbst Konten nach Artikel 44 Absatz 1 Buchstabe a FINIG führt;", modelled := false, models := [] },
+      { path := "1/c", kind := .duty, quote := "ein Finanzintermediär mit Wohnsitz oder Sitz im Ausland ist, der eine Tätigkeit nach Artikel 2 Absatz 2 Buchstaben a oder b–c GwG ausübt und einer gleichwertigen Aufsicht und Regelung untersteht;", modelled := false, models := [] },
+      { path := "1/d", kind := .duty, quote := "ein Finanzintermediär mit Sitz im Ausland ist, der eine Tätigkeit nach Artikel 2 Absatz 2 Buchstabe d GwG ausübt, selbst Konten führt und einer gleichwertigen Aufsicht und Regelung untersteht;", modelled := false, models := [] },
+      { path := "1/e", kind := .duty, quote := "eine steuerbefreite Einrichtung der beruflichen Vorsorge nach Artikel 2 Absatz 4 Buchstabe b GwG ist.", modelled := false, models := [] },
+      { path := "2", kind := .duty, quote := "Eine Erklärung der Vertragspartei über die wirtschaftlich berechtigte Person muss immer verlangt werden, wenn:", modelled := true, models := ["SwissLaw.GwG.FinmaChanges2027"] },
+      { path := "2/a", kind := .duty, quote := "Verdachtsmomente für eine mögliche Geldwäscherei oder Terrorismusfinanzierung bestehen;", modelled := false, models := [] },
+      { path := "2/b", kind := .duty, quote := "die FINMA vor generellen Missbräuchen oder vor einer bestimmten Vertragspartei warnt;", modelled := false, models := [] },
+      { path := "2/c", kind := .duty, quote := "die Vertragspartei ihren Wohnsitz oder Sitz in einem Land hat, vor dessen Instituten die FINMA generell warnt.", modelled := true, models := ["SwissLaw.GwG.FinmaChanges2027"] }] },
   { art := "73", norms := [
       { path := "1", kind := .effect, quote := "Der Finanzintermediär legt Kriterien zur Erkennung von Transaktionen mit erhöhten Risiken fest. Er benützt ein informatikgestütztes System zur Ermittlung und zur Überwachung von Transaktionen mit …", modelled := false, models := [] },
       { path := "2", kind := .effect, quote := "Als Transaktionen mit erhöhtem Risiko gelten in jedem Fall Geld- und Wertübertragungen, wenn eine oder mehrere Transaktionen, die miteinander verbunden erscheinen, den Betrag von 5000 Franken …", modelled := true, models := ["SwissLaw.GwG.DueDiligence", "SwissLaw.GwG.Thresholds"] },
@@ -2409,8 +2436,8 @@ def GwV_FINMA : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem GwV_FINMA_covers : covers GwV_FINMA.act GwV_FINMA = true := by decide +kernel
 
-/-- 92 of the 134 entries are read by a formal model. -/
-theorem GwV_FINMA_modelled : modelledCount GwV_FINMA = 92 ∧ normCount GwV_FINMA = 134 := by decide +kernel
+/-- 98 of the 156 entries are read by a formal model. -/
+theorem GwV_FINMA_modelled : modelledCount GwV_FINMA = 98 ∧ normCount GwV_FINMA = 156 := by decide +kernel
 
 /-- Relations the GwV-FINMA states between its provisions. -/
 def GwV_FINMAOverrides : List Override := [

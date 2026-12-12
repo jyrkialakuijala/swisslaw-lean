@@ -137,7 +137,14 @@
   }
  ],
  "circularsNew": [],
- "formalizedGone": [],
+ "formalizedGone": [
+  {
+   "act": "GwV-FINMA",
+   "art": "10",
+   "path": "3",
+   "module": "SwissLaw/GwG/FinmaChanges2027.lean"
+  }
+ ],
  "formalizedChanged": [
   {
    "act": "BankV",
@@ -186,6 +193,41 @@
    "art": "56",
    "path": "2",
    "module": "SwissLaw/GwG/DueDiligence.lean",
+   "formalizedAhead": true
+  },
+  {
+   "act": "GwV-FINMA",
+   "art": "10",
+   "path": "3",
+   "module": "SwissLaw/GwG/FinmaChanges2027.lean",
+   "formalizedAhead": false
+  },
+  {
+   "act": "GwV-FINMA",
+   "art": "37",
+   "path": "3",
+   "module": "SwissLaw/GwG/FinmaChanges2027.lean",
+   "formalizedAhead": true
+  },
+  {
+   "act": "GwV-FINMA",
+   "art": "65",
+   "path": "2/c",
+   "module": "SwissLaw/GwG/FinmaChanges2027.lean",
+   "formalizedAhead": true
+  },
+  {
+   "act": "GwV-FINMA",
+   "art": "35",
+   "path": "",
+   "module": "SwissLaw/GwG/FinmaChanges2027.lean",
+   "formalizedAhead": true
+  },
+  {
+   "act": "GwV-FINMA",
+   "art": "42",
+   "path": "1",
+   "module": "SwissLaw/GwG/FinmaChanges2027.lean",
    "formalizedAhead": true
   },
   {
@@ -436,7 +478,9 @@
     "art": "10",
     "kind": "restructured",
     "heading": "Angaben bei Zahlungsaufträgen",
-    "models": [],
+    "models": [
+     "SwissLaw.GwG.FinmaChanges2027"
+    ],
     "before": "Der Finanzintermediär der Auftraggeberin oder des Auftraggebers gibt bei Zahlungsaufträgen den Namen, die Kontonummer und die Adresse der Auftraggeberin oder des Auftraggebers sowie den Namen und die Kontonummer der begünstigten Person an. Liegt keine Kontonummer vor, so ist eine transaktionsbezogene Referenznummer anzugeben. Die Adresse der Auftraggeberin oder des Auftraggebers kann durch das Geburtsdatum und den Geburtsort, die Kundennummer oder die nationale Identitätsnummer der Auftraggeberin oder des Auftraggebers ersetzt werden. Der Finanzintermediär stellt sicher, dass die Angaben zur Auftraggeberin oder zum Auftraggeber zutreffend und vollständig und die Angaben zur begünstigten Person vollständig sind. Er kann sich bei Zahlungsaufträgen innerhalb der Schweiz auf die Angabe der Kontonummer oder einer transaktionsbezogenen Referenznummer beschränken, sofern er die übrigen Angaben zur Auftraggeberin, zum Auftraggeber dem Finanzintermediär der begünstigten Person und den zuständigen schweizerischen Behörden auf dessen oder deren Anfrage hin innert drei Werktagen übermitteln kann. Bei Zahlungsaufträgen im Inland, die dem Bezahlen von Waren und Dienstleistungen dienen, darf er gemäss Absatz 2 vorgehen, wenn die Einhaltung von Absatz 1 aus technischen Gründen nicht möglich ist. Der Finanzintermediär informiert die Auftraggeberin oder den Auftraggeber in angemessener Weise über die Weitergabe ihrer oder seiner Angaben im Zahlungsverkehr. Der Finanzintermediär der begünstigten Person legt fest, wie er vorgeht, wenn er Zahlungsaufträge erhält, die unvollständige Angaben zur Auftraggeberin oder zum Auftraggeber oder zur begünstigten Person enthalten. Er geht dabei risikoorientiert vor.",
     "after": "Der Finanzintermediär der Auftraggeberin oder des Auftraggebers gibt bei Zahlungsaufträgen den Namen, die Kontonummer und die Adresse der Auftraggeberin oder des Auftraggebers sowie den Namen und die Kontonummer der begünstigten Person an. Liegt keine Kontonummer vor, so ist eine transaktionsbezogene Referenznummer anzugeben. Die Adresse der Auftraggeberin oder des Auftraggebers kann durch das Geburtsdatum und den Geburtsort, die Kundennummer oder die nationale Identitätsnummer der Auftraggeberin oder des Auftraggebers ersetzt werden. Der Finanzintermediär stellt sicher, dass die Angaben zur Auftraggeberin oder zum Auftraggeber zutreffend und vollständig und die Angaben zur begünstigten Person vollständig sind. Er kann sich bei Zahlungsaufträgen innerhalb der Schweiz auf die Angabe der Kontonummer oder einer transaktionsbezogenen Referenznummer beschränken, sofern er die übrigen Angaben zur Auftraggeberin, zum Auftraggeber dem Finanzintermediär der begünstigten Person und den zuständigen schweizerischen Behörden auf dessen oder deren Anfrage hin innert drei Werktagen übermitteln kann. … Der Finanzintermediär informiert die Auftraggeberin oder den Auftraggeber in angemessener Weise über die Weitergabe ihrer oder seiner Angaben im Zahlungsverkehr. Der Finanzintermediär der begünstigten Person legt fest, wie er vorgeht, wenn er Zahlungsaufträge erhält, die unvollständige Angaben zur Auftraggeberin oder zum Auftraggeber oder zur begünstigten Person enthalten. Er geht dabei risikoorientiert vor."
    },
@@ -452,7 +496,9 @@
     "art": "35",
     "kind": "reworded",
     "heading": "Pflicht zur Identifizierung der Vertragspartei und zur Feststellung der Kontrollinhaberin oder des Kontrollinhabers und der an Vermögenswerten wirtschaftlich berechtigten Person",
-    "models": [],
+    "models": [
+     "SwissLaw.GwG.FinmaChanges2027"
+    ],
     "before": "Für die Identifizierung der Vertragsparteien und die Feststellung der Kontrollinhaberin oder des Kontrollinhabers und der an Vermögenswerten wirtschaftlich berechtigten Person gelten für Banken und Wertpapierhäuser die Bestimmungen der Vereinbarung vom 13. Juni 2018 über die Standesregeln zur Sorgfaltspflicht der Banken (VSB 20).",
     "after": "Für die Identifizierung der Vertragsparteien und die Feststellung der Kontrollinhaberin oder des Kontrollinhabers und der an Vermögenswerten wirtschaftlich berechtigten Person gelten für Banken und Wertpapierhäuser die Bestimmungen der Vereinbarung vom 30. Oktober 2026 über die Standesregeln zur Sorgfaltspflicht der Banken (VSB 27)."
    },
@@ -460,7 +506,9 @@
     "art": "37",
     "kind": "restructured",
     "heading": "Korrespondenzbankbeziehungen mit ausländischen Banken",
-    "models": [],
+    "models": [
+     "SwissLaw.GwG.FinmaChanges2027"
+    ],
     "before": "Die allgemeinen Bestimmungen dieser Verordnung gelten mit Ausnahme von Artikel 28 Absatz 2 Buchstabe b auch für Korrespondenzbankbeziehungen. Ein Finanzintermediär, der für eine ausländische Bank Korrespondenzbankgeschäfte abwickelt, versichert sich auf geeignete Weise, dass diese keine Geschäftsbeziehungen mit fiktiven Banken eingehen darf. Zusätzlich zu den Abklärungen nach Artikel 15 muss er je nach Umständen auch abklären, welche Kontrollen zur Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung die Vertragspartei vornimmt. Beim Umfang der Abklärungen hat er zu berücksichtigen, ob die Vertragspartei einer angemessenen Aufsicht und Regelung in Bezug auf die Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung untersteht. Er stellt sicher, dass die erhaltenen Angaben, die für Zahlungsaufträge erforderlich sind, vollständig sind und weitergeleitet werden. Er regelt das Vorgehen für den Fall, dass er wiederholt Zahlungsaufträge erhält, die offensichtlich unvollständige Angaben enthalten. Er geht dabei risikoorientiert vor.",
     "after": "Die allgemeinen Bestimmungen dieser Verordnung gelten mit Ausnahme von Artikel 28 Absatz 2 Buchstabe b auch für Korrespondenzbankbeziehungen. Ein Finanzintermediär, der für eine ausländische Bank Korrespondenzbankgeschäfte abwickelt, versichert sich auf geeignete Weise, dass diese keine Geschäftsbeziehungen mit fiktiven Banken eingehen darf. Zusätzlich zu den Abklärungen nach Artikel 15 muss er auch abklären, welche Kontrollen zur Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung die Vertragspartei vornimmt. Beim Umfang der Abklärungen hat er zu berücksichtigen, ob die Vertragspartei einer angemessenen Aufsicht und Regelung in Bezug auf die Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung untersteht. Er stellt sicher, dass die erhaltenen Angaben, die für Zahlungsaufträge erforderlich sind, vollständig sind und weitergeleitet werden. Er regelt das Vorgehen für den Fall, dass er wiederholt Zahlungsaufträge erhält, die offensichtlich unvollständige Angaben enthalten. Er geht dabei risikoorientiert vor. Er darf Zahlungen für Kundinnen und Kunden der Vertragspartei, die einen direkten Zugriff auf Konten der Korrespondenzbank haben, nur ausführen, wenn er sicherstellt, dass die Vertragspartei die Sorgfaltspflichten erfüllt hat und ihm auf Anfrage die für die Erfüllung der Sorgfaltspflichten relevanten Belege zustellt."
    },
@@ -488,7 +536,9 @@
     "art": "42",
     "kind": "reworded",
     "heading": "Reglement der Selbstregulierungsorganisation des Schweizerischen Versicherungsverbandes zur Bekämpfung der Geldwäscherei und Terrorismusfinanzierung",
-    "models": [],
+    "models": [
+     "SwissLaw.GwG.FinmaChanges2027"
+    ],
     "before": "Für die Sorgfaltspflichten von Versicherungseinrichtungen gelten in den Bereichen der direkten Lebensversicherung und der Vergabe von Hypothekarkrediten die Bestimmungen des Reglements vom 25. Oktober 2022 der Selbstregulierungsorganisation des Schweizerischen Versicherungsverbandes zur Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung. Vorbehalten sind die Artikel 6 und 20 Absatz 5.",
     "after": "Für die Sorgfaltspflichten von Versicherungseinrichtungen gelten in den Bereichen der direkten Lebensversicherung und der Vergabe von Hypothekarkrediten die Bestimmungen des Reglements vom 23. Oktober 2026 der Selbstregulierungsorganisation des Schweizerischen Versicherungsverbandes zur Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung. Vorbehalten sind die Artikel 6 und 20 Absatz 5."
    },
@@ -507,7 +557,9 @@
     "art": "65",
     "kind": "restructured",
     "heading": "Spezialgesetzlich beaufsichtigter Finanzintermediär oder steuerbefreite Einrichtung der beruflichen Vorsorge als Vertragspartei",
-    "models": [],
+    "models": [
+     "SwissLaw.GwG.FinmaChanges2027"
+    ],
     "before": "Keine Erklärung über die wirtschaftlich berechtigte Person muss eingeholt werden, wenn die Vertragspartei: ein Finanzintermediär im Sinne von Artikel 2 Absatz 2 Buchstabe a oder b–c GwG mit Wohnsitz oder Sitz in der Schweiz ist; ein Wertpapierhaus nach Artikel 2 Absatz 2 Buchstabe d GwG mit Sitz in der Schweiz ist, das selbst Konten nach Artikel 44 Absatz 1 Buchstabe a FINIG führt; ein Finanzintermediär mit Wohnsitz oder Sitz im Ausland ist, der eine Tätigkeit nach Artikel 2 Absatz 2 Buchstaben a oder b–c GwG ausübt und einer gleichwertigen Aufsicht und Regelung untersteht; ein Finanzintermediär mit Sitz im Ausland ist, der eine Tätigkeit nach Artikel 2 Absatz 2 Buchstabe d GwG ausübt, selbst Konten führt und einer gleichwertigen Aufsicht und Regelung untersteht; eine steuerbefreite Einrichtung der beruflichen Vorsorge nach Artikel 2 Absatz 4 Buchstabe b GwG ist. Eine Erklärung der Vertragspartei über die wirtschaftlich berechtigte Person muss immer verlangt werden, wenn: Verdachtsmomente für eine mögliche Geldwäscherei oder Terrorismusfinanzierung bestehen; die FINMA vor generellen Missbräuchen oder vor einer bestimmten Vertragspartei warnt; die Vertragspartei ihren Wohnsitz oder Sitz in einem Land hat, vor dessen Instituten die FINMA generell warnt.",
     "after": "Keine Erklärung über die wirtschaftlich berechtigte Person muss eingeholt werden, wenn die Vertragspartei: ein Finanzintermediär im Sinne von Artikel 2 Absatz 2 Buchstabe a oder b–c GwG mit Wohnsitz oder Sitz in der Schweiz ist; ein Wertpapierhaus nach Artikel 2 Absatz 2 Buchstabe d GwG mit Sitz in der Schweiz ist, das selbst Konten nach Artikel 44 Absatz 1 Buchstabe a FINIG führt; ein Finanzintermediär mit Wohnsitz oder Sitz im Ausland ist, der eine Tätigkeit nach Artikel 2 Absatz 2 Buchstaben a oder b–c GwG ausübt und einer gleichwertigen Aufsicht und Regelung untersteht; ein Finanzintermediär mit Sitz im Ausland ist, der eine Tätigkeit nach Artikel 2 Absatz 2 Buchstabe d GwG ausübt, selbst Konten führt und einer gleichwertigen Aufsicht und Regelung untersteht; eine steuerbefreite Einrichtung der beruflichen Vorsorge nach Artikel 2 Absatz 4 Buchstabe b GwG ist. Eine Erklärung der Vertragspartei über die wirtschaftlich berechtigte Person muss immer verlangt werden, wenn: Verdachtsmomente für eine mögliche Geldwäscherei oder Terrorismusfinanzierung bestehen; die FINMA vor generellen Missbräuchen oder vor einer bestimmten Vertragspartei warnt; die Vertragspartei ihren Wohnsitz oder Sitz in einem Land hat, vor dessen Instituten die FINMA generell warnt; die Vertragspartei Unterkonten für einzelne Kundinnen oder Kunden führt."
    }
@@ -942,11 +994,39 @@
     ""
    ],
    [
+    "30",
+    ""
+   ],
+   [
+    "35",
+    ""
+   ],
+   [
+    "37",
+    "3"
+   ],
+   [
+    "37",
+    "5"
+   ],
+   [
     "40",
     "1"
    ],
    [
+    "40",
+    "4"
+   ],
+   [
     "41",
+    "1"
+   ],
+   [
+    "41",
+    "3"
+   ],
+   [
+    "42",
     "1"
    ],
    [
@@ -982,8 +1062,20 @@
     "1"
    ],
    [
+    "65",
+    "2/c"
+   ],
+   [
+    "65",
+    "2/d"
+   ],
+   [
     "73",
     "2"
+   ],
+   [
+    "9b",
+    ""
    ]
   ],
   "LiqV": [
@@ -1395,6 +1487,24 @@
    "module": "SwissLaw/GwG/DueDiligence.lean",
    "line": 216,
    "quote": "Wird die Gesellschaft nicht von den Personen nach Absatz 1 kontrolliert, so muss der Finanzintermediär von der Vertragspartei eine schriftliche Erklärung darüber einholen, wer die Gesellschaft auf andere Weise als Kontrollinhaberin oder als Kontrollinhaber kontrolliert."
+  },
+  {
+   "act": "GwV-FINMA",
+   "module": "SwissLaw/GwG/FinmaChanges2027.lean",
+   "line": 18,
+   "quote": "je nach Umständen"
+  },
+  {
+   "act": "GwV-FINMA",
+   "module": "SwissLaw/GwG/FinmaChanges2027.lean",
+   "line": 77,
+   "quote": "Bei Zahlungsaufträgen im Inland, die dem Bezahlen von Waren und Dienstleistungen dienen, darf er gemäss Absatz 2 vorgehen, wenn die Einhaltung von Absatz 1 aus technischen Gründen nicht möglich ist."
+  },
+  {
+   "act": "GwV-FINMA",
+   "module": "SwissLaw/GwG/FinmaChanges2027.lean",
+   "line": 98,
+   "quote": "muss er je nach Umständen auch abklären, welche Kontrollen …"
   },
   {
    "act": "LiqV",
