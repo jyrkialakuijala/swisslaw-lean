@@ -1430,6 +1430,49 @@ def ERV : List ArticleNorms := [
       { path := "1", kind := .effect, quote := "Banken, welche die Voraussetzungen nach Artikel 47b nicht mehr erfüllen, haben dies der FINMA umgehend mitzuteilen.", modelled := false, models := [] },
       { path := "2", kind := .effect, quote := "Stellt die FINMA fest, dass eine Bank nicht mehr der Kategorie 4 oder 5 angehört oder dass ein Ablehnungsgrund nach Artikel 47c vorliegt, so teilt sie dies der Bank mit.", modelled := false, models := [] },
       { path := "3", kind := .permission, quote := "Bei Mitteilungen nach den Absätzen 1 und 2 räumt die FINMA der Bank eine Frist zur Wiedererfüllung der Voraussetzungen ein. Diese beträgt in der Regel ein Jahr, kann jedoch in begründeten …", modelled := true, models := ["SwissLaw.ERV.Leverage"] }] },
+  { art := "64", norms := [
+      { path := "1", kind := .permission, quote := "Banken können nach dem SA-BIZ externe Ratings einer von der FINMA nach Artikel 6 anerkannten Ratingagentur zur Bestimmung von Risikogewichten verwenden, sofern die entsprechenden Ratings zu diesem …", modelled := false, models := [] },
+      { path := "2", kind := .power, quote := "Die FINMA ordnet die externen Ratings einzelnen Ratingklassen zu. Sie richtet sich dabei nach dem CRE.", modelled := true, models := ["SwissLaw.ERV.RiskWeights"] },
+      { path := "3", kind := .duty, quote := "Banken müssen der Verwendung externer Ratings ein konkretes, institutsspezifisches Konzept zugrunde legen, das eine konsistente Verwendung in der Risikogewichtung und im Risikomanagement …", modelled := false, models := [] },
+      { path := "4", kind := .duty, quote := "Gewichtet eine Bank Positionen aufgrund von externen Ratings, so muss sie für ihre Positionen nach Artikel 63 Absatz 2 alle verfügbaren Ratings der gewählten Ratingagenturen für die Risikogewichtung …", modelled := false, models := [] },
+      { path := "5", kind := .effect, quote := "Gewichtet eine Bank die Positionen ohne die Verwendung externer Ratings oder liegt zur Risikogewichtung einer Position kein Rating einer von der Bank gewählten Ratingagentur vor, so sind die Gewichte …", modelled := true, models := ["SwissLaw.ERV.RiskWeights"] },
+      { path := "6", kind := .effect, quote := "Bei zwei oder mehr Ratings mit unterschiedlichen zugeordneten Risikogewichten sind die Ratings, die den beiden niedrigsten Risikogewichten entsprechen, auszuwählen und das höhere dieser beiden …", modelled := true, models := ["SwissLaw.ERV.RiskWeights"] },
+      { path := "7", kind := .prohibition, quote := "Externe Ratings für einzelne Unternehmen einer Unternehmensgruppe dürfen nicht verwendet werden, um das Risikogewicht anderer Unternehmen innerhalb derselben Gruppe zu bestimmen.", modelled := false, models := [] }] },
+  { art := "64a", norms := [
+      { path := "1", kind := .permission, quote := "Für die Risikogewichtung von kurzfristigen Positionen gegenüber Banken und gegenüber Unternehmen können Banken Kurzfrist-Ratings verwenden.", modelled := false, models := [] },
+      { path := "2", kind := .power, quote := "Die FINMA ordnet die Kurzfrist-Ratings vier Ratingklassen zu. Sie richtet sich dabei nach dem CRE. Die Ratingklassen haben die folgenden Risikogewichte:", modelled := true, models := ["SwissLaw.ERV.RiskWeights"] },
+      { path := "2/a", kind := .power, quote := "Klasse 1: 20 Prozent;", modelled := true, models := ["SwissLaw.ERV.RiskWeights"] },
+      { path := "2/b", kind := .power, quote := "Klasse 2: 50 Prozent;", modelled := true, models := ["SwissLaw.ERV.RiskWeights"] },
+      { path := "2/c", kind := .power, quote := "Klasse 3: 100 Prozent;", modelled := true, models := ["SwissLaw.ERV.RiskWeights"] },
+      { path := "2/d", kind := .power, quote := "Klasse 4: 150 Prozent.", modelled := true, models := ["SwissLaw.ERV.RiskWeights"] },
+      { path := "3", kind := .effect, quote := "Ist für eine Position gegenüber einer Bank das Risikogewicht nach Absatz 2 höher als das Risikogewicht nach Anhang 2 Ziffer 4.1 für kurzfristige Positionen, so ist für sämtliche kurzfristigen …", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Ist für eine Position gegenüber einer Bank das Risikogewicht nach Absatz 2 tiefer als oder gleich wie das Risikogewicht nach Anhang 2 Ziffer 4.1 für kurzfristige Positionen, so ist das Risikogewicht …", modelled := false, models := [] },
+      { path := "5", kind := .effect, quote := "Das minimale Risikogewicht für Positionen ohne Rating gegenüber einer Bank oder einem Unternehmen beträgt:", modelled := true, models := ["SwissLaw.ERV.RiskWeights"] },
+      { path := "5/a", kind := .effect, quote := "100 Prozent für kurzfristige Positionen, falls auf der Basis eines Kurzfrist-Ratings eine Position gegenüber der Gegenpartei ein Risikogewicht von 50 Prozent erhält oder erhalten würde;", modelled := true, models := ["SwissLaw.ERV.RiskWeights"] },
+      { path := "5/b", kind := .effect, quote := "150 Prozent für kurz- und langfristige Positionen, falls auf der Basis eines Kurzfrist-Ratings eine Position gegenüber der Gegenpartei ein Risikogewicht von 150 Prozent erhält oder erhalten würde.", modelled := true, models := ["SwissLaw.ERV.RiskWeights"] },
+      { path := "6", kind := .exemption, quote := "Das minimale Risikogewicht nach Absatz 5 Buchstabe b gilt nicht, falls die Bank für die Positionen ohne Rating eine Risikominderung nach Artikel 61 vornimmt.", modelled := true, models := ["SwissLaw.ERV.RiskWeights"] }] },
+  { art := "68a", norms := [
+      { path := "1", kind := .effect, quote := "Positionen gegenüber einer Bank ohne externes Rating werden wie folgt den Unterpositionsklassen A–C zugeordnet:", modelled := true, models := ["SwissLaw.ERV.RiskWeights"] },
+      { path := "1/a", kind := .effect, quote := "Unterpositionsklasse A: Banken mit hoher Kreditfähigkeit;", modelled := true, models := ["SwissLaw.ERV.RiskWeights"] },
+      { path := "1/b", kind := .effect, quote := "Unterpositionsklasse B: Banken mit mittlerer Kreditfähigkeit;", modelled := true, models := ["SwissLaw.ERV.RiskWeights"] },
+      { path := "1/c", kind := .effect, quote := "Unterpositionsklasse C: Banken mit tiefer Kreditfähigkeit.", modelled := true, models := ["SwissLaw.ERV.RiskWeights"] },
+      { path := "2", kind := .effect, quote := "Die Zuordnung zur Unterpositionsklasse A setzt voraus, dass die Schuldnerbank die im Sitzstaat geltenden regulatorischen Anforderungen an die Mindesteigenmittel und Puffer, mit Ausnahme von nicht …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Die Zuordnung zur Unterpositionsklasse B setzt voraus, dass die Schuldnerbank die im Sitzstaat geltenden regulatorischen Anforderungen an die Mindesteigenmittel, mit Ausnahme von Puffern oder von …", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Die Zuordnung zur Unterpositionsklasse C setzt voraus, dass die Schuldnerbank die Voraussetzungen nach den Absätzen 2 und 3 nicht erfüllt.", modelled := false, models := [] },
+      { path := "5", kind := .exemption, quote := "Positionen gegenüber einer Bank ohne externes Rating, deren Antrag auf Inanspruchnahme der Vereinfachungen nach Artikel 47a von der FINMA bewilligt wurde, werden lediglich aufgrund der …", modelled := false, models := [] }] },
+  { art := "69", norms := [
+      { path := "1", kind := .effect, quote := "Hält eine Bank der Unterpositionsklasse A Mindesteigenmittel in Form von hartem Kernkapital von mindestens 14 Prozent der Gesamtheit der nach Risiko gewichteten Positionen (Art. 42b) und von …", modelled := true, models := ["SwissLaw.ERV.RiskWeights"] },
+      { path := "2", kind := .duty, quote := "Auf Positionen gegenüber einer Bank der Unterpositionsklasse A, B oder C muss mindestens das Risikogewicht für Positionen gegenüber dem Sitzstaat dieser Bank angewendet werden, wenn:", modelled := false, models := [] },
+      { path := "2/a", kind := .duty, quote := "Positionen gegenüber dieser Bank nicht in der Lokalwährung des Sitzstaates gebucht werden; oder", modelled := false, models := [] },
+      { path := "2/b", kind := .duty, quote := "Positionen gegenüber einer Zweigniederlassung dieser Bank nicht in der Lokalwährung der Jurisdiktion, in der die Zweigniederlassung tätig ist, gebucht werden.", modelled := false, models := [] },
+      { path := "3", kind := .exemption, quote := "Absatz 2 gilt nicht für unterjährige selbstliquidierende handelsbezogene Eventualverpflichtungen, die sich aus dem Warenverkehr ergeben.", modelled := false, models := [] },
+      { path := "4", kind := .power, quote := "Banken der Kategorien 4 und 5 nach Anhang 3 BankV können für Positionen gegenüber einer Bank ohne externes Rating auf die Zuordnung zu Unterpositionsklassen verzichten. Dies gilt ebenfalls für Banken …", modelled := true, models := ["SwissLaw.ERV.RiskWeights"] }] },
+  { art := "70", norms := [
+      { path := "1", kind := .effect, quote := "Die Risikogewichtung der Positionen gegenüber Unternehmen richtet sich nach Anhang 2.", modelled := false, models := [] },
+      { path := "2", kind := .duty, quote := "Verwendet eine Bank für Positionen gegenüber Banken externe Ratings, so muss sie auch für Positionen gegenüber Unternehmen externe Ratings verwenden.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Als KMU gelten Unternehmen, die im letzten Geschäftsjahr einen konsolidierten Jahresumsatz von höchstens 75 Millionen Franken erzielten. Gehört das KMU einem Konzern an, so ist der konsolidierte …", modelled := true, models := ["SwissLaw.ERV.RiskWeights"] },
+      { path := "4", kind := .permission, quote := "Banken der Kategorien 3–5 nach Anhang 3 BankV können abweichend von Absatz 3 Unternehmen, die über maximal 250 Mitarbeitende verfügen, ungeachtet des konsolidierten Jahresumsatzes als KMU einstufen. …", modelled := true, models := ["SwissLaw.ERV.RiskWeights"] },
+      { path := "5", kind := .exemption, quote := "Positionen gegenüber KMU, ausgenommen direkt und indirekt grundpfandgesicherte Positionen, können der Positionsklasse Retailpositionen (Art. 71) zugeordnet werden, wenn sie die Voraussetzungen für …", modelled := false, models := [] }] },
   { art := "95", norms := [
       { path := "1", kind := .effect, quote := "Ein Klumpenrisiko liegt vor, wenn die Gesamtposition gegenüber einer Gegenpartei oder einer Gruppe verbundener Gegenparteien 10 Prozent des nach den Artikeln 31–40 korrigierten anrechenbaren …", modelled := true, models := ["SwissLaw.ERV.Concentration"] },
       { path := "2", kind := .duty, quote := "Banken müssen Klumpenrisiken und andere grosse Kreditrisiken gegenüber einer einzelnen Gegenpartei oder einer Gruppe verbundener Gegenparteien identifizieren, überwachen und entsprechende …", modelled := false, models := [] }] },
@@ -1625,8 +1668,8 @@ def ERV : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem ERV_covers : covers ERV.act ERV = true := by decide +kernel
 
-/-- 150 of the 220 entries are read by a formal model. -/
-theorem ERV_modelled : modelledCount ERV = 150 ∧ normCount ERV = 220 := by decide +kernel
+/-- 170 of the 258 entries are read by a formal model. -/
+theorem ERV_modelled : modelledCount ERV = 170 ∧ normCount ERV = 258 := by decide +kernel
 
 /-- Relations the ERV states between its provisions. -/
 def ERVOverrides : List Override := [

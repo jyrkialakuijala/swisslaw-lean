@@ -453,6 +453,7 @@ ingress cites an Art. 128 Abs. 2 KAG that does not exist.
 | `SwissLaw.ERV.Concentration` | ERV Art. 95–113, 136: large exposures; from 2027, the reporting of large positions towards banks (Art. 100 Abs. 5bis) |
 | `SwissLaw.ERV.LargeExposurePositions` | from 2027: RVV-FINMA Art. 1–2, 4–6, 8, 11–13, 15, 17, 19–21, 23, 25, 27–30, 32: connected counterparties, the intragroup limit towards foreign group companies, netting by rank in the trading book, central counterparties, covered bonds, look-through into funds and tranches, collateral exemptions, the reliefs for categories 4 and 5; the total position feeds `ERV.Concentration` |
 | `SwissLaw.ERV.Software` | from 2029: ERV Art. 32 Abs. 1 Bst. c, 2bis, Art. 66 Abs. 6: capitalised software of systemically important banks, deducted by a prudential amortisation over at most three years, the rest weighted at 100 % |
+| `SwissLaw.ERV.RiskWeights` | ERV Anhang 2, Art. 64–70: the risk weights of the SA-BIZ by position class and rating class, cell by cell; several ratings (Art. 64 Abs. 6), short-term ratings, unrated banks by sub-class, SMEs by turnover or staff |
 | `SwissLaw.ERV.Systemic` | ERV Art. 124–133, 148d: going and gone concern |
 | `SwissLaw.LiqV.Ratios` | LiqV Art. 12–17h: LCR, HQLA caps, NSFR |
 | `SwissLaw.LiqV.StableDeposits` | from 2027: LiqV Art. 16 Abs. 3bis–3ter, LiqV-FINMA Art. 46, 47, 50: stable deposits, the order in which the deposit insurance counts, deposits above CHF 1,5 million |
