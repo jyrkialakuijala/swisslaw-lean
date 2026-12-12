@@ -714,4 +714,11 @@ theorem lcr_provisions_in_force :
        ("80", "")] = true := by
   constructor <;> decide +kernel
 
+/-- The points of Anhänge 2 and 3 LiqV cited in this module are in the text of 2027. -/
+theorem lcr_annex_points :
+    Gen.Upcoming.LiqV.act.allInForce
+      [("Anhang 2", "2.5"), ("Anhang 2", "5.6"), ("Anhang 2", "8.1"), ("Anhang 2", "14.1"),
+       ("Anhang 2", "15"), ("Anhang 3", "5.1")] = true := by
+  decide +kernel
+
 end SwissLaw.LiqV.Lcr

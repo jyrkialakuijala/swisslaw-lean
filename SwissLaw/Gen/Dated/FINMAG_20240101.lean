@@ -94,6 +94,9 @@ def act : Act :=
       { id := "59", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)] },
       { id := "60", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce)] },
       { id := "61", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] }
+    ],
+    annexes := [
+      { id := "Anhang", status := .inForce, subs := [] }
     ] }
 
 end SwissLaw.Gen.Dated.FINMAG_20240101

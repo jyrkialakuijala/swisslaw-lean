@@ -169,6 +169,14 @@ def act : Act :=
       { id := "155", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce)] },
       { id := "156", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce)] },
       { id := "157", status := .inForce, subs := [] }
+    ],
+    annexes := [
+      { id := "Anhang 1", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce), ("9", .inForce), ("10", .inForce), ("11", .inForce), ("12", .inForce), ("13", .inForce), ("14", .inForce), ("15", .inForce), ("16", .inForce), ("17", .inForce), ("18", .inForce), ("19", .inForce)] },
+      { id := "Anhang 2", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("2.1", .repealed), ("2.2", .repealed), ("2.3", .repealed), ("2.4", .repealed), ("2.5", .repealed), ("2.6", .repealed), ("2.7", .repealed), ("3", .inForce)] },
+      { id := "Anhang 3", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("4.1", .repealed), ("4.2", .repealed), ("4.3", .repealed), ("4.4", .repealed), ("4.5", .repealed), ("4.6", .repealed), ("4.7", .repealed), ("5", .inForce), ("6", .inForce), ("6.1", .inForce), ("6.2", .inForce), ("7", .inForce), ("8", .inForce), ("8.1", .repealed), ("8.2", .repealed), ("8.3", .repealed), ("8.4", .repealed), ("8.5", .repealed), ("8.6", .repealed), ("8.7", .repealed)] },
+      { id := "Anhang 4", status := .inForce, subs := [] },
+      { id := "Anhang 5", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce), ("9", .inForce), ("10", .inForce), ("11", .inForce), ("12", .inForce), ("13", .inForce)] },
+      { id := "Anhang 6", status := .inForce, subs := [] }
     ] }
 
 /-- Citations of provisions of this act, as found in its words. -/

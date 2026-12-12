@@ -332,7 +332,8 @@ def run_step(k, step, ns, base, then, moved, all_steps, src_texts, manifest, bui
     for ab in moved_sorted:
         refs, fl, da, ds = internal[ab]
         mod = g.lean_ident(ab)
-        src = g.lean_act(by27[ab], parsed27[ab], refs, fl, da, ds, ns=f"SwissLaw.Gen.{ns}")
+        src = g.lean_act(by27[ab], parsed27[ab], refs, fl, da, ds, ns=f"SwissLaw.Gen.{ns}",
+                         annexes=g.parse_annexes(then.xml[ab]))
         if then.xml[ab].name in built_info:
             b = built_info[then.xml[ab].name]
             src = src.replace("from the Fedlex Akoma Ntoso XML.",

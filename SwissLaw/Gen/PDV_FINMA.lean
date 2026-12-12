@@ -38,6 +38,11 @@ def act : Act :=
       { id := "24", status := .inForce, subs := [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce)] },
       { id := "25", status := .inForce, subs := [] },
       { id := "26", status := .inForce, subs := [] }
+    ],
+    annexes := [
+      { id := "Anhang 1", status := .inForce, subs := [] },
+      { id := "Anhang 2", status := .inForce, subs := [("1", .inForce), ("1.1", .inForce), ("1.2", .inForce), ("1.3", .inForce), ("2", .inForce), ("2.1", .inForce), ("2.2", .inForce), ("2.3", .inForce), ("2.4", .inForce), ("2.5", .inForce), ("2.6", .inForce), ("2.7", .inForce), ("2.8", .inForce), ("2.9", .inForce), ("2.10", .inForce), ("2.11", .inForce), ("3", .inForce), ("3.1", .inForce), ("3.2", .inForce), ("3.3", .inForce), ("3.4", .inForce), ("3.5", .inForce), ("3.6", .inForce), ("3.7", .inForce), ("4", .inForce), ("4.1", .inForce), ("4.2", .inForce), ("4.3", .inForce), ("4.4", .inForce), ("4.5", .inForce), ("5", .inForce), ("5.1", .inForce), ("5.2", .inForce), ("5.3", .inForce), ("5.4", .inForce), ("5.5", .inForce), ("5.6", .inForce), ("6", .inForce), ("6.1", .inForce), ("6.2", .inForce), ("7", .inForce), ("7.1", .inForce), ("7.2", .inForce), ("7.3", .inForce), ("7.4", .inForce), ("7.5", .inForce), ("7.6", .inForce), ("7.7", .inForce), ("8", .inForce), ("8.1", .inForce), ("8.2", .inForce), ("8.3", .inForce), ("8.4", .inForce), ("8.5", .inForce), ("9", .inForce)] },
+      { id := "Anhang 3", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)] }
     ] }
 
 /-- Citations of provisions of this act, as found in its words. -/

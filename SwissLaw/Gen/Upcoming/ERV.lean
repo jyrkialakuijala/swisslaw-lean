@@ -244,6 +244,20 @@ def act : Act :=
       { id := "149", status := .inForce, subs := [] },
       { id := "150", status := .inForce, subs := [] },
       { id := "151", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)] }
+    ],
+    annexes := [
+      { id := "Anhang 1", status := .inForce, subs := [("1", .repealed), ("2", .repealed), ("3", .repealed), ("4", .repealed), ("5", .repealed), ("6", .repealed), ("7", .repealed), ("8", .repealed), ("9", .repealed), ("10", .repealed), ("11", .repealed), ("12", .repealed)] },
+      { id := "Anhang 1a", status := .inForce, subs := [("1", .repealed), ("1.1", .repealed), ("1.2", .repealed), ("1.3", .repealed), ("2", .repealed), ("3", .repealed), ("3.1", .repealed), ("4", .repealed), ("4.1", .repealed), ("4.2", .repealed), ("5", .repealed), ("5.1", .repealed), ("5.2", .repealed), ("5.3", .repealed)] },
+      { id := "Anhang 2", status := .inForce, subs := [("1", .repealed), ("1.1", .repealed), ("1.2", .repealed), ("1.3", .repealed), ("2", .repealed), ("2.1", .repealed), ("2.2", .repealed), ("2.3", .repealed), ("3", .repealed), ("3.1", .repealed), ("3.2", .repealed), ("4", .repealed), ("4.1", .repealed), ("4.2", .repealed), ("5", .repealed), ("5.1", .repealed), ("5.2", .repealed), ("6.1", .repealed), ("6.2", .repealed), ("7", .repealed), ("7.1", .repealed), ("7.2", .repealed), ("7.3", .repealed), ("8", .repealed), ("8.1", .repealed), ("8.2", .repealed), ("8.3", .repealed), ("8.4", .repealed), ("8.5", .repealed), ("8.6", .repealed), ("8.7", .repealed), ("8.8", .repealed)] },
+      { id := "Anhang 3", status := .inForce, subs := [("1", .repealed), ("1.1", .repealed), ("1.2", .repealed), ("1.3", .repealed), ("2", .repealed), ("3", .repealed), ("3.1", .repealed), ("3.2", .repealed), ("3.3", .repealed), ("3.4", .repealed), ("4", .repealed), ("5", .repealed), ("5.1", .repealed), ("5.2", .repealed), ("5.3", .repealed), ("6", .repealed), ("6.1", .repealed), ("6.2", .repealed), ("6.3", .repealed), ("6.4", .repealed), ("6.5", .repealed), ("6.6", .repealed)] },
+      { id := "Anhang 4", status := .inForce, subs := [("1", .repealed), ("2", .repealed), ("3", .repealed), ("4", .repealed), ("5", .repealed)] },
+      { id := "Anhang 4a", status := .inForce, subs := [] },
+      { id := "Anhang 5", status := .inForce, subs := [] },
+      { id := "Anhang 5a", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)] },
+      { id := "Anhang 6", status := .inForce, subs := [] },
+      { id := "Anhang 7", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+      { id := "Anhang 8", status := .inForce, subs := [] },
+      { id := "Anhang 9", status := .inForce, subs := [("1", .inForce), ("1.1", .inForce), ("1.2", .inForce), ("2", .inForce), ("2.1", .inForce), ("2.2", .inForce)] }
     ] }
 
 /-- Citations of provisions of this act, as found in its words. -/

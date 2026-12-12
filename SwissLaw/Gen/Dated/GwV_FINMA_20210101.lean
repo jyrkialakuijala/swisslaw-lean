@@ -98,6 +98,9 @@ def act : Act :=
       { id := "78", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)] },
       { id := "78a", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
       { id := "79", status := .inForce, subs := [] }
+    ],
+    annexes := [
+      { id := "Anhang", status := .inForce, subs := [("1", .inForce), ("1.1", .inForce), ("1.2", .inForce), ("2", .inForce), ("2.1", .inForce), ("2.1.1", .inForce), ("2.1.2", .inForce), ("2.1.3", .inForce), ("2.1.4", .inForce), ("2.1.5", .inForce), ("2.2", .inForce), ("2.3", .inForce), ("2.4", .inForce), ("3", .inForce), ("3.1", .inForce), ("3.1.1", .inForce), ("3.1.2", .inForce), ("3.1.3", .inForce), ("3.1.4", .inForce), ("3.1.5", .inForce), ("3.1.6", .inForce), ("3.1.7", .inForce), ("3.1.8", .inForce), ("3.2", .inForce), ("3.2.1", .inForce), ("3.2.2", .inForce), ("3.2.3", .inForce), ("3.2.4", .inForce), ("3.2.5", .inForce), ("3.2.6", .inForce), ("3.2.7", .inForce), ("3.2.8", .inForce), ("3.2.9", .inForce), ("3.2.10", .inForce), ("3.2.11", .inForce), ("3.2.12", .inForce), ("3.2.13", .inForce), ("3.2.14", .inForce), ("3.3", .inForce), ("3.3.1", .inForce), ("3.3.2", .inForce), ("3.4", .inForce), ("3.4.1", .inForce), ("3.4.2", .inForce), ("4", .inForce), ("4.1", .inForce), ("4.2", .inForce), ("4.3", .inForce), ("4.4", .inForce), ("4.5", .inForce), ("4.6", .inForce)] }
     ] }
 
 end SwissLaw.Gen.Dated.GwV_FINMA_20210101

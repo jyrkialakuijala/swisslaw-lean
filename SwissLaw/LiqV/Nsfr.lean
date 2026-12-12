@@ -325,6 +325,19 @@ theorem nsfr_provisions_in_force :
        ("17n", "2"), ("17n", "4"), ("17n", "6"), ("17p", "2")] = true := by
   decide +kernel
 
+/-- The points of Anhänge 4 and 5 cited in this module are in force, and in the text
+of 2027. -/
+theorem nsfr_annex_points :
+    SwissLaw.Gen.LiqV.act.allInForce
+      [("Anhang 4", "6.3"), ("Anhang 5", "5.1"), ("Anhang 5", "7.2"), ("Anhang 5", "7.3")] = true ∧
+    SwissLaw.Gen.Upcoming.LiqV.act.allInForce
+      [("Anhang 4", "6.3"), ("Anhang 5", "5.1"), ("Anhang 5", "7.2"), ("Anhang 5", "7.3")] = true := by
+  constructor <;> decide +kernel
+
+/-- A point that is not in the annex is not in force. -/
+example : SwissLaw.Gen.LiqV.act.inForce "Anhang 5" "7.9" = false ∧
+    SwissLaw.Gen.LiqV.act.inForce "Anhang 9" "" = false := by decide +kernel
+
 /-! ## From 1 January 2027 (Art. 17l Abs. 1, Art. 17p)
 
 **Art. 17l Abs. 1 LiqV (version of 1 January 2027)** adds a sentence: «Bei

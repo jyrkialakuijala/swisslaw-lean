@@ -39,6 +39,9 @@ def act : Act :=
       { id := "25", status := .inForce, subs := [] },
       { id := "26", status := .inForce, subs := [] },
       { id := "27", status := .inForce, subs := [] }
+    ],
+    annexes := [
+      { id := "Anhang", status := .inForce, subs := [] }
     ] }
 
 /-- Citations of provisions of this act, as found in its words. -/

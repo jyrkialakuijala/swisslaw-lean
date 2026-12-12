@@ -107,6 +107,9 @@ def act : Act :=
       { id := "92", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce)] },
       { id := "93", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)] },
       { id := "94", status := .inForce, subs := [] }
+    ],
+    annexes := [
+      { id := "Anhang 1", status := .inForce, subs := [] }
     ] }
 
 end SwissLaw.Gen.Dated.FINIV_20230123

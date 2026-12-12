@@ -77,6 +77,13 @@ def act : Act :=
       { id := "63", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce)] },
       { id := "64", status := .inForce, subs := [] },
       { id := "65", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] }
+    ],
+    annexes := [
+      { id := "Anhang 1", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("2.1", .inForce), ("2.2", .inForce), ("2.3", .inForce), ("2.4", .inForce), ("2.5", .inForce), ("2.6", .inForce), ("2.7", .inForce)] },
+      { id := "Anhang 2", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("2.1", .inForce), ("2.2", .inForce), ("2.3", .inForce), ("2.4", .inForce), ("2.5", .inForce), ("2.6", .inForce), ("2.7", .inForce)] },
+      { id := "Anhang 3", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("2.1", .inForce), ("2.2", .inForce), ("2.3", .inForce), ("2.4", .inForce), ("2.5", .inForce)] },
+      { id := "Anhang 4", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+      { id := "Anhang 5", status := .inForce, subs := [] }
     ] }
 
 /-- Citations of provisions of this act, as found in its words. -/

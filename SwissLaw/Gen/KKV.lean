@@ -243,6 +243,11 @@ def act : Act :=
       { id := "144c", status := .repealed, subs := [] },
       { id := "144d", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)] },
       { id := "145", status := .inForce, subs := [] }
+    ],
+    annexes := [
+      { id := "Anhang 1", status := .inForce, subs := [] },
+      { id := "Anhang 2", status := .inForce, subs := [] },
+      { id := "Anhang 3", status := .inForce, subs := [] }
     ] }
 
 /-- Citations of provisions of this act, as found in its words. -/

@@ -108,6 +108,9 @@ def act : Act :=
       { id := "94", status := .inForce, subs := [] },
       { id := "95", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("5", .inForce)] },
       { id := "96", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)] }
+    ],
+    annexes := [
+      { id := "Anhang", status := .inForce, subs := [] }
     ] }
 
 end SwissLaw.Gen.Dated.FIDLEG_20210801

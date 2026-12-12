@@ -55,6 +55,9 @@ structure Act where
   /-- Date of the consolidated version (`YYYY-MM-DD`). -/
   version : String
   articles : List Article
+  /-- The annexes, each as an `Article` with id «Anhang 2» («Anhang» when there is
+  only one) and its numbered points (Ziffern «14.1») as subdivisions. -/
+  annexes : List Article := []
   deriving Repr, Inhabited
 
 /-- `l[i]`, if it exists. -/
@@ -187,10 +190,11 @@ theorem faults_nil_sound {x : Act} {rs : List Ref} (h : faults x rs = []) :
 /-! ## Citing the structure from the meaning layer -/
 
 /-- The provision `art` (and subdivision `path`, `""` for the whole article)
-exists in the act and is in force. Hand-written modules use this to prove that
+exists in the act and is in force. An annex is cited as `("Anhang 2", "14.1")`. Hand-written modules use this to prove that
 every provision they formalize is in the generated structure. -/
 def Act.inForce (x : Act) (art path : String) : Bool :=
-  x.articles.any fun a => a.id == art && a.live path
+  x.articles.any (fun a => a.id == art && a.live path) ||
+    x.annexes.any (fun a => a.id == art && a.live path)
 
 /-- Every citation in the list, given as (article, path), is in force in the act. -/
 def Act.allInForce (x : Act) (cs : List (String × String)) : Bool :=

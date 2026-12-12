@@ -64,6 +64,10 @@ def act : Act :=
       { id := "50", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)] },
       { id := "50a", status := .inForce, subs := [] },
       { id := "51", status := .inForce, subs := [] }
+    ],
+    annexes := [
+      { id := "Anhang 1", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce), ("9", .inForce), ("10", .inForce), ("11", .inForce), ("12", .inForce), ("13", .inForce), ("14", .inForce)] },
+      { id := "Anhang 2", status := .inForce, subs := [] }
     ] }
 
 end SwissLaw.Gen.Dated.FinfraV_FINMA_20211126

@@ -183,6 +183,9 @@ def act : Act :=
       { id := "162", status := .inForce, subs := [] },
       { id := "163", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
       { id := "164", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)] }
+    ],
+    annexes := [
+      { id := "Anhang", status := .inForce, subs := [] }
     ] }
 
 /-- Citations of provisions of this act, as found in its words. -/

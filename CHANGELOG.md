@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Annexes in the generated structures** (`SwissLaw.Kernel.Structure`, `tools/generate.py`, ROADMAP 96). `Act` has a field `annexes`: each annex («Anhang 2», «Anhang» when there is only one) with its numbered points (Ziffern) from the items, levels and table cells of the XML, and their status. `allInForce` resolves `("Anhang 2", "14.1")`. The acts in force, those of the law ahead and the earlier versions carry them: 93 annexes in 28 acts. `LiqV.Lcr` and `LiqV.Nsfr` now prove the points of Anhänge 2–5 they cite in force (and in 2027), with a negative check.
+
 **The view explains a built consolidation** (`tools/upcoming.py`, `docs/views.js`, ROADMAP 95). For a version Fedlex lists without its text, the data and the law-ahead view now say how `tools/consolidate.py` built it (the base version and the amendment instructions applied, or the provisions that lapse and the article restored), link the amending act on Fedlex, list the articles changed and give the builder's record on amendments Fedlex has since published (84 of 86 provisions). `#upcoming/2029-01-01` opens the view on that step.
 
 **The dated steps as a calendar file** (`tools/calendar_ics.py`, `docs/data/law-ahead.ics`, ROADMAP 94). An iCalendar file (RFC 5545, reproducible) with an event for each step of the law ahead (the acts changed and brought, the circulars repealed), the open consultation, and each stage of FINMA's announced projects over the quarter given. Linked from the law-ahead view.

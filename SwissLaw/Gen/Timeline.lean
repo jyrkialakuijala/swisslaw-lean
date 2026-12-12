@@ -1319,6 +1319,10 @@ def entries : List Entry := [
   ⟨"LiqV", "23", "2", ⟨2025, 1, 1⟩, ⟨2022, 7, 1⟩, true, none, [⟨2022, 7, 1⟩]⟩,
   ⟨"LiqV", "23", "3", ⟨2025, 1, 1⟩, ⟨2022, 7, 1⟩, true, none, [⟨2022, 7, 1⟩]⟩,
   ⟨"LiqV", "24", "", ⟨2025, 1, 1⟩, ⟨2022, 7, 1⟩, true, none, [⟨2022, 7, 1⟩]⟩,
+  ⟨"LiqV", "Anhang 4", "6.3", ⟨2025, 1, 1⟩, ⟨2022, 6, 21⟩, true, none, []⟩,
+  ⟨"LiqV", "Anhang 5", "5.1", ⟨2025, 1, 1⟩, ⟨2022, 6, 21⟩, true, none, []⟩,
+  ⟨"LiqV", "Anhang 5", "7.2", ⟨2025, 1, 1⟩, ⟨2022, 6, 21⟩, true, none, []⟩,
+  ⟨"LiqV", "Anhang 5", "7.3", ⟨2025, 1, 1⟩, ⟨2022, 6, 21⟩, true, none, []⟩,
   ⟨"MarV-FINMA", "17", "", ⟨2025, 1, 1⟩, ⟨2025, 1, 1⟩, true, none, []⟩,
   ⟨"MarV-FINMA", "26", "1", ⟨2025, 1, 1⟩, ⟨2025, 1, 1⟩, true, none, []⟩,
   ⟨"MarV-FINMA", "27", "2", ⟨2025, 1, 1⟩, ⟨2025, 1, 1⟩, true, none, []⟩,
@@ -1363,8 +1367,8 @@ version in force, and the next change comes after it. -/
 theorem well_dated : entries.all (fun e => sorted e.changes && decide (e.since ≤ e.version) &&
     (match e.next with | some n => decide (e.version < n) | none => true)) = true := by decide +kernel
 
-/-- 1322 formalized provisions. -/
-theorem count : entries.length = 1322 := by decide +kernel
+/-- 1326 formalized provisions. -/
+theorem count : entries.length = 1326 := by decide +kernel
 
 /-- The entries whose wording changes on a day. -/
 def changingOn (d : Date) : List Entry := entries.filter (fun e => e.next == some d)

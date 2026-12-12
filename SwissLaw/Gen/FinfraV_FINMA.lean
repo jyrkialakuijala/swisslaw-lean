@@ -65,6 +65,10 @@ def act : Act :=
       { id := "50a", status := .inForce, subs := [] },
       { id := "50b", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
       { id := "51", status := .inForce, subs := [] }
+    ],
+    annexes := [
+      { id := "Anhang 1", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce)] },
+      { id := "Anhang 2", status := .inForce, subs := [] }
     ] }
 
 /-- Citations of provisions of this act, as found in its words. -/

@@ -200,6 +200,11 @@ def act : Act :=
       { id := "144b", status := .repealed, subs := [] },
       { id := "144c", status := .repealed, subs := [] },
       { id := "145", status := .inForce, subs := [] }
+    ],
+    annexes := [
+      { id := "Anhang 1", status := .inForce, subs := [] },
+      { id := "Anhang 2", status := .inForce, subs := [] },
+      { id := "Anhang 3", status := .inForce, subs := [] }
     ] }
 
 end SwissLaw.Gen.Dated.KKV_20220101

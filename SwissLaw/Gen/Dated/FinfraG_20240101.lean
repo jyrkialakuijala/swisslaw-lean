@@ -186,6 +186,9 @@ def act : Act :=
       { id := "163", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
       { id := "163a", status := .inForce, subs := [] },
       { id := "164", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)] }
+    ],
+    annexes := [
+      { id := "Anhang", status := .inForce, subs := [] }
     ] }
 
 end SwissLaw.Gen.Dated.FinfraG_20240101

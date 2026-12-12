@@ -124,6 +124,11 @@ def act : Act :=
       { id := "110", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)] },
       { id := "111", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)] },
       { id := "112", status := .inForce, subs := [] }
+    ],
+    annexes := [
+      { id := "Anhang 1", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)] },
+      { id := "Anhang 2", status := .inForce, subs := [("1", .repealed), ("2", .repealed), ("3", .repealed), ("4", .repealed), ("5", .repealed), ("6", .repealed), ("7", .repealed), ("8", .repealed), ("9", .repealed), ("10", .repealed), ("11", .repealed)] },
+      { id := "Anhang 3", status := .inForce, subs := [("1", .repealed), ("2", .repealed), ("3", .repealed), ("4", .repealed)] }
     ] }
 
 /-- Citations of provisions of this act, as found in its words. -/

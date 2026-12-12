@@ -50,6 +50,9 @@ def act : Act :=
       { id := "34", status := .inForce, subs := [] },
       { id := "35", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
       { id := "36", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] }
+    ],
+    annexes := [
+      { id := "Anhang", status := .inForce, subs := [] }
     ] }
 
 end SwissLaw.Gen.Dated.BEG_20200101

@@ -203,6 +203,9 @@ def act : Act :=
       { id := "158d", status := .repealed, subs := [] },
       { id := "158e", status := .repealed, subs := [] },
       { id := "159", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] }
+    ],
+    annexes := [
+      { id := "Anhang", status := .inForce, subs := [] }
     ] }
 
 end SwissLaw.Gen.Dated.KAG_20240301

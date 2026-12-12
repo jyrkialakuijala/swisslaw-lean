@@ -43,6 +43,13 @@ def act : Act :=
       { id := "29", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)] },
       { id := "30", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("3", .inForce)] },
       { id := "31", status := .inForce, subs := [] }
+    ],
+    annexes := [
+      { id := "Anhang 1", status := .inForce, subs := [] },
+      { id := "Anhang 2", status := .inForce, subs := [] },
+      { id := "Anhang 3", status := .inForce, subs := [] },
+      { id := "Anhang 4", status := .inForce, subs := [] },
+      { id := "Anhang 5", status := .inForce, subs := [] }
     ] }
 
 /-- Citations of provisions of this act, as found in its words. -/

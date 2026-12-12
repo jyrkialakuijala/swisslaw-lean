@@ -9,6 +9,6 @@ subdivisions are those of the version of 2025-01-24 (only the wording differs), 
 version's structure is used. -/
 def act : Act := { SwissLaw.Gen.ERV.act with version := "2025-01-01" }
 
-theorem same_structure : act.articles = SwissLaw.Gen.ERV.act.articles := rfl
+theorem same_structure : act.articles = SwissLaw.Gen.ERV.act.articles ∧ act.annexes = SwissLaw.Gen.ERV.act.annexes := ⟨rfl, rfl⟩
 
 end SwissLaw.Gen.Dated.ERV_20250101

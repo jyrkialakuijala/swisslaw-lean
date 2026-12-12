@@ -299,6 +299,11 @@ capture:
    - Each act is a Lean value: every article, every paragraph (Absatz),
      letter (Buchstabe) and number (Ziffer) below it, and its status (in
      force or repealed).
+   - Its annexes too, each with its numbered points, so that a module can
+     prove «Anhang 2 Ziff. 14.1 LiqV» in force: `allInForce [("Anhang 2",
+     "14.1")]`. The points are the numbers of the annex's items and levels and
+     the leading numbers of its table cells; an annex Fedlex publishes as a
+     separate document (KKV, LROV-FINMA) is listed without points.
    - Every citation of the same act found in the words («Artikel 126 Absatz
      3») is a value carrying the position of its target.
    - Per act, the kernel checks:

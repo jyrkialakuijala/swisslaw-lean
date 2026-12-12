@@ -63,6 +63,9 @@ def act : Act :=
       { id := "39b", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
       { id := "39c", status := .inForce, subs := [] },
       { id := "40", status := .inForce, subs := [] }
+    ],
+    annexes := [
+      { id := "Anhang", status := .inForce, subs := [("1.1", .inForce), ("1.2", .inForce), ("1.4", .inForce), ("1.5", .repealed), ("1.6", .inForce), ("1.7", .inForce), ("1.8", .inForce), ("1.9", .inForce), ("1.10", .inForce), ("2.1", .inForce), ("2.2", .inForce), ("2.3", .inForce), ("2.4", .inForce), ("2.5", .inForce), ("2.6", .inForce), ("2.7", .inForce), ("2.8", .repealed), ("2.9", .inForce), ("2.10", .repealed), ("2.11", .inForce), ("3.1", .inForce), ("3.2", .inForce), ("3.3", .inForce), ("3.4", .inForce), ("3.5", .inForce), ("3.6", .inForce), ("3.7", .inForce), ("3.8", .inForce), ("3.9", .inForce), ("3.10", .inForce), ("3.11", .inForce), ("3.12", .inForce), ("3.13", .repealed), ("3.14", .inForce), ("4.1", .inForce), ("4.2", .inForce), ("4.3", .inForce), ("4.4", .inForce), ("5.1", .inForce), ("5.2", .inForce), ("5.3", .repealed), ("5.4", .inForce), ("6.1", .inForce), ("6.2", .inForce), ("6.3", .inForce), ("8.1", .inForce), ("8.2", .inForce), ("9.1", .inForce)] }
     ] }
 
 end SwissLaw.Gen.Dated.FINMA_GebV_20210801

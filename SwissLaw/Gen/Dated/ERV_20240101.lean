@@ -194,6 +194,17 @@ def act : Act :=
       { id := "149", status := .inForce, subs := [] },
       { id := "150", status := .inForce, subs := [] },
       { id := "151", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)] }
+    ],
+    annexes := [
+      { id := "Anhang 1", status := .inForce, subs := [("1", .repealed), ("1.1", .repealed), ("1.2", .repealed), ("1.3", .repealed), ("2", .repealed), ("3", .repealed), ("3.1", .repealed), ("4", .repealed), ("4.1", .repealed), ("4.2", .repealed), ("4.3", .repealed), ("5", .repealed), ("5.1", .repealed), ("5.2", .repealed), ("6", .repealed), ("6.1", .repealed), ("6.2", .repealed)] },
+      { id := "Anhang 2", status := .inForce, subs := [("1", .repealed), ("1.1", .repealed), ("1.2", .repealed), ("2", .repealed), ("2.1", .repealed), ("2.2", .repealed), ("2.3", .repealed), ("3", .repealed), ("3.1", .repealed), ("3.2", .repealed), ("4", .repealed), ("4.1", .repealed), ("4.2", .repealed), ("5", .repealed), ("5.1", .repealed), ("5.2", .repealed), ("5.3", .repealed), ("5.4", .repealed), ("6", .repealed), ("6.1", .repealed), ("6.2", .repealed), ("6.3", .repealed)] },
+      { id := "Anhang 3", status := .inForce, subs := [("1", .repealed), ("1.1", .repealed), ("1.2", .repealed), ("2", .repealed), ("2.1", .repealed), ("3", .repealed), ("3.1", .repealed), ("3.2", .repealed), ("3.3", .repealed), ("3.4", .repealed), ("4", .repealed), ("4.1", .repealed), ("4.2", .repealed), ("5", .repealed), ("5.1", .repealed), ("5.2", .repealed), ("5.3", .repealed), ("6", .repealed), ("6.1", .repealed), ("6.2", .repealed), ("6.3", .repealed)] },
+      { id := "Anhang 4", status := .inForce, subs := [("1.1", .repealed), ("1.2", .repealed), ("1.3", .repealed), ("1.4", .repealed), ("1.5", .repealed), ("1.6", .repealed), ("1.7", .repealed)] },
+      { id := "Anhang 5", status := .inForce, subs := [("0.00", .inForce), ("0.25", .inForce), ("1.00", .inForce), ("1.60", .inForce), ("8.00", .inForce), ("12.00", .inForce)] },
+      { id := "Anhang 6", status := .inForce, subs := [] },
+      { id := "Anhang 7", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)] },
+      { id := "Anhang 8", status := .inForce, subs := [] },
+      { id := "Anhang 9", status := .inForce, subs := [("1", .inForce), ("1.1", .inForce), ("1.2", .inForce), ("2", .inForce), ("2.1", .inForce), ("2.2", .inForce)] }
     ] }
 
 end SwissLaw.Gen.Dated.ERV_20240101

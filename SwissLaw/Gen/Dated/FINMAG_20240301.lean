@@ -9,6 +9,6 @@ subdivisions are those of the version of 2025-04-01 (only the wording differs), 
 version's structure is used. -/
 def act : Act := { SwissLaw.Gen.FINMAG.act with version := "2024-03-01" }
 
-theorem same_structure : act.articles = SwissLaw.Gen.FINMAG.act.articles := rfl
+theorem same_structure : act.articles = SwissLaw.Gen.FINMAG.act.articles ∧ act.annexes = SwissLaw.Gen.FINMAG.act.annexes := ⟨rfl, rfl⟩
 
 end SwissLaw.Gen.Dated.FINMAG_20240301
