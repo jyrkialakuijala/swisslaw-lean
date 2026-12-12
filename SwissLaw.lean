@@ -74,6 +74,7 @@ import SwissLaw.FIDLEG.Examples
 import SwissLaw.FIDLEG.Fidlev
 import SwissLaw.FIDLEG.Payments
 import SwissLaw.FIDLEG.Prospectus
+import SwissLaw.FIDLEG.Suitability
 import SwissLaw.FINIG.Capital
 import SwissLaw.FINIG.Cascade
 import SwissLaw.FINMAG.Levy

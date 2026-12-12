@@ -511,6 +511,14 @@
   "review": "not reviewed"
  },
  {
+  "module": "SwissLaw.FIDLEG.Suitability",
+  "declaration": "(section: Appropriateness and suitability — FIDLEG Art. 10–14, FIDLEV )",
+  "line": 24,
+  "provisions": [],
+  "reading": "Reading adopted: neither act sets a measure of portfolio risk. The module uses a common one: risk classes 1–7 for instruments, a strategy that caps the value-weighted average class and the share of classes 6–7. Any other measure can replace `Strategy.allows`; the outcome logic does not depend on it.",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.FINIG.Capital",
   "declaration": "SwissLaw.FINIG.Capital.mustReport",
   "line": 126,

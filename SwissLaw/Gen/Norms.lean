@@ -2613,15 +2613,19 @@ def FIDLEG : List ArticleNorms := [
       { path := "2", kind := .permission, quote := "Die Finanzdienstleister stellen ihren Privatkundinnen und -kunden das Basisinformationsblatt vor der Zeichnung oder vor dem Vertragsabschluss kostenlos zur Verfügung. Erfolgt eine Beratung unter …", modelled := true, models := ["SwissLaw.FIDLEG.Conduct"] },
       { path := "3", kind := .permission, quote := "Die Informationen können den Kundinnen und Kunden in standardisierter Form auf Papier oder elektronisch zur Verfügung gestellt werden.", modelled := false, models := [] }] },
   { art := "10", norms := [
-      { path := "", kind := .duty, quote := "Finanzdienstleister, die eine Anlageberatung oder eine Vermögensverwaltung erbringen, führen eine Angemessenheits- oder Eignungsprüfung durch.", modelled := true, models := ["SwissLaw.FIDLEG.Conduct"] }] },
+      { path := "", kind := .duty, quote := "Finanzdienstleister, die eine Anlageberatung oder eine Vermögensverwaltung erbringen, führen eine Angemessenheits- oder Eignungsprüfung durch.", modelled := true, models := ["SwissLaw.FIDLEG.Conduct", "SwissLaw.FIDLEG.Suitability"] }] },
   { art := "11", norms := [
-      { path := "", kind := .duty, quote := "Ein Finanzdienstleister, der die Anlageberatung für einzelne Transaktionen erbringt, ohne dafür das gesamte Kundenportfolio zu berücksichtigen, muss sich über die Kenntnisse und Erfahrungen seiner …", modelled := true, models := ["SwissLaw.FIDLEG.Conduct", "SwissLaw.KAG.QualifiedInvestors"] }] },
+      { path := "", kind := .duty, quote := "Ein Finanzdienstleister, der die Anlageberatung für einzelne Transaktionen erbringt, ohne dafür das gesamte Kundenportfolio zu berücksichtigen, muss sich über die Kenntnisse und Erfahrungen seiner …", modelled := true, models := ["SwissLaw.FIDLEG.Conduct", "SwissLaw.FIDLEG.Suitability", "SwissLaw.KAG.QualifiedInvestors"] }] },
   { art := "12", norms := [
-      { path := "", kind := .duty, quote := "Ein Finanzdienstleister, der die Anlageberatung unter Berücksichtigung des Kundenportfolios oder die Vermögensverwaltung erbringt, muss sich über die finanziellen Verhältnisse und Anlageziele sowie …", modelled := true, models := ["SwissLaw.FIDLEG.Conduct"] }] },
+      { path := "", kind := .duty, quote := "Ein Finanzdienstleister, der die Anlageberatung unter Berücksichtigung des Kundenportfolios oder die Vermögensverwaltung erbringt, muss sich über die finanziellen Verhältnisse und Anlageziele sowie …", modelled := true, models := ["SwissLaw.FIDLEG.Conduct", "SwissLaw.FIDLEG.Suitability"] }] },
   { art := "13", norms := [
-      { path := "1", kind := .duty, quote := "Bei blosser Ausführung oder Übermittlung von Kundenaufträgen müssen die Finanzdienstleister weder eine Angemessenheits- noch eine Eignungsprüfung durchführen.", modelled := true, models := ["SwissLaw.FIDLEG.Conduct"] },
-      { path := "2", kind := .duty, quote := "Sie informieren die Kundinnen und Kunden vor der Erbringung von Dienstleistungen nach Absatz 1, dass keine Angemessenheits- oder Eignungsprüfung durchgeführt wird.", modelled := true, models := ["SwissLaw.FIDLEG.Conduct"] },
-      { path := "3", kind := .permission, quote := "Bei professionellen Kunden können sie davon ausgehen, dass diese über die erforderlichen Kenntnisse und Erfahrungen verfügen und die mit der Finanzdienstleistung einhergehenden Anlagerisiken …", modelled := true, models := ["SwissLaw.FIDLEG.Conduct"] }] },
+      { path := "1", kind := .duty, quote := "Bei blosser Ausführung oder Übermittlung von Kundenaufträgen müssen die Finanzdienstleister weder eine Angemessenheits- noch eine Eignungsprüfung durchführen.", modelled := true, models := ["SwissLaw.FIDLEG.Conduct", "SwissLaw.FIDLEG.Suitability"] },
+      { path := "2", kind := .duty, quote := "Sie informieren die Kundinnen und Kunden vor der Erbringung von Dienstleistungen nach Absatz 1, dass keine Angemessenheits- oder Eignungsprüfung durchgeführt wird.", modelled := true, models := ["SwissLaw.FIDLEG.Conduct", "SwissLaw.FIDLEG.Suitability"] },
+      { path := "3", kind := .permission, quote := "Bei professionellen Kunden können sie davon ausgehen, dass diese über die erforderlichen Kenntnisse und Erfahrungen verfügen und die mit der Finanzdienstleistung einhergehenden Anlagerisiken …", modelled := true, models := ["SwissLaw.FIDLEG.Conduct", "SwissLaw.FIDLEG.Suitability"] }] },
+  { art := "14", norms := [
+      { path := "1", kind := .permission, quote := "Reichen die Informationen, die der Finanzdienstleister erhält, nicht aus, um die Angemessenheit oder die Eignung eines Finanzinstruments zu beurteilen, so weist er die Kundin oder den Kunden vor der …", modelled := true, models := ["SwissLaw.FIDLEG.Suitability"] },
+      { path := "2", kind := .effect, quote := "Ist der Finanzdienstleister der Auffassung, dass ein Finanzinstrument für seine Kundinnen und Kunden nicht angemessen oder geeignet ist, so rät er ihnen vor der Erbringung der Dienstleistung davon ab.", modelled := true, models := ["SwissLaw.FIDLEG.Suitability"] },
+      { path := "3", kind := .permission, quote := "Mangelnde Kenntnisse und Erfahrungen können durch Aufklärung der Kundinnen und Kunden kompensiert werden.", modelled := true, models := ["SwissLaw.FIDLEG.Suitability"] }] },
   { art := "15", norms := [
       { path := "1", kind := .effect, quote := "Finanzdienstleister dokumentieren in geeigneter Weise:", modelled := true, models := ["SwissLaw.FIDLEG.Conduct"] },
       { path := "1/a", kind := .effect, quote := "die mit den Kundinnen und Kunden vereinbarten Finanzdienstleistungen und die über sie erhobenen Informationen;", modelled := true, models := ["SwissLaw.FIDLEG.Conduct"] },
@@ -2724,8 +2728,8 @@ def FIDLEG : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem FIDLEG_covers : covers FIDLEG.act FIDLEG = true := by decide +kernel
 
-/-- 126 of the 158 entries are read by a formal model. -/
-theorem FIDLEG_modelled : modelledCount FIDLEG = 126 ∧ normCount FIDLEG = 158 := by decide +kernel
+/-- 129 of the 161 entries are read by a formal model. -/
+theorem FIDLEG_modelled : modelledCount FIDLEG = 129 ∧ normCount FIDLEG = 161 := by decide +kernel
 
 /-- Relations the FIDLEG states between its provisions. -/
 def FIDLEGOverrides : List Override := [
@@ -2801,6 +2805,14 @@ def FIDLEV : List ArticleNorms := [
       { path := "1/b", kind := .effect, quote := "es aufgrund des verwendeten Kommunikationsmittels mit angemessenem Aufwand nicht möglich ist, der Privatkundin oder dem Privatkunden das Basisinformationsblatt vor der Zeichnung oder dem …", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
       { path := "2", kind := .duty, quote := "Die Privatkundin oder der Privatkunde kann in genereller Weise zustimmen, dass das Basisinformationsblatt bei Beratung unter Abwesenden erst nach Abschluss des Geschäfts zur Verfügung gestellt wird. …", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
       { path := "3", kind := .permission, quote := "Die Zustimmung nach Absatz 2 kann jederzeit in der gleichen Form widerrufen werden.", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] }] },
+  { art := "16", norms := [
+      { path := "", kind := .effect, quote := "Bei Kundinnen und Kunden, die durch eine bevollmächtigte Person handeln, berücksichtigt der Finanzdienstleister für die Angemessenheits- und die Eignungsprüfung die Kenntnisse und Erfahrungen dieser …", modelled := true, models := ["SwissLaw.FIDLEG.Suitability"] }] },
+  { art := "17", norms := [
+      { path := "1", kind := .effect, quote := "Bei der Erkundigung über die finanziellen Verhältnisse der Kundin oder des Kunden berücksichtigt der Finanzdienstleister die Art und die Höhe des regelmässigen Einkommens, das Vermögen sowie die …", modelled := true, models := ["SwissLaw.FIDLEG.Suitability"] },
+      { path := "2", kind := .effect, quote := "Bei der Erkundigung über die Anlageziele der Kundin oder des Kunden berücksichtigt er die Angaben der Kundin oder des Kunden insbesondere zum Zeithorizont und zum Zweck der Anlage, die …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Gestützt auf die eingeholten Informationen erstellt er für jede Kundin oder jeden Kunden ein Risikoprofil. Bei Vermögensverwaltungsmandaten und dauernden Beratungsverhältnissen vereinbart er gestützt …", modelled := true, models := ["SwissLaw.FIDLEG.Suitability"] },
+      { path := "4", kind := .prohibition, quote := "Er darf sich auf die Angaben der Kundin oder des Kunden verlassen, soweit nicht Anhaltspunkte bestehen, dass sie nicht den Tatsachen entsprechen.", modelled := false, models := [] },
+      { path := "5", kind := .duty, quote := "Finanzdienstleister, die ihre Kundinnen und Kunden über die Nichtdurchführung der Angemessenheits- und Eignungsprüfung im Sinne von Artikel 13 Absatz 2 FIDLEG nur einmalig informieren, haben bei der …", modelled := false, models := [] }] },
   { art := "18", norms := [
       { path := "", kind := .duty, quote := "Der Finanzdienstleister muss die Dokumentation so ausgestalten, dass er in der Lage ist, gegenüber den Kundinnen und Kunden in der Regel innert zehn Arbeitstagen Rechenschaft über die erbrachten …", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] }] },
   { art := "80", norms := [
@@ -2840,8 +2852,8 @@ def FIDLEV : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem FIDLEV_covers : covers FIDLEV.act FIDLEV = true := by decide +kernel
 
-/-- 54 of the 67 entries are read by a formal model. -/
-theorem FIDLEV_modelled : modelledCount FIDLEV = 54 ∧ normCount FIDLEV = 67 := by decide +kernel
+/-- 57 of the 73 entries are read by a formal model. -/
+theorem FIDLEV_modelled : modelledCount FIDLEV = 57 ∧ normCount FIDLEV = 73 := by decide +kernel
 
 /-- The rules of the KAG articles the meaning layer cites. -/
 def KAG : List ArticleNorms := [

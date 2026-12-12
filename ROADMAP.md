@@ -58,7 +58,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 44 | GwG Art. 9b: termination of the relationship after the reporting period, counted with `Time.lean` — **done** (`GwG.Reporting`: `mayTerminate`, `timelyTransmission`) | S |
 | 45 | GwV-FINMA: every franc threshold in one parameter table with its source — **done** (`GwG.Thresholds`) | S |
 | 46 | FIDLEV: client segmentation details, information duties, key information document exemptions — **done** (`FIDLEG.Fidlev`) | L |
-| 47 | FIDLEG Art. 10–14 with FIDLEV: suitability at portfolio level | M |
+| 47 | FIDLEG Art. 10–14 with FIDLEV: suitability at portfolio level — **done** (`FIDLEG.Suitability`) | M |
 | 48 | FIDLEG Art. 74 ff.: ombuds offices, the duty to join | S |
 | 49 | FIDLEG Art. 53: prospectus review periods, counted with `Time.lean` | S |
 | 50 | FINIG and FINIV: portfolio managers and trustees, capital, insurance and organisation | M |
