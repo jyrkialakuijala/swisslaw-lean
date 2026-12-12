@@ -349,6 +349,16 @@
   "review": "not reviewed"
  },
  {
+  "module": "SwissLaw.ERV.SaCcr",
+  "declaration": "SwissLaw.ERV.SaCcr.band",
+  "line": 246,
+  "provisions": [
+   "Art. 22 Abs. 1 Bst. a"
+  ],
+  "reading": "Reading adopted: an end time of exactly 1 year or exactly 5 years is in band 2 («zwischen 1 und 5 Jahren» includes both ends).",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.ERV.SoftwareCapital",
   "declaration": "(section: Software and the capital ratios — ERV Art. 32, 42, Anhang 3 )",
   "line": 17,

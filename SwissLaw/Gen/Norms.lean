@@ -1487,6 +1487,9 @@ def ERV : List ArticleNorms := [
       { path := "5/e", kind := .permission, quote := "die Bank über die Durchführung jeder Inanspruchnahme erst nach der Beurteilung der Kreditwürdigkeit des Unternehmens entscheidet; und", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
       { path := "5/f", kind := .permission, quote := "die Bank die Beurteilung der Kreditwürdigkeit unmittelbar vor der Inanspruchnahme durchführt.", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
       { path := "6", kind := .duty, quote := "Banken, die den IRB anwenden, müssen das Kreditäquivalent für Eventualverpflichtungen und unwiderrufliche Zusagen nach den Regeln des SA-BIZ berechnen, wo der IRB keine entsprechende Regelung enthält.", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] }] },
+  { art := "57", norms := [
+      { path := "1", kind := .effect, quote := "Zur Berechnung der Kreditäquivalente von Derivaten nach dem SA-CCR wird die Summe aus den aufsichtsrechtlich festgelegten Wiederbeschaffungskosten und dem Betrag des potenziellen künftigen …", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "2", kind := .power, quote := "Die FINMA erlässt technische Ausführungsbestimmungen. Sie richtet sich dabei nach Ziffer 52 CRE. Sie regelt in Anlehnung an das Recht der Europäischen Union (EU) die Berechnung für Zinsderivate im …", modelled := false, models := [] }] },
   { art := "64", norms := [
       { path := "1", kind := .permission, quote := "Banken können nach dem SA-BIZ externe Ratings einer von der FINMA nach Artikel 6 anerkannten Ratingagentur zur Bestimmung von Risikogewichten verwenden, sofern die entsprechenden Ratings zu diesem …", modelled := false, models := [] },
       { path := "2", kind := .power, quote := "Die FINMA ordnet die externen Ratings einzelnen Ratingklassen zu. Sie richtet sich dabei nach dem CRE.", modelled := true, models := ["SwissLaw.ERV.RiskWeights"] },
@@ -1800,8 +1803,8 @@ def ERV : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem ERV_covers : covers ERV.act ERV = true := by decide +kernel
 
-/-- 244 of the 370 entries are read by a formal model. -/
-theorem ERV_modelled : modelledCount ERV = 244 ∧ normCount ERV = 370 := by decide +kernel
+/-- 245 of the 372 entries are read by a formal model. -/
+theorem ERV_modelled : modelledCount ERV = 245 ∧ normCount ERV = 372 := by decide +kernel
 
 /-- Relations the ERV states between its provisions. -/
 def ERVOverrides : List Override := [
@@ -3117,6 +3120,103 @@ theorem LROV_FINMA_covers : covers LROV_FINMA.act LROV_FINMA = true := by decide
 
 /-- 32 of the 87 entries are read by a formal model. -/
 theorem LROV_FINMA_modelled : modelledCount LROV_FINMA = 32 ∧ normCount LROV_FINMA = 87 := by decide +kernel
+
+/-- The rules of the KreV-FINMA articles the meaning layer cites. -/
+def KreV_FINMA : List ArticleNorms := [
+  { art := "3", norms := [
+      { path := "1", kind := .effect, quote := "Bei Anwendung des Standardansatzes zur Berechnung der Kreditäquivalente von Derivaten (Standardised Approach for Measuring Counterparty Credit Risk, SA-CCR) ist für jedes Netting-Set ein separates …", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "2", kind := .effect, quote := "In den folgenden Fällen ist das Kreditäquivalent auf der Stufe der Margenvereinbarung zu berechnen:", modelled := false, models := [] },
+      { path := "2/a", kind := .effect, quote := "Die Margenvereinbarung umfasst mehrere Netting-Sets und die Margenzahlungen werden netto berechnet und ausgetauscht, ohne dass die Voraussetzungen für die Verrechnung nach Artikel 4 erfüllt sind.", modelled := false, models := [] },
+      { path := "2/b", kind := .effect, quote := "Sicherheiten, die ausserhalb einer Margenvereinbarung geleistet oder erhalten wurden, sind in Bezug auf mehr als ein Netting-Set anrechenbar.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Findet keine Verrechnung statt, so ist das Kreditäquivalent für jeden einzelnen Kontrakt zu berechnen. In diesem Fall ist der Kontrakt wie ein Netting-Set zu behandeln.", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "4", kind := .effect, quote := "Als Netting-Set gilt eine Gruppe von zwischen zwei Parteien bestehenden Kontrakten, welche die Voraussetzungen nach Artikel 4 erfüllen.", modelled := false, models := [] }] },
+  { art := "4", norms := [
+      { path := "1", kind := .permission, quote := "Forderungen und Verbindlichkeiten aus Verträgen mit Novationsklauseln oder anderen Formen der bilateralen Verrechnung, einschliesslich Close-Out-Netting, dürfen unter folgenden Voraussetzungen …", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "1/a", kind := .permission, quote := "Die Bank verfügt über einen schriftlichen Vertrag mit der Gegenpartei, wonach bei deren Insolvenz, Konkurs oder Liquidation oder ähnlichen Umständen an die Stelle der Bruttoverbindlichkeiten und …", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "1/b", kind := .permission, quote := "Die Bank verfügt über ein schriftliches und wohlbegründetes Rechtsgutachten, wonach im Fall eines Rechtsstreits zu erwarten ist, dass die zuständigen Gerichte oder Verwaltungsbehörden aufgrund der …", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "1/c", kind := .permission, quote := "Die Bank stellt mit geeigneten Massnahmen sicher, dass der Vertrag nach Buchstabe a umgehend an sich allenfalls verändernde gesetzliche Rahmenbedingungen angepasst wird.", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "2", kind := .permission, quote := "Forderungen und Verbindlichkeiten aus Verträgen mit Ausstiegsklauseln (Walkaway-Klauseln) können nicht verrechnet werden.", modelled := true, models := ["SwissLaw.ERV.SaCcr"] }] },
+  { art := "5", norms := [
+      { path := "1", kind := .effect, quote := "Das Kreditäquivalent wird nach der Formel in Anhang 1 Ziffer 1 berechnet.", modelled := false, models := [] },
+      { path := "2", kind := .permission, quote := "Bei Derivatgeschäften mit Margenausgleich darf das Kreditäquivalent nach oben begrenzt werden durch das entsprechende Kreditäquivalent für Derivatgeschäfte ohne Margenausgleich. Alternativ dürfen …", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "3", kind := .permission, quote := "In folgenden Fällen darf das Kreditäquivalent gleich null gesetzt werden:", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "3/a", kind := .permission, quote := "bei Derivatgeschäften, deren Wiederbeschaffungswert nicht positiv werden kann und die nicht Bestandteil eines Netting-Sets oder einer Margenvereinbarung sind;", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "3/b", kind := .permission, quote := "bei kundenseitig an die Bank verkauften Call-Optionen auf Aktien, sofern sich die betreffenden Aktien im Depot der Kundin oder des Kunden bei dieser Bank befinden und während der Laufzeit der …", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "4", kind := .permission, quote := "Für Kreditderivate, durch die die Bank Kreditschutz verkauft und die nicht Bestandteil eines Netting-Sets oder einer Margenvereinbarung sind, darf das Kreditäquivalent auf die Summe der ausstehenden …", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "5", kind := .permission, quote := "In den Fällen nach Absatz 3 Buchstabe a und nach Absatz 4 darf die Bank diese Derivatgeschäfte von ihren rechtlichen Netting-Sets trennen und sie als einzelne Positionen ohne Verrechnung und ohne …", modelled := false, models := [] }] },
+  { art := "10", norms := [
+      { path := "1", kind := .effect, quote := "Der potenzielle Wertanstieg (Potential Future Exposure, PFE) entspricht dem Produkt aus dem Multiplikator nach Anhang 1 Ziffer 7 und dem aggregierten Wertaufschlag des Netting-Sets nach dem 3. …", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "2", kind := .effect, quote := "Umfasst eine Margenvereinbarung mehrere Netting-Sets oder sind Sicherheiten in Bezug auf mehrere Netting-Sets anrechenbar, so ist für jedes Netting-Set ein separater potenzieller Wertanstieg zu …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Im Fall nach Absatz 2 sind die Sicherheiten wie folgt den einzelnen Netting-Sets zuzuordnen:", modelled := false, models := [] },
+      { path := "3/a", kind := .duty, quote := "Bei positivem Nettowert der Sicherheiten müssen alle den Netting-Sets zugeordneten Teilbeträge positiv oder null sein. Die Beträge müssen prioritär den Netting-Sets mit positiven …", modelled := false, models := [] },
+      { path := "3/b", kind := .duty, quote := "Bei negativem Nettowert der Sicherheiten müssen alle den Netting-Sets zugeordneten Teilbeträge negativ oder null sein. Die Beträge müssen prioritär den Netting-Sets mit negativen …", modelled := false, models := [] },
+      { path := "4", kind := .permission, quote := "Unter den Voraussetzungen von Absatz 2 kann alternativ zu Absatz 3 der potenzielle Wertanstieg auf der Stufe der Margenvereinbarung berechnet werden, indem für jedes Netting-Set ein separater …", modelled := false, models := [] }] },
+  { art := "11", norms := [
+      { path := "1", kind := .effect, quote := "Der Wertaufschlag für ein Derivat basiert auf dem skalierten effektiven Nominalwert (SEN).", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Der SEN ist für jedes einzelne Derivatgeschäft zu berechnen. Er entspricht dem Produkt von:", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "2/a", kind := .effect, quote := "angepasstem Nominalwert (Art. 13);", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "2/b", kind := .effect, quote := "Maturitätsfaktor (Art. 14);", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "2/c", kind := .effect, quote := "aufsichtsrechtlichem Delta (Art. 16);", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "2/d", kind := .effect, quote := "Skalierungsfaktor (Art. 18).", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "3", kind := .effect, quote := "Für ein einzelnes Derivatgeschäft ohne Verrechnung entspricht der Wertaufschlag dem absoluten Betrag des SEN.", modelled := false, models := [] }] },
+  { art := "13", norms := [
+      { path := "1", kind := .effect, quote := "Der angepasste Nominalwert ist für jedes Derivatgeschäft zu berechnen. Er entspricht:", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "1/a", kind := .effect, quote := "für Zins- und Kreditderivate: dem Produkt von Nominalwert und aufsichtsrechtlicher Duration, berechnet nach der Formel in Anhang 1 Ziffer 9;", modelled := false, models := [] },
+      { path := "1/b", kind := .effect, quote := "für Währungsderivate: dem in Franken umgerechneten Fremdwährungsbetrag;", modelled := false, models := [] },
+      { path := "1/c", kind := .effect, quote := "für Aktien- und Rohstoffderivate: dem Produkt von zugrunde liegender Anzahl von Einheiten und Marktwert einer Einheit;", modelled := false, models := [] },
+      { path := "1/d", kind := .effect, quote := "für Zins- und Kreditderivate mit variablem Nominalwert: dem durchschnittlichen Nominalwert;", modelled := false, models := [] },
+      { path := "1/e", kind := .effect, quote := "für Derivatgeschäfte, bei denen der Nominalwert mehrfach ausgetauscht wird: dem Nominalwert, multipliziert mit der Anzahl der im Rahmen des Kontrakts noch zu leistenden Zahlungen;", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "1/f", kind := .effect, quote := "für Derivate, die auf die historische oder implizite Volatilität oder auf die Varianz eines Risikofaktors referenzieren (Volatilitätstransaktionen): dem vertraglichen Nominalwert multipliziert mit …", modelled := false, models := [] },
+      { path := "1/g", kind := .effect, quote := "für Total-Return-Swaps: dem ausstehenden nominalen Betrag des zugrunde liegenden Kredits.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Findet bei Währungsderivaten die Transaktion zwischen zwei Fremdwährungen statt, so gilt der grössere der beiden Beträge nach Umrechnung in Franken als angepasster Nominalwert.", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "3", kind := .effect, quote := "Erzeugt die Struktur des Derivatgeschäfts eine Hebelwirkung, so gilt der Nominalwert einer gleichwertigen Transaktion ohne Hebelwirkung als angepasster Nominalwert.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Handelt es sich beim Nominalwert um eine Funktion von Basiswerten, so sind für die Berechnung des angepassten Nominalwerts die aktuellen Marktwerte dieser Basiswerte zu verwenden.", modelled := false, models := [] },
+      { path := "5", kind := .duty, quote := "Nominalwerte in Fremdwährungen müssen zum Kassakurs in Franken umgerechnet werden.", modelled := false, models := [] }] },
+  { art := "15", norms := [
+      { path := "1", kind := .effect, quote := "Die Nachschuss-Risikodauer (Margin Period of Risk, MPOR) ist der Zeitraum vom letzten Austausch von Sicherheiten zur Absicherung eines Netting-Sets, bestehend aus Geschäften mit einer Gegenpartei, …", modelled := false, models := [] },
+      { path := "2", kind := .duty, quote := "Die Bank muss die MPOR für das Netting-Set schätzen. Liegt die Schätzung tiefer als die folgenden Untergrenzen, so sind diese als MPOR zu verwenden:", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "2/a", kind := .duty, quote := "10 Geschäftstage: für bilateral abgewickelte Transaktionen mit täglichem Margenausgleich;", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "2/b", kind := .duty, quote := "5 Geschäftstage: für Positionen mit täglichem Margenausgleich eines Clearing-Mitglieds gegenüber Clearing-Kunden, wenn das Clearing-Mitglied die Transaktionen über eine zentrale Gegenpartei abwickelt.", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "3", kind := .effect, quote := "Erfüllt ein Netting-Set eine der Voraussetzungen nach Artikel 96 Absatz 1 Buchstabe c oder Absatz 2, so richtet sich die Untergrenze für die MPOR nach diesen Bestimmungen, unter Vorbehalt des …", modelled := false, models := [] },
+      { path := "4", kind := .permission, quote := "Kommt es infolge der Einstellung eines bisher verwendeten Referenzzinssatzes zu einer zeitweiligen Illiquidität von Derivaten oder Sicherheiten, die sich auf den neuen Referenzzinssatz beziehen, so …", modelled := false, models := [] }] },
+  { art := "16", norms := [
+      { path := "1", kind := .effect, quote := "Für jedes Derivatgeschäft ist ein aufsichtsrechtliches Delta zu berechnen.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Für Optionen berechnet sich das aufsichtsrechtliche Delta nach der Formel in Anhang 1 Ziffer 12.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Für Tranchen aus Collateralized Debt Obligations (CDO-Tranchen) berechnet sich das aufsichtsrechtliche Delta:", modelled := false, models := [] },
+      { path := "3/a", kind := .effect, quote := "nach Anhang 1 Ziffer 13, wenn die Bank Kreditschutz kauft;", modelled := false, models := [] },
+      { path := "3/b", kind := .effect, quote := "nach Anhang 1 Ziffer 14, wenn die Bank Kreditschutz verkauft.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Als CDO-Tranche gelten alle Kreditderivate, bei denen sich der Kreditschutz auf eine Verlusttranche eines Pools von Referenzschuldnern erstreckt, insbesondere Nth‑to-Default-Swaps und …", modelled := false, models := [] },
+      { path := "5", kind := .effect, quote := "Für übrige Derivate ist das aufsichtsrechtliche Delta:", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "5/a", kind := .effect, quote := "+ 1, wenn der Marktwert mit einem Anstieg des primären Risikotreibers (Art. 12 Abs. 2) steigt; oder", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "5/b", kind := .effect, quote := "– 1, wenn der Marktwert mit einem Anstieg des primären Risikotreibers sinkt.", modelled := true, models := ["SwissLaw.ERV.SaCcr"] }] },
+  { art := "17", norms := [
+      { path := "", kind := .effect, quote := "Die Skalierungsfaktoren, Korrelationen und Volatilitäten pro Basiswert richten sich nach der Tabelle in Anhang 1 Ziffer 15.", modelled := true, models := ["SwissLaw.ERV.SaCcr"] }] },
+  { art := "18", norms := [
+      { path := "1", kind := .effect, quote := "Der Skalierungsfaktor bestimmt sich nach der Risikofaktorkategorie, der das Derivat zugeordnet ist.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Der nach Absatz 1 bestimmte Skalierungsfaktor wird:", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "2/a", kind := .effect, quote := "halbiert: für Derivate, die auf die Differenz zweier verwandter Risikofaktoren referenzieren (Basistransaktionen);", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "2/b", kind := .effect, quote := "mit dem Faktor fünf multipliziert: für Volatilitätstransaktionen.", modelled := true, models := ["SwissLaw.ERV.SaCcr"] }] },
+  { art := "22", norms := [
+      { path := "1", kind := .effect, quote := "Der Wertaufschlag für die der Risikofaktorkategorie Zinsen zugeordneten Derivate des Netting-Sets wird wie folgt berechnet:", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "1/a", kind := .effect, quote := "Die SEN der Zinsderivate werden nach Währungen getrennt anhand ihrer Endzeit einem der folgenden Laufzeitbänder zugeordnet:", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "1/a/1", kind := .effect, quote := "Laufzeitband 1: Endzeit kürzer als 1 Jahr;", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "1/a/2", kind := .effect, quote := "Laufzeitband 2: Endzeit zwischen 1 und 5 Jahren;", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "1/a/3", kind := .effect, quote := "Laufzeitband 3: Endzeit über 5 Jahre.", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "1/b", kind := .effect, quote := "Pro Währung werden die SEN innerhalb eines Laufzeitbands durch Addition vollständig verrechnet und bilden damit die laufzeitbandspezifischen SEN1, SEN2 und SEN3.", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "1/c", kind := .effect, quote := "Pro Währung werden die laufzeitbandspezifischen SEN1, SEN2 und SEN3 nach der Formel in Anhang 1 Ziffer 16 partiell verrechnet und bilden damit den währungsspezifischen Wertaufschlag.", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "2", kind := .permission, quote := "Alternativ zur partiellen Verrechnung können pro Währung auch die absoluten Beträge von SEN1, SEN2 und SEN3 addiert werden.", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "3", kind := .effect, quote := "Die währungsspezifischen Wertaufschläge werden addiert.", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "4", kind := .prohibition, quote := "Inflationsderivate können als Zinsderivate behandelt werden. Bei der Aggregation der Wertaufschläge dürfen Inflationsderivate der gleichen Währung untereinander, nicht aber mit den übrigen …", modelled := false, models := [] }] },
+  { art := "23", norms := [
+      { path := "a", kind := .effect, quote := "Die SEN der Währungsderivate werden nach Währungspaaren getrennt durch Addition vollständig verrechnet.", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
+      { path := "b", kind := .effect, quote := "Die absoluten Beträge der verrechneten SEN eines jeden Währungspaars werden addiert.", modelled := true, models := ["SwissLaw.ERV.SaCcr"] }] }
+]
+
+/-- Every subdivision in force of these articles has exactly one entry. -/
+theorem KreV_FINMA_covers : covers KreV_FINMA.act KreV_FINMA = true := by decide +kernel
+
+/-- 42 of the 75 entries are read by a formal model. -/
+theorem KreV_FINMA_modelled : modelledCount KreV_FINMA = 42 ∧ normCount KreV_FINMA = 75 := by decide +kernel
 
 /-- Relations the KreV-FINMA states between its provisions. -/
 def KreV_FINMAOverrides : List Override := [

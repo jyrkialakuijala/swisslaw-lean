@@ -59,6 +59,7 @@ import SwissLaw.ERV.NthToDefault
 import SwissLaw.ERV.OperationalRisk
 import SwissLaw.ERV.OutputFloor
 import SwissLaw.ERV.RiskWeights
+import SwissLaw.ERV.SaCcr
 import SwissLaw.ERV.Systemic
 import SwissLaw.ERV.SystemicTable
 import SwissLaw.ERV.ThresholdDeductions
