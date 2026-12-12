@@ -186,6 +186,14 @@ footer { color: var(--mute); font-size: .8rem; padding: 1rem 1.2rem 2rem; }
   </div>
   <div id="t-svg" class="wide"></div>
   <p class="src" id="t-note"></p>
+  <h3>Each formalized provision</h3>
+  <p class="src">Every version of each provision the Lean modules formalize (tools/timeline.py): the amendments the
+  footnotes record for its article, its wording in each cached version and in the law ahead, and the drafts that would
+  change it. «Since» is the day the wording in force applies from; «at latest» when the sources only bound it.</p>
+  <div class="controls"><label>Act <select id="t-act"></select></label>
+    <label>Provision <select id="t-prov"></select></label>
+    <label><input type="checkbox" id="t-moving"> only those that change ahead or in a draft</label></div>
+  <div id="t-one"></div>
 </section>
 
 <section id="cantons" class="hidden">

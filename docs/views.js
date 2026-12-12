@@ -540,7 +540,8 @@ async function main() {
 
     // --------------------------------------------------------- 5. timeline
     async timeline() {
-      const [structure, history] = await Promise.all([load("structure"), load("history")]);
+      const [structure, history, tl] = await Promise.all([load("structure"), load("history"), load("timeline")]);
+      provisionTimeline(tl);
       const td = timelineData(history, structure.acts.map((a) => a.abbrev));
       const L = 90, R = 90, RH = 32, T = 24, W = 980, H = T + td.rows.length * RH + 6;
       const span = td.maxYear - td.minYear || 1;
@@ -918,6 +919,46 @@ async function main() {
       card.append(b);
     }
     return card;
+  }
+
+  // The timeline of one formalized provision.
+  function provisionTimeline(tl) {
+    const byAct = {};
+    for (const p of tl.provisions) (byAct[p.act] ||= []).push(p);
+    const actSel = $("t-act"), provSel = $("t-prov"), moving = $("t-moving");
+    const moves = (p) => p.nextChange || p.events.some((e) => e.kind === "proposed");
+    const path = (p) => p ? " " + p.split("/").map((s, i) => /^\d/.test(s) ? (i ? "Ziff. " : "Abs. ") + s : "Bst. " + s).join(" ") : "";
+    const label = (p) => `Art. ${p.art}${path(p.path)}`;
+    const fillActs = () => {
+      const acts = Object.keys(byAct).filter((a) => !moving.checked || byAct[a].some(moves));
+      const keep = actSel.value;
+      actSel.replaceChildren(...acts.map((a) => el("option", { value: a }, a)));
+      if (acts.includes(keep)) actSel.value = keep;
+    };
+    const fillProvs = () => {
+      const ps = (byAct[actSel.value] || []).filter((p) => !moving.checked || moves(p));
+      provSel.replaceChildren(...ps.map((p, i) => el("option", { value: byAct[actSel.value].indexOf(p) }, label(p))));
+    };
+    const long = (iso) => new Date(iso + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+    const draw = () => {
+      const p = (byAct[actSel.value] || [])[provSel.value];
+      if (!p) { $("t-one").replaceChildren(el("p", { class: "mute" }, "None.")); return; }
+      const what = (e) => e.kind === "text"
+        ? `${e.which === "ahead" ? "version ahead" : e.which === "inForce" ? "version in force" : "earlier version"}: ` +
+          (e.status === "absent" ? "not in the act" : e.status === "repealed" ? "repealed" : e.first ? "in force" : e.changed ? "wording changed" : "same wording")
+        : e.kind === "proposed" ? `draft (${e.stage}) ${e.step}: ${e.heading}` : `${e.kind}${e.as ? ", " + e.as : ""}${e.adopted ? ", adopted " + long(e.adopted) : ""}`;
+      $("t-one").replaceChildren(
+        el("p", {}, el("b", {}, `${label(p)} ${p.act}`), `, formalized in ${p.modules.join(", ")}. Wording in force since `,
+          el("b", {}, (p.sinceAtLatest ? "at latest " : "") + long(p.since)),
+          p.nextChange ? `; changes on ${long(p.nextChange)}.` : "."),
+        el("table", { class: "data" }, el("tr", {}, el("th", {}, "Date"), el("th", {}, "Event")),
+          ...p.events.map((e) => el("tr", { class: e.changed || (e.kind !== "text" && e.kind !== "proposed") ? "" : "mute" },
+            el("td", {}, e.date), el("td", {}, what(e))))));
+    };
+    actSel.onchange = () => { fillProvs(); draw(); };
+    provSel.onchange = draw;
+    moving.onchange = () => { fillActs(); fillProvs(); draw(); };
+    fillActs(); fillProvs(); draw();
   }
 
   function niceStep(max) {

@@ -712,6 +712,15 @@ One plan comes before its basis: the HBEV-FINMA revision is to carry out ERV Art
 32 Abs. 2bis and is planned for the first quarter of 2028, but that paragraph
 enters into force on 1 January 2029.
 
+Each of the 1296 provisions the Lean modules formalize has a timeline
+(`tools/timeline.py`, [view](docs/views.html#timeline)): the amendments of its
+article from the footnotes, its wording in every cached version and in the law
+ahead, and the drafts that would change it. The day its wording in force applies
+from is exact for 143 of them (the cached versions show the change and the
+article has a single amendment in that interval) and an upper bound for the
+others; 11 change in the law ahead and 45 in the consultation draft.
+`SwissLaw/Gen/Timeline.lean` proves every timeline in order.
+
 Once a week a scheduled job (`.github/workflows/fedlex-watch.yml`) runs
 `tools/watch_fedlex.py`, which asks Fedlex for the versions of every act and
 opens an issue (or updates the open one) when a version in force is newer than
