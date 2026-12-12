@@ -5,6 +5,20 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Document sets, a labelled set, fuzz tests, links into the views** (ROADMAP 152, 157, 158, 163–165).
+
+For more than one document, the checker's report closes with:
+- the provisions the set relies on most;
+- for each step ahead, the documents it affects and how.
+
+`--state FILE` keeps a run's findings outside the repository. The next run says whether Fedlex lists a new step or act ahead, and which findings are new or gone.
+
+`tools/doc_score.py` scores the checker on three invented documents in `data/document-labelled/`. An agent wrote them and labelled their 81 citations from the statute texts alone, without the checker. Precision and recall are 1.00, on ordinary citations; the README says what this does not show.
+
+The self-test fuzzes the parser with 400 random lines from `tools/rng.py` (xoshiro256** seeded through splitmix64, checked against reference values); 7500 lines over five other seeds raised nothing.
+
+Each finding in the explorer links to its provision's timeline and to the article's last change in the views (`views.html#timeline/BankV:42b:1`, `#diffs/BankV:42b`).
+
 **Folders, severities, a configuration, the document's own date; SR numbers, aArt./nArt., Fedlex links** (ROADMAP 151, 153–155, 159–162). The document checker:
 - reads a folder whole, recursively, with a closing line per document: its citations, how many need a look, and the worst severity;
 - exits with the worst severity found (3 high, 2 medium, 1 low, 0 none); `--fail-on` sets the lowest that counts;

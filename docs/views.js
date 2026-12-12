@@ -292,7 +292,12 @@ async function main() {
     history.replaceState(null, "", "#" + name + (arg ? "/" + arg : ""));
     untip();
     if (!shown.has(name)) { shown.add(name); render[name]?.(); }
+    else if (arg) goto[name]?.(arg);
   };
+  // «#diffs/BankV:42b» and «#timeline/BankV:42b:1.a» (the path with «.» for «/»): open the view at
+  // a provision; the findings explorer links here.
+  const goto = {};
+  const target = (arg) => { const [act, art, path] = arg.split(":"); return { act, art, path: path ? path.replaceAll(".", "/") : "" }; };
   for (const b of tabs) b.onclick = () => show(b.dataset.tab);
   addEventListener("hashchange", () => show(location.hash.slice(1)));
   for (const a of document.querySelectorAll('a[href^="#"]')) a.onclick = (e) => { e.preventDefault(); show(a.getAttribute("href").slice(1)); };
@@ -540,6 +545,19 @@ async function main() {
       actSel.onchange = () => { steps(); draw(); };
       stepSel.onchange = only.onchange = draw;
       steps(); draw();
+      goto.diffs = (arg) => {
+        const t = target(arg);
+        if (!acts.includes(t.act)) { $("d-sum").textContent = `No changes of ${t.act} in the cached versions.`; $("d-list").replaceChildren(); return; }
+        actSel.value = t.act; steps();
+        const ss = diffs[t.act], has = (s) => s.changes.some((c) => c.art === t.art || c.from === t.art || c.to === t.art);
+        const i = ss.map((s, k) => (has(s) ? k : -1)).filter((k) => k >= 0).pop();
+        only.checked = false;
+        if (i === undefined) { draw(); $("d-sum").textContent += ` Art. ${t.art} changes in none of them.`; return; }
+        stepSel.value = i; draw();
+        const card = [...$("d-list").children].find((c) => c.querySelector("h3 a")?.textContent === `Art. ${t.art}`);
+        if (card) { card.classList.add("target"); card.scrollIntoView({ block: "start" }); }
+      };
+      if (pending.diffs) goto.diffs(pending.diffs);
     },
 
     // --------------------------------------------------------- 5. timeline
@@ -978,6 +996,17 @@ async function main() {
     provSel.onchange = draw;
     moving.onchange = () => { fillActs(); fillProvs(); draw(); };
     fillActs(); fillProvs(); draw();
+    goto.timeline = (arg) => {
+      const t = target(arg), ps = byAct[t.act] || [];
+      const k = [ps.findIndex((p) => p.art === t.art && p.path === t.path), ps.findIndex((p) => p.art === t.art)].find((x) => x >= 0);
+      if (k === undefined) {
+        $("t-one").replaceChildren(el("p", { class: "mute" }, `Art. ${t.art}${t.path ? " (" + t.path + ")" : ""} ${t.act} is not among the formalized provisions this view follows.`));
+        return;
+      }
+      moving.checked = false; fillActs(); actSel.value = t.act; fillProvs(); provSel.value = k; draw();
+      $("t-one").scrollIntoView({ block: "start" });
+    };
+    if (pending.timeline) goto.timeline(pending.timeline);
   }
 
   function niceStep(max) {

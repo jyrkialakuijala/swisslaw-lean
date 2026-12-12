@@ -1,0 +1,82 @@
+document,line,citation,article,label,labelDate,checker,checkerDate,agree
+directive.txt,6,Art. 8 GwG,8,ok,,ok,,yes
+directive.txt,7,Art. 5 des Reglements,,noAct,,noAct,,yes
+directive.txt,10,Art. 3 Abs. 1 GwG,3,ok,,ok,,yes
+directive.txt,11,Art. 2 Abs. 3 Bst. d GwG,2,failsNow,,failsNow,,yes
+directive.txt,12,Art. 56 Abs. 1 GwV-FINMA,56,ok,,ok,,yes
+directive.txt,13,Art. 56 Abs. 2 GwV-FINMA,56,rewordedAhead,2027-01-01,rewordedAhead,2027-01-01,yes
+directive.txt,14,Art. 35 GwV-FINMA,35,rewordedAhead,2027-01-01,rewordedAhead,2027-01-01,yes
+directive.txt,15,Art. 65 Abs. 1 Bst. a GwV-FINMA,65,ok,,ok,,yes
+directive.txt,18,Art. 6 Abs. 2 Bst. a GwG,6,ok,,ok,,yes
+directive.txt,19,Art. 6 Abs. 2 Bst. e GwG,6,failsNow,,failsNow,,yes
+directive.txt,20,Artikel 6 Absatz 3 GwG,6,ok,,ok,,yes
+directive.txt,21,Art. 37 Abs. 2 GwV-FINMA,37,ok,,ok,,yes
+directive.txt,22,Art. 37 Abs. 3 GwV-FINMA,37,rewordedAhead,2027-01-01,rewordedAhead,2027-01-01,yes
+directive.txt,23,Art. 37 Abs. 5 GwV-FINMA,37,failsNow,,failsNow,,yes
+directive.txt,26,Art. 10 Abs. 1 GwV-FINMA,10,ok,,ok,,yes
+directive.txt,27,Art. 10 Abs. 3 GwV-FINMA,10,failsAhead,2027-01-01,failsAhead,2027-01-01,yes
+directive.txt,28,Art. 9 GwV,9,ok,,ok,,yes
+directive.txt,31,Art. 7 Abs. 1bis GwG,7,ok,,ok,,yes
+directive.txt,32,Art. 7 Abs. 3 GwG,7,ok,,ok,,yes
+directive.txt,33,Art. 7 Abs. 4 GwG,7,failsNow,,failsNow,,yes
+directive.txt,34,Art. 9 Abs. 1 Bst. a GwG,9,ok,,ok,,yes
+directive.txt,35,Artikel 10 Absatz 2 des Geldwäschereigesetzes,10,ok,,ok,,yes
+directive.txt,36,Art. 305ter Abs. 1 StGB,305ter,ok,,ok,,yes
+directive.txt,37,Art. 4 dieser Weisung,,noAct,,noAct,,yes
+handout.txt,5,Art. 5 Abs. 1 BV,5,ok,,ok,,yes
+handout.txt,6,Art. 98 Abs. 1 BV,98,ok,,ok,,yes
+handout.txt,7,Art. 127 Abs. 2 BV,127,ok,,ok,,yes
+handout.txt,8,Art. 127 Abs. 2bis BV,127,failsNow,,failsNow,,yes
+handout.txt,11,Art. 6 Abs. 1 FINMAG,6,ok,,ok,,yes
+handout.txt,12,Art. 13 Abs. 4 Bst. a FINMAG,13,ok,,ok,,yes
+handout.txt,13,Art. 13 Abs. 4 Bst. c FINMAG,13,failsNow,,failsNow,,yes
+handout.txt,14,Art. 15 Abs. 2 Bst. a FINMAG,15,failsNow,,failsNow,,yes
+handout.txt,15,Art. 3 Abs. 1 Bst. a FINMA-GebV,3,rewordedAhead,2027-01-01,rewordedAhead,2027-01-01,yes
+handout.txt,16,Art. 3 Abs. 1 Bst. b FINMA-GebV,3,ok,,ok,,yes
+handout.txt,17,Art. 42a Abs. 3 FINMAG,42a,rewordedAhead,2027-01-01,rewordedAhead,2027-01-01,yes
+handout.txt,18,Art. 42a Abs. 5 FINMAG,42a,ok,,ok,,yes
+handout.txt,19,Art. 43 Abs. 1 FINMAG,43,rewordedAhead,2027-01-01,rewordedAhead,2027-01-01,yes
+handout.txt,20,Art. 43 Abs. 3 Bst. a FINMAG,43,failsAhead,2027-01-01,failsAhead,2027-01-01,yes
+handout.txt,21,Art. 43 Abs. 3bis FINMAG,43,failsAhead,2027-01-01,failsAhead,2027-01-01,yes
+handout.txt,24,Art. 8 Abs. 1 FIDLEG,8,ok,,ok,,yes
+handout.txt,25,Art. 2 Abs. 1 Bst. a FINIG,2,ok,,ok,,yes
+handout.txt,26,Art. 104 FIDLEG,104,failsNow,,failsNow,,yes
+handout.txt,29,Art. 93 Abs. 1 FinfraG,93,ok,,ok,,yes
+handout.txt,30,Art. 41a Abs. 1 FinfraG,41a,failsAhead,2029-01-01,failsAhead,2029-01-01,yes
+handout.txt,31,Art. 163a FinfraG,163a,failsAhead,2029-01-01,failsAhead,2029-01-01,yes
+handout.txt,32,Art. 62 Abs. 1 Bst. a FinfraV,62,ok,,ok,,yes
+handout.txt,33,Art. 62 Abs. 1 Bst. f FinfraV,62,rewordedAhead,2027-01-01,rewordedAhead,2027-01-01,yes
+handout.txt,34,Art. 62 Abs. 2 FinfraV,62,ok,,ok,,yes
+handout.txt,35,Art. 11 Abs. 2 RVV-FINMA,11,notYetInForce,2027-01-01,notYetInForce,2027-01-01,yes
+handout.txt,36,Art. 7 Abs. 2 des Reglements,,noAct,,noAct,,yes
+memo.txt,6,Artikel 3 des Bankengesetzes,3,ok,,ok,,yes
+memo.txt,7,Art. 3 Abs. 2 Bst. c BankG,3,ok,,ok,,yes
+memo.txt,8,Art. 3 Abs. 4 BankG,3,failsNow,,failsNow,,yes
+memo.txt,11,Art. 42a Abs. 3 Bst. e BankV,42a,ok,,ok,,yes
+memo.txt,12,Art. 42c Abs. 2 Bst. d BankV,42c,ok,,ok,,yes
+memo.txt,13,Art. 42b Abs. 1 BankV,42b,rewordedAhead,2027-01-01,rewordedAhead,2027-01-01,yes
+memo.txt,14,Art. 42b Abs. 3 BankV,42b,failsNow,,failsNow,,yes
+memo.txt,15,Art. 32 Abs. 1 BankV,32,rewordedAhead,2027-01-01,rewordedAhead,2027-01-01,yes
+memo.txt,18,Art. 5b Abs. 1 ERV,5b,ok,,ok,,yes
+memo.txt,19,Art. 5b Abs. 4 ERV,5b,rewordedAhead,2027-01-01,rewordedAhead,2027-01-01,yes
+memo.txt,20,Art. 32 Abs. 1 Bst. a ERV,32,ok,,ok,,yes
+memo.txt,21,Art. 32 Abs. 1 Bst. c ERV,32,rewordedAhead,2029-01-01,rewordedAhead,2029-01-01,yes
+memo.txt,22,Art. 71b ERV,71b,rewordedAhead,2027-01-01,rewordedAhead,2027-01-01,yes
+memo.txt,23,Art. 71b Abs. 2 ERV,71b,failsNow,,failsNow,,yes
+memo.txt,24,Art. 72a Abs. 1 ERV,72a,rewordedAhead,2027-01-01,rewordedAhead,2027-01-01,yes
+memo.txt,25,Art. 72a Abs. 2 ERV,72a,ok,,ok,,yes
+memo.txt,26,Art. 100 Abs. 4 Bst. a ERV,100,ok,,ok,,yes
+memo.txt,27,Art. 109 Abs. 2 ERV,109,ok,,ok,,yes
+memo.txt,28,Art. 120 ERV,120,failsNow,,failsNow,,yes
+memo.txt,29,Art. 1 Abs. 2 RVV-FINMA,1,notYetInForce,2027-01-01,notYetInForce,2027-01-01,yes
+memo.txt,30,Art. 6 Abs. 1 Bst. b RVV-FINMA,6,notYetInForce,2027-01-01,notYetInForce,2027-01-01,yes
+memo.txt,33,Art. 2 Abs. 1 LiqV,2,ok,,ok,,yes
+memo.txt,34,Art. 7 Abs. 1 LiqV,7,rewordedAhead,2027-01-01,rewordedAhead,2027-01-01,yes
+memo.txt,35,Art. 14 und 15 LiqV,14,ok,,ok,,yes
+memo.txt,35,Art. 14 und 15 LiqV,15,ok,,ok,,yes
+memo.txt,36,Art. 15a Abs. 1 Bst. a LiqV,15a,ok,,ok,,yes
+memo.txt,37,Art. 15e Abs. 2 Bst. a LiqV,15e,failsNow,,failsNow,,yes
+memo.txt,38,Art. 17c Abs. 3 LiqV,17c,ok,,ok,,yes
+memo.txt,39,Art. 5 Abs. 5 Bst. a LiqV-FINMA,5,notYetInForce,2027-01-01,notYetInForce,2027-01-01,yes
+memo.txt,40,Art. 18 Abs. 1 LiqV-FINMA,18,notYetInForce,2027-01-01,notYetInForce,2027-01-01,yes
+memo.txt,41,Art. 12 Abs. 3 der Weisung,,noAct,,noAct,,yes

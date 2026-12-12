@@ -1,0 +1,37 @@
+Interne Weisung W-07: Sorgfaltspflichten bei der Kundenaufnahme und Transaktionsüberwachung
+Gültig ab 1. Februar 2027 – Herausgeberin: Abteilung Compliance
+
+1. Zweck und Geltungsbereich
+Diese Weisung konkretisiert die Pflichten zur Bekämpfung der Geldwäscherei für alle Geschäftseinheiten.
+Sie stützt sich auf Art. 8 GwG und ergänzt das interne Rahmenreglement.
+Abweichungen vom Standardprozess sind nach Art. 5 des Reglements vorgängig zu genehmigen.
+
+2. Identifizierung der Vertragspartei
+Jede neue Vertragspartei wird anhand eines beweiskräftigen Dokuments identifiziert (Art. 3 Abs. 1 GwG).
+Für Händlerinnen und Händler gilt zusätzlich Art. 2 Abs. 3 Bst. d GwG.
+Bei operativ tätigen juristischen Personen ist die Kontrollinhaberin nach Art. 56 Abs. 1 GwV-FINMA festzustellen.
+Ist die Kontrolle nicht eindeutig, wird eine schriftliche Erklärung nach Art. 56 Abs. 2 GwV-FINMA eingeholt.
+Für Banken als Vertragsparteien gelten die Standesregeln gemäss Art. 35 GwV-FINMA.
+Eine Erklärung ist entbehrlich, wenn die Vertragspartei ein Finanzintermediär nach Art. 65 Abs. 1 Bst. a GwV-FINMA ist.
+
+3. Besondere Abklärungen
+Ungewöhnliche Transaktionen sind nach Art. 6 Abs. 2 Bst. a GwG vertieft abzuklären.
+Dasselbe gilt für Geschäftsbeziehungen mit Bezug zu Hochrisikoländern nach Art. 6 Abs. 2 Bst. e GwG.
+Beziehungen zu ausländischen politisch exponierten Personen gelten stets als risikoreich (Artikel 6 Absatz 3 GwG).
+Bei Korrespondenzbanken ist zu prüfen, dass keine Beziehungen zu fiktiven Banken bestehen (Art. 37 Abs. 2 GwV-FINMA).
+Zusätzlich sind die Kontrollen der Vertragspartei nach Art. 37 Abs. 3 GwV-FINMA zu erheben.
+Direktzugriffe von Kunden der Korrespondenzbank sind nach Art. 37 Abs. 5 GwV-FINMA zu behandeln.
+
+4. Zahlungsverkehr
+Zahlungsaufträge enthalten Name, Kontonummer und Adresse der Auftraggeberin (Art. 10 Abs. 1 GwV-FINMA).
+Inländische Zahlungen für Waren und Dienstleistungen dürfen nach Art. 10 Abs. 3 GwV-FINMA vereinfacht erfolgen.
+Für Geld- und Wertübertragungen ist die Berufsmässigkeit nach Art. 9 GwV zu beurteilen.
+
+5. Dokumentation, Meldung und Sperre
+Die Belege werden periodisch auf ihre Aktualität überprüft (Art. 7 Abs. 1bis GwG).
+Nach Beendigung der Geschäftsbeziehung sind sie zehn Jahre aufzubewahren (Art. 7 Abs. 3 GwG).
+Elektronische Archive richten sich zudem nach Art. 7 Abs. 4 GwG.
+Begründete Verdachtsfälle werden der Meldestelle nach Art. 9 Abs. 1 Bst. a GwG gemeldet.
+Die Vermögenssperre ist nach Artikel 10 Absatz 2 des Geldwäschereigesetzes aufrechtzuerhalten.
+Mangelnde Sorgfalt bei Finanzgeschäften kann nach Art. 305ter Abs. 1 StGB strafbar sein.
+Zuständigkeiten und Eskalationswege regelt Art. 4 dieser Weisung.

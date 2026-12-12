@@ -1,0 +1,41 @@
+Compliance-Memorandum Nr. 2026/14
+An: Geschäftsleitung, Treasury, Finanzen und Risikokontrolle
+Betreff: Auswirkungen der Revisionen von BankV, ERV und LiqV per 2027 und 2029
+
+1. Bewilligung und Organisation
+Die Bewilligungsvoraussetzungen ergeben sich unverändert aus Artikel 3 des Bankengesetzes.
+Die Gewähr der Geschäftsleitung bleibt nach Art. 3 Abs. 2 Bst. c BankG zentral.
+Die Pflicht zur Meldung von Beteiligungsänderungen nach Art. 3 Abs. 4 BankG wird im Register nachgeführt.
+
+2. Einlagensicherung und Publikation
+Nachrichtenlose Vermögenswerte sind keine privilegierten Einlagen (Art. 42a Abs. 3 Bst. e BankV).
+Zentralbanken gelten nicht als privilegierte Einleger (Art. 42c Abs. 2 Bst. d BankV).
+Die Saldierung der privilegierten Einlagen erfolgt gemäss Art. 42b Abs. 1 BankV.
+Verrechnungen mit Verrechnungssteuer behandelt Art. 42b Abs. 3 BankV.
+Der Geschäftsbericht wird gemäss Art. 32 Abs. 1 BankV veröffentlicht.
+
+3. Eigenmittel und Risikoverteilung
+Die Handelsbuchpositionen werden täglich zum Fair Value bewertet (Art. 5b Abs. 1 ERV).
+Für die vorsichtige Bewertung sind die Ausführungsbestimmungen nach Art. 5b Abs. 4 ERV massgebend.
+Der Verlustvortrag ist vom harten Kernkapital abzuziehen (Art. 32 Abs. 1 Bst. a ERV).
+Der Abzug von Goodwill und immateriellen Werten richtet sich nach Art. 32 Abs. 1 Bst. c ERV.
+Ausländische gedeckte Schuldverschreibungen werden gemäss Art. 71b ERV gewichtet.
+Erfüllen sie die Voraussetzungen nicht, gilt Art. 71b Abs. 2 ERV.
+Der Belehnungsgrad wird nach Art. 72a Abs. 1 ERV berechnet.
+Bei mehreren Grundpfändern ist Art. 72a Abs. 2 ERV anzuwenden.
+Alle Klumpenrisiken werden der FINMA gemeldet (Art. 100 Abs. 4 Bst. a ERV).
+Gruppen verbundener Gegenparteien gelten als Einheit (Art. 109 Abs. 2 ERV).
+Die frühere Übergangsregel nach Art. 120 ERV ist nicht mehr anzuwenden.
+Die Verbundenheit durch Kontrolle wird ab 2027 nach Art. 1 Abs. 2 RVV-FINMA geprüft.
+Für Garantien ausländischer Gruppengesellschaften gilt Art. 6 Abs. 1 Bst. b RVV-FINMA.
+
+4. Liquidität
+Jede Einheit muss ihren Zahlungsverpflichtungen auch im Stress nachkommen (Art. 2 Abs. 1 LiqV).
+Die Prozesse zur Steuerung der Liquiditätsrisiken richten sich nach Art. 7 Abs. 1 LiqV.
+Die LCR-Anforderungen ergeben sich aus Art. 14 und 15 LiqV.
+Münzen und Banknoten zählen zu den Aktiva der Kategorie 1 (Art. 15a Abs. 1 Bst. a LiqV).
+Sicherheitenswaps sind nach Art. 15e Abs. 2 Bst. a LiqV glattzustellen.
+Der Liquiditätsnachweis ist innert 20 Kalendertagen einzureichen (Art. 17c Abs. 3 LiqV).
+Die Dreijahresplanung zur NSFR folgt Art. 5 Abs. 5 Bst. a LiqV-FINMA.
+Die Mindestreserve wird nach Art. 18 Abs. 1 LiqV-FINMA vom Giroguthaben abgezogen.
+Die Umsetzungsfristen sind in Art. 12 Abs. 3 der Weisung festgelegt.

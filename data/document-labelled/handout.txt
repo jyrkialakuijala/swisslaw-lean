@@ -1,0 +1,36 @@
+Schulungsunterlage: Grundzüge der Finanzmarktaufsicht – Modul 3
+Für neue Mitarbeitende im Bereich Recht und Compliance (Stand Dezember 2026)
+
+Verfassungsgrundlagen
+Staatliches Handeln braucht eine gesetzliche Grundlage (Art. 5 Abs. 1 BV).
+Der Bund regelt das Banken- und Börsenwesen nach Art. 98 Abs. 1 BV.
+Die Grundsätze der Besteuerung finden sich in Art. 127 Abs. 2 BV.
+Kantonale Ausnahmen für Zweitliegenschaften regelt Art. 127 Abs. 2bis BV.
+
+Die FINMA und ihre Befugnisse
+Die FINMA beaufsichtigt nach Art. 6 Abs. 1 FINMAG.
+Ihr Personalrecht regelt der Verwaltungsrat nach Art. 13 Abs. 4 Bst. a FINMAG.
+Die Finanzierung der beruflichen Vorsorge ist in Art. 13 Abs. 4 Bst. c FINMAG geregelt.
+Die Aufsichtsabgabe für Grossbanken bemisst sich nach Art. 15 Abs. 2 Bst. a FINMAG.
+Die Kosten werden dem Bereich der Grossbanken zugeordnet (Art. 3 Abs. 1 Bst. a FINMA-GebV).
+Für kollektive Kapitalanlagen gilt Art. 3 Abs. 1 Bst. b FINMA-GebV.
+Die FINMA kann die Einsicht in Behördenkorrespondenz verweigern (Art. 42a Abs. 3 FINMAG).
+Informationsinhaber werden nach Art. 42a Abs. 5 FINMAG nachträglich informiert.
+Direkte Prüfungen im Ausland stützen sich auf Art. 43 Abs. 1 FINMAG.
+Ausländische Behörden prüfen insbesondere die Organisation (Art. 43 Abs. 3 Bst. a FINMAG).
+Kundendossiers werden nur nach Art. 43 Abs. 3bis FINMAG über die FINMA erhoben.
+
+Finanzdienstleistungen und Finanzinstitute
+Kundinnen und Kunden sind über den Finanzdienstleister zu informieren (Art. 8 Abs. 1 FIDLEG).
+Vermögensverwalter sind Finanzinstitute nach Art. 2 Abs. 1 Bst. a FINIG.
+Die Strafbestimmungen für Verletzungen finden sich in Art. 104 FIDLEG.
+
+Finanzmarktinfrastruktur
+Für Derivategeschäfte gilt Art. 93 Abs. 1 FinfraG.
+Ausländische Handelsplätze für Schweizer Beteiligungspapiere benötigen eine Anerkennung nach Art. 41a Abs. 1 FinfraG.
+Bestehende Anerkennungen werden nach Art. 163a FinfraG weitergeführt.
+Die FINMA hat Zugang zu allen Transaktionsdaten (Art. 62 Abs. 1 Bst. a FinfraV).
+Die Elektrizitätskommission erhält Daten nach Art. 62 Abs. 1 Bst. f FinfraV.
+Anfragen zu Zentralbankpositionen werden abgelehnt (Art. 62 Abs. 2 FinfraV).
+Die Gesamtposition gegenüber einer Gegenpartei wird ab 2027 nach Art. 11 Abs. 2 RVV-FINMA berechnet.
+Die Prüfungsfragen zu diesem Modul richten sich nach Art. 7 Abs. 2 des Reglements.

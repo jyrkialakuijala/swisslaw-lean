@@ -298,6 +298,10 @@ function detail() {
   if (!f) { box.replaceChildren(el("p", { class: "empty" }, "No finding selected.")); return; }
   const list = shown(), i = list.findIndex((x) => x.id === f.id);
   const v = f.verify;
+  const viewLink = (view, f) => {
+    const [art, ...path] = String(f.site).split("/");
+    return `views.html#${view}/${encodeURIComponent(f.act + ":" + art + (view === "timeline" && path.length ? ":" + path.join(".") : ""))}`;
+  };
   box.replaceChildren(el("div", {},
     el("div", { class: "pager" },
       el("button", { onclick: () => step(-1), disabled: i <= 0, "aria-label": "Previous finding" }, "← Previous"),
@@ -323,7 +327,9 @@ function detail() {
     lawText(f),
     el("p", { class: "meta" }, `SR ${f.article.sr}, consolidated version of ${f.article.version}. `,
       el("a", { href: f.article.fedlex, target: "_blank", rel: "noopener" }, "Open on Fedlex ↗"),
-      " (the official text; Fedlex shows the version in force today)."),
+      " (the official text; Fedlex shows the version in force today). In the views: ",
+      el("a", { href: viewLink("timeline", f) }, "the provision's timeline"), ", ",
+      el("a", { href: viewLink("diffs", f) }, "the article's last change"), "."),
 
     f.lean ? [el("h3", {}, "The proof"),
       el("pre", {}, f.lean.source),

@@ -60,7 +60,8 @@ from collections import Counter
 import xml.etree.ElementTree as ET
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-import generate as g  # noqa: E402
+import generate as g
+import rng  # noqa: E402  (tools/rng.py)
 import enrich as en  # noqa: E402
 import upcoming as up_  # noqa: E402
 
@@ -1002,6 +1003,112 @@ def closest_provisions(cid, _cache={}):
     return _cache[cid]
 
 
+# ---------------------------------------------------------------------------
+# A document set: the provisions it relies on most, the documents each step ahead affects, and what
+# changed since the last run (--state).
+
+AHEAD = ("failsThen", "rewordedThen", "circularRepealedThen", "notYetInForce")
+STEP_DATE = re.compile(r"(?:on|from) (\d{4}-\d{2}-\d{2})")
+
+
+def set_summary(rows, top=10):
+    out = []
+    cited = Counter((r[3], r[4]) for r in rows if r[4] and r[6] not in ("none", "historical", "notChecked"))
+    docs_of = {}
+    for r in rows:
+        if r[4]:
+            docs_of.setdefault((r[3], r[4]), set()).add(r[0])
+    if cited:
+        out.append("\ncheck_document: provisions the documents rely on most (citations, documents)")
+        for (ab, art), n in cited.most_common(top):
+            name = f"FINMA-RS {art}" if ab == "FINMA-RS" else f"Art. {art} {ab}"
+            out.append(f"  {name:<28} {n:>4} {len(docs_of[(ab, art)]):>4}")
+    by_step = {}
+    for r in rows:
+        m = STEP_DATE.search(r[7]) if r[6] in AHEAD else None
+        if m:
+            by_step.setdefault(m.group(1), {}).setdefault(r[0], Counter())[r[6]] += 1
+    if by_step:
+        out.append("\ncheck_document: documents each step ahead affects")
+        for d in sorted(by_step):
+            docs = by_step[d]
+            out.append(f"  {d}: {len(docs)} document(s), {sum(sum(c.values()) for c in docs.values())} citations")
+            for doc, c in sorted(docs.items()):
+                out.append(f"    {doc:<38} " + ", ".join(f"{n} {LABEL.get(k, k)}" for k, n in sorted(c.items())))
+    return out
+
+
+def steps_signature():
+    """The steps ahead as Fedlex lists them now: {date: sorted act@version, new acts}."""
+    u = json.loads((ROOT / "tools" / "upcoming.json").read_text())
+    return {st["date"]: sorted(f"{a}@{v}" for a, v in st.get("versions", {}).items()) +
+            sorted(f"new {n['abbrev']}" for n in st.get("new", [])) for st in u["steps"]}
+
+
+def compare_state(path, rows, dates):
+    """Lines on what changed since the state in `path`; then `path` holds this run's state."""
+    now = {"steps": steps_signature(), "findings": sorted({"|".join(r[:7]) for r in rows if r[6] not in FLAGGED_NOT})}
+    out = []
+    if path.exists():
+        was = json.loads(path.read_text())
+        new_steps = [f"{d}: {', '.join(sorted(set(v) - set(was['steps'].get(d, []))))}"
+                     for d, v in now["steps"].items() if set(v) - set(was["steps"].get(d, []))]
+        new_f = sorted(set(now["findings"]) - set(was["findings"]))
+        gone = sorted(set(was["findings"]) - set(now["findings"]))
+        out.append("\ncheck_document: since the last run, " +
+                   (f"new on Fedlex: {'; '.join(new_steps)}" if new_steps else "no new step ahead on Fedlex") +
+                   f"; {len(new_f)} new findings, {len(gone)} gone")
+        for f in new_f:
+            out.append("  new:  " + f.replace("|", "  "))
+        for f in gone:
+            out.append("  gone: " + f.replace("|", "  "))
+    else:
+        out.append(f"\ncheck_document: {path} written; the next run with --state reports what changed")
+    path.write_text(json.dumps(now, ensure_ascii=False, indent=1) + "\n")
+    return out
+
+
+# ---------------------------------------------------------------------------
+# Fuzz test of the parser: lines of random citation pieces, with a fixed seed (tools/rng.py), run
+# through the whole check; nothing may raise, every finding must be a known one at a real line.
+
+FUZZ_SEED, FUZZ_LINES = 20261212, 400
+FUZZ_TOKENS = ["Art.", "Art.", "Art.", "Artikel", "Artikeln", "aArt.", "nArt.", "Abs.", "Absatz", "Bst.", "lit.",
+               "Ziff.", "Satz", "und", "sowie", "bis", "ter", "quater", "f.", "ff.", "–", "-", ",", ";", ".", "(", ")",
+               "«", "»", "„", "“", "des", "der", "Bankengesetzes", "Verordnung", "vom", "17. Mai 1972", "BankG",
+               "BankV", "GwG", "GwV-FINMA", "LiqV", "ERV", "FINMAG", "FIDLEG", "KAG", "BV", "OR", "ZGB", "BEHG",
+               "FINMA-RS", "2015/2", "2019/1", "Rz", "SR", "952.02", "952.06", "220", "para.", "let.", "AMLA", "Cst.",
+               "al.", "cpv.", "https://www.fedlex.admin.ch/eli/cc/2014/273/de#art_42_b", "Anhang", "Fn.", "Ä", "ß",
+               "\u00ad", "lautet:", "gilt", "Bank", "Finanzintermediär"]
+
+
+def fuzz_document(r, n):
+    out = []
+    for _ in range(n):
+        words = []
+        for _ in range(3 + r.below(22)):
+            k = r.below(10)
+            if k < 3:
+                words.append(str(1 + r.below(200)) + r.choice(["", "", "", "a", "b", "bis", "ter"]))
+            elif k == 3:
+                words.append(r.choice("abcdefghijk"))
+            else:
+                words.append(r.choice(FUZZ_TOKENS))
+        out.append(" ".join(words))
+    return out
+
+
+def fuzz_check(lines, rows):
+    known = set(LABEL) | {"failedOnDate", "rewordedSince"}
+    for r in rows:
+        assert r[6] in known, r
+        n = int(r[1].split()[1])
+        assert 1 <= n <= len(lines) and lines[n - 1].strip(), r
+        if r[6] not in ("none", "historical", "notChecked", "unknownAct", "earlierAct") and not r[3].startswith("FINMA"):
+            assert r[4] and re.match(r"\d", r[4]), r
+    print(f"check_document: fuzz test, {len(lines)} random lines, {len(rows)} citations, nothing raised")
+
+
 def selftest(update=False):
     """The invented example document against its expected findings, and the readers."""
     assert fedlex_links("siehe https://www.fedlex.admin.ch/eli/cc/2014/273/de#art_42_b.", {"2014/273": "BankV"}) == \
@@ -1011,6 +1118,9 @@ def selftest(update=False):
     assert sr_to_abbrev("Art. 42b Abs. 1 SR 952.02 und SR 952.06, Art. 14", {"952.02": "BankV", "952.06": "LiqV"}) == \
         "Art. 42b Abs. 1 BankV und LiqV Art. 14"
     assert AN_ART.sub(" ", "nach aArt. 5 und nArt. 6, Art. 7") == "nach  Art. 5 und  Art. 6, Art. 7"
+    summ = set_summary([("a.txt", "Z. 1", "Art. 5", "BankG", "5", "", "rewordedThen", "wording changes on 2027-01-01"),
+                        ("b.txt", "Z. 2", "Art. 5", "BankG", "5", "", "ok", "")])
+    assert "  Art. 5 BankG                    2    2" in summ and "  2027-01-01: 1 document(s), 1 citations" in summ, summ
     row = ("w.txt", "Z. 1", "Art. 42b Abs. 1", "BankV", "42b", "1", "rewordedThen", "")
     assert ignore_match(row, [{"finding": "rewordedThen", "act": "BankV"}])
     assert not ignore_match(row, [{"finding": "rewordedThen", "act": "ERV"}])
@@ -1077,7 +1187,13 @@ def selftest(update=False):
                    pathlib.Path(d) / "r.html", False)
         h = (pathlib.Path(d) / "r.html").read_text()
         assert 'href="https://www.fedlex.admin.ch/eli/cc/2014/273/de#art_42_b"' in h and "&lt;x&gt;" in h
-    rows, _, _ = check(sorted(EXAMPLE.glob("*.txt")))
+    with tempfile.TemporaryDirectory() as d:
+        fz = pathlib.Path(d) / "fuzz.txt"
+        lines = fuzz_document(rng.Rng(FUZZ_SEED), FUZZ_LINES)
+        fz.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        every, _, _ = check(sorted(EXAMPLE.glob("*.txt")) + [fz])
+    fuzz_check(lines, [r for r in every if r[0] == "fuzz.txt"])
+    rows = [r for r in every if r[0] != "fuzz.txt"]
     expected = EXAMPLE / "expected.csv"
     got = [HEAD] + [list(r) for r in rows]
     if update:
@@ -1112,6 +1228,8 @@ def main():
     ap.add_argument("--config", type=pathlib.Path, metavar="FILE",
                     help="JSON: {\"date\": …, \"failOn\": …, \"ignore\": [{\"finding\"|\"act\"|\"article\"|"
                          "\"document\"|\"text\": …}]}")
+    ap.add_argument("--state", type=pathlib.Path, metavar="FILE",
+                    help="compare with the last run's state in FILE (new steps ahead, new findings) and update it")
     ap.add_argument("--ocr", action="store_true", help="read PDF pages without a text layer by OCR (needs tesseract)")
     ap.add_argument("--selftest", action="store_true", help="check the example in data/document-example")
     ap.add_argument("--update", action="store_true", help="with --selftest: accept the example's findings")
@@ -1120,7 +1238,7 @@ def main():
         return selftest(args.update)
     if not args.documents:
         ap.error("no document given")
-    for out in (args.csv, args.json, args.annotate, args.html):
+    for out in (args.csv, args.json, args.annotate, args.html, args.state):
         if out is None:
             continue
         r = out.resolve()
@@ -1195,6 +1313,12 @@ def main():
             fl = [r for r in rs if r[6] not in FLAGGED_NOT]
             worst = max((SEVERITY.get(r[6], 1) for r in fl), default=0)
             print(f"  {d:<40} {len(rs):>4} {len(fl):>4}  {LEVEL_NAMES[worst]}")
+    if len(args.documents) > 1:
+        for line in set_summary(rows):
+            print(line)
+    if args.state:
+        for line in compare_state(args.state, rows, dates):
+            print(line)
     if args.csv:
         with open(args.csv, "w", newline="") as f:
             w = csv.writer(f)

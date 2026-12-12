@@ -141,7 +141,9 @@ pipeline and fails if any generated file differs from the committed one.
 
 [`docs/findings.html`](docs/findings.html) walks through the findings one at a
 time, most severe first: filter by act, family, basis and severity, or
-search. Severity comes from a short table of rules in `tools/explore.py`.
+search. Each finding links to its provision's timeline and the article's last
+change in the views (`views.html#timeline/BankV:42b:1`,
+`views.html#diffs/BankV:42b`). Severity comes from a short table of rules in `tools/explore.py`.
 «High» means the finding can change a legal result: a contradiction, a
 gap, a citation that leads to the wrong provision, or language versions
 that differ on a number. «Medium» means the text misleads but a careful
@@ -292,6 +294,30 @@ document of 2021 cites a provision that did not exist then, and a provision
 reworded since is flagged for review. `--config FILE` takes these settings
 from JSON, with an ignore list (`{"ignore": [{"finding": "rewordedThen",
 "act": "BankV"}]}`).
+
+For more than one document the report closes with the provisions the set
+relies on most and, for each step ahead, which documents it affects and how.
+`--state FILE` keeps what a run found in FILE, outside the repository. The next
+run with it says whether Fedlex lists a new step or a new act ahead, and which
+findings are new or gone. Run it after each `tools/upcoming.py` to see what a
+new step does to a document set.
+
+`tools/doc_score.py` measures the checker on three invented documents in
+`data/document-labelled/` (`results/doc-score.csv`). An agent wrote them and
+labelled each of their 81 citations: ok, fails now, fails ahead, reworded
+ahead, not yet in force, or no act. The agent read only the statute texts,
+never the checker. The checker agrees on every label and date (precision and
+recall 1.00 on «needs a look»). The labels come from the same comparison of
+texts the checker makes, and the agent left out cases it was unsure of (empty
+headings without a repeal marker, a full stop turned into a semicolon). So the
+set shows that the checker reads ordinary citations right; it does not show how
+it fares on hard ones.
+
+The self-test includes a fuzz test of the parser: 400 lines of random
+citation pieces, with a fixed seed (`tools/rng.py`, xoshiro256** seeded
+through splitmix64), run through the whole check. Nothing may raise, and every
+finding must be a known one at a real line. Five other seeds, 7500 lines, also
+raised nothing.
 
 With `--html FILE` it writes the report as one page, each provision linked to
 its article on Fedlex. With `--annotate DIR` the tool writes a copy of each Word and PDF document into
