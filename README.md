@@ -741,7 +741,10 @@ Every act is also one Lean value indexed by date, `SwissLaw.Gen.Dated.<Act>`
 (`tools/dated.py`): the 122 versions the project has, each with the day it
 applies from (69 earlier versions from the cache, whose structure is generated
 in `SwissLaw/Gen/Dated/`, the 41 in force and those of the law ahead), and
-`on d`, the version that applies on a day. With it the kernel checks the nine
+`on d`, the version that applies on a day. Nothing is generated twice: 25 earlier
+versions have the articles and subdivisions of the next version and reuse its
+structure (with a proof by `rfl` that they agree), and a step of the law ahead
+generates only the acts it changes, taking the others from the step before. With it the kernel checks the nine
 citations in FINMA circulars recorded as resolving until a given version: each
 resolves in that version and not in the one in force.
 
