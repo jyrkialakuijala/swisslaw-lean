@@ -88,7 +88,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | # | Item | Size |
 |---|---|---|
 | 71 | A scheduled job that asks Fedlex for new future consolidations and opens an issue — **done** (`tools/watch_fedlex.py`, `.github/workflows/fedlex-watch.yml`) | M |
-| 72 | `consolidate.py`: repealed paragraphs, new articles and renumbering | M |
+| 72 | `consolidate.py`: repealed paragraphs, new articles and renumbering — **done** (`tools/consolidate.py`, with `--selftest`) | M |
 | 73 | `consolidate.py`: build and check the French and Italian versions of 2029 too | S |
 | 74 | When Fedlex publishes a version that was built, compare the two and record the differences as a test of the builder | S |
 | 75 | An alternative world of 2029 in which the Federal Council extends FinfraG Art. 41a–41c | S |

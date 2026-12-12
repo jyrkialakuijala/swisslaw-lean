@@ -9,6 +9,14 @@ that changes it, as the Federal Chancellery would:
   amendments  the `mod`s of an amending act (AS), whose quoted paragraphs and items
               replace or are inserted into the articles of the base version
               (matched by their eId: art_32/para_2_bis, art_32/para_1/lbl_c);
+              A quoted paragraph or item that reads only «Aufgehoben» («Abrogé»,
+              «Abrogato») repeals it: its content becomes «…», as the
+              consolidations print a repealed paragraph. A quoted article is a new
+              article (or replaces the article of that number), placed among the
+              articles of its chapter in printed order;
+  renumber    eIds to rename before the amendments apply ({"art_5": "art_6",
+              "art_7/para_2": "art_7/para_3"}): the article or paragraph moves to
+              its new number, and its <num> is rewritten;
   lapse       an amendment limited in time («in Kraft vom 1. Jan. 2024 bis zum
               31. Dez. 2028»): its provisions are removed and the ones it replaced
               are restored from the version before it.
@@ -20,6 +28,7 @@ and from what. `tools/fetch.py --upcoming` asks Fedlex again each time and repla
 a built version once Fedlex publishes the real one.
 
   python3 -I tools/consolidate.py     (run by tools/fetch.py --upcoming)
+  python3 -I tools/consolidate.py --selftest   (the cases on an invented act)
 """
 import copy, hashlib, json, pathlib, re, sys, urllib.request
 import xml.etree.ElementTree as ET
@@ -114,27 +123,117 @@ def place(parent, elem, kind):
 
 def article_of(mod):
     """«Art. 32 Abs. 1 Bst. c und 2bis» → art_32; «Art. 41a» → art_41_a."""
-    ref = "".join(mod.find(A + "ref").itertext())
+    return article_of_text("".join(mod.find(A + "ref").itertext()))
+
+
+def article_of_text(ref):
     m = re.match(r"\s*(?:Art|art)\.\s*(\d+)\s*(bis|ter|quater|quinquies|sexies|septies|octies|[a-z])?(?![a-z])", ref)
     if not m:
         raise RuntimeError(f"cannot read the article of «{ref}»")
     return "art_" + m.group(1) + ("_" + m.group(2) if m.group(2) else "")
 
 
+REPEALED_WORDS = re.compile(r"^\s*(?:Aufgehoben|Abrogé|Abrogée|Abrogato|Abrogata)\s*$")
+
+
+def repealed(q):
+    """A quoted paragraph or item whose whole text is «Aufgehoben»."""
+    content = [c for c in q if c.tag not in (A + "num",)]
+    text = "".join("".join(c.itertext()) for c in content)
+    return bool(REPEALED_WORDS.match(text))
+
+
+def mark_repealed(q):
+    """Keep the number, replace the content by «…», as a consolidation prints it."""
+    for c in list(q):
+        if c.tag != A + "num":
+            q.remove(c)
+    content = ET.SubElement(q, A + "content")
+    ET.SubElement(content, A + "p").text = "…"
+
+
+def article_key(eid):
+    """«art_41_a» → printed order of articles."""
+    m = re.match(r"art_(\d+)(?:_([a-z]+))?$", eid)
+    if not m:
+        return (10 ** 6, 0, eid)
+    latin = ["", "bis", "ter", "quater", "quinquies", "sexies", "septies", "octies", "novies", "decies"]
+    suf = m.group(2) or ""
+    return (int(m.group(1)), latin.index(suf) if suf in latin else 10 + ord(suf[0]) - ord("a"), suf)
+
+
+def insert_article(root, art):
+    """Put a new article after the last article that precedes it in printed order,
+    in that article's parent; replace an article of the same number."""
+    ix = index(root)
+    eid = art.get("eId")
+    if eid in ix:
+        old, par = ix[eid]
+        par[list(par).index(old)] = art
+        return
+    before = [(article_key(e), el, par) for e, (el, par) in ix.items()
+              if el.tag == A + "article" and article_key(e) < article_key(eid)]
+    if not before:
+        raise RuntimeError(f"no article precedes {eid}")
+    _, prev, par = max(before, key=lambda x: x[0])
+    par.insert(list(par).index(prev) + 1, art)
+
+
+def renumber(root, mapping):
+    """Rename eIds (and everything below them) and rewrite the <num> of the element."""
+    for old, new in mapping.items():
+        ix = index(root)
+        if old not in ix:
+            raise RuntimeError(f"renumber: {old} is not in the base version")
+        el = ix[old][0]
+        rebase(el, old, new)
+        num = el.find(A + "num")
+        tail = new.split("/")[-1]
+        m = re.match(r"(?:art|para|lbl)_(\d+|[a-z])(?:_([a-z]+))?$", tail)
+        if num is not None and m:
+            base, suf = m.group(1), m.group(2) or ""
+            for ch in list(num):
+                num.remove(ch)
+            if tail.startswith("art_"):
+                num.text = f"Art. {base}" + (" " if suf else "")
+            elif tail.startswith("lbl_"):
+                num.text = base
+            else:
+                num.text = base
+            if suf:
+                sup = ET.SubElement(num, A + "sup")
+                sup.text = suf
+                sup.tail = ". " if tail.startswith("lbl_") else ""
+            elif tail.startswith("lbl_"):
+                num.text += ". "
+
+
 def apply_mod(root, mod):
     """Merge one `mod` of an amending act into the act."""
+    mod_id = mod.get("eId")
+    qs = mod.find(A + "quotedStructure")
+    arts = [q for q in qs if q.tag == A + "article"]
+    for q in arts:
+        q = copy.deepcopy(q)
+        new_id = article_of(mod) if len(arts) == 1 else None
+        if new_id is None:
+            n = "".join(q.find(A + "num").itertext())
+            new_id = article_of_text(n)
+        old_id = q.get("eId")
+        rebase(q, old_id, new_id)
+        insert_article(root, q)
+    if arts:
+        return
     ix = index(root)
     art_id = article_of(mod)
     if art_id not in ix:
         raise RuntimeError(f"{art_id} is not in the base version")
     art = ix[art_id][0]
-    mod_id = mod.get("eId")
-    qs = mod.find(A + "quotedStructure")
     for q in list(qs):
         q = copy.deepcopy(q)
-        if q.tag == A + "article":
-            raise RuntimeError("whole articles are not handled")
         rebase(q, mod_id, art_id)
+        if repealed(q):
+            mark_repealed(q)
         target = ix.get(q.get("eId"))
         items = q.findall(f".//{A}item")
         if target is not None and items and len(items) < len(target[0].findall(f".//{A}item")):
@@ -143,6 +242,8 @@ def apply_mod(root, mod):
             tix = index(target[0])
             blist = target[0].find(f".//{A}blockList")
             for it in items:
+                if repealed(it):
+                    mark_repealed(it)
                 if it.get("eId") in tix:
                     old, par = tix[it.get("eId")]
                     par[list(par).index(old)] = it
@@ -170,6 +271,8 @@ def build(act, date, spec, lang):
         base = version_file(act, spec.get("base", ""), lang)
         tree = ET.parse(base)
         sources.append({"file": base.name, "sha256": sha(base)})
+        if spec.get("renumber"):
+            renumber(tree.getroot(), spec["renumber"])
         for am in spec["amendments"]:
             oc = amending_act(am["as"], lang)
             sources.append({"file": f"oc/{oc.name}", "sha256": sha(oc), "as": am["as"], "mods": am["mods"]})
@@ -218,5 +321,49 @@ def main(only=None):
     BUILT.write_text(json.dumps(built, indent=1) + "\n")
 
 
+SELFTEST_ACT = f"""<akomaNtoso xmlns="{AKN}"><act><body><chapter eId="chap_1">
+<article eId="art_1"><num>Art. 1</num><paragraph eId="art_1/para_1"><num>1</num><content><p>Eins.</p></content></paragraph>
+<paragraph eId="art_1/para_2"><num>2</num><content><p>Zwei.</p></content></paragraph></article>
+<article eId="art_2"><num>Art. 2</num><paragraph eId="art_2/para_1"><num>1</num><content><p>Alt.</p></content></paragraph></article>
+<article eId="art_5"><num>Art. 5</num><paragraph eId="art_5/para_1"><num>1</num><content><p>Fünf.</p></content></paragraph></article>
+</chapter></body></act></akomaNtoso>"""
+
+SELFTEST_AS = f"""<akomaNtoso xmlns="{AKN}"><act><body>
+<mod eId="mod_u1"><ref>Art. 1 Abs. 2</ref><quotedStructure><paragraph eId="mod_u1/para_2"><num>2</num>
+<content><p>Aufgehoben</p></content></paragraph></quotedStructure></mod>
+<mod eId="mod_u2"><ref>Art. 2a</ref><quotedStructure><article eId="mod_u2/art_2_a"><num>Art. 2<sup>a</sup></num>
+<paragraph eId="mod_u2/art_2_a/para_1"><num>1</num><content><p>Neu.</p></content></paragraph></article></quotedStructure></mod>
+<mod eId="mod_u3"><ref>Art. 6 Abs. 2</ref><quotedStructure><paragraph eId="mod_u3/para_2"><num>2</num>
+<content><p>Zusatz.</p></content></paragraph></quotedStructure></mod>
+</body></act></akomaNtoso>"""
+
+
+def flat(e):
+    return re.sub(r"\s+", " ", "".join(e.itertext())).strip()
+
+
+def selftest():
+    root = ET.fromstring(SELFTEST_ACT)
+    renumber(root, {"art_5": "art_6"})
+    mods = index(ET.fromstring(SELFTEST_AS))
+    for mid in ("mod_u1", "mod_u2", "mod_u3"):
+        apply_mod(root, mods[mid][0])
+    ix = index(root)
+    order = [e.get("eId") for e in root.iter(A + "article")]
+    checks = [
+        ("repealed paragraph prints «…»", flat(ix["art_1/para_2"][0]) == "2 …"),
+        ("new article inserted after Art. 2", order == ["art_1", "art_2", "art_2_a", "art_6"]),
+        ("new article's paragraphs rebased", "art_2_a/para_1" in ix),
+        ("renumbered article has its new number", "".join(ix["art_6"][0].find(A + "num").itertext()) == "Art. 6"),
+        ("renumbered paragraphs follow", "art_6/para_1" in ix and "art_5/para_1" not in ix),
+        ("amendment applies to the new number", flat(ix["art_6/para_2"][0]) == "2 Zusatz."),
+    ]
+    for what, ok in checks:
+        print(("ok   " if ok else "FAIL ") + what)
+    return all(ok for _, ok in checks)
+
+
 if __name__ == "__main__":
+    if "--selftest" in sys.argv:
+        sys.exit(0 if selftest() else 1)
     main()

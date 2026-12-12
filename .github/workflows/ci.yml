@@ -65,6 +65,9 @@ jobs:
           python3 -I tools/readings.py
           git diff --exit-code docs/data/readings.json
 
+      - name: Consolidation builder (repeals, new articles, renumbering on an invented act)
+        run: python3 -I tools/consolidate.py --selftest
+
       - name: Mutation test (each mutated rule breaks a theorem)
         run: python3 -I tools/mutate.py
 
