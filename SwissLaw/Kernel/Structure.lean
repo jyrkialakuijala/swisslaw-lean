@@ -197,8 +197,69 @@ def Act.inForce (x : Act) (art path : String) : Bool :=
     x.annexes.any (fun a => a.id == art && a.live path)
 
 /-- Every citation in the list, given as (article, path), is in force in the act. -/
-def Act.allInForce (x : Act) (cs : List (String × String)) : Bool :=
+def Act.allInForceSlow (x : Act) (cs : List (String × String)) : Bool :=
   cs.all fun c => x.inForce c.1 c.2
+
+/-- One pass over the articles and the citations together, when the citations are in the
+order of the articles: each article takes the citations of it at the head of the list. -/
+def mergeInForce : List Article → List (String × String) → Bool
+  | _, [] => true
+  | [], _ :: _ => false
+  | a :: as, cs =>
+    (cs.takeWhile (fun c => c.1 == a.id)).all (fun c => a.live c.2) &&
+      mergeInForce as (cs.dropWhile (fun c => c.1 == a.id))
+
+/-- Every citation in the list, given as (article, path), is in force in the act. The
+kernel decides it in one pass when the citations follow the order of the articles (a list
+of a hundred citations of the BV in a second instead of eight); otherwise, or for annexes,
+it searches for each. -/
+def Act.allInForce (x : Act) (cs : List (String × String)) : Bool :=
+  mergeInForce x.articles cs || x.allInForceSlow cs
+
+theorem mem_takeWhile_pred {α : Type} (p : α → Bool) : ∀ (l : List α) (x : α),
+    x ∈ l.takeWhile p → p x = true
+  | [], _, h => by simp at h
+  | y :: ys, x, h => by
+    by_cases hy : p y = true
+    · rw [List.takeWhile_cons_of_pos hy] at h
+      rcases List.mem_cons.mp h with rfl | h'
+      · exact hy
+      · exact mem_takeWhile_pred p ys x h'
+    · rw [List.takeWhile_cons_of_neg hy] at h
+      simp at h
+
+theorem mergeInForce_sound : ∀ (as : List Article) (cs : List (String × String)),
+    mergeInForce as cs = true → ∀ c ∈ cs, as.any (fun a => a.id == c.1 && a.live c.2) = true
+  | _, [], _, c, hc => by simp at hc
+  | [], _ :: _, h, _, _ => by simp [mergeInForce] at h
+  | a :: as, d :: ds, h, c, hc => by
+    unfold mergeInForce at h
+    simp only [Bool.and_eq_true, List.all_eq_true] at h
+    obtain ⟨hmine, hrest⟩ := h
+    have hsplit := List.takeWhile_append_dropWhile (p := fun c => c.1 == a.id) (l := d :: ds)
+    rw [← hsplit] at hc
+    rcases List.mem_append.mp hc with hm | hr
+    · have hid : (c.1 == a.id) = true := mem_takeWhile_pred (fun c => c.1 == a.id) _ c hm
+      have hl := hmine c hm
+      simp only [List.any_cons, Bool.or_eq_true, Bool.and_eq_true, beq_iff_eq]
+      left
+      exact ⟨(beq_iff_eq.mp hid).symm, hl⟩
+    · have := mergeInForce_sound as _ hrest c hr
+      simp only [List.any_cons, Bool.or_eq_true]
+      exact Or.inr this
+
+/-- `allInForce` means what it says, whichever way the kernel decided it. -/
+theorem Act.allInForce_sound {x : Act} {cs : List (String × String)} (h : x.allInForce cs = true) :
+    ∀ c ∈ cs, x.inForce c.1 c.2 = true := by
+  intro c hc
+  unfold Act.allInForce at h
+  rcases Bool.or_eq_true_iff.mp h with hm | hs
+  · have := mergeInForce_sound _ _ hm c hc
+    unfold Act.inForce
+    simp only [Bool.or_eq_true]
+    exact Or.inl (by simpa using this)
+  · unfold Act.allInForceSlow at hs
+    exact List.all_eq_true.mp hs c hc
 
 /-- A citation of an annex point: where it stands, as written, the annex and the
 point (`""` for the whole annex). -/

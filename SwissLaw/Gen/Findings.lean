@@ -140,8 +140,8 @@ def all : List Finding := [
   { id := "FinfraV-FINMA-30-ITA-citation-152-151", family := .reference, basis := .mechanical, act := "FinfraV-FINMA", site := "30", summary := "Art. 30: the German version cites «Artikel 125–134, 136–141, 152 sowie 163», the Italian version «articoli 125–134, 136–141, 151 e 163»." },
   { id := "FINMA-PersV-32/2-FRA-citation-30-31", family := .reference, basis := .mechanical, act := "FINMA-PersV", site := "32/2", summary := "Art. 32 Abs. 2: the German version cites «Artikel 30», the French version «art. 31»." },
   { id := "KreV-FINMA-50/1/a-FRA-citation-57-56", family := .reference, basis := .mechanical, act := "KreV-FINMA", site := "50/1/a", summary := "Art. 50 Abs. 1 Bst. a: the German version cites «Artikel 57», the French version «art. 56»." },
-  { id := "StGB-349g/1/a-ITA-citation-19-20-18a-18b", family := .reference, basis := .mechanical, act := "StGB", site := "349g/1/a", summary := "Art. 349g Abs. 1 Bst. a: the German version cites «Art. 19 und 20», «Art. 19 und 20», the Italian version «art. 18a e 18b», «art. 18a e 18b»." },
-  { id := "StGB-349g/1/b-ITA-citation-25-26-17-18", family := .reference, basis := .mechanical, act := "StGB", site := "349g/1/b", summary := "Art. 349g Abs. 1 Bst. b: the German version cites «Art. 25 und 26», «Art. 25 und 26», the Italian version «art. 17 e 18», «art. 17 e 18»." }
+  { id := "StGB-349g/1/b-ITA-citation-25-26-17-18", family := .reference, basis := .mechanical, act := "StGB", site := "349g/1/b", summary := "Art. 349g Abs. 1 Bst. b: the German version cites «Art. 25 und 26», «Art. 25 und 26», the Italian version «art. 17 e 18», «art. 17 e 18»." },
+  { id := "StGB-349g/1/a-ITA-citation-19-20-18a-18b", family := .reference, basis := .mechanical, act := "StGB", site := "349g/1/a", summary := "Art. 349g Abs. 1 Bst. a: the German version cites «Art. 19 und 20», «Art. 19 und 20», the Italian version «art. 18a e 18b», «art. 18a e 18b»." }
 ]
 
 /-- A finding is marked proved exactly when it carries its theorem. -/

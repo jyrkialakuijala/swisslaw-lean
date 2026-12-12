@@ -816,6 +816,13 @@ One plan comes before its basis: the HBEV-FINMA revision is to carry out ERV Art
 32 Abs. 2bis and is planned for the first quarter of 2028, but that paragraph
 enters into force on 1 January 2029.
 
+`Act.allInForce`, by which the hand-written modules show that every provision
+they formalize is in the generated structure, is decided in one pass over the
+articles when the citations follow the order of the act, as 121 of the 123
+lists do. The others fall back to searching for each citation.
+`Act.allInForce_sound` proves that both ways mean the same. The hundred
+citations of `BV.Competences` are checked in 2.6 s instead of 8.3 s.
+
 Paths are strings in the structure (`"1/d/2"`), and `SwissLaw/Kernel/Path.lean`
 gives them a type: a list of segments, each a number with an optional Latin
 suffix or letter («1bis», «5a»), a letter («abis»), a transitional item («Z14»)

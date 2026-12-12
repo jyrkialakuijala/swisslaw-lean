@@ -142,8 +142,8 @@ theorem all_ended (on : Date) (h : on.toDays ≥ d20280101) :
 /-- Every provision cited in this module is in force. -/
 theorem transitional_provisions_in_force :
     SwissLaw.Gen.ERV.act.allInForce
-      [("148e", ""), ("148f", ""), ("148g", "1"), ("148g", "2"), ("148g", "3"), ("148h", ""),
-       ("148i", ""), ("72b", "1"), ("72b", "2"), ("72b", "5")]
+      [("72b", "1"), ("72b", "2"), ("72b", "5"), ("148e", ""), ("148f", ""), ("148g", "1"),
+       ("148g", "2"), ("148g", "3"), ("148h", ""), ("148i", "")]
       = true := by
   decide +kernel
 
