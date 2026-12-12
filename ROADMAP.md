@@ -70,7 +70,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 56 | FinfraG Art. 135: the minimum price of a mandatory offer — **done** (`FinfraG.MinimumPrice`) | S |
 | 57 | FinfraV: the threshold of small financial counterparties as a rolling average — **done** (`FinfraG.RollingThreshold`) | M |
 | 58 | FinfraG: trading venues and organised trading facilities, the duties by kind — **done** (`FinfraG.Venues`) | M |
-| 59 | FinfraV-FINMA: the numeric rules it adds | M |
+| 59 | FinfraV-FINMA: the numeric rules it adds — **done** (`FinfraG.FinmaNumbers`) | M |
 | 60 | FinfraG Art. 41a–41c: the recognition rule for foreign trading venues, before and after the lapse of 2028 | S |
 | 61 | FINMAG Art. 33–35: profession bans, disgorgement, publication | S |
 | 62 | FINMA-GebV: the full fee schedule | M |

@@ -710,6 +710,16 @@
   "review": "not reviewed"
  },
  {
+  "module": "SwissLaw.FinfraG.FinmaNumbers",
+  "declaration": "SwissLaw.FinfraG.FinmaNumbers.excluded",
+  "line": 104,
+  "provisions": [
+   "Art. 19 Abs. 1–2"
+  ],
+  "reading": "Reading adopted: the 10 % applies to the sum of the excluded positions.",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.FinfraG.Holdings",
   "declaration": "SwissLaw.FinfraG.Holdings.notifiable",
   "line": 86,

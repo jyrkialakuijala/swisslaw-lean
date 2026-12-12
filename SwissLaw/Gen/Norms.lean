@@ -3872,6 +3872,26 @@ theorem RelV_FINMA_overrides : badOverrides RelV_FINMA.act RelV_FINMAOverrides =
 
 /-- The rules of the FinfraV-FINMA articles the meaning layer cites. -/
 def FinfraV_FINMA : List ArticleNorms := [
+  { art := "9", norms := [
+      { path := "1", kind := .procedure, quote := "Berechnet sich eine Frist nach Börsentagen, so beginnt sie am ersten Börsentag nach dem auslösenden Ereignis zu laufen.", modelled := true, models := ["SwissLaw.FinfraG.FinmaNumbers"] },
+      { path := "2", kind := .procedure, quote := "Berechnet sich eine Frist nach Wochen, so endet sie in der letzten Woche an dem Tag, der namensgleich ist mit dem Tag, an dem das auslösende Ereignis stattfand. Ist dieser Tag kein Börsentag, so …", modelled := true, models := ["SwissLaw.FinfraG.FinmaNumbers"] },
+      { path := "3", kind := .procedure, quote := "Berechnet sich eine Frist nach Monaten, so endet sie im letzten Monat an dem Tag, der zahlengleich ist mit dem Tag, an dem das auslösende Ereignis stattfand. Fehlt dieser Tag, so endet sie am letzten …", modelled := true, models := ["SwissLaw.FinfraG.FinmaNumbers"] },
+      { path := "4", kind := .effect, quote := "Börsentage sind Tage, an denen die betreffende Börse in der Schweiz gemäss ihrem Handelskalender für den börslichen Handel zur Verfügung steht.", modelled := true, models := ["SwissLaw.FinfraG.FinmaNumbers"] }] },
+  { art := "19", norms := [
+      { path := "1", kind := .permission, quote := "Banken und Wertpapierhäuser nach FINIG können bei der Berechnung der Erwerbspositionen (Art. 14 Abs. 1 Bst. a) und der Veräusserungspositionen (Art. 14 Abs. 1 Bst. b) Beteiligungspapiere und …", modelled := true, models := ["SwissLaw.FinfraG.FinmaNumbers"] },
+      { path := "1/a", kind := .duty, quote := "in ihrem Handelsbestand halten, sofern deren Anteil 5 Prozent der Stimmrechte nicht erreicht;", modelled := true, models := ["SwissLaw.FinfraG.FinmaNumbers"] },
+      { path := "1/b", kind := .duty, quote := "im Rahmen von Effektenleihen, Sicherungsübereignungen oder Repo-Geschäften halten, sofern deren Anteil 5 Prozent der Stimmrechte nicht erreicht;", modelled := true, models := ["SwissLaw.FinfraG.FinmaNumbers"] },
+      { path := "1/c", kind := .duty, quote := "ausschliesslich und während höchstens zwei Börsentagen zum Zwecke der Abrechnung oder Abwicklung von Geschäften halten.", modelled := true, models := ["SwissLaw.FinfraG.FinmaNumbers"] },
+      { path := "2", kind := .effect, quote := "Die Berechnung nach Absatz 1 ist nur zulässig, sofern für diese Anteile keine Absicht besteht, die Stimmrechte auszuüben oder anderweitig auf die Geschäftsführung des Emittenten Einfluss zu nehmen, …", modelled := true, models := ["SwissLaw.FinfraG.FinmaNumbers"] },
+      { path := "3", kind := .effect, quote := "Beteiligungspapiere für interne Sondervermögen nach Artikel 71 FIDLEG sind den eigenen Beständen der Bank oder des Wertpapierhauses zuzurechnen.", modelled := false, models := [] }] },
+  { art := "24", norms := [
+      { path := "1", kind := .procedure, quote := "Die Meldung hat innert vier Börsentagen nach Entstehen der Meldepflicht bei der Gesellschaft und der zuständigen Offenlegungsstelle einzugehen. Die Offenlegungsstelle stellt entsprechende …", modelled := true, models := ["SwissLaw.FinfraG.FinmaNumbers"] },
+      { path := "2", kind := .procedure, quote := "Im Falle des Erwerbs durch Erbgang beträgt die Frist gemäss Absatz 1 zwanzig Börsentage.", modelled := true, models := ["SwissLaw.FinfraG.FinmaNumbers"] },
+      { path := "3", kind := .duty, quote := "Die Gesellschaft hat die Meldung innert zwei Börsentagen nach Eintreffen der Meldung zu veröffentlichen.", modelled := true, models := ["SwissLaw.FinfraG.FinmaNumbers"] },
+      { path := "4", kind := .procedure, quote := "Bei Transaktionen in eigenen Effekten hat die Gesellschaft innert vier Börsentagen nach Entstehen der Meldepflicht sowohl die Meldung an die zuständige Offenlegungsstelle als auch die …", modelled := false, models := [] }] },
+  { art := "39", norms := [
+      { path := "1", kind := .duty, quote := "Das Pflichtangebot muss innerhalb von zwei Monaten nach Überschreiten des Grenzwertes unterbreitet werden.", modelled := true, models := ["SwissLaw.FinfraG.FinmaNumbers"] },
+      { path := "2", kind := .power, quote := "Die Übernahmekommission kann aus wichtigen Gründen eine Fristverlängerung gewähren.", modelled := true, models := ["SwissLaw.FinfraG.FinmaNumbers"] }] },
   { art := "42", norms := [
       { path := "1", kind := .duty, quote := "Der Preis des Angebots muss für jede Art von Beteiligungspapieren der Zielgesellschaft mindestens dem Börsenkurs entsprechen.", modelled := false, models := [] },
       { path := "2", kind := .effect, quote := "Der Börsenkurs nach Artikel 135 Absatz 2 Buchstabe a FinfraG entspricht dem volumengewichteten Durchschnittskurs der börslichen Abschlüsse der letzten 60 Börsentage vor Veröffentlichung des Angebots …", modelled := true, models := ["SwissLaw.FinfraG.MinimumPrice"] },
@@ -3888,8 +3908,8 @@ def FinfraV_FINMA : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem FinfraV_FINMA_covers : covers FinfraV_FINMA.act FinfraV_FINMA = true := by decide +kernel
 
-/-- 5 of the 9 entries are read by a formal model. -/
-theorem FinfraV_FINMA_modelled : modelledCount FinfraV_FINMA = 5 ∧ normCount FinfraV_FINMA = 9 := by decide +kernel
+/-- 19 of the 25 entries are read by a formal model. -/
+theorem FinfraV_FINMA_modelled : modelledCount FinfraV_FINMA = 19 ∧ normCount FinfraV_FINMA = 25 := by decide +kernel
 
 /-- Relations the FinfraV-FINMA states between its provisions. -/
 def FinfraV_FINMAOverrides : List Override := [

@@ -84,6 +84,7 @@ import SwissLaw.FINIG.SecuritiesFirms
 import SwissLaw.FINMAG.Levy
 import SwissLaw.FINMAG.Supervision
 import SwissLaw.FinfraG.Derivatives
+import SwissLaw.FinfraG.FinmaNumbers
 import SwissLaw.FinfraG.Holdings
 import SwissLaw.FinfraG.MarketAbuse
 import SwissLaw.FinfraG.MinimumPrice
