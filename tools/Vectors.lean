@@ -202,15 +202,87 @@ def dates : StateM StdGen (Array Json) := do
       ("periodEndSuspended", jdate (periodEndSuspended commonHolidays x (n % 120)))]
   return out
 
+/-! ## Netting by rank (RVV-FINMA Art. 11–12) and software (ERV Art. 32 Abs. 2bis, 66 Abs. 6)
+
+For `tools/check_independent.py`, which recomputes them by other methods. Drawn after the
+sections above, so those stay as they were. -/
+
+def netting : StateM StdGen (Array Json) := do
+  let mut out := #[]
+  for _ in [0:400] do
+    let n ← draw 1 6
+    let mut rs : Array (Nat × Nat) := #[]
+    for _ in [0:n] do
+      let l ← drawAmount 6
+      let s ← drawAmount 6
+      rs := rs.push (l, s)
+    out := out.push <| Json.mkObj [
+      ("longs", toJson (rs.map (·.1))), ("shorts", toJson (rs.map (·.2))),
+      ("offset", jnat (ERV.Positions.offsetFrom 0 rs.toList)),
+      ("net", jnat (ERV.Positions.netPosition rs.toList))]
+  return out
+
+def software : StateM StdGen (Array Json) := do
+  let mut out := #[]
+  for _ in [0:400] do
+    let cost ← drawAmount 8
+    let acc ← draw 0 cost
+    let months ← draw 0 60
+    let p ← draw 1 36
+    let a : ERV.Software.Asset := ⟨cost, acc, months⟩
+    out := out.push <| Json.mkObj [
+      ("cost", jnat cost), ("accounting", jnat acc), ("months", jnat months), ("period", jnat p),
+      ("deductionOther", jnat (ERV.Software.deductionFor false a p)),
+      ("deductionSystemic", jnat (ERV.Software.deductionFor true a p)),
+      ("weightedSystemic", jnat (ERV.Software.weightedFor true a p))]
+  return out
+
+open LiqV.Lcr in
+/-- Every outflow class with its item of Anhang 2 LiqV (2027) and its rate. -/
+def outflowRates : Array Json :=
+  let one (z v : String) (c : Outflow) := Json.mkObj [("ziff", jstr z), ("variant", jstr v), ("rate", jnat (rate c))]
+  #[one "1.1.1" "" .retailStable, one "1.1.2" "" .retailLessStable, one "1.2" "" .retailLarge,
+    one "2.1.1" "" .smallStable, one "2.1.2" "" .smallLessStable, one "2.2.1" "" .operativeInsured,
+    one "2.2.2" "" .operativeUninsured, one "2.3" "" .networkCentralInstitution,
+    one "2.4.1" "" .nonFinancialInsured, one "2.4.2" "" .nonFinancialUninsured,
+    one "2.4.3" "" .pensionFoundations, one "2.5" "" .financial, one "2.6" "" .unsecuredDebt,
+    one "2.7" "" .centralBankReserves,
+    one "3.1" "" (.secured .snbOrSameCategory), one "3.2" "" (.secured .publicCounterparty),
+    one "3.3" "" (.secured .swap2bFor2a), one "3.4" "" (.secured .level2bOther),
+    one "3.5" "" (.secured .swap2bFor1OrNonHqlaFor2b), one "3.6" "" (.secured .swapNonHqlaFor2a),
+    one "3.7" "" (.secured .nonHqla),
+    one "4.1" "" (.shortSwap .sameCategory), one "4.2" "" (.shortSwap .swap2aFor1),
+    one "4.3" "" (.shortSwap .swap2bFor2a), one "4.4" "" (.shortSwap .swap2bFor1OrNonHqlaFor2b),
+    one "4.5" "" (.shortSwap .swapNonHqlaFor2a), one "4.6" "" (.shortSwap .swapNonHqlaFor1),
+    one "5.1" "" .derivativesNet, one "5.2" "" .ratingTrigger, one "5.3" "" .excessCollateral,
+    one "5.4" "" .collateralOwed, one "5.5" "" .collateralSubstitution, one "5.6" "" .marketValueChanges,
+    one "5.7" "" .collateralValuation, one "6" "" .structuredFinancing, one "7.1" "" .abcpMaturing,
+    one "7.2" "" .abcpOtherLoss, one "7.3" "" .abcpEmbeddedOptions,
+    one "8.1.1" "credit" (.facility .retailOrSmall false), one "8.1.1" "liquidity" (.facility .retailOrSmall true),
+    one "8.1.2" "credit" (.facility .nonFinancial false), one "8.1.2" "liquidity" (.facility .nonFinancial true),
+    one "8.1.3" "credit" (.facility .lcrBank false), one "8.1.3" "liquidity" (.facility .lcrBank true),
+    one "8.1.4" "credit" (.facility .otherFinancial false), one "8.1.4" "liquidity" (.facility .otherFinancial true),
+    one "8.1.5" "credit" (.facility .depositInsurer false), one "8.1.5" "liquidity" (.facility .depositInsurer true),
+    one "8.1.6" "credit" (.facility .otherLegal false), one "8.1.6" "liquidity" (.facility .otherLegal true),
+    one "8.2" "" .facilityUnconditionallyRevocable,
+    one "9.1-9.2" "historical" (.contingent true), one "9.1-9.2" "nominal" (.contingent false),
+    one "9.3.1" "" .jointVentures, one "9.3.2" "" .ownDebtBuyback, one "9.3.3" "" .vehicleDebtBuyback,
+    one "9.3.4" "" .structuredProducts, one "9.3.5" "" .stableValueFunds, one "9.3.6" "" .otherNonContractual,
+    one "10" "" .dealerDebtBuyback, one "11" "" .clientShortsNonHqla, one "12" "" .bankShortsSecured,
+    one "13" "" .otherContractual, one "14.2" "" .rolloverFinancial, one "15" "" .intragroup]
+
 def all : StateM StdGen Json := do
   let m ← majorities
   let c ← capital
   let l ← liquidity
   let d ← dates
+  let nt ← netting
+  let sw ← software
   return Json.mkObj [
     ("generator", jstr "lake exe vectors (tools/Vectors.lean), StdGen seed 2026"),
     ("majorities", toJson m), ("segments", toJson segments), ("duties", toJson duties),
-    ("capital", toJson c), ("liquidity", toJson l), ("dates", toJson d)]
+    ("capital", toJson c), ("liquidity", toJson l), ("dates", toJson d),
+    ("netting", toJson nt), ("software", toJson sw), ("outflowRates", toJson outflowRates)]
 
 end Vectors
 

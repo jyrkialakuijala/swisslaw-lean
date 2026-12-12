@@ -34,6 +34,9 @@ jobs:
           cmp /tmp/vectors.json docs/data/vectors.json
           node tools/check_vectors.mjs
 
+      - name: Vectors agree with independent implementations (LCR, netting, software, Anhang 2)
+        run: python3 -I tools/check_independent.py
+
       - name: Calendar agrees with Python's datetime
         run: |
           sudo apt-get install -y -qq python3-dateutil > /dev/null

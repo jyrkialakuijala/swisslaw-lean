@@ -5,6 +5,16 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Maximal netting, vectors checked by other methods** (ROADMAP 167–169).
+
+`ERV.Positions` proves that the netting of RVV-FINMA Art. 12 offsets as much as any admissible netting can (`offsetFrom_maximal`), and that it is itself admissible (`greedy_admissible`). So the net position of Art. 11 is the least any admissible netting leaves. An admissible netting gives each rank's shorts at most their amount and at most the longs of their own and more senior ranks not yet used.
+
+The Lean test vectors gain three sections: random nettings, software assets and every outflow rate of Anhang 2 LiqV (2027); the earlier sections are unchanged. `tools/check_independent.py` (in CI) recomputes them by other methods:
+- the nettings by the min-cut formula;
+- the software deduction and weighting in exact fractions, each within a franc;
+- the outflow rates against `data/liqv-anhang2-2027.json`, a transcription an agent made from the statute without seeing the Lean (65 of 65 agree);
+- the 600 random LCR cases by the Basel standard's formula of two adjustments in exact fractions: HQLA within 1.94 francs, net outflow within 0.75, every verdict the same.
+
 **LCR monotonicity, the inflow cap, classes in any order, bounded values, look-through, software and CET1** (ROADMAP 170–175).
 
 `LiqV.Ratios`:

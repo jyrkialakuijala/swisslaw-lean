@@ -100,6 +100,27 @@ to compute about 2,000 cases into `docs/data/vectors.json`.
 on the same inputs. CI fails if the vectors are stale or if a single case
 disagrees.
 
+The JavaScript transcribes the Lean, so the two can share a misreading.
+[`tools/check_independent.py`](tools/check_independent.py) recomputes four
+sections of the vectors by other methods:
+- 400 random nettings by rank (RVV-FINMA Art. 11–12) against the min-cut
+  formula (the least of the longs of the senior ranks plus the shorts of the
+  others);
+- 400 software assets (ERV Art. 32 Abs. 2bis, 66 Abs. 6) in exact fractions,
+  each within a franc;
+- every outflow rate of Anhang 2 LiqV (2027) against
+  `data/liqv-anhang2-2027.json`, which an agent transcribed from the statute
+  without seeing the Lean. All 65 agree; 9.1 and 9.2 share one class, and
+  14.1 is a formula.
+- 600 random LCR cases against a separate implementation: the Basel standard's formula of two
+adjustments (LCR30.46) in exact fractions, where Lean caps category 2a first
+and fits 2b into the room left, in whole francs. Lean's HQLA is within 1.94
+francs of the exact figure, its net outflow within 0.75, and every verdict
+agrees. The cases cover the 15 % cap, the 40 % cap and the 75 % inflow cap,
+binding and slack, about half each. The two methods agree because the Basel
+formula's third term (15/60 of category 1) never binds once the 40 % cap is
+applied.
+
 The generated files are committed, so they must not change between runs when
 the law has not changed. `tools/check_determinism.py` runs the pipeline under
 two Python hash seeds and compares all 245 files it writes. It found two

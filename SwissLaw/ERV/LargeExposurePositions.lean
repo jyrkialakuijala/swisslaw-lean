@@ -134,7 +134,7 @@ A short position may offset any long position of its own rank or a more senior
 one. Going from the most senior rank down, each rank's shorts take what is
 left of the longs seen so far. Since the longs available to a rank are also
 available to every more junior rank, this offsets as much as any assignment
-can. -/
+can (`offsetFrom_maximal`, `greedy_admissible`). -/
 def offsetFrom : CHF → Ranks → CHF
   | _, [] => 0
   | pool, (l, s) :: rest =>
@@ -163,6 +163,82 @@ theorem offsetFrom_le (pool : CHF) (rs : Ranks) : offsetFrom pool rs ≤ pool + 
 is the long total. -/
 theorem net_add_offset (rs : Ranks) : netPosition rs + offsetFrom 0 rs = totalLong rs := by
   have := offsetFrom_le 0 rs
+  unfold netPosition; omega
+
+/-! ### Netting by rank is maximal (ROADMAP 169)
+
+An admissible netting says, rank by rank from the most senior, how much of that rank's shorts
+offsets longs: at most the rank's shorts, and at most the longs of its own and more senior ranks
+not used yet (`pool` carries what is left). The longs open to a rank are a prefix of the list, so
+by Hall's condition an amount per rank meeting these bounds is the same as an assignment of
+shorts to individual longs of equal or more senior rank. `offsetFrom` offsets at least as much as
+any of them, and is one of them. -/
+
+/-- `us` (one amount per rank) is an admissible netting of `rs` with `pool` longs left over from
+more senior ranks. -/
+def admissible : CHF → Ranks → List CHF → Prop
+  | _, [], [] => True
+  | pool, (l, s) :: rest, u :: us => u ≤ s ∧ u ≤ pool + l ∧ admissible (pool + l - u) rest us
+  | _, _, _ => False
+
+def sumList : List CHF → CHF
+  | [] => 0
+  | x :: xs => x + sumList xs
+
+/-- What the rule of `offsetFrom` takes at each rank. -/
+def greedyUse : CHF → Ranks → List CHF
+  | _, [] => []
+  | pool, (l, s) :: rest => min (pool + l) s :: greedyUse (pool + l - min (pool + l) s) rest
+
+/-- A larger pool helps by at most its excess. -/
+theorem offsetFrom_pool_add (p d : CHF) (rs : Ranks) : offsetFrom (p + d) rs ≤ offsetFrom p rs + d := by
+  induction rs generalizing p d with
+  | nil => simp [offsetFrom]
+  | cons x rest ih =>
+    obtain ⟨l, s⟩ := x
+    show min (p + d + l) s + offsetFrom (p + d + l - min (p + d + l) s) rest ≤
+      min (p + l) s + offsetFrom (p + l - min (p + l) s) rest + d
+    have h := ih (p + l - min (p + l) s) (d - (min (p + d + l) s - min (p + l) s))
+    rw [show p + l - min (p + l) s + (d - (min (p + d + l) s - min (p + l) s)) =
+      p + d + l - min (p + d + l) s by omega] at h
+    omega
+
+/-- **`offsetFrom` offsets at least as much as any admissible netting.** -/
+theorem offsetFrom_maximal (pool : CHF) (rs : Ranks) (us : List CHF) (h : admissible pool rs us) :
+    sumList us ≤ offsetFrom pool rs := by
+  induction rs generalizing pool us with
+  | nil =>
+    cases us with
+    | nil => simp [sumList, offsetFrom]
+    | cons _ _ => exact h.elim
+  | cons x rest ih =>
+    obtain ⟨l, s⟩ := x
+    cases us with
+    | nil => exact h.elim
+    | cons u us =>
+      obtain ⟨hs, hp, hr⟩ := h
+      have h1 := ih (pool + l - u) us hr
+      have h2 := offsetFrom_pool_add (pool + l - min (pool + l) s) (min (pool + l) s - u) rest
+      rw [show pool + l - min (pool + l) s + (min (pool + l) s - u) = pool + l - u by omega] at h2
+      show u + sumList us ≤ min (pool + l) s + offsetFrom (pool + l - min (pool + l) s) rest
+      omega
+
+/-- **`offsetFrom` is itself admissible**: it never offsets a short against a more junior long. -/
+theorem greedy_admissible (pool : CHF) (rs : Ranks) :
+    admissible pool rs (greedyUse pool rs) ∧ sumList (greedyUse pool rs) = offsetFrom pool rs := by
+  induction rs generalizing pool with
+  | nil => exact ⟨trivial, rfl⟩
+  | cons x rest ih =>
+    obtain ⟨l, s⟩ := x
+    have h := ih (pool + l - min (pool + l) s)
+    refine ⟨⟨Nat.min_le_right _ _, Nat.min_le_left _ _, h.1⟩, ?_⟩
+    show min (pool + l) s + sumList (greedyUse (pool + l - min (pool + l) s) rest) = _
+    rw [h.2]; rfl
+
+/-- So the net position of Art. 11 is the least any admissible netting leaves. -/
+theorem netPosition_least (rs : Ranks) (us : List CHF) (h : admissible 0 rs us) :
+    netPosition rs ≤ totalLong rs - sumList us := by
+  have := offsetFrom_maximal 0 rs us h
   unfold netPosition; omega
 
 /-- A short position cannot offset a more junior long, and a net short counts as

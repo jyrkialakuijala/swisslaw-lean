@@ -1,0 +1,464 @@
+[
+ {
+  "ziff": "1.1.1",
+  "variant": "",
+  "rate": 5,
+  "words": "Stabile Einlagen",
+  "note": ""
+ },
+ {
+  "ziff": "1.1.2",
+  "variant": "",
+  "rate": 10,
+  "words": "Weniger stabile Einlagen",
+  "note": ""
+ },
+ {
+  "ziff": "1.2",
+  "variant": "",
+  "rate": 20,
+  "words": "Einlagen von Privatkundinnen und Privatkunden grösser als 1,5 Mio. Schweizerfranken",
+  "note": ""
+ },
+ {
+  "ziff": "2.1.1",
+  "variant": "",
+  "rate": 5,
+  "words": "Stabile Einlagen",
+  "note": ""
+ },
+ {
+  "ziff": "2.1.2",
+  "variant": "",
+  "rate": 10,
+  "words": "Weniger stabile Einlagen",
+  "note": ""
+ },
+ {
+  "ziff": "2.2.1",
+  "variant": "",
+  "rate": 5,
+  "words": "Operative Einlagen aller Gegenparteien, die vollständig durch die Einlagensicherung gedeckt sind",
+  "note": ""
+ },
+ {
+  "ziff": "2.2.2",
+  "variant": "",
+  "rate": 25,
+  "words": "Operative Einlagen aller Gegenparteien, die nicht vollständig durch die Einlagensicherung gedeckt sind",
+  "note": ""
+ },
+ {
+  "ziff": "2.3",
+  "variant": "",
+  "rate": 25,
+  "words": "Anrechenbare Einlagen beim Zentralinstitut von Mitgliedern eines Finanzverbundes",
+  "note": ""
+ },
+ {
+  "ziff": "2.4.1",
+  "variant": "",
+  "rate": 20,
+  "words": "die gesamten Einlagen vollständig durch die Einlagensicherung gedeckt sind",
+  "note": ""
+ },
+ {
+  "ziff": "2.4.2",
+  "variant": "",
+  "rate": 40,
+  "words": "die gesamten Einlagen nicht vollständig durch die Einlagensicherung gedeckt sind",
+  "note": ""
+ },
+ {
+  "ziff": "2.4.3",
+  "variant": "",
+  "rate": 40,
+  "words": "von Freizügigkeits-, Bank-, oder Anlagestiftungen angelegt",
+  "note": ""
+ },
+ {
+  "ziff": "2.5",
+  "variant": "",
+  "rate": 100,
+  "words": "Sicht- und Termineinlagen von Finanzinstituten gemäss Anhang 1",
+  "note": ""
+ },
+ {
+  "ziff": "2.6",
+  "variant": "",
+  "rate": 100,
+  "words": "Unbesicherte Schuldverschreibungen",
+  "note": ""
+ },
+ {
+  "ziff": "2.7",
+  "variant": "",
+  "rate": 100,
+  "words": "Zusätzliche notwendige Einlagen in Zentralbankreserven",
+  "note": ""
+ },
+ {
+  "ziff": "3.1",
+  "variant": "",
+  "rate": 0,
+  "words": "Besicherte Finanzierungsgeschäfte mit der SNB, die nicht durch Aktiva der Kategorien 1 und 2a besichert sind",
+  "note": ""
+ },
+ {
+  "ziff": "3.2",
+  "variant": "",
+  "rate": 25,
+  "words": "Besicherte Finanzierungsgeschäfte, die durch Aktiva der Kategorie 2b oder Nicht-HQLA besichert sind",
+  "note": "Ziffer has two dash sub-cases (eigene Zentralregierung/multilaterale Entwicklungsbanken; inländische untergeordnete Gebietskörperschaften mit RW <= 20 %); the 25 appears only on the second dash line, read as applying to both dashes (they are joined by 'oder')."
+ },
+ {
+  "ziff": "3.3",
+  "variant": "",
+  "rate": 35,
+  "words": "Sicherheitenswaps ... Kategorie 2b gegen Aktiva der Kategorie 2a",
+  "note": ""
+ },
+ {
+  "ziff": "3.4",
+  "variant": "",
+  "rate": 50,
+  "words": "Besicherte Finanzierungsgeschäfte, die durch Aktiva der Kategorie 2b besichert sind",
+  "note": ""
+ },
+ {
+  "ziff": "3.5",
+  "variant": "",
+  "rate": 50,
+  "words": "Sicherheitenswaps ... Kategorie 2b gegen Aktiva der Kategorie 1 respektive Nicht-HQLA gegen Aktiva der Kategorie 2b",
+  "note": ""
+ },
+ {
+  "ziff": "3.6",
+  "variant": "",
+  "rate": 85,
+  "words": "Sicherheitenswaps ... Nicht-HQLA gegen Aktiva der Kategorie 2a",
+  "note": ""
+ },
+ {
+  "ziff": "3.7",
+  "variant": "",
+  "rate": 100,
+  "words": "Alle übrigen besicherten Finanzierungsgeschäfte, die durch Nicht-HQLA besichert sind",
+  "note": ""
+ },
+ {
+  "ziff": "4.1",
+  "variant": "",
+  "rate": 0,
+  "words": "Sicherheitenswaps ... Aktiva der gleichen Kategorie",
+  "note": ""
+ },
+ {
+  "ziff": "4.2",
+  "variant": "",
+  "rate": 15,
+  "words": "Sicherheitenswaps ... Kategorie 2a gegen Aktiva der Kategorie 1",
+  "note": ""
+ },
+ {
+  "ziff": "4.3",
+  "variant": "",
+  "rate": 35,
+  "words": "Sicherheitenswaps ... Kategorie 2b gegen Aktiva der Kategorie 2a",
+  "note": ""
+ },
+ {
+  "ziff": "4.4",
+  "variant": "",
+  "rate": 50,
+  "words": "Sicherheitenswaps ... Kategorie 2b gegen Aktiva der Kategorie 1 oder Nicht-HQLA gegen Aktiva der Kategorie 2b",
+  "note": ""
+ },
+ {
+  "ziff": "4.5",
+  "variant": "",
+  "rate": 85,
+  "words": "Sicherheitenswaps ... Nicht-HQLA gegen Aktiva der Kategorie 2a",
+  "note": ""
+ },
+ {
+  "ziff": "4.6",
+  "variant": "",
+  "rate": 100,
+  "words": "Sicherheitenswaps ... Nicht-HQLA gegen Aktiva der Kategorie 1",
+  "note": ""
+ },
+ {
+  "ziff": "5.1",
+  "variant": "",
+  "rate": 100,
+  "words": "Nettomittelabfluss aus Derivatgeschäften",
+  "note": ""
+ },
+ {
+  "ziff": "5.2",
+  "variant": "",
+  "rate": 100,
+  "words": "Rating-Schwellenwerten in Finanzierungs- und Derivatgeschäften",
+  "note": ""
+ },
+ {
+  "ziff": "5.3",
+  "variant": "",
+  "rate": 100,
+  "words": "überschüssiger Sicherheiten ... jederzeit zurückgerufen werden können",
+  "note": ""
+ },
+ {
+  "ziff": "5.4",
+  "variant": "",
+  "rate": 100,
+  "words": "Sicherheiten ... die von der meldepflichtigen Bank vertraglich geschuldet sind",
+  "note": ""
+ },
+ {
+  "ziff": "5.5",
+  "variant": "",
+  "rate": 100,
+  "words": "Substitution der Sicherheiten durch die Gegenpartei mit Aktiva ..., die Nicht-HQLA sind",
+  "note": ""
+ },
+ {
+  "ziff": "5.6",
+  "variant": "historischer Ansatz",
+  "rate": 100,
+  "words": "Marktwertveränderungen bei Derivatgeschäften",
+  "note": "Text: '100 % des grössten absoluten Nettomittelflusses von Sicherheiten innert 30 Kalendertagen der letzten 24 Monate'. The 100 % applies to a derived amount (look-back), not to a balance."
+ },
+ {
+  "ziff": "5.6",
+  "variant": "interner Modellansatz",
+  "rate": 100,
+  "words": "Marktwertveränderungen bei Derivatgeschäften",
+  "note": "Text: 'oder 100 % nach internem Modellansatz'. Amount comes from an internal model."
+ },
+ {
+  "ziff": "5.7",
+  "variant": "",
+  "rate": 20,
+  "words": "Bewertungsänderungen auf ... gestellte Sicherheiten, welche nicht Aktiva der Kategorie 1 sind",
+  "note": ""
+ },
+ {
+  "ziff": "6",
+  "variant": "",
+  "rate": 100,
+  "words": "Verlust von Finanzierungsmöglichkeiten bei forderungsunterlegten Wertpapieren (ABS), gedeckten Schuldverschreibungen",
+  "note": "Rate stands on the heading-level Ziffer 6; there are no sub-items."
+ },
+ {
+  "ziff": "7.1",
+  "variant": "",
+  "rate": 100,
+  "words": "Innert 30 Kalendertagen fällig werdende Beträge",
+  "note": ""
+ },
+ {
+  "ziff": "7.2",
+  "variant": "",
+  "rate": 100,
+  "words": "Andere mögliche Verluste der Finanzierungsmöglichkeit",
+  "note": ""
+ },
+ {
+  "ziff": "7.3",
+  "variant": "",
+  "rate": 100,
+  "words": "Eingebettete Optionen in Finanzierungsvereinbarungen",
+  "note": ""
+ },
+ {
+  "ziff": "8.1.1",
+  "variant": "",
+  "rate": 5,
+  "words": "gegenüber Privatkundinnen und Privatkunden und Kleinunternehmen",
+  "note": ""
+ },
+ {
+  "ziff": "8.1.2.1",
+  "variant": "Kreditfazilitäten",
+  "rate": 10,
+  "words": "gegenüber Nicht-Finanzinstituten, Zentralregierungen, Zentralbanken ...",
+  "note": "Text numbers the sub-case as its own Ziffer 8.1.2.1 under 8.1.2."
+ },
+ {
+  "ziff": "8.1.2.2",
+  "variant": "Liquiditätsfazilitäten",
+  "rate": 30,
+  "words": "gegenüber Nicht-Finanzinstituten, Zentralregierungen, Zentralbanken ...",
+  "note": "Text numbers the sub-case as its own Ziffer 8.1.2.2 under 8.1.2."
+ },
+ {
+  "ziff": "8.1.3",
+  "variant": "",
+  "rate": 40,
+  "words": "gegenüber Banken, die der Aufsicht der FINMA oder einer ausländischen LCR-Regulierung unterstehen",
+  "note": ""
+ },
+ {
+  "ziff": "8.1.4.1",
+  "variant": "Kreditfazilitäten",
+  "rate": 40,
+  "words": "gegenüber allen übrigen Finanzinstituten nach Anhang 1",
+  "note": "Text numbers the sub-case as its own Ziffer 8.1.4.1 under 8.1.4."
+ },
+ {
+  "ziff": "8.1.4.2",
+  "variant": "Liquiditätsfazilitäten",
+  "rate": 100,
+  "words": "gegenüber allen übrigen Finanzinstituten nach Anhang 1",
+  "note": "Text numbers the sub-case as its own Ziffer 8.1.4.2 under 8.1.4."
+ },
+ {
+  "ziff": "8.1.5",
+  "variant": "",
+  "rate": 10,
+  "words": "gegenüber dem Träger der Einlagensicherung in Form einer unwiderruflichen Einzahlungsverpflichtung",
+  "note": ""
+ },
+ {
+  "ziff": "8.1.6",
+  "variant": "",
+  "rate": 100,
+  "words": "gegenüber allen anderen juristischen Personen und Geschäftskunden",
+  "note": ""
+ },
+ {
+  "ziff": "8.2",
+  "variant": "",
+  "rate": 0,
+  "words": "unbedingt widerrufbaren, nicht beanspruchten und nicht fest zugesagten Kredit- und Liquiditätsfazilitäten",
+  "note": ""
+ },
+ {
+  "ziff": "9.1",
+  "variant": "durchschnittlicher Nettomittelabfluss",
+  "rate": 100,
+  "words": "Handelsfinanzierung (vergangenheitsbezogener Ansatz)",
+  "note": "Text: '100 Prozent des durchschnittlichen Nettomittelabflusses über das gesamte Portfolio innert 30 Kalendertagen der letzten 24 Monate' -- 100 % of a look-back amount."
+ },
+ {
+  "ziff": "9.1",
+  "variant": "ausstehender Nominalbetrag",
+  "rate": 5,
+  "words": "Handelsfinanzierung (vergangenheitsbezogener Ansatz)",
+  "note": "Text: 'oder 5 Prozent des ausstehenden Nominalbetrags'."
+ },
+ {
+  "ziff": "9.2",
+  "variant": "durchschnittlicher Nettomittelabfluss",
+  "rate": 100,
+  "words": "Garantien und Akkreditive, die nicht mit Handelsfinanzierungen zusammenhängen",
+  "note": "Text: '100 Prozent des durchschnittlichen Nettomittelabflusses über das gesamte Portfolio innert 30 Kalendertagen der letzten 24 Monate' -- 100 % of a look-back amount."
+ },
+ {
+  "ziff": "9.2",
+  "variant": "ausstehender Nominalbetrag",
+  "rate": 5,
+  "words": "Garantien und Akkreditive, die nicht mit Handelsfinanzierungen zusammenhängen",
+  "note": "Text: 'oder 5 Prozent des ausstehenden Nominalbetrags'."
+ },
+ {
+  "ziff": "9.3.1",
+  "variant": "",
+  "rate": 0,
+  "words": "Potenzielle Liquiditätsziehungen aus Joint Ventures oder Minderheitsbeteiligungen",
+  "note": ""
+ },
+ {
+  "ziff": "9.3.2",
+  "variant": "",
+  "rate": 0,
+  "words": "Potenzielles Ersuchen um Rückkauf von Schuldtiteln der Bank selbst",
+  "note": ""
+ },
+ {
+  "ziff": "9.3.3",
+  "variant": "",
+  "rate": 20,
+  "words": "Rückkauf von Schuldtiteln von mit der Bank verbundenen Zweckgesellschaften",
+  "note": "Text: '20 Prozent des Betrages der nach 30 Kalendertagen an Finanzierung fällig wird' (base is the funding maturing after 30 days, wording as in the text)."
+ },
+ {
+  "ziff": "9.3.4",
+  "variant": "",
+  "rate": 5,
+  "words": "Strukturierte Produkte sowie synthetisch konstruierte, vergleichbare Produkte",
+  "note": "Text: '5 Prozent des Emissionsvolumens'."
+ },
+ {
+  "ziff": "9.3.5",
+  "variant": "",
+  "rate": 5,
+  "words": "Verwaltete Geldmarktfonds ... stabilen Wert",
+  "note": "Text: '5 Prozent des Emissionsvolumens'."
+ },
+ {
+  "ziff": "9.3.6",
+  "variant": "",
+  "rate": 0,
+  "words": "Andere nicht vertragliche Verpflichtungen",
+  "note": ""
+ },
+ {
+  "ziff": "10",
+  "variant": "",
+  "rate": 0,
+  "words": "Potenzielles Ersuchen um Rückkauf von emittierten Schuldtiteln der Bank selbst mit (Rest-)Laufzeiten von mehr als 30 Tagen",
+  "note": ""
+ },
+ {
+  "ziff": "11",
+  "variant": "",
+  "rate": 50,
+  "words": "Short-Positionen von Kundinnen und Kunden, gedeckt durch Sicherheiten anderer Kundinnen und Kunden",
+  "note": ""
+ },
+ {
+  "ziff": "12",
+  "variant": "",
+  "rate": 0,
+  "words": "Short-Positionen der Bank gedeckt durch besicherte Finanzierungsgeschäfte",
+  "note": ""
+ },
+ {
+  "ziff": "13",
+  "variant": "",
+  "rate": 100,
+  "words": "Sonstige vertragliche Mittelabflüsse innert 30 Tagen",
+  "note": ""
+ },
+ {
+  "ziff": "14.1",
+  "variant": "Differenz positiv",
+  "rate": 100,
+  "words": "gegenüber Privatkundinnen und Privatkunden, Kleinunternehmen, Nichtfinanzunternehmen",
+  "note": "100 Prozent, wenn die Differenz zwischen den Abflüssen nach 14.1 und der Hälfte der Zuflüsse gemäss Anhang 3 Ziffer 5.1 und 5.2 positiv ist."
+ },
+ {
+  "ziff": "14.1",
+  "variant": "Differenz negativ",
+  "rate": 0,
+  "words": "gegenüber Privatkundinnen und Privatkunden, Kleinunternehmen, Nichtfinanzunternehmen",
+  "note": "0 Prozent, wenn diese Differenz negativ ist. The text does not say what applies when the difference is exactly zero."
+ },
+ {
+  "ziff": "14.2",
+  "variant": "",
+  "rate": 100,
+  "words": "gegenüber Finanzinstituten",
+  "note": ""
+ },
+ {
+  "ziff": "15",
+  "variant": "",
+  "rate": 100,
+  "words": "Gruppeninterne Mittelabflüsse (nur für Einzelinstitut)",
+  "note": ""
+ }
+]

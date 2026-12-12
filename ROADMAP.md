@@ -203,9 +203,9 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | # | Item | Size |
 |---|---|---|
 | 166 | CI runs the document-checker self-test and the upcoming consistency checks — **changed**: the self-test needs the Fedlex cache, so `tools/pipeline.sh` runs it; CI would need a cached copy of the XML | S |
-| 167 | Random LCR reports compared between Lean and an independent Python implementation | M |
-| 168 | Test vectors for `LiqV.Outflows`, `ERV.LargeExposurePositions` and `ERV.Software` | M |
-| 169 | Netting by rank: `offsetFrom` proved maximal among all admissible assignments | M |
+| 167 | Random LCR reports compared between Lean and an independent Python implementation — **done** (`tools/check_independent.py`, Basel formula in exact fractions) | M |
+| 168 | Test vectors for `LiqV.Outflows`, `ERV.LargeExposurePositions` and `ERV.Software` — **done** (netting, software, Anhang 2 rates; independent checks) | M |
+| 169 | Netting by rank: `offsetFrom` proved maximal among all admissible assignments — **done** (`offsetFrom_maximal`, `greedy_admissible`) | M |
 | 170 | LCR monotonicity: more HQLA never breaks it, another outflow line never helps — **done** (`lcr_mono_level2a/2b`, `lcr_anti_outflows`, `lcr_mono_inflows`) | S |
 | 171 | Inflows above 75 % of outflows proved irrelevant — **done** (`inflows_above_cap_irrelevant`) | S |
 | 172 | The class of a position in several classes proved independent of the order of the candidates — **done** (`outflowClass_rate_perm`, `inflowClass_rate_perm`; the rate, not the class on a tie) | S |
