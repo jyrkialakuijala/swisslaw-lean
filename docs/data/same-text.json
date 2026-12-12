@@ -1,0 +1,3392 @@
+{
+"same": [
+{
+"id": "0db1866471",
+"text": "einen von der betreffenden Person unterzeichneten Lebenslauf",
+"sites": [
+"AOV 2/2/d",
+"BankV 8/1/a/2",
+"FIDLEV 34/2/b",
+"FINIV 13/1/a/2",
+"FinfraV 10/1/a/2"
+],
+"acts": [
+"AOV",
+"BankV",
+"FIDLEV",
+"FINIV",
+"FinfraV"
+]
+},
+{
+"id": "d395c3f50d",
+"text": "Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich",
+"sites": [
+"BankG 49/1",
+"FIDLEG 90/1",
+"FIDLEG 91",
+"FINIG 70",
+"FINIG 71",
+"FinfraG 148",
+"FinfraG 149",
+"FinfraG 153/1",
+"KAG 149/1"
+],
+"acts": [
+"BankG",
+"FIDLEG",
+"FINIG",
+"FinfraG",
+"KAG"
+]
+},
+{
+"id": "dc4be7255e",
+"text": "Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft",
+"sites": [
+"BankG 46/2",
+"BankG 47/2",
+"FINIG 69/3",
+"FINMAG 44/2",
+"FINMAG 45/2",
+"FINMAG 46/2",
+"FINMAG 47/2",
+"FinfraG 147/3",
+"KAG 148/2"
+],
+"acts": [
+"BankG",
+"FINIG",
+"FINMAG",
+"FinfraG",
+"KAG"
+]
+},
+{
+"id": "6017292d70",
+"text": "Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich",
+"sites": [
+"BankG 46/1",
+"BankG 47/1",
+"FINIG 69/1",
+"FINMAG 47/1",
+"FinfraG 147/1"
+],
+"acts": [
+"BankG",
+"FINIG",
+"FINMAG",
+"FinfraG"
+]
+},
+{
+"id": "e4d4c650ce",
+"text": "diejenigen Gruppengesellschaften mit Sitz in der Schweiz, die für die bewilligungspflichtigen Tätigkeiten wesentliche Funktionen erfüllen (wesentliche Gruppengesellschaften)",
+"sites": [
+"BankG 2bis/1/b",
+"FINIG 4/1/b",
+"FinfraG 3/1/b"
+],
+"acts": [
+"BankG",
+"FINIG",
+"FinfraG"
+]
+},
+{
+"id": "2b2e85628c",
+"text": "Der Bundesrat regelt die Kriterien zur Beurteilung der Wesentlichkeit",
+"sites": [
+"BankG 2bis/2",
+"FINIG 4/2",
+"FinfraG 3/2"
+],
+"acts": [
+"BankG",
+"FINIG",
+"FinfraG"
+]
+},
+{
+"id": "001459e4be",
+"text": "Die FINMA bezeichnet die wesentlichen Gruppengesellschaften und führt darüber ein Verzeichnis. Dieses ist öffentlich zugänglich",
+"sites": [
+"BankG 2bis/3",
+"FINIG 4/3",
+"FinfraG 3/3"
+],
+"acts": [
+"BankG",
+"FINIG",
+"FinfraG"
+]
+},
+{
+"id": "cd2624dbfa",
+"text": "zu einer solchen Verletzung des Berufsgeheimnisses zu verleiten sucht",
+"sites": [
+"BankG 47/1/b",
+"FINIG 69/1/b",
+"FinfraG 147/1/b"
+],
+"acts": [
+"BankG",
+"FINIG",
+"FinfraG"
+]
+},
+{
+"id": "cadcea2d2a",
+"text": "Mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe wird bestraft, wer sich oder einem anderen durch eine Handlung nach Absatz 1 Buchstabe a oder c einen Vermögensvorteil verschafft",
+"sites": [
+"BankG 47/1bis",
+"FINIG 69/2",
+"FinfraG 147/2"
+],
+"acts": [
+"BankG",
+"FINIG",
+"FinfraG"
+]
+},
+{
+"id": "a4225f687b",
+"text": "Die Verletzung des Berufsgeheimnisses ist auch nach Beendigung des amtlichen oder dienstlichen Verhältnisses oder der Berufsausübung strafbar",
+"sites": [
+"BankG 47/4",
+"FINIG 69/4",
+"FinfraG 147/4"
+],
+"acts": [
+"BankG",
+"FINIG",
+"FinfraG"
+]
+},
+{
+"id": "5ad5a79ccf",
+"text": "Vorbehalten bleiben die eidgenössischen und kantonalen Bestimmungen über die Zeugnispflicht und über die Auskunftspflicht gegenüber einer Behörde",
+"sites": [
+"BankG 47/5",
+"FINIG 69/5",
+"FinfraG 147/5"
+],
+"acts": [
+"BankG",
+"FINIG",
+"FinfraG"
+]
+},
+{
+"id": "b243f10e11",
+"text": "Angaben über Nationalität, Wohnsitz, qualifizierte Beteiligungen an anderen Gesellschaften und hängige Gerichts- und Verwaltungsverfahren",
+"sites": [
+"BankV 8/1/a/1",
+"FIDLEV 34/2/a",
+"FinfraV 10/1/a/1"
+],
+"acts": [
+"BankV",
+"FIDLEV",
+"FinfraV"
+]
+},
+{
+"id": "a3fbef8cd7",
+"text": "einen Geschäftsplan, der insbesondere die Art der geplanten Geschäfte und die Organisationsstruktur beschreibt",
+"sites": [
+"BankV 20/1/a",
+"FINIV 18/1/a",
+"FinfraV 16/1/a"
+],
+"acts": [
+"BankV",
+"FINIV",
+"FinfraV"
+]
+},
+{
+"id": "615fd1d3e3",
+"text": "die Namen der mit der Verwaltung und der Geschäftsführung betrauten Personen",
+"sites": [
+"BankV 20/1/c",
+"FINIV 18/1/c",
+"FinfraV 16/1/c"
+],
+"acts": [
+"BankV",
+"FINIV",
+"FinfraV"
+]
+},
+{
+"id": "db044a9a31",
+"text": "einen Auszug aus dem Handelsregister oder eine entsprechende Bestätigung",
+"sites": [
+"BankV 8/1/b/2",
+"FINIV 13/1/b/2",
+"FinfraV 10/1/b/2"
+],
+"acts": [
+"BankV",
+"FINIV",
+"FinfraV"
+]
+},
+{
+"id": "35d5906a6b",
+"text": "einen Beschrieb der Geschäftstätigkeiten, der finanziellen Situation und, gegebenenfalls, der Gruppenstruktur",
+"sites": [
+"BankV 8/1/b/3",
+"FINIV 13/1/b/3",
+"FinfraV 10/1/b/3"
+],
+"acts": [
+"BankV",
+"FINIV",
+"FinfraV"
+]
+},
+{
+"id": "a44bf9b504",
+"text": "Angaben über abgeschlossene und hängige Gerichts- und Verwaltungsverfahren",
+"sites": [
+"BankV 8/1/b/4",
+"FINIV 13/1/b/4",
+"FinfraV 10/1/b/4"
+],
+"acts": [
+"BankV",
+"FINIV",
+"FinfraV"
+]
+},
+{
+"id": "fa2067c7bb",
+"text": "der Verlustvortrag und der Verlust des laufenden Geschäftsjahres",
+"sites": [
+"ERV 32/1/a",
+"FINIV 30/a",
+"FINIV 46/a",
+"FINIV 61/a",
+"FINIV 70a/4/a",
+"KKV 23/a"
+],
+"acts": [
+"ERV",
+"FINIV",
+"KKV"
+]
+},
+{
+"id": "4b520a8841",
+"text": "Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich",
+"sites": [
+"FIDLEG 89",
+"FinfraG 150",
+"StGB 325ter/1"
+],
+"acts": [
+"FIDLEG",
+"FinfraG",
+"StGB"
+]
+},
+{
+"id": "d36fb741e7",
+"text": "Für die Erstattung der Meldung können Dritte beigezogen werden",
+"sites": [
+"FINIV 75/5",
+"FinfraG 104/5",
+"FinfraV 37/5"
+],
+"acts": [
+"FINIV",
+"FinfraG",
+"FinfraV"
+]
+},
+{
+"id": "dbc7921467",
+"text": "die zuständigen ausländischen Aufsichtsbehörden keine Einwände gegen die Errichtung der Vertretung erheben",
+"sites": [
+"ABV-FINMA 14/b",
+"FINIG 59/1/b"
+],
+"acts": [
+"ABV-FINMA",
+"FINIG"
+]
+},
+{
+"id": "22acd10c1d",
+"text": "Gesellschaften, die mit der Prüfgesellschaft unter einheitlicher Leitung stehen",
+"sites": [
+"AOV 13/2/a",
+"GwV 22a/2/a"
+],
+"acts": [
+"AOV",
+"GwV"
+]
+},
+{
+"id": "f021c9ba8c",
+"text": "natürliche Personen, die direkt oder indirekt mit mindestens 10 Prozent des Kapitals oder der Stimmen an einer Gesellschaft nach Buchstabe a beteiligt sind oder deren Geschäftstätigkeit auf andere Weise massgebend beeinflussen können",
+"sites": [
+"AOV 13/2/b",
+"GwV 22a/2/b"
+],
+"acts": [
+"AOV",
+"GwV"
+]
+},
+{
+"id": "1ac2bc5ad5",
+"text": "Externe und interne Weiterbildungsveranstaltungen dauern mindestens eine Stunde",
+"sites": [
+"AOV 15/1/b",
+"GwV 22d/1/b"
+],
+"acts": [
+"AOV",
+"GwV"
+]
+},
+{
+"id": "843eb4b78d",
+"text": "An internen Weiterbildungsveranstaltungen nehmen mindestens drei Personen teil",
+"sites": [
+"AOV 15/1/c",
+"GwV 22d/1/c"
+],
+"acts": [
+"AOV",
+"GwV"
+]
+},
+{
+"id": "79f01dc24d",
+"text": "Es wird die effektive Dauer der Weiterbildungsveranstaltung angerechnet. Fachreferate und Fachunterricht werden mit der doppelten Referats- oder Unterrichtsdauer angerechnet",
+"sites": [
+"AOV 15/2",
+"GwV 22d/2"
+],
+"acts": [
+"AOV",
+"GwV"
+]
+},
+{
+"id": "31586bbb5a",
+"text": "Die FINMA kann bei diesen Personen jederzeit Prüfungen vornehmen",
+"sites": [
+"BankG 23bis/2",
+"FINIG 64/2"
+],
+"acts": [
+"BankG",
+"FINIG"
+]
+},
+{
+"id": "0d83e6f869",
+"text": "Wer fahrlässig handelt, wird mit Busse bis zu 150 000 Franken bestraft",
+"sites": [
+"BankG 49/2",
+"FinfraG 152a/2",
+"FinfraG 153/2"
+],
+"acts": [
+"BankG",
+"FinfraG"
+]
+},
+{
+"id": "5c9368754a",
+"text": "einen Gläubigerausschuss einzurichten sowie dessen Zusammensetzung und Kompetenzen festzulegen",
+"sites": [
+"BankG 35/1/b",
+"KAG 138a/1/b"
+],
+"acts": [
+"BankG",
+"KAG"
+]
+},
+{
+"id": "84ee5ae91e",
+"text": "Die FINMA trifft die nötigen Anordnungen zur Schliessung des Verfahrens. Sie macht die Schliessung öffentlich bekannt",
+"sites": [
+"BankG 37e/3",
+"KAG 138b/3"
+],
+"acts": [
+"BankG",
+"KAG"
+]
+},
+{
+"id": "dbe887fc38",
+"text": "die Geschäftsbücher nicht ordnungsgemäss führt oder Geschäftsbücher, Belege und Unterlagen nicht vorschriftsgemäss aufbewahrt",
+"sites": [
+"BankG 46/1/b",
+"KAG 148/1/e"
+],
+"acts": [
+"BankG",
+"KAG"
+]
+},
+{
+"id": "7eb0e4032f",
+"text": "Kann eine Benachteiligung der Kundinnen und Kunden nicht ausgeschlossen werden, so ist ihnen dies offenzulegen",
+"sites": [
+"BankV 14g/2",
+"FIDLEG 25/2"
+],
+"acts": [
+"BankV",
+"FIDLEG"
+]
+},
+{
+"id": "ba3a03f800",
+"text": "Sind die Änderungen von wesentlicher Bedeutung, so ist für die Weiterführung der Tätigkeit vorgängig die Bewilligung der FINMA einzuholen",
+"sites": [
+"BankV 8a/2",
+"FINIG 8/2"
+],
+"acts": [
+"BankV",
+"FINIG"
+]
+},
+{
+"id": "977a9072ce",
+"text": "ihre Kundenberaterinnen und -berater in ein Beraterregister nach Artikel 28 FIDLEG eintragen lassen, wenn diese ihre Dienstleistungen in der Schweiz nicht ausschliesslich gegenüber professionellen oder institutionellen Kunden nach Artikel 4 FIDLEG erbringen",
+"sites": [
+"BankV 7b/b",
+"FINIV 82/1/b"
+],
+"acts": [
+"BankV",
+"FINIV"
+]
+},
+{
+"id": "109be546c5",
+"text": "einen Privatauszug aus dem Strafregister-Informationssystem VOSTRA und einen Betreibungsregisterauszug oder entsprechende ausländische Bestätigungen bei Wohnsitz im Ausland",
+"sites": [
+"BankV 8/1/a/4",
+"FINIV 13/1/a/4"
+],
+"acts": [
+"BankV",
+"FINIV"
+]
+},
+{
+"id": "987852d69a",
+"text": "Die Funktionen einer Gruppengesellschaft sind für die bewilligungspflichtigen Tätigkeiten wesentlich, wenn sie notwendig sind für die Weiterführung wichtiger Geschäftsprozesse, namentlich in den Bereichen Liquiditätsmanagement, Tresorerie, Risikomanagement, Stammdatenverwaltung und Rechnungswesen, Personal, Informationstechnologie, Handel und Abwicklung sowie Recht und Compliance",
+"sites": [
+"BankV 3a",
+"FinfraV 3"
+],
+"acts": [
+"BankV",
+"FinfraV"
+]
+},
+{
+"id": "d1b5a2b12b",
+"text": "Der Stabilisierungsplan und der Abwicklungsplan haben die Vorgaben ausländischer Aufsichtsbehörden und Zentralbanken über die Stabilisierung, Sanierung und Liquidation zu berücksichtigen",
+"sites": [
+"BankV 64/3",
+"FinfraV 20/1"
+],
+"acts": [
+"BankV",
+"FinfraV"
+]
+},
+{
+"id": "f15a32e4af",
+"text": "Personen, die eine qualifizierte Beteiligung besitzen, müssen der FINMA eine Erklärung abgeben, ob sie die Beteiligung für eigene Rechnung oder treuhänderisch für Dritte halten und ob sie für diese Beteiligung Optionen oder ähnliche Rechte eingeräumt haben",
+"sites": [
+"BankV 8/2",
+"FinfraV 10/2"
+],
+"acts": [
+"BankV",
+"FinfraV"
+]
+},
+{
+"id": "8813a6d536",
+"text": "Der Geschäftsbereich und dessen geografische Ausdehnung müssen den finanziellen Möglichkeiten sowie der Verwaltungsorganisation entsprechen",
+"sites": [
+"BankV 9/2",
+"FinfraV 6/2"
+],
+"acts": [
+"BankV",
+"FinfraV"
+]
+},
+{
+"id": "0023b29973",
+"text": "Unzulässigkeit der Verrechnung von Aktiven und Passiven sowie von Aufwand und Ertrag",
+"sites": [
+"BankV 26/2/h",
+"RelV-FINMA 4/i"
+],
+"acts": [
+"BankV",
+"RelV-FINMA"
+]
+},
+{
+"id": "26588804b7",
+"text": "Die Geschäftsleitung der FINMA regelt in einem Bearbeitungsreglement",
+"sites": [
+"DatV-FINMA 2/2",
+"PDV-FINMA 2/3"
+],
+"acts": [
+"DatV-FINMA",
+"PDV-FINMA"
+]
+},
+{
+"id": "ab680fa422",
+"text": "der ungedeckte Wertberichtigungs- und Rückstellungsbedarf des laufenden Geschäftsjahres",
+"sites": [
+"ERV 32/1/b",
+"FINIV 61/b"
+],
+"acts": [
+"ERV",
+"FINIV"
+]
+},
+{
+"id": "209e98d714",
+"text": "Der Eigenmittelnachweis auf konsolidierter Basis ist halbjährlich zu erbringen",
+"sites": [
+"ERV 14/2",
+"FINIV-FINMA 23/2"
+],
+"acts": [
+"ERV",
+"FINIV-FINMA"
+]
+},
+{
+"id": "3f9d9fb7db",
+"text": "der obersten Einheit einer Finanzgruppe, sofern in ihren Konsolidierungskreis eine Einheit nach Buchstabe a fällt",
+"sites": [
+"ERV 124/3/b",
+"LiqV 20/1/b"
+],
+"acts": [
+"ERV",
+"LiqV"
+]
+},
+{
+"id": "8f44c4f8a3",
+"text": "Einheiten an der Spitze bedeutender untergeordneter Finanzgruppen, sofern in ihren Konsolidierungskreis eine Einheit nach Buchstabe a fällt",
+"sites": [
+"ERV 124/3/c",
+"LiqV 20/1/c"
+],
+"acts": [
+"ERV",
+"LiqV"
+]
+},
+{
+"id": "937cd911f3",
+"text": "Einheiten, die aufgrund ihrer zentralen Funktion oder ihrer relativen Grösse für die Finanzgruppe bedeutend sind",
+"sites": [
+"ERV 124/3/d",
+"LiqV 20/1/d"
+],
+"acts": [
+"ERV",
+"LiqV"
+]
+},
+{
+"id": "ebdb0a1f00",
+"text": "Diese Verordnung tritt unter Vorbehalt der Absätze 2 und 3 am 1. Januar 2013 in Kraft",
+"sites": [
+"ERV 151/1",
+"LiqV 33/1"
+],
+"acts": [
+"ERV",
+"LiqV"
+]
+},
+{
+"id": "a2d6a58f8b",
+"text": "öffentlich-rechtliche Versicherungseinrichtungen nach Artikel 67 Absatz 1 des Bundesgesetzes vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge",
+"sites": [
+"FIDLEG 2/2/e",
+"FINIG 2/2/i"
+],
+"acts": [
+"FIDLEG",
+"FINIG"
+]
+},
+{
+"id": "852e5d6a92",
+"text": "Effekten: vereinheitlichte und zum massenweisen Handel geeignete Wertpapiere, Wertrechte, insbesondere einfache Wertrechte nach Artikel 973c des Obligationenrechts (OR) und Registerwertrechte nach Artikel 973d OR, sowie Derivate und Bucheffekten",
+"sites": [
+"FIDLEG 3/b",
+"FinfraG 2/b"
+],
+"acts": [
+"FIDLEG",
+"FinfraG"
+]
+},
+{
+"id": "2ffb508626",
+"text": "Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt",
+"sites": [
+"FINIG 73",
+"FINIV 91"
+],
+"acts": [
+"FINIG",
+"FINIV"
+]
+},
+{
+"id": "d86d42b7f3",
+"text": "im Ausland eine Tochtergesellschaft, eine Zweigniederlassung oder eine Vertretung errichtet, erwirbt oder aufgibt",
+"sites": [
+"FINIG 15/a",
+"FinfraG 17/a"
+],
+"acts": [
+"FINIG",
+"FinfraG"
+]
+},
+{
+"id": "8045a2abd4",
+"text": "eine qualifizierte Beteiligung an einer ausländischen Gesellschaft erwirbt oder aufgibt",
+"sites": [
+"FINIG 15/b",
+"FinfraG 17/b"
+],
+"acts": [
+"FINIG",
+"FinfraG"
+]
+},
+{
+"id": "bf3b7793be",
+"text": "die eine wirtschaftliche Einheit bilden oder von denen aufgrund anderer Umstände anzunehmen ist, dass ein oder mehrere der Einzelaufsicht unterstehende Unternehmen rechtlich verpflichtet oder faktisch gezwungen sind, Gruppengesellschaften beizustehen",
+"sites": [
+"FINIG 49/1/c",
+"FinfraG 15/2/c"
+],
+"acts": [
+"FINIG",
+"FinfraG"
+]
+},
+{
+"id": "0d4e58a2ac",
+"text": "ein ihr oder ihm unter Verletzung von Buchstabe a offenbartes Geheimnis weiteren Personen offenbart oder für sich oder einen anderen ausnützt",
+"sites": [
+"FINIG 69/1/c",
+"FinfraG 147/1/c"
+],
+"acts": [
+"FINIG",
+"FinfraG"
+]
+},
+{
+"id": "534823343d",
+"text": "In besonderen Fällen kann die FINMA die Fristen nach den Absätzen 1 und 2 erstrecken",
+"sites": [
+"FINIG 74/4",
+"FinfraG 159/3"
+],
+"acts": [
+"FINIG",
+"FinfraG"
+]
+},
+{
+"id": "6cf5c758e5",
+"text": "die Bezeichnung und die Zahl der erworbenen oder veräusserten Effekten",
+"sites": [
+"FINIV 75/1/a",
+"FinfraV 37/1/a"
+],
+"acts": [
+"FINIV",
+"FinfraV"
+]
+},
+{
+"id": "8a6091b793",
+"text": "Nicht zu melden sind folgende im Ausland getätigte Geschäfte",
+"sites": [
+"FINIV 75/4",
+"FinfraV 37/4"
+],
+"acts": [
+"FINIV",
+"FinfraV"
+]
+},
+{
+"id": "0e93eb51bf",
+"text": "sie von der Zweigniederlassung eines schweizerischen Wertpapierhauses oder von einem ausländischen zugelassenen Teilnehmer getätigt werden",
+"sites": [
+"FINIV 75/4/a/1",
+"FinfraV 37/4/a/1"
+],
+"acts": [
+"FINIV",
+"FinfraV"
+]
+},
+{
+"id": "3b8e4bea13",
+"text": "die Zweigniederlassung oder der ausländische Teilnehmer von der betreffenden ausländischen Aufsichtsbehörde zum Handel ermächtigt und im betreffenden Staat oder im Heimatstaat meldepflichtig ist",
+"sites": [
+"FINIV 75/4/a/2",
+"FinfraV 37/4/a/2"
+],
+"acts": [
+"FINIV",
+"FinfraV"
+]
+},
+{
+"id": "e380ee0654",
+"text": "Die FINMA kann insbesondere für die folgenden Dokumente regeln, in welcher Form sie ihr zuzustellen sind",
+"sites": [
+"FINIV 11/1",
+"KKV 142/1"
+],
+"acts": [
+"FINIV",
+"KKV"
+]
+},
+{
+"id": "1b274c1858",
+"text": "nicht über die notwendigen personellen Ressourcen und Fachkenntnisse zur Auswahl, Instruktion, Überwachung und Risikosteuerung des Dritten verfügt",
+"sites": [
+"FINIV 16/3/a",
+"KKV 12c/3/a"
+],
+"acts": [
+"FINIV",
+"KKV"
+]
+},
+{
+"id": "fcf023b046",
+"text": "nicht über die notwendigen Weisungs- und Kontrollrechte gegenüber dem Dritten verfügt",
+"sites": [
+"FINIV 16/3/b",
+"KKV 12c/3/b"
+],
+"acts": [
+"FINIV",
+"KKV"
+]
+},
+{
+"id": "40b016ee2a",
+"text": "Sie vereinbaren mit dem Dritten schriftlich oder in anderer Form, die den Nachweis durch Text ermöglicht, welche Aufgaben übertragen werden. In der Vereinbarung ist insbesondere Folgendes zu regeln",
+"sites": [
+"FINIV 17/2",
+"KKV 12d/2"
+],
+"acts": [
+"FINIV",
+"KKV"
+]
+},
+{
+"id": "7348daf3f0",
+"text": "ein ungedeckter Wertberichtigungs- und Rückstellungsbedarf des laufenden Geschäftsjahres",
+"sites": [
+"FINIV 30/b",
+"FINIV 46/b",
+"KKV 23/b"
+],
+"acts": [
+"FINIV",
+"KKV"
+]
+},
+{
+"id": "7d20be28f3",
+"text": "Die FINMA kann in begründeten Fällen von diesen Anforderungen Abweichungen gewähren",
+"sites": [
+"FINIV 38/4",
+"KKV 12a/4"
+],
+"acts": [
+"FINIV",
+"KKV"
+]
+},
+{
+"id": "db1835a4a7",
+"text": "Sie kann in begründeten Fällen einen anderen Mindestbetrag festlegen",
+"sites": [
+"FINIV 43/2",
+"KKV 131/3"
+],
+"acts": [
+"FINIV",
+"KKV"
+]
+},
+{
+"id": "d55210ced2",
+"text": "⅛ Prozent für den Teil, der 250 Millionen Franken übersteigt",
+"sites": [
+"FINIV 59/2/e",
+"KKV 122b/e"
+],
+"acts": [
+"FINIV",
+"KKV"
+]
+},
+{
+"id": "09a35f3609",
+"text": "den Gewinn des laufenden Geschäftsjahres nach Abzug des geschätzten Gewinnausschüttungsanteils, sofern eine prüferische Durchsicht des Zwischenabschlusses mit einer vollständigen Erfolgsrechnung vorliegt",
+"sites": [
+"FINIV 60/1/d",
+"KKV 22/1/d"
+],
+"acts": [
+"FINIV",
+"KKV"
+]
+},
+{
+"id": "9d92c196a9",
+"text": "Die Prüfungen sind aufzuteilen in eine Rechnungsprüfung und eine Aufsichtsprüfung",
+"sites": [
+"FINIV-FINMA 19",
+"KKV-FINMA 110"
+],
+"acts": [
+"FINIV-FINMA",
+"KKV-FINMA"
+]
+},
+{
+"id": "d1fd3665c4",
+"text": "Die FINMA kann Ausnahmen von der elektronischen Zustellung gewähren",
+"sites": [
+"FINIV-FINMA 24/2",
+"KKV-FINMA 116a/2"
+],
+"acts": [
+"FINIV-FINMA",
+"KKV-FINMA"
+]
+},
+{
+"id": "bf1aa27def",
+"text": "seine Dienstleistungen und Tätigkeiten ordnungsgemäss ausführen zu können",
+"sites": [
+"FinfraG 67/1/b",
+"FinfraV 70/1/b"
+],
+"acts": [
+"FinfraG",
+"FinfraV"
+]
+},
+{
+"id": "b8ecbc7848",
+"text": "die Wahrung der Interessen ihrer Mitglieder oder ihrer Begünstigten in gemeinsamer Selbsthilfe bezwecken oder politische, religiöse, wissenschaftliche, künstlerische, gemeinnützige, gesellige oder ähnliche Zwecke verfolgen",
+"sites": [
+"GwV 6/3/a",
+"GwV-FINMA 2/a/1"
+],
+"acts": [
+"GwV",
+"GwV-FINMA"
+]
+},
+{
+"id": "67b4236d02",
+"text": "von Banken der Kategorie 3 nach Anhang 3 BankV der FINMA zur Kenntnis gebracht werden",
+"sites": [
+"HBEV-FINMA 7/3/b",
+"MarV-FINMA 3/2/b"
+],
+"acts": [
+"HBEV-FINMA",
+"MarV-FINMA"
+]
+},
+{
+"id": "22882739fd",
+"text": "von Banken der Kategorien 4 und 5 nach Anhang 3 BankV der FINMA auf Verlangen zur Kenntnis gebracht werden",
+"sites": [
+"HBEV-FINMA 7/3/c",
+"MarV-FINMA 3/2/c"
+],
+"acts": [
+"HBEV-FINMA",
+"MarV-FINMA"
+]
+},
+{
+"id": "6c9c5d8ae9",
+"text": "Bei der Rechnungsprüfung kollektiver Kapitalanlagen werden die Angaben nach den Artikeln 89 Absatz 1 Buchstaben a-h und 90 KAG geprüft",
+"sites": [
+"KKV 137/1",
+"KKV-FINMA 111/1"
+],
+"acts": [
+"KKV",
+"KKV-FINMA"
+]
+},
+{
+"id": "a192f99eaa",
+"text": "Wertpapierfinanzierungsgeschäfte (Securities Financing Transactions): Darlehens-, Repo- und repoähnliche Geschäfte mit Effekten",
+"sites": [
+"KreV-FINMA 2/a",
+"LROV-FINMA 2/a"
+],
+"acts": [
+"KreV-FINMA",
+"LROV-FINMA"
+]
+},
+{
+"id": "0bc36476ef",
+"text": "Darlehensgeschäfte mit Effekten: Wertpapierkredite mit regelmässigem Margenausgleich (Margin Lending)",
+"sites": [
+"KreV-FINMA 2/b",
+"LROV-FINMA 2/b"
+],
+"acts": [
+"KreV-FINMA",
+"LROV-FINMA"
+]
+},
+{
+"id": "8ad015320a",
+"text": "Repo- und repoähnliche Geschäfte mit Effekten: Wertpapierpensionsgeschäfte (Repurchase- und Reverse-Repurchase-Agreements) und Wertpapierleihgeschäfte (Securities Lending und Borrowing)",
+"sites": [
+"KreV-FINMA 2/c",
+"LROV-FINMA 2/c"
+],
+"acts": [
+"KreV-FINMA",
+"LROV-FINMA"
+]
+},
+{
+"id": "84c187807e",
+"text": "Derivatgeschäfte mit Margenausgleich: Derivatgeschäfte, bei denen aufgrund einer Margenvereinbarung (Margin Agreement) in regelmässigen Zeitabständen Margenzahlungen aufgrund des Netto-Marktwerts der in der Margenvereinbarung eingeschlossenen Derivatkontrakte berechnet und geleistet beziehungsweise erhalten werden, unter Vorbehalt allfälliger Schwellenwerte und Mindesttransferbeträge; ausgenommen sind Transaktionen mit einseitigen Margenvereinbarungen, bei denen die Bank nur Sicherheiten leistet, aber nicht erhält",
+"sites": [
+"KreV-FINMA 2/d",
+"LROV-FINMA 2/e"
+],
+"acts": [
+"KreV-FINMA",
+"LROV-FINMA"
+]
+},
+{
+"id": "829a65a249",
+"text": "Finanzgruppen und Finanzkonglomerate nach Artikel 3c Absätze 1 und 2 BankG",
+"sites": [
+"OffV-FINMA 2/1/c",
+"RelV-FINMA 1/1/c"
+],
+"acts": [
+"OffV-FINMA",
+"RelV-FINMA"
+]
+}
+],
+"near": [
+{
+"a": "KKV 23/e",
+"b": "FINIV 30/e",
+"ratio": 0.996,
+"diff": [
+[
+"",
+":"
+]
+],
+"a_text": "bei der Aktiengesellschaft und bei der Kommanditaktiengesellschaft die von ihnen auf eigenes Risiko gehaltenen Aktien der Gesellschaft",
+"b_text": "bei der Aktiengesellschaft und bei der Kommanditaktiengesellschaft: die von ihnen auf eigenes Risiko gehaltenen Aktien der Gesellschaft"
+},
+{
+"a": "KKV 23/e",
+"b": "FINIV 46/e",
+"ratio": 0.996,
+"diff": [
+[
+"",
+":"
+]
+],
+"a_text": "bei der Aktiengesellschaft und bei der Kommanditaktiengesellschaft die von ihnen auf eigenes Risiko gehaltenen Aktien der Gesellschaft",
+"b_text": "bei der Aktiengesellschaft und bei der Kommanditaktiengesellschaft: die von ihnen auf eigenes Risiko gehaltenen Aktien der Gesellschaft"
+},
+{
+"a": "KKV 23/f",
+"b": "FINIV 30/f",
+"ratio": 0.996,
+"diff": [
+[
+"",
+":"
+]
+],
+"a_text": "bei der Gesellschaft mit beschränkter Haftung die von ihr auf eigenes Risiko gehaltenen Stammanteile der Gesellschaft",
+"b_text": "bei der Gesellschaft mit beschränkter Haftung: die von ihr auf eigenes Risiko gehaltenen Stammanteile der Gesellschaft"
+},
+{
+"a": "KKV 23/f",
+"b": "FINIV 46/f",
+"ratio": 0.996,
+"diff": [
+[
+"",
+":"
+]
+],
+"a_text": "bei der Gesellschaft mit beschränkter Haftung die von ihr auf eigenes Risiko gehaltenen Stammanteile der Gesellschaft",
+"b_text": "bei der Gesellschaft mit beschränkter Haftung: die von ihr auf eigenes Risiko gehaltenen Stammanteile der Gesellschaft"
+},
+{
+"a": "BankG 2bis/1/a",
+"b": "FINIG 4/1/a",
+"ratio": 0.995,
+"diff": [
+[
+"e",
+""
+]
+],
+"a_text": "in der Schweiz domizilierte Konzernobergesellschaften einer Finanzgruppe oder eines Finanzkonglomerates",
+"b_text": "in der Schweiz domizilierte Konzernobergesellschaften einer Finanzgruppe oder eines Finanzkonglomerats"
+},
+{
+"a": "FinfraG 67/1/a",
+"b": "FinfraV 70/1/a",
+"ratio": 0.995,
+"diff": [
+[
+"r",
+"s"
+]
+],
+"a_text": "seinen Zahlungsverpflichtungen auch beim Ausfall des Teilnehmers, gegenüber dem er die grösste Risikoposition aufweist, unter extremen, aber plausiblen Marktbedingungen in allen Währungen nachzukommen",
+"b_text": "seinen Zahlungsverpflichtungen auch beim Ausfall des Teilnehmers, gegenüber dem es die grösste Risikoposition aufweist, unter extremen, aber plausiblen Marktbedingungen in allen Währungen nachzukommen"
+},
+{
+"a": "FINIG 39a/5/b",
+"b": "KAG 118j/4/b",
+"ratio": 0.994,
+"diff": [
+[
+"3",
+"2"
+],
+[
+"4",
+"3"
+]
+],
+"a_text": "im Fall eines vertraglichen Anlagefonds ohne jederzeitige Rückgabemöglichkeit: am Tag nach dem Tag, an dem die Anteile unter Beachtung der vertraglichen oder reglementarischen Rückgabefristen und Termine zurückgegeben werden können, wenn der Fondsvertrag am 30. Tag nach der Publikation nach Absatz 3 oder der Information nach Absatz 4 gekündigt würde",
+"b_text": "im Fall eines vertraglichen Anlagefonds ohne jederzeitige Rückgabemöglichkeit: am Tag nach dem Tag, an dem die Anteile unter Beachtung der vertraglichen oder reglementarischen Rückgabefristen und Termine zurückgegeben werden können, wenn der Fondsvertrag am 30. Tag nach der Publikation nach Absatz 2 oder der Information nach Absatz 3 gekündigt würde"
+},
+{
+"a": "BankG 35/1/a",
+"b": "KAG 138a/1/a",
+"ratio": 0.993,
+"diff": [
+[
+"en",
+""
+]
+],
+"a_text": "eine Gläubigerversammlung einzusetzen und deren Kompetenzen sowie die für die Beschlussfassung notwendigen Präsenz- und Stimmenquoren festzulegen",
+"b_text": "eine Gläubigerversammlung einzusetzen und deren Kompetenzen sowie die für die Beschlussfassung notwendigen Präsenz- und Stimmquoren festzulegen"
+},
+{
+"a": "GwV-FINMA 75/3",
+"b": "FINIV 26/3",
+"ratio": 0.993,
+"diff": [
+[
+"1",
+"2"
+]
+],
+"a_text": "Die Schwellenwerte nach Absatz 1 Buchstabe a müssen in zwei von drei vergangenen Geschäftsjahren erreicht oder in der Geschäftsplanung vorgesehen sein",
+"b_text": "Die Schwellenwerte nach Absatz 2 Buchstabe a müssen in zwei von drei vergangenen Geschäftsjahren erreicht oder in der Geschäftsplanung vorgesehen sein"
+},
+{
+"a": "FINIG 65",
+"b": "FinfraG 85",
+"ratio": 0.992,
+"diff": [
+[
+"11",
+"9"
+]
+],
+"a_text": "Zur Durchsetzung von Artikel 11 Absätze 3 und 5 kann die FINMA das Stimmrecht suspendieren, das an Aktien oder Anteile gebunden ist, die von qualifiziert Beteiligten gehalten werden",
+"b_text": "Zur Durchsetzung von Artikel 9 Absätze 3 und 5 kann die FINMA das Stimmrecht suspendieren, das an Aktien oder Anteile gebunden ist, die von qualifiziert Beteiligten gehalten werden"
+},
+{
+"a": "FinfraG 67/2",
+"b": "FinfraV 70/2",
+"ratio": 0.992,
+"diff": [
+[
+"r",
+"s"
+]
+],
+"a_text": "Er legt seine Finanzmittel ausschliesslich in bar oder in liquiden Finanzinstrumenten mit geringem Markt- und Kreditrisiko an",
+"b_text": "Es legt seine Finanzmittel ausschliesslich in bar oder in liquiden Finanzinstrumenten mit geringem Markt- und Kreditrisiko an"
+},
+{
+"a": "FINMAG 24/3",
+"b": "KAG 118i/4",
+"ratio": 0.991,
+"diff": [
+[
+"en",
+""
+]
+],
+"a_text": "Für die Geheimhaltung durch die Prüfgesellschaften gilt Artikel 730b Absatz 2 des Obligationenrechts sinngemäss",
+"b_text": "Für die Geheimhaltung durch die Prüfgesellschaft gilt Artikel 730b Absatz 2 des Obligationenrechts sinngemäss"
+},
+{
+"a": "BankG 27/1/c",
+"b": "FinfraG 90/1/c",
+"ratio": 0.99,
+"diff": [
+[
+"",
+"die "
+]
+],
+"a_text": "Übertragung von Forderungen und Verpflichtungen sowie von Sicherheiten in Form von Effekten oder anderen Finanzinstrumenten, einschliesslich Barsicherheiten (ohne Bargeld), deren Wert objektiv bestimmbar ist",
+"b_text": "die Übertragung von Forderungen und Verpflichtungen sowie von Sicherheiten in Form von Effekten oder anderen Finanzinstrumenten, einschliesslich Barsicherheiten (ohne Bargeld), deren Wert objektiv bestimmbar ist"
+},
+{
+"a": "FinfraG 65/2",
+"b": "FinfraV 68/2",
+"ratio": 0.99,
+"diff": [
+[
+"r",
+"s"
+],
+[
+"r",
+"s"
+]
+],
+"a_text": "Ist dies unmöglich oder nicht praktikabel, so verwendet er ein Zahlungsmittel, das keine oder nur geringe Kredit- und Liquiditätsrisiken aufweist. Er minimiert und überwacht diese Risiken laufend",
+"b_text": "Ist dies unmöglich oder nicht praktikabel, so verwendet es ein Zahlungsmittel, das keine oder nur geringe Kredit- und Liquiditätsrisiken aufweist. Es minimiert und überwacht diese Risiken laufend"
+},
+{
+"a": "BankG 27/1/b",
+"b": "FinfraG 90/1/b",
+"ratio": 0.989,
+"diff": [
+[
+"",
+"die "
+]
+],
+"a_text": "freihändige Verwertung von Sicherheiten in Form von Effekten oder anderen Finanzinstrumenten, einschliesslich Barsicherheiten (ohne Bargeld), deren Wert objektiv bestimmbar ist",
+"b_text": "die freihändige Verwertung von Sicherheiten in Form von Effekten oder anderen Finanzinstrumenten, einschliesslich Barsicherheiten (ohne Bargeld), deren Wert objektiv bestimmbar ist"
+},
+{
+"a": "FINIG 39a/5/a",
+"b": "KAG 118j/4/a",
+"ratio": 0.987,
+"diff": [
+[
+"3",
+"2"
+],
+[
+"4",
+"3"
+]
+],
+"a_text": "im Fall eines vertraglichen Anlagefonds mit jederzeitiger Rückgabemöglichkeit: 30 Tage nach der Publikation nach Absatz 3 oder der Information nach Absatz 4",
+"b_text": "im Fall eines vertraglichen Anlagefonds mit jederzeitiger Rückgabemöglichkeit: 30 Tage nach der Publikation nach Absatz 2 oder der Information nach Absatz 3"
+},
+{
+"a": "GwV 7/1/c",
+"b": "FINIV 19/1/c",
+"ratio": 0.984,
+"diff": [
+[
+"t",
+"ben"
+]
+],
+"a_text": "unbefristete Verfügungsmacht über fremde Vermögenswerte hat, die zu einem beliebigen Zeitpunkt 5 Millionen Franken überschreiten",
+"b_text": "unbefristete Verfügungsmacht über fremde Vermögenswerte haben, die zu einem beliebigen Zeitpunkt 5 Millionen Franken überschreiten"
+},
+{
+"a": "KKV-FINMA 36/1/a",
+"b": "AVO-FINMA 69/a",
+"ratio": 0.984,
+"diff": [
+[
+"-G",
+"eg"
+],
+[
+"e",
+""
+]
+],
+"a_text": "das Derivat-Geschäft einzig zum Zwecke abgeschlossen wurde, die mit den erworbenen Derivaten oder Anlagen im Zusammenhang stehenden Risiken zu eliminieren",
+"b_text": "das Derivategeschäft einzig zum Zweck abgeschlossen wurde, die mit den erworbenen Derivaten oder Anlagen im Zusammenhang stehenden Risiken zu eliminieren"
+},
+{
+"a": "FINMAG 43k/1/a",
+"b": "GwG 24a/2/a",
+"ratio": 0.983,
+"diff": [
+[
+"",
+"i"
+],
+[
+"ind",
+"t"
+]
+],
+"a_text": "von der Eidgenössischen Revisionsaufsichtsbehörde als Revisorin nach Artikel 6 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005 zugelassen sind",
+"b_text": "von der Eidgenössischen Revisionsaufsichtsbehörde als Revisorin nach Artikel 6 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005 zugelassen ist"
+},
+{
+"a": "FINMAG 43k/2/a",
+"b": "GwG 24a/3/a",
+"ratio": 0.982,
+"diff": [
+[
+"",
+"i"
+],
+[
+"ind",
+"t"
+]
+],
+"a_text": "von der Eidgenössischen Revisionsaufsichtsbehörde als Revisorin oder Revisor nach Artikel 5 des Revisionsaufsichtsgesetzes zugelassen sind",
+"b_text": "von der Eidgenössischen Revisionsaufsichtsbehörde als Revisorin oder Revisor nach Artikel 5 des Revisionsaufsichtsgesetzes zugelassen ist"
+},
+{
+"a": "FinfraG 52/1/a",
+"b": "FinfraV 70/1/a",
+"ratio": 0.98,
+"diff": [
+[
+"",
+"se"
+],
+[
+"hr",
+"n"
+],
+[
+"",
+"e"
+],
+[
+"ie",
+""
+]
+],
+"a_text": "ihren Zahlungsverpflichtungen auch beim Ausfall des Teilnehmers, gegenüber dem sie die grösste Risikoposition aufweist, unter extremen, aber plausiblen Marktbedingungen in allen Währungen nachzukommen",
+"b_text": "seinen Zahlungsverpflichtungen auch beim Ausfall des Teilnehmers, gegenüber dem es die grösste Risikoposition aufweist, unter extremen, aber plausiblen Marktbedingungen in allen Währungen nachzukommen"
+},
+{
+"a": "FINIG 2/2/f",
+"b": "FIDLEG 2/2/c",
+"ratio": 0.978,
+"diff": [
+[
+"",
+"sowie "
+],
+[
+",",
+";"
+],
+[
+" sowie",
+";"
+]
+],
+"a_text": "Vorsorgeeinrichtungen und andere Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen (Vorsorgeeinrichtungen), patronale Stiftungen (patronale Wohlfahrtsfonds), Arbeitgeber, die das Vermögen ihrer Vorsorgeeinrichtungen verwalten sowie Arbeitgeber- und Arbeitnehmerverbände, die das Vermögen ihrer Verbandseinrichtungen verwalten",
+"b_text": "Vorsorgeeinrichtungen und andere Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen (Vorsorgeeinrichtungen), sowie patronale Stiftungen (patronale Wohlfahrtsfonds); Arbeitgeber, die das Vermögen ihrer Vorsorgeeinrichtungen verwalten; Arbeitgeber- und Arbeitnehmerverbände, die das Vermögen ihrer Verbandseinrichtungen verwalten"
+},
+{
+"a": "BankG 3c/1/c",
+"b": "FINIG 49/1/c",
+"ratio": 0.976,
+"diff": [
+[
+"s",
+"d"
+],
+[
+"",
+" von denen"
+]
+],
+"a_text": "sie eine wirtschaftliche Einheit bilden oder aufgrund anderer Umstände anzunehmen ist, dass ein oder mehrere der Einzelaufsicht unterstehende Unternehmen rechtlich verpflichtet oder faktisch gezwungen sind, Gruppengesellschaften beizustehen",
+"b_text": "die eine wirtschaftliche Einheit bilden oder von denen aufgrund anderer Umstände anzunehmen ist, dass ein oder mehrere der Einzelaufsicht unterstehende Unternehmen rechtlich verpflichtet oder faktisch gezwungen sind, Gruppengesellschaften beizustehen"
+},
+{
+"a": "BankG 3c/1/c",
+"b": "FinfraG 15/2/c",
+"ratio": 0.976,
+"diff": [
+[
+"s",
+"d"
+],
+[
+"",
+" von denen"
+]
+],
+"a_text": "sie eine wirtschaftliche Einheit bilden oder aufgrund anderer Umstände anzunehmen ist, dass ein oder mehrere der Einzelaufsicht unterstehende Unternehmen rechtlich verpflichtet oder faktisch gezwungen sind, Gruppengesellschaften beizustehen",
+"b_text": "die eine wirtschaftliche Einheit bilden oder von denen aufgrund anderer Umstände anzunehmen ist, dass ein oder mehrere der Einzelaufsicht unterstehende Unternehmen rechtlich verpflichtet oder faktisch gezwungen sind, Gruppengesellschaften beizustehen"
+},
+{
+"a": "FINIG 63/1/b",
+"b": "FinfraG 84/2",
+"ratio": 0.974,
+"diff": [
+[
+"",
+"Sie müssen "
+]
+],
+"a_text": "ihre Jahresrechnung und gegebenenfalls ihre Konzernrechnung von einem staatlich beaufsichtigten Revisionsunternehmen nach den Grundsätzen der ordentlichen Revision des Obligationenrechts (OR) prüfen lassen",
+"b_text": "Sie müssen ihre Jahresrechnung und gegebenenfalls ihre Konzernrechnung von einem staatlich beaufsichtigten Revisionsunternehmen nach den Grundsätzen der ordentlichen Revision des Obligationenrechts (OR) prüfen lassen"
+},
+{
+"a": "GwV 7/1/b",
+"b": "FINIV 19/1/b",
+"ratio": 0.973,
+"diff": [
+[
+"i",
+"eh"
+],
+[
+"mt",
+"en"
+],
+[
+"ä",
+"a"
+],
+[
+"",
+"en"
+]
+],
+"a_text": "pro Kalenderjahr mit mehr als 20 Vertragsparteien Geschäftsbeziehungen aufnimmt, die sich nicht auf eine einmalige Tätigkeit beschränken, oder pro Kalenderjahr mindestens 20 solche Beziehungen unterhält",
+"b_text": "pro Kalenderjahr mit mehr als 20 Vertragsparteien Geschäftsbeziehungen aufnehmen, die sich nicht auf eine einmalige Tätigkeit beschränken, oder pro Kalenderjahr mindestens 20 solche Beziehungen unterhalten"
+},
+{
+"a": "GwV 12f/4/e",
+"b": "FINIV 4/1/e",
+"ratio": 0.972,
+"diff": [
+[
+"",
+" (ZGB)"
+]
+],
+"a_text": "Nacherbinnen und -erben und Nachvermächtnisnehmerinnen und -nehmer nach Artikel 488 des Zivilgesetzbuches",
+"b_text": "Nacherbinnen und -erben und Nachvermächtnisnehmerinnen und -nehmer nach Artikel 488 des Zivilgesetzbuches (ZGB)"
+},
+{
+"a": "GwV 7/5/e",
+"b": "FINIV 4/1/e",
+"ratio": 0.972,
+"diff": [
+[
+"",
+" (ZGB)"
+]
+],
+"a_text": "Nacherbinnen und -erben und Nachvermächtnisnehmerinnen und -nehmer nach Artikel 488 des Zivilgesetzbuches",
+"b_text": "Nacherbinnen und -erben und Nachvermächtnisnehmerinnen und -nehmer nach Artikel 488 des Zivilgesetzbuches (ZGB)"
+},
+{
+"a": "FinfraV 12/2/g",
+"b": "FINMA-GebV 19a/1/g",
+"ratio": 0.967,
+"diff": [
+[
+"bei",
+"für"
+],
+[
+"n",
+""
+]
+],
+"a_text": "bei DLT-Handelssystemen, die Dienstleistungen nach Artikel 73a Absatz 1 Buchstabe b oder c FinfraG erbringen",
+"b_text": "für DLT-Handelssysteme, die Dienstleistungen nach Artikel 73a Absatz 1 Buchstabe b oder c FinfraG erbringen"
+},
+{
+"a": "KKV 131/2",
+"b": "FINIV 43/1",
+"ratio": 0.967,
+"diff": [
+[
+"",
+"nach Artikel 42 "
+]
+],
+"a_text": "Die FINMA kann Personengesellschaften gestatten, anstelle des Mindestkapitals eine Sicherheit, namentlich eine Bankgarantie oder eine Bareinlage, auf einem Sperrkonto bei einer Bank zu hinterlegen, die dem Mindestkapital entspricht",
+"b_text": "Die FINMA kann Personengesellschaften gestatten, anstelle des Mindestkapitals eine Sicherheit, namentlich eine Bankgarantie oder eine Bareinlage, auf einem Sperrkonto bei einer Bank zu hinterlegen, die dem Mindestkapital nach Artikel 42 entspricht"
+},
+{
+"a": "KKV 22/1/a",
+"b": "FINIV 45/1/a",
+"ratio": 0.967,
+"diff": [
+[
+"e",
+"l"
+],
+[
+"n",
+""
+],
+[
+"zahl",
+"rier"
+]
+],
+"a_text": "das einbezahlte Aktien- und Partizipationskapital bei der Aktien- und der Kommanditaktiengesellschaft und das Stammkapital bei der Gesellschaft mit beschränkter Haftung",
+"b_text": "das liberierte Aktien- und Partizipationskapital bei der Aktien- und der Kommanditaktiengesellschaft und das Stammkapital bei der Gesellschaft mit beschränkter Haftung"
+},
+{
+"a": "KKV 20/3/b/2",
+"b": "FINIV 42/4/b/2",
+"ratio": 0.966,
+"diff": [
+[
+"gemäss",
+"nach"
+],
+[
+"2",
+"3"
+]
+],
+"a_text": "keinen der Kapitalbestandteile gemäss Absatz 2 Buchstaben a und c ohne vorgängige Zustimmung der Prüfgesellschaft so weit herabzusetzen, dass das Mindestkapital unterschritten wird",
+"b_text": "keinen der Kapitalbestandteile nach Absatz 3 Buchstaben a und c ohne vorgängige Zustimmung der Prüfgesellschaft so weit herabzusetzen, dass das Mindestkapital unterschritten wird"
+},
+{
+"a": "FINIG 11/3",
+"b": "FinfraG 9/3",
+"ratio": 0.963,
+"diff": [
+[
+"m",
+"r"
+],
+[
+"",
+"markt"
+],
+[
+"",
+"fra"
+],
+[
+"i",
+"ruk"
+],
+[
+"t",
+"r"
+]
+],
+"a_text": "Die an einem Finanzinstitut qualifiziert Beteiligten müssen ebenfalls einen guten Ruf geniessen und gewährleisten, dass sich ihr Einfluss nicht zum Schaden einer umsichtigen und soliden Geschäftstätigkeit auswirkt",
+"b_text": "Die an einer Finanzmarktinfrastruktur qualifiziert Beteiligten müssen ebenfalls einen guten Ruf geniessen und gewährleisten, dass sich ihr Einfluss nicht zum Schaden einer umsichtigen und soliden Geschäftstätigkeit auswirkt"
+},
+{
+"a": "BankV 64/4",
+"b": "FinfraV 20/4",
+"ratio": 0.961,
+"diff": [
+[
+"D",
+"S"
+],
+[
+" systemrelevante Bank",
+""
+]
+],
+"a_text": "Die systemrelevante Bank reicht der FINMA jährlich bis zum Ende des zweiten Quartals den Stabilisierungsplan und die für den Abwicklungsplan erforderlichen Informationen ein. Dieselben Dokumente sind auch einzureichen, wenn Veränderungen ihre Überarbeitung notwendig machen oder wenn die FINMA dies verlangt",
+"b_text": "Sie reicht der FINMA jährlich bis zum Ende des zweiten Quartals den Stabilisierungsplan und die für den Abwicklungsplan erforderlichen Informationen ein. Dieselben Dokumente sind auch einzureichen, wenn Veränderungen ihre Überarbeitung notwendig machen oder wenn die FINMA dies verlangt"
+},
+{
+"a": "FinfraG 52/2",
+"b": "FinfraV 70/2",
+"ratio": 0.96,
+"diff": [
+[
+"Sie",
+"Es"
+],
+[
+"",
+"se"
+],
+[
+"hr",
+"n"
+]
+],
+"a_text": "Sie legt ihre Finanzmittel ausschliesslich in bar oder in liquiden Finanzinstrumenten mit geringem Markt- und Kreditrisiko an",
+"b_text": "Es legt seine Finanzmittel ausschliesslich in bar oder in liquiden Finanzinstrumenten mit geringem Markt- und Kreditrisiko an"
+},
+{
+"a": "KKV 20/3/a",
+"b": "FINIV 27/3/a",
+"ratio": 0.96,
+"diff": [
+[
+"d",
+"ein"
+],
+[
+"d",
+"ein"
+],
+[
+"d",
+"ein"
+]
+],
+"a_text": "sie im Falle der Liquidation, des Konkurses oder des Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen",
+"b_text": "sie im Falle einer Liquidation, eines Konkurses oder eines Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen"
+},
+{
+"a": "KKV 20/3/a",
+"b": "FINIV 42/4/a",
+"ratio": 0.96,
+"diff": [
+[
+"d",
+"ein"
+],
+[
+"d",
+"ein"
+],
+[
+"d",
+"ein"
+]
+],
+"a_text": "sie im Falle der Liquidation, des Konkurses oder des Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen",
+"b_text": "sie im Falle einer Liquidation, eines Konkurses oder eines Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen"
+},
+{
+"a": "KKV 20/3/a",
+"b": "FINIV 69/4/a",
+"ratio": 0.96,
+"diff": [
+[
+"d",
+"ein"
+],
+[
+"d",
+"ein"
+],
+[
+"d",
+"ein"
+]
+],
+"a_text": "sie im Falle der Liquidation, des Konkurses oder des Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen",
+"b_text": "sie im Falle einer Liquidation, eines Konkurses oder eines Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen"
+},
+{
+"a": "KKV 20/3/a",
+"b": "KreV-FINMA 129/a",
+"ratio": 0.959,
+"diff": [
+[
+"sie ",
+""
+],
+[
+"e",
+""
+],
+[
+"f",
+"tr"
+],
+[
+"hr",
+"g"
+],
+[
+"n",
+""
+]
+],
+"a_text": "sie im Falle der Liquidation, des Konkurses oder des Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen",
+"b_text": "im Fall der Liquidation, des Konkurses oder des Nachlassvertrages den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen"
+},
+{
+"a": "KKV-FINMA 115/1",
+"b": "FINIV-FINMA 22/4",
+"ratio": 0.959,
+"diff": [
+[
+"i",
+""
+],
+[
+"",
+"n"
+],
+[
+"Prüfb",
+"B"
+],
+[
+"e",
+""
+]
+],
+"a_text": "Für die Prüfberichte zur Rechnungsprüfung gelten die Bestimmungen für die ordentliche Prüfung nach OR sinngemäss",
+"b_text": "Für den Bericht zur Rechnungsprüfung gelten die Bestimmungen für die ordentliche Prüfung nach OR sinngemäss"
+},
+{
+"a": "FINIG 11/2",
+"b": "FinfraG 9/2",
+"ratio": 0.958,
+"diff": [
+[
+"s",
+"r"
+],
+[
+"",
+"markt"
+],
+[
+"",
+"fra"
+],
+[
+"i",
+"ruk"
+],
+[
+"ts",
+"r"
+]
+],
+"a_text": "Die mit der Verwaltung und Geschäftsführung des Finanzinstituts betrauten Personen müssen zudem einen guten Ruf geniessen und die für die Funktion erforderlichen fachlichen Qualifikationen aufweisen",
+"b_text": "Die mit der Verwaltung und Geschäftsführung der Finanzmarktinfrastruktur betrauten Personen müssen zudem einen guten Ruf geniessen und die für die Funktion erforderlichen fachlichen Qualifikationen aufweisen"
+},
+{
+"a": "BankV 12/3",
+"b": "FinfraV 9/4",
+"ratio": 0.957,
+"diff": [
+[
+"B",
+"Fin"
+],
+[
+"",
+"zmar"
+],
+[
+"",
+"tinfrastruktur"
+]
+],
+"a_text": "Die interne Dokumentation der Bank über die Beschlussfassung und Überwachung der mit Risiko verbundenen Geschäfte ist so auszugestalten, dass sie der Prüfgesellschaft erlaubt, sich ein zuverlässiges Urteil über die Geschäftstätigkeit zu bilden",
+"b_text": "Die interne Dokumentation der Finanzmarktinfrastruktur über die Beschlussfassung und Überwachung der mit Risiko verbundenen Geschäfte ist so auszugestalten, dass sie der Prüfgesellschaft erlaubt, sich ein zuverlässiges Urteil über die Geschäftstätigkeit zu bilden"
+},
+{
+"a": "BankG 37e/1",
+"b": "KAG 138b/1",
+"ratio": 0.954,
+"diff": [
+[
+"",
+"innen oder Konkursliquidator"
+],
+[
+"b",
+"di"
+],
+[
+"id",
+"s"
+]
+],
+"a_text": "Sind sämtliche Aktiven verwertet und alle die Feststellung der Aktiv- und Passiv-masse betreffenden Prozesse erledigt, so erstellen die Konkursliquidatoren die abschliessende Verteilungsliste sowie die Schlussrechnung und unterbreiten beide der FINMA zur Genehmigung. Prozesse aus Abtretung von Rechtsansprüchen nach Artikel 260 SchKG bleiben unberücksichtigt",
+"b_text": "Sind sämtliche Aktiven verwertet und alle die Feststellung der Aktiv- und Passiv-masse betreffenden Prozesse erledigt, so erstellen die Konkursliquidatorinnen oder Konkursliquidatoren die abschliessende Verteilungsliste sowie die Schlussrechnung und unterbreiten diese der FINMA zur Genehmigung. Prozesse aus Abtretung von Rechtsansprüchen nach Artikel 260 SchKG bleiben unberücksichtigt"
+},
+{
+"a": "KKV 72/1/c",
+"b": "KKV-FINMA 45/2/b",
+"ratio": 0.954,
+"diff": [
+[
+"s",
+"Aktien, d"
+]
+],
+"a_text": "sie an einer Börse oder an einem anderen geregelten, dem Publikum offen stehenden Markt gehandelt werden",
+"b_text": "Aktien, die an einer Börse oder an einem anderen geregelten, dem Publikum offen stehenden Markt gehandelt werden"
+},
+{
+"a": "FINIG 10/2",
+"b": "FinfraV 7/2",
+"ratio": 0.95,
+"diff": [
+[
+"s",
+"r"
+],
+[
+"",
+"markt"
+],
+[
+"",
+"fra"
+],
+[
+"i",
+"ruk"
+],
+[
+"ts",
+"r"
+]
+],
+"a_text": "Die mit der Geschäftsführung des Finanzinstituts betrauten Personen müssen an einem Ort Wohnsitz haben, von dem aus sie die Geschäftsführung tatsächlich ausüben können",
+"b_text": "Die mit der Geschäftsführung der Finanzmarktinfrastruktur betrauten Personen müssen an einem Ort Wohnsitz haben, von dem aus sie die Geschäftsführung tatsächlich ausüben können"
+},
+{
+"a": "FINMAG 32/2",
+"b": "KAG 133/4",
+"ratio": 0.949,
+"diff": [
+[
+" oder vornehmen lassen",
+""
+]
+],
+"a_text": "Wird eine vollstreckbare Verfügung der FINMA nach vorgängiger Mahnung innert der angesetzten Frist nicht befolgt, so kann die FINMA auf Kosten der säumigen Partei die angeordnete Handlung selber vornehmen oder vornehmen lassen",
+"b_text": "Wird eine vollstreckbare Verfügung der FINMA nach vorgängiger Mahnung innert der angesetzten Frist nicht befolgt, so kann die FINMA auf Kosten der säumigen Partei die angeordnete Handlung selber vornehmen"
+},
+{
+"a": "KKV 126zduodecies/1",
+"b": "FINMA-PV 9/1",
+"ratio": 0.949,
+"diff": [
+[
+" über die ergänzende Prüfung",
+""
+]
+],
+"a_text": "Der Prüfbericht über die ergänzende Prüfung muss die Resultate der Prüfung umfassend, eindeutig und objektiv darstellen. Die leitende Prüferin oder der leitende Prüfer sowie eine weitere Prüferin oder ein weiterer Prüfer mit Zeichnungsberechtigung bestätigen dies mit ihren Unterschriften",
+"b_text": "Der Prüfbericht muss die Resultate der Prüfung umfassend, eindeutig und objektiv darstellen. Die leitende Prüferin oder der leitende Prüfer sowie eine weitere Prüferin oder ein weiterer Prüfer mit Zeichnungsberechtigung bestätigen dies mit ihren Unterschriften"
+},
+{
+"a": "KKV 20/3",
+"b": "FINIV 27/3",
+"ratio": 0.948,
+"diff": [
+[
+"",
+"an das Min"
+],
+[
+"m K",
+"stk"
+],
+[
+"zu",
+"an"
+]
+],
+"a_text": "Die Kapitalkonten und die Guthaben der unbeschränkt haftenden Gesellschafterinnen und Gesellschafter können nur dem Kapital zugerechnet werden, sofern aus einer Erklärung hervorgeht, dass",
+"b_text": "Die Kapitalkonten und die Guthaben der unbeschränkt haftenden Gesellschafterinnen und Gesellschafter können nur an das Mindestkapital angerechnet werden, sofern aus einer Erklärung hervorgeht, dass"
+},
+{
+"a": "KKV 20/3",
+"b": "FINIV 42/4",
+"ratio": 0.948,
+"diff": [
+[
+"",
+"an das Min"
+],
+[
+"m K",
+"stk"
+],
+[
+"zu",
+"an"
+]
+],
+"a_text": "Die Kapitalkonten und die Guthaben der unbeschränkt haftenden Gesellschafterinnen und Gesellschafter können nur dem Kapital zugerechnet werden, sofern aus einer Erklärung hervorgeht, dass",
+"b_text": "Die Kapitalkonten und die Guthaben der unbeschränkt haftenden Gesellschafterinnen und Gesellschafter können nur an das Mindestkapital angerechnet werden, sofern aus einer Erklärung hervorgeht, dass"
+},
+{
+"a": "GwV 22d/1",
+"b": "AOV 15/1",
+"ratio": 0.947,
+"diff": [
+[
+"den ",
+""
+],
+[
+"n",
+""
+],
+[
+"22b und 22c",
+"14"
+]
+],
+"a_text": "Weiterbildungen nach den Artikeln 22b und 22c, einschliesslich solcher unter Nutzung neuer Informationstechnologien und Fernkurse, müssen mindestens folgende Kriterien erfüllen",
+"b_text": "Weiterbildungen nach Artikel 14, einschliesslich solcher unter Nutzung neuer Informationstechnologien und Fernkurse, müssen mindestens folgende Kriterien erfüllen"
+},
+{
+"a": "FINMAG 35/3",
+"b": "StGB 70/5",
+"ratio": 0.945,
+"diff": [
+[
+"",
+"as Ger"
+],
+[
+"e FINMA",
+"cht"
+]
+],
+"a_text": "Lässt sich der Umfang der einzuziehenden Vermögenswerte nicht oder nur mit unverhältnismässigem Aufwand ermitteln, so kann die FINMA ihn schätzen",
+"b_text": "Lässt sich der Umfang der einzuziehenden Vermögenswerte nicht oder nur mit unverhältnismässigem Aufwand ermitteln, so kann das Gericht ihn schätzen"
+},
+{
+"a": "FinfraV 37/4/a",
+"b": "FINIV 75/4/a",
+"ratio": 0.945,
+"diff": [
+[
+"",
+" oder DLT-Handelssystem"
+],
+[
+"",
+" oder DLT-Handelssystem"
+]
+],
+"a_text": "Geschäfte in Effekten, die an einem Handelsplatz in der Schweiz zum Handel zugelassen sind, und in daraus abgeleiteten Derivaten, sofern dem Handelsplatz die zu meldenden Tatsachen gestützt auf eine Vereinbarung nach Artikel 32 Absatz 3 FinfraG oder im Rahmen eines Informationsaustausches zwischen der FINMA und der zuständigen ausländischen Aufsichtsbehörde regelmässig mitgeteilt werden, wenn",
+"b_text": "Geschäfte in Effekten, die an einem Handelsplatz oder DLT-Handelssystem in der Schweiz zum Handel zugelassen sind, und in daraus abgeleiteten Derivaten, sofern dem Handelsplatz oder DLT-Handelssystem die zu meldenden Tatsachen gestützt auf eine Vereinbarung nach Artikel 32 Absatz 3 FinfraG oder im Rahmen eines Informationsaustausches zwischen der FINMA und der zuständigen ausländischen Aufsichtsbehörde regelmässig mitgeteilt werden, wenn"
+},
+{
+"a": "GwV 22a/3",
+"b": "AOV 13/3",
+"ratio": 0.945,
+"diff": [
+[
+"na",
+"im Berei"
+],
+[
+"",
+"der "
+],
+[
+"",
+"ufsichtso"
+],
+[
+"",
+"ganisa"
+],
+[
+"k",
+"on"
+],
+[
+"l 24a GwG",
+"n"
+]
+],
+"a_text": "Eine Prüfgesellschaft ist für die Haftungsrisiken ausreichend versichert, wenn sie zur Deckung ihrer Haftpflicht aus Prüfungen nach Artikel 24a GwG über eine Versicherung für Vermögensschäden oder über eine gleichwertige finanzielle Sicherheit verfügt. Die Deckungssumme, die für alle Schadenfälle eines Jahres zur Verfügung steht, muss mindestens 250 000 Franken betragen",
+"b_text": "Eine Prüfgesellschaft ist für die Haftungsrisiken ausreichend versichert, wenn sie zur Deckung ihrer Haftpflicht aus Prüfungen im Bereich der Aufsichtsorganisationen über eine Versicherung für Vermögensschäden oder über eine gleichwertige finanzielle Sicherheit verfügt. Die Deckungssumme, die für alle Schadenfälle eines Jahres zur Verfügung steht, muss mindestens 250 000 Franken betragen"
+},
+{
+"a": "FINIG 39a/6",
+"b": "KAG 118j/5",
+"ratio": 0.943,
+"diff": [
+[
+"a",
+"ö"
+],
+[
+"",
+"ne"
+],
+[
+"",
+"ie Änd"
+],
+[
+" Vollz",
+""
+],
+[
+"",
+"n"
+],
+[
+"",
+"en"
+]
+],
+"a_text": "Dauert die vertragliche oder reglementarische Kündigungsfrist länger als 30 Tage, so kann der Vollzug früher als nach Absatz 5 erfolgen, wenn sämtliche Anlegerinnen und Anleger schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, zustimmen, frühestens aber 30 Tage nach der Publikation nach Absatz 3 oder der Information nach Absatz 4",
+"b_text": "Dauert die vertragliche oder reglementarische Kündigungsfrist länger als 30 Tage, so können die Änderungen früher als nach Absatz 4 in Kraft treten, wenn sämtliche Anlegerinnen und Anleger schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, zustimmen, frühestens aber 30 Tage nach der Publikation nach Absatz 2 oder der Information nach Absatz 3"
+},
+{
+"a": "FINIV 77/3",
+"b": "ABV-FINMA 5",
+"ratio": 0.942,
+"diff": [
+[
+"as",
+"ie"
+],
+[
+"Fin",
+"B"
+],
+[
+"zinstitut",
+"k"
+],
+[
+"m",
+"r"
+]
+],
+"a_text": "Das ausländische Finanzinstitut darf die Zweigniederlassung erst zur Eintragung ins Handelsregister anmelden, wenn ihm die FINMA die Bewilligung zu ihrer Errichtung erteilt hat",
+"b_text": "Die ausländische Bank darf die Zweigniederlassung erst zur Eintragung ins Handelsregister anmelden, wenn ihr die FINMA die Bewilligung zu ihrer Errichtung erteilt hat"
+},
+{
+"a": "FinfraV 16/1",
+"b": "FINIV 18/1",
+"ratio": 0.942,
+"diff": [
+[
+"e",
+""
+],
+[
+"mark",
+"ins"
+],
+[
+"nfrastruk",
+""
+],
+[
+"r",
+"t"
+],
+[
+"",
+"e"
+],
+[
+"ie",
+""
+]
+],
+"a_text": "Die Meldung, die eine Finanzmarktinfrastruktur der FINMA machen muss, bevor sie im Ausland tätig wird, muss alle zur Beurteilung der Tätigkeit nötigen Angaben und Unterlagen enthalten, namentlich",
+"b_text": "Die Meldung, die ein Finanzinstitut der FINMA machen muss, bevor es im Ausland tätig wird, muss alle zur Beurteilung der Tätigkeit nötigen Angaben und Unterlagen enthalten, namentlich"
+},
+{
+"a": "FinfraV 12/2/g",
+"b": "FINMA-GebV 19a/1/f",
+"ratio": 0.941,
+"diff": [
+[
+"bei",
+"für"
+],
+[
+"n",
+""
+],
+[
+"",
+"e kein"
+]
+],
+"a_text": "bei DLT-Handelssystemen, die Dienstleistungen nach Artikel 73a Absatz 1 Buchstabe b oder c FinfraG erbringen",
+"b_text": "für DLT-Handelssysteme, die keine Dienstleistungen nach Artikel 73a Absatz 1 Buchstabe b oder c FinfraG erbringen"
+},
+{
+"a": "KAG 120/3",
+"b": "KKV 129",
+"ratio": 0.941,
+"diff": [
+[
+"",
+"i"
+],
+[
+"r",
+""
+],
+[
+"Bundesrat",
+"FINMA"
+],
+[
+"",
+" im Einzelfall"
+]
+],
+"a_text": "Der Bundesrat kann für ausländische kollektive Anlagen ein vereinfachtes und beschleunigtes Genehmigungsverfahren vorsehen, sofern solche Anlagen bereits von einer ausländischen Aufsichtsbehörde genehmigt wurden und das Gegenrecht gewährleistet ist",
+"b_text": "Die FINMA kann im Einzelfall für ausländische kollektive Anlagen ein vereinfachtes und beschleunigtes Genehmigungsverfahren vorsehen, sofern solche Anlagen bereits von einer ausländischen Aufsichtsbehörde genehmigt wurden und das Gegenrecht gewährleistet ist"
+},
+{
+"a": "FinfraV 37/3",
+"b": "FINIV 75/3",
+"ratio": 0.94,
+"diff": [
+[
+"D",
+"S"
+],
+[
+" Meldepflicht",
+""
+]
+],
+"a_text": "Die Meldepflicht gilt sowohl für Geschäfte, die auf eigene Rechnung, als auch auf Rechnung der Kundinnen und Kunden getätigt werden",
+"b_text": "Sie gilt sowohl für Geschäfte, die auf eigene Rechnung, als auch auf Rechnung der Kundinnen und Kunden getätigt werden"
+},
+{
+"a": "FINIV 79/1",
+"b": "ABV-FINMA 8/1",
+"ratio": 0.938,
+"diff": [
+[
+"",
+"Die "
+],
+[
+"en",
+""
+],
+[
+"ö",
+"a"
+],
+[
+"ne",
+""
+],
+[
+"as",
+"ie"
+],
+[
+"Fin",
+"B"
+]
+],
+"a_text": "Zweigniederlassungen können ihre Jahresrechnungen und Zwischenabschlüsse nach den Vorschriften erstellen, die auf das ausländische Finanzinstitut Anwendung finden, soweit sie den internationalen Standards zur Rechnungslegung genügen",
+"b_text": "Die Zweigniederlassung kann ihre Jahresrechnungen und Zwischenabschlüsse nach den Vorschriften erstellen, die auf die ausländische Bank Anwendung finden, soweit sie den internationalen Standards zur Rechnungslegung genügen"
+},
+{
+"a": "FINMAG 43e/2",
+"b": "FINIG 11/2",
+"ratio": 0.937,
+"diff": [
+[
+"der ",
+""
+],
+[
+"",
+" des Finanzinstituts"
+]
+],
+"a_text": "Die mit der Verwaltung und der Geschäftsführung betrauten Personen müssen zudem einen guten Ruf geniessen und die für die Funktion erforderlichen fachlichen Qualifikationen aufweisen",
+"b_text": "Die mit der Verwaltung und Geschäftsführung des Finanzinstituts betrauten Personen müssen zudem einen guten Ruf geniessen und die für die Funktion erforderlichen fachlichen Qualifikationen aufweisen"
+},
+{
+"a": "BankV 14c/2",
+"b": "FINIG 10/2",
+"ratio": 0.936,
+"diff": [
+[
+"",
+" des Finanzinstituts"
+]
+],
+"a_text": "Die mit der Geschäftsführung betrauten Personen müssen an einem Ort Wohnsitz haben, von dem aus sie die Geschäftsführung tatsächlich ausüben können",
+"b_text": "Die mit der Geschäftsführung des Finanzinstituts betrauten Personen müssen an einem Ort Wohnsitz haben, von dem aus sie die Geschäftsführung tatsächlich ausüben können"
+},
+{
+"a": "FINIG 11/5",
+"b": "FinfraG 9/5",
+"ratio": 0.935,
+"diff": [
+[
+"",
+"r nach schweizerische"
+],
+[
+"",
+" Recht organisierten"
+],
+[
+"",
+"markt"
+],
+[
+"",
+"fra"
+],
+[
+"i",
+"ruk"
+],
+[
+"t",
+"r"
+]
+],
+"a_text": "Jede Person hat der FINMA Meldung zu erstatten, bevor sie direkt oder indirekt eine qualifizierte Beteiligung nach Absatz 4 an einem Finanzinstitut erwirbt oder veräussert. Diese Meldepflicht besteht auch, wenn eine qualifizierte Beteiligung so vergrössert oder verkleinert wird, dass die Schwellen von 20, 33 oder 50 Prozent des Kapitals oder der Stimmen erreicht, über- oder unterschritten werden",
+"b_text": "Jede Person hat der FINMA Meldung zu erstatten, bevor sie direkt oder indirekt eine qualifizierte Beteiligung nach Absatz 4 an einer nach schweizerischem Recht organisierten Finanzmarktinfrastruktur erwirbt oder veräussert. Diese Meldepflicht besteht auch, wenn eine qualifizierte Beteiligung so vergrössert oder verkleinert wird, dass die Schwellen von 20, 33 oder 50 Prozent des Kapitals oder der Stimmen erreicht, über- oder unterschritten werden"
+},
+{
+"a": "KKV 20/4",
+"b": "FINIV 45/4",
+"ratio": 0.935,
+"diff": [
+[
+"",
+"einer "
+],
+[
+"r",
+"n"
+],
+[
+"ein",
+"d"
+],
+[
+" zugelassenen",
+""
+]
+],
+"a_text": "Die Erklärung nach Absatz 3 ist unwiderruflich. Sie ist schriftlich oder in anderer Form, die den Nachweis durch Text ermöglicht, abzugeben und bei einer zugelassenen Prüfgesellschaft zu hinterlegen",
+"b_text": "Die Erklärung nach Absatz 3 ist unwiderruflich. Sie ist schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, abzugeben und bei der Prüfgesellschaft zu hinterlegen"
+},
+{
+"a": "FINIG 53/a/1",
+"b": "ABV-FINMA 4/1/a",
+"ratio": 0.934,
+"diff": [
+[
+"",
+"die ausländische Bank "
+]
+],
+"a_text": "hinreichend organisiert ist und über genügend finanzielle Mittel und qualifiziertes Personal verfügt, um in der Schweiz eine Zweigniederlassung zu betreiben",
+"b_text": "die ausländische Bank hinreichend organisiert ist und über genügend finanzielle Mittel und qualifiziertes Personal verfügt, um in der Schweiz eine Zweigniederlassung zu betreiben"
+},
+{
+"a": "FINIV 79/2/b/2",
+"b": "ABV-FINMA 8/2/b/2",
+"ratio": 0.934,
+"diff": [
+[
+"as",
+"ie"
+],
+[
+"Fin",
+"B"
+],
+[
+"zinstitut",
+"k"
+]
+],
+"a_text": "anzunehmen ist, dass das ausländische Finanzinstitut rechtlich verpflichtet oder faktisch gezwungen ist, einem solchen Unternehmen beizustehen",
+"b_text": "anzunehmen ist, dass die ausländische Bank rechtlich verpflichtet oder faktisch gezwungen ist, einem solchen Unternehmen beizustehen"
+},
+{
+"a": "FinfraV 36/2",
+"b": "FINIV 74/2",
+"ratio": 0.934,
+"diff": [
+[
+"",
+"oder DLT-Handelssystem "
+]
+],
+"a_text": "Die Aufzeichnungspflicht gilt auch für Aufträge und Geschäfte in Derivaten, die aus Effekten abgeleitet werden, die an einem Handelsplatz zum Handel zugelassen sind",
+"b_text": "Die Aufzeichnungspflicht gilt auch für Aufträge und Geschäfte in Derivaten, die aus Effekten abgeleitet werden, die an einem Handelsplatz oder DLT-Handelssystem zum Handel zugelassen sind"
+},
+{
+"a": "FINIG 33/3",
+"b": "KAG 51/3",
+"ratio": 0.931,
+"diff": [
+[
+"Fondsleitung",
+"SICAV"
+]
+],
+"a_text": "Die geschäftsführenden Personen der Fondsleitung und der Depotbank müssen von der jeweils anderen Gesellschaft unabhängig sein",
+"b_text": "Die geschäftsführenden Personen der SICAV und der Depotbank müssen von der jeweils anderen Gesellschaft unabhängig sein"
+},
+{
+"a": "FinfraV 13/2",
+"b": "FINIV 69/2",
+"ratio": 0.931,
+"diff": [
+[
+"",
+" W"
+],
+[
+" F",
+"rtpap"
+],
+[
+"n",
+"erh"
+],
+[
+"nzmarktinfra",
+"u"
+],
+[
+"truktur",
+""
+]
+],
+"a_text": "Bei Sacheinlagegründungen sind der Wert der eingebrachten Aktiven und der Umfang der Passiven durch eine zugelassene Prüfgesellschaft zu überprüfen. Dies gilt auch bei der Umwandlung eines bestehenden Unternehmens in eine Finanzmarktinfrastruktur",
+"b_text": "Bei Sacheinlagegründungen sind der Wert der eingebrachten Aktiven und der Umfang der Passiven durch eine zugelassene Prüfgesellschaft zu überprüfen. Dies gilt auch bei der Umwandlung eines bestehenden Unternehmens in ein Wertpapierhaus"
+},
+{
+"a": "KKV 126zundecies/1",
+"b": "KKV-FINMA 115/2",
+"ratio": 0.931,
+"diff": [
+[
+"mu",
+"er"
+],
+[
+"s",
+"tattet"
+],
+[
+"",
+"i"
+],
+[
+"n",
+""
+],
+[
+"",
+"e"
+],
+[
+"s",
+"r"
+]
+],
+"a_text": "Die Prüfgesellschaft muss den Kurzbericht rechtzeitig vor Publikation des Jahresberichts erstatten. Er ist von der zuständigen leitenden Prüferin oder dem zuständigen leitenden Prüfer und einer oder einem weiteren zeichnungsberechtigten Mitarbeitenden der Prüfgesellschaft zu unterzeichnen",
+"b_text": "Die Prüfgesellschaft erstattet die Kurzberichte rechtzeitig vor Publikation der Jahresberichte. Sie sind von der zuständigen leitenden Prüferin oder vom zuständigen leitenden Prüfer und einer oder einem weiteren zeichnungsberechtigten Mitarbeitenden der Prüfgesellschaft zu unterzeichnen"
+},
+{
+"a": "BankV 7b",
+"b": "FINIV 82/1",
+"ratio": 0.93,
+"diff": [
+[
+"r",
+"s"
+],
+[
+"B",
+"Fin"
+],
+[
+"k",
+"zinstituts"
+]
+],
+"a_text": "Die Vertretung einer ausländischen Bank, die Finanzdienstleistungen nach Artikel 3 Buchstabe c FIDLEG erbringt, muss",
+"b_text": "Die Vertretung eines ausländischen Finanzinstituts, die Finanzdienstleistungen nach Artikel 3 Buchstabe c FIDLEG erbringt, muss"
+},
+{
+"a": "FINIV 78/2",
+"b": "ABV-FINMA 6/2",
+"ratio": 0.93,
+"diff": [
+[
+"FINI",
+"Bank"
+],
+[
+"",
+", der BankV"
+]
+],
+"a_text": "Diese Zweigniederlassungen müssen die Voraussetzungen des FINIG und dieser Verordnung gemeinsam erfüllen. Es genügt ein Prüfbericht",
+"b_text": "Diese Zweigniederlassungen müssen die Voraussetzungen des BankG, der BankV und dieser Verordnung gemeinsam erfüllen. Es genügt ein Prüfbericht"
+},
+{
+"a": "BankV 9/1",
+"b": "FinfraV 6/1",
+"ratio": 0.929,
+"diff": [
+[
+"B",
+"Fin"
+],
+[
+"",
+"zmar"
+],
+[
+"",
+"tinfrastruktur"
+]
+],
+"a_text": "Die Bank muss ihren Geschäftsbereich in den Statuten, den Gesellschaftsverträgen oder den Reglementen sachlich und geografisch genau umschreiben",
+"b_text": "Die Finanzmarktinfrastruktur muss ihren Geschäftsbereich in den Statuten, den Gesellschaftsverträgen oder den Reglementen sachlich und geografisch genau umschreiben"
+},
+{
+"a": "BankG 34/1",
+"b": "KAG 138/1",
+"ratio": 0.928,
+"diff": [
+[
+"r",
+"s"
+],
+[
+"liquidation",
+"es"
+]
+],
+"a_text": "Die Anordnung der Konkursliquidation hat die Wirkungen einer Konkurseröffnung nach den Artikeln 197-220 SchKG",
+"b_text": "Die Anordnung des Konkurses hat die Wirkungen einer Konkurseröffnung nach den Artikeln 197-220 SchKG"
+},
+{
+"a": "GwV-FINMA 75/1/a",
+"b": "FINIV 26/2/a",
+"ratio": 0.928,
+"diff": [
+[
+"der Finanzintermediär ",
+""
+]
+],
+"a_text": "der Finanzintermediär eine Unternehmensgrösse von fünf oder weniger Vollzeitstellen oder einen jährlichen Bruttoertrag von weniger als 2 Millionen Franken aufweist",
+"b_text": "eine Unternehmensgrösse von fünf oder weniger Vollzeitstellen oder einen jährlichen Bruttoertrag von weniger als 2 Millionen Franken aufweist"
+},
+{
+"a": "FinfraV 37/2",
+"b": "FINIV 75/2",
+"ratio": 0.926,
+"diff": [
+[
+"",
+"oder DLT-Handelssystem "
+]
+],
+"a_text": "Die Meldepflicht gilt auch für Geschäfte in Derivaten, die aus Effekten abgeleitet werden, die an einem Handelsplatz zum Handel zugelassen sind",
+"b_text": "Die Meldepflicht gilt auch für Geschäfte in Derivaten, die aus Effekten abgeleitet werden, die an einem Handelsplatz oder DLT-Handelssystem zum Handel zugelassen sind"
+},
+{
+"a": "KKV 20/3/a",
+"b": "FINIV 29/3/a",
+"ratio": 0.926,
+"diff": [
+[
+"s",
+"d"
+],
+[
+"",
+" Darlehen"
+],
+[
+"d",
+"ein"
+],
+[
+"d",
+"ein"
+],
+[
+"d",
+"ein"
+]
+],
+"a_text": "sie im Falle der Liquidation, des Konkurses oder des Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen",
+"b_text": "die Darlehen im Falle einer Liquidation, eines Konkurses oder eines Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen"
+},
+{
+"a": "KKV 20/3/a",
+"b": "FINIV 45/3/a",
+"ratio": 0.926,
+"diff": [
+[
+"s",
+"d"
+],
+[
+"",
+" Darlehen"
+],
+[
+"d",
+"ein"
+],
+[
+"d",
+"ein"
+],
+[
+"d",
+"ein"
+]
+],
+"a_text": "sie im Falle der Liquidation, des Konkurses oder des Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen",
+"b_text": "die Darlehen im Falle einer Liquidation, eines Konkurses oder eines Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen"
+},
+{
+"a": "KKV 20/3/a",
+"b": "FINIV 60/2/a",
+"ratio": 0.926,
+"diff": [
+[
+"s",
+"d"
+],
+[
+"",
+" Darlehen"
+],
+[
+"d",
+"ein"
+],
+[
+"d",
+"ein"
+],
+[
+"d",
+"ein"
+]
+],
+"a_text": "sie im Falle der Liquidation, des Konkurses oder des Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen",
+"b_text": "die Darlehen im Falle einer Liquidation, eines Konkurses oder eines Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen"
+},
+{
+"a": "ERV 124/4",
+"b": "LiqV 20/2",
+"ratio": 0.925,
+"diff": [
+[
+"en, die zwar systemrelevante Funktionen ausüb",
+""
+],
+[
+" aber",
+""
+]
+],
+"a_text": "Die FINMA kann Einheiten, die zwar systemrelevante Funktionen ausüben, deren direkter Anteil an den inländischen systemrelevanten Funktionen der Finanzgruppe insgesamt fünf Prozent aber nicht übersteigt oder deren Bedeutung für die Fortführung der inländischen systemrelevanten Funktionen der Finanzgruppe auf andere Weise gering ist, im Einzelfall ausnehmen",
+"b_text": "Die FINMA kann Einheiten, deren direkter Anteil an den inländischen systemrelevanten Funktionen der Finanzgruppe insgesamt fünf Prozent nicht übersteigt oder deren Bedeutung für die Fortführung der inländischen systemrelevanten Funktionen der Finanzgruppe auf andere Weise gering ist, im Einzelfall ausnehmen"
+},
+{
+"a": "BankG 47/5",
+"b": "StGB 321ter/5",
+"ratio": 0.924,
+"diff": [
+[
+"",
+" Artikel 179octies sowie"
+]
+],
+"a_text": "Vorbehalten bleiben die eidgenössischen und kantonalen Bestimmungen über die Zeugnispflicht und über die Auskunftspflicht gegenüber einer Behörde",
+"b_text": "Vorbehalten bleiben Artikel 179octies sowie die eidgenössischen und kantonalen Bestimmungen über die Zeugnispflicht und über die Auskunftspflicht gegenüber einer Behörde"
+},
+{
+"a": "FINIG 69/5",
+"b": "StGB 321ter/5",
+"ratio": 0.924,
+"diff": [
+[
+"",
+" Artikel 179octies sowie"
+]
+],
+"a_text": "Vorbehalten bleiben die eidgenössischen und kantonalen Bestimmungen über die Zeugnispflicht und über die Auskunftspflicht gegenüber einer Behörde",
+"b_text": "Vorbehalten bleiben Artikel 179octies sowie die eidgenössischen und kantonalen Bestimmungen über die Zeugnispflicht und über die Auskunftspflicht gegenüber einer Behörde"
+},
+{
+"a": "FinfraG 147/5",
+"b": "StGB 321ter/5",
+"ratio": 0.924,
+"diff": [
+[
+"",
+" Artikel 179octies sowie"
+]
+],
+"a_text": "Vorbehalten bleiben die eidgenössischen und kantonalen Bestimmungen über die Zeugnispflicht und über die Auskunftspflicht gegenüber einer Behörde",
+"b_text": "Vorbehalten bleiben Artikel 179octies sowie die eidgenössischen und kantonalen Bestimmungen über die Zeugnispflicht und über die Auskunftspflicht gegenüber einer Behörde"
+},
+{
+"a": "BankV 8/1/a/1",
+"b": "FINIV 13/1/a/1",
+"ratio": 0.923,
+"diff": [
+[
+"",
+" am Finanzinstitut oder"
+]
+],
+"a_text": "Angaben über Nationalität, Wohnsitz, qualifizierte Beteiligungen an anderen Gesellschaften und hängige Gerichts- und Verwaltungsverfahren",
+"b_text": "Angaben über Nationalität, Wohnsitz, qualifizierte Beteiligungen am Finanzinstitut oder an anderen Gesellschaften und hängige Gerichts- und Verwaltungsverfahren"
+},
+{
+"a": "FIDLEV 34/2/a",
+"b": "FINIV 13/1/a/1",
+"ratio": 0.923,
+"diff": [
+[
+"",
+" am Finanzinstitut oder"
+]
+],
+"a_text": "Angaben über Nationalität, Wohnsitz, qualifizierte Beteiligungen an anderen Gesellschaften und hängige Gerichts- und Verwaltungsverfahren",
+"b_text": "Angaben über Nationalität, Wohnsitz, qualifizierte Beteiligungen am Finanzinstitut oder an anderen Gesellschaften und hängige Gerichts- und Verwaltungsverfahren"
+},
+{
+"a": "FinfraV 10/1/a/1",
+"b": "FINIV 13/1/a/1",
+"ratio": 0.923,
+"diff": [
+[
+"",
+" am Finanzinstitut oder"
+]
+],
+"a_text": "Angaben über Nationalität, Wohnsitz, qualifizierte Beteiligungen an anderen Gesellschaften und hängige Gerichts- und Verwaltungsverfahren",
+"b_text": "Angaben über Nationalität, Wohnsitz, qualifizierte Beteiligungen am Finanzinstitut oder an anderen Gesellschaften und hängige Gerichts- und Verwaltungsverfahren"
+},
+{
+"a": "GwV 7/1/c",
+"b": "FinfraV 58b/1/c",
+"ratio": 0.921,
+"diff": [
+[
+"V",
+"DLT-Eff"
+],
+[
+"rmög",
+"kt"
+],
+[
+"swerte",
+""
+]
+],
+"a_text": "unbefristete Verfügungsmacht über fremde Vermögenswerte hat, die zu einem beliebigen Zeitpunkt 5 Millionen Franken überschreiten",
+"b_text": "unbefristete Verfügungsmacht über fremde DLT-Effekten hat, die zu einem beliebigen Zeitpunkt 5 Millionen Franken überschreiten"
+},
+{
+"a": "BankG 18/1",
+"b": "PfG 38a/1",
+"ratio": 0.919,
+"diff": [
+[
+"B",
+"Pf"
+],
+[
+"k",
+"dbriefz"
+],
+[
+", Fin",
+"tr"
+],
+[
+"nzgrupp",
+"l"
+],
+[
+" und Finanzkonglomerate",
+""
+]
+],
+"a_text": "Die Banken, Finanzgruppen und Finanzkonglomerate haben eine von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9a Absatz 1 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005 zugelassene Prüfgesellschaft mit einer Prüfung nach Artikel 24 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007 zu beauftragen",
+"b_text": "Die Pfandbriefzentralen haben eine von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9a Absatz 1 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005 zugelassene Prüfgesellschaft mit einer Prüfung nach Artikel 24 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007 zu beauftragen"
+},
+{
+"a": "FINIV 27/3/a",
+"b": "KreV-FINMA 129/a",
+"ratio": 0.919,
+"diff": [
+[
+"sie ",
+""
+],
+[
+"e",
+""
+],
+[
+"ein",
+"d"
+],
+[
+"ein",
+"d"
+],
+[
+"ein",
+"d"
+],
+[
+"f",
+"tr"
+]
+],
+"a_text": "sie im Falle einer Liquidation, eines Konkurses oder eines Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen",
+"b_text": "im Fall der Liquidation, des Konkurses oder des Nachlassvertrages den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen"
+},
+{
+"a": "FINIV 42/4/a",
+"b": "KreV-FINMA 129/a",
+"ratio": 0.919,
+"diff": [
+[
+"sie ",
+""
+],
+[
+"e",
+""
+],
+[
+"ein",
+"d"
+],
+[
+"ein",
+"d"
+],
+[
+"ein",
+"d"
+],
+[
+"f",
+"tr"
+]
+],
+"a_text": "sie im Falle einer Liquidation, eines Konkurses oder eines Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen",
+"b_text": "im Fall der Liquidation, des Konkurses oder des Nachlassvertrages den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen"
+},
+{
+"a": "FINIV 69/4/a",
+"b": "KreV-FINMA 129/a",
+"ratio": 0.919,
+"diff": [
+[
+"sie ",
+""
+],
+[
+"e",
+""
+],
+[
+"ein",
+"d"
+],
+[
+"ein",
+"d"
+],
+[
+"ein",
+"d"
+],
+[
+"f",
+"tr"
+]
+],
+"a_text": "sie im Falle einer Liquidation, eines Konkurses oder eines Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen",
+"b_text": "im Fall der Liquidation, des Konkurses oder des Nachlassvertrages den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen"
+},
+{
+"a": "BankG 1b/3/b",
+"b": "FINIG 21/1",
+"ratio": 0.915,
+"diff": [
+[
+"",
+"Vermögensverwalter und Trustees müssen "
+]
+],
+"a_text": "über ein angemessen ausgestattetes Risikomanagement und eine wirksame interne Kontrolle verfügen, die unter anderem die Einhaltung der rechtlichen und unternehmensinternen Vorschriften gewährleistet (Compliance)",
+"b_text": "Vermögensverwalter und Trustees müssen über ein angemessen ausgestattetes Risikomanagement und eine wirksame interne Kontrolle verfügen, die unter anderem die Einhaltung der rechtlichen und unternehmensinternen Vorschriften gewährleistet (Compliance)"
+},
+{
+"a": "FINMAG 43e/2",
+"b": "FinfraG 9/2",
+"ratio": 0.915,
+"diff": [
+[
+"der ",
+""
+],
+[
+"",
+" der Finanzmarktinfrastruktur"
+]
+],
+"a_text": "Die mit der Verwaltung und der Geschäftsführung betrauten Personen müssen zudem einen guten Ruf geniessen und die für die Funktion erforderlichen fachlichen Qualifikationen aufweisen",
+"b_text": "Die mit der Verwaltung und Geschäftsführung der Finanzmarktinfrastruktur betrauten Personen müssen zudem einen guten Ruf geniessen und die für die Funktion erforderlichen fachlichen Qualifikationen aufweisen"
+},
+{
+"a": "GwG 14/2/d",
+"b": "KAG 14/1/b",
+"ratio": 0.913,
+"diff": [
+[
+" an ihnen",
+""
+],
+[
+" gewährleisten, dass",
+""
+]
+],
+"a_text": "die an ihnen qualifiziert Beteiligten einen guten Ruf geniessen und gewährleisten, dass sich ihr Einfluss nicht zum Schaden einer umsichtigen und soliden Geschäftstätigkeit auswirkt",
+"b_text": "die qualifiziert Beteiligten einen guten Ruf geniessen und sich ihr Einfluss nicht zum Schaden einer umsichtigen und soliden Geschäftstätigkeit auswirkt"
+},
+{
+"a": "FINIV 80/3",
+"b": "ABV-FINMA 10/2",
+"ratio": 0.911,
+"diff": [
+[
+"d",
+"e"
+],
+[
+"",
+"n"
+],
+[
+"",
+"an "
+],
+[
+"",
+"i"
+],
+[
+"r",
+"jenige"
+],
+[
+"s",
+"r"
+]
+],
+"a_text": "Die Zweigniederlassung übermittelt die Kopie des Prüfberichts der Stelle des ausländischen Finanzinstituts, die für die Geschäftstätigkeit der Zweigniederlassung zuständig ist",
+"b_text": "Die Zweigniederlassung übermittelt eine Kopie des Prüfberichts an diejenige Stelle der ausländischen Bank, die für die Geschäftstätigkeit der Zweigniederlassung zuständig ist"
+},
+{
+"a": "BankV 14c/2",
+"b": "FinfraV 7/2",
+"ratio": 0.91,
+"diff": [
+[
+"",
+" der Finanzmarktinfrastruktur"
+]
+],
+"a_text": "Die mit der Geschäftsführung betrauten Personen müssen an einem Ort Wohnsitz haben, von dem aus sie die Geschäftsführung tatsächlich ausüben können",
+"b_text": "Die mit der Geschäftsführung der Finanzmarktinfrastruktur betrauten Personen müssen an einem Ort Wohnsitz haben, von dem aus sie die Geschäftsführung tatsächlich ausüben können"
+},
+{
+"a": "FINIG 21/1",
+"b": "FINIV 41/1",
+"ratio": 0.91,
+"diff": [
+[
+"ermögensv",
+""
+],
+[
+"u",
+"vo"
+],
+[
+"d",
+""
+],
+[
+"T",
+"Kollektivve"
+],
+[
+"ust",
+"mög"
+],
+[
+"es",
+"n"
+]
+],
+"a_text": "Vermögensverwalter und Trustees müssen über ein angemessen ausgestattetes Risikomanagement und eine wirksame interne Kontrolle verfügen, die unter anderem die Einhaltung der rechtlichen und unternehmensinternen Vorschriften gewährleistet (Compliance)",
+"b_text": "Verwalter von Kollektivvermögen müssen über ein angemessen ausgestattetes Risikomanagement und eine wirksame interne Kontrolle verfügen, die insbesondere die Einhaltung der rechtlichen und unternehmensinternen Vorschriften gewährleistet (Compliance)"
+},
+{
+"a": "FINIG 3",
+"b": "FinfraG 73a/2",
+"ratio": 0.91,
+"diff": [
+[
+" im Sinne dieses Gesetzes",
+""
+]
+],
+"a_text": "Gewerbsmässigkeit im Sinne dieses Gesetzes ist gegeben, wenn eine selbstständige, auf dauernden Erwerb ausgerichtete wirtschaftliche Tätigkeit vorliegt",
+"b_text": "Gewerbsmässigkeit ist gegeben, wenn eine selbstständige, auf dauernden Erwerb ausgerichtete wirtschaftliche Tätigkeit vorliegt"
+},
+{
+"a": "FinfraV 36/3",
+"b": "FINIV 74/3",
+"ratio": 0.91,
+"diff": [
+[
+"D",
+"S"
+],
+[
+" Aufzeichnungspflicht",
+""
+],
+[
+"",
+" die"
+]
+],
+"a_text": "Die Aufzeichnungspflicht gilt sowohl für Geschäfte, die auf eigene Rechnung, als auch für Geschäfte, die auf Rechnung der Kundinnen und Kunden getätigt werden",
+"b_text": "Sie gilt sowohl für die Geschäfte, die auf eigene Rechnung, als auch für Geschäfte, die auf Rechnung der Kundinnen und Kunden getätigt werden"
+},
+{
+"a": "GwV 22a/1/c",
+"b": "AOV 13/1/c",
+"ratio": 0.91,
+"diff": [
+[
+"des Obligationenrechts (",
+""
+],
+[
+")",
+""
+]
+],
+"a_text": "die Vorschriften zur Dokumentation und Aufbewahrung der Unterlagen nach Artikel 730c des Obligationenrechts (OR) unabhängig von ihrer Rechtsform einhält",
+"b_text": "die Vorschriften zur Dokumentation und Aufbewahrung der Unterlagen nach Artikel 730c OR unabhängig von ihrer Rechtsform einhält"
+},
+{
+"a": "BankG 4/1",
+"b": "FINIG 46/1",
+"ratio": 0.909,
+"diff": [
+[
+"D",
+"Wertpap"
+],
+[
+" Bank",
+"rhäus"
+],
+[
+"n",
+"r"
+]
+],
+"a_text": "Die Banken müssen einzeln und auf konsolidierter Basis über angemessene Eigenmittel und Liquidität verfügen",
+"b_text": "Wertpapierhäuser müssen einzeln und auf konsolidierter Basis über angemessene Eigenmittel und Liquidität verfügen"
+},
+{
+"a": "FINIG 7/1",
+"b": "FinfraG 5",
+"ratio": 0.909,
+"diff": [
+[
+"",
+"markt"
+],
+[
+"",
+"fra"
+],
+[
+"i",
+"ruk"
+],
+[
+"t",
+"r"
+],
+[
+"",
+"n"
+],
+[
+"be",
+"zu"
+]
+],
+"a_text": "Anspruch auf die Bewilligung hat, wer die Voraussetzungen dieses Abschnitts und die für die einzelnen Finanzinstitute anwendbaren besonderen Voraussetzungen erfüllt",
+"b_text": "Anspruch auf die Bewilligung hat, wer die Voraussetzungen dieses Abschnitts und die für die einzelnen Finanzmarktinfrastrukturen anwendbaren zusätzlichen Voraussetzungen erfüllt"
+},
+{
+"a": "GwG 14/2/d",
+"b": "FINIG 11/3",
+"ratio": 0.909,
+"diff": [
+[
+"d",
+"D"
+],
+[
+"",
+"e"
+],
+[
+"h",
+""
+],
+[
+"",
+"m Fi"
+],
+[
+"",
+"anzinstitut"
+],
+[
+"",
+" müssen ebenfalls"
+]
+],
+"a_text": "die an ihnen qualifiziert Beteiligten einen guten Ruf geniessen und gewährleisten, dass sich ihr Einfluss nicht zum Schaden einer umsichtigen und soliden Geschäftstätigkeit auswirkt",
+"b_text": "Die an einem Finanzinstitut qualifiziert Beteiligten müssen ebenfalls einen guten Ruf geniessen und gewährleisten, dass sich ihr Einfluss nicht zum Schaden einer umsichtigen und soliden Geschäftstätigkeit auswirkt"
+},
+{
+"a": "GwV 22b/2",
+"b": "AOV 14/2",
+"ratio": 0.909,
+"diff": [
+[
+"na",
+"im Berei"
+],
+[
+"",
+"der "
+],
+[
+"",
+"ufsichtso"
+],
+[
+"",
+"ganisa"
+],
+[
+"k",
+"on"
+],
+[
+"l 24a GwG",
+"n"
+]
+],
+"a_text": "Eine leitende Prüferin oder ein leitender Prüfer verfügt nach der Zulassung weiterhin über das nötige Fachwissen und die nötige Praxiserfahrung zur Prüfung nach Artikel 24a GwG, wenn sie oder er folgende Nachweise erbringt",
+"b_text": "Eine leitende Prüferin oder ein leitender Prüfer verfügt nach der Zulassung weiterhin über das nötige Fachwissen und die nötige Praxiserfahrung zur Prüfung im Bereich der Aufsichtsorganisationen, wenn sie oder er folgende Nachweise erbringt"
+},
+{
+"a": "FinfraV 58b/1/c",
+"b": "FINIV 19/1/c",
+"ratio": 0.906,
+"diff": [
+[
+"DLT-Eff",
+"V"
+],
+[
+"k",
+"rmögenswer"
+],
+[
+"n",
+""
+],
+[
+"t",
+"ben"
+]
+],
+"a_text": "unbefristete Verfügungsmacht über fremde DLT-Effekten hat, die zu einem beliebigen Zeitpunkt 5 Millionen Franken überschreiten",
+"b_text": "unbefristete Verfügungsmacht über fremde Vermögenswerte haben, die zu einem beliebigen Zeitpunkt 5 Millionen Franken überschreiten"
+},
+{
+"a": "LROV-FINMA 11/4",
+"b": "KreV-FINMA 5/2",
+"ratio": 0.906,
+"diff": [
+[
+"",
+"as Kr"
+],
+[
+"r Matur",
+"d"
+],
+[
+"",
+"quivalen"
+],
+[
+"sfaktor",
+""
+],
+[
+"en",
+"as"
+],
+[
+"n",
+""
+]
+],
+"a_text": "Bei Derivatgeschäften mit Margenausgleich darf der Maturitätsfaktor nach oben begrenzt werden durch den entsprechenden Maturitätsfaktor für Derivatgeschäfte ohne Margenausgleich. Alternativ dürfen Derivatgeschäfte mit Margenausgleich wie solche Geschäfte ohne Margenausgleich behandelt werden",
+"b_text": "Bei Derivatgeschäften mit Margenausgleich darf das Kreditäquivalent nach oben begrenzt werden durch das entsprechende Kreditäquivalent für Derivatgeschäfte ohne Margenausgleich. Alternativ dürfen Derivatgeschäfte mit Margenausgleich wie solche Geschäfte ohne Margenausgleich behandelt werden"
+},
+{
+"a": "GwV 22b/1",
+"b": "AOV 14/1",
+"ratio": 0.905,
+"diff": [
+[
+"na",
+"im Berei"
+],
+[
+"",
+"der "
+],
+[
+"",
+"ufsichtso"
+],
+[
+"",
+"ganisa"
+],
+[
+"k",
+"on"
+],
+[
+"l 24a GwG",
+"n"
+]
+],
+"a_text": "Eine leitende Prüferin oder ein leitender Prüfer verfügt über das nötige Fachwissen und die nötige Praxiserfahrung für die Zulassung zur Prüfung nach Artikel 24a GwG, wenn sie oder er folgende Nachweise erbringt",
+"b_text": "Eine leitende Prüferin oder ein leitender Prüfer verfügt über das nötige Fachwissen und die nötige Praxiserfahrung für die Zulassung zur Prüfung im Bereich der Aufsichtsorganisationen, wenn sie oder er folgende Nachweise erbringt"
+},
+{
+"a": "FINIG 69/1/a",
+"b": "FinfraG 147/1/a",
+"ratio": 0.904,
+"diff": [
+[
+"",
+"m oder ihr in seine"
+],
+[
+"m in d",
+"r"
+],
+[
+" als",
+""
+],
+[
+" als",
+""
+],
+[
+"als ",
+""
+],
+[
+"s",
+"r"
+]
+],
+"a_text": "ein Geheimnis offenbart, das ihr oder ihm in der Eigenschaft als Organ, als Angestellte oder Angestellter, als Beauftragte oder Beauftragter oder als Liquidatorin oder Liquidator eines Finanzinstituts anvertraut worden ist oder das sie oder er in dieser Eigenschaft wahrgenommen hat",
+"b_text": "ein Geheimnis offenbart, das ihm oder ihr in seiner oder ihrer Eigenschaft als Organ, Angestellte oder Angestellter, Beauftragte oder Beauftragter oder Liquidatorin oder Liquidator einer Finanzmarktinfrastruktur anvertraut worden ist oder das sie oder er in dieser Eigenschaft wahrgenommen hat"
+},
+{
+"a": "FinfraV 75/1/c",
+"b": "InsV-FINMA 47/1/c",
+"ratio": 0.904,
+"diff": [
+[
+"Güt",
+"War"
+],
+[
+"r",
+""
+],
+[
+"",
+"leistung"
+],
+[
+"",
+"einem "
+],
+[
+"h",
+"kontr"
+],
+[
+"nd",
+"kt"
+]
+],
+"a_text": "Verträge über den Kauf, Verkauf oder Transfer von Gütern, Diensten, Rechten oder Zinsen zu einem im Voraus bestimmten Preis und künftigen Datum (Terminhandel)",
+"b_text": "Verträge über den Kauf, Verkauf oder Transfer von Waren, Dienstleistungen, Rechten oder Zinsen zu einem im Voraus bestimmten Preis und einem künftigen Datum (Terminkontrakte)"
+},
+{
+"a": "KKV 20/3/b/2",
+"b": "FINIV 27/3/b/2",
+"ratio": 0.904,
+"diff": [
+[
+"gemäss",
+"nach"
+],
+[
+"Prü",
+"Au"
+],
+[
+"ge",
+""
+],
+[
+"ells",
+"i"
+],
+[
+"",
+"tsorg"
+],
+[
+"f",
+"nisa"
+]
+],
+"a_text": "keinen der Kapitalbestandteile gemäss Absatz 2 Buchstaben a und c ohne vorgängige Zustimmung der Prüfgesellschaft so weit herabzusetzen, dass das Mindestkapital unterschritten wird",
+"b_text": "keinen der Kapitalbestandteile nach Absatz 2 Buchstaben a und c ohne vorgängige Zustimmung der Aufsichtsorganisation so weit herabzusetzen, dass das Mindestkapital unterschritten wird"
+},
+{
+"a": "FinfraV 37/4/b",
+"b": "FINIV 75/4/b",
+"ratio": 0.902,
+"diff": [
+[
+"",
+" oder DLT-Handelssystem"
+],
+[
+"",
+"oder DLT-Handelssystem "
+]
+],
+"a_text": "Geschäfte in ausländischen Effekten, die an einem Handelsplatz in der Schweiz zum Handel zugelassen sind, und in daraus abgeleiteten Derivaten, die an einem anerkannten ausländischen Handelsplatz getätigt werden",
+"b_text": "Geschäfte in ausländischen Effekten, die an einem Handelsplatz oder DLT-Handelssystem in der Schweiz zum Handel zugelassen sind, und in daraus abgeleiteten Derivaten, die an einem anerkannten ausländischen Handelsplatz oder DLT-Handelssystem getätigt werden"
+},
+{
+"a": "BankG 6b/3",
+"b": "GwG 41/2",
+"ratio": 0.901,
+"diff": [
+[
+"",
+", die ESBK, das EJPD sowie das BAZG"
+]
+],
+"a_text": "Er kann die FINMA ermächtigen, in Belangen von beschränkter Tragweite, namentlich in vorwiegend technischen Angelegenheiten, Ausführungsbestimmungen zu erlassen",
+"b_text": "Er kann die FINMA, die ESBK, das EJPD sowie das BAZG ermächtigen, in Belangen von beschränkter Tragweite, namentlich in vorwiegend technischen Angelegenheiten, Ausführungsbestimmungen zu erlassen"
+},
+{
+"a": "ERV 4a/1",
+"b": "LiqV 1a/1",
+"ratio": 0.901,
+"diff": [
+[
+"E",
+"L"
+],
+[
+"genm",
+"quid"
+],
+[
+"",
+"ä"
+],
+[
+"el",
+"s"
+],
+[
+" und für die Offenlegungspflichten",
+""
+]
+],
+"a_text": "Als Basler Mindeststandards gelten in dieser Verordnung diejenigen Dokumente des Basler Ausschusses für Bankenaufsicht, die diese Verordnung für massgebend erklärt, insbesondere für die Berechnung der Eigenmittelanforderungen und für die Offenlegungspflichten",
+"b_text": "Als Basler Mindeststandards gelten in dieser Verordnung diejenigen Dokumente des Basler Ausschusses für Bankenaufsicht, die diese Verordnung für massgebend erklärt, insbesondere für die Berechnung der Liquiditätsanforderungen"
+},
+{
+"a": "FinfraV 10/3",
+"b": "FINIV 13/4",
+"ratio": 0.901,
+"diff": [
+[
+"D",
+"Wertpap"
+],
+[
+" Finanzma",
+""
+],
+[
+"ktinfra",
+"häu"
+],
+[
+"truktu",
+"e"
+],
+[
+"t",
+"ben"
+],
+[
+"a",
+"Persone"
+]
+],
+"a_text": "Die Finanzmarktinfrastruktur hat der FINMA innert 60 Tagen nach Abschluss des Geschäftsjahres eine Aufstellung der an ihr qualifiziert Beteiligten einzureichen. Die Aufstellung enthält Angaben über die Identität und die Beteiligungsquote aller am Abschlusstag qualifiziert Beteiligten sowie allfällige Veränderungen gegenüber dem Vorjahr. Über vorher nicht gemeldete Beteiligte sind zusätzlich die Angaben und Unterlagen nach Absatz 1 beizufügen",
+"b_text": "Wertpapierhäuser haben der FINMA innert 60 Tagen nach Abschluss des Geschäftsjahres eine Aufstellung der Personen einzureichen, die eine qualifizierte Beteiligung an ihnen haben. Die Aufstellung enthält Angaben über die Identität und die Beteiligungsquote aller am Abschlusstag qualifiziert Beteiligten sowie allfällige Veränderungen gegenüber dem Vorjahr. Über vorher nicht gemeldete Beteiligte sind zusätzlich die Angaben und Unterlagen nach Absatz 1 beizufügen"
+}
+]
+}

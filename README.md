@@ -372,6 +372,13 @@ capture:
      being named. For example, KKV Art. 54 sets the SICAV minimum deposit
      that KAG Art. 37 Abs. 2 asks for, but has no basis line. Others are
      carried out outside the project (GwG Art. 23 Abs. 7).
+   - `SwissLaw/Gen/SameText.lean` (from `tools/same_text.py`) finds 80
+     wordings that recur word for word in two or more acts, at 201 sites.
+     Examples are the penal provisions shared by BankG, FINIG, FinfraG and
+     FINMAG, the group definitions of BankG, FINIG and FinfraG, and the
+     organisational rules FINIV shares with KKV. It also lists 114 pairs that
+     are at least 90 % alike without being equal: copies adapted to their
+     act, or left behind by an amendment to one of them.
    - `SwissLaw/Gen/CrossRefs.lean` (from `tools/enrich.py`) does the same for
      citations of *other* acts. An act is identified by its abbreviation,
      short title or date against an index of the whole collection in force.

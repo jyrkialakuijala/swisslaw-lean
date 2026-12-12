@@ -1,0 +1,115 @@
+site,other site,similarity,differences
+KKV 23/e,FINIV 30/e,0.996,«» / «:»
+KKV 23/e,FINIV 46/e,0.996,«» / «:»
+KKV 23/f,FINIV 30/f,0.996,«» / «:»
+KKV 23/f,FINIV 46/f,0.996,«» / «:»
+BankG 2bis/1/a,FINIG 4/1/a,0.995,«e» / «»
+FinfraG 67/1/a,FinfraV 70/1/a,0.995,«r» / «s»
+FINIG 39a/5/b,KAG 118j/4/b,0.994,«3» / «2» | «4» / «3»
+BankG 35/1/a,KAG 138a/1/a,0.993,«en» / «»
+GwV-FINMA 75/3,FINIV 26/3,0.993,«1» / «2»
+FINIG 65,FinfraG 85,0.992,«11» / «9»
+FinfraG 67/2,FinfraV 70/2,0.992,«r» / «s»
+FINMAG 24/3,KAG 118i/4,0.991,«en» / «»
+BankG 27/1/c,FinfraG 90/1/c,0.99,«» / «die »
+FinfraG 65/2,FinfraV 68/2,0.99,«r» / «s» | «r» / «s»
+BankG 27/1/b,FinfraG 90/1/b,0.989,«» / «die »
+FINIG 39a/5/a,KAG 118j/4/a,0.987,«3» / «2» | «4» / «3»
+GwV 7/1/c,FINIV 19/1/c,0.984,«t» / «ben»
+KKV-FINMA 36/1/a,AVO-FINMA 69/a,0.984,«-G» / «eg» | «e» / «»
+FINMAG 43k/1/a,GwG 24a/2/a,0.983,«» / «i» | «ind» / «t»
+FINMAG 43k/2/a,GwG 24a/3/a,0.982,«» / «i» | «ind» / «t»
+FinfraG 52/1/a,FinfraV 70/1/a,0.98,«» / «se» | «hr» / «n» | «» / «e» | «ie» / «»
+FINIG 2/2/f,FIDLEG 2/2/c,0.978,"«» / «sowie » | «,» / «;» | « sowie» / «;»"
+BankG 3c/1/c,FINIG 49/1/c,0.976,«s» / «d» | «» / « von denen»
+BankG 3c/1/c,FinfraG 15/2/c,0.976,«s» / «d» | «» / « von denen»
+FINIG 63/1/b,FinfraG 84/2,0.974,«» / «Sie müssen »
+GwV 7/1/b,FINIV 19/1/b,0.973,«i» / «eh» | «mt» / «en» | «ä» / «a» | «» / «en»
+GwV 12f/4/e,FINIV 4/1/e,0.972,«» / « (ZGB)»
+GwV 7/5/e,FINIV 4/1/e,0.972,«» / « (ZGB)»
+FinfraV 12/2/g,FINMA-GebV 19a/1/g,0.967,«bei» / «für» | «n» / «»
+KKV 131/2,FINIV 43/1,0.967,«» / «nach Artikel 42 »
+KKV 22/1/a,FINIV 45/1/a,0.967,«e» / «l» | «n» / «» | «zahl» / «rier»
+KKV 20/3/b/2,FINIV 42/4/b/2,0.966,«gemäss» / «nach» | «2» / «3»
+FINIG 11/3,FinfraG 9/3,0.963,«m» / «r» | «» / «markt» | «» / «fra» | «i» / «ruk» | «t» / «r»
+BankV 64/4,FinfraV 20/4,0.961,«D» / «S» | « systemrelevante Bank» / «»
+FinfraG 52/2,FinfraV 70/2,0.96,«Sie» / «Es» | «» / «se» | «hr» / «n»
+KKV 20/3/a,FINIV 27/3/a,0.96,«d» / «ein» | «d» / «ein» | «d» / «ein»
+KKV 20/3/a,FINIV 42/4/a,0.96,«d» / «ein» | «d» / «ein» | «d» / «ein»
+KKV 20/3/a,FINIV 69/4/a,0.96,«d» / «ein» | «d» / «ein» | «d» / «ein»
+KKV 20/3/a,KreV-FINMA 129/a,0.959,«sie » / «» | «e» / «» | «f» / «tr» | «hr» / «g» | «n» / «»
+KKV-FINMA 115/1,FINIV-FINMA 22/4,0.959,«i» / «» | «» / «n» | «Prüfb» / «B» | «e» / «»
+FINIG 11/2,FinfraG 9/2,0.958,«s» / «r» | «» / «markt» | «» / «fra» | «i» / «ruk» | «ts» / «r»
+BankV 12/3,FinfraV 9/4,0.957,«B» / «Fin» | «» / «zmar» | «» / «tinfrastruktur»
+BankG 37e/1,KAG 138b/1,0.954,«» / «innen oder Konkursliquidator» | «b» / «di» | «id» / «s»
+KKV 72/1/c,KKV-FINMA 45/2/b,0.954,"«s» / «Aktien, d»"
+FINIG 10/2,FinfraV 7/2,0.95,«s» / «r» | «» / «markt» | «» / «fra» | «i» / «ruk» | «ts» / «r»
+FINMAG 32/2,KAG 133/4,0.949,« oder vornehmen lassen» / «»
+KKV 126zduodecies/1,FINMA-PV 9/1,0.949,« über die ergänzende Prüfung» / «»
+KKV 20/3,FINIV 27/3,0.948,«» / «an das Min» | «m K» / «stk» | «zu» / «an»
+KKV 20/3,FINIV 42/4,0.948,«» / «an das Min» | «m K» / «stk» | «zu» / «an»
+GwV 22d/1,AOV 15/1,0.947,«den » / «» | «n» / «» | «22b und 22c» / «14»
+FINMAG 35/3,StGB 70/5,0.945,«» / «as Ger» | «e FINMA» / «cht»
+FinfraV 37/4/a,FINIV 75/4/a,0.945,«» / « oder DLT-Handelssystem» | «» / « oder DLT-Handelssystem»
+GwV 22a/3,AOV 13/3,0.945,«na» / «im Berei» | «» / «der » | «» / «ufsichtso» | «» / «ganisa» | «k» / «on» | «l 24a GwG» / «n»
+FINIG 39a/6,KAG 118j/5,0.943,«a» / «ö» | «» / «ne» | «» / «ie Änd» | « Vollz» / «» | «» / «n» | «» / «en»
+FINIV 77/3,ABV-FINMA 5,0.942,«as» / «ie» | «Fin» / «B» | «zinstitut» / «k» | «m» / «r»
+FinfraV 16/1,FINIV 18/1,0.942,«e» / «» | «mark» / «ins» | «nfrastruk» / «» | «r» / «t» | «» / «e» | «ie» / «»
+FinfraV 12/2/g,FINMA-GebV 19a/1/f,0.941,«bei» / «für» | «n» / «» | «» / «e kein»
+KAG 120/3,KKV 129,0.941,«» / «i» | «r» / «» | «Bundesrat» / «FINMA» | «» / « im Einzelfall»
+FinfraV 37/3,FINIV 75/3,0.94,«D» / «S» | « Meldepflicht» / «»
+FINIV 79/1,ABV-FINMA 8/1,0.938,«» / «Die » | «en» / «» | «ö» / «a» | «ne» / «» | «as» / «ie» | «Fin» / «B»
+FINMAG 43e/2,FINIG 11/2,0.937,«der » / «» | «» / « des Finanzinstituts»
+BankV 14c/2,FINIG 10/2,0.936,«» / « des Finanzinstituts»
+FINIG 11/5,FinfraG 9/5,0.935,«» / «r nach schweizerische» | «» / « Recht organisierten» | «» / «markt» | «» / «fra» | «i» / «ruk» | «t» / «r»
+KKV 20/4,FINIV 45/4,0.935,«» / «einer » | «r» / «n» | «ein» / «d» | « zugelassenen» / «»
+FINIG 53/a/1,ABV-FINMA 4/1/a,0.934,«» / «die ausländische Bank »
+FINIV 79/2/b/2,ABV-FINMA 8/2/b/2,0.934,«as» / «ie» | «Fin» / «B» | «zinstitut» / «k»
+FinfraV 36/2,FINIV 74/2,0.934,«» / «oder DLT-Handelssystem »
+FINIG 33/3,KAG 51/3,0.931,«Fondsleitung» / «SICAV»
+FinfraV 13/2,FINIV 69/2,0.931,«» / « W» | « F» / «rtpap» | «n» / «erh» | «nzmarktinfra» / «u» | «truktur» / «»
+KKV 126zundecies/1,KKV-FINMA 115/2,0.931,«mu» / «er» | «s» / «tattet» | «» / «i» | «n» / «» | «» / «e» | «s» / «r»
+BankV 7b,FINIV 82/1,0.93,«r» / «s» | «B» / «Fin» | «k» / «zinstituts»
+FINIV 78/2,ABV-FINMA 6/2,0.93,"«FINI» / «Bank» | «» / «, der BankV»"
+BankV 9/1,FinfraV 6/1,0.929,«B» / «Fin» | «» / «zmar» | «» / «tinfrastruktur»
+BankG 34/1,KAG 138/1,0.928,«r» / «s» | «liquidation» / «es»
+GwV-FINMA 75/1/a,FINIV 26/2/a,0.928,«der Finanzintermediär » / «»
+FinfraV 37/2,FINIV 75/2,0.926,«» / «oder DLT-Handelssystem »
+KKV 20/3/a,FINIV 29/3/a,0.926,«s» / «d» | «» / « Darlehen» | «d» / «ein» | «d» / «ein» | «d» / «ein»
+KKV 20/3/a,FINIV 45/3/a,0.926,«s» / «d» | «» / « Darlehen» | «d» / «ein» | «d» / «ein» | «d» / «ein»
+KKV 20/3/a,FINIV 60/2/a,0.926,«s» / «d» | «» / « Darlehen» | «d» / «ein» | «d» / «ein» | «d» / «ein»
+ERV 124/4,LiqV 20/2,0.925,"«en, die zwar systemrelevante Funktionen ausüb» / «» | « aber» / «»"
+BankG 47/5,StGB 321ter/5,0.924,«» / « Artikel 179octies sowie»
+FINIG 69/5,StGB 321ter/5,0.924,«» / « Artikel 179octies sowie»
+FinfraG 147/5,StGB 321ter/5,0.924,«» / « Artikel 179octies sowie»
+BankV 8/1/a/1,FINIV 13/1/a/1,0.923,«» / « am Finanzinstitut oder»
+FIDLEV 34/2/a,FINIV 13/1/a/1,0.923,«» / « am Finanzinstitut oder»
+FinfraV 10/1/a/1,FINIV 13/1/a/1,0.923,«» / « am Finanzinstitut oder»
+GwV 7/1/c,FinfraV 58b/1/c,0.921,«V» / «DLT-Eff» | «rmög» / «kt» | «swerte» / «»
+BankG 18/1,PfG 38a/1,0.919,"«B» / «Pf» | «k» / «dbriefz» | «, Fin» / «tr» | «nzgrupp» / «l» | « und Finanzkonglomerate» / «»"
+FINIV 27/3/a,KreV-FINMA 129/a,0.919,«sie » / «» | «e» / «» | «ein» / «d» | «ein» / «d» | «ein» / «d» | «f» / «tr»
+FINIV 42/4/a,KreV-FINMA 129/a,0.919,«sie » / «» | «e» / «» | «ein» / «d» | «ein» / «d» | «ein» / «d» | «f» / «tr»
+FINIV 69/4/a,KreV-FINMA 129/a,0.919,«sie » / «» | «e» / «» | «ein» / «d» | «ein» / «d» | «ein» / «d» | «f» / «tr»
+BankG 1b/3/b,FINIG 21/1,0.915,«» / «Vermögensverwalter und Trustees müssen »
+FINMAG 43e/2,FinfraG 9/2,0.915,«der » / «» | «» / « der Finanzmarktinfrastruktur»
+GwG 14/2/d,KAG 14/1/b,0.913,"« an ihnen» / «» | « gewährleisten, dass» / «»"
+FINIV 80/3,ABV-FINMA 10/2,0.911,«d» / «e» | «» / «n» | «» / «an » | «» / «i» | «r» / «jenige» | «s» / «r»
+BankV 14c/2,FinfraV 7/2,0.91,«» / « der Finanzmarktinfrastruktur»
+FINIG 21/1,FINIV 41/1,0.91,«ermögensv» / «» | «u» / «vo» | «d» / «» | «T» / «Kollektivve» | «ust» / «mög» | «es» / «n»
+FINIG 3,FinfraG 73a/2,0.91,« im Sinne dieses Gesetzes» / «»
+FinfraV 36/3,FINIV 74/3,0.91,«D» / «S» | « Aufzeichnungspflicht» / «» | «» / « die»
+GwV 22a/1/c,AOV 13/1/c,0.91,«des Obligationenrechts (» / «» | «)» / «»
+BankG 4/1,FINIG 46/1,0.909,«D» / «Wertpap» | « Bank» / «rhäus» | «n» / «r»
+FINIG 7/1,FinfraG 5,0.909,«» / «markt» | «» / «fra» | «i» / «ruk» | «t» / «r» | «» / «n» | «be» / «zu»
+GwG 14/2/d,FINIG 11/3,0.909,«d» / «D» | «» / «e» | «h» / «» | «» / «m Fi» | «» / «anzinstitut» | «» / « müssen ebenfalls»
+GwV 22b/2,AOV 14/2,0.909,«na» / «im Berei» | «» / «der » | «» / «ufsichtso» | «» / «ganisa» | «k» / «on» | «l 24a GwG» / «n»
+FinfraV 58b/1/c,FINIV 19/1/c,0.906,«DLT-Eff» / «V» | «k» / «rmögenswer» | «n» / «» | «t» / «ben»
+LROV-FINMA 11/4,KreV-FINMA 5/2,0.906,«» / «as Kr» | «r Matur» / «d» | «» / «quivalen» | «sfaktor» / «» | «en» / «as» | «n» / «»
+GwV 22b/1,AOV 14/1,0.905,«na» / «im Berei» | «» / «der » | «» / «ufsichtso» | «» / «ganisa» | «k» / «on» | «l 24a GwG» / «n»
+FINIG 69/1/a,FinfraG 147/1/a,0.904,«» / «m oder ihr in seine» | «m in d» / «r» | « als» / «» | « als» / «» | «als » / «» | «s» / «r»
+FinfraV 75/1/c,InsV-FINMA 47/1/c,0.904,«Güt» / «War» | «r» / «» | «» / «leistung» | «» / «einem » | «h» / «kontr» | «nd» / «kt»
+KKV 20/3/b/2,FINIV 27/3/b/2,0.904,«gemäss» / «nach» | «Prü» / «Au» | «ge» / «» | «ells» / «i» | «» / «tsorg» | «f» / «nisa»
+FinfraV 37/4/b,FINIV 75/4/b,0.902,«» / « oder DLT-Handelssystem» | «» / «oder DLT-Handelssystem »
+BankG 6b/3,GwG 41/2,0.901,"«» / «, die ESBK, das EJPD sowie das BAZG»"
+ERV 4a/1,LiqV 1a/1,0.901,«E» / «L» | «genm» / «quid» | «» / «ä» | «el» / «s» | « und für die Offenlegungspflichten» / «»
+FinfraV 10/3,FINIV 13/4,0.901,«D» / «Wertpap» | « Finanzma» / «» | «ktinfra» / «häu» | «truktu» / «e» | «t» / «ben» | «a» / «Persone»

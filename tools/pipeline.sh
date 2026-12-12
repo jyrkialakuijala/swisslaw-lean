@@ -11,6 +11,7 @@ python3 -I tools/basel_refs.py      # citations of the Basel standards against d
 python3 -I tools/foreign_refs.py    # citations of EU and foreign law, treaties, standards → SwissLaw/Gen/ForeignRefs.lean
 python3 -I tools/defined_terms.py   # defined terms: definitions, uses, short forms used early → SwissLaw/Gen/DefinedTerms.lean
 python3 -I tools/term_pairs.py      # defined terms in German, French and Italian → SwissLaw/Gen/TermPairs.lean
+python3 -I tools/same_text.py       # paragraphs with the same wording in several acts → SwissLaw/Gen/SameText.lean
 python3 -I tools/compare.py         # French and Italian, earlier versions
 python3 -I tools/norms.py           # rules layer                       → SwissLaw/Gen/Norms.lean
 python3 -I tools/findings.py        # findings record (with tools/textchecks.py) → SwissLaw/Gen/Findings.lean

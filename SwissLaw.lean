@@ -33,6 +33,7 @@ import SwissLaw.Gen.ForeignRefs
 import SwissLaw.Gen.DefinedTerms
 import SwissLaw.Gen.TermPairs
 import SwissLaw.Gen.CouncilTasks
+import SwissLaw.Gen.SameText
 import SwissLaw.Gen.ValidOn
 import SwissLaw.Gen.Dated
 import SwissLaw.Gen.Circulars
