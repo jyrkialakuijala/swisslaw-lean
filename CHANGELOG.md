@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Prospectus review periods** (`SwissLaw.FIDLEG.ReviewPeriods`, ROADMAP 49). Reading adopted: «Kalendertage» are counted plainly; the VwVG reading is computed alongside and proved to differ around Christmas (27 December against 12 January).
+
 **Ombuds offices** (`SwissLaw.FIDLEG.Ombuds`, ROADMAP 48). New finding FIDLEG-77-optin: the duty to join follows the statutory class of Art. 4, so a provider serving only clients who opted in to retail treatment need not join, and one serving only opted-out clients must.
 
 **Suitability at portfolio level** (`SwissLaw.FIDLEG.Suitability`, ROADMAP 47). Reading adopted: the acts set no measure of portfolio risk; the module uses a weighted average risk class and a cap on the high-risk share, replaceable without touching the outcome logic. Proved `execution_notice`, `explanation_compensates`, `professional_presumed`, `outside_strategy_against`.

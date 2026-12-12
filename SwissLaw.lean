@@ -75,6 +75,7 @@ import SwissLaw.FIDLEG.Fidlev
 import SwissLaw.FIDLEG.Ombuds
 import SwissLaw.FIDLEG.Payments
 import SwissLaw.FIDLEG.Prospectus
+import SwissLaw.FIDLEG.ReviewPeriods
 import SwissLaw.FIDLEG.Suitability
 import SwissLaw.FINIG.Capital
 import SwissLaw.FINIG.Cascade

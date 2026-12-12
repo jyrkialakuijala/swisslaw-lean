@@ -2713,6 +2713,13 @@ def FIDLEG : List ArticleNorms := [
       { path := "3/c", kind := .effect, quote := "dem Marktumfeld;", modelled := false, models := [] },
       { path := "3/d", kind := .effect, quote := "dem konkreten Bedarf nach transparenter Information der Anlegerinnen und Anleger;", modelled := false, models := [] },
       { path := "3/e", kind := .effect, quote := "der Geschäftstätigkeit und der Grösse der Emittenten.", modelled := false, models := [] }] },
+  { art := "53", norms := [
+      { path := "1", kind := .procedure, quote := "Das Verfahren der Prüfstelle richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968.", modelled := true, models := ["SwissLaw.FIDLEG.ReviewPeriods"] },
+      { path := "2", kind := .duty, quote := "Die Prüfstelle prüft die Prospekte unverzüglich bei deren Eingang.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Stellt sie fest, dass ein Prospekt den gesetzlichen Anforderungen nicht entspricht, so teilt sie dies der den Prospekt vorlegenden Person innerhalb von 10 Kalendertagen ab dessen Eingang mit …", modelled := true, models := ["SwissLaw.FIDLEG.ReviewPeriods"] },
+      { path := "4", kind := .procedure, quote := "Sie entscheidet innert 10 Kalendertagen ab Eingang des gegebenenfalls nachgebesserten Prospekts über dessen Genehmigung.", modelled := true, models := ["SwissLaw.FIDLEG.ReviewPeriods"] },
+      { path := "5", kind := .procedure, quote := "Bei neuen Emittenten beträgt die Frist 20 Kalendertage.", modelled := true, models := ["SwissLaw.FIDLEG.ReviewPeriods"] },
+      { path := "6", kind := .procedure, quote := "Ergeht innert der in den Absätzen 4 und 5 genannten Fristen kein Entscheid der Prüfstelle, so gilt dies nicht als Genehmigung des Prospekts.", modelled := true, models := ["SwissLaw.FIDLEG.ReviewPeriods"] }] },
   { art := "58", norms := [
       { path := "1", kind := .duty, quote := "Wird ein Finanzinstrument Privatkundinnen und -kunden angeboten, so hat der Ersteller vorgängig ein Basisinformationsblatt zu erstellen.", modelled := true, models := ["SwissLaw.FIDLEG.Prospectus"] },
       { path := "2", kind := .permission, quote := "Für Finanzinstrumente, die für Privatkundinnen oder -kunden ausschliesslich im Rahmen eines Vermögensverwaltungsvertrags erworben werden dürfen, ist kein Basisinformationsblatt zu erstellen.", modelled := true, models := ["SwissLaw.FIDLEG.Prospectus"] },
@@ -2758,8 +2765,8 @@ def FIDLEG : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem FIDLEG_covers : covers FIDLEG.act FIDLEG = true := by decide +kernel
 
-/-- 143 of the 185 entries are read by a formal model. -/
-theorem FIDLEG_modelled : modelledCount FIDLEG = 143 ∧ normCount FIDLEG = 185 := by decide +kernel
+/-- 148 of the 191 entries are read by a formal model. -/
+theorem FIDLEG_modelled : modelledCount FIDLEG = 148 ∧ normCount FIDLEG = 191 := by decide +kernel
 
 /-- Relations the FIDLEG states between its provisions. -/
 def FIDLEGOverrides : List Override := [
@@ -2845,6 +2852,14 @@ def FIDLEV : List ArticleNorms := [
       { path := "5", kind := .duty, quote := "Finanzdienstleister, die ihre Kundinnen und Kunden über die Nichtdurchführung der Angemessenheits- und Eignungsprüfung im Sinne von Artikel 13 Absatz 2 FIDLEG nur einmalig informieren, haben bei der …", modelled := false, models := [] }] },
   { art := "18", norms := [
       { path := "", kind := .duty, quote := "Der Finanzdienstleister muss die Dokumentation so ausgestalten, dass er in der Lage ist, gegenüber den Kundinnen und Kunden in der Regel innert zehn Arbeitstagen Rechenschaft über die erbrachten …", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] }] },
+  { art := "68", norms := [
+      { path := "", kind := .procedure, quote := "Die Frist beginnt mit Eingang des Gesuchs um Prüfung des vollständigen Prospekts.", modelled := true, models := ["SwissLaw.FIDLEG.ReviewPeriods"] }] },
+  { art := "69", norms := [
+      { path := "1", kind := .effect, quote := "Ein Emittent gilt bei der Prüfung seines Prospekts (Art. 51 Abs. 1 FIDLEG) nicht als neuer Emittent, wenn er:", modelled := true, models := ["SwissLaw.FIDLEG.ReviewPeriods"] },
+      { path := "1/a", kind := .effect, quote := "innerhalb der letzten drei Jahre für von ihm ausgegebene oder von ihm sichergestellte Effekten bei der um Genehmigung ersuchten Prüfstelle einen Prospekt zur Prüfung eingereicht hat; oder", modelled := true, models := ["SwissLaw.FIDLEG.ReviewPeriods"] },
+      { path := "1/b", kind := .effect, quote := "zum Zeitpunkt der Gesuchstellung von ihm ausgegebene oder von ihm sichergestellte Effekten an einem Schweizer Handelsplatz oder Schweizer DLT-Handelssystem zum Handel zugelassen sind.", modelled := true, models := ["SwissLaw.FIDLEG.ReviewPeriods"] },
+      { path := "2", kind := .permission, quote := "Werden Verpflichtungen aus Effekten von einem Dritten besichert, so können die Voraussetzungen nach Absatz 1 auch durch diesen Dritten erfüllt werden.", modelled := true, models := ["SwissLaw.FIDLEG.ReviewPeriods"] },
+      { path := "3", kind := .effect, quote := "Für die Bemessung des Zeitraums nach Absatz 1 Buchstabe a ist der Zeitpunkt massgebend, an dem der vollständige Prospekt erstmalig zur Prüfung unterbreitet wird.", modelled := true, models := ["SwissLaw.FIDLEG.ReviewPeriods"] }] },
   { art := "80", norms := [
       { path := "1", kind := .effect, quote := "Die Pflicht, ein Basisinformationsblatt zu erstellen, entsteht, sobald ein Finanzinstrument Privatkundinnen und ‑kunden in der Schweiz angeboten wird.", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
       { path := "2", kind := .duty, quote := "Für ein Finanzinstrument, das für eine einzelne Gegenpartei besonders geschaffen wird, muss kein Basisinformationsblatt erstellt werden.", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] }] },
@@ -2882,8 +2897,8 @@ def FIDLEV : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem FIDLEV_covers : covers FIDLEV.act FIDLEV = true := by decide +kernel
 
-/-- 57 of the 73 entries are read by a formal model. -/
-theorem FIDLEV_modelled : modelledCount FIDLEV = 57 ∧ normCount FIDLEV = 73 := by decide +kernel
+/-- 63 of the 79 entries are read by a formal model. -/
+theorem FIDLEV_modelled : modelledCount FIDLEV = 63 ∧ normCount FIDLEV = 79 := by decide +kernel
 
 /-- The rules of the KAG articles the meaning layer cites. -/
 def KAG : List ArticleNorms := [
