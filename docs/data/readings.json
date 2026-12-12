@@ -329,6 +329,14 @@
   "review": "not reviewed"
  },
  {
+  "module": "SwissLaw.ERV.SoftwareCapital",
+  "declaration": "(section: Software and the capital ratios — ERV Art. 32, 42, Anhang 3 )",
+  "line": 17,
+  "provisions": [],
+  "reading": "Reading adopted: the Gesamtengagement is left unchanged. LROV-FINMA Art. 5 Bst. a lets a bank leave core-capital deductions out of it; whether a bank does so is an input to `ERV.LeverageExposure`, not decided here.",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.ERV.Systemic",
   "declaration": "SwissLaw.ERV.Systemic.BucketRow",
   "line": 87,

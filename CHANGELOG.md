@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Software in the capital ratios** (`SwissLaw.ERV.SoftwareCapital`, ROADMAP 21). Connects `ERV.Software` to `ERV.Capital` over a list of software assets. Proved `deducted_split` (full deduction = 2029 deduction + amount weighted) and `minimum_kept`: since the CET1 regained equals the positions added at 100 %, every requirement of Art. 42 and 42c that was met stays met.
+
 **ERV transitional provisions** (`SwissLaw.ERV.Transitional`, ROADMAP 20). Art. 148f–148i as functions of the date, beside the floor phase-in (Art. 148e, `ERV.OutputFloor`) and Art. 148d (`ERV.Systemic`). Proved `equityWeight_mono`, `equityWeight_le_final` and `all_ended`.
 
 **Surcharges of systemically important banks** (`SwissLaw.ERV.SystemicTable`, ROADMAP 19). The bucket tables of Anhang 9 encoded for `ERV.Systemic`, in force and from 1 January 2027. Proved `size2027_le_2025` (the moved buckets never raise the size surcharge, for any Gesamtengagement) and a new logic finding, `ERV-Anhang9-1341`: under the table in force, exactly 1341 billion is under the heading of Ziff. 2.1 but in none of its buckets, the same in all three languages; the 2027 version closes it (`no_gap_2027`). Second reading in data/verify/.

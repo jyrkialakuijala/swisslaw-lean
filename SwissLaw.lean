@@ -48,6 +48,7 @@ import SwissLaw.ERV.Capital
 import SwissLaw.ERV.Concentration
 import SwissLaw.ERV.Countercyclical
 import SwissLaw.ERV.Software
+import SwissLaw.ERV.SoftwareCapital
 import SwissLaw.ERV.LargeExposurePositions
 import SwissLaw.ERV.Leverage
 import SwissLaw.ERV.LeverageExposure
