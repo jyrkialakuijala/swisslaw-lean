@@ -136,7 +136,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 112 | The XML snapshot as a release asset with hashes | S |
 | 113 | A minimal published SR index (numbers, titles, abbreviations) — **done** (`tools/sr_cited.py`, `docs/data/sr-index.json`) | S |
 | 114 | Editorial corrections (Berichtigungen) detected and recorded — **done** (`tools/corrections.py`, `SwissLaw.Gen.Corrections`) | S |
-| 115 | Repealed acts kept as structures, for historical citations | M |
+| 115 | Repealed acts kept as structures, for historical citations — **done** (`tools/historical.py`: 29 provisions in 6 earlier texts, 5 read from PDF/A, all resolve) | M |
 | 116 | Footnote texts parsed into amendment events with their AS reference | S |
 | 117 | Marginal notes (Sachüberschriften) as part of the structure | S |
 | 118 | Cross-references inside annexes | S |

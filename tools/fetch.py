@@ -45,6 +45,27 @@ def xml_urls(act, version=None, lang="DEU"):
     return sparql(QUERY.format(eli=act["eli"], d=(version or act["version"]).replace("-", ""), lang=lang))
 
 
+PDF = """PREFIX jolux: <http://data.legilux.public.lu/resource/ontology/jolux#>
+SELECT ?url WHERE {{ <https://fedlex.data.admin.ch/eli/cc/{eli}/{d}> jolux:isRealizedBy ?e .
+  ?e jolux:language <http://publications.europa.eu/resource/authority/language/DEU> ;
+     jolux:isEmbodiedBy ?m . ?m jolux:isExemplifiedBy ?url . FILTER(CONTAINS(STR(?url), "pdf-a")) }}"""
+
+
+def fetch_pdf(act, version):
+    """The PDF/A of a version (older versions and repealed acts have no XML):
+    .cache/fedlex/pdf/<abbrev>@<date>.pdf."""
+    out = CACHE / "pdf" / f"{act['abbrev']}@{version}.pdf"
+    if out.exists():
+        return out
+    urls = sparql(PDF.format(eli=act["eli"], d=version.replace("-", "")))
+    if not urls:
+        raise RuntimeError(f"{act['abbrev']}: Fedlex lists no PDF for {version}")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    with urllib.request.urlopen(sorted(urls)[-1], timeout=900) as r:
+        out.write_bytes(r.read())
+    return out
+
+
 def versions(act):
     """Dates of applicability of every consolidated version, oldest first."""
     return sparql(VERSIONS.format(eli=act["eli"]))

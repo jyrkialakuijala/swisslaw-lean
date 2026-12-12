@@ -411,6 +411,21 @@ capture:
      only the French or Italian text. The annexes of the FINMA ordinances have
      had six corrections since 2025. The kernel checks that every correction
      stands at a subdivision or annex of its act.
+   - `SwissLaw/Gen/Historical.lean` (from `tools/historical.py`) checks the
+     20 citations of the law as it was. Transitional provisions in FIDLEV,
+     FINIV, AOV and KKV cite «KAG in der Fassung vom 1. März 2013» or
+     «KKV-FINMA in der Fassung vom 1. Januar 2015», and ABV-FINMA cites the
+     repealed Bankenverordnung of 17 May 1972. Each is read against the text it
+     names. That is the version in force from that day, or, for a day an
+     amendment was adopted, from the day the amendment took effect. A repealed
+     act is taken in its last consolidated version. Fedlex publishes no XML
+     for most of these versions, so `tools/pdf_structure.py` reads their PDF/A.
+     It uses the word boxes, since paragraph numbers are raised figures and
+     footnote markers are smaller ones. On the acts in force it finds all
+     articles of BankV and FINIG, 188 of 191 in KAG, and 99 % of their
+     subdivisions. The six texts become structures in
+     `SwissLaw/Gen/Historical/`, and the kernel proves that all 29 provisions
+     cited are in force in the text named.
    - `SwissLaw/Gen/CrossRefs.lean` (from `tools/enrich.py`) does the same for
      citations of *other* acts. An act is identified by its abbreviation,
      short title or date against an index of the whole collection in force.
