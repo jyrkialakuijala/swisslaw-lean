@@ -41,7 +41,7 @@ ROOT = g.ROOT
 GEN = ROOT / "SwissLaw" / "Gen"
 SRC = ROOT / "sources" / "upcoming"
 # `Gen.ERV.act.allInForce [...]`, `Gen.Upcoming.ERV.act…`, `Gen.Upcoming2029.ERV.act…`
-LIST = re.compile(r"Gen\.(?:(Upcoming\d*)\.)?(\w+)\.act\.allInForce\s*\[(.*?)\]\s*=\s*true", re.S)
+LIST = re.compile(r"Gen\.(?:(Upcoming\d*)\.)?(\w+)\.act\.allInForce\s*\[([^\]]*)\]\s*=\s*true", re.S)
 PAIR = re.compile(r'\("([^"]*)",\s*"([^"]*)"\)')
 
 

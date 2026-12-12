@@ -80,7 +80,7 @@ def cited_paths():
             continue
         text = p.read_text(encoding="utf-8")
         mod = ".".join(p.relative_to(ROOT).with_suffix("").parts)
-        for m in re.finditer(r"Gen\.(\w+)\.act\.allInForce\s*\[(.*?)\]\s*=\s*true", text, re.S):
+        for m in re.finditer(r"Gen\.(\w+)\.act\.allInForce\s*\[([^\]]*)\]\s*=\s*true", text, re.S):
             ab = m.group(1).replace("_", "-")
             for art, path in re.findall(r'\(\s*"([^"]+)"\s*,\s*"([^"]*)"\s*\)', m.group(2)):
                 out[(ab, art)].add((path, mod))

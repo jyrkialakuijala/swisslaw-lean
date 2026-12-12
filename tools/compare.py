@@ -83,7 +83,7 @@ def cited_by_models():
             continue
         text = p.read_text(encoding="utf-8")
         mod = ".".join(p.relative_to(ROOT).with_suffix("").parts)
-        for m in re.finditer(r"Gen\.(\w+)\.act\.allInForce\s*\[(.*?)\]\s*=\s*true", text, re.S):
+        for m in re.finditer(r"Gen\.(\w+)\.act\.allInForce\s*\[([^\]]*)\]\s*=\s*true", text, re.S):
             ab = m.group(1).replace("_", "-")
             for art in re.findall(r'\(\s*"([^"]+)"\s*,', m.group(2)):
                 out[(ab, art)].add(mod)

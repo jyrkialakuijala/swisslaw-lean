@@ -72,6 +72,18 @@
    "art": "41c",
    "path": "2",
    "module": "SwissLaw/FinfraG/ForeignVenues.lean"
+  },
+  {
+   "act": "FinfraG",
+   "art": "41a",
+   "path": "2",
+   "module": "SwissLaw/FinfraG/ForeignVenues.lean"
+  },
+  {
+   "act": "FinfraG",
+   "art": "41a",
+   "path": "3",
+   "module": "SwissLaw/FinfraG/ForeignVenues.lean"
   }
  ],
  "formalizedChanged": [
@@ -80,21 +92,35 @@
    "art": "41a",
    "path": "1",
    "module": "SwissLaw/FinfraG/ForeignVenues.lean",
-   "formalizedAhead": true
+   "formalizedAhead": false
   },
   {
    "act": "FinfraG",
    "art": "41b",
    "path": "1",
    "module": "SwissLaw/FinfraG/ForeignVenues.lean",
-   "formalizedAhead": true
+   "formalizedAhead": false
   },
   {
    "act": "FinfraG",
    "art": "41c",
    "path": "2",
    "module": "SwissLaw/FinfraG/ForeignVenues.lean",
-   "formalizedAhead": true
+   "formalizedAhead": false
+  },
+  {
+   "act": "FinfraG",
+   "art": "41a",
+   "path": "2",
+   "module": "SwissLaw/FinfraG/ForeignVenues.lean",
+   "formalizedAhead": false
+  },
+  {
+   "act": "FinfraG",
+   "art": "41a",
+   "path": "3",
+   "module": "SwissLaw/FinfraG/ForeignVenues.lean",
+   "formalizedAhead": false
   }
  ],
  "formalizedAhead": {
@@ -116,26 +142,6 @@
    [
     "41",
     "1"
-   ],
-   [
-    "41a",
-    "1"
-   ],
-   [
-    "41a",
-    "2"
-   ],
-   [
-    "41a",
-    "3"
-   ],
-   [
-    "41b",
-    "1"
-   ],
-   [
-    "41c",
-    "2"
    ]
   ]
  },
