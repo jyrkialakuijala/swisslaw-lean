@@ -86,7 +86,7 @@ am gemeinsamen Vermögen beteiligten Person vorhanden sein». -/
 def jointOptOut (holders : List (Bool × Bool)) (holdings : List (Asset × CHF)) : Bool :=
   holders.all (·.1) && isWealthy (holders.any (·.2)) (eligible holdings)
 
-/-- A house does not make a client wealthy. -/
+/-- A house does not count towards the thresholds of Art. 5 Abs. 2 FIDLEG. -/
 example : jointOptOut [(true, true)] [(.realEstate, 5000000), (.deposit, 400000)] = false := by
   decide
 example : jointOptOut [(true, true)] [(.realEstate, 5000000), (.deposit, 600000)] = true := by
