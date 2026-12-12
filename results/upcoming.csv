@@ -2,6 +2,7 @@ kind,citing,site,text,act,article,path,before,then
 formalizedChanged,SwissLaw/BankG/DepositProtection.lean,,,BankV,42b,1,,ahead
 formalizedChanged,SwissLaw/BankG/DepositProtection.lean,,,BankV,42b,2,,ahead
 formalizedChanged,SwissLaw/GwG/DueDiligence.lean,,,GwV-FINMA,56,2,,ahead
+formalizedChanged,SwissLaw/LiqV/Hqla.lean,,,LiqV,15a,1,,ahead
 formalizedChanged,SwissLaw/LiqV/Nsfr.lean,,,LiqV,17l,1,,notYet
 formalizedChanged,SwissLaw/LiqV/Nsfr.lean,,,LiqV,17p,2,,notYet
 quotation,SwissLaw/BankG/DepositProtection.lean,89,Zur Feststellung der Höhe des nach Artikel 37a Absatz 1 BankG privilegierten Betrags der privilegierten Einlagen werden die einzelnen Saldi einschliesslich der aufgelaufenen Zinsen zugunsten der Einle,BankV,,,,changed

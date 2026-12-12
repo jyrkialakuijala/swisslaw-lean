@@ -162,6 +162,13 @@
   },
   {
    "act": "LiqV",
+   "art": "15a",
+   "path": "1",
+   "module": "SwissLaw/LiqV/Hqla.lean",
+   "formalizedAhead": true
+  },
+  {
+   "act": "LiqV",
    "art": "17l",
    "path": "1",
    "module": "SwissLaw/LiqV/Nsfr.lean",
@@ -537,6 +544,18 @@
    ]
   ],
   "LiqV": [
+   [
+    "15a",
+    "1"
+   ],
+   [
+    "15a",
+    "2"
+   ],
+   [
+    "15a",
+    "2bis"
+   ],
    [
     "16",
     "1"

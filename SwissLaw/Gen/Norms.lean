@@ -1926,6 +1926,50 @@ def LiqV : List ArticleNorms := [
       { path := "2", kind := .permission, quote := "HQLA können sein:", modelled := true, models := ["SwissLaw.LiqV.Ratios"] },
       { path := "2/a", kind := .permission, quote := "Aktiva mit höchster Liquidität nach Artikel 15a (Kategorie 1);", modelled := true, models := ["SwissLaw.LiqV.Ratios"] },
       { path := "2/b", kind := .permission, quote := "Aktiva mit hoher Liquidität nach Artikel 15b (Kategorien 2a und 2b).", modelled := true, models := ["SwissLaw.LiqV.Ratios"] }] },
+  { art := "15a", norms := [
+      { path := "1", kind := .effect, quote := "Aktiva der Kategorie 1 umfassen folgende Vermögenswerte:", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "1/a", kind := .effect, quote := "Münzen und Banknoten;", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "1/b", kind := .effect, quote := "Zentralbankenguthaben einschliesslich Mindestreserven, soweit die Regelung der betreffenden Zentralbank ihren Abzug im Liquiditätsstress erlaubt;", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "1/c", kind := .effect, quote := "marktgängige Wertpapiere, die Forderungen sind gegenüber:", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "1/c/1", kind := .effect, quote := "einer Zentralregierung,", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "1/c/2", kind := .effect, quote := "einer Zentralbank,", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "1/c/3", kind := .effect, quote := "einer untergeordneten Gebietskörperschaft mit Haushaltsautonomie und dem Recht, Steuern zu erheben, oder einer sonstigen öffentlich-rechtlichen Körperschaft,", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "1/c/4", kind := .effect, quote := "der Bank für Internationalen Zahlungsausgleich,", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "1/c/5", kind := .effect, quote := "dem Internationalen Währungsfonds,", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "1/c/6", kind := .effect, quote := "der Europäischen Zentralbank,", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "1/c/7", kind := .effect, quote := "der Europäischen Union,", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "1/c/8", kind := .effect, quote := "multilateralen Entwicklungsbanken;", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "1/cbis", kind := .effect, quote := "marktgängige Wertpapiere, die von den Institutionen nach Buchstabe c garantiert werden;", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "1/d", kind := .effect, quote := "marktgängige Wertpapiere, die Forderungen gegenüber einer Zentralregierung oder einer Zentralbank in Landeswährung darstellen, die von der betreffenden Zentralregierung oder der Zentralbank in dem …", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "1/e", kind := .fiction, quote := "marktgängige Wertpapiere, die Forderungen gegenüber der Eidgenossenschaft oder der Schweizerischen Nationalbank (SNB) in Fremdwährung darstellen, bis zur Höhe des stressbedingten Nettomittelabflusses …", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "2", kind := .permission, quote := "Die marktgängigen Wertpapiere nach Absatz 1 Buchstaben c und cbis können nur der Kategorie 1 zugerechnet werden, wenn sie die folgenden Voraussetzungen erfüllen:", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "2/a", kind := .permission, quote := "Sie weisen ein Risikogewicht von 0 Prozent nach Anhang 2 Ziffer 1 oder 3.2 ERV auf.", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "2/b", kind := .permission, quote := "Bei garantierten Forderungen ist entweder die Garantie einer Zentralregierung oder einer untergeordneten Gebietskörperschaft ausdrücklich, unwiderruflich und unbedingt oder eine solidarische Haftung …", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "2/c", kind := .permission, quote := "Es handelt sich nicht um eine Verbindlichkeit eines Finanzinstituts nach Anhang 1a oder einer mit einem Finanzinstitut verbundenen Gesellschaft. Ausgenommen hiervon sind Anleihen von …", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "3", kind := .effect, quote := "Aktiva der Kategorie 1 werden zum aktuellen Marktwert bewertet.", modelled := false, models := [] }] },
+  { art := "15b", norms := [
+      { path := "1", kind := .effect, quote := "Aktiva der Kategorie 2a umfassen folgende Vermögenswerte:", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "1/a", kind := .effect, quote := "marktgängige Wertpapiere, die Forderungen sind gegenüber:", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "1/a/1", kind := .effect, quote := "einer Zentralregierung,", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "1/a/2", kind := .effect, quote := "einer Zentralbank,", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "1/a/3", kind := .effect, quote := "einer untergeordneten Gebietskörperschaft oder einer sonstigen öffentlich-rechtlichen Körperschaft,", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "1/a/6", kind := .effect, quote := "multilateralen Entwicklungsbanken;", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "1/abis", kind := .effect, quote := "marktgängige Wertpapiere, die von den Institutionen nach Buchstabe a garantiert werden;", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "1/b", kind := .effect, quote := "marktgängige Unternehmensanleihen einschliesslich Geldmarktpapiere, wenn diese von Gesellschaften emittiert wurden, die weder allein noch verbunden mit anderen als Finanzinstitut nach Anhang 1a …", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "1/c", kind := .permission, quote := "marktgängige, spezialgesetzlich gedeckte Schuldverschreibungen, die nicht von der Bank selbst oder einem mit ihr verbundenen anderen Finanzinstitut nach Anhang 1a emittiert wurden; …", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "2", kind := .permission, quote := "Die marktgängigen Wertpapiere nach Absatz 1 Buchstaben a und abis können nur der Kategorie 2a zugerechnet werden, wenn sie die folgenden Voraussetzungen erfüllen:", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "2/a", kind := .permission, quote := "Sie weisen ein Risikogewicht von höchstens 20 Prozent nach Anhang 2 Ziffern 1–3 ERV auf.", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "2/b", kind := .permission, quote := "Es handelt sich nicht um eine Verbindlichkeit eines Finanzinstituts nach Anhang 1a oder einer mit einem Finanzinstitut verbundenen Gesellschaft. Ausgenommen hiervon sind Anleihen von …", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "3", kind := .permission, quote := "Die Unternehmensanleihen nach Absatz 1 Buchstabe b und die gedeckten Schuldverschreibungen nach Absatz 1 Buchstabe c können der Kategorie 2a zugerechnet werden, wenn sie:", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "3/a", kind := .permission, quote := "über ein langfristiges Rating der Ratingklassen 1 oder 2 nach Anhang 2 ERV verfügen;", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "3/b", kind := .permission, quote := "über ein Kurzfrist-Rating der Ratingklasse 1 nach Artikel 64a Absatz 2 ERV verfügen;", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "3/c", kind := .permission, quote := "zur Deckung von Abflüssen im Ausland dienen und über ein Rating einer von der jeweiligen nationalen Aufsichtsbehörde anerkannten Ratingagentur verfügen, das einem Rating nach Buchstabe a oder b …", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "3/d", kind := .permission, quote := "über kein Rating nach den Buchstaben a–c verfügen, aber institutsintern mit einer Ausfallwahrscheinlichkeit bewertet werden, die einem Rating der Ratingklassen 1 oder 2 nach Anhang 2 ERV gleichkommt.", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "4", kind := .effect, quote := "Aktiva der Kategorie 2a werden zum aktuellen Marktwert mit einem Wertabschlag von 15 Prozent bewertet.", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "5", kind := .power, quote := "Die FINMA kann weitere Aktiva der Kategorie 2 (Aktiva der Kategorie 2b) bezeichnen, sofern diese:", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "5/a", kind := .power, quote := "sich nachweislich selbst unter angespannten Marktbedingungen an den Repo- oder Kassamärkten als eine verlässliche Liquiditätsquelle erwiesen haben; und", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "5/b", kind := .power, quote := "nicht von einem Finanzinstitut nach Anhang 1a oder einer mit einem Finanzinstitut verbundenen Gesellschaft emittiert worden sind.", modelled := true, models := ["SwissLaw.LiqV.Hqla"] },
+      { path := "6", kind := .effect, quote := "Aktiva der Kategorie 2b werden zum aktuellen Marktwert bewertet und erfahren einen Wertabschlag von mindestens 50 Prozent.", modelled := true, models := ["SwissLaw.LiqV.Hqla"] }] },
   { art := "15c", norms := [
       { path := "1", kind := .permission, quote := "Für die Berechnung der LCR können die Aktiva wie folgt an den Gesamtbestand der HQLA angerechnet werden:", modelled := true, models := ["SwissLaw.LiqV.Ratios"] },
       { path := "1/a", kind := .permission, quote := "Aktiva der Kategorie 1: unbegrenzt;", modelled := true, models := ["SwissLaw.LiqV.Ratios"] },
@@ -2040,8 +2084,8 @@ def LiqV : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem LiqV_covers : covers LiqV.act LiqV = true := by decide +kernel
 
-/-- 54 of the 117 entries are read by a formal model. -/
-theorem LiqV_modelled : modelledCount LiqV = 54 ∧ normCount LiqV = 117 := by decide +kernel
+/-- 95 of the 159 entries are read by a formal model. -/
+theorem LiqV_modelled : modelledCount LiqV = 95 ∧ normCount LiqV = 159 := by decide +kernel
 
 /-- Relations the LiqV states between its provisions. -/
 def LiqVOverrides : List Override := [

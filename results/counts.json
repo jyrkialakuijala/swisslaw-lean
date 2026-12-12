@@ -31,7 +31,7 @@
       "inForce": 1114
     },
     "LiqV": {
-      "modelled": 54,
+      "modelled": 95,
       "inForce": 304
     },
     "GwG": {
@@ -186,9 +186,9 @@
       "mechanicalOnly": 820
     },
     "LiqV": {
-      "formalized": 54,
+      "formalized": 95,
       "readForFinding": 0,
-      "mechanicalOnly": 250
+      "mechanicalOnly": 209
     },
     "GwG": {
       "formalized": 45,
@@ -365,8 +365,8 @@
     "crossNew": 0,
     "circularsNew": 0,
     "formalizedGone": 0,
-    "formalizedChanged": 5,
-    "formalizedChangedAhead": 3,
+    "formalizedChanged": 6,
+    "formalizedChangedAhead": 4,
     "tasks": {
       "clauses": 144,
       "namedByOrdinance": 90,

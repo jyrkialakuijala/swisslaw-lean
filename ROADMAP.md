@@ -46,7 +46,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 32 | LiqV Art. 23 and the annexes of Art. 23 Abs. 3: the 31–90 day horizon of systemically important banks — **done** (`LiqV.Horizon90`) | S |
 | 33 | LiqV Art. 24 and its annex: the securities eligible for systemically important banks and their haircuts — **done** (`LiqV.Horizon90`) | S |
 | 34 | LiqV Art. 17a: the LCR in significant foreign currencies — **done** (`LiqV.ForeignCurrency`; new finding LiqV-FINMA-32-4-negative) | M |
-| 35 | LiqV Art. 15a–15d: HQLA categories as predicates over an asset description | M |
+| 35 | LiqV Art. 15a–15d: HQLA categories as predicates over an asset description — **done** (`LiqV.Hqla`) | M |
 | 36 | `StableDeposits.allocate` into `Outflows.retailLines`: the deposit-insurance cap allocated across clients before the lines are formed | S |
 | 37 | LiqV-FINMA Art. 44, 45, 48, 49, 51: notice, structured products, early withdrawal, precious-metal accounts, medium-term notes as classifiers | S |
 | 38 | LiqV-FINMA Art. 56 Abs. 1: the five conditions for operative deposits as a predicate | S |
