@@ -17,7 +17,10 @@ all three languages, whether formalized or not:
   (German «Artikel 40», French «art. 39»), the difference is a finding,
   quoting the deciding words of both. Where only one version cites a number,
   it is usually phrasing, and is a flag for reading;
-* percentages and franc amounts compared in the same way.
+* percentages and franc amounts compared in the same way;
+* the bound of an amount: where both versions state the same amount and one
+  bounds it from above («höchstens jedoch 20 Millionen Franken») and the other
+  from below («ma almeno 20 milioni di franchi»), the difference is a finding.
 
 Not checked: modal verbs. Compared paragraph by paragraph, a German «kann»
 and a French «doit» are mostly in different clauses of a restructured
@@ -146,6 +149,35 @@ def quantities(words, lang):
     return out
 
 
+# Words that bound an amount from above or below, standing just before it.
+BOUND = {
+    "DE": {"max": r"höchstens|maximal|nicht mehr als|bis zu|bis höchstens",
+           "min": r"mindestens|wenigstens|minimal|nicht weniger als"},
+    "FRA": {"max": r"au plus|au maximum|maximum|pas plus de|jusqu'à|jusqu’à|jusqu'au|jusqu’au",
+            "min": r"au moins|au minimum|minimum|pas moins de"},
+    "ITA": {"max": r"al massimo|al più|massimo|non oltre|fino al?|fino all[ae]|non più di",
+            "min": r"almeno|minimo|al minimo|non meno di"},
+}
+
+
+def bounds(words, lang):
+    """{quantity key: (max|min, words)} for each amount preceded closely by a
+    bound word (at most three words between)."""
+    out = {}
+    q = quantities(words, lang)
+    for key, phrase in q.items():
+        i = words.find(phrase)
+        before = words[max(0, i - 40):i]
+        best = None   # the bound word nearest to the amount decides
+        for kind in ("max", "min"):
+            for m in re.finditer(r"\b(?:" + BOUND[lang][kind] + r")\b(?=(?:\s+\S+){0,3}\s*$)", before, re.I):
+                if best is None or m.start() > best[1]:
+                    best = (kind, m.start())
+        if best:
+            out[key] = (best[0], before[best[1]:].strip() + " " + phrase)
+    return out
+
+
 def compare(ab, de, other, lang):
     """Findings (substitutions) and flags (one-sided differences)."""
     findings, flags = [], []
@@ -172,6 +204,17 @@ def compare(ab, de, other, lang):
                     flags.append({"act": ab, "language": lang, "site": site(art, path), "check": kind,
                                   "german": "; ".join(a[k] for k in only1),
                                   "other": "; ".join(b[k] for k in only2)})
+            # The same amount bounded the other way: «höchstens 20 Millionen» against «almeno 20 milioni».
+            a, b = bounds(w1, "DE"), bounds(w2, lang)
+            for key in sorted(a.keys() & b.keys()):
+                if a[key][0] != b[key][0]:
+                    word = {"max": "at most", "min": "at least"}
+                    findings.append({
+                        "id": f"{ab}-{site(art, path)}-{lang}-bound-{key}".replace(":", "").replace(" ", ""),
+                        "family": "wording", "basis": "mechanical", "act": ab, "site": site(art, path),
+                        "summary": f"{cite(art, path)}: the German version says {word[a[key][0]]} "
+                                   f"(«{a[key][1]}»), the {NAMES[lang]} version {word[b[key][0]]} "
+                                   f"(«{b[key][1]}»)."})
     return findings, flags
 
 

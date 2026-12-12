@@ -1,130 +1,130 @@
 act,language,site,check,german,other
-BV,FRA,131/3,quantity,10 Prozent,
 BV,FRA,196/Z14/4,quantity,"0,1 Prozent",
-BV,FRA,130/3ter,quantity,"0,1 Prozent; 0,4 Prozent",
+BV,FRA,132/2,quantity,10 Prozent,
 BV,FRA,130/3bis,quantity,"0,1 Prozent",
 BV,FRA,130/3,quantity,"0,3 Prozent; 1 Prozent",
-BV,FRA,132/2,quantity,10 Prozent,
+BV,FRA,130/3ter,quantity,"0,1 Prozent; 0,4 Prozent",
+BV,FRA,131/3,quantity,10 Prozent,
 BV,ITA,196/Z14/4,quantity,"0,1 Prozent",
-BV,ITA,130/3ter,quantity,"0,1 Prozent; 0,4 Prozent",
 BV,ITA,130/3bis,quantity,"0,1 Prozent",
 BV,ITA,130/3,quantity,"0,3 Prozent; 1 Prozent",
-BankG,FRA,8/1,citation,,art. 7
+BV,ITA,130/3ter,quantity,"0,1 Prozent; 0,4 Prozent",
 BankG,FRA,14/6,quantity,2 Millionen Franken,
-BankV,FRA,50/4,citation,,art. 1b
-BankV,FRA,6/2/a,quantity,,1 million de francs
+BankG,FRA,8/1,citation,,art. 7
 BankV,FRA,19/1/a,citation,Artikel 1b,
 BankV,FRA,19/2,citation,Artikel 1b,
+BankV,FRA,6/2/a,quantity,,1 million de francs
+BankV,FRA,50/4,citation,,art. 1b
 BankV,ITA,53/2,citation,,articolo 1b
 BankV,ITA,14g/2,citation,,articolo 1b
-ERV,FRA,72c/3/a,citation,,art. 30b et 30c
-ERV,FRA,30/3,citation,,art. 28 et 29; art. 28 et 29
-ERV,FRA,136/1,citation,Artikel 95,
-ERV,FRA,83/2,citation,,art. 87
-ERV,FRA,35/2,citation,Artikeln 31,
 ERV,FRA,124/4,quantity,,5 %
-ERV,FRA,72f/2,citation,Artikel 4,
-ERV,FRA,77i/1,quantity,100 Prozent,
+ERV,FRA,72c/3/a,citation,,art. 30b et 30c
+ERV,FRA,83/2,citation,,art. 87
 ERV,FRA,92c/b,quantity,"37,5 Milliarden Franken",
+ERV,FRA,77i/1,quantity,100 Prozent,
+ERV,FRA,136/1,citation,Artikel 95,
+ERV,FRA,72f/2,citation,Artikel 4,
+ERV,FRA,30/3,citation,,art. 28 et 29; art. 28 et 29
+ERV,FRA,35/2,citation,Artikeln 31,
+ERV,ITA,124/4,quantity,,5 per cento
 ERV,ITA,72c/3/a,citation,,articoli 30b e 30c
 ERV,ITA,53/5,quantity,,"0,0 per cento"
-ERV,ITA,124/4,quantity,,5 per cento
 ERV,ITA,63/4,quantity,,0 per cento
 LiqV,FRA,20/2,quantity,,5 %
-LiqV,FRA,15c/2/a,quantity,,15 %
 LiqV,FRA,17a/2,quantity,,15 %
-LiqV,ITA,20/2,quantity,,5 per cento
+LiqV,FRA,15c/2/a,quantity,,15 %
 LiqV,ITA,17t,citation,Artikel 47a,
-GwG,FRA,14/2,citation,,art. 2
-GwG,FRA,8a/2bis,quantity,,15 000 francs
-GwG,FRA,2/4ter/b,quantity,,5 millions de francs
+LiqV,ITA,20/2,quantity,,5 per cento
 GwG,FRA,2/5,citation,Artikel 2,
-GwG,ITA,8a/2bis,quantity,,15 000 franchi
+GwG,FRA,2/4ter/b,quantity,,5 millions de francs
+GwG,FRA,8a/2bis,quantity,,15 000 francs
+GwG,FRA,14/2,citation,,art. 2
 GwG,ITA,2/5,citation,Artikel 2,
+GwG,ITA,8a/2bis,quantity,,15 000 franchi
 GwV,ITA,22c/3,citation,Artikel 728,
-GwV-FINMA,FRA,70,citation,Artikeln 12a und 12b; Artikeln 12a und 12b,
-GwV-FINMA,FRA,74/1/f,citation,Artikel 305ter,
 GwV-FINMA,FRA,55/2,citation,Artikel 12a und 12b; Artikel 12a und 12b,
+GwV-FINMA,FRA,70,citation,Artikeln 12a und 12b; Artikeln 12a und 12b,
 GwV-FINMA,FRA,68/2,citation,Artikel 12a und 12b; Artikel 12a und 12b,
+GwV-FINMA,FRA,74/1/f,citation,Artikel 305ter,
 GwV-FINMA,ITA,48/3,citation,,articolo 12
 FINIG,FRA,11/5,quantity,,20 %; 33 %
 FIDLEV,FRA,105/4,citation,Artikel 120,
-FIDLEV,FRA,106/4,citation,Artikel 120,
 FIDLEV,FRA,57/2/b,quantity,,1 milliard de francs
+FIDLEV,FRA,106/4,citation,Artikel 120,
 FIDLEV,ITA,105/4,citation,Artikel 120,
-FIDLEV,ITA,106/4,citation,Artikel 120,
 FIDLEV,ITA,86/1,citation,,articolo 2
+FIDLEV,ITA,106/4,citation,Artikel 120,
 KAG,FRA,45,citation,,art. 125 à 141
 KAG,ITA,45,citation,,art. 125–141
-FinfraG,FRA,93/2/g,citation,,art. 48 à 53k
-FinfraG,FRA,139/3,quantity,,3 %
 FinfraG,FRA,154/2,quantity,,1 million de francs
+FinfraG,FRA,139/3,quantity,,3 %
 FinfraG,FRA,155/2,quantity,,1 million de francs
-FinfraG,ITA,93/2/g,citation,,articoli 48–53k
+FinfraG,FRA,93/2/g,citation,,art. 48 à 53k
 FinfraG,ITA,2/a/3,citation,Art. 48,
-FinfraV,FRA,13/1/f,quantity,,1 million de francs
+FinfraG,ITA,93/2/g,citation,,articoli 48–53k
 FinfraV,FRA,13/1/a,quantity,,1 million de francs
+FinfraV,FRA,13/1/f,quantity,,1 million de francs
 FinfraV,FRA,87/c,citation,Artikel 1,
 FinfraV,ITA,13/1/a,quantity,,1 milioni di franchi
-KKV,FRA,118/3,citation,,art. 15
+KKV,FRA,91a/1/f,quantity,100 Prozent,
 KKV,FRA,62a,citation,Artikel 53,
 KKV,FRA,144/1,citation,,art. 107 à 107d; art. 107 à 107d
-KKV,FRA,91a/1/f,quantity,100 Prozent,
+KKV,FRA,118/3,citation,,art. 15
 KKV,ITA,122b/d,quantity,250 Millionen Franken,
-FINIV,FRA,58,quantity,,1 million de francs
-FINIV,FRA,64,citation,Artikel 41,
-FINIV,FRA,6/n,citation,Artikel 137; Artikel 53; Artikel 67; Artikel 88,
-FINIV,FRA,6/m,citation,Artikel 67; Artikel 88,
-FINIV,FRA,6/o,citation,Artikel 134; Artikel 52; Artikel 66; Artikel 87,
 FINIV,FRA,70a/5,quantity,,"1,5 million de francs"
 FINIV,FRA,14/2,citation,Artikel 65,
+FINIV,FRA,64,citation,Artikel 41,
+FINIV,FRA,6/n,citation,Artikel 137; Artikel 53; Artikel 67; Artikel 88,
+FINIV,FRA,6/o,citation,Artikel 134; Artikel 52; Artikel 66; Artikel 87,
+FINIV,FRA,6/m,citation,Artikel 67; Artikel 88,
+FINIV,FRA,58,quantity,,1 million de francs
 FINIV,ITA,89,citation,,art. 63
 FINIV-FINMA,FRA,10/2,quantity,,25 millions de francs
 FINIV-FINMA,FRA,7/1,quantity,,100 millions de francs
+FINIV-FINMA,ITA,10/2,quantity,,25 milioni di franchi
 FINIV-FINMA,ITA,15/2/b,quantity,3 Prozent,
 FINIV-FINMA,ITA,15/2/a,quantity,2 Prozent,
-FINIV-FINMA,ITA,10/2,quantity,,25 milioni di franchi
 FINIV-FINMA,ITA,7/1,quantity,,100 milioni di franchi
 RelV-FINMA,FRA,98/1,citation,Artikel 28,
+ABV-FINMA,FRA,14/c,citation,,"article 5, 2e"
 ABV-FINMA,FRA,4/1/f,citation,,"article 3bis, 1e"
 ABV-FINMA,FRA,4/1/g,citation,,"article 3, 2e"
-ABV-FINMA,FRA,14/c,citation,,"article 5, 2e"
-FinfraV-FINMA,FRA,3/2,citation,Art. 75,
+FinfraV-FINMA,FRA,2,citation,Artikel 37,
 FinfraV-FINMA,FRA,1/1,citation,Artikel 36,
 FinfraV-FINMA,FRA,5/3,citation,Artikel 37,
-FinfraV-FINMA,FRA,2,citation,Artikel 37,
+FinfraV-FINMA,FRA,3/2,citation,Art. 75,
 FinfraV-FINMA,ITA,22/1/b/6,citation,,articolo 17
 FinfraV-FINMA,ITA,22/1/b/5,citation,Artikel 17,
 FINMA-GebV,ITA,19a/1/a/2,quantity,100 000 Franken,
-KreV-FINMA,FRA,106,quantity,,0 %
-KreV-FINMA,FRA,99/1,quantity,2 prozent,
-KreV-FINMA,FRA,39/6,quantity,,0 %
-KreV-FINMA,FRA,33/3,citation,Artikel 18,
-KreV-FINMA,FRA,153/3,quantity,,0 %
-KreV-FINMA,FRA,153/2,quantity,,0 %
 KreV-FINMA,FRA,97/3,quantity,,0 %
 KreV-FINMA,FRA,97/2,quantity,,0 %
 KreV-FINMA,FRA,89/a,quantity,,0 %
+KreV-FINMA,FRA,106,quantity,,0 %
 KreV-FINMA,FRA,87/2/b,quantity,,0 %
 KreV-FINMA,FRA,87/1/c,quantity,,0 %
 KreV-FINMA,FRA,87/1,quantity,,0 %
-KreV-FINMA,ITA,106,quantity,,0 per cento
-KreV-FINMA,ITA,99/1,quantity,2 prozent,
-KreV-FINMA,ITA,39/6,quantity,,0 per cento
-KreV-FINMA,ITA,153/3,quantity,,0 per cento
-KreV-FINMA,ITA,153/2,quantity,,0 per cento
+KreV-FINMA,FRA,33/3,citation,Artikel 18,
+KreV-FINMA,FRA,39/6,quantity,,0 %
+KreV-FINMA,FRA,99/1,quantity,2 prozent,
+KreV-FINMA,FRA,153/3,quantity,,0 %
+KreV-FINMA,FRA,153/2,quantity,,0 %
 KreV-FINMA,ITA,97/3,quantity,,0 per cento
 KreV-FINMA,ITA,97/2,quantity,,0 per cento
 KreV-FINMA,ITA,89/a,quantity,,0 per cento
+KreV-FINMA,ITA,106,quantity,,0 per cento
 KreV-FINMA,ITA,87/2/b,quantity,,0 per cento
 KreV-FINMA,ITA,87/1/c,quantity,,0 per cento
 KreV-FINMA,ITA,87/1,quantity,,0 per cento
+KreV-FINMA,ITA,39/6,quantity,,0 per cento
+KreV-FINMA,ITA,99/1,quantity,2 prozent,
+KreV-FINMA,ITA,153/3,quantity,,0 per cento
+KreV-FINMA,ITA,153/2,quantity,,0 per cento
 MarV-FINMA,FRA,13/2/a,quantity,,3 %
 MarV-FINMA,ITA,13/2/a,quantity,,3 per cento
-InsV-FINMA,FRA,11/2,citation,Artikel 51,
-InsV-FINMA,FRA,14/1,citation,Artikel 52k,
-InsV-FINMA,FRA,40/2,citation,Artikel 138b; Artikel 54c,
 InsV-FINMA,FRA,1,citation,Artikeln 137–138d; Artikeln 137–138d; Artikeln 52a–54j; Artikeln 52a–54j,
+InsV-FINMA,FRA,40/2,citation,Artikel 138b; Artikel 54c,
+InsV-FINMA,FRA,14/1,citation,Artikel 52k,
+InsV-FINMA,FRA,11/2,citation,Artikel 51,
 APV-FINMA,FRA,27,citation,Artikeln 65 und 73; Artikeln 65 und 73,
 APV-FINMA,FRA,7/2,citation,Artikel 47,
 AVO-FINMA,FRA,81/1,citation,Artikel 54,

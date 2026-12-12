@@ -335,11 +335,11 @@ Some findings, with the theorem that proves each:
 
 - **FINMAG.** Art. 59 Abs. 1 and 61 Abs. 2 cite an Art. 58 that has had
   only one paragraph since 2018 (`Gen.FINMAG.ref_faults`).
-- **FINIG Art. 75 and GwV Art. 1a.**
+- **FINIG Art. 75 and GwV Art. 1.**
   - FINIG Art. 75 Abs. 4 Bst. e and Abs. 5 cite FINMAG Art. 15 Abs. 2
     Bst. a, which is repealed.
-  - GwV Art. 1a Abs. 2 cites «Artikel 2 Absatz 3quater GwG», which does not
-    exist.
+  - GwV Art. 1 Bst. ater Ziff. 2 cites «Artikel 2 Absatz 3quater GwG», which
+    does not exist in the GwG in force.
 
   Both are proved in `Gen.CrossRefs`.
 - **BV Art. 139b Abs. 3.** When the two sums of percentage shares are equal,

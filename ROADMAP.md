@@ -387,7 +387,7 @@ existed. Status as of the commit that added this section.
 
 | # | Item | Size |
 |---|---|---|
-| 301 | Modal verbs compared across languages after the sentences are aligned (the word-level check was dropped: 0 of 10 sampled flags real) | M |
+| 301 | Modal verbs compared across languages after the sentences are aligned (the word-level check was dropped: 0 of 10 sampled flags real) — **changed**: bounds of amounts («höchstens» / «almeno») are compared (`tools/textchecks.py`, found KKV Art. 122b in Italian); modal verbs still open | M |
 | 302 | The 129 one-sided flags of `results/language-checks.csv` read once, and the checks narrowed by what they show | S |
 | 303 | Unbalanced brackets and quotation marks in all three languages | S |
 | 304 | Every outside finding that is confirmed added to `data/benchmark/`, and every one that is not, as a case to stay silent on | S |
@@ -395,3 +395,25 @@ existed. Status as of the commit that added this section.
 | 306 | Every finding's excerpt checked to contain the words its summary quotes | S |
 | 307 | The scrutiny levels shown per act on the site, beside the coverage | S |
 | 308 | The 58 readings in `data/readings-review.json` reviewed by someone who did not write the module | M |
+
+## N. From the comparison with lean-ch-law
+
+A second independent project, [lean-ch-law](https://github.com/swissspidy/lean-ch-law),
+audits all federal acts for defects in Lean, without modelling what they mean.
+Its findings in our 37 acts mostly agree with ours. Three of its points held up
+against our sources:
+- KKV Art. 122b in Italian bounds from below where the German bounds from
+  above (now reported);
+- the README named GwV Art. 1a Abs. 2 for what is Art. 1 Bst. ater Ziff. 2
+  (corrected);
+- KreV-FINMA Art. 50: the German «Artikel 57» and the French «art. 56, al. 2,
+  let. a» both lead to the SA-CCR, so the divergence is one of citation, not of
+  meaning.
+
+| # | Item | Size |
+|---|---|---|
+| 309 | Citations into acts not held here (OR, NBG, VAG) checked against the SR index or those acts: BankG Art. 12 Abs. 3 Bst. a and d, FinfraG Art. 23 Abs. 4 Bst. b, FINIV Art. 6 Bst. n, KAG Art. 87 | M |
+| 310 | A finding that Fedlex already footnotes («Siehe heute …») marked as known | S |
+| 311 | Structural language differences told apart from label markup defects (GwG Art. 12 in Italian has the text of Bst. bbis under a placeholder label) | S |
+| 312 | Calibration: planted false findings that the second reading must reject, and a blind random sample of articles to estimate the share of defects the detectors miss | M |
+| 313 | A benchmark shared with other projects, keyed by SR number, article, path and language | M |

@@ -46,6 +46,8 @@ DETECTORS = {
                "(tools/textchecks.py).",
     "citation": "Citations differ across languages: the German version cites one article and the other "
                 "version another, in the same subdivision (tools/textchecks.py).",
+    "bound": "Bounds differ across languages: the same amount is a maximum in one version and a minimum in "
+             "the other («höchstens» against «almeno») (tools/textchecks.py).",
     "quantity": "Amounts differ across languages: a percentage or a sum in francs in one version is another "
                 "in the other version, in the same subdivision (tools/textchecks.py).",
 }
