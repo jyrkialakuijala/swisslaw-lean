@@ -8,6 +8,9 @@ unless --force is given.
   python3 -I tools/fetch.py --lang FRA|ITA [ABBREV ...]     → <abbrev>.FRA.xml
   python3 -I tools/fetch.py --history N [ABBREV ...]        → the N previous versions,
                                                               <abbrev>@<date>.xml
+  python3 -I tools/fetch.py --since 2020-01-01 [ABBREV ...] → every previous version in force
+                                                              on or after that day (the one
+                                                              in force then included)
   python3 -I tools/fetch.py --upcoming                      → the versions and new acts of each
                                                               step of tools/upcoming.json, <abbrev>@<date>.xml;
                                                               those Fedlex has no text of yet are built
@@ -67,7 +70,8 @@ def main(argv):
     force = "--force" in argv
     lang = argv[argv.index("--lang") + 1] if "--lang" in argv else "DEU"
     history = int(argv[argv.index("--history") + 1]) if "--history" in argv else 0
-    skip = {argv[i + 1] for i, a in enumerate(argv) if a in ("--lang", "--history")}
+    since = argv[argv.index("--since") + 1] if "--since" in argv else ""
+    skip = {argv[i + 1] for i, a in enumerate(argv) if a in ("--lang", "--history", "--since")}
     wanted = [a for a in argv if not a.startswith("--") and a not in skip]
     CACHE.mkdir(parents=True, exist_ok=True)
     acts = json.loads((ROOT / "tools" / "acts.json").read_text())
@@ -120,8 +124,14 @@ def main(argv):
     for act in acts:
         if wanted and act["abbrev"] not in wanted:
             continue
-        if history:
-            older = [v for v in versions(act) if v < act["version"]][-history:]
+        if history or since:
+            older = [v for v in versions(act) if v < act["version"]]
+            if since:
+                # From the version in force on that day: the last one starting on or before it.
+                first = max([v for v in older if v <= since] or [""])
+                older = [v for v in older if v >= first]
+            else:
+                older = older[-history:]
             for v in older:
                 try:
                     path, msg = fetch(act, force, version=v)

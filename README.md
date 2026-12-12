@@ -823,7 +823,7 @@ law ahead, and the drafts that would change it. The footnotes are read per
 subdivision (`docs/data/history.json`: «2/c», or empty for the article as a
 whole), so a timeline lists only the amendments of the provision, of what
 contains it, or of what it contains, not those of a sibling paragraph. The day
-its wording in force applies from is exact for 146 provisions: the cached
+its wording in force applies from is exact for 225 provisions: the cached
 versions show the change and a single amendment falls in that interval. For
 the others it is an upper bound. Where no amendment concerns the provision, its
 wording is as old as the article, and the article's earliest amendment bounds
@@ -854,10 +854,13 @@ circulars they repeal), the open consultation, and the stages of FINMA's planned
 projects, each over the quarter FINMA gives.
 
 Every act is also one Lean value indexed by date, `SwissLaw.Gen.Dated.<Act>`
-(`tools/dated.py`): the 122 versions the project has, each with the day it
-applies from (69 earlier versions from the cache, whose structure is generated
-in `SwissLaw/Gen/Dated/`, the 41 in force and those of the law ahead), and
-`on d`, the version that applies on a day. Nothing is generated twice: 25 earlier
+(`tools/dated.py`): the 162 versions the project has, each with the day it
+applies from, and `on d`, the version that applies on a day. These are 109
+earlier versions from the cache, whose structure is generated in
+`SwissLaw/Gen/Dated/`, the 41 in force, and those of the law ahead. The earlier
+versions are every consolidation since 2020 for which Fedlex publishes XML
+(`tools/fetch.py --since 2020-01-01`), starting with the one in force on
+1 January 2020. Nothing is generated twice: 32 earlier
 versions have the articles and subdivisions of the next version and reuse its
 structure (with a proof by `rfl` that they agree), and a step of the law ahead
 generates only the acts it changes, taking the others from the step before. With it the kernel checks the nine
