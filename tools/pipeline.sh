@@ -16,6 +16,7 @@ python3 -I tools/corrections.py     # editorial corrections (Berichtigungen) →
 python3 -I tools/historical.py      # citations of earlier versions and repealed acts → SwissLaw/Gen/Historical.lean
 python3 -I tools/amendments.py      # amendment footnotes read in full → SwissLaw/Gen/Amendments.lean
 python3 -I tools/headings.py        # marginal notes in three languages → SwissLaw/Gen/Headings.lean
+python3 -I tools/annex_articles.py  # citations of articles inside annexes → SwissLaw/Gen/AnnexArticleRefs.lean
 python3 -I tools/compare.py         # French and Italian, earlier versions
 python3 -I tools/norms.py           # rules layer                       → SwissLaw/Gen/Norms.lean
 python3 -I tools/findings.py        # findings record (with tools/textchecks.py) → SwissLaw/Gen/Findings.lean

@@ -1,0 +1,12 @@
+{
+ "id": "BankV-Anhang1-22-de-range-a",
+ "verdict": "confirmed",
+ "checked": [
+  "BankV Anhang 1 Ziff. 22 (German, French, Italian XML)",
+  "BankV versions 2020-01-01, 2021-08-01, 2023-01-01, 2023-01-23, 2027-01-01",
+  "RelV-FINMA Ziff. 3.1 Bst. c (German, French)",
+  "all German XML in the cache: ranges with «a», with a dash and with «bis»"
+ ],
+ "note": "Second reading of the XML. The German is «734, 734<i>a</i> a 734<i>f</i>»: the lone «a» stands outside the italic suffixes, a separate word between two article numbers. French «734a à 734f», Italian «734a a 734f». The footnote in all three languages: reference adapted under Art. 12 Abs. 2 PublG on 1 January 2023. Versions up to 2023-01-01 read «Artikel 663c Absatz 3 OR»; the new wording appears from 2023-01-23. Across the German texts the «X a Y» range occurs only here and in RelV-FINMA, which quotes this point; there are 232 dash ranges with letter suffixes and none written with «bis».",
+ "counterReading": "The «a» could be a detached article suffix or a German abbreviation. Neither holds: the suffixes are marked separately, «a» is no article and no German abbreviation means «bis», and the pre-2023 German was normal. The cause, a copy from the Italian during the adaptation, is inferred, not recorded."
+}

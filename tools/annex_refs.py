@@ -35,6 +35,24 @@ AMENDING = re.compile(r"^\s*,?\s*(?:der|des)\s+(?:V|Verordnung|BG|Bundesgesetzes
 LEAD = re.compile(r"^\s*,?\s*(?:(?:des|der|dem|zur|zum|im|nach|gemäss)\s+)?")
 
 
+BLOCK = {A + t for t in ("p", "td", "th", "tr", "num", "heading", "subheading", "paragraph", "item", "point",
+                          "level", "blockList", "listIntroduction", "content", "table", "blockContainer")}
+
+
+def block_text(elem):
+    """The words of elem without footnotes, with a space after each block (a table cell, a
+    point, a paragraph), so that «… Absätze 1–4» and the next point «3.1 …» stay apart."""
+    if elem.text:
+        yield elem.text
+    for c in elem:
+        if c.tag != A + "authorialNote":
+            yield from block_text(c)
+            if c.tag in BLOCK:
+                yield " "
+        if c.tail:
+            yield c.tail
+
+
 def annex_texts(path):
     """(annex id, words) of each annex of the act."""
     root = ET.parse(path).getroot()
@@ -46,7 +64,7 @@ def annex_texts(path):
         num = head.find(f"{A}block[@name='num']")
         m = g.ANNEX_NUM.match(g.norm_space("".join(g.text_without_notes(num if num is not None else head))))
         if m:
-            yield "Anhang" + (f" {m.group(1)}" if m.group(1) else ""), g.norm_space("".join(g.text_without_notes(main)))
+            yield "Anhang" + (f" {m.group(1)}" if m.group(1) else ""), g.norm_space("".join(block_text(main)))
 
 
 # «Ziffern 2.3 und 2.7», «Ziffern 5, 6, 7 und 8.1», «Ziffern 1.1 bis 1.3»: the further points.

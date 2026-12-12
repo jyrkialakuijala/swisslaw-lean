@@ -444,6 +444,16 @@ capture:
      `SwissLaw/Gen/Headings.lean` (from `tools/headings.py`) sets the French
      and Italian notes beside the German one. The kernel proves for every act
      that the three texts give a marginal note to the same articles.
+   - `SwissLaw/Gen/AnnexArticleRefs.lean` (from `tools/annex_articles.py`)
+     reads the citations of articles in the annexes. The tables of the
+     capital, liquidity and disclosure ordinances cite the articles they
+     implement, and the fee tariff cites the provisions each fee applies to.
+     That gives 453 citations in the annexes of 27 acts, into 31 acts of the
+     project; 49 more cite acts outside it. A citation with no act named, or
+     a bare parenthetical in a table, cites the annex's own act. The kernel
+     proves that every one names a provision in force. One range is written
+     with the Italian «a» in the German text: BankV Anhang 1 Ziff. 22,
+     «Artikeln 734, 734a a 734f OR».
    - `SwissLaw/Gen/CrossRefs.lean` (from `tools/enrich.py`) does the same for
      citations of *other* acts. An act is identified by its abbreviation,
      short title or date against an index of the whole collection in force.
