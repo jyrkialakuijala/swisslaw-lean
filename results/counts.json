@@ -131,7 +131,7 @@
       "inForce": 204
     },
     "KreV-FINMA": {
-      "modelled": 42,
+      "modelled": 76,
       "inForce": 686
     },
     "MarV-FINMA": {
@@ -311,9 +311,9 @@
       "mechanicalOnly": 172
     },
     "KreV-FINMA": {
-      "formalized": 42,
+      "formalized": 76,
       "readForFinding": 0,
-      "mechanicalOnly": 644
+      "mechanicalOnly": 610
     },
     "MarV-FINMA": {
       "formalized": 0,

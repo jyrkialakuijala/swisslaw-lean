@@ -197,6 +197,26 @@
   "review": "not reviewed"
  },
  {
+  "module": "SwissLaw.ERV.Collateral",
+  "declaration": "SwissLaw.ERV.Collateral.byBand",
+  "line": 134,
+  "provisions": [
+   "Anhang 3 Ziff. 4 KreV-FINMA"
+  ],
+  "reading": "Reading adopted: the published table merges cells. For sovereigns and securitisations it gives three values over the five maturity bands (4.1: «0,5 % 2 % 4 %»; 4.2: «1 % 3 % 6 %»; 4.1 securitisations «2 % 8 % 16 %», 4.2 «4 % 12 % 24 %»), read as up to one year, over one and up to five years, and over five years, the bands of the Basel table it follows. The column of other issuers gives five values («1 % 3 % 4 % 6 % 12 %» and «2 % 4 % 6 % 12 % 20 %»).",
+  "review": "not reviewed"
+ },
+ {
+  "module": "SwissLaw.ERV.Collateral",
+  "declaration": "SwissLaw.ERV.Collateral.adjustedExposure",
+  "line": 216,
+  "provisions": [
+   "Anhang 3 Ziff. 2 KreV-FINMA"
+  ],
+  "reading": "Reading adopted: the formula itself is an image in the source; it is read as the Basel formula E* = max(0, E·(1 + He) − C·(1 − Hc − Hfx)). Haircuts in tenths of a percent; rounded up.",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.ERV.Concentration",
   "declaration": "SwissLaw.ERV.Concentration.limit",
   "line": 125,

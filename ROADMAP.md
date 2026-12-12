@@ -38,7 +38,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 24 | RVV-FINMA Art. 14: nth-to-default baskets — **done** (`ERV.NthToDefault`) | S |
 | 25 | RVV-FINMA Art. 1–2: groups of connected counterparties computed from links (a union-find), proved to partition the counterparties — **done** (`ERV.ConnectedGroups`) | M |
 | 26 | KreV-FINMA Art. 3–27: SA-CCR replacement cost and potential future exposure — **done** (`ERV.SaCcr`; Anhang 1 formulas are images, so their results are inputs) | L |
-| 27 | KreV-FINMA Art. 85–103: collateral, the simple and the comprehensive approach with haircuts | M |
+| 27 | KreV-FINMA Art. 85–103: collateral, the simple and the comprehensive approach with haircuts — **done** (`ERV.Collateral`) | M |
 | 28 | MarV-FINMA: the simplified standard approach for market risk | L |
 | 29 | HBEV-FINMA: the boundary between trading book and banking book as a classifier | M |
 | 30 | OffV-FINMA: which disclosure tables apply per category and how often | M |

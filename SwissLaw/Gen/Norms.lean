@@ -3209,14 +3209,62 @@ def KreV_FINMA : List ArticleNorms := [
       { path := "4", kind := .prohibition, quote := "Inflationsderivate können als Zinsderivate behandelt werden. Bei der Aggregation der Wertaufschläge dürfen Inflationsderivate der gleichen Währung untereinander, nicht aber mit den übrigen …", modelled := false, models := [] }] },
   { art := "23", norms := [
       { path := "a", kind := .effect, quote := "Die SEN der Währungsderivate werden nach Währungspaaren getrennt durch Addition vollständig verrechnet.", modelled := true, models := ["SwissLaw.ERV.SaCcr"] },
-      { path := "b", kind := .effect, quote := "Die absoluten Beträge der verrechneten SEN eines jeden Währungspaars werden addiert.", modelled := true, models := ["SwissLaw.ERV.SaCcr"] }] }
+      { path := "b", kind := .effect, quote := "Die absoluten Beträge der verrechneten SEN eines jeden Währungspaars werden addiert.", modelled := true, models := ["SwissLaw.ERV.SaCcr"] }] },
+  { art := "86", norms := [
+      { path := "1", kind := .effect, quote := "Das Risikogewicht nach dem einfachen Ansatz beträgt mindestens 20 Prozent, ausser wenn ein spezifisches Risikogewicht nach Artikel 87 zur Anwendung kommt.", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "2", kind := .effect, quote := "Das Risikogewicht des durch eine anerkannte finanzielle Sicherheit besicherten Positionsteils entspricht dem Risikogewicht des als Sicherheit dienenden Finanzinstruments.", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "3", kind := .exemption, quote := "Werden Instrumente nach Artikel 85 Absatz 1 Buchstabe a, ausgenommen Treuhandanlagen, als Sicherheiten bei einer dritten Bank nicht treuhänderisch gehalten, so erhält der besicherte Teil der …", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Positionsteile, die durch bei einer dritten Bank platzierte Treuhandanlagen besichert sind, erhalten das Risikogewicht der dritten Bank.", modelled := false, models := [] },
+      { path := "5", kind := .effect, quote := "Eine allfällige Währungsinkongruenz ist nach Artikel 77 zu behandeln.", modelled := false, models := [] }] },
+  { art := "87", norms := [
+      { path := "1", kind := .effect, quote := "Ein Risikogewicht von null Prozent gilt nach dem einfachen Ansatz in folgenden Fällen für den besicherten Teil, sofern dieser und die zugehörigen Sicherheiten auf die gleiche Währung lauten:", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "1/a", kind := .effect, quote := "bei qualifizierten Repo- und repoähnlichen Geschäften (Art. 89) mit einem wesentlichen Marktteilnehmer (Art. 88);", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "1/b", kind := .effect, quote := "bei Sicherheiten in Form von Bareinlagen bei der kreditgebenden Bank, Kassenobligationen oder vergleichbaren Instrumenten, die von der kreditgebenden Bank emittiert wurden, sowie Treuhandanlagen bei …", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "1/c", kind := .effect, quote := "bei Sicherheiten in Form von Wertpapieren einer Zentralregierung, einer Zentralbank oder einer öffentlich-rechtlichen Körperschaft mit einem Risikogewicht von null Prozent nach dem internationalen …", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "1/d", kind := .effect, quote := "bei ausserbörslich abgeschlossenen Geschäften mit Derivaten (OTC-Derivatgeschäften) mit täglicher Marktbewertung und mit Sicherheiten in Form von Barmitteln.", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "2", kind := .effect, quote := "Ein Risikogewicht von 10 Prozent gilt für den besicherten Teil folgender Geschäfte, sofern der besicherte Teil und die zugehörigen Sicherheiten auf die gleiche Währung lauten:", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "2/a", kind := .effect, quote := "qualifizierte Repo- und repoähnliche Geschäfte (Art. 89) mit Marktteilnehmern, die nicht unter Artikel 88 fallen;", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "2/b", kind := .effect, quote := "OTC-Derivatgeschäfte mit täglicher Marktbewertung und mit Sicherheiten in Form von Wertpapieren einer Zentralregierung, einer Zentralbank oder einer öffentlich-rechtlichen Körperschaft mit einem …", modelled := true, models := ["SwissLaw.ERV.Collateral"] }] },
+  { art := "88", norms := [
+      { path := "a", kind := .effect, quote := "Zentralregierungen, Zentralbanken, supranationale Organisationen und öffentlich-rechtliche Körperschaften;", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "b", kind := .effect, quote := "Banken und kontoführende Wertpapierhäuser;", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "c", kind := .effect, quote := "andere im Finanzbereich tätige Unternehmen, einschliesslich Versicherungsunternehmen, mit einem Risikogewicht von 20 Prozent nach dem SA-BIZ;", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "d", kind := .effect, quote := "beaufsichtigte kollektive Kapitalanlagen, die Eigenmittelanforderungen oder Verschuldungsbegrenzungen unterliegen;", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "e", kind := .effect, quote := "beaufsichtigte Pensionskassen;", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "f", kind := .effect, quote := "qualifizierte zentrale Gegenparteien.", modelled := true, models := ["SwissLaw.ERV.Collateral"] }] },
+  { art := "89", norms := [
+      { path := "a", kind := .effect, quote := "Sowohl die Forderung als auch die Sicherheit sind entweder Bargeld oder Wertpapiere einer Zentralregierung, einer Zentralbank oder einer öffentlich-rechtlichen Körperschaft mit einem Risikogewicht …", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "b", kind := .effect, quote := "Die Forderung und die Sicherheit lauten auf die gleiche Währung.", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "c", kind := .effect, quote := "Entweder hat die Transaktion eine Ursprungslaufzeit von höchstens einem Tag oder die Forderung und die Sicherheit werden täglich zu Marktwerten bewertet und unterliegen täglichen Nachschusspflichten.", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "d", kind := .effect, quote := "Erfüllt die Gegenpartei ihre Nachschusspflicht nicht, so wird die Sicherheit innerhalb von vier Geschäftstagen nach der letzten Neubewertung veräussert.", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "e", kind := .effect, quote := "Das Geschäft wird über ein Zahlungs- und Effektenabwicklungssystem abgewickelt, das für die betreffende Art von Repo- und repoähnlichen Geschäften allgemein anerkannt ist.", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "f", kind := .effect, quote := "Die Dokumentation, die im Markt für die Repo- und repoähnlichen Geschäfte mit den betreffenden Wertpapieren üblich ist, liegt vor.", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "g", kind := .effect, quote := "Die in der Dokumentation nach Buchstabe f enthaltenen vertraglichen Be-stimmungen sehen vor, dass das Geschäft fristlos kündbar ist, wenn die Gegenpartei ihrer Verpflichtung zur Lieferung von Bar- …", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "h", kind := .effect, quote := "Beim Ausfall der Gegenpartei infolge Insolvenz oder Konkurs hat die Bank einen uneingeschränkten, rechtlich durchsetzbaren Anspruch auf sofortige Inbesitznahme und Verwertung der Sicherheiten.", modelled := true, models := ["SwissLaw.ERV.Collateral"] }] },
+  { art := "94", norms := [
+      { path := "1", kind := .effect, quote := "Für anerkannte finanzielle Sicherheiten nach den Artikeln 92 und 93 gelten die Standard-Sicherheitsabschläge nach Anhang 3 Ziffer 4. Bei zusätzlichen anerkannten Sicherheiten nach Artikel 93, die …", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "2", kind := .effect, quote := "Bei Währungsinkongruenz zwischen Forderung und Sicherheit gilt ein zusätzlicher Sicherheitsabschlag von 8 Prozent.", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "3", kind := .effect, quote := "Die Standard-Sicherheitsabschläge gelten unter folgenden Voraussetzungen:", modelled := false, models := [] },
+      { path := "3/a", kind := .effect, quote := "tägliche Neubewertung der Forderungen und Sicherheiten;", modelled := false, models := [] },
+      { path := "3/b", kind := .effect, quote := "tägliche Nachschusspflicht; und", modelled := false, models := [] },
+      { path := "3/c", kind := .effect, quote := "zehntägige Haltedauer.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Setzen sich Sicherheiten aus einem Korb von Aktiven zusammen, so berechnet sich der Standard-Sicherheitsabschlag auf den Korb nach der Formel in Anhang 3 Ziffer 5.", modelled := false, models := [] }] },
+  { art := "96", norms := [
+      { path := "1", kind := .effect, quote := "Für die Berechnung des Sicherheitsabschlags ist bei täglicher Nachschusspflicht folgende Mindesthaltedauer zu verwenden:", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "1/a", kind := .effect, quote := "5 Geschäftstage für Repo- und repoähnliche Geschäfte;", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "1/b", kind := .effect, quote := "10 Geschäftstage für andere Kapitalmarkttransaktionen, Lombardkredite und Derivate, unter Vorbehalt der Artikel 147 und 148;", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "1/c", kind := .effect, quote := "20 Geschäftstage für:", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "1/c/1", kind := .effect, quote := "Netting-Sets, die zu jedem beliebigen Zeitpunkt innerhalb des vorangegangenen Quartals mehr als 5000 Geschäfte umfassten,", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "1/c/2", kind := .permission, quote := "Netting-Sets und Transaktionen, die entweder mindestens ein Geschäft mit illiquiden Sicherheiten oder ein Derivat enthalten, das nicht ohne Weiteres ersetzt werden kann.", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "2", kind := .effect, quote := "Die Mindesthaltedauer für Netting-Sets und Transaktionen ist zu verdoppeln, wenn es in den letzten zwei Quartalen mehr als zwei Streitigkeiten über die Margenforderung gab, die länger andauerten als …", modelled := true, models := ["SwissLaw.ERV.Collateral"] },
+      { path := "3", kind := .effect, quote := "Für besicherte Kredite beträgt die Mindesthaltedauer bei täglicher Neubewertung 20 Geschäftstage.", modelled := true, models := ["SwissLaw.ERV.Collateral"] }] }
 ]
 
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem KreV_FINMA_covers : covers KreV_FINMA.act KreV_FINMA = true := by decide +kernel
 
-/-- 42 of the 75 entries are read by a formal model. -/
-theorem KreV_FINMA_modelled : modelledCount KreV_FINMA = 42 ∧ normCount KreV_FINMA = 75 := by decide +kernel
+/-- 76 of the 117 entries are read by a formal model. -/
+theorem KreV_FINMA_modelled : modelledCount KreV_FINMA = 76 ∧ normCount KreV_FINMA = 117 := by decide +kernel
 
 /-- Relations the KreV-FINMA states between its provisions. -/
 def KreV_FINMAOverrides : List Override := [
