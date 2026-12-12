@@ -391,7 +391,112 @@ All are in `data/benchmark/cases.json` and run in CI:
 - **Grade by consequence** (315), and **diversify the readers**: disagreements
   go first to a reader unlike those that produced them (308).
 
-## 8. In short
+## 8. Lessons from other legal systems
+
+The list [legal-formalization-resources](https://github.com/legalese/legal-formalization-resources)
+collects formalizations of law in many countries and many languages: Catala,
+L4, Blawx, OpenFisca, LegalRuleML, Mlang, about fifty Lean projects and more.
+It opens with a warning that applies to us. A hundred files of computable
+definitions beside sixty thousand that are not computable is not «formalized
+law». What follows was read from those projects' own papers and pages; where
+it is our inference, it says so.
+
+### Hazards others have met
+
+1. **Faithful code, wrong law.** Catala's authors found that a widely used
+   open implementation of French family benefits had missed an exception for
+   single-child families overseas. They found it only because they compared
+   that implementation with their own. Two implementations that differ are
+   what reveals such an omission. A formalization checked only against itself
+   cannot reveal it. *Control:* differential tests against an implementation
+   written by someone else (ROADMAP 167, 183).
+2. **Unnoticed programming choices.** A study of French housing benefits
+   classifies the choices that developers make without saying so:
+   imprecision, simplification and making things invisible. Our register of
+   readings adopted is the answer, but only if rounding and truncation are
+   entered in it as well (181, 325). Several of our calculators round «up, the
+   cautious direction»; that is a reading, and it should be listed as one.
+3. **The specification gap.** In one administration, lawyers wrote a
+   specification in prose and programmers coded from it, «often never
+   referring back to the original statute text». Our verbatim quotations close
+   this gap for the words. They do not close it for the structure: a module can
+   quote every paragraph and still combine the paragraphs wrongly.
+4. **A lawyer's review is a weak check by itself.** In Catala's user study, a
+   ≤ was planted as a ≥. Of seven law graduates ready to certify the code, two
+   saw it. Review by a lawyer needs targeted questions («is this bound
+   inclusive?»), not a general request for approval.
+5. **A proof is not fidelity.** One Lean project on US law found that 362 of
+   1 516 faults found by reading did not hold on the text. The list's own
+   guide puts it in one sentence: a proof shows that the rules as written have
+   the flaw, not that they were written correctly. This is our «formalized
+   versus scrutinized» distinction (section 6), seen from the other side.
+6. **Interpretations with no authority become authoritative.** Studies of
+   rule systems used in production note that those who encode the rules may
+   lack the authority to decide what the law means, yet their encodings come to
+   be treated as if they had it. A reading adopted here is not an
+   interpretation with any authority, and the README must say so where
+   calculators are offered.
+7. **Disclosure.** Some defects in financial-market law can be exploited.
+   Several projects on the list follow a disclosure practice: tell the
+   drafting office first, and publish an exploitable gap only after it is
+   closed. We had no such policy (ROADMAP 324).
+
+### Approaches worth adopting
+
+- **Exceptions as a structure, conflicts as findings.** Catala labels each rule
+  and arranges its exceptions as a tree; when two exceptions apply at once, the
+  program stops with a conflict, which signals «either programmer error, or a
+  fatal flaw in the law». In Lean that stop becomes a proof obligation: a
+  theorem that no two exceptions apply together. Where the theorem fails, the
+  counterexample is a finding (ROADMAP 316).
+- **One provision, one rule, side by side.** Catala sets the code directly
+  under the paragraph it implements. We quote the paragraph inside the code;
+  an isomorphism report would list the quoted subdivisions that have no
+  definition, and the definitions that quote nothing (317).
+- **Dated parameters with a reference each.** OpenFisca and GETTSIM give every
+  parameter value a date and a legal reference. Our phase-ins (Art. 148e ERV,
+  the output floor) are such tables. A single table of all of them would make
+  them testable and reusable (63, 318).
+- **The time a law is in force and the time it applies to facts.** These
+  differ under transitional provisions. Each calculator should say which of
+  the two it takes (319).
+- **Expected values written from the text.** In L4 commons the expected test
+  values are written by hand from the statute, never copied from the program's
+  output. In OpenFisca every formula is tested at its boundary values
+  (320).
+- **Ratchets.** Some projects keep files of known gaps that fail the build
+  both when a new gap appears and when a fixed one is not removed (321).
+- **Explanations.** Catala's interpreter, L4 and Blawx all say which provision
+  decided an answer. A trace through our calculators would do the same
+  (210, 236).
+- **Open texture as a type.** LegalLean gives vague and discretionary terms
+  their own types, so that a human determination is never mistaken for a
+  computed one. Our *assessment* inputs do this informally. Typed, they could
+  be counted next to the scrutiny figures (322).
+- **Several readings computed.** One project computes a single conflict under
+  sixteen readings. Where we adopt a reading, the alternative could be computed
+  too, to show whether the choice matters for the case at hand (180).
+- **Questions from a seat.** L4 commons asks the questions from where a person
+  stands: may I, must I, how much. For this project the seats are a bank, a
+  client and FINMA (323).
+
+### What this teaches
+
+- **What can be formalized is narrower than what is written, and should be
+  said.** Catala aims at texts that are «algorithms in disguise». The capital
+  rules of the ERV are such texts; «Treu und Glauben» is not. Saying which is
+  which is part of the result, not a confession.
+- **The lawyer in the loop is the largest gap.** Catala pairs a programmer with
+  a lawyer from the first day. L4 commons requires a human sign-off that no
+  agent may give. Here none of the readings adopted has yet been reviewed by
+  a lawyer. No amount of machine checking replaces that review. Machine
+  checking can only make the review cheaper and better aimed.
+- **In Switzerland, isomorphism has three sides.** The German, French and
+  Italian texts are equally binding. A rule must therefore be faithful to three
+  texts that do not always agree, as KKV Art. 122b shows. LegalRuleML's N:M
+  links between text and rules come closest to modelling this.
+
+## 9. In short
 
 - Each way of reading finds what it can see. Depth and breadth are partners,
   not alternatives.
@@ -410,3 +515,6 @@ All are in `data/benchmark/cases.json` and run in CI:
   not that the law is wrong.
 - What is written by hand drifts from what is checked by machine; prose that
   states facts should be generated or tested.
+- A proof shows that the rules as written have a property, not that they were
+  written faithfully. Fidelity needs a second implementation, a second
+  language and, in the end, a lawyer.

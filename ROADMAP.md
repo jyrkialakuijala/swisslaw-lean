@@ -419,3 +419,22 @@ against our sources:
 | 313 | A benchmark shared with other projects, keyed by SR number, article, path and language | M |
 | 314 | Every site named in the README and the essays checked against the findings record (the README said «GwV Art. 1a Abs. 2» for `1/ater/2`) | S |
 | 315 | Findings graded by consequence: the texts differ, a citation is wrong, the meaning differs, markup, known to Fedlex | M |
+
+## O. From other legal systems
+
+From the projects in
+[legal-formalization-resources](https://github.com/legalese/legal-formalization-resources)
+(HazardAnalysis.md section 8).
+
+| # | Item | Size |
+|---|---|---|
+| 316 | Exceptions as a structure in the meaning layer, each linked to its override edge; a theorem per module that no two exceptions apply together, its counterexample a finding (after Catala) | L |
+| 317 | An isomorphism report per module: quoted subdivisions without a definition, definitions without a quotation | S |
+| 318 | Every dated parameter (phase-ins, thresholds) in one table with its date and legal reference, used by the calculators (after OpenFisca) | M |
+| 319 | Each calculator states whether it takes the date of the law in force or the date of the facts it applies to | S |
+| 320 | A test at both sides of every statutory threshold, with values written from the text | M |
+| 321 | Ratchet files of known gaps that fail when a gap is added and when a fixed one is not removed | S |
+| 322 | *Assessment* inputs as a type (human determination), counted beside the scrutiny figures (after LegalLean) | M |
+| 323 | Questions from a seat (bank, client, FINMA): «may I», «must I», «how much», each a CLI rule with a description (after L4) | M |
+| 324 | A disclosure policy: exploitable defects told to the drafting office before publication | S |
+| 325 | Rounding and truncation choices entered in the register of readings adopted | S |
