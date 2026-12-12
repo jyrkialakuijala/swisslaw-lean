@@ -210,7 +210,7 @@ def main():
             raise SystemExit(f"{r['id']}: the second reading disputes it; withdraw it (CORRECTIONS.md)")
         r["secondReading"] = verdict
     rows += mechanical(acts)
-    rows += language_findings()
+    rows += sorted(language_findings(), key=lambda r: r["id"])   # stable from run to run
     rows += textchecks.run()[0]
     ids = [r["id"] for r in rows]
     dups = {i for i in ids if ids.count(i) > 1}

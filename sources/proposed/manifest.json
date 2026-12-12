@@ -1,0 +1,20 @@
+[
+ {
+  "step": "VE-2026-08-12",
+  "act": "BankG",
+  "language": "de",
+  "file": "VE-2026-08-12-BankG-de.txt",
+  "url": "https://cms.news.admin.ch/fileservice/sdweb-docs-prod-nsbcch-files/files/2026/08/12/7a400a27-574a-490e-a41c-1bc42529a0e3.pdf",
+  "pdfSha256": "88b1f24e3d6de6cb74eaff6654fe42b21919cc8486a8672c69a4fd083c2b31b1",
+  "sha256": "03fcf0ef63c6cb250442bfa985c099b5e77d725ee34b2b2101c13ead839e8ce6"
+ },
+ {
+  "step": "VE-2026-08-12",
+  "act": "LiqV",
+  "language": "de",
+  "file": "VE-2026-08-12-LiqV-de.txt",
+  "url": "https://cms.news.admin.ch/fileservice/sdweb-docs-prod-nsbcch-files/files/2026/08/12/e9053d40-1361-486e-9d45-1d8e0a1949c2.pdf",
+  "pdfSha256": "38b17e907be78e6c06b49a2fbd4d21eeb937005256bfb29ee0f76973122da292",
+  "sha256": "5d49105393e271ac1af1beb978032f31a7444f1cde0acb56bad2e57bf7d253a1"
+ }
+]

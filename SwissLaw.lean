@@ -22,6 +22,7 @@ import SwissLaw.Gen.Upcoming2029
 import SwissLaw.Gen.Upcoming2029.BV
 import SwissLaw.Gen.Upcoming2029.ERV
 import SwissLaw.Gen.Upcoming2029.FinfraG
+import SwissLaw.Gen.Proposed
 import SwissLaw.Gen.Circulars
 import SwissLaw.BV.Assembly
 import SwissLaw.BV.Cantons

@@ -1,0 +1,10 @@
+{"steps": [
+ {"id": "VE-2026-08-12", "title": "Too big to fail: Änderung des Bankengesetzes (und weiterer Erlasse) und der Liquiditätsverordnung, Vernehmlassung",
+  "stage": "consultation", "opened": "2026-08-12", "closes": "2026-11-19",
+  "announcement": "https://www.admin.ch/de/newnsb/GGQLrZYSRx3csZsqryI1F",
+  "documents": [
+   {"act": "BankG", "title": "Bankengesetz (und weitere Erlasse), Änderung vom 12. August 2026, Vorentwurf",
+    "url": "https://cms.news.admin.ch/fileservice/sdweb-docs-prod-nsbcch-files/files/2026/08/12/7a400a27-574a-490e-a41c-1bc42529a0e3.pdf"},
+   {"act": "LiqV", "title": "Liquiditätsverordnung, Änderung vom 12. August 2026, Entwurf",
+    "url": "https://cms.news.admin.ch/fileservice/sdweb-docs-prod-nsbcch-files/files/2026/08/12/e9053d40-1361-486e-9d45-1d8e0a1949c2.pdf"}]}
+]}

@@ -685,6 +685,19 @@ editorial change the amendment does not quote: when LiqV Art. 15a Abs. 1 Bst.
 dbis was inserted, the consolidation dropped «sowie» (Italian «nonché») at the
 end of Bst. d. The differences are recorded in `results/builder-tests.json`.
 
+Drafts are a step of their own, kept apart from adopted law
+(`tools/proposed.py`, `data/proposed.json`). The consultation opened on 12 August
+2026 on the BankG (with eight acts amended in its annex) and the LiqV, closed on
+19 November 2026, is read from its official PDFs (text in `sources/proposed/`):
+180 changes, of which 77 amend, 64 insert, 7 repeal and 1 renumbers an article,
+the others being headings, transitional provisions and annexes. Nothing of it
+enters the generated acts or the checks of the law in force and ahead.
+`SwissLaw/Gen/Proposed.lean` proves that no step is adopted, that every article
+a draft inserts is absent from the act in force and every one it amends or
+repeals is present, and lists the 45 formalized provisions it would change
+(BankG Art. 3, 9, 10, 25–33, 37a–37i, FINMAG Art. 29–35), each in force now.
+The list is in `results/proposed.json`.
+
 Once a week a scheduled job (`.github/workflows/fedlex-watch.yml`) runs
 `tools/watch_fedlex.py`, which asks Fedlex for the versions of every act and
 opens an issue (or updates the open one) when a version in force is newer than
