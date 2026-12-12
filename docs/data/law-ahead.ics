@@ -1,0 +1,280 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//swisslaw-lean//law ahead//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Swiss financial-market law ahead
+BEGIN:VEVENT
+UID:finma-liquiditaet-consultation@swisslaw-lean
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20250701
+DTEND;VALUE=DATE:20251001
+SUMMARY:FINMA\, planned consultation (Q3/25): Liquiditätsanforderungen
+DESCRIPTION:Ordinance\; FINMA-RS 2015/02. From FINMA's overview of 2026-09-
+ 01: https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfin
+ ma/4dokumentation/rundschreiben/finanzmarktregulierung-vorhaben.pdf?la=de
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finma-risikoverteilung-consultation@swisslaw-lean
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20250701
+DTEND;VALUE=DATE:20251001
+SUMMARY:FINMA\, planned consultation (Q3/25): Risikoverteilung
+DESCRIPTION:Ordinance\; FINMA-RS 2019/01\, FINMA-RS 2013/07. From FINMA's o
+ verview of 2026-09-01: https://www.finma.ch/de/~/media/finma/dokumente/dok
+ umentencenter/myfinma/4dokumentation/rundschreiben/finanzmarktregulierung-
+ vorhaben.pdf?la=de
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finma-video-id-consultation@swisslaw-lean
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20251001
+DTEND;VALUE=DATE:20260101
+SUMMARY:FINMA\, planned consultation (Q4/25): Video- und Online-Identifizie
+ rung
+DESCRIPTION:Circular\; FINMA-RS 2016/07. From FINMA's overview of 2026-09-0
+ 1: https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinm
+ a/4dokumentation/rundschreiben/finanzmarktregulierung-vorhaben.pdf?la=de
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finma-gwv-finma-consultation@swisslaw-lean
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260701
+SUMMARY:FINMA\, planned consultation (Q2/26): Geldwäscherei
+DESCRIPTION:Ordinance\; GwV-FINMA. From FINMA's overview of 2026-09-01: htt
+ ps://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/4dok
+ umentation/rundschreiben/finanzmarktregulierung-vorhaben.pdf?la=de
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finma-liquiditaet-adoption@swisslaw-lean
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260701
+SUMMARY:FINMA\, planned adoption (Q2/26): Liquiditätsanforderungen
+DESCRIPTION:Ordinance\; FINMA-RS 2015/02. From FINMA's overview of 2026-09-
+ 01: https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfin
+ ma/4dokumentation/rundschreiben/finanzmarktregulierung-vorhaben.pdf?la=de
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finma-risikoverteilung-adoption@swisslaw-lean
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260701
+SUMMARY:FINMA\, planned adoption (Q2/26): Risikoverteilung
+DESCRIPTION:Ordinance\; FINMA-RS 2019/01\, FINMA-RS 2013/07. From FINMA's o
+ verview of 2026-09-01: https://www.finma.ch/de/~/media/finma/dokumente/dok
+ umentencenter/myfinma/4dokumentation/rundschreiben/finanzmarktregulierung-
+ vorhaben.pdf?la=de
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finma-direktuebermittlung-consultation@swisslaw-lean
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20261001
+SUMMARY:FINMA\, planned consultation (Q3/26): Direktübermittlung
+DESCRIPTION:Circular\; FINMA-RS 2017/06. From FINMA's overview of 2026-09-0
+ 1: https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinm
+ a/4dokumentation/rundschreiben/finanzmarktregulierung-vorhaben.pdf?la=de
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finma-video-id-adoption@swisslaw-lean
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20261001
+SUMMARY:FINMA\, planned adoption (Q3/26): Video- und Online-Identifizierung
+DESCRIPTION:Circular\; FINMA-RS 2016/07. From FINMA's overview of 2026-09-0
+ 1: https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinm
+ a/4dokumentation/rundschreiben/finanzmarktregulierung-vorhaben.pdf?la=de
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:proposed-VE-2026-08-12@swisslaw-lean
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20261120
+SUMMARY:Consultation: Too big to fail: Änderung des Bankengesetzes (und we
+ iterer Erlasse) und der Liquiditätsverordnung\, Vernehmlassung
+DESCRIPTION:Opened 2026-08-12\, closes 2026-11-19. https://www.admin.ch/de/
+ newnsb/GGQLrZYSRx3csZsqryI1F
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finma-gwv-finma-adoption@swisslaw-lean
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20270101
+SUMMARY:FINMA\, planned adoption (Q4/26): Geldwäscherei
+DESCRIPTION:Ordinance\; GwV-FINMA. From FINMA's overview of 2026-09-01: htt
+ ps://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/4dok
+ umentation/rundschreiben/finanzmarktregulierung-vorhaben.pdf?la=de
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finma-video-id-entry@swisslaw-lean
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20270101
+SUMMARY:FINMA\, planned entry into force (Q4/26): Video- und Online-Identif
+ izierung
+DESCRIPTION:Circular\; FINMA-RS 2016/07. From FINMA's overview of 2026-09-0
+ 1: https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinm
+ a/4dokumentation/rundschreiben/finanzmarktregulierung-vorhaben.pdf?la=de
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finma-zinsrisiken-consultation@swisslaw-lean
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20270101
+SUMMARY:FINMA\, planned consultation (Q4/26): Zinsrisiken
+DESCRIPTION:Circular\; FINMA-RS 2019/02. From FINMA's overview of 2026-09-0
+ 1: https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinm
+ a/4dokumentation/rundschreiben/finanzmarktregulierung-vorhaben.pdf?la=de
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finma-direktuebermittlung-adoption@swisslaw-lean
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:FINMA\, planned adoption (Q1/27): Direktübermittlung
+DESCRIPTION:Circular\; FINMA-RS 2017/06. From FINMA's overview of 2026-09-0
+ 1: https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinm
+ a/4dokumentation/rundschreiben/finanzmarktregulierung-vorhaben.pdf?la=de
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finma-gwv-finma-entry@swisslaw-lean
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:FINMA\, planned entry into force (Q1/27): Geldwäscherei
+DESCRIPTION:Ordinance\; GwV-FINMA. From FINMA's overview of 2026-09-01: htt
+ ps://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/4dok
+ umentation/rundschreiben/finanzmarktregulierung-vorhaben.pdf?la=de
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finma-liquiditaet-entry@swisslaw-lean
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:FINMA\, planned entry into force (Q1/27): Liquiditätsanforderungen
+DESCRIPTION:Ordinance\; FINMA-RS 2015/02. From FINMA's overview of 2026-09-
+ 01: https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfin
+ ma/4dokumentation/rundschreiben/finanzmarktregulierung-vorhaben.pdf?la=de
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finma-risikoverteilung-entry@swisslaw-lean
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:FINMA\, planned entry into force (Q1/27): Risikoverteilung
+DESCRIPTION:Ordinance\; FINMA-RS 2019/01\, FINMA-RS 2013/07. From FINMA's o
+ verview of 2026-09-01: https://www.finma.ch/de/~/media/finma/dokumente/dok
+ umentencenter/myfinma/4dokumentation/rundschreiben/finanzmarktregulierung-
+ vorhaben.pdf?la=de
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finma-zinsrisiken-adoption@swisslaw-lean
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:FINMA\, planned adoption (Q1/27): Zinsrisiken
+DESCRIPTION:Circular\; FINMA-RS 2019/02. From FINMA's overview of 2026-09-0
+ 1: https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinm
+ a/4dokumentation/rundschreiben/finanzmarktregulierung-vorhaben.pdf?la=de
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:step-2027-01-01@swisslaw-lean
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Swiss financial-market law: step of 2027-01-01
+DESCRIPTION:Changed: FINMAG\, BankV\, ERV\, LiqV\, GwV-FINMA\, FinfraV\, FI
+ NMA-GebV. New: RVV-FINMA (Verordnung der FINMA vom 8. Mai 2026 über die R
+ isikoverteilung der Banken und Wertpapierhäuser (RVV-FINMA))\, LiqV-FINMA
+  (Verordnung der FINMA vom 24. Juni 2026 über die Liquidität der Banken 
+ und Wertpapierhäuser (LiqV-FINMA)). Circulars repealed: FINMA-RS 2013/07 
+ (by the RVV-FINMA)\, FINMA-RS 2019/01 (by the RVV-FINMA)\, FINMA-RS 2015/0
+ 2 (by the LiqV-FINMA). See docs/views.html#upcoming.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finma-direktuebermittlung-entry@swisslaw-lean
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270701
+SUMMARY:FINMA\, planned entry into force (Q2/27): Direktübermittlung
+DESCRIPTION:Circular\; FINMA-RS 2017/06. From FINMA's overview of 2026-09-0
+ 1: https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinm
+ a/4dokumentation/rundschreiben/finanzmarktregulierung-vorhaben.pdf?la=de
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finma-hbev-finma-consultation@swisslaw-lean
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270701
+SUMMARY:FINMA\, planned consultation (Q2/27): Vorsichtige Bewertung von Fai
+ r-Value Positionen und Eigenmittelunterlegung von Software
+DESCRIPTION:Ordinance\; HBEV-FINMA. From FINMA's overview of 2026-09-01: ht
+ tps://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/4do
+ kumentation/rundschreiben/finanzmarktregulierung-vorhaben.pdf?la=de
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finma-hbev-finma-adoption@swisslaw-lean
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20280101
+SUMMARY:FINMA\, planned adoption (Q4/27): Vorsichtige Bewertung von Fair-Va
+ lue Positionen und Eigenmittelunterlegung von Software
+DESCRIPTION:Ordinance\; HBEV-FINMA. From FINMA's overview of 2026-09-01: ht
+ tps://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/4do
+ kumentation/rundschreiben/finanzmarktregulierung-vorhaben.pdf?la=de
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finma-hbev-finma-entry@swisslaw-lean
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280401
+SUMMARY:FINMA\, planned entry into force (Q1/28): Vorsichtige Bewertung von
+  Fair-Value Positionen und Eigenmittelunterlegung von Software
+DESCRIPTION:Ordinance\; HBEV-FINMA. From FINMA's overview of 2026-09-01: ht
+ tps://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinma/4do
+ kumentation/rundschreiben/finanzmarktregulierung-vorhaben.pdf?la=de
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finma-zinsrisiken-entry@swisslaw-lean
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280401
+SUMMARY:FINMA\, planned entry into force (Q1/28): Zinsrisiken
+DESCRIPTION:Circular\; FINMA-RS 2019/02. From FINMA's overview of 2026-09-0
+ 1: https://www.finma.ch/de/~/media/finma/dokumente/dokumentencenter/myfinm
+ a/4dokumentation/rundschreiben/finanzmarktregulierung-vorhaben.pdf?la=de
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:step-2029-01-01@swisslaw-lean
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20290101
+DTEND;VALUE=DATE:20290102
+SUMMARY:Swiss financial-market law: step of 2029-01-01
+DESCRIPTION:Changed: BV\, ERV\, FinfraG. See docs/views.html#upcoming.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

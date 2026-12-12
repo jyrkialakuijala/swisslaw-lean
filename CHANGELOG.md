@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**The dated steps as a calendar file** (`tools/calendar_ics.py`, `docs/data/law-ahead.ics`, ROADMAP 94). An iCalendar file (RFC 5545, reproducible) with an event for each step of the law ahead (the acts changed and brought, the circulars repealed), the open consultation, and each stage of FINMA's announced projects over the quarter given. Linked from the law-ahead view.
+
 **BV Art. 127 of 2029 recorded** (`BV.Competences`, ROADMAP 93). The BV of 1 January 2029 (AS 2026 212) adds Art. 127 Abs. 2bis: the cantons may depart from the principles of Abs. 2 for property taxes on second homes mainly used by their owners, if neither the Confederation nor the cantons tax their rental value. Formalized (`mayDeviate`; proved false while either taxes the rental value, and under the text in force). Effect on the formalized provisions: none; the table of competences cites Art. 127 Abs. 3, unchanged, and the kernel checks both paragraphs in the text of 2029.
 
 **The document checker names the provision that replaces a margin number** (`tools/check_document.py`, ROADMAP 92). A citation of a margin number of circular 2013/7, 2015/2 or 2019/1 («FINMA-RS 2015/2 Rz 104–110», «Rz 84 des FINMA-RS 2019/1») is reported with the articles of the RVV-FINMA or LiqV-FINMA that take it over, from the concordance of `tools/concordance.py`, or as in no row of FINMA's tables. The invented example document cites three.

@@ -765,6 +765,11 @@ most 321 days; 19 were consolidated only after they had entered into force. One
 is pending: the ERV of 1 January 2029 (AS 2026/207), which the project builds
 from the AS itself.
 
+The dates ahead as a calendar file, [docs/data/law-ahead.ics](docs/data/law-ahead.ics)
+(`tools/calendar_ics.py`): the steps of the law (with the acts they change and the
+circulars they repeal), the open consultation, and the stages of FINMA's planned
+projects, each over the quarter FINMA gives.
+
 Every act is also one Lean value indexed by date, `SwissLaw.Gen.Dated.<Act>`
 (`tools/dated.py`): the 122 versions the project has, each with the day it
 applies from (69 earlier versions from the cache, whose structure is generated
