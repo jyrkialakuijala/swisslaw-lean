@@ -41,6 +41,10 @@ whatever the sandbox allows, the fintech threshold allows too. -/
 def sandboxCap : CHF := 1000000
 def fintechCap : CHF := 100000000
 
+/-- «höchstens 1 Million Franken» and «bis zu 100 Millionen Franken», pinned: the theorem below
+holds for any sandbox cap up to the fintech cap. -/
+example : sandboxCap = 1000000 ∧ fintechCap = 100000000 := ⟨rfl, rfl⟩
+
 theorem sandbox_within_fintech (deposits : CHF) (h : deposits ≤ sandboxCap) :
     deposits ≤ fintechCap := by
   unfold sandboxCap at h; unfold fintechCap; omega

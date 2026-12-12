@@ -33,6 +33,32 @@ MUTATIONS = [
      "def art78abs1 (h : Holdings) : Bool := h.all (· ≤ pct 11)", "11 % per issuer (Art. 78 KKV)"),
     ("SwissLaw/FINMAG/Levy.lean", "if banks + firms > 10 then 150000",
      "if banks + firms ≥ 10 then 150000", "lump sum from ten institutions (Art. 16 FINMA-GebV)"),
+    # ROADMAP 176: the modules added since. Nine of these survived at first; each now has a
+    # worked example from the statute (or, for a constant no rule uses yet, its figure pinned).
+
+ ("SwissLaw/LiqV/Ratios.lean", "75 * f.outflows / 100", "70 * f.outflows / 100", "inflows count up to 70 % (Art. 16 Abs. 2 LiqV)"),
+ ("SwissLaw/LiqV/Ratios.lean", "let cap40 := 2 * h.level1 / 3", "let cap40 := 3 * h.level1 / 4", "category 2 up to 3/4 of category 1 (Art. 15c LiqV)"),
+ ("SwissLaw/LiqV/Ratios.lean", "atLeastRate s.asf s.rsf 8000", "atLeastRate s.asf s.rsf 7900", "stand-alone NSFR of 0,79 (Art. 17h Abs. 4 LiqV)"),
+ ("SwissLaw/LiqV/Ratios.lean", "⟨h.level1, h.level2a * 85 / 100, h.level2b * 50 / 100⟩", "⟨h.level1, h.level2a * 85 / 100, h.level2b * 60 / 100⟩", "haircut of 40 % on category 2b (Art. 15b Abs. 6 LiqV)"),
+ ("SwissLaw/LiqV/Outflows.lean", "| .retailStable => 500", "| .retailStable => 300", "stable retail deposits at 3 % (Anhang 2 Ziff. 1.1.1 LiqV)"),
+ ("SwissLaw/LiqV/Outflows.lean", "| .otherFinancial, true => 10000", "| .otherFinancial, true => 4000", "liquidity facility to a financial institution at 40 % (Ziff. 8.1.4)"),
+ ("SwissLaw/LiqV/Outflows.lean", "| .collateralValuation => 2000", "| .collateralValuation => 1500", "valuation changes of collateral at 15 % (Ziff. 5.7)"),
+ ("SwissLaw/ERV/Software.lean", "def maxPeriod : Nat := 36", "def maxPeriod : Nat := 48", "software amortised over four years (Art. 32 Abs. 2bis ERV)"),
+ ("SwissLaw/ERV/Software.lean", "def otherPositionsWeight : BasisPoints := 10000", "def otherPositionsWeight : BasisPoints := 8000", "software weighted at 80 % (Anhang 3 Ziff. 6.6 ERV)"),
+ ("SwissLaw/ERV/LargeExposurePositions.lean", "if qualifies then rateOfCeil 2000 nominal", "if qualifies then rateOfCeil 2500 nominal", "covered bonds at 25 % (Art. 17 RVV-FINMA)"),
+ ("SwissLaw/ERV/LargeExposurePositions.lean", "| .margin true _ => 0", "| .margin true b => b", "a bankruptcy-remote margin counted (Art. 15 Bst. b RVV-FINMA)"),
+ ("SwissLaw/ERV/LargeExposurePositions.lean", "| .c3 => if immaterialCat3 then 200 else 25", "| .c3 => if immaterialCat3 then 25 else 25", "no 2 % threshold for category 3 (Art. 19 Abs. 5 RVV-FINMA)"),
+ ("SwissLaw/ERV/Capital.lean", "def minimumLayers : Layered := ⟨450, 150, 200⟩", "def minimumLayers : Layered := ⟨450, 150, 250⟩", "minimum of 8,5 % (Art. 42 ERV)"),
+ ("SwissLaw/ERV/Capital.lean", "def ccybCap : BasisPoints := 250", "def ccybCap : BasisPoints := 300", "countercyclical buffer up to 3 % (Art. 44 ERV)"),
+ ("SwissLaw/ERV/OperationalRisk.lean", "def lower : CHF := 1250000000", "def lower : CHF := 1000000000", "first bucket ends at 1 billion (Art. 89 ERV)"),
+ ("SwissLaw/BankG/LicenceConditions.lean", "def minimumCapital : CHF := 10000000", "def minimumCapital : CHF := 5000000", "minimum capital of 5 million (Art. 15 BankV)"),
+ ("SwissLaw/GwG/DueDiligence.lean", "def cashThreshold : CHF := 15000", "def cashThreshold : CHF := 25000", "cash transactions from 25 000 francs (Art. 51 GwV-FINMA)"),
+ ("SwissLaw/FinfraG/Derivatives.lean", "def fcThreshold : CHF := 8000000000", "def fcThreshold : CHF := 8000000001", "financial counterparty threshold 8 billion + 1 (Art. 99 FinfraV)"),
+ ("SwissLaw/FinfraG/Holdings.lean", "def maxOptingUp : Nat := 14700", "def maxOptingUp : Nat := 15000", "opting-up to 50 % (Art. 135 FinfraG)"),
+ ("SwissLaw/Penal/MoneyLaundering.lean", "def corporateFineCap : CHF := 5000000", "def corporateFineCap : CHF := 10000000", "corporate fine up to 10 million (Art. 102 StGB)"),
+ ("SwissLaw/DelegationBounds.lean", "def sandboxCap : CHF := 1000000", "def sandboxCap : CHF := 2000000", "sandbox up to 2 million (Art. 6 BankV)"),
+ ("SwissLaw/FINMAG/FeeSchedule.lean", "def flatBase : CHF := 3000", "def flatBase : CHF := 2000", "flat fee base 2000 (FINMA-GebV)"),
+ ("SwissLaw/BankG/DepositProtection.lean", "def insurerDays : Nat := 7", "def insurerDays : Nat := 10", "the insurer pays within 10 days (Art. 37j BankG)"),
 ]
 
 

@@ -238,7 +238,7 @@
  {
   "module": "SwissLaw.BankG.DepositProtection",
   "declaration": "SwissLaw.BankG.Balance2027.saldo",
-  "line": 469,
+  "line": 472,
   "provisions": [],
   "reading": "Reading adopted [BankV Art. 42b Abs. 2]: an account that ends overdrawn counts as zero. Its debit may not reduce the other balances, by Abs. 2: «Hypotheken, Darlehen, in anderen Konti vorliegende Überzüge und andere Forderungen zugunsten der Bank dürfen nicht verrechnet werden».",
   "tag": "BankV Art. 42b Abs. 2",
@@ -1587,7 +1587,7 @@
  {
   "module": "SwissLaw.LiqV.Outflows",
   "declaration": "SwissLaw.LiqV.Lcr.rolloverOutflow",
-  "line": 599,
+  "line": 606,
   "provisions": [
    "Anhang 2 Ziff. 14.1 LiqV"
   ],
@@ -1604,7 +1604,7 @@
  {
   "module": "SwissLaw.LiqV.Outflows",
   "declaration": "SwissLaw.LiqV.Lcr.rolloverOutflow",
-  "line": 607,
+  "line": 614,
   "provisions": [
    "Anhang 2 Ziff. 14.1 LiqV"
   ],

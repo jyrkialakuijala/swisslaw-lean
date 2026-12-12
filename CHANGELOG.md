@@ -5,6 +5,12 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**33 mutations** (ROADMAP 176). `tools/mutate.py` gains 23 mutations in the modules added since the first round: LCR caps and haircuts, the NSFR floor, outflow rates, software, covered bonds, CCP margins, look-through, capital layers, operational risk, licence capital, cash thresholds, derivatives and offer thresholds, and others. Nine survived at first, so nothing pinned them.
+- The four in rules now have worked examples from the statute: the stand-alone NSFR floor of 0,8, Anhang 2 Ziff. 5.7 and 8.1.4 on a million francs, a bankruptcy-remote margin, and the 2 % look-through threshold of category 3.
+- Five constants no rule uses yet are pinned to the statute's figure (the countercyclical cap, the corporate fine cap, the sandbox cap, FINMA-GebV's flat base, the seven-day payout deadlines).
+
+All 33 are now caught. VERIFICATION.md lists the round and the independent vector checks.
+
 **Maximal netting, vectors checked by other methods** (ROADMAP 167–169).
 
 `ERV.Positions` proves that the netting of RVV-FINMA Art. 12 offsets as much as any admissible netting can (`offsetFrom_maximal`), and that it is itself admissible (`greedy_admissible`). So the net position of Art. 11 is the least any admissible netting leaves. An admissible netting gives each rank's shorts at most their amount and at most the longs of their own and more senior ranks not yet used.

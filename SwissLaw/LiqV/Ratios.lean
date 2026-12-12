@@ -192,6 +192,10 @@ theorem inflows_below_cap_count (o i : CHF) (hi : i ≤ 75 * o / 100) :
   simp only
   omega
 
+/-- The stand-alone floor is 0,8: 80 of available against 100 of required stable funding meets it,
+79 does not. -/
+example : meetsNsfrStandalone ⟨80, 100⟩ ∧ ¬ meetsNsfrStandalone ⟨79, 100⟩ := by decide
+
 /-- Meeting the full NSFR implies meeting the stand-alone floor of 0,8. -/
 theorem nsfr_imp_standalone (s : StableFunding) (h : meetsNsfr s) : meetsNsfrStandalone s := by
   unfold meetsNsfr meetsNsfrStandalone atLeastRate at *; omega

@@ -135,6 +135,9 @@ def corporateLiable (laundering attributableToPerson organisationalFault : Bool)
 
 def corporateFineCap : CHF := 5000000
 
+/-- «Busse bis zu 5 Millionen Franken», pinned (no rule uses the cap yet). -/
+example : corporateFineCap = 5000000 := rfl
+
 theorem laundering_independent_of_person :
     corporateLiable true true true = true ∧ corporateLiable false true true = false := by decide
 

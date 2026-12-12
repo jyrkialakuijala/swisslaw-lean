@@ -183,6 +183,9 @@ def extendedCcybApplies (balanceSheetTotal foreignExposure : CHF) : Bool :=
 /-- **Art. 44 Abs. 1** and **Art. 44a Abs. 2**: at most 2,5 %. -/
 def ccybCap : BasisPoints := 250
 
+/-- «maximal 2,5 Prozent»: no rule uses the cap yet, so it is pinned to the statute's figure. -/
+example : ccybCap = 250 := rfl
+
 /-! ## Consequences -/
 
 /-- Anhang 8 adds up: in every category, the buffer components sum to the

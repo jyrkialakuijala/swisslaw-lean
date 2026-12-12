@@ -163,6 +163,9 @@ def insurerBase : Insurer → CHF
 organisations and supervisory organisations: 3000 francs each. -/
 def flatBase : CHF := 3000
 
+/-- «3000 Franken», pinned (no rule uses it yet). -/
+example : flatBase = 3000 := rfl
+
 /-- **Art. 19a Abs. 1 Bst. a.** The edges: 50 million exactly is in the middle
 band («25–50 Millionen»), 25 million exactly too. -/
 theorem venue_edges :

@@ -216,6 +216,9 @@ Erhalt der Instruktion») for the payment to the depositor. -/
 def insurerDays : Nat := 7
 def depositorDays : Nat := 7
 
+/-- «innert sieben Arbeitstagen» and «am siebten Arbeitstag», pinned (no rule uses them yet). -/
+example : insurerDays = 7 ∧ depositorDays = 7 := ⟨rfl, rfl⟩
+
 /-- **Art. 42h Abs. 2 BankV.** «Banken mit weniger als 2500 Einlegerinnen und
 Einlegern müssen nur eine Einlegerliste und eine summarische Aufstellung
 führen.» -/

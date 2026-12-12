@@ -588,6 +588,13 @@ def sumBy {α : Type} (f : α → Nat) : List α → Nat
 /-- A weighted outflow, rounded up to the franc. -/
 def weightedOutflow (l : Line Outflow) : CHF := rateOfCeil (rate l.cls) l.amount
 
+/-- Anhang 2 Ziff. 8.1.4 and 5.7 applied to a million francs: a liquidity facility to another
+financial institution at 100 %, a credit facility to it at 40 %, valuation changes of collateral
+at 20 %. -/
+example : weightedOutflow ⟨.facility .otherFinancial true, 1000000⟩ = 1000000 ∧
+    weightedOutflow ⟨.facility .otherFinancial false, 1000000⟩ = 400000 ∧
+    weightedOutflow ⟨.collateralValuation, 1000000⟩ = 200000 := by decide
+
 /-- A weighted inflow, rounded down to the franc. -/
 def weightedInflow (l : Line Inflow) : CHF := l.amount * inflowRate l.cls / 10000
 

@@ -322,6 +322,9 @@ Forderungswert von 100 Prozent ihres Nominalwerts». Rounded up to the franc. -/
 def coveredBondValue (qualifies : Bool) (nominal : CHF) : CHF :=
   if qualifies then rateOfCeil 2000 nominal else nominal
 
+/-- Art. 15 Bst. b and c: a margin of 500 counts at zero when bankruptcy-remote, at 500 otherwise. -/
+example : (ClearingItem.margin true 500).value = 0 ∧ (ClearingItem.margin false 500).value = 500 := by decide
+
 /-- The amount an item at a central counterparty stands for: the trade's value, or the book value. -/
 def ClearingItem.book : ClearingItem → CHF
   | .trade v => v
@@ -358,6 +361,9 @@ def lookThroughThreshold (cat : Category) (immaterialCat3 : Bool) : BasisPoints 
   | .c4 | .c5 => 200
   | .c3 => if immaterialCat3 then 200 else 25
   | _ => 25
+
+/-- Art. 19 Abs. 5: a bank of category 3 with immaterial positions uses 2 %, otherwise 0,25 %. -/
+example : lookThroughThreshold .c3 true = 200 ∧ lookThroughThreshold .c3 false = 25 := by decide
 
 /-- To whom a position from an investment structure is assigned. -/
 inductive Assignee where

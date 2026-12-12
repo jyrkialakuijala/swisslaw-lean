@@ -20,6 +20,7 @@ recount, which needs the downloaded XML.
 |---|---|---|
 | `tools/check_vectors.mjs` | web calculators (`docs/calc.js`) against Lean, on random inputs from `lake exe vectors` (StdGen, seed 2026) | 2 152 |
 | `tools/check_dates.py` | `Date`, `easter`, `periodEnd`, `periodEndSuspended` against Python `datetime`, `dateutil.easter` and a day-by-day reimplementation of Art. 44–46 BGG | 4 200 values |
+| `tools/check_independent.py` | LCR (Basel formula, exact fractions), netting by rank (min cut), software deduction (exact fractions) and every outflow rate of Anhang 2 LiqV (an agent's transcription of the statute) against the Lean vectors | 1 465 |
 | `SwissLaw/Time.lean` | `ofDays ∘ toDays` is the identity on every day 1950–2099; Easter lies in 22 March – 25 April for 1583–2299 (kernel) | 54 787 days, 717 years |
 
 ## Mutation test
@@ -35,7 +36,10 @@ recount, which needs the downloaded XML.
 
 For each change it checks that a theorem or test in the same module then fails.
 
-- **Current result:** 10 of 10 caught.
+- **Current result:** 33 of 33 caught.
+- **The second round (ROADMAP 176) added 23 mutations in the newer modules; 9 survived at first.**
+  - The four in rules now have worked examples from the statute: the stand-alone NSFR floor of 0,8, the outflow rates of Anhang 2 Ziff. 5.7 and 8.1.4, a bankruptcy-remote margin, and the 2 % look-through threshold for category 3.
+  - Five constants no rule uses yet are pinned to the statute's figure: the countercyclical cap, the corporate fine cap, the sandbox cap, the flat fee base of FINMA-GebV and the seven-day payout deadlines.
 - **The first run caught 7 of 8.** Nothing pinned the first day of the summer suspension of Art. 46 BGG, so every edge of the three suspension periods is now tested.
 
 ## Independent recount of the structure
