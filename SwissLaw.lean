@@ -86,6 +86,7 @@ import SwissLaw.KAG.Diversification
 import SwissLaw.KAG.QualifiedInvestors
 import SwissLaw.LiqV.Ratios
 import SwissLaw.LiqV.StableDeposits
+import SwissLaw.LiqV.Horizon90
 import SwissLaw.LiqV.Nsfr
 import SwissLaw.LiqV.Outflows
 import SwissLaw.OffV.Disclosure

@@ -2012,14 +2012,24 @@ def LiqV : List ArticleNorms := [
       { path := "2/a", kind := .effect, quote := "die einzelnen voneinander abhängigen Forderungen und Verbindlichkeiten klar identifizierbar sind;", modelled := true, models := ["SwissLaw.LiqV.Nsfr"] },
       { path := "2/b", kind := .effect, quote := "die Laufzeit und der Grundbetrag der voneinander abhängigen Verbindlichkeiten und Forderungen identisch sind;", modelled := true, models := ["SwissLaw.LiqV.Nsfr"] },
       { path := "2/c", kind := .effect, quote := "die aus der erhaltenen Finanzierung entstandene Verbindlichkeit mit der entsprechenden abhängigen Forderung übereinstimmt; und", modelled := true, models := ["SwissLaw.LiqV.Nsfr"] },
-      { path := "2/d", kind := .effect, quote := "die Gegenpartei einer Forderung nicht mit der Gegenpartei einer Verbindlichkeit identisch ist.", modelled := true, models := ["SwissLaw.LiqV.Nsfr"] }] }
+      { path := "2/d", kind := .effect, quote := "die Gegenpartei einer Forderung nicht mit der Gegenpartei einer Verbindlichkeit identisch ist.", modelled := true, models := ["SwissLaw.LiqV.Nsfr"] }] },
+  { art := "23", norms := [
+      { path := "1", kind := .duty, quote := "Systemrelevante Banken müssen genügend anrechenbare Vermögenswerte halten, um die Nettomittelabflüsse zu decken, die für die folgenden Positionen zu erwarten sind:", modelled := true, models := ["SwissLaw.LiqV.Horizon90"] },
+      { path := "1/a", kind := .duty, quote := "Sicht- und Termineinlagen mit einer Restlaufzeit oder Kündigungsfrist von bis zu 30 Kalendertagen, die nicht in den ersten 30 Kalendertagen abgezogen werden;", modelled := true, models := ["SwissLaw.LiqV.Horizon90"] },
+      { path := "1/b", kind := .duty, quote := "Positionen mit einer Restlaufzeit oder Kündigungsfrist von 31 bis zu 90 Kalendertagen.", modelled := true, models := ["SwissLaw.LiqV.Horizon90"] },
+      { path := "2", kind := .effect, quote := "Für die Positionen nach Absatz 1 Buchstabe a sind die Mittelabflüsse für die Kalendertage 31–90 wie folgt zu berechnen:", modelled := true, models := ["SwissLaw.LiqV.Horizon90"] },
+      { path := "2/a", kind := .effect, quote := "Für die Abflusskategorien 1.1, 1.2 und 2.1 nach Anhang 2 ist ein zusätzlicher Abfluss in Höhe von 5 Prozent des für die LCR berechneten Volumens zu berechnen.", modelled := true, models := ["SwissLaw.LiqV.Horizon90"] },
+      { path := "2/b", kind := .effect, quote := "Für die Abflusskategorien 2.2 und 2.4 nach Anhang 2 ist ein zusätzlicher Abfluss in Höhe von 17 Prozent des für die LCR berechneten Volumens zu berechnen.", modelled := true, models := ["SwissLaw.LiqV.Horizon90"] },
+      { path := "3", kind := .effect, quote := "Für die Positionen nach Absatz 1 Buchstabe b ist für die Kalendertage 31–90 der Nettomittelabfluss zu berechnen. Dabei sind die Positionen entsprechend ihrer Ab- oder Zuflusskategorie mit den …", modelled := true, models := ["SwissLaw.LiqV.Horizon90"] }] },
+  { art := "24", norms := [
+      { path := "", kind := .permission, quote := "Für die Erfüllung der Anforderungen nach Artikel 23 können die in Anhang 8 aufgeführten Wertpapiere zum aktuellen Marktwert, reduziert um den jeweiligen Wertabschlag, angerechnet werden, sofern sie …", modelled := true, models := ["SwissLaw.LiqV.Horizon90"] }] }
 ]
 
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem LiqV_covers : covers LiqV.act LiqV = true := by decide +kernel
 
-/-- 42 of the 99 entries are read by a formal model. -/
-theorem LiqV_modelled : modelledCount LiqV = 42 ∧ normCount LiqV = 99 := by decide +kernel
+/-- 50 of the 107 entries are read by a formal model. -/
+theorem LiqV_modelled : modelledCount LiqV = 50 ∧ normCount LiqV = 107 := by decide +kernel
 
 /-- Relations the LiqV states between its provisions. -/
 def LiqVOverrides : List Override := [

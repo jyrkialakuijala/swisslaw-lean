@@ -803,6 +803,16 @@
   "review": "not reviewed"
  },
  {
+  "module": "SwissLaw.LiqV.Horizon90",
+  "declaration": "SwissLaw.LiqV.Horizon90.netOutflow",
+  "line": 139,
+  "provisions": [
+   "Art. 23 Abs. 3"
+  ],
+  "reading": "Reading adopted: unlike Art. 16 for the LCR, Art. 23 sets no cap on inflows; the net outflow does not go below zero.",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.LiqV.Outflows",
   "declaration": "SwissLaw.LiqV.Lcr.nonOperativeShare",
   "line": 402,
