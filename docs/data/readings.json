@@ -249,6 +249,26 @@
   "review": "not reviewed"
  },
  {
+  "module": "SwissLaw.ERV.Countercyclical",
+  "declaration": "SwissLaw.ERV.Countercyclical.extendedRate",
+  "line": 77,
+  "provisions": [
+   "Art. 44a Abs. 2–3 ERV"
+  ],
+  "reading": "Reading adopted: the weights' denominator is the sum of the requirements in the list, which must therefore list every state where the bank has private-sector exposures, including those with a rate of zero.",
+  "review": "not reviewed"
+ },
+ {
+  "module": "SwissLaw.ERV.Countercyclical",
+  "declaration": "SwissLaw.ERV.Countercyclical.totalBuffer",
+  "line": 137,
+  "provisions": [
+   "Art. 44a Abs. 4–5 ERV"
+  ],
+  "reading": "Reading adopted: a restricted Swiss buffer is therefore held in addition to the extended one. The amounts here are in francs; `extended` is the rate of Art. 44a applied to all risk-weighted positions.",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.ERV.LargeExposurePositions",
   "declaration": "SwissLaw.ERV.Positions.intragroupWithin",
   "line": 108,

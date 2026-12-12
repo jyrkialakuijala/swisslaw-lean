@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Countercyclical buffers** (`SwissLaw.ERV.Countercyclical`, ROADMAP 18). The sectoral Swiss buffer of Anhang 7 as an amount (and as basis points of all positions for `Capital.thresholds`), the scope of the extended buffer (Art. 44a Abs. 1) and its rate weighted by private-sector requirements per state (Abs. 2–3). Proved `extendedRate_le_cap` and `extendedRate_le_max`.
+
 **Leverage exposure** (`SwissLaw.ERV.LeverageExposure`, ROADMAP 17). ERV Art. 42a with LROV-FINMA Art. 3–22, the first module on the LROV-FINMA: balance-sheet positions (Art. 5–6), derivatives (Art. 9–12), written credit derivatives (Art. 15–16), SFTs (Art. 17–19) and off-balance-sheet positions (Art. 22), and the 3 % test of Art. 42 Abs. 1 Bst. a. Proved `netted_le_gross`.
 
 **Lessons from other legal systems.** HazardAnalysis.md section 8 draws on

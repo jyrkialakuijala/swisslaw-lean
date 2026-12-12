@@ -27,7 +27,7 @@
       "inForce": 440
     },
     "ERV": {
-      "modelled": 223,
+      "modelled": 227,
       "inForce": 1114
     },
     "LiqV": {
@@ -181,9 +181,9 @@
       "mechanicalOnly": 350
     },
     "ERV": {
-      "formalized": 223,
+      "formalized": 227,
       "readForFinding": 0,
-      "mechanicalOnly": 891
+      "mechanicalOnly": 887
     },
     "LiqV": {
       "formalized": 20,

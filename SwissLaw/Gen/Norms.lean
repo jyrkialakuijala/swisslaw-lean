@@ -1410,18 +1410,18 @@ def ERV : List ArticleNorms := [
       { path := "2", kind := .effect, quote := "Banken, deren Eigenmittelpuffer aufgrund besonderer unplanbarer Umstände wie einer Krise des internationalen oder des schweizerischen Finanzsystems die Anforderungen zeitweise unterschreitet, …", modelled := true, models := ["SwissLaw.ERV.Capital"] },
       { path := "3", kind := .procedure, quote := "Bei einer Unterschreitung setzt die FINMA im Einzelfall eine Frist für die Wiederaufstockung des Eigenmittelpuffers fest.", modelled := true, models := ["SwissLaw.ERV.Capital"] }] },
   { art := "44", norms := [
-      { path := "1", kind := .duty, quote := "Die Schweizerische Nationalbank kann dem Bundesrat beantragen, die Banken zu verpflichten, in Form von hartem Kernkapital einen antizyklischen Puffer von maximal 2,5 Prozent der nach Risiko …", modelled := true, models := ["SwissLaw.ERV.Capital"] },
-      { path := "1/a", kind := .duty, quote := "die Widerstandsfähigkeit des Bankensektors gegenüber den Risiken eines übermässigen Kreditwachstums zu stärken; oder", modelled := true, models := ["SwissLaw.ERV.Capital"] },
-      { path := "1/b", kind := .duty, quote := "einem übermässigen Kreditwachstum entgegenzuwirken.", modelled := true, models := ["SwissLaw.ERV.Capital"] },
+      { path := "1", kind := .duty, quote := "Die Schweizerische Nationalbank kann dem Bundesrat beantragen, die Banken zu verpflichten, in Form von hartem Kernkapital einen antizyklischen Puffer von maximal 2,5 Prozent der nach Risiko …", modelled := true, models := ["SwissLaw.ERV.Capital", "SwissLaw.ERV.Countercyclical"] },
+      { path := "1/a", kind := .duty, quote := "die Widerstandsfähigkeit des Bankensektors gegenüber den Risiken eines übermässigen Kreditwachstums zu stärken; oder", modelled := true, models := ["SwissLaw.ERV.Capital", "SwissLaw.ERV.Countercyclical"] },
+      { path := "1/b", kind := .duty, quote := "einem übermässigen Kreditwachstum entgegenzuwirken.", modelled := true, models := ["SwissLaw.ERV.Capital", "SwissLaw.ERV.Countercyclical"] },
       { path := "2", kind := .duty, quote := "Sie hört die FINMA vorgängig zum Antrag an und informiert gleichzeitig das Eidgenössische Finanzdepartement. Folgt der Bundesrat dem Antrag, so wird diese Verordnung mit einem entsprechenden Anhang 7 …", modelled := false, models := [] },
-      { path := "3", kind := .permission, quote := "Der antizyklische Puffer kann auf bestimmte Kreditpositionen beschränkt werden. Er wird aufgehoben oder den veränderten Verhältnissen angepasst, wenn die für seine Anordnung massgebenden Kriterien …", modelled := false, models := [] },
+      { path := "3", kind := .permission, quote := "Der antizyklische Puffer kann auf bestimmte Kreditpositionen beschränkt werden. Er wird aufgehoben oder den veränderten Verhältnissen angepasst, wenn die für seine Anordnung massgebenden Kriterien …", modelled := true, models := ["SwissLaw.ERV.Countercyclical"] },
       { path := "4", kind := .effect, quote := "Artikel 43 Absätze 2 und 3 gilt für den antizyklischen Puffer sinngemäss.", modelled := false, models := [] }] },
   { art := "44a", norms := [
-      { path := "1", kind := .duty, quote := "Banken mit einer Bilanzsumme von mindestens 250 Milliarden Franken, deren gesamtes Auslandengagement mindestens 10 Milliarden Franken beträgt, oder mit einem gesamten Auslandengagement von mindestens …", modelled := true, models := ["SwissLaw.ERV.Capital"] },
-      { path := "2", kind := .effect, quote := "Für solche Banken entspricht die Höhe des erweiterten antizyklischen Puffers der gewichteten durchschnittlichen Höhe der antizyklischen Puffer, die gemäss der vom Basler Ausschuss für Bankenaufsicht …", modelled := true, models := ["SwissLaw.ERV.Capital"] },
-      { path := "3", kind := .effect, quote := "Die Gewichtung der Quoten für den jeweiligen Mitgliedstaat entspricht der gesamten Eigenmittelanforderung für Kreditengagements gegenüber dem Privatsektor in diesem Staat dividiert durch die gesamte …", modelled := false, models := [] },
-      { path := "4", kind := .effect, quote := "Die für den erweiterten antizyklischen Puffer massgebende Höhe für die Schweiz entspricht dem nach Artikel 44 für sämtliche Positionen angeordneten antizyklischen Puffer. Ein Puffer nach Artikel 44 …", modelled := false, models := [] },
-      { path := "5", kind := .effect, quote := "Ein nach Artikel 44 Absatz 3 auf bestimmte Kreditpositionen beschränkter antizyklischer Puffer ist für den erweiterten antizyklischen Puffer nicht zu berücksichtigen.", modelled := false, models := [] },
+      { path := "1", kind := .duty, quote := "Banken mit einer Bilanzsumme von mindestens 250 Milliarden Franken, deren gesamtes Auslandengagement mindestens 10 Milliarden Franken beträgt, oder mit einem gesamten Auslandengagement von mindestens …", modelled := true, models := ["SwissLaw.ERV.Capital", "SwissLaw.ERV.Countercyclical"] },
+      { path := "2", kind := .effect, quote := "Für solche Banken entspricht die Höhe des erweiterten antizyklischen Puffers der gewichteten durchschnittlichen Höhe der antizyklischen Puffer, die gemäss der vom Basler Ausschuss für Bankenaufsicht …", modelled := true, models := ["SwissLaw.ERV.Capital", "SwissLaw.ERV.Countercyclical"] },
+      { path := "3", kind := .effect, quote := "Die Gewichtung der Quoten für den jeweiligen Mitgliedstaat entspricht der gesamten Eigenmittelanforderung für Kreditengagements gegenüber dem Privatsektor in diesem Staat dividiert durch die gesamte …", modelled := true, models := ["SwissLaw.ERV.Countercyclical"] },
+      { path := "4", kind := .effect, quote := "Die für den erweiterten antizyklischen Puffer massgebende Höhe für die Schweiz entspricht dem nach Artikel 44 für sämtliche Positionen angeordneten antizyklischen Puffer. Ein Puffer nach Artikel 44 …", modelled := true, models := ["SwissLaw.ERV.Countercyclical"] },
+      { path := "5", kind := .effect, quote := "Ein nach Artikel 44 Absatz 3 auf bestimmte Kreditpositionen beschränkter antizyklischer Puffer ist für den erweiterten antizyklischen Puffer nicht zu berücksichtigen.", modelled := true, models := ["SwissLaw.ERV.Countercyclical"] },
       { path := "6", kind := .effect, quote := "Artikel 43 Absätze 2 und 3 gilt sinngemäss.", modelled := false, models := [] }] },
   { art := "45a", norms := [
       { path := "1", kind := .duty, quote := "Banken, die einen der folgenden Ansätze verwenden, müssen die nach Risiko gewichteten Positionen zusätzlich nach den Standardansätzen berechnen:", modelled := false, models := [] },
@@ -1765,16 +1765,16 @@ def ERV : List ArticleNorms := [
   { art := "148d", norms := [
       { path := "", kind := .effect, quote := "Die Anforderung nach Artikel 132 Absatz 2 Buchstabe b beträgt im Jahr 2025 1,5 Prozent für die Leverage Ratio und 4,5 Prozent für die der RWA-Quote und zusätzlich je die Hälfte der Zuschläge für den …", modelled := true, models := ["SwissLaw.ERV.Systemic"] }] },
   { art := "148e", norms := [
-      { path := "a", kind := .effect, quote := "ab 1. Januar 2025: 60 Prozent;", modelled := true, models := ["SwissLaw.ERV.OutputFloor"] },
-      { path := "b", kind := .effect, quote := "ab 1. Januar 2026: 65 Prozent;", modelled := true, models := ["SwissLaw.ERV.OutputFloor"] },
-      { path := "c", kind := .effect, quote := "ab 1. Januar 2027 bis 31. Dezember 2027: 70 Prozent.", modelled := true, models := ["SwissLaw.ERV.OutputFloor"] }] }
+      { path := "a", kind := .effect, quote := "ab 1. Januar 2025: 60 Prozent;", modelled := true, models := ["SwissLaw.ERV.Countercyclical", "SwissLaw.ERV.OutputFloor"] },
+      { path := "b", kind := .effect, quote := "ab 1. Januar 2026: 65 Prozent;", modelled := true, models := ["SwissLaw.ERV.Countercyclical", "SwissLaw.ERV.OutputFloor"] },
+      { path := "c", kind := .effect, quote := "ab 1. Januar 2027 bis 31. Dezember 2027: 70 Prozent.", modelled := true, models := ["SwissLaw.ERV.Countercyclical", "SwissLaw.ERV.OutputFloor"] }] }
 ]
 
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem ERV_covers : covers ERV.act ERV = true := by decide +kernel
 
-/-- 223 of the 348 entries are read by a formal model. -/
-theorem ERV_modelled : modelledCount ERV = 223 ∧ normCount ERV = 348 := by decide +kernel
+/-- 227 of the 348 entries are read by a formal model. -/
+theorem ERV_modelled : modelledCount ERV = 227 ∧ normCount ERV = 348 := by decide +kernel
 
 /-- Relations the ERV states between its provisions. -/
 def ERVOverrides : List Override := [
