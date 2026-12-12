@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**The FinfraV changes of 2027** (`FinfraG.RepositoryAccess`, ROADMAP 85). The FinfraV of 2027 changes one provision: the Electricity Commission's access to trade repository data (Art. 62 Abs. 1 Bst. f) extends from derivatives on power to those on gas. Art. 62–63 are formalized as one decision, `grants`, in both versions; proved that 2027 only widens access, that the Electricity Commission's gas derivatives are the only difference, that requests aimed at central banks are refused whoever asks, and that FINMA and the SNB see everything else.
+
 **The GwV-FINMA of 2027 beyond Art. 56** (`GwG.FinmaChanges2027`, ROADMAP 84). Formalized with both versions where a rule changes: Art. 65 Abs. 2 (a supervised intermediary keeping sub-accounts for individual clients must now always declare the beneficial owner; proved that every case requiring a declaration before still does), Art. 10 Abs. 2–3 (the relief for domestic payments for goods and services is repealed; proved the 2027 relief never allows what today's forbids), Art. 37 Abs. 3 and 5 (correspondent banking), Art. 30 (embargo measures; every provision it applies is proved in force in 2027), Art. 9b, and the new editions of the incorporated self-regulation (VSB 27, SVV regulation of 2026) named consistently by Art. 35, 40 and 41.
 
 README: the formalized provisions reworded in 2027 brought up to date (ten, eight formalized in both versions).

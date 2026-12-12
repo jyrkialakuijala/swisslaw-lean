@@ -189,6 +189,13 @@
    "formalizedAhead": true
   },
   {
+   "act": "FinfraV",
+   "art": "62",
+   "path": "1/f",
+   "module": "SwissLaw/FinfraG/RepositoryAccess.lean",
+   "formalizedAhead": true
+  },
+  {
    "act": "GwV-FINMA",
    "art": "56",
    "path": "2",
@@ -569,7 +576,9 @@
     "art": "62",
     "kind": "reworded",
     "heading": "Datenzugang für inländische Behörden",
-    "models": [],
+    "models": [
+     "SwissLaw.FinfraG.RepositoryAccess"
+    ],
     "before": "Das Transaktionsregister gewährt folgenden Behörden unter Vorbehalt von Absatz 2 Zugang: der FINMA: zu allen Transaktionsdaten; der SNB: zu allen Transaktionsdaten; der Übernahmekommission: zu Transaktionsdaten über Derivatgeschäfte, die einen Zusammenhang zu einem Verfahren in Übernahmesachen haben; der Eidgenössischen Revisionsaufsichtsbehörde: zu Transaktionsdaten über Derivatgeschäfte, die sie in einem konkreten Aufsichtsverfahren über Revisionsunternehmen benötigt; der Wettbewerbskommission: zu Transaktionsdaten über Derivatgeschäfte, die einen Zusammenhang zu einem Verfahren in Wettbewerbssachen haben; der Elektrizitätskommission: zu Transaktionsdaten über Derivatgeschäfte, deren Basiswert Strom ist. Das Transaktionsregister lehnt Anfragen ab, die auf Transaktionen und Positionen von Zentralbanken ausgerichtet sind.",
     "after": "Das Transaktionsregister gewährt folgenden Behörden unter Vorbehalt von Absatz 2 Zugang: der FINMA: zu allen Transaktionsdaten; der SNB: zu allen Transaktionsdaten; der Übernahmekommission: zu Transaktionsdaten über Derivatgeschäfte, die einen Zusammenhang zu einem Verfahren in Übernahmesachen haben; der Eidgenössischen Revisionsaufsichtsbehörde: zu Transaktionsdaten über Derivatgeschäfte, die sie in einem konkreten Aufsichtsverfahren über Revisionsunternehmen benötigt; der Wettbewerbskommission: zu Transaktionsdaten über Derivatgeschäfte, die einen Zusammenhang zu einem Verfahren in Wettbewerbssachen haben; der Elektrizitätskommission: zu Transaktionsdaten über Derivatgeschäfte, deren Basiswert Strom oder Gas ist. Das Transaktionsregister lehnt Anfragen ab, die auf Transaktionen und Positionen von Zentralbanken ausgerichtet sind."
    }
@@ -958,6 +967,24 @@
    [
     "9",
     ""
+   ]
+  ],
+  "FinfraV": [
+   [
+    "62",
+    "1/f"
+   ],
+   [
+    "62",
+    "2"
+   ],
+   [
+    "63",
+    "1"
+   ],
+   [
+    "63",
+    "2"
    ]
   ],
   "GwV-FINMA": [
@@ -1481,6 +1508,12 @@
    "module": "SwissLaw/ERV/SystemicTable.lean",
    "line": 136,
    "quote": "Bei einem Gesamtengagement von bis zu 1341 Milliarden Franken"
+  },
+  {
+   "act": "FinfraV",
+   "module": "SwissLaw/FinfraG/RepositoryAccess.lean",
+   "line": 10,
+   "quote": "der Elektrizitätskommission: zu Transaktionsdaten über Derivatgeschäfte, deren Basiswert Strom ist"
   },
   {
    "act": "GwV-FINMA",

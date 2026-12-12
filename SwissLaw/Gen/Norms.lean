@@ -3372,6 +3372,18 @@ theorem FinfraG_modelled : modelledCount FinfraG = 151 ∧ normCount FinfraG = 2
 
 /-- The rules of the FinfraV articles the meaning layer cites. -/
 def FinfraV : List ArticleNorms := [
+  { art := "62", norms := [
+      { path := "1", kind := .effect, quote := "Das Transaktionsregister gewährt folgenden Behörden unter Vorbehalt von Absatz 2 Zugang:", modelled := true, models := ["SwissLaw.FinfraG.RepositoryAccess"] },
+      { path := "1/a", kind := .effect, quote := "der FINMA: zu allen Transaktionsdaten;", modelled := true, models := ["SwissLaw.FinfraG.RepositoryAccess"] },
+      { path := "1/b", kind := .effect, quote := "der SNB: zu allen Transaktionsdaten;", modelled := true, models := ["SwissLaw.FinfraG.RepositoryAccess"] },
+      { path := "1/c", kind := .procedure, quote := "der Übernahmekommission: zu Transaktionsdaten über Derivatgeschäfte, die einen Zusammenhang zu einem Verfahren in Übernahmesachen haben;", modelled := true, models := ["SwissLaw.FinfraG.RepositoryAccess"] },
+      { path := "1/d", kind := .effect, quote := "der Eidgenössischen Revisionsaufsichtsbehörde: zu Transaktionsdaten über Derivatgeschäfte, die sie in einem konkreten Aufsichtsverfahren über Revisionsunternehmen benötigt;", modelled := true, models := ["SwissLaw.FinfraG.RepositoryAccess"] },
+      { path := "1/e", kind := .procedure, quote := "der Wettbewerbskommission: zu Transaktionsdaten über Derivatgeschäfte, die einen Zusammenhang zu einem Verfahren in Wettbewerbssachen haben;", modelled := true, models := ["SwissLaw.FinfraG.RepositoryAccess"] },
+      { path := "1/f", kind := .effect, quote := "der Elektrizitätskommission: zu Transaktionsdaten über Derivatgeschäfte, deren Basiswert Strom ist.", modelled := true, models := ["SwissLaw.FinfraG.RepositoryAccess"] },
+      { path := "2", kind := .effect, quote := "Das Transaktionsregister lehnt Anfragen ab, die auf Transaktionen und Positionen von Zentralbanken ausgerichtet sind.", modelled := true, models := ["SwissLaw.FinfraG.RepositoryAccess"] }] },
+  { art := "63", norms := [
+      { path := "1", kind := .effect, quote := "Das Transaktionsregister gewährt ausländischen Finanzmarktaufsichtsbehörden ausschliesslich zum Zweck des in ihre Zuständigkeit fallenden Vollzugs des Finanzmarktrechts Zugang zu Transaktionsdaten.", modelled := true, models := ["SwissLaw.FinfraG.RepositoryAccess"] },
+      { path := "2", kind := .effect, quote := "Das Transaktionsregister lehnt Anfragen ab, die auf Transaktionen und Positionen von Zentralbanken ausgerichtet sind.", modelled := true, models := ["SwissLaw.FinfraG.RepositoryAccess"] }] },
   { art := "86", norms := [
       { path := "1", kind := .duty, quote := "Geschäfte mit Gegenparteien, die nach den Artikeln 98 Absatz 2 oder 99 Absatz 2 FinfraG neu der Abrechnungspflicht unterstellt sind, müssen nicht über eine zentrale Gegenpartei abgerechnet werden, …", modelled := false, models := [] },
       { path := "2", kind := .duty, quote := "Derivatgeschäfte mit Gegenparteien mit Sitz oder Wohnsitz in der Schweiz, für welche die Bestimmungen über den Handel mit Derivaten nicht gelten, müssen nicht über eine zentrale Gegenpartei …", modelled := true, models := ["SwissLaw.FinfraG.Derivatives"] },
@@ -3422,8 +3434,8 @@ def FinfraV : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem FinfraV_covers : covers FinfraV.act FinfraV = true := by decide +kernel
 
-/-- 24 of the 39 entries are read by a formal model. -/
-theorem FinfraV_modelled : modelledCount FinfraV = 24 ∧ normCount FinfraV = 39 := by decide +kernel
+/-- 34 of the 49 entries are read by a formal model. -/
+theorem FinfraV_modelled : modelledCount FinfraV = 34 ∧ normCount FinfraV = 49 := by decide +kernel
 
 /-- Relations the FinfraV states between its provisions. -/
 def FinfraVOverrides : List Override := [

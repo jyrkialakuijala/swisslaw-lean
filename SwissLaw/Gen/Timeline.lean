@@ -993,6 +993,15 @@ def entries : List Entry := [
   ⟨"FinfraG", "99", "2", ⟨2024, 2, 1⟩, ⟨2021, 8, 1⟩, true, none, []⟩,
   ⟨"FinfraV", "100a", "1/a", ⟨2025, 1, 1⟩, ⟨2017, 8, 1⟩, true, none, [⟨2017, 8, 1⟩]⟩,
   ⟨"FinfraV", "100a", "1/b", ⟨2025, 1, 1⟩, ⟨2017, 8, 1⟩, true, none, [⟨2017, 8, 1⟩]⟩,
+  ⟨"FinfraV", "62", "1/a", ⟨2025, 1, 1⟩, ⟨2021, 10, 1⟩, true, none, []⟩,
+  ⟨"FinfraV", "62", "1/b", ⟨2025, 1, 1⟩, ⟨2021, 10, 1⟩, true, none, []⟩,
+  ⟨"FinfraV", "62", "1/c", ⟨2025, 1, 1⟩, ⟨2021, 10, 1⟩, true, none, []⟩,
+  ⟨"FinfraV", "62", "1/d", ⟨2025, 1, 1⟩, ⟨2021, 10, 1⟩, true, none, []⟩,
+  ⟨"FinfraV", "62", "1/e", ⟨2025, 1, 1⟩, ⟨2021, 10, 1⟩, true, none, []⟩,
+  ⟨"FinfraV", "62", "1/f", ⟨2025, 1, 1⟩, ⟨2021, 10, 1⟩, true, some ⟨2027, 1, 1⟩, [⟨2027, 1, 1⟩]⟩,
+  ⟨"FinfraV", "62", "2", ⟨2025, 1, 1⟩, ⟨2021, 10, 1⟩, true, none, []⟩,
+  ⟨"FinfraV", "63", "1", ⟨2025, 1, 1⟩, ⟨2021, 10, 1⟩, true, none, []⟩,
+  ⟨"FinfraV", "63", "2", ⟨2025, 1, 1⟩, ⟨2021, 10, 1⟩, true, none, []⟩,
   ⟨"FinfraV", "86", "2", ⟨2025, 1, 1⟩, ⟨2017, 8, 1⟩, true, none, [⟨2017, 8, 1⟩]⟩,
   ⟨"FinfraV", "87", "", ⟨2025, 1, 1⟩, ⟨2021, 10, 1⟩, true, none, []⟩,
   ⟨"FinfraV", "88", "1/a", ⟨2025, 1, 1⟩, ⟨2021, 10, 1⟩, true, none, []⟩,
@@ -1346,8 +1355,8 @@ version in force, and the next change comes after it. -/
 theorem well_dated : entries.all (fun e => sorted e.changes && decide (e.since ≤ e.version) &&
     (match e.next with | some n => decide (e.version < n) | none => true)) = true := by decide +kernel
 
-/-- 1305 formalized provisions. -/
-theorem count : entries.length = 1305 := by decide +kernel
+/-- 1314 formalized provisions. -/
+theorem count : entries.length = 1314 := by decide +kernel
 
 /-- The entries whose wording changes on a day. -/
 def changingOn (d : Date) : List Entry := entries.filter (fun e => e.next == some d)

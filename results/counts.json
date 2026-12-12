@@ -67,7 +67,7 @@
       "inForce": 770
     },
     "FinfraV": {
-      "modelled": 24,
+      "modelled": 34,
       "inForce": 813
     },
     "KKV": {
@@ -247,9 +247,9 @@
       "mechanicalOnly": 619
     },
     "FinfraV": {
-      "formalized": 24,
+      "formalized": 34,
       "readForFinding": 0,
-      "mechanicalOnly": 789
+      "mechanicalOnly": 779
     },
     "KKV": {
       "formalized": 98,
@@ -401,8 +401,8 @@
     "crossNew": 0,
     "circularsNew": 0,
     "formalizedGone": 1,
-    "formalizedChanged": 15,
-    "formalizedChangedAhead": 12,
+    "formalizedChanged": 16,
+    "formalizedChangedAhead": 13,
     "tasks": {
       "clauses": 144,
       "namedByOrdinance": 90,

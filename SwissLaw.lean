@@ -92,6 +92,7 @@ import SwissLaw.FINMAG.FeeSchedule
 import SwissLaw.FINMAG.Levy
 import SwissLaw.FINMAG.Supervision
 import SwissLaw.FinfraG.Derivatives
+import SwissLaw.FinfraG.RepositoryAccess
 import SwissLaw.FinfraG.FinmaNumbers
 import SwissLaw.FinfraG.ForeignVenues
 import SwissLaw.FinfraG.Holdings
