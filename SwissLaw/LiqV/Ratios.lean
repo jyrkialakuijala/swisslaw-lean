@@ -139,6 +139,59 @@ theorem lcr_mono_level1 (h : HqlaStock) (f : Flows) (x : CHF) (hl : meetsLcr h f
     (min (h.level2a * 85 / 100) (2 * (h.level1 + x) / 3)) (by omega)
   omega
 
+/-- More category-2a assets never hurt: what 2a gains, 2b loses at most under the 40 % cap. -/
+theorem lcr_mono_level2a (h : HqlaStock) (f : Flows) (x : CHF) (hl : meetsLcr h f) :
+    meetsLcr { h with level2a := h.level2a + x } f := by
+  unfold meetsLcr eligibleHqla eligibleLevel2 HqlaStock.afterHaircuts at *
+  simp only at *
+  have h1 : h.level2a * 85 / 100 ≤ (h.level2a + x) * 85 / 100 := Nat.div_le_div_right (by omega)
+  have h2 : ∀ a a' : Nat, a ≤ a' → (15 * h.level1 + 15 * a) / 85 ≤ (15 * h.level1 + 15 * a') / 85 :=
+    fun a a' ha => Nat.div_le_div_right (by omega)
+  have h3 := h2 (min (h.level2a * 85 / 100) (2 * h.level1 / 3))
+    (min ((h.level2a + x) * 85 / 100) (2 * h.level1 / 3)) (by omega)
+  omega
+
+/-- More category-2b assets never hurt. -/
+theorem lcr_mono_level2b (h : HqlaStock) (f : Flows) (x : CHF) (hl : meetsLcr h f) :
+    meetsLcr { h with level2b := h.level2b + x } f := by
+  unfold meetsLcr eligibleHqla eligibleLevel2 HqlaStock.afterHaircuts at *
+  simp only at *
+  have h1 : h.level2b * 50 / 100 ≤ (h.level2b + x) * 50 / 100 := Nat.div_le_div_right (by omega)
+  omega
+
+/-- The net outflow grows with the outflows: another outflow line never lowers it. -/
+theorem netOutflow_mono (o i x : CHF) : netOutflow ⟨o, i⟩ ≤ netOutflow ⟨o + x, i⟩ := by
+  unfold netOutflow
+  simp only
+  omega
+
+/-- Another outflow line never helps: a bank that meets the LCR with it meets it without it. -/
+theorem lcr_anti_outflows (h : HqlaStock) (o i x : CHF) (hl : meetsLcr h ⟨o + x, i⟩) :
+    meetsLcr h ⟨o, i⟩ :=
+  Nat.le_trans (netOutflow_mono o i x) hl
+
+/-- More inflows never hurt. -/
+theorem lcr_mono_inflows (h : HqlaStock) (o i x : CHF) (hl : meetsLcr h ⟨o, i⟩) :
+    meetsLcr h ⟨o, i + x⟩ := by
+  unfold meetsLcr netOutflow at *
+  simp only at *
+  omega
+
+/-- **Inflows above 75 % of the outflows are irrelevant** (Art. 16 Abs. 2): the net outflow, and
+so the LCR, is the same as with inflows of exactly 75 % of the outflows. -/
+theorem inflows_above_cap_irrelevant (o i : CHF) (hi : 75 * o / 100 ≤ i) :
+    netOutflow ⟨o, i⟩ = netOutflow ⟨o, 75 * o / 100⟩ := by
+  unfold netOutflow
+  simp only
+  omega
+
+/-- Below the cap every franc of inflow counts: the net outflow falls franc for franc. -/
+theorem inflows_below_cap_count (o i : CHF) (hi : i ≤ 75 * o / 100) :
+    netOutflow ⟨o, i⟩ = o - i := by
+  unfold netOutflow
+  simp only
+  omega
+
 /-- Meeting the full NSFR implies meeting the stand-alone floor of 0,8. -/
 theorem nsfr_imp_standalone (s : StableFunding) (h : meetsNsfr s) : meetsNsfrStandalone s := by
   unfold meetsNsfr meetsNsfrStandalone atLeastRate at *; omega

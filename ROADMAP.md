@@ -206,12 +206,12 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 167 | Random LCR reports compared between Lean and an independent Python implementation | M |
 | 168 | Test vectors for `LiqV.Outflows`, `ERV.LargeExposurePositions` and `ERV.Software` | M |
 | 169 | Netting by rank: `offsetFrom` proved maximal among all admissible assignments | M |
-| 170 | LCR monotonicity: more HQLA never breaks it, another outflow line never helps | S |
-| 171 | Inflows above 75 % of outflows proved irrelevant | S |
-| 172 | The class of a position in several classes proved independent of the order of the candidates | S |
-| 173 | Covered-bond and CCP values proved never to exceed nominal or book value | S |
-| 174 | Look-through: each asset assigned to exactly one counterparty | M |
-| 175 | The software deduction and the CET1 ratio of `ERV.Capital` proved consistent | S |
+| 170 | LCR monotonicity: more HQLA never breaks it, another outflow line never helps — **done** (`lcr_mono_level2a/2b`, `lcr_anti_outflows`, `lcr_mono_inflows`) | S |
+| 171 | Inflows above 75 % of outflows proved irrelevant — **done** (`inflows_above_cap_irrelevant`) | S |
+| 172 | The class of a position in several classes proved independent of the order of the candidates — **done** (`outflowClass_rate_perm`, `inflowClass_rate_perm`; the rate, not the class on a tie) | S |
+| 173 | Covered-bond and CCP values proved never to exceed nominal or book value — **done** (`coveredBondValue_le`, `ClearingItem.value_le_book`) | S |
+| 174 | Look-through: each asset assigned to exactly one counterparty — **done** (`assignees_ne_nil`, `assignees_nodup`, `assignees_forced`) | M |
+| 175 | The software deduction and the CET1 ratio of `ERV.Capital` proved consistent — **done** (`counted_once`, `cet1_rate_kept`, `cet1_not_lower`) | S |
 | 176 | Mutation tests for the new modules (from 10 mutants to 30) | S |
 | 177 | Mutation tests for the Python tools | M |
 | 178 | A check that every definition has at least one worked example | S |

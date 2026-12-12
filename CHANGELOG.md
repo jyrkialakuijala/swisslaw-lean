@@ -5,6 +5,25 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**LCR monotonicity, the inflow cap, classes in any order, bounded values, look-through, software and CET1** (ROADMAP 170–175).
+
+`LiqV.Ratios`:
+- more HQLA of any category never breaks the LCR (`lcr_mono_level2a`, `lcr_mono_level2b`, with the existing `lcr_mono_level1`). Category 2a can crowd out 2b under the 40 % cap, but never by more than it adds;
+- another outflow line never helps (`lcr_anti_outflows`), and more inflows never hurt;
+- inflows above 75 % of outflows are irrelevant (`inflows_above_cap_irrelevant`), and below the cap every franc counts.
+
+`LiqV.Outflows`: the rate of a position in several classes does not depend on the order of the candidates, for outflows (Art. 16 Abs. 4) and inflows (Abs. 6), under any permutation. On a tie the class named may differ, not its rate.
+
+`ERV.LargeExposurePositions` (RVV-FINMA):
+- a covered bond's value never exceeds its nominal value; a qualifying one is at most a fifth of it, plus a franc of rounding;
+- an item at a central counterparty never exceeds its book value;
+- the look-through assignment never offers an empty or repeated choice, so each asset is counted once. Where the bank has no choice it has exactly one, and an identified asset never goes to «unbekannter Kunde».
+
+`ERV.SoftwareCapital`:
+- each franc of software is either deducted or risk-weighted, under either rule;
+- the rule of 2029 never lowers CET1;
+- every CET1 ratio of at most 100 % met under the full deduction is met under the rule of 2029: the minimum, and every buffer or target too.
+
 **Document sets, a labelled set, fuzz tests, links into the views** (ROADMAP 152, 157, 158, 163–165).
 
 For more than one document, the checker's report closes with:

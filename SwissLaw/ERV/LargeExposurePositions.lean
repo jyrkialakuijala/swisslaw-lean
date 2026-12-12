@@ -246,6 +246,31 @@ Forderungswert von 100 Prozent ihres Nominalwerts». Rounded up to the franc. -/
 def coveredBondValue (qualifies : Bool) (nominal : CHF) : CHF :=
   if qualifies then rateOfCeil 2000 nominal else nominal
 
+/-- The amount an item at a central counterparty stands for: the trade's value, or the book value. -/
+def ClearingItem.book : ClearingItem → CHF
+  | .trade v => v
+  | .margin _ b => b
+  | .defaultFund _ b => b
+  | .equity b => b
+
+/-- **A position at a central counterparty never exceeds its book value** (Art. 15 Abs. 1): each
+letter takes the book value or zero. -/
+theorem ClearingItem.value_le_book (i : ClearingItem) : i.value ≤ i.book := by
+  cases i with
+  | margin r b => cases r <;> simp [ClearingItem.value, ClearingItem.book]
+  | defaultFund p b => cases p <;> simp [ClearingItem.value, ClearingItem.book]
+  | _ => simp [ClearingItem.value, ClearingItem.book]
+
+/-- **A covered bond's exposure value never exceeds its nominal value** (Art. 17), and a qualifying
+one is at most a fifth of it, rounded up to the franc. -/
+theorem coveredBondValue_le (q : Bool) (n : CHF) : coveredBondValue q n ≤ n := by
+  unfold coveredBondValue rateOfCeil
+  cases q <;> simp <;> omega
+
+theorem coveredBondValue_qualifies (n : CHF) : coveredBondValue true n ≤ n / 5 + 1 := by
+  unfold coveredBondValue rateOfCeil
+  simp; omega
+
 /-! ## Look-through (Art. 19–21) -/
 
 /-- **Art. 19 Abs. 2–5 RVV-FINMA.** The threshold, in basis points of the
@@ -288,6 +313,33 @@ def assignees (b : Bank) (thr : BasisPoints) (identified : Bool) (stake inAsset 
     if atThr stake then [.unknownClient] else [.structure]
   else if atThr stake && atThr inAsset then [.underlying]
   else [.underlying, .structure]
+
+/-- **Each asset goes to exactly one counterparty** (Art. 19): the list of where it may go is never
+empty and names no assignee twice, so whichever the bank picks, the position is counted once. -/
+theorem assignees_ne_nil (b : Bank) (thr : BasisPoints) (i : Bool) (s a : CHF) :
+    assignees b thr i s a ≠ [] := by
+  cases i <;> by_cases h1 : atLeastRate s b.tier1 thr <;> by_cases h2 : atLeastRate a b.tier1 thr <;>
+    simp [assignees, h1, h2]
+
+theorem assignees_nodup (b : Bank) (thr : BasisPoints) (i : Bool) (s a : CHF) :
+    (assignees b thr i s a).Nodup := by
+  cases i <;> by_cases h1 : atLeastRate s b.tier1 thr <;> by_cases h2 : atLeastRate a b.tier1 thr <;>
+    simp [assignees, h1, h2]
+
+/-- Where the bank has no choice, it has exactly one: an unidentified asset (Abs. 4), or an
+identified one at or above the threshold (Abs. 2 Bst. b). -/
+theorem assignees_forced (b : Bank) (thr : BasisPoints) (i : Bool) (s a : CHF)
+    (h : i = false ∨ (atLeastRate s b.tier1 thr ∧ atLeastRate a b.tier1 thr)) :
+    (assignees b thr i s a).length = 1 := by
+  rcases h with rfl | ⟨h1, h2⟩
+  · by_cases h1 : atLeastRate s b.tier1 thr <;> simp [assignees, h1]
+  · cases i <;> simp [assignees, h1, h2]
+
+/-- An asset the bank can identify is never put on «unbekannter Kunde». -/
+theorem identified_not_unknown (b : Bank) (thr : BasisPoints) (s a : CHF) :
+    Assignee.unknownClient ∉ assignees b thr true s a := by
+  by_cases h1 : atLeastRate s b.tier1 thr <;> by_cases h2 : atLeastRate a b.tier1 thr <;>
+    simp [assignees, h1, h2]
 
 /-! ### Art. 19 Abs. 4: one base for both letters (ROADMAP 124)
 

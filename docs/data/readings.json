@@ -1570,7 +1570,7 @@
  {
   "module": "SwissLaw.LiqV.Outflows",
   "declaration": "SwissLaw.LiqV.Lcr.nonOperativeShare",
-  "line": 402,
+  "line": 447,
   "provisions": [
    "Art. 56 Abs. 6 LiqV-FINMA"
   ],
@@ -1587,7 +1587,7 @@
  {
   "module": "SwissLaw.LiqV.Outflows",
   "declaration": "SwissLaw.LiqV.Lcr.rolloverOutflow",
-  "line": 554,
+  "line": 599,
   "provisions": [
    "Anhang 2 Ziff. 14.1 LiqV"
   ],
@@ -1604,7 +1604,7 @@
  {
   "module": "SwissLaw.LiqV.Outflows",
   "declaration": "SwissLaw.LiqV.Lcr.rolloverOutflow",
-  "line": 562,
+  "line": 607,
   "provisions": [
    "Anhang 2 Ziff. 14.1 LiqV"
   ],

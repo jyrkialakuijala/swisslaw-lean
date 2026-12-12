@@ -305,6 +305,35 @@ theorem highestBy_spec {α : Type} (f : α → Nat) (a : α) (l : List α) :
     · exact Nat.le_trans h2 h.1
     · exact h.2 c hc
 
+theorem highestBy_mem {α : Type} (f : α → Nat) (a : α) (l : List α) :
+    highestBy f a l ∈ a :: l := by
+  induction l generalizing a with
+  | nil => simp [highestBy]
+  | cons b bs ih =>
+    simp only [highestBy]
+    have h := ih (if f a < f b then b else a)
+    rcases List.mem_cons.mp h with h | h
+    · rw [h]; split <;> simp
+    · exact List.mem_cons_of_mem _ (List.mem_cons_of_mem _ h)
+
+/-- The value `highestBy` reaches does not depend on the order of the candidates: listed in any
+order, the candidates give the same largest `f`. (On a tie the candidate itself may differ.) -/
+theorem highestBy_perm {α : Type} (f : α → Nat) (a b : α) (l m : List α)
+    (hp : List.Perm (a :: l) (b :: m)) : f (highestBy f a l) = f (highestBy f b m) := by
+  have ha := highestBy_spec f a l
+  have hb := highestBy_spec f b m
+  have all_a : ∀ x ∈ a :: l, f x ≤ f (highestBy f a l) := fun x hx => by
+    rcases List.mem_cons.mp hx with rfl | hx
+    · exact ha.1
+    · exact ha.2 x hx
+  have all_b : ∀ x ∈ b :: m, f x ≤ f (highestBy f b m) := fun x hx => by
+    rcases List.mem_cons.mp hx with rfl | hx
+    · exact hb.1
+    · exact hb.2 x hx
+  have m1 := hp.mem_iff.mp (highestBy_mem f a l)
+  have m2 := hp.mem_iff.mpr (highestBy_mem f b m)
+  exact Nat.le_antisymm (all_b _ m1) (all_a _ m2)
+
 /-- **Art. 16 Abs. 4 LiqV.** «Kann eine Position mehreren Abflusskategorien
 zugeordnet werden, so ist diejenige mit der höchsten Abflussrate massgebend.» -/
 def outflowClass (first : Outflow) (others : List Outflow) : Outflow :=
@@ -334,6 +363,22 @@ theorem rate_le (c : Outflow) : rate c ≤ 10000 := by
   | facility p l => cases p <;> cases l <;> decide
   | contingent h => cases h <;> decide
   | _ => decide
+
+/-- **The order of the candidates does not matter** (Abs. 4): the outflow rate of a position in
+several classes is the same whichever order the classes are listed in. On a tie of rates the
+class named may differ, but not the rate, which is all the LCR uses. -/
+theorem outflowClass_rate_perm (c d : Outflow) (cs ds : List Outflow)
+    (hp : List.Perm (c :: cs) (d :: ds)) : rate (outflowClass c cs) = rate (outflowClass d ds) :=
+  highestBy_perm rate c d cs ds hp
+
+/-- The same for inflows (Abs. 6): the lowest inflow rate does not depend on the order. -/
+theorem inflowClass_rate_perm (c d : Inflow) (cs ds : List Inflow)
+    (hp : List.Perm (c :: cs) (d :: ds)) : inflowRate (inflowClass c cs) = inflowRate (inflowClass d ds) := by
+  have h := highestBy_perm (fun c => 10000 - inflowRate c) c d cs ds hp
+  have h1 := inflowRate_le (inflowClass c cs)
+  have h2 := inflowRate_le (inflowClass d ds)
+  simp only [inflowClass] at *
+  omega
 
 /-- The class chosen has a rate at most that of every candidate. -/
 theorem inflowClass_lowest (c : Inflow) (cs : List Inflow) :

@@ -107,6 +107,48 @@ theorem minimum_kept (c : Capital) (e : Exposure) (hs : List Holding)
     have := atLeastRate_add _ _ g _ (by decide) t1
     rwa [show c.cet1 - (d + g) + c.at1 + g = c.cet1 - d + c.at1 by omega] at this
 
+/-! ## The deduction and the ratios agree (ROADMAP 175) -/
+
+/-- The software's book value over a whole holding. -/
+def bookAll (hs : List Holding) : CHF := (hs.map fun h => bookValue h.1).foldl (· + ·) 0
+
+theorem deducted_false (hs : List Holding) : deducted false hs = bookAll hs := by
+  unfold deducted bookAll
+  induction hs with
+  | nil => rfl
+  | cons x xs ih =>
+    simp only [List.map, List.foldl, deductionFor, Bool.false_eq_true, ↓reduceIte, Nat.zero_add]
+
+/-- **Each franc of software is counted once**: under either rule, what is deducted from CET1 and
+what is risk-weighted add up to the book value, never more, never less. -/
+theorem counted_once (systemic : Bool) (hs : List Holding) (h : ∀ x ∈ hs, x.1.accounting ≤ x.1.cost) :
+    deducted systemic hs + weightedAll systemic hs = bookAll hs := by
+  cases systemic
+  · rw [weightedAll_false, deducted_false]; rfl
+  · rw [← deducted_false, deducted_split hs h]
+
+/-- **Any CET1 ratio of at most 100 % that a bank meets under the full deduction it meets under
+the rule of 2029** (Art. 32 Abs. 2bis with Anhang 3 Ziff. 6.6): not only the minimum of
+Art. 42c, but every buffer and every target stated as a share of the risk-weighted positions.
+Moving a franc from the deduction to the risk-weighted positions adds the same franc to the
+numerator and the denominator. -/
+theorem cet1_rate_kept (c : Capital) (e : Exposure) (hs : List Holding) (r : BasisPoints)
+    (hr : r ≤ 10000) (h : ∀ x ∈ hs, x.1.accounting ≤ x.1.cost) (hc : deducted false hs ≤ c.cet1)
+    (old : atLeastRate (capital false c hs).cet1 (exposure false e hs).rwa r) :
+    atLeastRate (capital true c hs).cet1 (exposure true e hs).rwa r := by
+  have hsplit := deducted_split hs h
+  simp only [capital, exposure, weightedAll_false, Nat.add_zero] at old ⊢
+  rw [hsplit] at old hc
+  have := atLeastRate_add _ _ (weightedAll true hs) r hr old
+  rwa [show c.cet1 - (deducted true hs + weightedAll true hs) + weightedAll true hs =
+    c.cet1 - deducted true hs by omega] at this
+
+/-- The rule of 2029 never deducts more than the full deduction, so CET1 is never lower. -/
+theorem cet1_not_lower (c : Capital) (hs : List Holding) (h : ∀ x ∈ hs, x.1.accounting ≤ x.1.cost) :
+    (capital false c hs).cet1 ≤ (capital true c hs).cet1 := by
+  have := deducted_split hs h
+  simp only [capital]; omega
+
 /-- The example asset of `ERV.Software` (cost 3.6 million, a year old): a
 systemically important bank deducts 480 000 instead of 2 880 000, and adds 2.4
 million to its risk-weighted positions. -/
