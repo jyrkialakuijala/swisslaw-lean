@@ -1,0 +1,11 @@
+{
+ "id": "OffV-FINMA-7-4-CCA",
+ "verdict": "confirmed",
+ "checked": [
+  "OffV-FINMA Art. 7 Abs. 4 (German, French, Italian)",
+  "OffV-FINMA Anhang 1 Ziff. 3.1 row 7 (CCA)",
+  "BankV Anhang 3 (categories by size, separate from systemic importance)"
+ ],
+ "note": "Art. 7 Abs. 4: «Die Tabelle CCA ist durch die Banken der Kategorien 1 und 2 mindestens halbjährlich und durch die Banken der Kategorie 3 sowie die Banken der Kategorien 4 und 5 mit voller Offenlegung jährlich zu publizieren.» FR «au moins semestriellement», IT «almeno con frequenza semestrale». Anhang 1 row 7: «CCA | … | H | H | J | n.a.». Art. 4 Abs. 2 says the annexes fix the frequency.",
+ "counterReading": "If every bank of categories 1 and 2 is systemically important in fact, the two columns «H» cover them and the conflict never arises; and Art. 7 Abs. 4, being specific to CCA, can be read to prevail over the column. The module adopts that reading (`frequency`). The categories of BankV Anhang 3 are set by size, so the case is not excluded by law."
+}

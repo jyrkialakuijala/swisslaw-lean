@@ -87,4 +87,5 @@ import SwissLaw.KAG.QualifiedInvestors
 import SwissLaw.LiqV.Ratios
 import SwissLaw.LiqV.StableDeposits
 import SwissLaw.LiqV.Outflows
+import SwissLaw.OffV.Disclosure
 import SwissLaw.Penal.Table

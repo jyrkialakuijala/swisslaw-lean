@@ -3068,6 +3068,53 @@ def FINMA_PersVOverrides : List Override := [
 /-- The overrides of the FINMA-PersV whose target is not a provision in force: exactly these. -/
 theorem FINMA_PersV_overrides : badOverrides FINMA_PersV.act FINMA_PersVOverrides = [] := by decide +kernel
 
+/-- The rules of the OffV-FINMA articles the meaning layer cites. -/
+def OffV_FINMA : List ArticleNorms := [
+  { art := "4", norms := [
+      { path := "1", kind := .effect, quote := "Der Umfang der Offenlegung richtet sich insbesondere nach:", modelled := false, models := [] },
+      { path := "1/a", kind := .effect, quote := "der Kategorie der Bank nach Anhang 3 BankV;", modelled := false, models := [] },
+      { path := "1/b", kind := .effect, quote := "der Systemrelevanz der Bank nach Artikel 124a ERV;", modelled := false, models := [] },
+      { path := "1/c", kind := .effect, quote := "den Ansätzen, die die Bank für die Berechnung der Mindesteigenmittel verwendet.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Die Offenlegungspflichten sind in den Anhängen 1–5 festgelegt. Diese regeln insbesondere die zu publizierenden Informationen sowie die Publikationshäufigkeit.", modelled := true, models := ["SwissLaw.OffV.Disclosure"] },
+      { path := "3", kind := .duty, quote := "Die Offenlegung nach den Anhängen 2 und 3 muss die Informationen zum Berichtsjahr sowie die in den Tabellen allenfalls vorgeschriebenen Vergleichszahlen zu Vorperioden umfassen.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "In jedem Fall zu publizieren sind, unter Vorbehalt der nachfolgenden Bestimmungen, die folgenden Informationen:", modelled := true, models := ["SwissLaw.OffV.Disclosure"] },
+      { path := "4/a", kind := .effect, quote := "von allen Banken: die Informationen nach Anhang 2 Tabellen KM1, OV1, CR1, CR4, ORA, IRRBBA, IRRBBA1, IRRBB1 und LIQA sowie die Angaben zur Unternehmensführung nach Anhang 4;", modelled := true, models := ["SwissLaw.OffV.Disclosure"] },
+      { path := "4/b", kind := .effect, quote := "von systemrelevanten Banken zusätzlich zu den Informationen nach Buchstabe a: die Informationen nach den Anhängen 3 und 5;", modelled := true, models := ["SwissLaw.OffV.Disclosure"] },
+      { path := "4/c", kind := .effect, quote := "von international tätigen systemrelevanten Banken zusätzlich zu den Informationen nach den Buchstaben a und b: die Informationen nach Anhang 2 Tabellen KM2, TLAC1, TLAC2, TLAC3 und GSIB1;", modelled := true, models := ["SwissLaw.OffV.Disclosure"] },
+      { path := "4/d", kind := .duty, quote := "von Banken, die als Einzelinstitut, als Finanzgruppe oder als Finanzkonglomerat Mindesteigenmittel von 10 Milliarden Franken halten müssen: die Informationen nach Anhang 2 Tabellen REMA, REM1, REM2 …", modelled := true, models := ["SwissLaw.OffV.Disclosure"] },
+      { path := "5", kind := .duty, quote := "Alle anderen Informationen und Tabellen als diejenigen nach Absatz 4 müssen nicht publiziert werden, wenn sie keine Aussagekraft haben.", modelled := false, models := [] },
+      { path := "6", kind := .exemption, quote := "Die Offenlegungen zu den vier vorangegangenen Berichtsjahren müssen publiziert bleiben, ausgenommen die Offenlegungen nach den Anhängen 4 und 5.", modelled := false, models := [] }] },
+  { art := "5", norms := [
+      { path := "a", kind := .effect, quote := "Banken der Kategorien 1–3;", modelled := true, models := ["SwissLaw.OffV.Disclosure"] },
+      { path := "b", kind := .effect, quote := "Banken der Kategorien 4 und 5, die Verbriefungstransaktionen bezüglich ausländischer Positionen eingehen oder Modellansätze nach Artikel 59, 77 oder 88 ERV anwenden.", modelled := true, models := ["SwissLaw.OffV.Disclosure"] }] },
+  { art := "6", norms := [
+      { path := "", kind := .effect, quote := "Für Banken der Kategorien 4 und 5, die nicht unter Artikel 5 Buchstabe b fallen, gilt die partielle Offenlegung.", modelled := true, models := ["SwissLaw.OffV.Disclosure"] }] },
+  { art := "7", norms := [
+      { path := "1", kind := .duty, quote := "Banken, die die Vereinfachungen nach Artikel 47a ERV anwenden dürfen (Banken des Kleinbankenregimes), müssen ausschliesslich die Informationen nach Anhang 2 Ziffer 1.5 Tabelle KM1 publizieren.", modelled := true, models := ["SwissLaw.OffV.Disclosure"] },
+      { path := "2", kind := .duty, quote := "Kontoführende Wertpapierhäuser müssen nicht offenlegen:", modelled := true, models := ["SwissLaw.OffV.Disclosure"] },
+      { path := "2/a", kind := .duty, quote := "die Zinsrisiken nach Anhang 2 Tabellen IRRBBA, IRRBBA1 und IRRBB1, wenn im Bankenbuch keine wesentlichen Zinsrisiken vorliegen;", modelled := true, models := ["SwissLaw.OffV.Disclosure"] },
+      { path := "2/b", kind := .duty, quote := "die Liquiditätsrisiken nach Anhang 2 Tabellen LIQA, LIQ1 und LIQ2.", modelled := true, models := ["SwissLaw.OffV.Disclosure"] },
+      { path := "3", kind := .permission, quote := "Hält eine systemrelevante Bank Eigenmittel zur Erfüllung der Anforderungen nach dem 5. Titel 4. Kapitel ERV, die sie nicht gleichzeitig zur Erfüllung der Anforderungen nach den Artikeln 128–131b ERV …", modelled := false, models := [] },
+      { path := "3/a", kind := .permission, quote := "hartes Kernkapital;", modelled := false, models := [] },
+      { path := "3/b", kind := .permission, quote := "Kernkapital;", modelled := false, models := [] },
+      { path := "3/c", kind := .permission, quote := "risikobasierte Kapitalquoten;", modelled := false, models := [] },
+      { path := "3/d", kind := .permission, quote := "Leverage Ratio.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Die Tabelle CCA ist durch die Banken der Kategorien 1 und 2 mindestens halbjährlich und durch die Banken der Kategorie 3 sowie die Banken der Kategorien 4 und 5 mit voller Offenlegung jährlich zu …", modelled := true, models := ["SwissLaw.OffV.Disclosure"] },
+      { path := "5", kind := .effect, quote := "Die Tabelle OR1 gilt nur für Banken, deren Geschäftsindikator mehr als 1,25 Milliarden Franken beträgt oder die ihren internen Verlustmultiplikator auf Basis von Verlustdaten berechnen. Für Banken …", modelled := false, models := [] },
+      { path := "6", kind := .duty, quote := "Die Tabelle CCyB1 gilt nur für Banken, die einen erweiterten antizyklischen Puffer nach Artikel 44a ERV halten müssen.", modelled := false, models := [] }] },
+  { art := "14", norms := [
+      { path := "1", kind := .permission, quote := "Die nach jeder Jahresperiode aktualisierten Daten sind innerhalb von vier Monaten nach Abschluss der Jahresrechnung zu publizieren. Die Frist zur Publikation der Vergütungen kann um höchstens zwei …", modelled := true, models := ["SwissLaw.OffV.Disclosure"] },
+      { path := "2", kind := .effect, quote := "Die nach jeder Zwischenperiode aktualisierten Daten sind innerhalb von zwei Monaten nach Ende der Zwischenperiode zu publizieren.", modelled := true, models := ["SwissLaw.OffV.Disclosure"] },
+      { path := "3", kind := .effect, quote := "Fällt das Ende der Zwischenperiode auf das Ende der Jahresperiode, so gelten die Fristen nach Absatz 1.", modelled := true, models := ["SwissLaw.OffV.Disclosure"] },
+      { path := "4", kind := .duty, quote := "Der Zeitpunkt der Erstellung oder Anpassung der publizierten Informationen muss klar angegeben werden.", modelled := false, models := [] }] }
+]
+
+/-- Every subdivision in force of these articles has exactly one entry. -/
+theorem OffV_FINMA_covers : covers OffV_FINMA.act OffV_FINMA = true := by decide +kernel
+
+/-- 17 of the 32 entries are read by a formal model. -/
+theorem OffV_FINMA_modelled : modelledCount OffV_FINMA = 17 ∧ normCount OffV_FINMA = 32 := by decide +kernel
+
 /-- The rules of the HBEV-FINMA articles the meaning layer cites. -/
 def HBEV_FINMA : List ArticleNorms := [
   { art := "3", norms := [

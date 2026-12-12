@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Disclosure tables** (`SwissLaw.OffV.Disclosure`, ROADMAP 30), the first module on the OffV-FINMA. The table of Anhang 1 is generated from the source text row by row. Proved that every mandatory table has a frequency in every column it must, and that no model-approach table is asked of banks under partial disclosure. New logic finding `OffV-FINMA-7-4-CCA`: Art. 7 Abs. 4 asks banks of categories 1 and 2 for table CCA at least half-yearly, Anhang 1 asks non-systemic banks of categories 1–3 for it once a year; second reading in data/verify/.
+
 **Trading book or banking book** (`SwissLaw.ERV.BookBoundary`, ROADMAP 29), the first module on the HBEV-FINMA. `classify`, `reclassificationAllowed`, `surcharge`; proved `banking_list_stays`, `barrier_banking`, `no_deviation_h_i`, `purpose_trading`, `no_relief`, `market_event_forbidden`.
 
 **Simplified market-risk approach** (`SwissLaw.ERV.MarketRiskSimple`, ROADMAP 28), the first module on the MarV-FINMA. General interest-rate risk and the commodity maturity ladder use annex formulas that are images in the source; their results are inputs. New logic finding `ERV-Anhang5-6-24`: the rows of Anhang 5 («< 6 Monate», «> 6 Monate und < 24 Monate», «> 24 Monate») leave exactly 6 and 24 months uncovered, in all three languages and in the 2027 version; second reading in data/verify/.

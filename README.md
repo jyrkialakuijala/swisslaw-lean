@@ -493,6 +493,7 @@ ingress cites an Art. 128 Abs. 2 KAG that does not exist.
 | `SwissLaw.LiqV.Ratios` | LiqV Art. 12–17h: LCR, HQLA caps, NSFR |
 | `SwissLaw.LiqV.StableDeposits` | from 2027: LiqV Art. 16 Abs. 3bis–3ter, LiqV-FINMA Art. 46, 47, 50: stable deposits, the order in which the deposit insurance counts, deposits above CHF 1,5 million |
 | `SwissLaw.LiqV.Outflows` | from 2027: LiqV Art. 16, Anhänge 2 and 3, LiqV-FINMA Art. 54, 56 Abs. 6, 60, 68, 69, 71, 73, 74, 76, 80: the LCR as a calculator, every outflow and inflow class with its rate, the class of a position in several, small businesses, operative deposits of categories 4 and 5, the look-through of Art. 60, facilities, the rollover rule of Ziff. 14.1 |
+| `SwissLaw.OffV.Disclosure` | OffV-FINMA: full or partial disclosure, the special cases of Art. 7, the mandatory tables of Art. 4 Abs. 4, the 77 rows of Anhang 1 with their frequency per column (generated from the source), the deadlines of Art. 14; proved that the annex agrees with Art. 4 Abs. 4 and Art. 5, and a conflict over table CCA |
 | `SwissLaw.FIDLEG.Clients`, `.Conduct` | FIDLEG Art. 3–20: client segments, opting, tests, information duties |
 | `SwissLaw.FIDLEG.Prospectus`, `.Payments` | FIDLEG Art. 25–26, 35–59: conflicts and third-party payments, prospectus and key information document |
 | `SwissLaw.KAG.QualifiedInvestors` | KAG Art. 10 |

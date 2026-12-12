@@ -853,6 +853,16 @@
   "review": "not reviewed"
  },
  {
+  "module": "SwissLaw.OffV.Disclosure",
+  "declaration": "SwissLaw.OffV.frequency",
+  "line": 240,
+  "provisions": [
+   "Art. 4, 7 OffV-FINMA, Anhang 1"
+  ],
+  "reading": "Reading adopted: the article prevails over the column of Anhang 1. * Otherwise the column of Anhang 1.",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.Penal.Table",
   "declaration": "SwissLaw.Penal.finfraG",
   "line": 268,
