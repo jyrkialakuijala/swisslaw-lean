@@ -509,6 +509,7 @@ ingress cites an Art. 128 Abs. 2 KAG that does not exist.
 | `SwissLaw.FIDLEG.Suitability` | FIDLEG Art. 10–14 with FIDLEV Art. 16–17: the appropriateness and suitability tests carried out: knowledge of client or representative, suitability at portfolio level against an agreed strategy, and the outcomes (notice for execution only, warning, advice against, knowledge made up by explanation, the presumption for professional clients) |
 | `SwissLaw.FIDLEG.Fidlev` | FIDLEV Art. 4–18 and 80–91: joint clients (the most protective segment), the assets that count for an opting-out and joint declarations, what providers state about themselves, own instruments, execution only and when the key information document may follow the trade, accounts within ten working days, the mandate that removes the KID duty, instruments treated as shares, the number of KIDs, languages, yearly review |
 | `SwissLaw.KAG.QualifiedInvestors` | KAG Art. 10 |
+| `SwissLaw.KAG.FundTypes` | KAG Art. 7, 10, 40, 98, 110, 118a, 120–123 with KKV Art. 5 and 129a: which investors each legal form may take (contractual fund, SICAV, SICAF, KmGK, single-investor fund, L-QIF with and without direct real estate), and when a foreign fund needs approval or a representative |
 | `SwissLaw.KAG.Diversification` | KKV Art. 78, 82, 83: risk spreading of securities funds; at least 16 issuers, 5 for an index fund |
 | `SwissLaw.FINMAG.Levy` | FINMA-GebV Art. 8, 9, 13, 16: hourly rate, surcharge, refund threshold, base levy |
 | `SwissLaw.FINMAG.Supervision` | FINMAG Art. 3, 29–37: supervised persons, measures |

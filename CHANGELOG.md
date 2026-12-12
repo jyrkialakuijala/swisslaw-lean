@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Fund types and investor access** (`SwissLaw.KAG.FundTypes`, ROADMAP 52). New finding KKV-129a-KAG-123: the ordinance relieves offers to opted-out investors under long-term advice of the representative condition, while Art. 123 Abs. 1 KAG still requires a representative for them.
+
 **Securities firms** (`SwissLaw.FINIG.SecuritiesFirms`, ROADMAP 51). New finding FINIV-70a-5-forty: the French text caps subordinated bonds at 40 % of the excess over 1.5 million, while the German and Italian also read as a 40 % weight on the bonds.
 
 **Portfolio managers and trustees** (`SwissLaw.FINIG.PortfolioManagers`, ROADMAP 50), the first module on the FINIV and FINIV-FINMA. Proved that insurance never replaces more than half the own funds (`half_needed`), that a firm can be small for one test and large for the other (`both_at_once`), and the middle band in which neither applies.

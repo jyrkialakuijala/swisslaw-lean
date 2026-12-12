@@ -467,5 +467,14 @@
   "site": "70a/5",
   "theorem": "FINIG.SecuritiesFirms.readings_differ",
   "summary": "FINIV Art. 70a Abs. 5 lets subordinated bonds of securities firms count above 1.5 million of core own funds. The French caps them at «40 % du montant excédentaire»; the German «für den darüber liegenden Betrag … zu 40 Prozent» and the Italian «in ragione del 40 per cento» also read as a 40 % weight on the bonds. With 2.5 million of core funds and 3 million of bonds the readings give 2.9 and 3.5 million."
+ },
+ {
+  "id": "KKV-129a-KAG-123",
+  "family": "logic",
+  "basis": "proved",
+  "act": "KKV",
+  "site": "129a",
+  "theorem": "KAG.FundTypes.kkv129a_against_kag123",
+  "summary": "KKV Art. 129a frees foreign funds offered to opted-out investors (Art. 5 Abs. 1 FIDLEG) under a long-term advisory relationship from Art. 120 Abs. 2 Bst. d KAG (a representative and a paying agent). Art. 123 Abs. 1 KAG still requires a representative for offers to exactly these investors, reserving only Art. 122 (treaties); the ordinance cannot lift a statutory duty, so the relief effectively reaches only the paying agent."
  }
 ]

@@ -63,7 +63,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 49 | FIDLEG Art. 53: prospectus review periods, counted with `Time.lean` — **done** (`FIDLEG.ReviewPeriods`) | S |
 | 50 | FINIG and FINIV: portfolio managers and trustees, capital, insurance and organisation — **done** (`FINIG.PortfolioManagers`) | M |
 | 51 | FINIG: securities firms, capital and categories — **done** (`FINIG.SecuritiesFirms`) | S |
-| 52 | KAG: fund types and who may invest in each | M |
+| 52 | KAG: fund types and who may invest in each — **done** (`KAG.FundTypes`) | M |
 | 53 | KKV: risk diversification of real-estate funds and other funds | M |
 | 54 | KKV-FINMA: the technical rules of fund accounting that are numeric | M |
 | 55 | KAG Art. 118a ff.: the Limited Qualified Investor Fund | M |

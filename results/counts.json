@@ -59,7 +59,7 @@
       "inForce": 494
     },
     "KAG": {
-      "modelled": 8,
+      "modelled": 23,
       "inForce": 600
     },
     "FinfraG": {
@@ -71,7 +71,7 @@
       "inForce": 813
     },
     "KKV": {
-      "modelled": 12,
+      "modelled": 14,
       "inForce": 961
     },
     "KKV-FINMA": {
@@ -221,9 +221,9 @@
       "mechanicalOnly": 431
     },
     "KAG": {
-      "formalized": 8,
+      "formalized": 23,
       "readForFinding": 0,
-      "mechanicalOnly": 592
+      "mechanicalOnly": 577
     },
     "FinfraG": {
       "formalized": 103,
@@ -236,9 +236,9 @@
       "mechanicalOnly": 796
     },
     "KKV": {
-      "formalized": 12,
+      "formalized": 14,
       "readForFinding": 0,
-      "mechanicalOnly": 949
+      "mechanicalOnly": 947
     },
     "KKV-FINMA": {
       "formalized": 0,
@@ -400,7 +400,7 @@
       "reference": 17,
       "numbering": 0,
       "wording": 3,
-      "logic": 42,
+      "logic": 43,
       "outdated": 0
     },
     "mechanical": {

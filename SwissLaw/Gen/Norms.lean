@@ -2914,10 +2914,16 @@ theorem FIDLEV_modelled : modelledCount FIDLEV = 63 ∧ normCount FIDLEV = 79 :=
 
 /-- The rules of the KAG articles the meaning layer cites. -/
 def KAG : List ArticleNorms := [
+  { art := "7", norms := [
+      { path := "1", kind := .effect, quote := "Kollektive Kapitalanlagen sind Vermögen, die von Anlegerinnen und Anlegern zur gemeinschaftlichen Kapitalanlage aufgebracht und für deren Rechnung verwaltet werden. Die Anlagebedürfnisse der …", modelled := false, models := [] },
+      { path := "2", kind := .permission, quote := "Die kollektiven Kapitalanlagen können offen oder geschlossen sein.", modelled := false, models := [] },
+      { path := "3", kind := .power, quote := "Der Bundesrat kann die Mindestanzahl der Anlegerinnen und Anleger je nach Rechtsform und Adressatenkreis bestimmen. Er kann kollektive Kapitalanlagen für eine einzige qualifizierte Anlegerin oder …", modelled := true, models := ["SwissLaw.KAG.FundTypes"] },
+      { path := "4", kind := .permission, quote := "Bei Einanlegerfonds können die Fondsleitung und die Investmentgesellschaft mit variablem Kapital (SICAV) die Anlageentscheide auf die einzige Anlegerin oder auf den einzigen Anleger übertragen. Die …", modelled := false, models := [] },
+      { path := "5", kind := .duty, quote := "Kollektive Kapitalanlagen müssen ihren Sitz und ihre Hauptverwaltung in der Schweiz haben.", modelled := false, models := [] }] },
   { art := "10", norms := [
       { path := "1", kind := .duty, quote := "Anlegerinnen und Anleger sind natürliche und juristische Personen sowie Kollektiv- und Kommanditgesellschaften, die Anteile an kollektiven Kapitalanlagen halten.", modelled := false, models := [] },
-      { path := "2", kind := .effect, quote := "Kollektive Kapitalanlagen stehen sämtlichen Anlegerinnen und Anlegern offen, es sei denn, dieses Gesetz, das Fondsreglement oder die Statuten schränken den Anlegerkreis auf qualifizierte Anlegerinnen …", modelled := true, models := ["SwissLaw.KAG.QualifiedInvestors"] },
-      { path := "3", kind := .effect, quote := "Als qualifizierte Anlegerinnen und Anleger im Sinne dieses Gesetzes gelten professionelle Kundinnen und Kunden nach Artikel 4 Absätze 3–5 oder nach Artikel 5 Absätze 1 und 4 FIDLEG.", modelled := true, models := ["SwissLaw.KAG.QualifiedInvestors"] },
+      { path := "2", kind := .effect, quote := "Kollektive Kapitalanlagen stehen sämtlichen Anlegerinnen und Anlegern offen, es sei denn, dieses Gesetz, das Fondsreglement oder die Statuten schränken den Anlegerkreis auf qualifizierte Anlegerinnen …", modelled := true, models := ["SwissLaw.KAG.FundTypes", "SwissLaw.KAG.QualifiedInvestors"] },
+      { path := "3", kind := .effect, quote := "Als qualifizierte Anlegerinnen und Anleger im Sinne dieses Gesetzes gelten professionelle Kundinnen und Kunden nach Artikel 4 Absätze 3–5 oder nach Artikel 5 Absätze 1 und 4 FIDLEG.", modelled := true, models := ["SwissLaw.KAG.FundTypes", "SwissLaw.KAG.QualifiedInvestors"] },
       { path := "3ter", kind := .fiction, quote := "Als qualifizierte Anlegerinnen und Anleger gelten auch Privatkundinnen und -kunden:", modelled := true, models := ["SwissLaw.KAG.QualifiedInvestors"] },
       { path := "3ter/a", kind := .fiction, quote := "für die eine der folgenden Personen im Rahmen eines auf Dauer angelegten Vermögensverwaltungs- oder Anlageberatungsverhältnisses Vermögensverwaltung oder Anlageberatung im Sinne von Artikel 3 …", modelled := true, models := ["SwissLaw.KAG.QualifiedInvestors"] },
       { path := "3ter/a/1", kind := .fiction, quote := "ein Finanzintermediär nach Artikel 4 Absatz 3 Buchstabe a FIDLEG,", modelled := true, models := ["SwissLaw.KAG.QualifiedInvestors"] },
@@ -2928,14 +2934,53 @@ def KAG : List ArticleNorms := [
       { path := "5/c", kind := .power, quote := "die Pflicht zur Erstellung eines Halbjahresberichtes;", modelled := false, models := [] },
       { path := "5/d", kind := .right, quote := "die Pflicht, den Anlegerinnen und Anlegern das Recht auf jederzeitige Kündigung einzuräumen;", modelled := false, models := [] },
       { path := "5/e", kind := .power, quote := "die Pflicht zur Ausgabe und Rücknahme der Anteile in bar;", modelled := false, models := [] },
-      { path := "5/f", kind := .power, quote := "die Risikoverteilung.", modelled := false, models := [] }] }
+      { path := "5/f", kind := .power, quote := "die Risikoverteilung.", modelled := false, models := [] }] },
+  { art := "40", norms := [
+      { path := "1", kind := .effect, quote := "Die Unternehmeraktien lauten auf den Namen.", modelled := false, models := [] },
+      { path := "2", kind := .duty, quote := "Die Unternehmer- und die Anlegeraktien weisen keinen Nennwert auf und müssen vollständig in bar liberiert sein.", modelled := false, models := [] },
+      { path := "3", kind := .permission, quote := "Die Aktien sind frei übertragbar. Die Statuten können den Anlegerkreis auf qualifizierte Anlegerinnen und Anleger einschränken, wenn die Aktien der SICAV nicht an einer Börse kotiert sind. Verweigert …", modelled := true, models := ["SwissLaw.KAG.FundTypes"] },
+      { path := "4", kind := .permission, quote := "Die Statuten können verschiedene Kategorien von Aktien vorsehen, denen unterschiedliche Rechte zukommen.", modelled := false, models := [] },
+      { path := "5", kind := .prohibition, quote := "Die Ausgabe von Partizipationsscheinen, Genussscheinen und Vorzugsaktien ist untersagt.", modelled := false, models := [] }] },
+  { art := "98", norms := [
+      { path := "1", kind := .effect, quote := "Die Kommanditgesellschaft für kollektive Kapitalanlagen (KmGK) ist eine Gesellschaft, deren ausschliesslicher Zweck die kollektive Kapitalanlage ist. Wenigstens ein Mitglied haftet unbeschränkt …", modelled := false, models := [] },
+      { path := "2", kind := .duty, quote := "Komplementäre müssen Aktiengesellschaften mit Sitz in der Schweiz sein. Aktiengesellschaften ohne Bewilligung als Verwalter von Kollektivvermögen dürfen nur in einer einzigen KmGK als Komplementär …", modelled := false, models := [] },
+      { path := "2bis", kind := .effect, quote := "Für die Komplementäre gelten die Bewilligungsvoraussetzungen nach Artikel 14 sinngemäss.", modelled := false, models := [] },
+      { path := "3", kind := .duty, quote := "Kommanditärinnen und Kommanditäre müssen qualifizierte Anlegerinnen und Anleger nach Artikel 10 Absatz 3 oder 3ter sein.", modelled := true, models := ["SwissLaw.KAG.FundTypes"] }] },
+  { art := "110", norms := [
+      { path := "1", kind := .effect, quote := "Die SICAF ist eine Aktiengesellschaft im Sinne des Obligationenrechts (Art. 620 ff. OR):", modelled := true, models := ["SwissLaw.KAG.FundTypes"] },
+      { path := "1/a", kind := .effect, quote := "deren ausschliesslicher Zweck die kollektive Kapitalanlage ist;", modelled := true, models := ["SwissLaw.KAG.FundTypes"] },
+      { path := "1/b", kind := .duty, quote := "deren Aktionärinnen und Aktionäre nicht qualifiziert im Sinne von Artikel 10 Absatz 3 sein müssen; und", modelled := true, models := ["SwissLaw.KAG.FundTypes"] },
+      { path := "1/c", kind := .effect, quote := "die nicht an einer Schweizer Börse kotiert ist.", modelled := true, models := ["SwissLaw.KAG.FundTypes"] },
+      { path := "2", kind := .power, quote := "Zwischen den eigenen Mitteln der SICAF und deren Gesamtvermögen muss ein angemessenes Verhältnis bestehen. Der Bundesrat regelt dieses Verhältnis.", modelled := false, models := [] }] },
+  { art := "118a", norms := [
+      { path := "1", kind := .definition, quote := "Ein L-QIF ist eine kollektive Kapitalanlage, die:", modelled := true, models := ["SwissLaw.KAG.FundTypes"] },
+      { path := "1/a", kind := .definition, quote := "ausschliesslich qualifizierten Anlegerinnen und Anlegern offensteht;", modelled := true, models := ["SwissLaw.KAG.FundTypes"] },
+      { path := "1/b", kind := .definition, quote := "für den Fall, dass sie ihre Mittel direkt in Immobilien anlegt, ausschliesslich Anlegerinnen und Anlegern offensteht, die professionelle Kundinnen und Kunden nach Artikel 4 Absatz 3 Buchstaben a–h …", modelled := true, models := ["SwissLaw.KAG.FundTypes"] },
+      { path := "1/c", kind := .definition, quote := "gemäss den Vorschriften der Artikel 118g und 118h verwaltet wird; und", modelled := true, models := ["SwissLaw.KAG.FundTypes"] },
+      { path := "1/d", kind := .definition, quote := "weder über eine Bewilligung noch eine Genehmigung der FINMA verfügt und auch nicht von der FINMA beaufsichtigt wird.", modelled := true, models := ["SwissLaw.KAG.FundTypes"] },
+      { path := "2", kind := .effect, quote := "Er untersteht diesem Gesetz, soweit dieses nichts anderes bestimmt.", modelled := false, models := [] }] },
+  { art := "120", norms := [
+      { path := "1", kind := .duty, quote := "Ausländische kollektive Kapitalanlagen müssen von der FINMA genehmigt werden, bevor sie in der Schweiz nicht qualifizierten Anlegerinnen und Anlegern angeboten werden. Der Vertreter legt der FINMA …", modelled := true, models := ["SwissLaw.KAG.FundTypes"] },
+      { path := "2", kind := .effect, quote := "Die Genehmigung wird erteilt, wenn:", modelled := false, models := [] },
+      { path := "2/a", kind := .effect, quote := "die kollektive Kapitalanlage, die Fondsleitung oder die Gesellschaft, der Verwalter von Kollektivvermögen und die Verwahrstelle einer dem Anlegerschutz dienenden öffentlichen Aufsicht unterstehen;", modelled := false, models := [] },
+      { path := "2/b", kind := .effect, quote := "die Fondsleitung oder die Gesellschaft sowie die Verwahrstelle hinsichtlich Organisation, Anlegerrechte und Anlagepolitik einer Regelung unterstehen, die den Bestimmungen dieses Gesetzes gleichwertig …", modelled := false, models := [] },
+      { path := "2/c", kind := .effect, quote := "die Bezeichnung der kollektiven Kapitalanlage nicht zu Täuschung oder Verwechslung Anlass gibt;", modelled := false, models := [] },
+      { path := "2/d", kind := .effect, quote := "für die in der Schweiz angebotenen Anteile ein Vertreter und eine Zahlstelle bezeichnet sind;", modelled := false, models := [] },
+      { path := "2/e", kind := .effect, quote := "eine Vereinbarung über Zusammenarbeit und Informationsaustausch zwischen der FINMA und den für das Anbieten relevanten ausländischen Aufsichtsbehörden besteht.", modelled := false, models := [] },
+      { path := "2bis", kind := .permission, quote := "Der Vertreter und die Zahlstelle dürfen nur mit vorgängiger Genehmigung der FINMA ihr Mandat beenden.", modelled := false, models := [] },
+      { path := "3", kind := .power, quote := "Der Bundesrat kann für ausländische kollektive Anlagen ein vereinfachtes und beschleunigtes Genehmigungsverfahren vorsehen, sofern solche Anlagen bereits von einer ausländischen Aufsichtsbehörde …", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Ausländische kollektive Kapitalanlagen, die in der Schweiz qualifizierten Anlegerinnen und Anlegern nach Artikel 5 Absatz 1 des Finanzdienstleistungsgesetzes vom 15. Juni 2018 (FIDLEG) angeboten …", modelled := true, models := ["SwissLaw.KAG.FundTypes"] },
+      { path := "5", kind := .effect, quote := "Mitarbeiterbeteiligungspläne in Form von ausländischen kollektiven Kapitalanlagen, die ausschliesslich Mitarbeiterinnen und Mitarbeitern angeboten werden, bedürfen keiner Genehmigung.", modelled := false, models := [] }] },
+  { art := "123", norms := [
+      { path := "1", kind := .prohibition, quote := "Ausländische kollektive Kapitalanlagen dürfen in der Schweiz nicht qualifizierten Anlegerinnen und Anlegern und in der Schweiz qualifizierten Anlegerinnen und Anlegern nach Artikel 5 Absatz 1 FIDLEG …", modelled := true, models := ["SwissLaw.KAG.FundTypes"] },
+      { path := "2", kind := .effect, quote := "Die Fondsleitung und die Gesellschaft verpflichten sich, dem Vertreter alle Informationen zur Verfügung zu stellen, die er zur Wahrnehmung seiner Aufgaben braucht.", modelled := false, models := [] }] }
 ]
 
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem KAG_covers : covers KAG.act KAG = true := by decide +kernel
 
-/-- 8 of the 14 entries are read by a formal model. -/
-theorem KAG_modelled : modelledCount KAG = 8 ∧ normCount KAG = 14 := by decide +kernel
+/-- 23 of the 52 entries are read by a formal model. -/
+theorem KAG_modelled : modelledCount KAG = 23 ∧ normCount KAG = 52 := by decide +kernel
 
 /-- Relations the KAG states between its provisions. -/
 def KAGOverrides : List Override := [
@@ -3244,6 +3289,13 @@ theorem FinfraV_overrides : badOverrides FinfraV.act FinfraVOverrides = [] := by
 
 /-- The rules of the KKV articles the meaning layer cites. -/
 def KKV : List ArticleNorms := [
+  { art := "5", norms := [
+      { path := "1", kind := .effect, quote := "Als kollektive Kapitalanlagen gelten, unabhängig von ihrer Rechtsform, Vermögen, die von mindestens zwei voneinander unabhängigen Anlegerinnen oder Anlegern zur gemeinschaftlichen Kapitalanlage …", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Anlegerinnen und Anleger sind voneinander unabhängig, wenn sie rechtlich und tatsächlich voneinander unabhängig verwaltete Vermögen aufbringen.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Für Konzerngesellschaften derselben Unternehmensgruppe im Sinne von Artikel 3 der Finanzinstitutsverordnung vom 6. November 2019 (FINIV) gilt das Erfordernis der Unabhängigkeit der Vermögen im Sinne …", modelled := false, models := [] },
+      { path := "4", kind := .permission, quote := "Das Vermögen einer kollektiven Kapitalanlage kann von einem einzigen Anleger aufgebracht werden (Einanlegerfonds), wenn es sich um einen Anleger im Sinne von Artikel 4 Absatz 3 Buchstabe b, e oder f …", modelled := true, models := ["SwissLaw.KAG.FundTypes"] },
+      { path := "5", kind := .effect, quote := "Die Beschränkung des Anlegerkreises auf die Anlegerin oder den Anleger nach Absatz 4 ist in den massgebenden Dokumenten nach Artikel 15 Absatz 1 KAG offenzulegen.", modelled := false, models := [] },
+      { path := "6", kind := .effect, quote := "Fondsleitungen, Investmentgesellschaften mit variablem Kapital (SICAV), Kommanditgesellschaften für kollektive Kapitalanlagen (KmGK) und Investmentgesellschaften mit festem Kapital (SICAF) sind bei …", modelled := false, models := [] }] },
   { art := "78", norms := [
       { path := "1", kind := .permission, quote := "Die Fondsleitung und die SICAV dürfen einschliesslich der derivativen Finanzinstrumente höchstens 10 Prozent des Fondsvermögens in Effekten oder Geldmarktinstrumenten desselben Emittenten anlegen.", modelled := true, models := ["SwissLaw.KAG.Diversification"] },
       { path := "2", kind := .prohibition, quote := "Der Gesamtwert der Effekten und Geldmarktinstrumente der Emittenten, bei welchen mehr als 5 Prozent des Fondsvermögens angelegt sind, darf 40 Prozent des Fondsvermögens nicht übersteigen. Diese …", modelled := true, models := ["SwissLaw.KAG.Diversification"] }] },
@@ -3264,14 +3316,16 @@ def KKV : List ArticleNorms := [
       { path := "2/c", kind := .permission, quote := "Im Prospekt und in den Werbeunterlagen werden auf die spezielle Bewilligung der FINMA hingewiesen sowie die Emittenten aufgeführt, bei denen mehr als 35 Prozent des Fondsvermögens angelegt werden …", modelled := false, models := [] },
       { path := "2/d", kind := .permission, quote := "Im Fondsreglement sind die Emittenten aufgeführt, bei denen mehr als 35 Prozent des Fondsvermögens angelegt werden können, und die entsprechenden Garanten.", modelled := false, models := [] },
       { path := "3", kind := .effect, quote := "Die FINMA erteilt die Bewilligung, wenn dadurch der Schutz der Anlegerinnen und Anleger nicht gefährdet wird.", modelled := false, models := [] },
-      { path := "4", kind := .effect, quote := "Die Anlagen nach diesem Artikel sind bei der Einhaltung der Limite von 40 Prozent nach Artikel 78 Absatz 2 nicht zu berücksichtigen.", modelled := true, models := ["SwissLaw.KAG.Diversification"] }] }
+      { path := "4", kind := .effect, quote := "Die Anlagen nach diesem Artikel sind bei der Einhaltung der Limite von 40 Prozent nach Artikel 78 Absatz 2 nicht zu berücksichtigen.", modelled := true, models := ["SwissLaw.KAG.Diversification"] }] },
+  { art := "129a", norms := [
+      { path := "", kind := .duty, quote := "Ausländische kollektive Kapitalanlagen, die qualifizierten Anlegerinnen und Anlegern nach Artikel 5 Absatz 1 des Finanzdienstleistungsgesetzes vom 15. Juni 2018 (FIDLEG) im Rahmen eines auf Dauer …", modelled := true, models := ["SwissLaw.KAG.FundTypes"] }] }
 ]
 
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem KKV_covers : covers KKV.act KKV = true := by decide +kernel
 
-/-- 12 of the 18 entries are read by a formal model. -/
-theorem KKV_modelled : modelledCount KKV = 12 ∧ normCount KKV = 18 := by decide +kernel
+/-- 14 of the 25 entries are read by a formal model. -/
+theorem KKV_modelled : modelledCount KKV = 14 ∧ normCount KKV = 25 := by decide +kernel
 
 /-- Relations the KKV states between its provisions. -/
 def KKVOverrides : List Override := [
