@@ -93,7 +93,7 @@ theorem only_gaps (m : Nat) (h6 : m ≠ 6) (h24 : m ≠ 24) : (maturityRow m).is
 
 /-- **Anhang 5 ERV**, in hundredths of a percent.
 
-Reading adopted: the maturity bounds are read as in the Basel standard the
+Reading adopted [ERV Anhang 5]: the maturity bounds are read as in the Basel standard the
 annex follows: up to and including 6 months, over 6 and up to and including 24
 months, over 24 months. An issue of the categories «Übrige» with a rating class
 not listed (1–4) is treated as unrated. -/

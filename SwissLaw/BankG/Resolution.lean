@@ -63,7 +63,7 @@ def Situation.triggered (s : Situation) : Bool :=
 - **Art. 33 Abs. 1**: «Besteht keine Aussicht auf Sanierung oder ist diese
   gescheitert», bankruptcy.
 
-Reading adopted: restructuring and bankruptcy exclude each other at one time:
+Reading adopted [BankG Art. 28 Abs. 1; BankG Art. 33 Abs. 1]: restructuring and bankruptcy exclude each other at one time:
 the prospect of Art. 28 is exactly what Art. 33 requires to be absent. -/
 def available (s : Situation) : List Measure :=
   if !s.triggered then []

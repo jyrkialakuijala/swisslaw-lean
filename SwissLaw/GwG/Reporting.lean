@@ -75,7 +75,7 @@ Abklärungen weiss oder Grund zur Annahme hat, dass die … weitergeleiteten Dat
 … entsprechen.»
 
 Returns the grounds that apply; the duty exists if the list is not empty.
-Reading adopted: Bst. b presupposes a founded suspicion; `brokeOffNegotiations`
+Reading adopted [GwG Art. 9 Abs. 1 Bst. b]: Bst. b presupposes a founded suspicion; `brokeOffNegotiations`
 alone does not suffice. -/
 def grounds (k : Knowledge) : List Ground :=
   (if k.knows || k.foundedSuspicion then [.assets] else []) ++
@@ -243,7 +243,7 @@ structure Case where
   Strafverfolgungsbehörde übermittelt.»
 * Abs. 1bis: «Er sperrt unverzüglich die ihm anvertrauten Vermögenswerte, die
   mit der Meldung nach Artikel 9 Absatz 1 Buchstabe c im Zusammenhang stehen.»
-  Reading adopted: «unverzüglich» means on the day of the report. -/
+  Reading adopted [GwG Art. 10 Abs. 1bis]: «unverzüglich» means on the day of the report. -/
 def Case.freezeStart (c : Case) : Option Day :=
   match c.basis with
   | .suspicion => c.transmission
@@ -255,7 +255,7 @@ aber fünf Werktage ab dem Zeitpunkt, in dem ihm die Meldestelle im Falle von
 Absatz 1 die Übermittlung der gemeldeten Informationen mitgeteilt hat oder er im
 Falle von Absatz 1bis der Meldestelle Meldung erstattet hat.»
 
-Whether the statutory freeze is in effect on day `d`. Reading adopted: the
+Whether the statutory freeze is in effect on day `d`. Reading adopted [GwG Art. 10 Abs. 2]: the
 five days are counted from the day after the starting day, and the freeze
 lasts to the end of the fifth «Werktag»; from the day an order arrives the
 assets are held under that order instead. -/

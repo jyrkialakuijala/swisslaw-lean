@@ -114,7 +114,7 @@ Beitritt zu einer internationalen Organisation vorsehen, 3. wichtige
 rechtsetzende Bestimmungen enthalten oder deren Umsetzung den Erlass von
 Bundesgesetzen erfordert.»
 
-Reading adopted: Art. 140 takes precedence over Art. 141 where both would apply
+Reading adopted [BV Art. 140 Abs. 1; BV Art. 141 Abs. 1]: Art. 140 takes precedence over Art. 141 where both would apply
 (an urgent act without constitutional basis, a treaty of accession to a
 supranational community). Art. 141 Abs. 1 Bst. a is read as covering the
 non-urgent acts, Bst. b as the complete rule for urgent ones, so that an urgent

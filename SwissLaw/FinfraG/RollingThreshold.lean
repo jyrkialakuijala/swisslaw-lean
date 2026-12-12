@@ -17,7 +17,7 @@ record:
   stays small «nach vier Monaten ab dem Zeitpunkt des Übersteigens» (Abs. 2),
   one that is not small becomes small as soon as the average is below.
 
-Reading adopted, as in `smallFc`: an average back below the threshold makes the
+Reading adopted [FinfraG Art. 99 Abs. 2], as in `smallFc`: an average back below the threshold makes the
 counterparty small under Abs. 1 again, and a later excess starts a new four
 months. `dip_restarts_clock` shows the consequence.
 -/

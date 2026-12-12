@@ -54,7 +54,7 @@ pauschal für mehr als zehn nach Artikel 17 Buchstabe a der Bankenverordnung vom
 30. April 2014 (BankV) zusammengeschlossene Banken und Wertpapierhäuser».
 
 For a group joined under Art. 17 Bst. a BankV with `banks` banks and `firms`
-securities firms. Reading adopted: the lump sum («pauschal») replaces the amounts
+securities firms. Reading adopted [FINMA-GebV Art. 16 Abs. 1 Bst. b Ziff. 3]: the lump sum («pauschal») replaces the amounts
 per institution; it does not add to them. -/
 def groupBase (banks firms : Nat) : CHF :=
   if banks + firms > 10 then 150000 else 15000 * banks + 10000 * firms

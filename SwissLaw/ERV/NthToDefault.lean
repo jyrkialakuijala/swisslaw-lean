@@ -54,7 +54,7 @@ def currentN (n defaulted : Nat) : Nat := n - defaulted
 /-- **Art. 14 Bst. b.** The names that count for the seller: all but the N−1
 smallest by risk-weighted amount.
 
-Reading adopted: «risikogewichtet kleinsten» orders the names by risk-weighted
+Reading adopted [RVV-FINMA Art. 14 Bst. b]: «risikogewichtet kleinsten» orders the names by risk-weighted
 amount; equal amounts keep the order of the basket. -/
 def counted (n defaulted : Nat) (names : List Name) : List Name :=
   (sortByWeight names).drop (currentN n defaulted - 1)
@@ -80,7 +80,7 @@ entity is not reduced, and «ein Kreditäquivalent …, das höchstens der Summe
 noch ausstehenden, nicht abdiskontierten Prämienzahlungen entspricht», is added.
 `creditEquivalent` is the bank's figure; it is capped at the premiums.
 
-Reading adopted: the provision places the credit equivalent in the position
+Reading adopted [RVV-FINMA Art. 14 Bst. a]: the provision places the credit equivalent in the position
 «gegenüber der jeweiligen Schuldnerin oder dem jeweiligen Schuldner»; it is added
 to the position towards the reference entity, as written. -/
 def boughtPosition (position creditEquivalent outstandingPremiums : CHF) : CHF :=

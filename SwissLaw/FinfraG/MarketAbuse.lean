@@ -185,7 +185,7 @@ einzusetzen.»
 All three require that a pecuniary advantage was obtained («verschafft»):
 `advantage > 0`.
 
-Reading adopted: a primary insider who trades on a recommendation (Abs. 1 needs
+Reading adopted [FinfraG Art. 154]: a primary insider who trades on a recommendation (Abs. 1 needs
 «eine Insiderinformation» itself) falls under Abs. 3 if it came from another
 person under Abs. 1 or from an offence, and otherwise under none: Abs. 4
 excludes «Personen nach den Absätzen 1–3». -/

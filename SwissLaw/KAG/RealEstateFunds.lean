@@ -33,7 +33,7 @@ inductive Use where
 /-- **KKV Art. 86 Abs. 2 Bst. b–c.** Commercial «wenn der Ertrag daraus
 mindestens 60 Prozent des Liegenschaftsertrages ausmacht»; mixed «wenn der
 Ertrag aus dem kommerziellen Anteil mehr als 20 Prozent, aber weniger als 60
-Prozent des Liegenschaftsertrages ausmacht». Reading adopted: a building with
+Prozent des Liegenschaftsertrages ausmacht». Reading adopted [KKV Art. 86 Abs. 2 Bst. a]: a building with
 at most 20 % commercial income is residential (Bst. a), the text gives no
 figure for it. -/
 def classify (commercialIncome totalIncome : CHF) : Use :=

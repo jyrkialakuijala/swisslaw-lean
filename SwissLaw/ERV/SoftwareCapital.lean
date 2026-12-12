@@ -14,7 +14,7 @@ of 2029 can never make a bank fail a minimum it met under the full deduction.
 The capital and exposure given are those *before* any deduction for software
 and without software in the risk-weighted positions.
 
-Reading adopted: the Gesamtengagement is left unchanged. LROV-FINMA Art. 5 Bst.
+Reading adopted [LROV-FINMA Art. 5 Bst. a]: the Gesamtengagement is left unchanged. LROV-FINMA Art. 5 Bst.
 a lets a bank leave core-capital deductions out of it; whether a bank does so
 is an input to `ERV.LeverageExposure`, not decided here.
 -/

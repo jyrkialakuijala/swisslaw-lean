@@ -53,7 +53,7 @@ aufsichtsrechtlichen Wiederbeschaffungskosten …; und b. dem Sicherheitszuschla
 with the cash margin received set off against the replacement cost (Art. 12
 Abs. 2 Bst. a). Rounded up.
 
-Reading adopted: the replacement cost after the set-off is not below zero. -/
+Reading adopted [LROV-FINMA Art. 12 Abs. 2 Bst. a]: the replacement cost after the set-off is not below zero. -/
 def DerivativeSet.exposure (d : DerivativeSet) : CHF :=
   (14 * (d.replacementCost - d.cashMarginReceived + d.addOn) + 9) / 10
 

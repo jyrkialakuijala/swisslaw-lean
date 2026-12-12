@@ -16,7 +16,7 @@ weitere 5 Prozentpunkte Marktanteil» from 27 %. Gesamtengagement: G1 below the
 first value, steps at the next three, and then «Je weitere 215 Milliarden
 Franken» (in force) or «Je weitere 255 Milliarden Franken» (2027).
 
-Reading adopted: the rows «Bei einem Marktanteil von 27 Prozent und mehr» and
+Reading adopted [ERV Anhang 9]: the rows «Bei einem Marktanteil von 27 Prozent und mehr» and
 «Bei einem Gesamtengagement von über …» begin a fifth bucket at their lower
 end, with one more step; each further 5 percentage points, or 215 or 255
 billion, adds a step. The tables are generated up to 100 % market share and to
@@ -137,7 +137,7 @@ heading of Ziff. 2.1, «Bei einem Gesamtengagement von bis zu 1341 Milliarden
 Franken» (in French "égal ou inférieur", in Italian "pari o inferiore"), whose table
 has no row for it. The three languages agree.
 
-Reading adopted: the heading of Ziff. 2.1 decides, and the amount is in its
+Reading adopted [ERV Anhang 9 Ziff. 2.1]: the heading of Ziff. 2.1 decides, and the amount is in its
 highest bucket, G4 (`sizeRows2025`). -/
 theorem gap_at_1341 : coveredBy2025 (1341 * bn) = false := by decide
 

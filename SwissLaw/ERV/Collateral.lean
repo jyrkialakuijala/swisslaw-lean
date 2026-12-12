@@ -131,7 +131,7 @@ inductive Kind where
 /-- **Anhang 3 Ziff. 4 KreV-FINMA.** Standard haircut, in tenths of a percent;
 `none` where the table says «Nicht anerkannt».
 
-Reading adopted: the published table merges cells. For sovereigns and
+Reading adopted [KreV-FINMA Anhang 3 Ziff. 4]: the published table merges cells. For sovereigns and
 securitisations it gives three values over the five maturity bands (4.1: «0,5 %
 2 % 4 %»; 4.2: «1 % 3 % 6 %»; 4.1 securitisations «2 % 8 % 16 %», 4.2 «4 %
 12 % 24 %»), read as up to one year, over one and up to five years, and over five
@@ -213,7 +213,7 @@ def holdingPeriod (t : Transaction) (disputes : Nat) : Nat :=
 /-- **Anhang 3 Ziff. 2 KreV-FINMA.** The legend names «E* | Position nach
 Risikominderung durch finanzielle Sicherheiten», «E», «He», «C», «Hc» and «Hfx».
 
-Reading adopted: the formula itself is an image in the source; it is read as the
+Reading adopted [KreV-FINMA Anhang 3 Ziff. 2]: the formula itself is an image in the source; it is read as the
 Basel formula E* = max(0, E·(1 + He) − C·(1 − Hc − Hfx)). Haircuts in tenths of
 a percent; rounded up. -/
 def adjustedExposure (e he c hc hfx : Nat) : Nat :=

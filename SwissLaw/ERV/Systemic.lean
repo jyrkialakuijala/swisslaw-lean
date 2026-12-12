@@ -84,7 +84,7 @@ def baseRequirement : Pair := ⟨45000, 128600⟩
 /-- One row of a bucket table: a bank whose value reaches `threshold` gets the
 increments `lr` and `rwa` on top of those of the rows below.
 
-Reading adopted: Art. 129 Abs. 3 assigns banks to steps (buckets) «die deren
+Reading adopted [ERV Art. 129 Abs. 3]: Art. 129 Abs. 3 assigns banks to steps (buckets) «die deren
 Marktanteil und Gesamtengagement entsprechen», with surcharges. A table whose surcharges rise from bucket to bucket is encoded as
 its increments; this encoding makes the surcharge a sum of the increments of
 all buckets reached. -/

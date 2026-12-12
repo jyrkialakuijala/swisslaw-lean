@@ -43,7 +43,7 @@ Absätze 3–5 oder nach Artikel 5 Absätze 1 und 4 FIDLEG.»
 * Art. 5 Abs. 4 FIDLEG: a collective investment scheme or its management
   company that declared itself institutional.
 
-Reading adopted: a professional client that has opted in to retail status
+Reading adopted [KAG Art. 10 Abs. 3]: a professional client that has opted in to retail status
 (Art. 5 Abs. 5 FIDLEG) is no longer a «professionelle Kundin» and so not a
 qualified investor under Abs. 3; the text does not mention opting-in. See
 `optIn_gap`. -/

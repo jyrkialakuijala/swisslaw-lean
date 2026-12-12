@@ -101,7 +101,7 @@ structure BankHoldings where
 only if «5 Prozent der Stimmrechte nicht erreicht», settlement positions held
 «während höchstens zwei Börsentagen», and only if there is no intention to
 influence and the excluded share «insgesamt 10 Prozent der Stimmrechte nicht
-übersteigt». Reading adopted: the 10 % applies to the sum of the excluded
+übersteigt». Reading adopted [FinfraV-FINMA Art. 19 Abs. 2]: the 10 % applies to the sum of the excluded
 positions. -/
 def excluded (h : BankHoldings) : Nat :=
   if h.intendsInfluence then 0

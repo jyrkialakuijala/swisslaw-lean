@@ -21,7 +21,7 @@ This module carries the tests out.
   advice against where the instrument is unsuitable; knowledge made up by
   explanation.
 
-Reading adopted: neither act sets a measure of portfolio risk. The module uses
+Reading adopted [FIDLEG Art. 12]: neither act sets a measure of portfolio risk. The module uses
 a common one: risk classes 1–7 for instruments, a strategy that caps the
 value-weighted average class and the share of classes 6–7. Any other measure
 can replace `Strategy.allows`; the outcome logic does not depend on it.

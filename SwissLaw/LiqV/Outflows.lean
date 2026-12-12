@@ -399,7 +399,7 @@ Prozent der Einlagen bei Finanzinstituten, die Dienstleistungen nach Anhang 1a
 Ziffer 2 LiqV erbringen, ausgenommen die Einlagen, bei denen nach Absatz 2
 vertraglich vereinbart wurde, dass diese beidseitig als operativ gelten.»
 
-Reading adopted: the excepted deposits of Bst. c are operative in full, as
+Reading adopted [LiqV-FINMA Art. 56 Abs. 6 Bst. c]: the excepted deposits of Bst. c are operative in full, as
 Abs. 2 says («gelten als operativ»). -/
 def nonOperativeShare : OperativeParty → BasisPoints
   | .nonFinancial => 8000
@@ -551,7 +551,7 @@ Abflüssen nach 14.1 und der Hälfte der Zuflüsse gemäss Anhang 3, Ziffer 5.1 
 5.2. positiv ist. 0 Prozent, wenn die Differenz zwischen den Abflüssen nach 14.1
 und der Hälfte der Zuflüsse gemäss Anhang 3, Ziffer 5.1 und 5.2. negativ ist.»
 
-Reading adopted: the rate applies to the commitments of Ziff. 14.1, so that
+Reading adopted [LiqV Anhang 2 Ziff. 14.1]: the rate applies to the commitments of Ziff. 14.1, so that
 they count in full when they exceed half the contractual inflows of Anhang 3
 Ziff. 5.1 and 5.2. A difference of exactly zero is not positive and gives 0 %.
 The Basel standard counts only the difference; `rolloverOutflow_ge_difference`
@@ -559,7 +559,7 @@ shows that this reading is never lower, and `rollover_gap` that past the thresho
 it is higher by exactly half the inflows. The French and Italian texts say the
 same. Only the Italian names the contractual inflows; in German and French the
 «Zuflüsse» could be the weighted ones of Art. 16 Abs. 5, which would put the
-threshold at a quarter of the contractual amount. Reading adopted: the
+threshold at a quarter of the contractual amount. Reading adopted [LiqV Anhang 2 Ziff. 14.1]: the
 contractual amount, as in Basel para. 133. Half of it is also the weighted
 amount of Ziff. 5.1 and 5.2, both rates being 50 %. -/
 def rolloverOutflow (commitments contractualInflows : CHF) : CHF :=

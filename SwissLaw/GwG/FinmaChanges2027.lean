@@ -77,7 +77,7 @@ account or a reference number? Abs. 2 within Switzerland if it can pass the rest
 on in three working days; Abs. 3 «Bei Zahlungsaufträgen im Inland, die dem
 Bezahlen von Waren und Dienstleistungen dienen, darf er gemäss Absatz 2
 vorgehen, wenn die Einhaltung von Absatz 1 aus technischen Gründen nicht
-möglich ist.» Reading adopted: Abs. 3 lets such a payment use Abs. 2 even when
+möglich ist.» Reading adopted [GwV-FINMA Art. 10 Abs. 3]: Abs. 3 lets such a payment use Abs. 2 even when
 its condition cannot be met. -/
 def reducedData2026 (p : Payment) : Bool :=
   p.domestic && (p.canTransmitInThreeDays || (p.goodsOrServices && p.technicallyImpossible))

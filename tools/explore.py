@@ -59,6 +59,9 @@ DETECTORS = {
                     "provision before the one that introduces it with the long form («Bankenverordnung vom "
                     "30. April 2014 (BankV)»), mostly because the earlier provision was inserted later "
                     "(tools/textchecks.py).",
+    "adopted": "Reading adopted: a module that formalizes the provision says that its wording admits more than "
+               "one reading and which one it takes, in a doc comment «Reading adopted [provision]» "
+               "(tools/readings.py).",
     "quantity": "Amounts differ across languages: a percentage or a sum in francs in one version is another "
                 "in the other version, in the same subdivision (tools/textchecks.py).",
 }
@@ -75,6 +78,8 @@ SEVERITY = [
     (lambda f, k: k in ("citation", "quantity", "bound"), "high",
      "the language versions, equally binding, differ on a number or a cited article"),
     (lambda f, k: f["family"] == "reference", "medium", "a citation is imprecise or names an earlier act"),
+    (lambda f, k: k == "adopted", "medium",
+     "the wording admits more than one reading; a module had to choose one"),
     (lambda f, k: f["family"] == "wording" and f["basis"] != "mechanical", "medium",
      "the wording admits a reading the rest of the act does not support"),
     (lambda f, k: f["family"] == "numbering", "medium",
@@ -248,11 +253,15 @@ def main():
                             "fedlex": fedlex(m["eli"], None), "version": m["version"], "sr": m["sr"]}
         elif f["site"].startswith("Anhang"):
             # In an annex: the lines around the words the finding quotes.
-            q = re.search(r"«([^»]+)»", f["summary"])
+            # The first quotation found in the source; else, for a reading adopted, the annex's heading.
+            quotes = [q for q in re.findall(r"«([^»]+)»", f["summary"]) if len(q) > 3]
             lines = (ROOT / "sources" / m["file"]).read_text(encoding="utf-8").splitlines()
-            hit = next((i for i, x in enumerate(lines) if q and q.group(1) in x), None)
+            hit = next((i for q in quotes for i, x in enumerate(lines) if q in x), None)
+            if hit is None and "-adopted-" in f["id"]:
+                hit = next((i for i, x in enumerate(lines) if re.match(re.escape(f["site"]) + r"\b", x)),
+                           next((i for i, x in enumerate(lines) if re.search(re.escape(f["site"]) + r"\b", x)), None))
             if hit is None:
-                missing.append(f"{f['id']}: «{q.group(1) if q else ''}» not in {m['file']}")
+                missing.append(f"{f['id']}: «{quotes[0] if quotes else ''}» not in {m['file']}")
                 continue
             r["article"] = {"heading": f["site"], "lines": [[x, k == hit] for k, x in
                                                             enumerate(lines[max(0, hit - 3):hit + 4], max(0, hit - 3))],

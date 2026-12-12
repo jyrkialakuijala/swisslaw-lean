@@ -11,6 +11,14 @@ someone working from the source text.
 
 Outputs: docs/data/readings.json, results/readings.csv. Each entry has a
 `review` field taken from data/readings-review.json (absent: «not reviewed»).
+
+Each note names the provision whose wording it interprets in brackets
+(«Reading adopted [ERV Art. 22 Abs. 1 Bst. a]: …», several separated by «; »);
+a note without one stops the pipeline. tools/findings.py takes every reading as
+a finding of ambiguity (ROADMAP 140): the text leaves the reader a choice, the
+module records the one it made. They are collected, not judged again; where a
+second reading made a reading into a curated finding (a gap, a contradiction),
+that finding is the stronger statement.
 """
 import csv, json, pathlib, re
 
@@ -24,6 +32,20 @@ DOC = re.compile(r"/--((?:(?!-/).)*)-/\s*(?:@\[[^\]]*\]\s*)?(?:private\s+|protec
 SECTION = re.compile(r"/-!((?:(?!-/).)*)-/", re.S)
 NS = re.compile(r"^(namespace|end)\s+(\S+)", re.M)
 CITE = re.compile(r"\*\*([^*]+?)\.?\*\*")
+TAG = re.compile(r"^Reading adopted \[([^\]]+)\]")
+PROVISION = re.compile(r"^(?P<act>[A-Za-z][\w-]*) (?:Art\. (?P<art>\d+[a-z]*)(?: Abs\. (?P<abs>\d+[a-z]*))?"
+                       r"(?: Bst\. (?P<bst>[a-z]+))?(?: Ziff\. (?P<ziff>[\d.]+))?"
+                       r"|(?P<annex>Anhang(?: \d+)?)(?: Ziff\. (?P<aziff>[\d.]+))?)$")
+
+
+def parse(provision):
+    """«ERV Art. 22 Abs. 1 Bst. a» → ("ERV", "22/1/a"); «LiqV Anhang 2 Ziff. 14.1» → ("LiqV", "Anhang 2")."""
+    m = PROVISION.match(provision.strip())
+    if not m:
+        return None
+    if m["annex"]:
+        return m["act"], m["annex"]
+    return m["act"], "/".join(x for x in (m["art"], m["abs"], m["bst"]) if x)
 
 
 def entries():
@@ -63,8 +85,77 @@ def entries():
     return out
 
 
+def tagged(rows):
+    """Each reading with the provisions of its tag: `tag` (the text) and `sites` [(act, site)]."""
+    acts = {a["abbrev"] for a in json.loads((ROOT / "tools" / "acts.json").read_text())} | {"LiqV-FINMA", "RVV-FINMA"}
+    bad = []
+    for r in rows:
+        m = TAG.match(r["reading"])
+        sites = [parse(x) for x in m.group(1).split(";")] if m else [None]
+        if None in sites or any(a not in acts for a, _ in sites):
+            bad.append(f"{r['module']}:{r['line']}: «Reading adopted» names no valid [provision]")
+            continue
+        r["tag"], r["sites"] = m.group(1), sites
+    if bad:
+        raise SystemExit("readings:\n  " + "\n  ".join(bad))
+    return rows
+
+
+def findings():
+    """The readings as findings of the wording family (tools/findings.py)."""
+    import sys
+    sys.path.insert(0, str(ROOT / "tools"))
+    import generate as g
+    subs = {}
+
+    def known(act, site, version=""):
+        """Whether the subdivision is in the act's text (in force, or of `version`)."""
+        k = (act, version)
+        if k not in subs:
+            p = g.CACHE / f"{act}{version}.xml"
+            subs[k] = ({a.id + ("/" + q if q else "") for a in g.parse_act(p) for q, _, _ in a.texts} | 
+                       {a.id for a in g.parse_act(p)}) if p.exists() else set()
+        return site.startswith("Anhang") or site in subs[k]
+
+    out, n = [], {}
+    for r in tagged(entries()):
+        act, site = r["sites"][0]
+        when = ""
+        if not known(act, site) and known(act, site, "@2027-01-01"):
+            when = " (from 2027-01-01)"                                   # a provision of the text of 2027
+            if (g.CACHE / f"{act}.xml").exists():
+                site = site.split("/")[0]      # new in an act in force: the article, which exists today
+        key = f"{act}-{site.replace(' ', '')}-adopted-{r['module'].removeprefix('SwissLaw.')}"
+        n[key] = n.get(key, 0) + 1
+        body = r["reading"][len("Reading adopted [" + r["tag"] + "]"):].lstrip(" :,").strip()
+        who = r["module"] if "(section" in r["declaration"] or "(module)" in r["declaration"] else r["declaration"]
+        out.append({"id": key, "family": "wording", "basis": "mechanical", "act": act, "site": site,
+                    "summary": f"The text of {r['tag']}{when} admits more than one reading; `{who}` "
+                               f"adopts this one{' ' if body.startswith(('(', 'as ')) else ': '}{body}"})
+    seen = {}
+    for f in out:                       # two readings of one provision in one module
+        if n[f["id"]] > 1:
+            seen[f["id"]] = seen.get(f["id"], 0) + 1
+            f["id"] += f"-{seen[f['id']]}"
+    return out
+
+
+def selftest():
+    assert parse("ERV Art. 22 Abs. 1 Bst. a") == ("ERV", "22/1/a")
+    assert parse("LiqV Anhang 2 Ziff. 14.1") == ("LiqV", "Anhang 2")
+    assert parse("FINMA-GebV Anhang") == ("FINMA-GebV", "Anhang")
+    assert parse("LiqV Art. 16 Abs. 3ter") == ("LiqV", "16/3ter")
+    assert parse("Art. 22") is None and parse("ERV Abs. 2") is None
+    r = tagged([{"module": "M", "line": 1, "reading": "Reading adopted [ERV Art. 5; LiqV Anhang 2]: x"}])[0]
+    assert r["sites"] == [("ERV", "5"), ("LiqV", "Anhang 2")], r
+    print("readings: selftest ok")
+
+
 def main():
-    rows = entries()
+    import sys
+    if "--selftest" in sys.argv:
+        return selftest()
+    rows = tagged(entries())
     rp = ROOT / "data" / "readings-review.json"
     review = json.loads(rp.read_text()) if rp.exists() else {}
     for r in rows:
@@ -73,9 +164,9 @@ def main():
         json.dumps(rows, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     with open(ROOT / "results" / "readings.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["module", "declaration", "line", "provisions", "reading", "review"])
+        w.writerow(["module", "declaration", "line", "tag", "provisions", "reading", "review"])
         for r in rows:
-            w.writerow([r["module"], r["declaration"], r["line"], "; ".join(r["provisions"]), r["reading"],
+            w.writerow([r["module"], r["declaration"], r["line"], r["tag"], "; ".join(r["provisions"]), r["reading"],
                         r["review"]])
     print(f"readings: {len(rows)} readings adopted in {len({r['module'] for r in rows})} modules, "
           f"{sum(r['review'] != 'not reviewed' for r in rows)} reviewed")

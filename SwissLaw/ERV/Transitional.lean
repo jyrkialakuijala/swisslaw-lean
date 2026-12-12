@@ -53,7 +53,7 @@ def finalWeight : EquityClass → Nat
 Prozent.» Abs. 2 (Ziff. 4): 160, 190 and 220 %. Abs. 3: «Die Absätze 1 und 2
 gelten nicht für Banken, die den IRB anwenden.» In percent.
 
-Reading adopted: from 31 December 2027 the weights of Anhang 4 apply in full;
+Reading adopted [ERV Art. 148g]: from 31 December 2027 the weights of Anhang 4 apply in full;
 before 1 January 2025 the article was not in force, and the function returns the
 Anhang 4 weight for those dates too. -/
 def equityWeight (on : Date) (irb : Bool) (c : EquityClass) : Nat :=

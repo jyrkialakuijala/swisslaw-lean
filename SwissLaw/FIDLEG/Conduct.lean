@@ -112,7 +112,7 @@ professionellen Kunden können sie davon ausgehen, dass diese über die
 erforderlichen Kenntnisse und Erfahrungen verfügen und die mit der
 Finanzdienstleistung einhergehenden Anlagerisiken finanziell tragbar sind.»
 
-Reading adopted: the presumption replaces the inquiry into knowledge and
+Reading adopted [FIDLEG Art. 13 Abs. 3]: the presumption replaces the inquiry into knowledge and
 experience and into financial circumstances (which serves to judge whether
 the risks are bearable); the investment objectives must still be asked for
 a suitability test. -/

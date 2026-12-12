@@ -87,10 +87,10 @@ amtlichen oder dienstlichen Verhältnisses oder der Berufsausübung strafbar.»
 
 Bst. a binds only bank insiders and auditors; Bst. b and c bind anyone.
 
-Reading adopted: Abs. 2 does not say which acts can be committed negligently.
+Reading adopted [BankG Art. 47 Abs. 2]: Abs. 2 does not say which acts can be committed negligently.
 Bst. b («zu verleiten sucht») presupposes a purpose and is treated as
 intentional only; negligent disclosure (Bst. a) and negligent passing-on
-(Bst. c) are punishable under Abs. 2. Reading adopted: Abs. 5 is treated as a
+(Bst. c) are punishable under Abs. 2. Reading adopted [BankG Art. 47 Abs. 5]: Abs. 5 is treated as a
 justification: a disclosure under a duty to testify or inform is not
 punishable. -/
 def SecrecyCase.penalty (c : SecrecyCase) : Penalty :=

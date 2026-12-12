@@ -39,7 +39,7 @@ inductive Bearer
 
 /-- Whether a legal person can invoke the right.
 
-Reading adopted: the text does not say. A legal person bears a right whose
+Reading adopted [BV Art. 35 Abs. 1]: the text does not say. A legal person bears a right whose
 content does not presuppose a human being (body, conscience, family, a life to
 be supported); where a right has both kinds of content, `inPart`. This is the
 common view in the literature, applied article by article; it is a reading,
@@ -168,7 +168,7 @@ gesetzlichen Grundlage. Schwerwiegende Einschränkungen müssen im Gesetz selbst
 vorgesehen sein. Ausgenommen sind Fälle ernster, unmittelbarer und nicht anders
 abwendbarer Gefahr.»
 
-Reading adopted: the exception of the third sentence replaces the legal basis
+Reading adopted [BV Art. 36 Abs. 1]: the exception of the third sentence replaces the legal basis
 of the first two sentences, and nothing else. A measure taken in such a danger
 must still meet Abs. 2–4. -/
 def legalBasis (r : Restriction) : Bool :=
@@ -185,7 +185,7 @@ def justified (r : Restriction) : Bool := r.publicInterest || r.protectsOthers
 /-- **Art. 36 Abs. 3 BV.** «Einschränkungen von Grundrechten müssen
 verhältnismässig sein.»
 
-Reading adopted: proportionality has the three parts of the case law of the
+Reading adopted [BV Art. 36 Abs. 3]: proportionality has the three parts of the case law of the
 Federal Supreme Court: suitability, necessity and reasonableness. The text
 names none of them. -/
 def proportionate (r : Restriction) : Bool := r.suitable && r.necessary && r.reasonable

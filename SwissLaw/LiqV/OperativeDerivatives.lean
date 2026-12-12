@@ -89,7 +89,7 @@ theorem abs2_abs3_conflict :
     let d : BankDeposit := ⟨true, false, true, true⟩
     operativeAbs2 d = true ∧ nonOperativeAbs3 true d = true := by decide
 
-/-- Reading adopted: Abs. 3 sentence 2, the narrower rule (demand deposits),
+/-- Reading adopted [LiqV-FINMA Art. 56 Abs. 2; LiqV-FINMA Art. 56 Abs. 3]: Abs. 3 sentence 2, the narrower rule (demand deposits),
 prevails; Abs. 2 then governs the other deposits of Swiss banks. -/
 def bankDepositOperative (providesBanking : Bool) (d : BankDeposit) : Bool :=
   operativeAbs2 d && !nonOperativeAbs3 providesBanking d

@@ -1,10 +1,14 @@
 #!/usr/bin/env python3
 """Check the legal citations in a document: a policy, a procedure, a contract, a memo.
 
-  python3 -I tools/check_document.py DOCUMENT... [--all] [--csv FILE] [--json FILE]
+  python3 -I tools/check_document.py DOCUMENT... [--all] [--ocr] [--csv FILE] [--json FILE]
   python3 -I tools/check_document.py --selftest       the invented example in data/document-example
 
-Reads PDF (with pdftotext), Word (.docx, body and footnotes) and plain text (.txt, .md).
+Reads PDF (with pdftotext; pages without a text layer are named, and read by OCR with --ocr
+when tesseract is installed), Word (.docx, body and footnotes), PowerPoint (.pptx, slides and
+speaker notes), Excel (.xlsx, every text cell), HTML (.html, .htm: one unit per
+block element) and text (.txt; .md with link targets, code marks, emphasis and table pipes
+removed).
 Every citation «Art. 42b Abs. 1 BankV», «Artikel 3 des Geldwäschereigesetzes»,
 «GwG Art. 6» and every FINMA circular «FINMA-RS 2015/2» is read with the parser
 and the SR index of the acts (tools/generate.py, tools/enrich.py) and checked against:
@@ -33,7 +37,10 @@ Citations of acts outside this project's set are counted, not checked. With --al
 every citation found is listed, including those that resolve and the articles no act
 could be assigned to.
 
-German citations only: the parser reads «Art./Artikel, Abs., Bst., Ziff.».
+The parser reads German citations («Art./Artikel, Abs., Bst., Ziff.»). French and Italian ones
+(«art. 5 al. 2 let. a LBA», «art. 3 cpv. 1 lett. b LBCR») are rewritten in German form first,
+with the French and Italian abbreviations the Fedlex titles give, and reported in that form;
+long names («de la loi sur les banques») are not read.
 
 The documents and the results stay on this machine: nothing is sent anywhere, and
 --csv and --json refuse a path inside the repository (except .cache/), so that no
@@ -80,12 +87,41 @@ def dehyphen(lines):
     return g.norm_space(s)
 
 
+OCR = {"on": False}      # --ocr: read pages without a text layer with tesseract (optional)
+NO_TEXT = []             # (document, page) of the pages read neither from text nor by OCR
+
+
+def ocr_page(path, no):
+    """The text of one page by OCR: pdftoppm at 300 dpi, then tesseract in German."""
+    import shutil
+    import tempfile
+    if not shutil.which("tesseract"):
+        return None
+    with tempfile.TemporaryDirectory() as d:
+        subprocess.run(["pdftoppm", "-r", "300", "-f", str(no), "-l", str(no), "-png", str(path), f"{d}/p"],
+                       check=True, capture_output=True)
+        img = next(pathlib.Path(d).glob("p*.png"))
+        r = subprocess.run(["tesseract", str(img), "-", "-l", "deu"], capture_output=True, text=True)
+        return r.stdout if r.returncode == 0 else None
+
+
 def read_pdf(path):
     # The reading order, not the layout: a page set in columns or sideways stays in order.
     out = subprocess.run(["pdftotext", str(path), "-"], capture_output=True, text=True, check=True).stdout
-    # pdftotext joins a hyphen at the end of a line: «AVO-⏎FINMA» comes out «AVOFINMA».
-    return [(f"S. {no}", re.sub(r"(?<=[a-zäöüA-Z])FINMA\b", "-FINMA", dehyphen(pg.splitlines())))
-            for no, pg in enumerate(out.split("\f"), 1) if pg.strip()]
+    pages = out.split("\f")
+    if pages and not pages[-1].strip():
+        pages = pages[:-1]                       # the form feed after the last page
+    units = []
+    for no, pg in enumerate(pages, 1):
+        if len(pg.strip()) < 20:                 # a scanned page: no text layer
+            text = ocr_page(path, no) if OCR["on"] else None
+            if not text:
+                NO_TEXT.append((path.name, no))
+                continue
+            pg = text
+        # pdftotext joins a hyphen at the end of a line: «AVO-⏎FINMA» comes out «AVOFINMA».
+        units.append((f"S. {no}", re.sub(r"(?<=[a-zäöüA-Z])FINMA\b", "-FINMA", dehyphen(pg.splitlines()))))
+    return units
 
 
 def docx_paragraphs(xml, label):
@@ -144,15 +180,150 @@ def read_text(path):
     return out
 
 
+BLOCKS = {"p", "li", "td", "th", "dd", "dt", "blockquote", "pre", "caption", "figcaption",
+          "h1", "h2", "h3", "h4", "h5", "h6", "div", "section", "article", "br", "tr"}
+
+
+def read_html(path):
+    """One unit per block element, numbered «Abs. n»; script and style left out."""
+    from html.parser import HTMLParser
+
+    class P(HTMLParser):
+        def __init__(self):
+            super().__init__(convert_charrefs=True)
+            self.units, self.buf, self.skip = [], [], 0
+
+        def flush(self):
+            t = g.norm_space("".join(self.buf))
+            if t:
+                self.units.append(t)
+            self.buf = []
+
+        def handle_starttag(self, tag, attrs):
+            if tag in ("script", "style", "head"):
+                self.skip += 1
+            elif tag in BLOCKS:
+                self.flush()
+
+        def handle_endtag(self, tag):
+            if tag in ("script", "style", "head"):
+                self.skip = max(0, self.skip - 1)
+            elif tag in BLOCKS:
+                self.flush()
+
+        def handle_data(self, data):
+            if not self.skip:
+                self.buf.append(data)
+
+    p = P()
+    p.feed(path.read_text(encoding="utf-8", errors="replace"))
+    p.close()
+    p.flush()
+    return [(f"Abs. {i}", t) for i, t in enumerate(p.units, 1)]
+
+
+def markdown_plain(line):
+    """«[Art. 5 BankV](https://…)» → «Art. 5 BankV»; `code`, **bold**, _italic_, table pipes and
+    heading and list marks removed."""
+    line = re.sub(r"!?\[([^\]]*)\]\([^)]*\)", r"\1", line)      # links and images: their text
+    line = re.sub(r"<[^>]+>", " ", line)                             # inline HTML
+    line = re.sub(r"`([^`]*)`", r"\1", line)
+    line = re.sub(r"(\*\*|__|\*|(?<!\w)_(?=\S)|(?<=\S)_(?!\w))", "", line)
+    line = re.sub(r"^\s{0,3}(?:#{1,6}\s+|>\s?|[-+]\s+|\d+\.\s+)", "", line)
+    if re.match(r"^\s*\|?\s*:?-{3,}", line):                       # a table's separator row
+        return ""
+    return re.sub(r"\s*\|\s*", " ", line).strip()
+
+
+def read_markdown(path):
+    tmp = [markdown_plain(x) for x in path.read_text(encoding="utf-8", errors="replace").splitlines()]
+    out, start, buf = [], 1, []
+    for no, ln in enumerate(tmp, 1):
+        if ln.strip():
+            if not buf:
+                start = no
+            buf.append(ln)
+        elif buf:
+            out.append((f"Z. {start}", dehyphen(buf)))
+            buf = []
+    if buf:
+        out.append((f"Z. {start}", dehyphen(buf)))
+    return out
+
+
+A_NS = "{http://schemas.openxmlformats.org/drawingml/2006/main}"
+S_NS = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
+R_NS = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}"
+
+
+def read_pptx(path):
+    """One unit per slide («Folie n») and per speaker-notes page («Notiz n»), in slide order."""
+    def text(xml):
+        paras = ["".join(t.text or "" for t in p.iter(f"{A_NS}t")) for p in ET.fromstring(xml).iter(f"{A_NS}p")]
+        return g.norm_space(" ".join(x for x in paras if x.strip()))
+
+    num = lambda n: int(re.search(r"(\d+)\.xml$", n).group(1))
+    out = []
+    with zipfile.ZipFile(path) as z:
+        names = z.namelist()
+        for kind, pat in (("Folie", r"ppt/slides/slide\d+\.xml$"), ("Notiz", r"ppt/notesSlides/notesSlide\d+\.xml$")):
+            for n in sorted((x for x in names if re.match(pat, x)), key=num):
+                t = text(z.read(n))
+                if t:
+                    out.append((f"{kind} {num(n)}", t))
+    return out
+
+
+def read_xlsx(path):
+    """One unit per non-empty text cell, labelled «sheet!A1»; numbers are left out."""
+    out = []
+    with zipfile.ZipFile(path) as z:
+        names = set(z.namelist())
+        shared = []
+        if "xl/sharedStrings.xml" in names:
+            shared = ["".join(t.text or "" for t in si.iter(f"{S_NS}t"))
+                      for si in ET.fromstring(z.read("xl/sharedStrings.xml")).iter(f"{S_NS}si")]
+        rels = {r.get("Id"): r.get("Target") for r in ET.fromstring(z.read("xl/_rels/workbook.xml.rels"))}
+        for sh in ET.fromstring(z.read("xl/workbook.xml")).iter(f"{S_NS}sheet"):
+            target = rels.get(sh.get(f"{R_NS}id"), "")
+            target = target.lstrip("/") if target.startswith("/") else "xl/" + target
+            if target not in names:
+                continue
+            for c in ET.fromstring(z.read(target)).iter(f"{S_NS}c"):
+                t = c.get("t")
+                if t == "s":
+                    v = c.find(f"{S_NS}v")
+                    val = shared[int(v.text)] if v is not None and v.text else ""
+                elif t == "inlineStr":
+                    val = "".join(x.text or "" for x in c.iter(f"{S_NS}t"))
+                elif t == "str":
+                    v = c.find(f"{S_NS}v")
+                    val = v.text if v is not None and v.text else ""
+                else:
+                    continue
+                val = g.norm_space(val)
+                if val:
+                    out.append((f"{sh.get('name')}!{c.get('r')}", val))
+    return out
+
+
 def read_document(path):
     ext = path.suffix.lower()
     if ext == ".pdf":
         return read_pdf(path)
     if ext == ".docx":
         return read_docx(path)
-    if ext in (".txt", ".md", ".text"):
+    if ext == ".pptx":
+        return read_pptx(path)
+    if ext == ".xlsx":
+        return read_xlsx(path)
+    if ext in (".html", ".htm"):
+        return read_html(path)
+    if ext in (".md", ".markdown"):
+        return read_markdown(path)
+    if ext in (".txt", ".text"):
         return read_text(path)
-    sys.exit(f"check_document: {path.name}: not a PDF, .docx or text file")
+    sys.exit(f"check_document: {path.name}: not a PDF, .docx, .pptx, .xlsx, HTML, Markdown or text file")
 
 
 # ---------------------------------------------------------------------------
@@ -237,6 +408,66 @@ def find_citations(units, names):
 
 
 # ---------------------------------------------------------------------------
+# French and Italian citations, rewritten in the German form the parser reads:
+# «art. 5 al. 2 let. a LBA» → «Art. 5 Abs. 2 Bst. a GwG», «art. 3 cpv. 1 LBCR» → «Art. 3 Abs. 1 BankG».
+
+# What the Fedlex texts do not state with the title.
+FOREIGN_FIXED = {"Cst.": "BV", "Cost.": "BV", "CP": "StGB"}
+_FOREIGN = {}
+
+
+def foreign_abbreviations():
+    """{French or Italian abbreviation: the German one}, from the titles of the French and Italian XML:
+    «(Loi sur les banques, LB)», «Ordonnance … (OCré-FINMA) du …»."""
+    if _FOREIGN:
+        return _FOREIGN
+    short = re.compile(r"^[A-ZÀ-Ý][\wÀ-ÿ]*(?:-[\wÀ-ÿ]+)*$")
+    for a in json.loads((ROOT / "tools" / "acts.json").read_text()):
+        for lang, until in (("FRA", " du "), ("ITA", " del ")):
+            p = g.CACHE / f"{a['abbrev']}.{lang}.xml"
+            if not p.exists():
+                continue
+            x = p.read_text(encoding="utf-8")
+            i, j = x.find("<preface"), x.find("</preface>")
+            t = re.sub(r"<authorialNote.*?</authorialNote>", "", x[i:j], flags=re.S)
+            t = g.norm_space(re.sub(r"<[^>]+>", " ", t)).replace("\u2011", "-")
+            for par in re.findall(r"\(([^()]*)\)", re.split(until + r"\d", t)[0]):
+                cand = par.split(",")[-1].strip()
+                if short.match(cand) and len(cand) <= 14:
+                    _FOREIGN.setdefault(cand, a["abbrev"])
+    for k, v in FOREIGN_FIXED.items():
+        _FOREIGN.setdefault(k, v)
+    return _FOREIGN
+
+
+F_NUM = r"\d+[a-z]?(?:bis|ter|quater|quinquies|sexies|septies|octies|novies|decies)?"
+F_UNIT = {"al.": "Abs.", "alinéa": "Abs.", "alinéas": "Abs.", "cpv.": "Abs.", "capoverso": "Abs.", "capoversi": "Abs.",
+          "let.": "Bst.", "lettre": "Bst.", "lettres": "Bst.", "lett.": "Bst.", "lettera": "Bst.", "lettere": "Bst.",
+          "ch.": "Ziff.", "chiffre": "Ziff.", "chiffres": "Ziff.", "n.": "Ziff.", "numero": "Ziff.", "numeri": "Ziff."}
+F_UNITS = "|".join(re.escape(k) for k in sorted(F_UNIT, key=len, reverse=True))
+F_SPAN = re.compile(
+    r"(?<![\wÀ-ÿ])(?:art\.|artt\.|articles?|articol[oi])\s*" + F_NUM +
+    r"(?:(?:\s*,\s*|\s+(?:et|e)\s+|\s+)(?:(?:" + F_UNITS + r")\s*)?(?:" + F_NUM + r"|[a-z](?:bis|ter|quater)?)(?![\wÀ-ÿ]))*"
+    r"(?P<tail>\s*,?\s*(?:(?:de la|du|des|de l’|della|del|dello|dell’)\s*)?(?P<abbr>[A-ZÀ-Ý][\wÀ-ÿ.-]*))?")
+
+
+def from_french_italian(words):
+    """The French and Italian citations of a text in German form; the rest unchanged. A citation
+    whose act is not one of the project's (by its French or Italian abbreviation) is left as it is."""
+    names = foreign_abbreviations()
+
+    def de(m):
+        ab = m.group("abbr")
+        ab = ab.rstrip(".") if ab and ab not in names and ab.rstrip(".") in names else ab
+        if not ab or ab not in names:
+            return m.group(0)
+        body = m.group(0)[:m.start("tail") - m.start()] if m.group("tail") else m.group(0)
+        out = re.sub(r"^(?:art\.|artt\.|articles?|articol[oi])\s*", "Art. ", body)
+        out = re.sub(r"(?<![\wÀ-ÿ])(" + F_UNITS + r")(?=\s|\d|$)", lambda u: F_UNIT[u.group(1)], out)
+        out = re.sub(r"\s+(?:et|e)\s+", " und ", out)
+        return out + " " + names[ab]
+    return F_SPAN.sub(de, words)
+
 
 EXAMPLE = ROOT / "data" / "document-example"
 HEAD = ["document", "at", "text", "act", "article", "path", "finding", "detail"]
@@ -282,7 +513,7 @@ def check(documents):
     rows = []    # document, at, text, act, article, path, finding, detail
     tally = Counter()
     for doc in documents:
-        units = read_document(doc)
+        units = [(loc, from_french_italian(t)) for loc, t in read_document(doc)]
         for loc, text, act, how in find_citations(units, names):
             if how in ("none", "historical"):
                 tally[how] += 1
@@ -396,7 +627,42 @@ def replacement(cid, rz):
 
 
 def selftest(update=False):
-    """The invented example document against its expected findings."""
+    """The invented example document against its expected findings, and the readers."""
+    for fr_it, de in (("selon l’art. 5 al. 2 let. a LBA, ainsi", "selon l’Art. 5 Abs. 2 Bst. a GwG, ainsi"),
+                      ("ai sensi dell’art. 3 cpv. 1 LBCR", "ai sensi dell’Art. 3 Abs. 1 BankG"),
+                      ("art. 42b al. 1 et 2 OB", "Art. 42b Abs. 1 und 2 BankV"),
+                      ("l’art. 6 de la LIMF", "l’Art. 6 FinfraG"), ("artt. 5 e 6 LRD", "Art. 5 und 6 GwG"),
+                      ("art. 197 ch. 2 Cst.", "Art. 197 Ziff. 2 BV"),
+                      ("art. 8 LTF", "art. 8 LTF"), ("Art. 5 Abs. 2 GwG", "Art. 5 Abs. 2 GwG")):
+        assert from_french_italian(fr_it) == de, (fr_it, from_french_italian(fr_it))
+    assert markdown_plain("| [Art. 42b Abs. 1 BankV](https://x) | `Art. 14 LiqV` |") == "Art. 42b Abs. 1 BankV Art. 14 LiqV"
+    assert markdown_plain("- **Art. 5** _GwG_") == "Art. 5 GwG" and markdown_plain("|---|:--|") == ""
+    import tempfile
+    with tempfile.TemporaryDirectory() as d:
+        h = pathlib.Path(d) / "t.html"
+        h.write_text("<head><title>Art. 1 BankG</title></head><p>Gemäss <a href='x'>Art. 5</a> GwG.</p>"
+                     "<ul><li>eins</li><li>zwei</li></ul><script>Art. 2</script>", encoding="utf-8")
+        assert read_html(h) == [("Abs. 1", "Gemäss Art. 5 GwG."), ("Abs. 2", "eins"), ("Abs. 3", "zwei")], read_html(h)
+        a = 'xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"'
+        with zipfile.ZipFile(pathlib.Path(d) / "t.pptx", "w") as z:
+            for i, words in ((2, "Art. 14 LiqV"), (10, "Art. 5 GwG")):
+                z.writestr(f"ppt/slides/slide{i}.xml", f"<p:sld {a} xmlns:p='p'><a:p><a:r><a:t>Gemäss </a:t></a:r>"
+                                                       f"<a:r><a:t>{words}</a:t></a:r></a:p></p:sld>")
+            z.writestr("ppt/notesSlides/notesSlide2.xml", f"<n {a}><a:p><a:r><a:t>Art. 3 BankG</a:t></a:r></a:p></n>")
+        assert read_pptx(pathlib.Path(d) / "t.pptx") == [("Folie 2", "Gemäss Art. 14 LiqV"), ("Folie 10", "Gemäss Art. 5 GwG"),
+                                                       ("Notiz 2", "Art. 3 BankG")]
+        m = 'xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"'
+        r = 'xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"'
+        with zipfile.ZipFile(pathlib.Path(d) / "t.xlsx", "w") as z:
+            z.writestr("xl/workbook.xml", f'<workbook {m} {r}><sheets><sheet name="Kontrollen" sheetId="1" r:id="rId1"/>'
+                                          '</sheets></workbook>')
+            z.writestr("xl/_rels/workbook.xml.rels", '<Relationships><Relationship Id="rId1" Target="worksheets/sheet1.xml"/>'
+                                                     '</Relationships>')
+            z.writestr("xl/sharedStrings.xml", f"<sst {m}><si><t>Art. 42b BankV</t></si></sst>")
+            z.writestr("xl/worksheets/sheet1.xml", f'<worksheet {m}><sheetData><row r="1"><c r="A1" t="s"><v>0</v></c>'
+                                                   '<c r="B1"><v>5</v></c><c r="C1" t="inlineStr"><is><t>GwG Art. 6</t></is>'
+                                                   '</c></row></sheetData></worksheet>')
+        assert read_xlsx(pathlib.Path(d) / "t.xlsx") == [("Kontrollen!A1", "Art. 42b BankV"), ("Kontrollen!C1", "GwG Art. 6")]
     rows, _, _ = check(sorted(EXAMPLE.glob("*.txt")))
     expected = EXAMPLE / "expected.csv"
     got = [HEAD] + [list(r) for r in rows]
@@ -423,6 +689,7 @@ def main():
     ap.add_argument("--all", action="store_true", help="list every citation, not only those that need a look")
     ap.add_argument("--csv", type=pathlib.Path)
     ap.add_argument("--json", type=pathlib.Path)
+    ap.add_argument("--ocr", action="store_true", help="read PDF pages without a text layer by OCR (needs tesseract)")
     ap.add_argument("--selftest", action="store_true", help="check the example in data/document-example")
     ap.add_argument("--update", action="store_true", help="with --selftest: accept the example's findings")
     args = ap.parse_args()
@@ -439,6 +706,7 @@ def main():
     for doc in args.documents:
         if not doc.is_file():
             sys.exit(f"check_document: {doc}: no such file")
+    OCR["on"] = args.ocr
     rows, tally, dates = check(args.documents)
     ahead = " or ".join(dates)
     flagged = [r for r in rows if r[6] not in ("ok", "none", "historical", "notChecked")]
@@ -458,6 +726,13 @@ def main():
           f"{circ} circular citations, {tally['circular:circularNotInForce']} not in force, "
           f"{tally['circular:circularRepealedThen']} repealed on {ahead}; "
           f"{tally['notChecked']} into other acts not checked, {tally['none']} without an act")
+    if NO_TEXT:
+        where = ", ".join(f"{d} S. {n}" for d, n in NO_TEXT[:10]) + (" …" if len(NO_TEXT) > 10 else "")
+        import shutil
+        hint = ("tesseract is not installed" if args.ocr and not shutil.which("tesseract") else
+                "tesseract could not read them" if args.ocr else
+                "they look scanned; --ocr reads them if tesseract (with German) is installed")
+        print(f"check_document: {len(NO_TEXT)} PDF pages without text were not read ({where}): {hint}")
     if args.csv:
         with open(args.csv, "w", newline="") as f:
             w = csv.writer(f)

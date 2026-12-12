@@ -77,7 +77,7 @@ Finding: Art. 37h Abs. 3 Bst. b no longer states a maximum. It now requires
 contributions of «1,6 Prozent der Gesamtsumme der gesicherten Einlagen,
 mindestens aber 6 Milliarden Franken»: a floor, not a cap. The cross-reference
 dates from the earlier version, in which the system commitment was capped.
-Reading adopted: the reference amount is the system commitment as it now
+Reading adopted [BankG Art. 8 Abs. 2 Bst. b]: the reference amount is the system commitment as it now
 stands (`systemContribution`), that is the amount the deposit insurance can
 pay out at most; the criterion measures how far the bank's secured deposits
 exceed it. -/

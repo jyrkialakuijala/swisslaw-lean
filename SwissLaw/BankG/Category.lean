@@ -8,7 +8,7 @@ import SwissLaw.ERV.Capital
 The supervisory category of a bank computed from its four figures (ROADMAP 11),
 so that modules taking an `ERV.Category` as input can derive it instead.
 
-Reading adopted: Art. 2 Abs. 3 says a bank is placed in the highest category
+Reading adopted [BankV Art. 2 Abs. 3; BankV Anhang 3]: Art. 2 Abs. 3 says a bank is placed in the highest category
 «in der sie mindestens drei Schwellenwerte erreicht», while the table of
 Anhang 3 writes each threshold as «> 280» and so on. At exactly a threshold the
 two words differ; the table is followed, so a threshold is reached only when it

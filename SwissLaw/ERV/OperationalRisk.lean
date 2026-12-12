@@ -68,7 +68,7 @@ inductive Multiplier where
 5). Up to 1.25 billion it «ist der interne Verlustmultiplikator gleich eins» (Abs. 4), unless the bank computes it
 from loss data with FINMA's approval.
 
-Reading adopted: Abs. 5 lets FINMA set a higher multiplier «im Einzelfall»; that
+Reading adopted [ERV Art. 92d Abs. 5]: Abs. 5 lets FINMA set a higher multiplier «im Einzelfall»; that
 discretion is not modelled. -/
 def multiplier (bi : CHF) (dataMeetRequirements approvedToUseLosses : Bool)
     (computed : Nat) : Multiplier :=
@@ -111,7 +111,7 @@ Verlusts der Bank … der vergangenen zehn Jahre». `years` holds, for each of t
 years, the net losses booked in it (Art. 93 Abs. 2–3); events at or below the
 threshold are left out. Rounded up.
 
-Reading adopted: the average is taken over ten years, or over the years
+Reading adopted [ERV Art. 93a Abs. 1]: the average is taken over ten years, or over the years
 supplied when fewer are available (the five-year exception of Art. 93 Abs. 1
 Bst. b). -/
 def lossComponent (years : List (List CHF)) : CHF :=

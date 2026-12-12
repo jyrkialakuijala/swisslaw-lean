@@ -8,7 +8,7 @@ The debt brake (ROADMAP 4): the ceiling on total expenditure in the budget,
 computed from the estimated receipts and the economic situation; its raising
 for extraordinary needs; and the compensation of overruns in later years.
 
-Art. 126 Abs. 5 leaves the details to the law. Reading adopted: «unter
+Art. 126 Abs. 5 leaves the details to the law. Reading adopted [BV Art. 126 Abs. 2]: «unter
 Berücksichtigung der Wirtschaftslage» is applied as the Federal Act on the
 Federal Budget (SR 611.0) applies it, by a cyclical factor: the estimated trend
 of real GDP divided by the real GDP expected for the budget year. The factor
@@ -92,7 +92,7 @@ ausgewiesenen Gesamtausgaben den Höchstbetrag nach Absatz 2 oder 3, so sind die
 Mehrausgaben in den Folgejahren zu kompensieren.» The overrun of a year. -/
 def Year.overrun (y : Year) : Nat := y.spent - y.ceiling
 
-/-- What is left to compensate after a sequence of years. Reading adopted:
+/-- What is left to compensate after a sequence of years. Reading adopted [BV Art. 126 Abs. 4]:
 spending below the ceiling in a later year compensates earlier overruns;
 spending below the ceiling builds no credit for overruns still to come (the
 statute's compensation account, which also carries credits, is not

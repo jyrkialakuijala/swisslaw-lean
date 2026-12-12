@@ -136,7 +136,7 @@ def weightIn (ps : List (In × Nat × CHF)) : CHF :=
     | none => 0).foldl (· + ·) 0
 
 /-- **Art. 23 Abs. 3.** «… ist für die Kalendertage 31–90 der Nettomittelabfluss
-zu berechnen.» Reading adopted: unlike Art. 16 for the LCR, Art. 23 sets no cap
+zu berechnen.» Reading adopted [LiqV Art. 23 Abs. 3]: unlike Art. 16 for the LCR, Art. 23 sets no cap
 on inflows; the net outflow does not go below zero. -/
 def netOutflow (outs : List (Out × Nat × CHF)) (ins : List (In × Nat × CHF)) : CHF :=
   weightOut outs - weightIn ins

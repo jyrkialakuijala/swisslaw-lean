@@ -196,7 +196,7 @@ example : ltv 800000 50000 0 1000000 = pct 85 := by decide
   sind sie mit 150 Prozent zu gewichten»;
 - Abs. 4: own-occupied commercial property: Art. 72c Abs. 5 Bst. a.
 
-Reading adopted: construction loans for commercial property not occupied by
+Reading adopted [ERV Art. 72e]: construction loans for commercial property not occupied by
 the owner fall under none of these paragraphs and are weighted 150 % as under
 Art. 72c Abs. 5 Bst. b. -/
 def constructionWeight (u : Use) (b : Borrower) (l : BasisPoints) (conditionsBtoF : Bool) :

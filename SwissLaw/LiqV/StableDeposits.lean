@@ -61,7 +61,7 @@ structure Deposit where
 wenn sie vollständig durch eine Einlagensicherung oder eine gleichwertige
 Garantie einer Zentralregierung gesichert sind und entweder auf
 Transaktionskonten gehalten werden oder Teil einer etablierten Kundenbeziehung
-sind.» Reading adopted: the class of stable deposits is one of retail deposits
+sind.» Reading adopted [LiqV Art. 16 Abs. 3ter]: the class of stable deposits is one of retail deposits
 (Anhang 2 Ziff. 1.1), so the depositor must be a natural person. -/
 def Deposit.stable (d : Deposit) : Bool :=
   isRetail d.naturalPerson && d.fullyInsured && (d.transactionAccount || d.relationship.established)
@@ -86,7 +86,7 @@ bis zur Höhe von 1,6 Prozent der Gesamtsumme der gesicherten Einlagen oder bis
 6 Milliarden Franken pro Institut zur Bestimmung der stabilen Einlagen
 angerechnet werden.»
 
-Reading adopted: the cap is the system commitment of Art. 37h Abs. 3 Bst. b
+Reading adopted [LiqV-FINMA Art. 46 Abs. 2]: the cap is the system commitment of Art. 37h Abs. 3 Bst. b
 BankG, 1,6 percent of all secured deposits but at least 6 billion francs
 (`SwissLaw.BankG.systemContribution`); «pro Institut» applies it to each bank. -/
 def insuranceCap (totalSecured : CHF) : CHF := SwissLaw.BankG.systemContribution totalSecured

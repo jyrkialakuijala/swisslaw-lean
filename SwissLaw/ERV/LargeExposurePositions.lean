@@ -105,7 +105,7 @@ qualifies under Art. 6. For the excess, all of the following must hold:
   dabei höchstens 10 Prozent des nach den Artikeln 31–33 und 35–40 ERV
   korrigierten anrechenbaren harten Kernkapitals der Bank betragen.»).
 
-Reading adopted: the rate of Abs. 1 limits the excess, the «darüber liegende
+Reading adopted [RVV-FINMA Art. 6 Abs. 1]: the rate of Abs. 1 limits the excess, the «darüber liegende
 Teil», measured against the adjusted CET1 as in Art. 4 Abs. 2. -/
 def intragroupWithin (cat : Category) (cet1 finmaLimit total : CHF) (guarantees : List CHF) :
     Bool :=

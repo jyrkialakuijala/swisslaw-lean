@@ -96,7 +96,7 @@ structure Creditor where
   swissBalances : List CHF
   /-- Totals at each foreign office. Art. 42c Abs. 4 BankV: for these deposits
   the depositor «gilt … als eigene, unabhängige Einlegerin beziehungsweise als
-  eigener, unabhängiger Einleger». Reading adopted: one separate depositor per
+  eigener, unabhängiger Einleger». Reading adopted [BankV Art. 42c Abs. 4]: one separate depositor per
   foreign office. -/
   foreignPots : List CHF := []
   /-- Claims through pillar 3a or vested-benefits foundations, one entry per
@@ -167,7 +167,7 @@ def Timing.ofSwissOffice (swiss : Bool) : Timing := if swiss then .immediately e
 /-- The amount owed to one creditor in the immediate payout.
 
 **Art. 37b Abs. 2 BankG.** «Die FINMA legt im Einzelfall den Höchstbetrag der
-nach Absatz 1 auszahlbaren Einlagen fest.» Reading adopted: `finmaMax` is a
+nach Absatz 1 auszahlbaren Einlagen fest.» Reading adopted [BankG Art. 37b Abs. 2]: `finmaMax` is a
 maximum per creditor, supplied by the caller. -/
 def payoutClaim (finmaMax : CHF) (privileged : CHF) : CHF := min privileged finmaMax
 
@@ -192,7 +192,7 @@ def payouts (available : CHF) (claims : List CHF) : List CHF :=
 Banken zu Beiträgen in der Höhe von insgesamt 1,6 Prozent der Gesamtsumme der
 gesicherten Einlagen, mindestens aber 6 Milliarden Franken verpflichtet sind».
 
-Reading adopted: 1,6 percent is rounded up to the whole franc. Abs. 5 lets the
+Reading adopted [BankG Art. 37h Abs. 3 Bst. b]: 1,6 percent is rounded up to the whole franc. Abs. 5 lets the
 Federal Council adapt these figures «sofern besondere Umstände dies
 erfordern»; the text in force states them as above. -/
 def systemContribution (totalSecured : CHF) : CHF :=
@@ -466,7 +466,7 @@ structure Balance2027 where
   withholdingTax : CHF := 0
   deriving Repr
 
-/-- The balance of one account. Reading adopted: an account that ends overdrawn
+/-- The balance of one account. Reading adopted [BankV Art. 42b Abs. 2]: an account that ends overdrawn
 counts as zero. Its debit may not reduce the other balances, by Abs. 2:
 «Hypotheken, Darlehen, in anderen Konti vorliegende Überzüge und andere
 Forderungen zugunsten der Bank dürfen nicht verrechnet werden». -/

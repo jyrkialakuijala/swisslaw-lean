@@ -122,7 +122,7 @@ Art. 136 Abs. 4 («Im Übrigen gelten die Vorschriften zur Risikoverteilung nach
 dem 4. Titel») keeps the exemptions of Art. 97 Abs. 2 for systemically
 important banks.
 
-Reading adopted: Art. 98 speaks of «nicht systemrelevanten Banken» without
+Reading adopted [ERV Art. 98]: Art. 98 speaks of «nicht systemrelevanten Banken» without
 saying under which law. A foreign bank designated as globally systemically
 important is treated as systemically important, so that Art. 98 does not
 apply to it; other foreign banks count as not systemically important.
@@ -160,7 +160,7 @@ einzelnen Gegenpartei 5 Prozent des anrechenbaren Kernkapitals, so ist innert
 drei Monaten und fortan in angemessener Frequenz zu prüfen, ob Gegenparteien
 voneinander wirtschaftlich abhängig sind.»
 
-Reading adopted: «des anrechenbaren Kernkapitals» is the same measure as in
+Reading adopted [ERV Art. 109 Abs. 3]: «des anrechenbaren Kernkapitals» is the same measure as in
 Art. 95 Abs. 1 (for a systemically important bank, that of Art. 136 Abs. 1). -/
 def dependenceCheckRequired (b : Bank) (position : CHF) : Prop :=
   exceedsRate position b.base 500
@@ -262,7 +262,7 @@ Artikel 119 Absatz 1 mindestens 10 Prozent des anrechenbaren Kernkapitals
 betragen; c. alle Gesamtpositionen, für die keine Obergrenze gilt und die
 mindestens 10 Prozent des anrechenbaren Kernkapitals betragen.»
 
-Reading adopted: «anrechenbaren Kernkapitals» is the measure of Art. 95
+Reading adopted [ERV Art. 100 Abs. 4]: «anrechenbaren Kernkapitals» is the measure of Art. 95
 Abs. 1. -/
 def reportable (b : Bank) (p : Position) : Prop :=
   isLargeExposure b p.net ∨ atLeastRate p.gross b.base 1000 ∨
@@ -312,7 +312,7 @@ sechsten Bankwerktag nach der Liberierung der Emission.»
 `daysAfterPayment` is `none` before the payment date (*Liberierung*), else the
 number of bank working days since it (0 on the payment date itself).
 
-Reading adopted: the list skips the **first** bank working day after the
+Reading adopted [ERV Art. 103 Bst. b]: the list skips the **first** bank working day after the
 payment date. It is given 0,25, the factor of the following days, so that the
 factor never falls as time passes and the gap is closed on the cautious side.
 -/
@@ -549,7 +549,7 @@ structure InterbankPosition where
   amount : CHF
   deriving DecidableEq, Repr
 
-/-- The threshold of Abs. 5bis. Reading adopted: the Kernkapital is that of
+/-- The threshold of Abs. 5bis. Reading adopted [ERV Art. 100 Abs. 5bis]: the Kernkapital is that of
 Art. 95 Abs. 1, without the narrowing of Art. 136 Abs. 1, which applies to the
 upper limits. -/
 def interbankLarge (b : Bank) (x : CHF) : Bool :=

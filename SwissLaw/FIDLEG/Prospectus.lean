@@ -76,14 +76,14 @@ def letterA (o : Offer) : Bool := o.onlyProfessional
 /-- **Art. 36 Abs. 1 Bst. b FIDLEG.** «sich an weniger als 500 Anlegerinnen und
 Anleger richtet».
 
-Reading adopted: every investor addressed counts, professional or not; the Act
+Reading adopted [FIDLEG Art. 36 Abs. 1 Bst. b]: every investor addressed counts, professional or not; the Act
 does not say otherwise. -/
 def letterB (t : Thresholds) (o : Offer) : Bool := decide (o.addressees < t.investors)
 
 /-- **Art. 36 Abs. 1 Bst. c FIDLEG.** «sich an Anlegerinnen und Anleger richtet,
 die Effekten im Wert von mindestens 100 000 Franken erwerben».
 
-Reading adopted: each investor must acquire at least that amount, that is, the
+Reading adopted [FIDLEG Art. 36 Abs. 1 Bst. c]: each investor must acquire at least that amount, that is, the
 offer sets a minimum subscription of CHF 100 000. -/
 def letterC (t : Thresholds) (o : Offer) : Bool := decide (t.minPurchase ≤ o.minPurchase)
 
@@ -284,7 +284,7 @@ def Admission.belowTwentyPercent (a : Admission) : Bool :=
 von der Pflicht zur Veröffentlichung eines Prospekts nach den Artikeln 36 und 37
 gelten sinngemäss auch bei der Zulassung zum Handel.»
 
-Reading adopted for Abs. 2: the distribution that accompanies the admission is
+Reading adopted [FIDLEG Art. 38 Abs. 2]: the distribution that accompanies the admission is
 described as an `Offer` and Art. 36 Abs. 1 applied to it; the Act does not say
 how the letters of Art. 36 translate to an admission. -/
 def admissionExempt (a : Admission) (o : Offer) (s : Security)

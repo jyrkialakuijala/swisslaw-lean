@@ -123,7 +123,7 @@ Schwellen von 20, 33 oder 50 Prozent des Kapitals oder der Stimmen erreicht,
 Abs. 7: «Ausgenommen von den Absätzen 5 und 6 sind Vermögensverwalter und
 Trustees.»
 
-Reading adopted: acquiring or disposing of a qualified participation by
+Reading adopted [FINIG Art. 11 Abs. 5]: acquiring or disposing of a qualified participation by
 holding is crossing 10 % of capital or votes (Abs. 4); a change in significant
 influence alone is also caught (`influenceChanged`, *assessment*). -/
 def mustReport (i : Institution) (oldCap newCap oldVotes newVotes : BasisPoints)
@@ -218,7 +218,7 @@ theorem replaceable_only_where_delegated (i : Institution) (p : Bool)
   cases i <;> simp_all [securitiesMayReplaceCapital, statutoryMinimumCapital]
 
 /-- Whether the capital of a portfolio manager or trustee meets Art. 22 Abs. 1:
-at least 100 000 francs, paid in cash. Reading adopted: «muss 100 000 Franken
+at least 100 000 francs, paid in cash. Reading adopted [FINIG Art. 22 Abs. 1]: «muss 100 000 Franken
 betragen» is a floor, not an exact amount. -/
 def pmCapitalOk (paidInCash : CHF) : Bool := decide (100000 ≤ paidInCash)
 
@@ -226,7 +226,7 @@ def pmCapitalOk (paidInCash : CHF) : Bool := decide (100000 ≤ paidInCash)
 Viertel der Fixkosten der letzten Jahresrechnung, bis höchstens 10 Millionen
 Franken betragen.»
 
-Reading adopted: the 10 million cap limits the requirement, not the own funds
+Reading adopted [FINIG Art. 23 Abs. 2]: the 10 million cap limits the requirement, not the own funds
 held; a quarter is rounded up to the next franc. -/
 def requiredOwnFunds (fixedCosts : CHF) : CHF := min (rateOfCeil 2500 fixedCosts) 10000000
 

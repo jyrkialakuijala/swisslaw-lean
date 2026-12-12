@@ -13,7 +13,7 @@ the whole retail book: the stable candidates are covered in the order of Art.
 46 Abs. 3 Bst. a (term deposits of more than 30 days first, then the others),
 and the lines are formed from what is covered.
 
-Reading adopted: within each of the two buckets the text sets no order between
+Reading adopted [LiqV-FINMA Art. 46 Abs. 3 Bst. a]: within each of the two buckets the text sets no order between
 clients; the clients are taken in the order given. The wholesale bucket of Abs.
 3 Bst. b is not part of the retail lines.
 -/

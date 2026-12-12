@@ -24,6 +24,7 @@ sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
 import generate as g  # noqa: E402
 import textchecks  # noqa: E402
 import closed  # noqa: E402
+import readings  # noqa: E402
 from enrich import DATE, iso  # noqa: E402
 
 ROOT, A = g.ROOT, g.A
@@ -227,6 +228,7 @@ def main():
     rows += mechanical(acts)
     rows += sorted(language_findings(), key=lambda r: r["id"])   # stable from run to run
     rows += textchecks.run()[0]
+    rows += readings.findings()      # the readings the modules adopt (ROADMAP 140)
     # Closed by a later version (tools/closed.py): kept, with the version that fixes it.
     later = closed.later_versions()
     for r in rows:

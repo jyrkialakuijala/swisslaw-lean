@@ -265,9 +265,11 @@ analysis».
 
    The last number is the honest description of most of the law here.
 8. **Readings** (`tools/readings.py`, `docs/data/readings.json`, in CI). The
-   register lists 58 readings adopted in 27 modules. Each has a review field,
-   and all 58 say «not reviewed». Filling that field is the work of a reader
-   who did not write the module.
+   register lists 100 readings adopted in 58 modules. Each names in brackets
+   the provision whose wording it interprets, and each is also a finding of
+   ambiguity in the record. Each has a review field, and all 100 say «not
+   reviewed». Filling that field is the work of a reader who did not write the
+   module.
 
 ## 7. A third reader: lean-ch-law
 

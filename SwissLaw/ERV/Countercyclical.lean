@@ -74,7 +74,7 @@ Kreditengagements gegenüber dem Privatsektor in diesem Staat dividiert durch di
 gesamte Eigenmittelanforderung der Bank für Kreditengagements gegenüber dem
 Privatsektor», «jedoch maximal 2,5 Prozent». In basis points, rounded up.
 
-Reading adopted: the weights' denominator is the sum of the requirements in the
+Reading adopted [ERV Art. 44a Abs. 3]: the weights' denominator is the sum of the requirements in the
 list, which must therefore list every state where the bank has private-sector
 exposures, including those with a rate of zero. -/
 def extendedRate (js : List Jurisdiction) : BasisPoints :=
@@ -134,7 +134,7 @@ example : extendedRate [⟨60, 0⟩, ⟨30, 100⟩, ⟨10, 200⟩] = 50 := by de
 towards the extended one; one restricted to certain positions (Art. 44 Abs. 3)
 «ist für den erweiterten antizyklischen Puffer nicht zu berücksichtigen».
 
-Reading adopted: a restricted Swiss buffer is therefore held in addition to the
+Reading adopted [ERV Art. 44a Abs. 5]: a restricted Swiss buffer is therefore held in addition to the
 extended one. The amounts here are in francs; `extended` is the rate of Art. 44a
 applied to all risk-weighted positions. -/
 def totalBuffer (swissRestricted extendedAmount : CHF) : CHF :=

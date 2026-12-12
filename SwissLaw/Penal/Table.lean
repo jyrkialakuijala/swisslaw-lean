@@ -266,7 +266,7 @@ def kag : List Provision :=
   bestraft, wer sich oder einem anderen einen Vermögensvorteil verschafft, indem
   er eine Insiderinformation … dazu ausnützt, …»
 * Art. 154 Abs. 4: «Mit Busse wird bestraft, wer nicht zu den Personen nach den
-  Absätzen 1–3 gehört …» Reading adopted: no amount is stated, so the general
+  Absätzen 1–3 gehört …» Reading adopted [FinfraG Art. 154 Abs. 4]: no amount is stated, so the general
   maximum of the StGB for fines applies, 10 000 francs (Art. 106 Abs. 1 StGB).
 * Art. 148, 149, 152a Abs. 1, 153 Abs. 1: «Mit Busse bis zu 500 000 Franken wird
   bestraft …»; Art. 150: «Mit Busse bis zu 100 000 Franken wird bestraft …»;

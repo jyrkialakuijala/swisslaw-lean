@@ -39,7 +39,7 @@ def wellComposed (c : Council) : Bool := c.length == 7 && (c.map (·.name)).Nodu
 
 /-- **Art. 175 Abs. 4 BV.** «Dabei ist darauf Rücksicht zu nehmen, dass die
 Landesgegenden und Sprachregionen angemessen vertreten sind.» The language
-regions that have a member. Reading adopted: «Rücksicht zu nehmen» is a duty to
+regions that have a member. Reading adopted [BV Art. 175 Abs. 4]: «Rücksicht zu nehmen» is a duty to
 take into account, not a condition of the election's validity; what is
 «angemessen» is for the Federal Assembly. The model reports, it does not
 judge. -/
@@ -67,7 +67,7 @@ structure Presidency where
 /-- **Art. 176 Abs. 2 BV.** «Die Bundespräsidentin oder der Bundespräsident und
 die Vizepräsidentin oder der Vizepräsident des Bundesrates werden von der
 Bundesversammlung aus den Mitgliedern des Bundesrates auf die Dauer eines
-Jahres gewählt.» Both are members (of a Council of `n`). Reading adopted: they
+Jahres gewählt.» Both are members (of a Council of `n`). Reading adopted [BV Art. 176 Abs. 2]: they
 are two different members. -/
 def Presidency.valid (n : Nat) (p : Presidency) : Bool :=
   p.president < n && p.vice < n && p.president != p.vice

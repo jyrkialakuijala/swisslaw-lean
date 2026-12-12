@@ -44,7 +44,7 @@ def Conflict.mustDisclose (c : Conflict) : Bool := !c.disadvantageExcluded
 
 /-- Whether the provider complies with Art. 25 Abs. 1–2 for this conflict.
 
-Reading adopted: disclosure under Abs. 2 is a second line, not a substitute for
+Reading adopted [FIDLEG Art. 25 Abs. 1; FIDLEG Art. 25 Abs. 2]: disclosure under Abs. 2 is a second line, not a substitute for
 the measures of Abs. 1: both are needed where a disadvantage remains. -/
 def Conflict.complies (c : Conflict) (disclosed : Bool) : Bool :=
   c.adequateMeasures && (!c.mustDisclose || disclosed)
@@ -80,7 +80,7 @@ structure Information where
 information was express and timely and the client waived. `none`: no valid
 waiver.
 
-Reading adopted: a waiver extends only to the scope («Umfang») disclosed, so
+Reading adopted [FIDLEG Art. 26 Abs. 1 Bst. a; FIDLEG Art. 26 Abs. 2]: a waiver extends only to the scope («Umfang») disclosed, so
 anything above the disclosed amount or the upper end of the range is not
 covered. A range satisfies Abs. 2 only if the amount was «vorgängig nicht
 feststellbar» (`determinable = false`); otherwise the amount itself must be

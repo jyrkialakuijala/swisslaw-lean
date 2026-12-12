@@ -111,7 +111,7 @@ def ceiling (land : Land) (marketValue : CHF) : CHF :=
 third parties cut the cover value «ebenfalls um 15 Prozent dieser
 Drittforderungen» (Abs. 2).
 
-Reading adopted: the prior liens count first against the ceiling, then the
+Reading adopted [PfV Art. 15]: the prior liens count first against the ceiling, then the
 15 % deductions are taken from what is left. -/
 def coverValue (land : Land) (marketValue claim priorLiens sameRankThird : CHF) : CHF :=
   min claim (ceiling land marketValue - priorLiens) - 15 * priorLiens / 100 - 15 * sameRankThird / 100

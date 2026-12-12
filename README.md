@@ -156,9 +156,9 @@ wording (from the latest amendment of it or of a provision containing it, per
 the amendment notes, but never before the act's entry into force), and no
 version in force by then had closed the finding. The date is that of the
 wording, not of the cited target, so a citation that failed only when its
-target was repealed counts from the citing words. Of the 171 findings, 38
-hold on 1 January 2010, 126 on 1 January 2020, all today, and 160 still hold
-in 2027.
+target was repealed counts from the citing words. Of the 271 findings, 55
+hold on 1 January 2010, 197 on 1 January 2020 and 257 today. In 2027 there are
+260: 14 concern only the text of 2027, and 11 are closed by it.
 
 ![Findings true of the law on 1 January of each year](docs/media/findings-years.png)
 
@@ -234,14 +234,24 @@ the law can make that link checkable.
 **Checking the citations in a document, today**
 
 ```sh
-python3 -I tools/check_document.py weisung.pdf richtlinie.docx notiz.txt
+python3 -I tools/check_document.py weisung.pdf richtlinie.docx kontrollen.xlsx notiz.md
 ```
 
-reads PDF, Word (body and footnotes) and text files, finds every citation of
+reads PDF (a page without a text layer is named; `--ocr` reads it with
+tesseract where that is installed, untested here since it is not), Word (body
+and footnotes), PowerPoint (slides and speaker notes,
+«Folie 3»), Excel (every text cell, «Kontrollen!B7»: an approval matrix or a
+control framework), HTML (one unit per block element: an
+intranet page or an exported wiki), Markdown (link targets, code marks,
+emphasis and table pipes removed) and text files, finds every citation of
 a provision («Art. 42b Abs. 1 BankV», «Artikel 3 des Geldwäschereigesetzes»,
 «GwG Art. 4») and of a FINMA circular («FINMA-RS 2015/2»), and checks each
 against the acts of this project, as in force and as on 1 January 2027 and
-1 January 2029. It lists each citation that needs a look:
+1 January 2029. French and Italian citations («art. 5 al. 2 let. a LBA», «art. 3 cpv. 1
+LBCR») are read too: the tool takes the French and Italian abbreviations from
+the titles of the Fedlex texts (62, for all acts but five FINMA ordinances that
+have none) and rewrites each citation in German form before checking it.
+It lists each citation that needs a look:
 
 | Finding | Meaning |
 |---|---|
@@ -544,6 +554,13 @@ all in `SwissLaw/Gen/Findings.lean`).
   `data/verify/`. That reading corrected 26 of the first 47 and withdrew 2.
   The pipeline refuses a curated finding without one; of the 63 now, 36 were
   confirmed and 27 corrected.
+- **Readings adopted:** where a module had to choose between readings of a
+  provision, its doc comment says so: «Reading adopted [ERV Art. 22 Abs. 1
+  Bst. a]: …». The bracket names the provision whose wording is ambiguous, and
+  the pipeline stops at a note without one. `tools/readings.py` takes each of
+  the 100 notes (58 modules) as a finding of ambiguity: family wording, id
+  `…-adopted-…`, severity medium. They are collected, not judged again; the
+  register keeps a review field for a reader who works from the source.
 - **Corrections to propose:** [results/proposals.md](results/proposals.md)
   lists the open wording, reference and numbering findings by the body that
   can correct them (`tools/proposals.py`). Errors only in the XML go to

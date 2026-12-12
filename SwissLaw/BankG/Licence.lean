@@ -146,7 +146,7 @@ mindestens sechs Monate beträgt» (Ziff. 3).
 Abs. 3 Bst. b, Ziff. 1–5: a bond is excluded only with the disclosures.
 Abs. 3 Bst. c: a settlement balance is excluded only if unremunerated, solely
 for settlement, and (Ziff. 1) settled «innert 60 Tagen» or (Ziff. 2) held by a
-securities firm or DLT trading system. Reading adopted: «innert 60 Tagen»
+securities firm or DLT trading system. Reading adopted [BankV Art. 5 Abs. 3 Bst. c Ziff. 1]: «innert 60 Tagen»
 includes day 60. -/
 def Liability.isPublicDeposit (p : Profile) (l : Liability) : Bool :=
   if p.nonProfitTaker && decide (6 ≤ l.termMonths) then false else
@@ -189,7 +189,7 @@ sammelverwahrte kryptobasierte Vermögenswerte von gesamthaft höchstens 1
 Million Franken entgegennimmt; b. kein Zinsdifferenzgeschäft betreibt; und c.
 die Einlegerinnen und Einleger … informiert».
 
-Reading adopted: the text counts deposits («mehr als 20 Publikumseinlagen»),
+Reading adopted [BankV Art. 6 Abs. 1 Bst. a]: the text counts deposits («mehr als 20 Publikumseinlagen»),
 not depositors; `n` is the number of deposit relationships, and a caller who
 counts per depositor aggregates the liabilities per creditor first. -/
 def professionalOn (p : Profile) (n : Nat) (t : CHF) : Bool :=

@@ -129,7 +129,7 @@ bestehenden kleinen Nichtfinanziellen Gegenpartei den massgebenden
 Schwellenwert, so gilt diese Gegenpartei nach vier Monaten ab dem Zeitpunkt des
 Übersteigens nicht mehr als klein.»
 
-Reading adopted: literal. «unter» is strictly below; «übersteigt» is strictly
+Reading adopted [FinfraG Art. 98]: literal. «unter» is strictly below; «übersteigt» is strictly
 above. A counterparty is small if all positions are below, or if it was small,
 some position exceeds and fewer than four months have passed. See
 `exact_threshold_anomaly`. -/
@@ -212,7 +212,7 @@ def Reporter.swap : Reporter → Reporter
 /-- For the allocation of Art. 104: (financial?, small?), or `none` for a
 counterparty outside the chapter.
 
-Reading adopted: an institution of Art. 93 Abs. 4 is treated as a non-small
+Reading adopted [FinfraG Art. 93 Abs. 4]: an institution of Art. 93 Abs. 4 is treated as a non-small
 non-financial counterparty. Abs. 4 Bst. b covers organisations only «soweit es
 sich nicht um eine Finanzielle Gegenpartei handelt», and the threshold rules of
 Art. 98 do not apply to institutions subject to Art. 104 alone. -/
@@ -300,7 +300,7 @@ Gegenpartei» is read as exempting the counterparty that is itself small and
 non-financial, as Art. 110 Abs. 1 does.
 
 **Art. 109 Abs. 2 FinfraG**: «Diese Pflicht gilt nicht bei Geschäften mit kleinen
-Gegenparteien.» Reading adopted: no daily valuation for any trade to which a
+Gegenparteien.» Reading adopted [FinfraG Art. 109 Abs. 2]: no daily valuation for any trade to which a
 small counterparty is a party, on either side. Read literally from the side of
 the small counterparty, its trade with a non-small one is not a trade «mit
 kleinen Gegenparteien», and the small counterparty would have to value daily

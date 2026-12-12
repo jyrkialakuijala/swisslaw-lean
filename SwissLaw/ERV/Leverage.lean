@@ -67,7 +67,7 @@ durchschnittlichem Wert des Nettomittelabflusses zum Monatsende nach Artikel 16
 LiqV, … der letzten zwölf Monate.» Abs. 1 Bst. b: «Die durchschnittliche
 Liquiditätsquote beträgt mindestens 110 Prozent.»
 
-Reading adopted: the ratio is a quotient of two averages over the same twelve
+Reading adopted [ERV Art. 47b Abs. 3]: the ratio is a quotient of two averages over the same twelve
 months, not an average of twelve monthly ratios; with the same number of
 months on both sides it equals the quotient of the two sums. The two lists
 must have twelve entries each. -/

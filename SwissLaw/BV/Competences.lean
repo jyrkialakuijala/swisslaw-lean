@@ -186,7 +186,7 @@ example : kindOf "99" = some .exclusive := by decide
 federal law has been enacted there (`federalLaw`) or before. `none` where the
 wording does not settle it.
 
-Reading adopted (the usual doctrine on the effect of federal competences): an
+Reading adopted [BV Art. 3] (the usual doctrine on the effect of federal competences): an
 exclusive competence excludes the cantons from the start; a competence to
 legislate, comprehensive or subsidiary, excludes them only as far as federal
 law has been enacted; a framework leaves them the rest once the principles are

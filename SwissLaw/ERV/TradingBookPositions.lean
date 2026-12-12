@@ -78,7 +78,7 @@ holding gives.
 * Art. 8 Abs. 4: «als Position in einer Anleihe der Emittentin oder des Emittenten
   der Note sowie als Position im Basiswert der Note zum jeweiligen Nominalwert».
 
-Reading adopted: under the standard and model approaches the market-risk side
+Reading adopted [RVV-FINMA Art. 10 Abs. 2]: under the standard and model approaches the market-risk side
 of derivatives (Art. 8 Abs. 2–5) is replaced by LEX 30.18, whose values are
 supplied in the same form; the functions therefore differ by approach only for
 securities. -/

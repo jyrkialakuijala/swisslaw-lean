@@ -237,7 +237,7 @@ table `t`, at the least.
   LIQ1, LIQ2), nor the interest-rate tables if its banking book carries no
   material interest-rate risk (input `materialIrrbb`).
 * Art. 7 Abs. 4, CCA: categories 1 and 2 «mindestens halbjährlich».
-  Reading adopted: the article prevails over the column of Anhang 1.
+  Reading adopted [OffV-FINMA Art. 7 Abs. 4]: the article prevails over the column of Anhang 1.
 * Otherwise the column of Anhang 1. -/
 def frequency (b : Bank) (materialIrrbb : Bool) (t : String) : Nat :=
   match row? t with

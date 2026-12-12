@@ -243,7 +243,7 @@ def sen (t : Trade) : Int :=
 /-- **Art. 22 Abs. 1 Bst. a.** Maturity bands: «Endzeit kürzer als 1 Jahr», «zwischen
 1 und 5 Jahren», «über 5 Jahre». `endDays` the end time in days, 365 to the year.
 
-Reading adopted: an end time of exactly 1 year or exactly 5 years is in band 2
+Reading adopted [KreV-FINMA Art. 22 Abs. 1 Bst. a]: an end time of exactly 1 year or exactly 5 years is in band 2
 («zwischen 1 und 5 Jahren» includes both ends). -/
 def band (endDays : Nat) : Nat :=
   if endDays < 365 then 1 else if endDays ≤ 5 * 365 then 2 else 3

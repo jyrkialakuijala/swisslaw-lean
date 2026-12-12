@@ -26,7 +26,7 @@ Together with the bank licence of Art. 6 Abs. 1, these are the licences of
 the cascade. The securities firm is split by **Art. 6 Abs. 2**, which attaches
 the cascade only to the «Wertpapierhaus nach Artikel 41 Buchstabe a».
 
-Reading adopted: a securities firm licence either includes the activity of
+Reading adopted [FINIG Art. 6 Abs. 2]: a securities firm licence either includes the activity of
 Art. 41 Bst. a («in eigenem Namen für Rechnung der Kundinnen und Kunden Effekten
 handelt») or covers only Bst. b or c; Art. 6 says nothing about the relation
 between the two, so neither covers the other here. -/
@@ -70,7 +70,7 @@ also authorises the activity of `b`. Every licence authorises its own activity.
 * Abs. 4: «Die Bewilligung zur Tätigkeit als Verwalter von Kollektivvermögen
   ermächtigt auch zur Tätigkeit als Vermögensverwalter.»
 
-Reading adopted: «als Wertpapierhaus» in Abs. 1 is unrestricted, so the bank
+Reading adopted [FINIG Art. 6 Abs. 1]: «als Wertpapierhaus» in Abs. 1 is unrestricted, so the bank
 covers both kinds of securities firm. -/
 def covers : Licence → Licence → Bool
   | a, b =>
@@ -210,7 +210,7 @@ Firma, in der Umschreibung des Geschäftszwecks oder in Geschäftsunterlagen
 verwenden, wenn sie über die entsprechende Bewilligung verfügen.» The
 designations are those of the five financial institutions of Art. 2 Abs. 1.
 
-Reading adopted: «die entsprechende Bewilligung» is the licence for that
+Reading adopted [FINIG Art. 13 Abs. 2]: «die entsprechende Bewilligung» is the licence for that
 activity, held directly or through the cascade of Art. 6 (which «ermächtigt
 auch zur Tätigkeit als …»). The text leaves open whether a bank may call
 itself «Vermögensverwalter»; on the other reading this function would be
@@ -262,7 +262,7 @@ def SchemeBook.deMinimis (s : SchemeBook) : Bool :=
 Millionen Franken und im obligatorischen Bereich zudem höchstens 20 Prozent der
 Vermögenswerte einer einzelnen Vorsorgeeinrichtung verwalten.»
 
-Reading adopted: for every single pension scheme, the mandatory-area assets
+Reading adopted [FINIG Art. 24 Abs. 2 Bst. b]: for every single pension scheme, the mandatory-area assets
 managed for it are at most 20 % of that scheme's assets (the text does not say
 whether «Vermögenswerte» means the scheme's total or only its mandatory
 assets; the caller chooses by what it passes as the second component). -/
@@ -278,7 +278,7 @@ structure CollectiveMandates where
   deriving Repr
 
 /-- **Art. 24 Abs. 2 FINIG**, for a manager with either or both kinds of
-mandate. Reading adopted: each limb applies to its own kind of mandate, and a
+mandate. Reading adopted [FINIG Art. 24 Abs. 2]: each limb applies to its own kind of mandate, and a
 manager with both counts as a portfolio manager only if both parts are within
 their limits; the thresholds of Bst. a and Bst. b are not added together (the
 text says nothing on combination). -/

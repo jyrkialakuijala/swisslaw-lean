@@ -36,7 +36,7 @@ def HqlaStock.afterHaircuts (h : HqlaStock) : HqlaStock :=
 der Kategorie 2b allein: bis zu einer Obergrenze von 15 Prozent; c. Aktiva der
 Kategorie 2a und 2b zusammen: bis zu einer Obergrenze von 40 Prozent.»
 
-Reading adopted: the caps refer to the eligible stock after the caps are
+Reading adopted [LiqV Art. 15c Abs. 1]: the caps refer to the eligible stock after the caps are
 applied, as in the Basel standard (LCR30.45–30.46). The eligible amounts are
 the largest whole-franc amounts that meet both caps exactly:
 * category 2a counts up to 2/3 of category 1 (so that categories 2a and 2b

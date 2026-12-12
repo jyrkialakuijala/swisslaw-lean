@@ -164,7 +164,7 @@ theorem five_million_neither_side (x : CHF) :
 /-- **FINIV Art. 29 Abs. 3 and Art. 30 Bst. c.** A subordinated loan counts if
 its term is at least five years; «pro Jahr 20 Prozent des ursprünglichen
 Nominalbetrags für die letzten fünf Jahre vor der Rückzahlung» is deducted.
-Reading adopted: with `yearsLeft` whole years to repayment, a fifth counts for
+Reading adopted [FINIV Art. 30 Bst. c]: with `yearsLeft` whole years to repayment, a fifth counts for
 each, up to five. -/
 def loanCounts (nominal : CHF) (originalTermYears yearsLeft : Nat) : CHF :=
   if originalTermYears < 5 then 0 else nominal * min yearsLeft 5 / 5
@@ -198,7 +198,7 @@ def Policy.eligible (p : Policy) : Bool :=
     (!p.claimsOrOccurrence || decide (5 ≤ p.runOffYears)) && p.coversBusinessModel
 
 /-- **FINIV Art. 31 Abs. 2.** «An die Hälfte der Eigenmittel angerechnet werden
-können Berufshaftpflichtversicherungen». Reading adopted: the insurance, net
+können Berufshaftpflichtversicherungen». Reading adopted [FINIV Art. 31 Abs. 2]: the insurance, net
 of the deductible, covers at most half of the requirement. -/
 def ownFundsMet (ownFunds fixedCosts : CHF) (p : Option Policy) : Bool :=
   let req := requiredOwnFunds fixedCosts

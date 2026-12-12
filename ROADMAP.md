@@ -166,16 +166,16 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 137 | Findings in a form suited to the publishers' correction channels — **done** (`tools/proposals.py` → `results/proposals.md`) | S |
 | 138 | The findings explorer filtered by version and date — **done** (`textSince`; «True on» in `docs/findings.html`) | S |
 | 139 | Findings per act and year as a chart — **done** (`docs/media/findings-years.png`, `tools/charts.py`) | S |
-| 140 | The «reading adopted» notes of the modules collected as findings of ambiguity | S |
+| 140 | The «reading adopted» notes of the modules collected as findings of ambiguity — **done** (100 readings, `tools/readings.py`; tags checked one by one) | S |
 
 ## E. The document checker
 
 | # | Item | Size |
 |---|---|---|
-| 141 | HTML and Markdown input | S |
-| 142 | PowerPoint and Excel input | M |
-| 143 | OCR for scanned PDFs, optional | M |
-| 144 | French and Italian citations («art. 5 al. 2 LBA») | M |
+| 141 | HTML and Markdown input — **done** (`tools/check_document.py`: HTML, Markdown) | S |
+| 142 | PowerPoint and Excel input — **done** (PowerPoint, Excel; tested with a LibreOffice file) | M |
+| 143 | OCR for scanned PDFs, optional — **done** (`--ocr`; untested here, tesseract not installed; scanned pages always named) | M |
+| 144 | French and Italian citations («art. 5 al. 2 LBA») — **done** (62 abbreviations from the Fedlex titles; five FINMA ordinances have none) | M |
 | 145 | English citations («Art. 5 para. 2 AMLA») | M |
 | 146 | Circular margin numbers mapped to their successor provisions (with item 92) | M |
 | 147 | A suggested replacement when a citation fails | M |

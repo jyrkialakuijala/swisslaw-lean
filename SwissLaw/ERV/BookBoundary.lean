@@ -119,7 +119,7 @@ inductive Book where
   Bst. g.
 * Art. 4b Bst. i: everything else, banking book.
 
-Reading adopted: where Art. 5 Abs. 3 requires the trading book but Abs. 1
+Reading adopted [ERV Art. 5 Abs. 1; ERV Art. 5 Abs. 3]: where Art. 5 Abs. 3 requires the trading book but Abs. 1
 forbids it, Abs. 1 prevails. -/
 def classify (p : Position) : Book :=
   if mustBeBanking p.kind then .banking

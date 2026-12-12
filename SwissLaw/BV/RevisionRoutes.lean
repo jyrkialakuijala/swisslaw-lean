@@ -12,7 +12,7 @@ when it is voted on, and asks which constraints survive every route. The
 question is old (Alf Ross's puzzle on amending the amending clause); here the
 answer is a theorem about the model.
 
-Reading adopted: the limit of peremptory international law («zwingende
+Reading adopted [BV Art. 193 Abs. 4; BV Art. 194 Abs. 2]: the limit of peremptory international law («zwingende
 Bestimmungen des Völkerrechts», Art. 139 Abs. 3, 193 Abs. 4, 194 Abs. 2)
 binds as international law whether or not the Constitution repeats it. A
 revision deleting those clauses therefore does not lift the limit. The model

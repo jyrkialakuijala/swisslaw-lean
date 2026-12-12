@@ -122,7 +122,7 @@ inbound transfers, the recipient) be identified?
   Beträge nicht erreicht werden.» Likewise Art. 51 Abs. 3, Art. 51a Abs. 3 and
   Art. 52 Abs. 2 Satz 2 GwV-FINMA.
 
-Reading adopted: earlier identification (Art. 51 Abs. 2 and 51a Abs. 2,
+Reading adopted [GwV-FINMA Art. 51 Abs. 2; GwV-FINMA Art. 51a Abs. 2]: earlier identification (Art. 51 Abs. 2 and 51a Abs. 2,
 «kann … verzichten») is a waiver open only for cash and virtual-currency
 business, and only without suspicion: Abs. 3 says «in jedem Fall». A permanent
 relationship always requires identification; for it the waiver is not
@@ -222,7 +222,7 @@ persons must name.
   eine schriftliche Erklärung darüber einholen, wer die geschäftsführende Person
   ist.»
 
-Reading adopted: Abs. 2 applies when nobody reaches 25 %. The text also
+Reading adopted [GwV-FINMA Art. 56 Abs. 2]: Abs. 2 applies when nobody reaches 25 %. The text also
 allows a reading in which a 25 % holder who in fact does not control the
 company is passed over for the person who does; that judgment would be an
 input and is not modelled. `otherControl` lists those controlling «auf andere
@@ -369,7 +369,7 @@ intermediary obtain a declaration on the beneficial owner of the assets?
   Gesellschaften mehrheitlich kontrollierte Tochtergesellschaften haben keine
   Erklärung über die wirtschaftlich berechtigte Person abzugeben.»
 
-Reading adopted: for operating companies Bst. b of Art. 4 Abs. 2 GwG is met by
+Reading adopted [GwG Art. 4 Abs. 2 Bst. b]: for operating companies Bst. b of Art. 4 Abs. 2 GwG is met by
 the declaration on the controlling persons, who «als wirtschaftlich Berechtigte
 an diesen von ihnen kontrollierten operativ tätigen Unternehmen gelten» (Art. 2
 Bst. f GwV-FINMA); a separate declaration on the assets is due only under
@@ -568,7 +568,7 @@ als Kontrollinhaberin oder als Kontrollinhaber kontrolliert.»
 
 The added words make the second step apply even when 25 % holders exist, as
 soon as there are doubts that they control the company. `doubts` is that
-judgment (*assessment*). Reading adopted: if the declaration then names
+judgment (*assessment*). Reading adopted [GwV-FINMA Art. 56 Abs. 2]: if the declaration then names
 nobody, the 25 % holders of Abs. 1 remain the controlling persons, and only
 without them does Abs. 3 lead to the managing person. -/
 def controllingPersons2027 (stakes : List Stake) (doubts : Bool) (otherControl : List String)

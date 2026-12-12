@@ -136,7 +136,7 @@ applies; in all «bis zu einer Obergrenze von 40 Prozent des Nettomittelabflusse
 in Franken». **Abs. 4**: nothing counts from a currency whose LCR is negative
 (the flag `excluded` removes such holdings before the call).
 
-Reading adopted: the threshold is measured on values after the category
+Reading adopted [LiqV-FINMA Art. 32 Abs. 3 Bst. a]: the threshold is measured on values after the category
 haircut. -/
 def creditForChf (h : FxHqla) (chfNetOutflow : CHF) : CHF :=
   min (countBuckets h.buckets (25 * chfNetOutflow / 100)) (40 * chfNetOutflow / 100)

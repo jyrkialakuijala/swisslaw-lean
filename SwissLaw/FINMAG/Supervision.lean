@@ -189,7 +189,7 @@ darf.»; «Die Beaufsichtigten haben der oder dem Untersuchungsbeauftragten
 Zutritt zu ihren Räumlichkeiten zu gewähren sowie alle Auskünfte zu erteilen und
 Unterlagen offenzulegen, …».
 
-Reading adopted: for the FINMA's own audit the information duty is that of
+Reading adopted [FINMAG Art. 24 Abs. 5]: for the FINMA's own audit the information duty is that of
 Art. 29 Abs. 1, and Art. 24 Abs. 5 puts the costs on the supervised person in
 every variant of Abs. 1. `actInPlaceOfOrgans` records that the FINMA *may*
 confer this power (to the extent set in the appointing ruling). -/
@@ -337,13 +337,13 @@ statutory conditions for measure `m` are met in case `c`.
 * **Art. 31 Abs. 1** «Verletzt eine Beaufsichtigte oder ein Beaufsichtigter die
   Bestimmungen dieses Gesetzes oder eines Finanzmarktgesetzes oder bestehen
   sonstige Missstände, so sorgt die FINMA für die Wiederherstellung des
-  ordnungsgemässen Zustandes.» Reading adopted: a breach of an implementing
+  ordnungsgemässen Zustandes.» Reading adopted [FINMAG Art. 31 Abs. 1]: a breach of an implementing
   ordinance counts (it is at least one of the «sonstige Missstände»), and once the lawful
   state is restored there is nothing left to restore; Art. 32 Abs. 1 presupposes
   this.
 * **Art. 31 Abs. 2** «Erscheinen die Rechte der Kundinnen und Kunden gefährdet,
   so kann die FINMA die Beaufsichtigten zu Sicherheitsleistungen verpflichten.»
-  Reading adopted: no breach is required.
+  Reading adopted [FINMAG Art. 31 Abs. 2]: no breach is required.
 * **Art. 32 Abs. 1** «Ergibt das Verfahren, dass die oder der Beaufsichtigte
   aufsichtsrechtliche Bestimmungen schwer verletzt hat, und müssen keine
   Massnahmen zur Wiederherstellung des ordnungsgemässen Zustandes mehr

@@ -83,7 +83,7 @@ rights «und dadurch den Grenzwert … erreicht, unter- oder überschreitet, mus
 dies der Gesellschaft und den Börsen, an denen die Beteiligungspapiere kotiert
 sind, melden.»
 
-Reading adopted: a notification is due when, for some threshold, the position
+Reading adopted [FinfraG Art. 120 Abs. 1]: a notification is due when, for some threshold, the position
 of the holding (below, at, above) differs before and after the change. This
 covers the three verbs: *erreicht* (to exactly the threshold), *überschreitet*
 (to above it, including from exactly at it) and *unterschreitet* (to below
@@ -283,7 +283,7 @@ aber weniger als 50 Prozent der Stimmrechte einer Zielgesellschaft verliehen,
 muss ein Angebot … unterbreiten, wenn er Beteiligungspapiere erwirbt und damit
 den Grenzwert von 50 Prozent der Stimmrechte überschreitet.»
 
-Reading adopted: an opting-up to a value outside (33⅓ %, 49 %] — «anheben»
+Reading adopted [FinfraG Art. 135 Abs. 1]: an opting-up to a value outside (33⅓ %, 49 %] — «anheben»
 permits only raising, and only up to 49 % — is without effect and the
 statutory threshold applies; likewise an opting-out that does not meet
 Art. 125 Abs. 3 or 4. An opting-out covers Art. 163 too (Art. 125 Abs. 3:
@@ -324,7 +324,7 @@ the Board's decision, an input.
 «überschreitet»: strictly more than the threshold; the holding must not have
 exceeded it before.
 
-Reading adopted: Art. 135 speaks of acquisition only, yet Art. 136 Abs. 1
+Reading adopted [FinfraG Art. 135 Abs. 1; FinfraG Art. 136 Abs. 1 Bst. b]: Art. 135 speaks of acquisition only, yet Art. 136 Abs. 1
 Bst. b lets the Board exempt a crossing caused by a reduction of the total
 voting rights, which presupposes that such a crossing can trigger the duty. A
 passive crossing is therefore treated like an acquisition, open to exemption. -/
