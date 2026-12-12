@@ -69,7 +69,7 @@ views. The plan that follows it is [ROADMAP.md](ROADMAP.md). Each item is marked
 | 57 | Data protection | **changed**: dropped, being outside the 15 acts |
 | 58 | Penal table | done (52 clauses) |
 | 59 | Time limits | done (`Time.lean`) |
-| 60 | Thresholds as parameters | partial. The ERV Anhang 9 table, the cantonal holidays and the Werktag reading are parameters; many ordinance figures are still constants |
+| 60 | Thresholds as parameters | done for the figures the modules use: `SwissLaw.Params` registers 22 ordinance figures with act, site and quoted source, and proves each tied to the module that applies it; the GwV-FINMA thresholds are in `GwG.Thresholds`, the ERV, LiqV and OffV tables are generated from the sources. The cantonal holidays and the Werktag reading are parameters |
 | 61 | Inclusion across acts | done (institutional ⊆ professional ⊆ qualified, and the two gaps) |
 | 62 | Delegation bounds | partial. Every delegation norm an ordinance names is proved to exist. No numeric bound (an ordinance figure within what its act allows) is proved yet |
 | 63 | Monotonicity | done, across all models |

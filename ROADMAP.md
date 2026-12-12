@@ -74,7 +74,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 60 | FinfraG Art. 41a–41c: the recognition rule for foreign trading venues, before and after the lapse of 2028 — **done** (`FinfraG.ForeignVenues`) | S |
 | 61 | FINMAG Art. 33–35: profession bans, disgorgement, publication — **done** (already in `FINMAG.Supervision`: `permitted`, `serious_required`) | S |
 | 62 | FINMA-GebV: the full fee schedule — **done** (`FINMAG.FeeSchedule`) | M |
-| 63 | Thresholds as parameters (open item 60): the remaining ordinance figures as named parameter records with their source | M |
+| 63 | Thresholds as parameters (open item 60): the remaining ordinance figures as named parameter records with their source — **done** (`Params`) | M |
 | 64 | Delegation bounds (open item 62): prove that an ordinance figure stays within what its act allows | M |
 | 65 | One `Bank` record shared by the ERV, LiqV and BankV modules | M |
 | 66 | Distinct types for francs, basis points and counts, so that a rate cannot be added to an amount | M |

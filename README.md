@@ -459,6 +459,7 @@ ingress cites an Art. 128 Abs. 2 KAG that does not exist.
 | --- | --- |
 | `SwissLaw.Basic`, `SwissLaw.Money` | calendar dates, francs and percentage thresholds (no statute) |
 | `SwissLaw.Time` | working days, Easter, holidays, the end and suspension of time limits (Art. 44–46 BGG, paraphrased; Art. 110 Abs. 3 BV) |
+| `SwissLaw.Params` | a register of 22 ordinance figures (ERV, BankV, FinfraV, FINIV, KKV, KKV-FINMA, FINMA-GebV, FinfraV-FINMA, GwV-FINMA, FIDLEV), each with act, site and quoted source, proved tied to the module that applies it: the constant equals it or the function changes its answer exactly at it |
 | `SwissLaw.BV.*` | Art. 1, 4, 7–34, 36, 54–135, 136–145, 148–159, 165, 175–176, 192–197: cantons, the federal competences by kind (with the deciding words), the fundamental rights as a catalogue (bearer, legal persons) and the conditions of Art. 36 for restricting them, the debt brake, the composition of the Federal Council and the rotation of its presidency, the dated transitional provisions as deadlines, the referendum classification in closed form, political rights, majorities, the Federal Assembly, referendums, revision and its routes, logic findings |
 | `SwissLaw.BankG.Licence` | BankG Art. 1–2, BankV Art. 3–6: licence classification, the 20 depositors and the fintech limit of CHF 100 million |
 | `SwissLaw.BankG.LicenceConditions` | BankG Art. 3, BankV Art. 10–17: the licence conditions as a checklist naming each failed condition, the minimum capital (also on conversion), the notification thresholds of 10, 20, 33 and 50 % |
