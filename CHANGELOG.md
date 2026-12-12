@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Insolvency measures** (`SwissLaw.BankG.Resolution`, ROADMAP 10). Art. 25–33 BankG as a procedure: what the FINMA may order on which trigger (proved: protective measures always, restructuring and bankruptcy never together), the approval of a restructuring plan (Art. 30c, 31, with the exception for systemically important banks), the creditors' rejection by more than half of the third-class claims and when a plan takes effect (Art. 31a, 31d; proved: no veto for systemic banks), and the bail-in order of Art. 30b (proved: nothing beyond the need, no tranche beyond its amount, a later rank untouched while an earlier one suffices).
+
 **Licence conditions** (`SwissLaw.BankG.LicenceConditions`, ROADMAP 8–9). Art. 3 Abs. 2 BankG with Art. 10–17 BankV as a checklist that names the conditions an application fails; the CHF 10 million of Art. 15 BankV and the CET1 route of Art. 16. The qualified participation (10 %) and the notification duty of Art. 3 Abs. 5 when a holding crosses 10, 20, 33 or 50 % in either direction (proved symmetric).
 
 **Fundamental rights** (`SwissLaw.BV.FundamentalRights`, ROADMAP 1–2). The

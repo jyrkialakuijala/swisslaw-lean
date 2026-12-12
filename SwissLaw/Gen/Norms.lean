@@ -1046,6 +1046,92 @@ def BankG : List ArticleNorms := [
       { path := "2/a", kind := .permission, quote := "die Auszahlung variabler Vergütungen ganz oder teilweise verbieten;", modelled := false, models := [] },
       { path := "2/b", kind := .permission, quote := "Anpassungen des Vergütungssystems anordnen.", modelled := false, models := [] },
       { path := "3", kind := .duty, quote := "Systemrelevante Banken und ihre Konzernobergesellschaften sind verpflichtet, in ihren Vergütungssystemen verbindlich einen Vorbehalt anzubringen, wonach im Fall staatlicher Unterstützung nach diesem …", modelled := true, models := ["SwissLaw.BankG.Systemic"] }] },
+  { art := "25", norms := [
+      { path := "1", kind := .permission, quote := "Besteht begründete Besorgnis, dass eine Bank überschuldet ist oder ernsthafte Liquiditätsprobleme hat, oder erfüllt diese die Eigenmittelvorschriften nach Ablauf einer von der FINMA festgesetzten …", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "1/a", kind := .permission, quote := "Schutzmassnahmen nach Artikel 26;", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "1/b", kind := .permission, quote := "ein Sanierungsverfahren nach den Artikeln 28–32;", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "1/c", kind := .permission, quote := "die Konkursliquidation der Bank (Bankenkonkurs) nach den Artikeln 33–37g.", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "2", kind := .permission, quote := "Die Schutzmassnahmen können selbständig oder in Verbindung mit einer Sanierung oder Konkursliquidation angeordnet werden.", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "3", kind := .effect, quote := "Die Bestimmungen über das Nachlassverfahren (Art. 293–336 des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs [SchKG]), und über die Benachrichtigung des Gerichts (Art. 716a Abs. …", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Die Anordnungen der FINMA umfassen sämtliches Vermögen der Bank mit Aktiven und Passiven und Vertragsverhältnisse, ob sie sich nun im In- oder im Ausland befinden.", modelled := false, models := [] }] },
+  { art := "26", norms := [
+      { path := "1", kind := .power, quote := "Die FINMA kann Schutzmassnahmen verfügen; namentlich kann sie:", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "1/a", kind := .power, quote := "den Organen der Bank Weisungen erteilen;", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "1/b", kind := .power, quote := "einen Untersuchungsbeauftragten einsetzen;", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "1/c", kind := .power, quote := "den Organen die Vertretungsbefugnis entziehen oder sie abberufen;", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "1/d", kind := .power, quote := "die bankengesetzliche Prüfgesellschaft oder obligationenrechtliche Revisionsstelle abberufen;", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "1/e", kind := .power, quote := "die Geschäftstätigkeit der Bank einschränken;", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "1/f", kind := .power, quote := "der Bank verbieten, Auszahlungen zu leisten, Zahlungen entgegenzunehmen oder Effektentransaktionen zu tätigen;", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "1/g", kind := .power, quote := "die Bank schliessen;", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "1/h", kind := .exemption, quote := "Stundung und Fälligkeitsaufschub, ausgenommen für pfandgedeckte Forderungen der Pfandbriefzentralen, anordnen.", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "2", kind := .duty, quote := "Sie sorgt für eine angemessene Publikation der Massnahmen, wenn dies zu deren Durchsetzung oder zum Schutz Dritter erforderlich ist. Sie kann auf die Publikation der Massnahmen verzichten, wenn durch …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Soweit die FINMA in Bezug auf den Zinsenlauf nichts anderes verfügt, hat eine Stundung die Wirkungen nach Artikel 297 SchKG.", modelled := false, models := [] }] },
+  { art := "28", norms := [
+      { path := "1", kind := .permission, quote := "Bei begründeter Aussicht auf Sanierung der Bank oder auf Weiterführung einzelner Bankdienstleistungen kann die FINMA ein Sanierungsverfahren einleiten.", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "2", kind := .effect, quote := "Sie erlässt die für die Durchführung des Sanierungsverfahrens notwendigen Verfügungen.", modelled := false, models := [] },
+      { path := "3", kind := .permission, quote := "Sie kann eine Person mit der Ausarbeitung eines Sanierungsplans beauftragen (Sanierungsbeauftragter).", modelled := false, models := [] },
+      { path := "4", kind := .permission, quote := "Sie kann das Verfahren näher regeln.", modelled := false, models := [] }] },
+  { art := "30b", norms := [
+      { path := "1", kind := .permission, quote := "Der Sanierungsplan kann die Reduktion des bisherigen Eigenkapitals und die Schaffung von neuem Eigenkapital, die Wandlung von Fremd- in Eigenkapital sowie die Reduktion von Forderungen vorsehen.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Den bisherigen Eignerinnen und Eignern steht kein Bezugsrecht zu.", modelled := false, models := [] },
+      { path := "3", kind := .exemption, quote := "Von der Wandlung sowie der Forderungsreduktion ausgenommen sind:", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "3/a", kind := .exemption, quote := "privilegierte Forderungen der ersten und zweiten Klasse nach Artikel 219 Absatz 4 SchKG: im Umfang ihrer Privilegierung;", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "3/b", kind := .exemption, quote := "besicherte Forderungen: im Umfang ihrer Sicherstellung;", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "3/c", kind := .exemption, quote := "verrechenbare Forderungen: im Umfang ihrer Verrechenbarkeit; und", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "3/d", kind := .exemption, quote := "Forderungen aus Verbindlichkeiten, die die Bank während der Dauer der Massnahmen nach Artikel 26 Absatz 1 Buchstaben e–h oder während eines Sanierungsverfahrens mit Genehmigung der FINMA oder eines …", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "4", kind := .power, quote := "Die FINMA kann Forderungen aus Warenlieferungen und Dienstleistungen ausnehmen, soweit dies für die Weiterführung der Bank erforderlich ist.", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "5", kind := .effect, quote := "Die Wandlung von Fremd- in Eigenkapital und die Reduktion von Forderungen sind nur möglich, wenn vorher:", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "5/a", kind := .effect, quote := "das Wandlungskapital nach Artikel 11 Absatz 1 Buchstabe b vollständig in Eigenkapital gewandelt und die nach Artikel 11 Absatz 2 ausgegebenen Anleihen mit Forderungsverzicht vollständig reduziert …", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "5/b", kind := .effect, quote := "das Gesellschaftskapital vollständig herabgesetzt wird.", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "6", kind := .power, quote := "Der Bundesrat kann Schuldinstrumente bezeichnen, die entgegen Absatz 5 Buchstabe b vor einer vollständigen Herabsetzung des Gesellschaftskapitals reduziert werden, soweit diese von einer Kantonalbank …", modelled := false, models := [] },
+      { path := "7", kind := .effect, quote := "Die Wandlung von Fremd- in Eigenkapital und die Reduktion von Forderungen sind in folgender Reihenfolge vorzunehmen:", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "7/a", kind := .effect, quote := "nachrangige Forderungen;", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "7/b", kind := .effect, quote := "Forderungen, die auf Schuldinstrumenten zur Verlusttragung bei Insolvenzmassnahmen (Bail-in-Bonds) basieren; Absatz 8 bleibt vorbehalten;", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "7/c", kind := .effect, quote := "übrige Forderungen, mit Ausnahme der Einlagen;", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "7/d", kind := .effect, quote := "Einlagen.", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "8", kind := .exemption, quote := "An Drittgläubiger ausgegebene Bail-in-Bonds von Konzernobergesellschaften nach Artikel 2bis Absatz 1 Buchstabe a fallen in den Rang gemäss Absatz 7 Buchstabe c, soweit die übrigen Forderungen, die in …", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "9", kind := .power, quote := "Die FINMA kann vorübergehend die Mitwirkungsrechte der neuen Eigner vollständig suspendieren.", modelled := false, models := [] }] },
+  { art := "30c", norms := [
+      { path := "1", kind := .duty, quote := "Der Sanierungsplan muss folgende Anforderungen erfüllen:", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "1/a", kind := .duty, quote := "Er beruht auf einer vorsichtigen Bewertung der Aktiven und Passiven der Bank und einer vorsichtigen Schätzung des Sanierungsbedarfs.", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "1/b", kind := .duty, quote := "Er stellt Gläubiger voraussichtlich wirtschaftlich nicht schlechter als die sofortige Eröffnung des Bankenkonkurses.", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "1/c", kind := .duty, quote := "Er berücksichtigt den Vorrang der Interessen der Gläubiger vor denjenigen der Eigner und die Rangfolge der Gläubiger angemessen.", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "1/d", kind := .duty, quote := "Er berücksichtigt die rechtliche oder wirtschaftliche Verbundenheit unter Aktiven, Passiven und Vertragsverhältnissen angemessen.", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "2", kind := .effect, quote := "Er nennt und erläutert die wesentlichen Grundzüge der Sanierung und enthält insbesondere Ausführungen zu:", modelled := false, models := [] },
+      { path := "2/a", kind := .effect, quote := "der Erfüllung der Anforderungen nach Absatz 1;", modelled := false, models := [] },
+      { path := "2/b", kind := .effect, quote := "Art und Weise, wie die Bank nach Durchführung der Sanierung die Bewilligungsvoraussetzungen und die übrigen gesetzlichen Vorschriften einhält;", modelled := false, models := [] },
+      { path := "2/c", kind := .effect, quote := "der künftigen Kapitalstruktur und zum Geschäftsmodell der Bank;", modelled := false, models := [] },
+      { path := "2/d", kind := .effect, quote := "den Aktiven und Passiven der Bank;", modelled := false, models := [] },
+      { path := "2/e", kind := .effect, quote := "der künftigen Organisation und Führung der Bank sowie zur Ernennung und Abberufung ihrer Organe;", modelled := false, models := [] },
+      { path := "2/f", kind := .effect, quote := "der Abgangsregelung für ausscheidende Organe;", modelled := false, models := [] },
+      { path := "2/g", kind := .effect, quote := "der künftigen Gruppen- oder Konglomeratsorganisation;", modelled := false, models := [] },
+      { path := "2/h", kind := .effect, quote := "Art und Umfang allfälliger Eingriffe in die Rechte der Eigner und der Gläubiger;", modelled := false, models := [] },
+      { path := "2/i", kind := .effect, quote := "einem allfälligen Ausschluss des Anfechtungsrechts der Bank nach Artikel 32 Absatz 1 und der Verantwortlichkeitsansprüche nach Artikel 39;", modelled := false, models := [] },
+      { path := "2/j", kind := .effect, quote := "den Geschäften, die einer Eintragung in das Handelsregister oder das Grundbuch bedürfen.", modelled := false, models := [] }] },
+  { art := "31", norms := [
+      { path := "1", kind := .effect, quote := "Die FINMA genehmigt den Sanierungsplan, wenn er die Anforderungen nach Artikel 30c erfüllt.", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "2", kind := .effect, quote := "Die Zustimmung der Eigner ist nicht notwendig.", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "3", kind := .power, quote := "Die FINMA kann den Sanierungsplan systemrelevanter Banken auch genehmigen, wenn er die Gläubiger in Abweichung von Artikel 30c Absatz 1 Buchstabe b wirtschaftlich schlechter stellt, sofern diese …", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "4", kind := .permission, quote := "Sie macht die Grundzüge des Sanierungsplans öffentlich bekannt. Sie orientiert dabei gleichzeitig darüber, wie die betroffenen Gläubiger und Eigner Einsicht nehmen können.", modelled := false, models := [] }] },
+  { art := "31a", norms := [
+      { path := "1", kind := .permission, quote := "Sieht der Sanierungsplan einen Eingriff in die Rechte der Gläubiger vor, so setzt die FINMA den Gläubigern spätestens mit dessen Genehmigung eine Frist, innert der sie den Sanierungsplan ablehnen …", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "2", kind := .effect, quote := "Lehnen Gläubiger, die betragsmässig mehr als die Hälfte der aus den Büchern hervorgehenden Forderungen der dritten Klasse nach Artikel 219 Absatz 4 SchKG vertreten, den Sanierungsplan ab, so ordnet …", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "3", kind := .exemption, quote := "Die Absätze 1 und 2 finden keine Anwendung auf die Sanierung von systemrelevanten Banken und Gruppengesellschaften von systemrelevanten Finanzgruppen oder -konglomeraten.", modelled := true, models := ["SwissLaw.BankG.Resolution"] }] },
+  { art := "31d", norms := [
+      { path := "1", kind := .effect, quote := "Die Anordnungen des Sanierungsplans werden wie folgt wirksam:", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "1/a", kind := .effect, quote := "bei systemrelevanten Banken und Gruppengesellschaften von systemrelevanten Finanzgruppen oder -konglomeraten: mit Genehmigung des Sanierungsplans;", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "1/b", kind := .procedure, quote := "in allen anderen Fällen: mit unbenutztem Ablauf der Frist nach Artikel 31a Absatz 1.", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "2", kind := .effect, quote := "Die Wirksamkeit tritt direkt ein namentlich für:", modelled := false, models := [] },
+      { path := "2/a", kind := .effect, quote := "die Herabsetzung von bestehendem und die Schaffung von neuem Eigenkapital;", modelled := false, models := [] },
+      { path := "2/b", kind := .effect, quote := "die Wandlung von Fremd- in Eigenkapital;", modelled := false, models := [] },
+      { path := "2/c", kind := .effect, quote := "die Reduktion von Forderungen;", modelled := false, models := [] },
+      { path := "2/d", kind := .effect, quote := "die Übertragung von Grundstücken;", modelled := false, models := [] },
+      { path := "2/e", kind := .effect, quote := "die Begründung oder Übertragung von dinglichen Rechten an Grundstücken oder Änderungen des Gesellschaftskapitals.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Eintragungen in das Grundbuch, das Handelsregister oder in andere Register haben lediglich deklaratorische Wirkung. Sie sind so rasch wie möglich vorzunehmen.", modelled := false, models := [] }] },
+  { art := "33", norms := [
+      { path := "1", kind := .effect, quote := "Besteht keine Aussicht auf Sanierung oder ist diese gescheitert, so entzieht die FINMA der Bank die Bewilligung, ordnet die Konkursliquidation an und macht diese öffentlich bekannt.", modelled := true, models := ["SwissLaw.BankG.Resolution"] },
+      { path := "2", kind := .effect, quote := "Die FINMA ernennt einen oder mehrere Konkursliquidatoren. Diese unterstehen der Aufsicht der FINMA und erstatten ihr auf Verlangen Bericht.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Sie orientieren die Gläubiger mindestens einmal jährlich über den Stand des Verfahrens.", modelled := false, models := [] }] },
   { art := "37a", norms := [
       { path := "1", kind := .effect, quote := "Einlagen, die auf den Namen des Einlegers lauten, einschliesslich Kassenobligationen, die im Namen des Einlegers bei der Bank hinterlegt sind, werden bis zum Höchstbetrag von 100 000 Franken je …", modelled := true, models := ["SwissLaw.BankG.DepositProtection"] },
       { path := "3", kind := .effect, quote := "Einlagen bei Unternehmen, welche ohne Bewilligung der FINMA als Banken tätig sind, sind nicht privilegiert.", modelled := true, models := ["SwissLaw.BankG.DepositProtection"] },
@@ -1107,8 +1193,8 @@ def BankG : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem BankG_covers : covers BankG.act BankG = true := by decide +kernel
 
-/-- 76 of the 123 entries are read by a formal model. -/
-theorem BankG_modelled : modelledCount BankG = 76 ∧ normCount BankG = 123 := by decide +kernel
+/-- 121 of the 200 entries are read by a formal model. -/
+theorem BankG_modelled : modelledCount BankG = 121 ∧ normCount BankG = 200 := by decide +kernel
 
 /-- Relations the BankG states between its provisions. -/
 def BankGOverrides : List Override := [

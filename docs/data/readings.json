@@ -146,6 +146,19 @@
   "review": "not reviewed"
  },
  {
+  "module": "SwissLaw.BankG.Resolution",
+  "declaration": "SwissLaw.BankG.Resolution.available",
+  "line": 66,
+  "provisions": [
+   "Art. 25 Abs. 1",
+   "Art. 25 Abs. 2",
+   "Art. 28 Abs. 1",
+   "Art. 33 Abs. 1"
+  ],
+  "reading": "Reading adopted: restructuring and bankruptcy exclude each other at one time: the prospect of Art. 28 is exactly what Art. 33 requires to be absent.",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.BankG.Secrecy",
   "declaration": "SwissLaw.BankG.SecrecyCase.penalty",
   "line": 90,
