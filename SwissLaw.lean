@@ -120,3 +120,4 @@ import SwissLaw.DelegationBounds
 import SwissLaw.Bank
 import SwissLaw.Units
 import SwissLaw.PfG.Pfandbrief
+import SwissLaw.BEG.Custody

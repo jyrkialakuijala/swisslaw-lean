@@ -4599,6 +4599,64 @@ theorem PfV_covers : covers PfV.act PfV = true := by decide +kernel
 /-- 5 of the 41 entries are read by a formal model. -/
 theorem PfV_modelled : modelledCount PfV = 5 ∧ normCount PfV = 41 := by decide +kernel
 
+/-- The rules of the BEG articles the meaning layer cites. -/
+def BEG : List ArticleNorms := [
+  { art := "9", norms := [
+      { path := "1", kind := .permission, quote := "Eine Verwahrungsstelle kann Bucheffekten, Wertpapiere, einfache Wertrechte und Registerwertrechte durch eine Drittverwahrungsstelle in der Schweiz oder im Ausland verwahren lassen. Die Zustimmung der …", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Die Drittverwahrung im Ausland bedarf jedoch der ausdrücklichen Zustimmung der Kontoinhaberin oder des Kontoinhabers, wenn die ausländische Verwahrungsstelle nicht einer Aufsicht untersteht, welche …", modelled := true, models := ["SwissLaw.BEG.Custody"] }] },
+  { art := "11", norms := [
+      { path := "1", kind := .duty, quote := "Jede Verwahrungsstelle hält bei sich selber oder bei einer Drittverwahrungsstelle Bucheffekten verfügbar, deren Zahl und Gattung mindestens der Summe der in den Effektenkonten ihrer Kontoinhaberinnen …", modelled := true, models := ["SwissLaw.BEG.Custody"] },
+      { path := "2", kind := .duty, quote := "Ist die Menge der verfügbaren Bucheffekten kleiner als die Summe der Effektenguthaben, so muss die Verwahrungsstelle ohne Verzug Bucheffekten im Umfang des Unterbestandes erwerben.", modelled := true, models := ["SwissLaw.BEG.Custody"] },
+      { path := "3", kind := .effect, quote := "Als verfügbar gelten:", modelled := true, models := ["SwissLaw.BEG.Custody"] },
+      { path := "3/a", kind := .effect, quote := "Bucheffekten, die einem Effektenkonto der Verwahrungsstelle bei einer Drittverwahrungsstelle gutgeschrieben sind;", modelled := true, models := ["SwissLaw.BEG.Custody"] },
+      { path := "3/b", kind := .effect, quote := "bei der Verwahrungsstelle sammelverwahrte Wertpapiere, Registerwertrechte, Globalurkunden oder einfache Wertrechte, die in ihrem Hauptregister eingetragen sind; und", modelled := true, models := ["SwissLaw.BEG.Custody"] },
+      { path := "3/c", kind := .procedure, quote := "frei verfügbare Ansprüche auf Lieferung von Bucheffekten durch andere Verwahrungsstellen während der Frist, die auf dem betreffenden Markt für eine ordentliche Abwicklung vorgeschrieben oder üblich …", modelled := true, models := ["SwissLaw.BEG.Custody"] }] },
+  { art := "11a", norms := [
+      { path := "1", kind := .duty, quote := "Die Verwahrungsstelle ist verpflichtet, Eigen- und Drittbestände in ihren Büchern getrennt zu halten.", modelled := false, models := [] },
+      { path := "2", kind := .duty, quote := "Hält die Verwahrungsstelle Eigen- und Drittbestände bei einer Drittverwahrungsstelle im Inland, so hat sie die Eigen- und die Drittbestände auf verschiedenen Effektenkonten zu halten. …", modelled := true, models := ["SwissLaw.BEG.Custody"] },
+      { path := "3", kind := .duty, quote := "Erfolgt die Verwahrung im Ausland, so vereinbart die Schweizer Verwahrungsstelle mit der ersten ausländischen Drittverwahrungsstelle, dass diese die Eigen- und die Drittbestände auf verschiedenen …", modelled := true, models := ["SwissLaw.BEG.Custody"] },
+      { path := "4", kind := .duty, quote := "Ist eine Vereinbarung nach Absatz 3 nach dem Recht des betroffenen Staates oder aus operationellen Gründen nicht möglich, so trifft die Schweizer Verwahrungsstelle andere Massnahmen, die der …", modelled := true, models := ["SwissLaw.BEG.Custody"] },
+      { path := "5", kind := .duty, quote := "Die Schweizer Verwahrungsstelle muss keine Massnahmen nach Absatz 4 treffen, wenn:", modelled := true, models := ["SwissLaw.BEG.Custody"] },
+      { path := "5/a", kind := .permission, quote := "die Drittverwahrung wegen der Eigenschaften der betreffenden Bucheffekten oder der mit diesen verbundenen Finanzdienstleistungen nur im betroffenen Staat erfolgen kann; oder", modelled := true, models := ["SwissLaw.BEG.Custody"] },
+      { path := "5/b", kind := .duty, quote := "die Kontoinhaberin oder der Kontoinhaber die Verwahrungsstelle schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, angewiesen hat, die Bucheffekten bei einer …", modelled := true, models := ["SwissLaw.BEG.Custody"] },
+      { path := "6", kind := .duty, quote := "Die Schweizer Verwahrungsstelle, die Drittbestände bei einer Drittverwahrungsstelle hält, stellt der Kontoinhaberin oder dem Kontoinhaber vorgängig in standardisierter Weise in Papierform oder …", modelled := false, models := [] },
+      { path := "6/a", kind := .duty, quote := "dass die Verwahrung in der Regel bei einer Drittverwahrungsstelle erfolgt;", modelled := false, models := [] },
+      { path := "6/b", kind := .duty, quote := "dass eine Drittverwahrungsstelle je nach Emittent allenfalls Sitz im Ausland hat und dass die Verwahrung in diesem Fall ausländischem Recht untersteht;", modelled := false, models := [] },
+      { path := "6/c", kind := .duty, quote := "dass mit einer Verwahrung im Ausland für die Kontoinhaberin oder den Kontoinhaber Risiken verbunden sind und um welche generellen Risiken es sich handelt;", modelled := false, models := [] },
+      { path := "6/d", kind := .duty, quote := "die Kosten der Verwahrung von Bucheffekten.", modelled := false, models := [] }] },
+  { art := "14", norms := [
+      { path := "1", kind := .duty, quote := "Wird gegen eine Kontoinhaberin oder einen Kontoinhaber eine Pfändung, ein Arrest oder eine andere vorsorgliche Massnahme verfügt, die Bucheffekten zum Gegenstand hat, so ist diese Massnahme …", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Pfändungen, Arreste und andere vorsorgliche Massnahmen gegen eine Kontoinhaberin oder einen Kontoinhaber, die bei einer Drittverwahrungsstelle vollzogen werden, sind nichtig.", modelled := true, models := ["SwissLaw.BEG.Custody"] }] },
+  { art := "15", norms := [
+      { path := "1", kind := .effect, quote := "Die Verwahrungsstelle ist nach Massgabe ihres Vertrags mit der Kontoinhaberin oder dem Kontoinhaber verpflichtet, deren oder dessen Weisungen zur Verfügung über Bucheffekten auszuführen.", modelled := false, models := [] },
+      { path := "2", kind := .duty, quote := "Sie hat weder das Recht noch die Pflicht, den Rechtsgrund der Weisung zu überprüfen.", modelled := false, models := [] },
+      { path := "3", kind := .permission, quote := "Die Kontoinhaberin oder der Kontoinhaber kann die Weisung widerrufen bis zum Zeitpunkt, der durch den Vertrag mit der Verwahrungsstelle oder die anwendbaren Regeln eines Effektenabrechnungs- und …", modelled := true, models := ["SwissLaw.BEG.Custody"] }] },
+  { art := "17", norms := [
+      { path := "1", kind := .effect, quote := "Wird über eine Verwahrungsstelle ein Zwangsliquidationsverfahren zum Zwecke der Generalexekution eröffnet, so sondert die Liquidatorin oder der Liquidator im Umfang der Effektenguthaben ihrer …", modelled := true, models := ["SwissLaw.BEG.Custody"] },
+      { path := "1/a", kind := .effect, quote := "Bucheffekten, die einem Effektenkonto der Verwahrungsstelle bei einer Drittverwahrungsstelle gutgeschrieben sind;", modelled := true, models := ["SwissLaw.BEG.Custody"] },
+      { path := "1/b", kind := .effect, quote := "bei der Verwahrungsstelle sammelverwahrte Wertpapiere, Registerwertrechte, Globalurkunden oder einfache Wertrechte, die in ihrem Hauptregister eingetragen sind; und", modelled := true, models := ["SwissLaw.BEG.Custody"] },
+      { path := "1/c", kind := .effect, quote := "frei verfügbare Ansprüche der Verwahrungsstelle gegenüber Dritten auf Lieferung von Bucheffekten aus Kassageschäften, abgelaufenen Termingeschäften, Deckungsgeschäften oder Emissionen für Rechnung …", modelled := true, models := ["SwissLaw.BEG.Custody"] },
+      { path := "2", kind := .effect, quote := "Hält die Verwahrungsstelle Eigen- und Drittbestände bei einer Drittverwahrungsstelle zusammengefasst auf einem einzigen Effektenkonto, so gilt die Vermutung, dass es sich dabei um Bucheffekten ihrer …", modelled := false, models := [] },
+      { path := "3", kind := .duty, quote := "Wer eine Verwahrungsstelle liquidiert, muss deren Verpflichtungen gegenüber der Drittverwahrungsstelle erfüllen, die ihr entstanden sind aus der Drittverwahrung von Bucheffekten oder aus der …", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Die abgesonderten Bucheffekten und Ansprüche auf Lieferung von Bucheffekten werden:", modelled := false, models := [] },
+      { path := "4/a", kind := .effect, quote := "auf die Verwahrungsstelle übertragen, die von der Kontoinhaberin oder vom Kontoinhaber bezeichnet wird;", modelled := false, models := [] },
+      { path := "4/b", kind := .effect, quote := "in Form von Wertpapieren der Kontoinhaberin oder dem Kontoinhaber ausgeliefert; oder", modelled := false, models := [] },
+      { path := "4/c", kind := .effect, quote := "in Form von Registerwertrechten auf die Kontoinhaberin oder den Kontoinhaber übertragen.", modelled := false, models := [] },
+      { path := "5", kind := .effect, quote := "Die Ansprüche der Verwahrungsstelle nach Artikel 21 bleiben vorbehalten.", modelled := false, models := [] }] },
+  { art := "19", norms := [
+      { path := "1", kind := .duty, quote := "Genügen die abgesonderten Bucheffekten zur vollständigen Befriedigung der Ansprüche der Kontoinhaberinnen und Kontoinhaber nicht, so werden zu deren Gunsten im Umfang des Unterbestandes Bucheffekten …", modelled := true, models := ["SwissLaw.BEG.Custody"] },
+      { path := "2", kind := .effect, quote := "Sind die Ansprüche der Kontoinhaberinnen und Kontoinhaber immer noch nicht vollständig befriedigt, so tragen die Kontoinhaberinnen und Kontoinhaber den Unterbestand im Verhältnis ihrer …", modelled := true, models := ["SwissLaw.BEG.Custody"] }] },
+  { art := "22", norms := [
+      { path := "1", kind := .permission, quote := "Die Kontoinhaberinnen und Kontoinhaber können der Verwahrungsstelle das Recht einräumen, über ihre Bucheffekten im eigenen Namen und auf eigene Rechnung zu verfügen, namentlich die Bucheffekten als …", modelled := false, models := [] },
+      { path := "2", kind := .prohibition, quote := "Ist die Kontoinhaberin oder der Kontoinhaber keine qualifizierte Anlegerin oder kein qualifizierter Anleger, so ist die Ermächtigung schriftlich zu erteilen. Die Ermächtigung darf nicht in den …", modelled := true, models := ["SwissLaw.BEG.Custody"] }] }
+]
+
+/-- Every subdivision in force of these articles has exactly one entry. -/
+theorem BEG_covers : covers BEG.act BEG = true := by decide +kernel
+
+/-- 22 of the 40 entries are read by a formal model. -/
+theorem BEG_modelled : modelledCount BEG = 22 ∧ normCount BEG = 40 := by decide +kernel
+
 /-- Relations the BEG states between its provisions. -/
 def BEGOverrides : List Override := [
   { site := "17/5", kind := .reserves, art := "21", path := "" }

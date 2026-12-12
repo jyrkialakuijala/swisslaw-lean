@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Custody of intermediated securities** (`SwissLaw.BEG.Custody`, ROADMAP 68). Proved that no client receives more than its holding and that the custodian's own holdings, where they cover the gap, make every client whole.
+
 **Pfandbriefe** (`SwissLaw.PfG.Pfandbrief`, ROADMAP 67). PfG, PfV and the BEG are now among the acts (40 in all). The generator reads «des Schweizerischen Zivilgesetzbuches» as a citation of another act and keeps decimal outlines («1.1.2», PfV Art. 20) apart from paragraph numbers. New generated finding: PfG Art. 3 defines the cantonal bank by BankG Art. 3 Abs. 4, which is repealed (the definition is in Art. 3a).
 
 **Distinct unit types** (`SwissLaw.Units`, ROADMAP 66). `Francs`, `Bps` and `Count` keep a rate from being added to an amount where figures come in; the core stays on `Nat` so that `decide` and `omega` still prove the rules, and the typed operations are proved to be the `Nat` ones.

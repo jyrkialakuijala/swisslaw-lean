@@ -167,7 +167,7 @@
       "inForce": 140
     },
     "BEG": {
-      "modelled": 0,
+      "modelled": 22,
       "inForce": 169
     }
   },
@@ -368,9 +368,9 @@
       "mechanicalOnly": 135
     },
     "BEG": {
-      "formalized": 0,
+      "formalized": 22,
       "readForFinding": 0,
-      "mechanicalOnly": 169
+      "mechanicalOnly": 147
     }
   },
   "circulars": {
