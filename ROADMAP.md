@@ -1,0 +1,369 @@
+# The 300-item plan
+
+The [100-item plan](IMPROVEMENTS.md) is complete except for four partial items
+(60, 62, 69, 95), which reappear here. This plan lists 300 further improvements,
+drawn from the state of the repository at the end of 2026: 37 acts, the law of
+2027 and 2029, about 2 200 theorems, the document checker and the views.
+
+Size: **S** a few hours, **M** a day or two, **L** longer. When an item is done,
+changed or dropped, it is marked as in the 100-item plan, with the reason.
+
+## A. Meaning: the Constitution and the acts
+
+| # | Item | Size |
+|---|---|---|
+| 1 | BV Art. 36: the conditions for restricting a fundamental right (legal basis, public interest, proportionality, core content) as a predicate over a described measure | M |
+| 2 | BV Art. 7–35: the fundamental rights as a typed catalogue, with the bearer (natural or legal person) and the article | M |
+| 3 | BV Art. 42–135: a table of federal competences, each with the article that grants it and its kind (exclusive, concurrent, framework) | L |
+| 4 | BV Art. 126: the debt brake as a computation over a cyclical factor | M |
+| 5 | BV Art. 175: composition of the Federal Council (seven members, regions and language communities) as constraints | S |
+| 6 | BV Art. 196–197: the dated transitional provisions as executable deadlines | M |
+| 7 | Referendum classification in closed form (open item 69 of the 100-item plan) | M |
+| 8 | BankG Art. 3: the licence conditions as a checklist type linked to the BankV | M |
+| 9 | BankG Art. 3 Abs. 5–6: qualified participations, the notification thresholds of 20, 33 and 50 % | S |
+| 10 | BankG Art. 25–37: the protective and restructuring measures as an ordered set of steps with their conditions | L |
+| 11 | BankV Anhang 3: the supervisory category computed from total assets, assets under management, privileged deposits and required capital, so that every module can derive `Category` instead of taking it as input | M |
+| 12 | ERV Anhang 2: risk weights by counterparty class and rating class | L |
+| 13 | ERV Anhang 3 Ziff. 3: mortgage risk weights by loan-to-value band, version of 2027 | M |
+| 14 | ERV Art. 31–40: the threshold deductions (10 % and 15 %) as a calculator | M |
+| 15 | ERV: the output floor and its phase-in | M |
+| 16 | ERV: operational risk under the standard approach (business indicator component) | M |
+| 17 | ERV: the leverage ratio exposure measure, by component | M |
+| 18 | ERV: the countercyclical buffer weighted by jurisdiction | S |
+| 19 | ERV Art. 124–133: the surcharges and rebates of systemically important banks with the parameters of 2027 | M |
+| 20 | ERV Art. 148 ff.: the transitional provisions as dated parameters | S |
+| 21 | `ERV.Software` into `ERV.Capital`: the CET1 after the 2029 deduction feeds the capital ratios | S |
+| 22 | `ERV.LargeExposurePositions` into `ERV.Concentration`: one function from a list of counterparties and parts to the limit check of each | S |
+| 23 | RVV-FINMA Art. 7, 9, 10: trading-book positions under the simplified and the full market-risk approaches | M |
+| 24 | RVV-FINMA Art. 14: nth-to-default baskets | S |
+| 25 | RVV-FINMA Art. 1–2: groups of connected counterparties computed from links (a union-find), proved to partition the counterparties | M |
+| 26 | KreV-FINMA Art. 3–27: SA-CCR replacement cost and potential future exposure | L |
+| 27 | KreV-FINMA Art. 85–103: collateral, the simple and the comprehensive approach with haircuts | M |
+| 28 | MarV-FINMA: the simplified standard approach for market risk | L |
+| 29 | HBEV-FINMA: the boundary between trading book and banking book as a classifier | M |
+| 30 | OffV-FINMA: which disclosure tables apply per category and how often | M |
+| 31 | LiqV Art. 17i–17p and the annexes of Art. 17k and 17m: the NSFR as a calculator with ASF and RSF factors, like `LiqV.Outflows` | M |
+| 32 | LiqV Art. 23 and the annexes of Art. 23 Abs. 3: the 31–90 day horizon of systemically important banks | S |
+| 33 | LiqV Art. 24 and its annex: the securities eligible for systemically important banks and their haircuts | S |
+| 34 | LiqV Art. 17a: the LCR in significant foreign currencies | M |
+| 35 | LiqV Art. 15a–15d: HQLA categories as predicates over an asset description | M |
+| 36 | `StableDeposits.allocate` into `Outflows.retailLines`: the deposit-insurance cap allocated across clients before the lines are formed | S |
+| 37 | LiqV-FINMA Art. 44, 45, 48, 49, 51: notice, structured products, early withdrawal, precious-metal accounts, medium-term notes as classifiers | S |
+| 38 | LiqV-FINMA Art. 56 Abs. 1: the five conditions for operative deposits as a predicate | S |
+| 39 | LiqV-FINMA Art. 64: netting of derivative flows per counterparty | S |
+| 40 | LiqV-FINMA Art. 65: rating-downgrade collateral (three notches) | S |
+| 41 | GwG Art. 6: the triggers of special clarification | S |
+| 42 | GwV-FINMA: the criteria of higher-risk business relationships and transactions | M |
+| 43 | GwG Art. 2a: politically exposed persons, including the 18-month rule for domestic PEPs | S |
+| 44 | GwG Art. 9b: termination of the relationship after the reporting period, counted with `Time.lean` | S |
+| 45 | GwV-FINMA: every franc threshold in one parameter table with its source | S |
+| 46 | FIDLEV: client segmentation details, information duties, key information document exemptions | L |
+| 47 | FIDLEG Art. 10–14 with FIDLEV: suitability at portfolio level | M |
+| 48 | FIDLEG Art. 74 ff.: ombuds offices, the duty to join | S |
+| 49 | FIDLEG Art. 53: prospectus review periods, counted with `Time.lean` | S |
+| 50 | FINIG and FINIV: portfolio managers and trustees, capital, insurance and organisation | M |
+| 51 | FINIG: securities firms, capital and categories | S |
+| 52 | KAG: fund types and who may invest in each | M |
+| 53 | KKV: risk diversification of real-estate funds and other funds | M |
+| 54 | KKV-FINMA: the technical rules of fund accounting that are numeric | M |
+| 55 | KAG Art. 118a ff.: the Limited Qualified Investor Fund | M |
+| 56 | FinfraG Art. 135: the minimum price of a mandatory offer | S |
+| 57 | FinfraV: the threshold of small financial counterparties as a rolling average | M |
+| 58 | FinfraG: trading venues and organised trading facilities, the duties by kind | M |
+| 59 | FinfraV-FINMA: the numeric rules it adds | M |
+| 60 | FinfraG Art. 41a–41c: the recognition rule for foreign trading venues, before and after the lapse of 2028 | S |
+| 61 | FINMAG Art. 33–35: profession bans, disgorgement, publication | S |
+| 62 | FINMA-GebV: the full fee schedule | M |
+| 63 | Thresholds as parameters (open item 60): the remaining ordinance figures as named parameter records with their source | M |
+| 64 | Delegation bounds (open item 62): prove that an ordinance figure stays within what its act allows | M |
+| 65 | One `Bank` record shared by the ERV, LiqV and BankV modules | M |
+| 66 | Distinct types for francs, basis points and counts, so that a rate cannot be added to an amount | M |
+| 67 | Pfandbriefgesetz and Pfandbriefverordnung (cited by ERV Art. 113 and the LiqV) | S |
+| 68 | Bucheffektengesetz, the parts on custody | S |
+| 69 | BIV-FINMA (bank insolvency) | S |
+| 70 | StGB Art. 305bis–305ter, the offences the GwG refers to | S |
+
+## B. The law ahead
+
+| # | Item | Size |
+|---|---|---|
+| 71 | A scheduled job that asks Fedlex for new future consolidations and opens an issue | M |
+| 72 | `consolidate.py`: repealed paragraphs, new articles and renumbering | M |
+| 73 | `consolidate.py`: build and check the French and Italian versions of 2029 too | S |
+| 74 | When Fedlex publishes a version that was built, compare the two and record the differences as a test of the builder | S |
+| 75 | An alternative world of 2029 in which the Federal Council extends FinfraG Art. 41a–41c | S |
+| 76 | Consultation drafts as a non-binding «proposed» step, kept apart from adopted law | L |
+| 77 | FINMA's announced circular revisions as dated steps | M |
+| 78 | Side-by-side text of each changed provision in the view of the law ahead | M |
+| 79 | A timeline per formalized provision: every version and its dates | M |
+| 80 | A check that every in-force theorem names the step whose text the module formalizes | S |
+| 81 | «Valid on»: given a date, the version of every act that applies | M |
+| 82 | Generated act structures indexed by date, one Lean value per act | L |
+| 83 | The ERV changes of 2027 mapped to the formalized rules whose parameters change | M |
+| 84 | The GwV-FINMA changes of 2027 beyond Art. 56 | S |
+| 85 | The FinfraV changes of 2027 | M |
+| 86 | The FINMA-GebV changes of 2027 in `FINMAG.Levy` | S |
+| 87 | Every worked example run under the parameters of each step, with the differences reported | M |
+| 88 | CI fails when a quotation of a formalized provision changes in a step until the module is updated | S |
+| 89 | Unchanged acts shared between steps instead of generated twice | S |
+| 90 | The lag between publication in the AS and the Fedlex consolidation, tracked | S |
+| 91 | Circulars 2013/7, 2015/2 and 2019/1: each margin number mapped to the provision that replaces it | L |
+| 92 | That concordance as data, used by the document checker | M |
+| 93 | BV Art. 127 of 2029 (AS 2026 212): its effect on the formalized provisions, recorded | S |
+| 94 | The dated steps as a calendar file (iCalendar) | S |
+| 95 | The view explains a built consolidation and links to the amending act | S |
+
+## C. Structural layer
+
+| # | Item | Size |
+|---|---|---|
+| 96 | Annexes in the generated structures (Ziffern), so that a module can cite «Anhang 2 Ziff. 14.1 LiqV» in its in-force theorem | M |
+| 97 | Annex rate tables extracted as typed data | M |
+| 98 | `LiqV.Outflows.rate` and `inflowRate` checked against the extracted tables of Anhänge 2 and 3 | S |
+| 99 | Citations into annexes resolved («Anhang 3 Ziff. 3.1 ERV») | M |
+| 100 | Citations of the Basel standards (LEX 30.28, CRE 36.131) resolved against a registry of their sections | M |
+| 101 | Citations of EU and foreign law as a class of their own | S |
+| 102 | Defined terms in the ordinances («im Folgenden:», definition articles) | M |
+| 103 | Term pairs across German, French and Italian | M |
+| 104 | Delegations no ordinance exercises | M |
+| 105 | Identical paragraphs across acts | S |
+| 106 | Amendment history per paragraph, not per article | M |
+| 107 | All consolidations since 2020, not the last three | M |
+| 108 | A typed path in the kernel instead of strings like `"2/c/1"` | M |
+| 109 | `allInForce` checks: faster kernel decision for long lists | S |
+| 110 | Deterministic key order in `docs/data/links.json` (the generator reorders it between runs) | S |
+| 111 | CI regenerates the generated files from a pinned XML snapshot and compares them | M |
+| 112 | The XML snapshot as a release asset with hashes | S |
+| 113 | A minimal published SR index (numbers, titles, abbreviations) | S |
+| 114 | Editorial corrections (Berichtigungen) detected and recorded | S |
+| 115 | Repealed acts kept as structures, for historical citations | M |
+| 116 | Footnote texts parsed into amendment events with their AS reference | S |
+| 117 | Marginal notes (Sachüberschriften) as part of the structure | S |
+| 118 | Cross-references inside annexes | S |
+| 119 | Lists that continue across paragraphs (Bst. after a sentence) parsed exactly | S |
+| 120 | A structural diff that recognizes moved and renumbered articles | M |
+
+## D. Findings in the law
+
+| # | Item | Size |
+|---|---|---|
+| 121 | LiqV-FINMA Art. 56: Abs. 3 cites «Anhang 1a Buchstabe A Ziffer 2 LiqV», Abs. 6 Bst. c «Anhang 1a Ziffer 2 LiqV» | S |
+| 122 | LiqV Anhang 2 Ziff. 3: no line for secured funding backed by category 1 or 2a assets with counterparties other than the SNB | S |
+| 123 | LiqV Anhang 2 Ziff. 14.1: whether the rate applies to the commitments or to the difference | S |
+| 124 | RVV-FINMA Art. 19 Abs. 4 Bst. b says «korrigierten Kernkapitals» where the rest of the article says «korrigierten anrechenbaren Kernkapitals» | S |
+| 125 | Spacing and hyphenation in the 2027 annexes («fällig werden den», «Wertpapierfinanzierungs-vehikeln»), checked against the official PDF | S |
+| 126 | Thresholds stated inconsistently («weniger als», «bis», «höchstens») for the same quantity across acts | M |
+| 127 | Amounts and percentages compared across German, French and Italian | M |
+| 128 | Ordinances of 2027 that still cite repealed circulars | S |
+| 129 | Severity ranking of findings and a triage view | S |
+| 130 | Findings that a later version fixed, closed automatically | M |
+| 131 | The same quantity with different values in two acts | M |
+| 132 | Margin numbers of the repealed circulars that no ordinance takes over | L |
+| 133 | Ordinance rules without a delegation that covers them | M |
+| 134 | Abbreviations used before they are introduced | S |
+| 135 | Deadlines in the 2027 texts that have already passed | S |
+| 136 | Second readings of the new findings (`data/verify/`) | S |
+| 137 | Findings in a form suited to the publishers' correction channels | S |
+| 138 | The findings explorer filtered by version and date | S |
+| 139 | Findings per act and year as a chart | S |
+| 140 | The «reading adopted» notes of the modules collected as findings of ambiguity | S |
+
+## E. The document checker
+
+| # | Item | Size |
+|---|---|---|
+| 141 | HTML and Markdown input | S |
+| 142 | PowerPoint and Excel input | M |
+| 143 | OCR for scanned PDFs, optional | M |
+| 144 | French and Italian citations («art. 5 al. 2 LBA») | M |
+| 145 | English citations («Art. 5 para. 2 AMLA») | M |
+| 146 | Circular margin numbers mapped to their successor provisions (with item 92) | M |
+| 147 | A suggested replacement when a citation fails | M |
+| 148 | Quoted text in a document checked against the provision | M |
+| 149 | An annotated copy of the document (comments in Word, notes in PDF) | M |
+| 150 | An HTML report with links to Fedlex | S |
+| 151 | A folder at once, with a summary | S |
+| 152 | Re-run on a document set when a new step appears | S |
+| 153 | Exit codes by severity, configurable | S |
+| 154 | A configuration file: ignore list, document date | S |
+| 155 | Citations checked against the law on the document's own date | M |
+| 156 | A browser version, so that a document never leaves the machine | L |
+| 157 | Precision and recall on a labelled set of invented documents | M |
+| 158 | Fuzz tests of the citation parser | S |
+| 159 | SR numbers («SR 952.02») recognized as act identifiers | S |
+| 160 | «aArt.» and «nArt.» recognized | S |
+| 161 | Citations of acts outside the project reported with their SR number | S |
+| 162 | Fedlex URLs and ELI identifiers in documents recognized | S |
+| 163 | Each finding linked to its page in the views | S |
+| 164 | Which provisions a document set relies on most | S |
+| 165 | Which documents of a set each step ahead affects | S |
+
+## F. Verification and proofs
+
+| # | Item | Size |
+|---|---|---|
+| 166 | CI runs the document-checker self-test and the upcoming consistency checks | S |
+| 167 | Random LCR reports compared between Lean and an independent Python implementation | M |
+| 168 | Test vectors for `LiqV.Outflows`, `ERV.LargeExposurePositions` and `ERV.Software` | M |
+| 169 | Netting by rank: `offsetFrom` proved maximal among all admissible assignments | M |
+| 170 | LCR monotonicity: more HQLA never breaks it, another outflow line never helps | S |
+| 171 | Inflows above 75 % of outflows proved irrelevant | S |
+| 172 | The class of a position in several classes proved independent of the order of the candidates | S |
+| 173 | Covered-bond and CCP values proved never to exceed nominal or book value | S |
+| 174 | Look-through: each asset assigned to exactly one counterparty | M |
+| 175 | The software deduction and the CET1 ratio of `ERV.Capital` proved consistent | S |
+| 176 | Mutation tests for the new modules (from 10 mutants to 30) | S |
+| 177 | Mutation tests for the Python tools | M |
+| 178 | A check that every definition has at least one worked example | S |
+| 179 | A register of every «reading adopted», each with its alternative | M |
+| 180 | Each alternative reading executable, with the cases where the results differ | M |
+| 181 | The rounding direction of each rule proved to be the cautious one where the docstring says so | S |
+| 182 | Quotations in French and Italian checked like the German ones | S |
+| 183 | A second implementation of selected calculators for differential tests | M |
+| 184 | A lint for unused hypotheses and unused definitions | S |
+| 185 | Slow theorems reported with their kernel time | S |
+| 186 | The toolchain pinned by hash in CI | S |
+| 187 | Golden numbers for the examples of the new modules | S |
+| 188 | Dates of entry into force checked against the AS publications | M |
+| 189 | Generated texts compared with a second rendering of Fedlex | M |
+| 190 | An independent review of the 2027 modules recorded in `data/verify/` | S |
+| 191 | Tests of the normalization of the quote checker | S |
+| 192 | Naming lint: every module has exactly one `*_provisions_in_force` theorem | S |
+| 193 | The interbank report of 2027 proved with the positions of the RVV-FINMA | S |
+| 194 | The new modules linked to their norms (`models` field), so that coverage counts them | S |
+| 195 | Coverage counts per act including the acts ahead | S |
+| 196 | A canary CI job on the next Lean release | S |
+| 197 | GitHub Actions pinned by commit hash | S |
+| 198 | Release tags signed | S |
+| 199 | `decide +kernel` replaced where a short proof is clearer | S |
+| 200 | A table in VERIFICATION.md of what could go wrong and which check catches it | S |
+
+## G. Command line and API
+
+| # | Item | Size |
+|---|---|---|
+| 201 | A CLI rule for an LCR report given as lines | S |
+| 202 | A CLI rule for a large-exposure position and its limit | S |
+| 203 | A CLI rule for the software deduction of 2029 | S |
+| 204 | A CLI rule for the deposit-protection payout | S |
+| 205 | A CLI rule for FIDLEG client segments | S |
+| 206 | A CLI rule for the GwG identification thresholds | S |
+| 207 | `--date`: the law of that date | M |
+| 208 | A published JSON schema for each rule | S |
+| 209 | Batch input as JSON lines | S |
+| 210 | An explain mode: the provisions applied, with their quotations and the readings adopted | M |
+| 211 | A local HTTP mode | S |
+| 212 | A thin Python wrapper | S |
+| 213 | The calculators compiled to WebAssembly, so that `docs/calc.js` need not duplicate them | L |
+| 214 | CSV input for LCR lines | M |
+| 215 | LCR classes mapped to the positions of the regulatory reporting form | M |
+| 216 | Error messages that name the missing input | S |
+| 217 | Versioned rules | S |
+| 218 | `api.html` searchable by article citation | S |
+| 219 | `api.json` with links to the source lines | S |
+| 220 | The library usable as a Lake dependency with stable namespaces | S |
+
+## H. Views and visualization
+
+| # | Item | Size |
+|---|---|---|
+| 221 | An LCR calculator with an editor for lines | M |
+| 222 | A large-exposure calculator with look-through | M |
+| 223 | A software-deduction calculator | S |
+| 224 | «What changes for a bank of category n» per step | M |
+| 225 | One timeline of all dated steps | S |
+| 226 | Built paragraphs marked in the diff viewer | S |
+| 227 | An interactive graph of delegations from act to ordinance | M |
+| 228 | Coverage per article as a heat map | S |
+| 229 | An accessibility review (keyboard, screen reader, contrast) | M |
+| 230 | A mobile layout | S |
+| 231 | The interface in German, French, Italian and English | M |
+| 232 | Permalinks for every view state | S |
+| 233 | Print styles | S |
+| 234 | Full-text search across all provisions, in the browser | M |
+| 235 | The Lean definition shown next to the provision | M |
+| 236 | The readings adopted shown in the provision view | S |
+| 237 | A narrated walkthrough of the tie of Art. 139b Abs. 3 (open item 95) | M |
+| 238 | Large JSON files loaded lazily | S |
+| 239 | Offline use (service worker) | S |
+| 240 | Charts rendered deterministically (pinned fonts) | S |
+| 241 | The video extended with the steps of 2027 and 2029 | S |
+| 242 | The composition of an example LCR as a chart | S |
+| 243 | Outflow classes of an example report as a flow diagram | S |
+| 244 | Explorer filter «formalized» | S |
+| 245 | Headless-browser test of every view in CI, failing on console errors | S |
+| 246 | FINMA's tasks over time: named by ordinance, circular or neither | S |
+| 247 | Theorem statements typeset in the views | S |
+| 248 | Each provision linked to its Fedlex ELI, per version | S |
+| 249 | Visual regression tests | M |
+| 250 | Dark-mode review of the new views | S |
+
+## I. Data and sources
+
+| # | Item | Size |
+|---|---|---|
+| 251 | `sources/` is at 4,2 MB of the 10 MB soft limit: a plan for compression or for keeping fewer versions | S |
+| 252 | Source texts stored compressed, extracted deterministically | S |
+| 253 | Provenance of every text file (URL, fetch date, hash) | S |
+| 254 | The SQLite file as a release asset | S |
+| 255 | A schema for the JSONL files | S |
+| 256 | Archived releases with a DOI | S |
+| 257 | `CITATION.cff` | S |
+| 258 | A note on the status of statute texts (not protected, Art. 5 URG) | S |
+| 259 | A data dictionary for `results/` | S |
+| 260 | The norms layer exported as annotated Akoma Ntoso | M |
+| 261 | An RDF export linked to the Fedlex ELI | M |
+| 262 | `fetch.py`: retries with backoff | S |
+| 263 | `fetch.py`: a warning when the Fedlex XML schema changes | S |
+| 264 | FINMA's consultations watched for new ordinances | S |
+| 265 | Past consolidations kept as compact deltas | M |
+
+## J. Languages
+
+| # | Item | Size |
+|---|---|---|
+| 266 | French quotations in the modules, next to the German | M |
+| 267 | Italian quotations | M |
+| 268 | The Romansh Constitution | S |
+| 269 | Links to Fedlex's unofficial English translations where they exist | S |
+| 270 | The language differences of the 2027 and 2029 acts as findings | S |
+| 271 | A glossary in German, French, Italian and English | M |
+| 272 | A language switch for quotations in the views | S |
+| 273 | The rate tables of the French and Italian annexes checked against the German | S |
+| 274 | A short README summary in German, French and Italian | S |
+| 275 | Abbreviations in all languages for the resolver (GwG, LBA, LRD) | S |
+
+## K. Documentation and contributors
+
+| # | Item | Size |
+|---|---|---|
+| 276 | A tutorial: formalizing one provision, from quotation to in-force theorem | M |
+| 277 | The style conventions (quotations, readings adopted, names) in CONTRIBUTING.md | S |
+| 278 | A diagram of the pipeline | S |
+| 279 | The Lean conventions (CHF, BasisPoints, rounding) explained | S |
+| 280 | What the project is not: no legal advice, no official text | S |
+| 281 | Each module ends with its open questions | S |
+| 282 | Issue templates: finding, correction, new provision | S |
+| 283 | Starter items for new contributors, taken from this plan | S |
+| 284 | Decision records for the larger choices (no Mathlib, built consolidations, reading order of PDFs) | S |
+| 285 | A one-command environment (container or Nix) | M |
+| 286 | The limits of built consolidations explained | S |
+| 287 | The changelog drafted from commit messages | S |
+| 288 | A status page per act: coverage, findings, steps ahead | M |
+| 289 | Worked cases across several acts, with invented parties | M |
+| 290 | A summary per module of what is proved, in plain language | M |
+
+## L. Engineering
+
+| # | Item | Size |
+|---|---|---|
+| 291 | `tools/upcoming.py` split into modules | S |
+| 292 | Type hints and a type checker for `tools/` | M |
+| 293 | Unit tests for the Python tools | M |
+| 294 | One Fedlex XML library shared by `generate.py`, `consolidate.py` and `compare.py` | M |
+| 295 | Build time tracked over commits | S |
+| 296 | Unneeded imports of generated modules removed | S |
+| 297 | A pre-commit hook running the quotation, golden and wording checks | S |
+| 298 | The pipeline run twice in CI, outputs compared (determinism) | S |
+| 299 | Release automation: tag, build, attach the data | S |
+| 300 | This plan reviewed every quarter, items marked as in the 100-item plan | S |

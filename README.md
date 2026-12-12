@@ -611,4 +611,5 @@ names Abs. 2bis yet.
 - [CORRECTIONS.md](CORRECTIONS.md): errors and their fixes;
 - [CONTRIBUTING.md](CONTRIBUTING.md): the layers and the review bar;
 - [CHANGELOG.md](CHANGELOG.md): versions;
-- [IMPROVEMENTS.md](IMPROVEMENTS.md): the status of the 100-item plan.
+- [IMPROVEMENTS.md](IMPROVEMENTS.md): the status of the 100-item plan;
+- [ROADMAP.md](ROADMAP.md): the 300-item plan that follows it.

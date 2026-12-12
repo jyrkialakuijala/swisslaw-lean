@@ -2,7 +2,7 @@
 
 The plan drew on two earlier formalizations of national law, one of the
 United States Code and one of Canadian federal law, and added interactive
-views. Each item is marked:
+views. The plan that follows it is [ROADMAP.md](ROADMAP.md). Each item is marked:
 
 - **done**;
 - **changed**: done differently, or dropped, with the reason;
