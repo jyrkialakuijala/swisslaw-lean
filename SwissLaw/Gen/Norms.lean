@@ -1209,6 +1209,15 @@ theorem BankG_overrides : badOverrides BankG.act BankGOverrides = [] := by decid
 
 /-- The rules of the BankV articles the meaning layer cites. -/
 def BankV : List ArticleNorms := [
+  { art := "2", norms := [
+      { path := "2", kind := .effect, quote := "Die Banken werden von der Eidgenössischen Finanzmarktaufsicht (FINMA) anhand folgender Kriterien in die Kategorien nach Anhang 3 eingeteilt:", modelled := true, models := ["SwissLaw.BankG.Category"] },
+      { path := "2/a", kind := .effect, quote := "Bilanzsumme;", modelled := true, models := ["SwissLaw.BankG.Category"] },
+      { path := "2/b", kind := .effect, quote := "verwaltete Vermögen;", modelled := true, models := ["SwissLaw.BankG.Category"] },
+      { path := "2/c", kind := .effect, quote := "privilegierte Einlagen;", modelled := true, models := ["SwissLaw.BankG.Category"] },
+      { path := "2/d", kind := .effect, quote := "Mindesteigenmittel.", modelled := true, models := ["SwissLaw.BankG.Category"] },
+      { path := "3", kind := .effect, quote := "Eine Bank wird ausgehend von der Kategorie 5 in die höchste Kategorie nach Anhang 3 eingeteilt, in der sie mindestens drei Schwellenwerte erreicht.", modelled := true, models := ["SwissLaw.BankG.Category"] },
+      { path := "4", kind := .power, quote := "Die FINMA kann in begründeten Einzelfällen von den Schwellenwerten abweichende Einteilungen vornehmen.", modelled := true, models := ["SwissLaw.BankG.Category"] },
+      { path := "5", kind := .duty, quote := "Das Eidgenössische Finanzdepartement prüft in Zusammenarbeit mit der FINMA mindestens jedes fünfte Jahr die Schwellenwerte für die Kriterien nach Absatz 2 Buchstaben a–c. Es orientiert sich dabei an …", modelled := false, models := [] }] },
   { art := "3", norms := [
       { path := "", kind := .exemption, quote := "Körperschaften und Anstalten des öffentlichen Rechts sowie Kassen, für die eine solche Körperschaft oder Anstalt vollumfänglich haftet, gelten nicht als Banken oder Personen nach Artikel 1b BankG, …", modelled := true, models := ["SwissLaw.BankG.Licence"] }] },
   { art := "4", norms := [
@@ -1336,8 +1345,8 @@ def BankV : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem BankV_covers : covers BankV.act BankV = true := by decide +kernel
 
-/-- 83 of the 103 entries are read by a formal model. -/
-theorem BankV_modelled : modelledCount BankV = 83 ∧ normCount BankV = 103 := by decide +kernel
+/-- 90 of the 111 entries are read by a formal model. -/
+theorem BankV_modelled : modelledCount BankV = 90 ∧ normCount BankV = 111 := by decide +kernel
 
 /-- Relations the BankV states between its provisions. -/
 def BankVOverrides : List Override := [

@@ -90,6 +90,14 @@
   "review": "not reviewed"
  },
  {
+  "module": "SwissLaw.BankG.Category",
+  "declaration": "(section: Aufsichtskategorie — Art. 2 Abs. 2–3 BankV, Anhang 3)",
+  "line": 11,
+  "provisions": [],
+  "reading": "Reading adopted: Art. 2 Abs. 3 says a bank is placed in the highest category «in der sie mindestens drei Schwellenwerte erreicht», while the table of Anhang 3 writes each threshold as «> 280» and so on. At exactly a threshold the two words differ; the table is followed, so a threshold is reached only when it is exceeded. The FINMA's power to depart from the thresholds in individual cases (Art. 2 Abs. 4) is not modelled.",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.BankG.DepositProtection",
   "declaration": "SwissLaw.BankG.foreignPots",
   "line": 99,

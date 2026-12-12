@@ -23,7 +23,7 @@
       "inForce": 446
     },
     "BankV": {
-      "modelled": 83,
+      "modelled": 90,
       "inForce": 440
     },
     "ERV": {
@@ -176,9 +176,9 @@
       "mechanicalOnly": 324
     },
     "BankV": {
-      "formalized": 83,
+      "formalized": 90,
       "readForFinding": 0,
-      "mechanicalOnly": 357
+      "mechanicalOnly": 350
     },
     "ERV": {
       "formalized": 150,

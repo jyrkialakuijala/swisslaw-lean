@@ -37,6 +37,7 @@ import SwissLaw.BV.Referendum
 import SwissLaw.BV.Revision
 import SwissLaw.BV.Transitional
 import SwissLaw.BV.RevisionRoutes
+import SwissLaw.BankG.Category
 import SwissLaw.BankG.DepositProtection
 import SwissLaw.BankG.Licence
 import SwissLaw.BankG.LicenceConditions
