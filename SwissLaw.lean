@@ -39,6 +39,7 @@ import SwissLaw.BV.Transitional
 import SwissLaw.BV.RevisionRoutes
 import SwissLaw.BankG.DepositProtection
 import SwissLaw.BankG.Licence
+import SwissLaw.BankG.LicenceConditions
 import SwissLaw.BankG.Secrecy
 import SwissLaw.BankG.Systemic
 import SwissLaw.ERV.Capital

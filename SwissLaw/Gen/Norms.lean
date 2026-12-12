@@ -998,6 +998,18 @@ def BankG : List ArticleNorms := [
       { path := "1/b", kind := .effect, quote := "bestellten Vertreter.", modelled := true, models := ["SwissLaw.BankG.Licence"] },
       { path := "2", kind := .power, quote := "Die FINMA erlässt die nötigen Weisungen. Sie kann insbesondere die Ausstattung der Geschäftsstellen mit einem angemessenen Dotationskapital und die Leistung von Sicherheiten verlangen.", modelled := false, models := [] },
       { path := "3", kind := .permission, quote := "Der Bundesrat ist befugt, auf der Grundlage gegenseitiger Anerkennung von gleichwertigen Regelungen der Banktätigkeiten und von gleichwertigen Massnahmen im Bereich der Bankenaufsicht Staatsverträge …", modelled := true, models := ["SwissLaw.BankG.Licence"] }] },
+  { art := "3", norms := [
+      { path := "1", kind := .prohibition, quote := "Die Bank bedarf zur Aufnahme der Geschäftstätigkeit einer Bewilligung der FINMA; sie darf nicht ins Handelsregister eingetragen werden, bevor diese Bewilligung erteilt ist.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Die Bewilligung wird erteilt, wenn:", modelled := true, models := ["SwissLaw.BankG.LicenceConditions"] },
+      { path := "2/a", kind := .effect, quote := "die Bank in ihren Statuten, Gesellschaftsverträgen und Reglementen den Geschäftskreis genau umschreibt und die ihrer Geschäftstätigkeit entsprechende Verwaltungsorganisation vorsieht; wo der …", modelled := true, models := ["SwissLaw.BankG.LicenceConditions"] },
+      { path := "2/b", kind := .effect, quote := "die Bank das vom Bundesrat festgelegte voll einbezahlte Mindestkapital ausweist;", modelled := true, models := ["SwissLaw.BankG.LicenceConditions"] },
+      { path := "2/c", kind := .effect, quote := "die mit der Verwaltung und Geschäftsführung der Bank betrauten Personen einen guten Ruf geniessen und Gewähr für eine einwandfreie Geschäftstätigkeit bieten;", modelled := true, models := ["SwissLaw.BankG.LicenceConditions"] },
+      { path := "2/cbis", kind := .permission, quote := "die natürlichen und juristischen Personen, welche direkt oder indirekt mit mindestens 10 Prozent des Kapitals oder der Stimmen an der Bank beteiligt sind oder deren Geschäftstätigkeit auf andere …", modelled := true, models := ["SwissLaw.BankG.LicenceConditions"] },
+      { path := "2/d", kind := .permission, quote := "die mit der Geschäftsführung der Bank betrauten Personen an einem Ort Wohnsitz haben, wo sie die Geschäftsführung tatsächlich und verantwortlich ausüben können.", modelled := true, models := ["SwissLaw.BankG.LicenceConditions"] },
+      { path := "3", kind := .prohibition, quote := "Die Bank hat der FINMA ihre Statuten, Gesellschaftsverträge und Reglemente einzureichen sowie alle späteren Änderungen daran anzuzeigen, soweit diese den Geschäftszweck, den Geschäftsbereich, das …", modelled := false, models := [] },
+      { path := "5", kind := .duty, quote := "Jede natürliche oder juristische Person hat der FINMA Meldung zu erstatten, bevor sie direkt oder indirekt eine qualifizierte Beteiligung nach Absatz 2 Buchstabe cbis an einer nach schweizerischem …", modelled := true, models := ["SwissLaw.BankG.LicenceConditions"] },
+      { path := "6", kind := .duty, quote := "Die Bank meldet die Personen, welche die Voraussetzungen nach Absatz 5 erfüllen, sobald sie davon Kenntnis erhält, mindestens jedoch einmal jährlich.", modelled := true, models := ["SwissLaw.BankG.LicenceConditions"] },
+      { path := "7", kind := .effect, quote := "Nach schweizerischem Recht organisierte Banken erstatten der FINMA Meldung, bevor sie im Ausland eine Tochtergesellschaft, eine Zweigniederlassung, eine Agentur oder eine Vertretung errichten.", modelled := false, models := [] }] },
   { art := "7", norms := [
       { path := "1", kind := .effect, quote := "Systemrelevante Banken sind Banken, Finanzgruppen und bankdominierte Finanzkonglomerate, deren Ausfall die Schweizer Volkswirtschaft und das schweizerische Finanzsystem erheblich schädigen würde.", modelled := true, models := ["SwissLaw.BankG.Systemic"] },
       { path := "2", kind := .effect, quote := "Die Bestimmungen dieses Abschnitts bezwecken, im Zusammenwirken mit den allgemein anwendbaren bankenrechtlichen Vorschriften die von systemrelevanten Banken ausgehenden Risiken für die Stabilität des …", modelled := false, models := [] }] },
@@ -1095,8 +1107,8 @@ def BankG : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem BankG_covers : covers BankG.act BankG = true := by decide +kernel
 
-/-- 68 of the 112 entries are read by a formal model. -/
-theorem BankG_modelled : modelledCount BankG = 68 ∧ normCount BankG = 112 := by decide +kernel
+/-- 76 of the 123 entries are read by a formal model. -/
+theorem BankG_modelled : modelledCount BankG = 76 ∧ normCount BankG = 123 := by decide +kernel
 
 /-- Relations the BankG states between its provisions. -/
 def BankGOverrides : List Override := [
@@ -1156,6 +1168,33 @@ def BankV : List ArticleNorms := [
       { path := "2/c/1", kind := .duty, quote := "er von der FINMA nicht beaufsichtigt wird, und", modelled := true, models := ["SwissLaw.BankG.Licence"] },
       { path := "2/c/2", kind := .duty, quote := "die Einlage nicht von der Einlagensicherung erfasst wird.", modelled := true, models := ["SwissLaw.BankG.Licence"] },
       { path := "4", kind := .power, quote := "Wird der Schwellenwert nach Absatz 2 Buchstabe a überschritten, so muss dies innerhalb von 10 Tagen der FINMA gemeldet und ihr innerhalb von 30 Tagen ein Bewilligungsgesuch nach den Vorschriften des …", modelled := true, models := ["SwissLaw.BankG.Licence"] }] },
+  { art := "10", norms := [
+      { path := "", kind := .duty, quote := "Die Bank muss tatsächlich von der Schweiz aus geleitet werden. Vorbehalten bleiben allgemeine Weisungen und Entscheide im Rahmen der Konzernüberwachung, sofern die Bank Teil einer im Finanzbereich …", modelled := true, models := ["SwissLaw.BankG.LicenceConditions"] }] },
+  { art := "11", norms := [
+      { path := "1", kind := .duty, quote := "Erfordert der Geschäftszweck oder der Geschäftsumfang ein besonderes Organ für die Oberleitung, Aufsicht und Kontrolle, so muss dieses mindestens drei Mitglieder umfassen.", modelled := true, models := ["SwissLaw.BankG.LicenceConditions"] },
+      { path := "2", kind := .permission, quote := "Kein Mitglied des für die Oberleitung, Aufsicht und Kontrolle verantwortlichen Organs einer Bank darf dem Organ angehören, das mit der Geschäftsführung betraut ist.", modelled := true, models := ["SwissLaw.BankG.LicenceConditions"] },
+      { path := "3", kind := .power, quote := "Die FINMA kann in besonderen Fällen einer Bank eine Ausnahme bewilligen und diese an Bedingungen knüpfen.", modelled := false, models := [] }] },
+  { art := "12", norms := [
+      { path := "1", kind := .power, quote := "Die Bank sorgt für eine wirksame betriebsinterne Trennung von Kreditgeschäft, Handel, Vermögensverwaltung und Abwicklung. Die FINMA kann in begründeten Einzelfällen Ausnahmen gestatten oder die …", modelled := true, models := ["SwissLaw.BankG.LicenceConditions"] },
+      { path := "2", kind := .duty, quote := "Die Bank regelt die Grundzüge des Risikomanagements sowie die Zuständigkeit und das Verfahren für die Bewilligung von mit Risiko verbundenen Geschäften in einem Reglement oder in internen …", modelled := false, models := [] },
+      { path := "2bis", kind := .power, quote := "Die Bank stellt auf Stufe Einzelinstitut und Gruppe sicher, dass neue Verträge oder Änderungen an bestehenden Verträgen, die ausländischem Recht unterstehen oder einen ausländischen Gerichtsstand …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Die interne Dokumentation der Bank über die Beschlussfassung und Überwachung der mit Risiko verbundenen Geschäfte ist so auszugestalten, dass sie der Prüfgesellschaft erlaubt, sich ein zuverlässiges …", modelled := false, models := [] },
+      { path := "4", kind := .power, quote := "Die Bank sorgt für ein wirksames internes Kontrollsystem. Sie bestellt insbesondere eine von der Geschäftsführung unabhängige interne Revision. Die FINMA kann in begründeten Einzelfällen eine Bank …", modelled := true, models := ["SwissLaw.BankG.LicenceConditions"] },
+      { path := "5", kind := .power, quote := "Die FINMA regelt die Anforderungen an die Offenlegung von Informationen über die Organisation und die Risiken, insbesondere über das Risikomanagement und die Vergütungen.", modelled := false, models := [] }] },
+  { art := "13", norms := [
+      { path := "1", kind := .procedure, quote := "Die Bank hat der FINMA innert 60 Tagen nach Abschluss des Geschäftsjahres eine Aufstellung der an ihr qualifiziert Beteiligten einzureichen.", modelled := true, models := ["SwissLaw.BankG.LicenceConditions"] },
+      { path := "2", kind := .effect, quote := "Die Aufstellung enthält Angaben über die Identität und die Beteiligungsquote aller am Abschlusstag qualifiziert Beteiligten sowie allfällige Veränderungen gegenüber dem Vorjahr.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Über vorher nicht gemeldete Beteiligte sind zusätzlich die Angaben und Unterlagen nach Artikel 8 beizufügen.", modelled := false, models := [] }] },
+  { art := "15", norms := [
+      { path := "1", kind := .duty, quote := "Das Mindestkapital beträgt 10 Millionen Franken. Es muss voll einbezahlt sein.", modelled := true, models := ["SwissLaw.BankG.LicenceConditions"] },
+      { path := "2", kind := .effect, quote := "Bei Sacheinlagegründungen ist der Wert der eingebrachten Aktiven und der Umfang der Passiven durch eine zugelassene Prüfgesellschaft zu überprüfen.", modelled := false, models := [] }] },
+  { art := "16", norms := [
+      { path := "1", kind := .power, quote := "Wird ein Unternehmen in eine Bank umgewandelt, so darf das voll einbezahlte Kapital weniger als 10 Millionen Franken betragen, wenn das harte Kernkapital nach Artikel 21 ERV in Berücksichtigung der …", modelled := true, models := ["SwissLaw.BankG.LicenceConditions"] },
+      { path := "2", kind := .effect, quote := "Auf Sacheinlagen ist Artikel 15 Absatz 2 sinngemäss anwendbar.", modelled := false, models := [] }] },
+  { art := "17", norms := [
+      { path := "a", kind := .effect, quote := "eine Bank einer zentralen Organisation angeschlossen ist, die deren Verpflichtungen garantiert;", modelled := true, models := ["SwissLaw.BankG.LicenceConditions"] },
+      { path := "b", kind := .effect, quote := "die zentrale Organisation nach Buchstabe a und die ihr angeschlossenen Banken die Vorschriften über die Eigenmittel und die Risikoverteilung auf konsolidierter Basis erfüllen; und", modelled := true, models := ["SwissLaw.BankG.LicenceConditions"] },
+      { path := "c", kind := .permission, quote := "die Leitung der zentralen Organisation nach Buchstabe a den angeschlossenen Banken verbindliche Weisungen erteilen kann.", modelled := true, models := ["SwissLaw.BankG.LicenceConditions"] }] },
   { art := "42a", norms := [
       { path := "1", kind := .fiction, quote := "Folgende Ansprüche von Einlegerinnen und Einlegern nach Artikel 42c gelten als privilegiert Einlagen:", modelled := true, models := ["SwissLaw.BankG.DepositProtection"] },
       { path := "1/a", kind := .fiction, quote := "Forderungen gegenüber einer Bank, die:", modelled := true, models := ["SwissLaw.BankG.DepositProtection"] },
@@ -1211,8 +1250,8 @@ def BankV : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem BankV_covers : covers BankV.act BankV = true := by decide +kernel
 
-/-- 72 of the 83 entries are read by a formal model. -/
-theorem BankV_modelled : modelledCount BankV = 72 ∧ normCount BankV = 83 := by decide +kernel
+/-- 83 of the 103 entries are read by a formal model. -/
+theorem BankV_modelled : modelledCount BankV = 83 ∧ normCount BankV = 103 := by decide +kernel
 
 /-- Relations the BankV states between its provisions. -/
 def BankVOverrides : List Override := [

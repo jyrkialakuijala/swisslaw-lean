@@ -19,11 +19,11 @@
       "inForce": 335
     },
     "BankG": {
-      "modelled": 68,
+      "modelled": 76,
       "inForce": 446
     },
     "BankV": {
-      "modelled": 72,
+      "modelled": 83,
       "inForce": 440
     },
     "ERV": {
@@ -171,14 +171,14 @@
       "mechanicalOnly": 287
     },
     "BankG": {
-      "formalized": 68,
+      "formalized": 76,
       "readForFinding": 1,
-      "mechanicalOnly": 377
+      "mechanicalOnly": 369
     },
     "BankV": {
-      "formalized": 72,
+      "formalized": 83,
       "readForFinding": 0,
-      "mechanicalOnly": 368
+      "mechanicalOnly": 357
     },
     "ERV": {
       "formalized": 150,

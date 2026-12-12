@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Licence conditions** (`SwissLaw.BankG.LicenceConditions`, ROADMAP 8–9). Art. 3 Abs. 2 BankG with Art. 10–17 BankV as a checklist that names the conditions an application fails; the CHF 10 million of Art. 15 BankV and the CET1 route of Art. 16. The qualified participation (10 %) and the notification duty of Art. 3 Abs. 5 when a holding crosses 10, 20, 33 or 50 % in either direction (proved symmetric).
+
 **Fundamental rights** (`SwissLaw.BV.FundamentalRights`, ROADMAP 1–2). The
 rights of Art. 7–34 BV as a catalogue with their bearers and whether a legal
 person can invoke them (a reading, marked as such); a theorem ties the
