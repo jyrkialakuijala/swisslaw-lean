@@ -1872,7 +1872,7 @@ def formalizedERV : List (String × String) := [("4b", ""), ("5", "1"), ("5", "2
 theorem formalizedERV_gone : formalizedERV.filter (fun c => !SwissLaw.Gen.Upcoming.ERV.act.inForce c.1 c.2) = [] := by decide +kernel
 
 /-- The provisions of the FINMA-GebV the hand-written modules formalize, in force before 2027-01-01. -/
-def formalizedFINMA_GebV : List (String × String) := [("8", "2"), ("8", "3"), ("8", "4"), ("8", "5"), ("9", ""), ("19a", "1"), ("19e", ""), ("20", "1"), ("20", "1bis"), ("24", "1"), ("28", ""), ("31a", ""), ("13", "2"), ("13", "3"), ("16", "1/b/1"), ("16", "1/b/2"), ("16", "1/b/3")]
+def formalizedFINMA_GebV : List (String × String) := [("8", "2"), ("8", "3"), ("8", "4"), ("8", "5"), ("9", ""), ("19a", "1"), ("19e", ""), ("20", "1"), ("20", "1bis"), ("24", "1"), ("28", ""), ("31a", ""), ("13", "2"), ("13", "3"), ("16", "1/b/1"), ("16", "1/b/2"), ("16", "1/b/3"), ("3", "1/a"), ("3", "1/abis"), ("3", "1/aquater"), ("3", "1/aquinquies"), ("3", "1/b"), ("3", "1/c"), ("3", "1/d"), ("3", "1/e")]
 
 /-- Those that are not in force in the FINMA-GebV of 2027-01-01: exactly these. -/
 theorem formalizedFINMA_GebV_gone : formalizedFINMA_GebV.filter (fun c => !SwissLaw.Gen.Upcoming.FINMA_GebV.act.inForce c.1 c.2) = [] := by decide +kernel

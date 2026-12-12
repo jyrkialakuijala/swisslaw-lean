@@ -186,6 +186,9 @@ def run_step(k, step, ns, base, then, moved, all_steps, src_texts, manifest, bui
             cross_new.append(key + (f,))
             rows.append(("cross", site.split(":")[0], site, text, tgt, target, sub, f_now.get(key, "absent"), f))
     cross_fixed = [key + (f,) for key, f in f_now.items() if f and key in f27 and not f27[key]]
+    # Faults that go because the citation itself changes or goes: the citing provision now
+    # cites something else (an amendment correcting it) or is repealed.
+    cross_gone = [key + (f,) for key, f in f_now.items() if f and key not in f27]
 
     # 3. FINMA's circulars that stay in force. ---------------------------------------------
     repealed = {c["id"]: c for c in step.get("repealedCirculars", [])}
@@ -411,6 +414,7 @@ def run_step(k, step, ns, base, then, moved, all_steps, src_texts, manifest, bui
                     for ab in moved_sorted],
         "crossNew": [dict(zip(["act", "site", "text", "art", "path", "fault"], x)) for x in cross_new],
         "crossFixed": [dict(zip(["act", "site", "text", "art", "path", "fault"], x)) for x in cross_fixed],
+        "crossGone": [dict(zip(["act", "site", "text", "art", "path", "fault"], x)) for x in cross_gone],
         "circularsRepealed": repealed_out,
         "circularsNew": circ_new,
         "formalizedGone": formal_gone,
@@ -433,7 +437,7 @@ def run_step(k, step, ns, base, then, moved, all_steps, src_texts, manifest, bui
         w.writerows(rows)
     print(f"upcoming {date} (against {label}): {len(moved)} acts change or enter into force; "
           f"{sum(len(v[1]) for v in internal.values())} internal faults in them; "
-          f"{len(cross_new)} cross-act citations newly fail ({n_cross} fail in all), {len(cross_fixed)} resolve again; "
+          f"{len(cross_new)} cross-act citations newly fail ({n_cross} fail in all), {len(cross_fixed)} resolve again, {len(cross_gone)} go with the citation; "
           f"{len(circ_new)} circular citations newly fail; {len(formal_gone)} formalized provisions repealed, "
           f"{len(formal_changed)} reworded ({sum(x['formalizedAhead'] for x in formal_changed)} formalized ahead), "
           f"{len(quotes_changed)} quotations change; tasks {tally(cl_now)} → {tally(cl27)}")

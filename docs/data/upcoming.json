@@ -113,6 +113,24 @@
  ],
  "crossNew": [],
  "crossFixed": [],
+ "crossGone": [
+  {
+   "act": "FINMAG",
+   "site": "FINMA-GebV:3/1/a",
+   "text": "Art. 15 Abs. 2 Bst. a",
+   "art": "15",
+   "path": "2/a",
+   "fault": "repealed"
+  },
+  {
+   "act": "FINMAG",
+   "site": "FINMA-GebV:3/1/abis",
+   "text": "Art. 15 Abs. 2 Bst. a",
+   "art": "15",
+   "path": "2/a",
+   "fault": "repealed"
+  }
+ ],
  "circularsRepealed": [
   {
    "id": "2013/07",
@@ -186,6 +204,20 @@
    "art": "115",
    "path": "3",
    "module": "SwissLaw/ERV/Changes2027.lean",
+   "formalizedAhead": true
+  },
+  {
+   "act": "FINMA-GebV",
+   "art": "3",
+   "path": "1/a",
+   "module": "SwissLaw/FINMAG/Levy.lean",
+   "formalizedAhead": true
+  },
+  {
+   "act": "FINMA-GebV",
+   "art": "3",
+   "path": "1/abis",
+   "module": "SwissLaw/FINMAG/Levy.lean",
    "formalizedAhead": true
   },
   {
@@ -588,7 +620,9 @@
     "art": "3",
     "kind": "reworded",
     "heading": "Kostenaufteilung",
-    "models": [],
+    "models": [
+     "SwissLaw.FINMAG.Levy"
+    ],
     "before": "Die FINMA ordnet ihre Kosten so weit als möglich folgenden Aufsichtsbereichen direkt zu: dem Bereich der Grossbanken und der mit ihnen als Finanzgruppe verbundenen Gesellschaften (Art. 15 Abs. 2 Bst. a FINMAG); dem Bereich der übrigen Banken und Wertpapierhäuser (Art. 15 Abs. 2 Bst. a FINMAG); … dem Bereich der Handelsplätze und der Handelssysteme für Distributed Ledger Technology-Effekten (DLT-Handelssysteme) (Art. 15 Abs. 2 Bst. ater FINMAG); dem Bereich der zentralen Gegenparteien, Zentralverwahrer, Transaktionsregister und Zahlungssysteme (Art. 15 Abs. 2 Bst. ater FINMAG); dem Bereich der Personen nach Artikel 1b des Bankengesetzes vom 8. November 1934 (BankG); dem Bereich der kollektiven Kapitalanlagen (Art. 15 Abs. 2 Bst. abis und b FINMAG); dem Bereich der Versicherungsunternehmen (Art. 15 Abs. 2 Bst. c FINMAG); dem Bereich der ungebundenen Versicherungsvermittlerinnen und Versicherungsvermittler (Art. 15 Abs. 2 Bst. c FINMAG); dem Bereich der Selbstregulierungsorganisationen (Art. 15 Abs. 2 Bst. d FINMAG); und … … dem Bereich der Aufsichtsorganisationen nach dem 3. Titel des FINMAG (Art. 15 Abs. 2 Bst. e FINMAG). Sie teilt die Strukturkosten im Verhältnis der direkt zugeordneten Kosten auf die Aufsichtsbereiche auf.",
     "after": "Die FINMA ordnet ihre Kosten so weit als möglich folgenden Aufsichtsbereichen direkt zu: dem Bereich der Grossbanken und der mit ihnen als Finanzgruppe verbundenen Gesellschaften (Art. 15 Abs. 2 Bst. abis FINMAG); dem Bereich der übrigen Banken und Wertpapierhäuser (Art. 15 Abs. 2 Bst. abis FINMAG); … dem Bereich der Handelsplätze und der Handelssysteme für Distributed Ledger Technology-Effekten (DLT-Handelssysteme) (Art. 15 Abs. 2 Bst. ater FINMAG); dem Bereich der zentralen Gegenparteien, Zentralverwahrer, Transaktionsregister und Zahlungssysteme (Art. 15 Abs. 2 Bst. ater FINMAG); dem Bereich der Personen nach Artikel 1b des Bankengesetzes vom 8. November 1934 (BankG); dem Bereich der kollektiven Kapitalanlagen (Art. 15 Abs. 2 Bst. abis und b FINMAG); dem Bereich der Versicherungsunternehmen (Art. 15 Abs. 2 Bst. c FINMAG); dem Bereich der ungebundenen Versicherungsvermittlerinnen und Versicherungsvermittler (Art. 15 Abs. 2 Bst. c FINMAG); dem Bereich der Selbstregulierungsorganisationen (Art. 15 Abs. 2 Bst. d FINMAG); und … … dem Bereich der Aufsichtsorganisationen nach dem 3. Titel des FINMAG (Art. 15 Abs. 2 Bst. e FINMAG). Sie teilt die Strukturkosten im Verhältnis der direkt zugeordneten Kosten auf die Aufsichtsbereiche auf."
    }
@@ -967,6 +1001,40 @@
    [
     "9",
     ""
+   ]
+  ],
+  "FINMA-GebV": [
+   [
+    "3",
+    "1/a"
+   ],
+   [
+    "3",
+    "1/abis"
+   ],
+   [
+    "3",
+    "1/aquater"
+   ],
+   [
+    "3",
+    "1/aquinquies"
+   ],
+   [
+    "3",
+    "1/b"
+   ],
+   [
+    "3",
+    "1/c"
+   ],
+   [
+    "3",
+    "1/d"
+   ],
+   [
+    "3",
+    "1/e"
    ]
   ],
   "FinfraV": [
@@ -1508,6 +1576,12 @@
    "module": "SwissLaw/ERV/SystemicTable.lean",
    "line": 136,
    "quote": "Bei einem Gesamtengagement von bis zu 1341 Milliarden Franken"
+  },
+  {
+   "act": "FINMA-GebV",
+   "module": "SwissLaw/FINMAG/Levy.lean",
+   "line": 92,
+   "quote": "(Art. 15 Abs. 2 Bst. a FINMAG)"
   },
   {
    "act": "FinfraV",

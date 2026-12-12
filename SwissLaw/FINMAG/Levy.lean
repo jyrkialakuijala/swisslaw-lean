@@ -1,5 +1,8 @@
 import SwissLaw.Money
 import SwissLaw.Gen.FINMA_GebV
+import SwissLaw.Gen.FINMAG
+import SwissLaw.Gen.Upcoming.FINMA_GebV
+import SwissLaw.Gen.Upcoming.FINMAG
 
 /-!
 # Gebühren und Aufsichtsabgabe der FINMA — FINMA-GebV
@@ -80,5 +83,47 @@ theorem levy_provisions_in_force :
     SwissLaw.Gen.FINMA_GebV.act.allInForce
       [("8", "4"), ("9", ""), ("13", "2"), ("13", "3"), ("16", "1/b/1"), ("16", "1/b/2"), ("16", "1/b/3")] = true := by
   decide +kernel
+
+/-! ## The supervisory areas and their criteria (Art. 3 Abs. 1 FINMA-GebV), in force and 2027
+
+ROADMAP 86. Art. 3 Abs. 1 assigns FINMA's costs to supervisory areas and names
+for each the letter of Art. 15 Abs. 2 FINMAG whose criteria measure its levy.
+In force, the big banks and the other banks and securities firms point to
+«(Art. 15 Abs. 2 Bst. a FINMAG)», a letter the FINMAG in force has repealed
+(its Bst. a is «…»): two findings. From 1 January 2027 both point to Bst. abis,
+«Für die Beaufsichtigten nach Artikel 1a des Bankengesetzes vom 8. November
+1934, nach Artikel 2 Absatz 1 Buchstabe e des Finanzinstitutsgesetzes vom 15.
+Juni 2018 und nach dem Pfandbriefgesetz vom 25. Juni 1930 sind Bilanzsumme und
+Effektenumsatz massgebend». -/
+
+/-- The supervisory areas of Art. 3 Abs. 1 FINMA-GebV with the letters of Art. 15
+Abs. 2 FINMAG they name: (letter of Art. 3 Abs. 1, letters of Art. 15 Abs. 2). -/
+def areaCriteria (year2027 : Bool) : List (String × List String) :=
+  [("1/a", [if year2027 then "abis" else "a"]), ("1/abis", [if year2027 then "abis" else "a"]),
+   ("1/aquater", ["ater"]), ("1/aquinquies", ["ater"]), ("1/b", ["abis", "b"]),
+   ("1/c", ["c"]), ("1/d", ["c"]), ("1/e", ["d"])]
+
+/-- The letters an area points to that the FINMAG of the same date has in force. -/
+def unresolved (finmag : SwissLaw.Fedlex.Act) (year2027 : Bool) : List (String × String) :=
+  (areaCriteria year2027).foldr (fun (area, ls) acc =>
+    (ls.filter (fun l => !finmag.inForce "15" ("2/" ++ l))).map (area, ·) ++ acc) []
+
+/-- In force, Bst. a and abis of Art. 3 Abs. 1 point to a repealed letter; in 2027
+every area points to a letter in force. -/
+theorem criteria_resolve :
+    unresolved SwissLaw.Gen.FINMAG.act false = [("1/a", "a"), ("1/abis", "a")] ∧
+    unresolved SwissLaw.Gen.Upcoming.FINMAG.act true = [] := by
+  constructor <;> decide +kernel
+
+/-- The areas Art. 3 Abs. 1 lists are in force in both versions of the GebV. -/
+theorem areas_in_force :
+    SwissLaw.Gen.FINMA_GebV.act.allInForce
+      [("3", "1/a"), ("3", "1/abis"), ("3", "1/aquater"), ("3", "1/aquinquies"), ("3", "1/b"),
+       ("3", "1/c"), ("3", "1/d"), ("3", "1/e")] = true ∧
+    SwissLaw.Gen.Upcoming.FINMA_GebV.act.allInForce
+      [("3", "1/a"), ("3", "1/abis"), ("3", "1/aquater"), ("3", "1/aquinquies"), ("3", "1/b"),
+       ("3", "1/c"), ("3", "1/d"), ("3", "1/e")] = true ∧
+    (areaCriteria false).map (·.1) = (areaCriteria true).map (·.1) := by
+  refine ⟨?_, ?_, ?_⟩ <;> decide +kernel
 
 end SwissLaw.FINMAG.Levy

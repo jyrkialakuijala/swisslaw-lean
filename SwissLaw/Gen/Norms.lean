@@ -4029,6 +4029,19 @@ theorem FinfraV_FINMA_overrides : badOverrides FinfraV_FINMA.act FinfraV_FINMAOv
 
 /-- The rules of the FINMA-GebV articles the meaning layer cites. -/
 def FINMA_GebV : List ArticleNorms := [
+  { art := "3", norms := [
+      { path := "1", kind := .power, quote := "Die FINMA ordnet ihre Kosten so weit als möglich folgenden Aufsichtsbereichen direkt zu:", modelled := true, models := ["SwissLaw.FINMAG.Levy"] },
+      { path := "1/a", kind := .power, quote := "dem Bereich der Grossbanken und der mit ihnen als Finanzgruppe verbundenen Gesellschaften (Art. 15 Abs. 2 Bst. a FINMAG);", modelled := true, models := ["SwissLaw.FINMAG.Levy"] },
+      { path := "1/abis", kind := .power, quote := "dem Bereich der übrigen Banken und Wertpapierhäuser (Art. 15 Abs. 2 Bst. a FINMAG);", modelled := true, models := ["SwissLaw.FINMAG.Levy"] },
+      { path := "1/aquater", kind := .power, quote := "dem Bereich der Handelsplätze und der Handelssysteme für Distributed Ledger Technology-Effekten (DLT-Handelssysteme) (Art. 15 Abs. 2 Bst. ater FINMAG);", modelled := true, models := ["SwissLaw.FINMAG.Levy"] },
+      { path := "1/aquinquies", kind := .power, quote := "dem Bereich der zentralen Gegenparteien, Zentralverwahrer, Transaktionsregister und Zahlungssysteme (Art. 15 Abs. 2 Bst. ater FINMAG);", modelled := true, models := ["SwissLaw.FINMAG.Levy"] },
+      { path := "1/asexies", kind := .power, quote := "dem Bereich der Personen nach Artikel 1b des Bankengesetzes vom 8. November 1934 (BankG);", modelled := false, models := [] },
+      { path := "1/b", kind := .power, quote := "dem Bereich der kollektiven Kapitalanlagen (Art. 15 Abs. 2 Bst. abis und b FINMAG);", modelled := true, models := ["SwissLaw.FINMAG.Levy"] },
+      { path := "1/c", kind := .power, quote := "dem Bereich der Versicherungsunternehmen (Art. 15 Abs. 2 Bst. c FINMAG);", modelled := true, models := ["SwissLaw.FINMAG.Levy"] },
+      { path := "1/d", kind := .power, quote := "dem Bereich der ungebundenen Versicherungsvermittlerinnen und Versicherungsvermittler (Art. 15 Abs. 2 Bst. c FINMAG);", modelled := true, models := ["SwissLaw.FINMAG.Levy"] },
+      { path := "1/e", kind := .power, quote := "dem Bereich der Selbstregulierungsorganisationen (Art. 15 Abs. 2 Bst. d FINMAG); und", modelled := true, models := ["SwissLaw.FINMAG.Levy"] },
+      { path := "1/h", kind := .power, quote := "dem Bereich der Aufsichtsorganisationen nach dem 3. Titel des FINMAG (Art. 15 Abs. 2 Bst. e FINMAG).", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Sie teilt die Strukturkosten im Verhältnis der direkt zugeordneten Kosten auf die Aufsichtsbereiche auf.", modelled := false, models := [] }] },
   { art := "8", norms := [
       { path := "1", kind := .effect, quote := "Für die Gebührenbemessung gelten die Ansätze im Anhang.", modelled := false, models := [] },
       { path := "2", kind := .effect, quote := "Ist im Anhang ein Rahmen festgelegt, so setzt die FINMA die konkret zu bezahlende Gebühr innerhalb des Rahmens anhand des durchschnittlichen Zeitaufwandes für gleichartige Verrichtungen und der …", modelled := true, models := ["SwissLaw.FINMAG.FeeSchedule"] },
@@ -4124,8 +4137,8 @@ def FINMA_GebV : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem FINMA_GebV_covers : covers FINMA_GebV.act FINMA_GebV = true := by decide +kernel
 
-/-- 59 of the 80 entries are read by a formal model. -/
-theorem FINMA_GebV_modelled : modelledCount FINMA_GebV = 59 ∧ normCount FINMA_GebV = 80 := by decide +kernel
+/-- 68 of the 92 entries are read by a formal model. -/
+theorem FINMA_GebV_modelled : modelledCount FINMA_GebV = 68 ∧ normCount FINMA_GebV = 92 := by decide +kernel
 
 /-- Relations the FINMA-PersV states between its provisions. -/
 def FINMA_PersVOverrides : List Override := [

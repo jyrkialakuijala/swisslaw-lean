@@ -832,6 +832,8 @@ async function main() {
       const lang = Object.entries(u.languages.summary).flatMap(([a, v]) => Object.entries(v).filter(([, x]) => x.differences).map(([l, x]) => `${a} ${l === "FRA" ? "French" : "Italian"}: ${x.differences}`));
       const items = [
         [u.crossNew.length, `citations between the acts that resolve in ${before} and will not`, u.crossNew.map((x) => `${x.site} «${x.text}» → Art. ${x.art} ${x.path} ${x.act}`)],
+        [(u.crossFixed || []).length + (u.crossGone || []).length, `citations between the acts that fail in ${before} and will not: they resolve, or the amendment rewrites or removes them`,
+          [...(u.crossFixed || []), ...(u.crossGone || [])].map((x) => `${x.site} «${x.text}» → Art. ${x.art} ${x.path} ${x.act} (${x.fault})`)],
         [u.circularsNew.length, "citations in the circulars that stay in force that will no longer resolve", u.circularsNew.map((x) => `FINMA-RS ${x.circular}, ${x.at}: «${x.text}» ${x.act}`)],
         [u.formalizedGone.length, "formalized provisions that will be repealed", u.formalizedGone.map((x) => `Art. ${x.art} ${x.path} ${x.act} (${x.module})`)],
         [u.formalizedChanged.length, "formalized provisions that will be reworded; see below", []],

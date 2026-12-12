@@ -5,6 +5,8 @@ formalizedChanged,SwissLaw/ERV/Changes2027.lean,,,ERV,72a,1,,ahead
 formalizedChanged,SwissLaw/ERV/Changes2027.lean,,,ERV,100,5,,ahead
 formalizedChanged,SwissLaw/ERV/Changes2027.lean,,,ERV,100,6,,ahead
 formalizedChanged,SwissLaw/ERV/Changes2027.lean,,,ERV,115,3,,ahead
+formalizedChanged,SwissLaw/FINMAG/Levy.lean,,,FINMA-GebV,3,1/a,,ahead
+formalizedChanged,SwissLaw/FINMAG/Levy.lean,,,FINMA-GebV,3,1/abis,,ahead
 formalizedChanged,SwissLaw/FinfraG/RepositoryAccess.lean,,,FinfraV,62,1/f,,ahead
 formalizedChanged,SwissLaw/GwG/DueDiligence.lean,,,GwV-FINMA,56,2,,ahead
 formalizedChanged,SwissLaw/GwG/FinmaChanges2027.lean,,,GwV-FINMA,10,3,,notYet
@@ -31,6 +33,7 @@ quotation,SwissLaw/ERV/SystemicTable.lean,124,über 1341 Milliarden Franken,ERV,
 quotation,SwissLaw/ERV/SystemicTable.lean,134,< 1341 Mrd. CHF,ERV,,,,changed
 quotation,SwissLaw/ERV/SystemicTable.lean,135,über 1341 Milliarden Franken,ERV,,,,changed
 quotation,SwissLaw/ERV/SystemicTable.lean,136,Bei einem Gesamtengagement von bis zu 1341 Milliarden Franken,ERV,,,,changed
+quotation,SwissLaw/FINMAG/Levy.lean,92,(Art. 15 Abs. 2 Bst. a FINMAG),FINMA-GebV,,,,changed
 quotation,SwissLaw/FinfraG/RepositoryAccess.lean,10,"der Elektrizitätskommission: zu Transaktionsdaten über Derivatgeschäfte, deren Basiswert Strom ist",FinfraV,,,,changed
 quotation,SwissLaw/GwG/DueDiligence.lean,216,"Wird die Gesellschaft nicht von den Personen nach Absatz 1 kontrolliert, so muss der Finanzintermediär von der Vertragspartei eine schriftliche Erklärung darüber einholen, wer die Gesellschaft auf and",GwV-FINMA,,,,changed
 quotation,SwissLaw/GwG/FinmaChanges2027.lean,18,je nach Umständen,GwV-FINMA,,,,changed

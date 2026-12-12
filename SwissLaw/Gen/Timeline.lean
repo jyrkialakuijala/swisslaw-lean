@@ -844,6 +844,14 @@ def entries : List Entry := [
   ⟨"FINMA-GebV", "20", "1bis", ⟨2024, 3, 1⟩, ⟨2024, 3, 1⟩, false, none, [⟨2013, 1, 1⟩, ⟨2020, 1, 1⟩, ⟨2023, 1, 1⟩, ⟨2024, 3, 1⟩]⟩,
   ⟨"FINMA-GebV", "24", "1", ⟨2024, 3, 1⟩, ⟨2024, 1, 1⟩, false, none, [⟨2024, 1, 1⟩]⟩,
   ⟨"FINMA-GebV", "28", "", ⟨2024, 3, 1⟩, ⟨2009, 1, 1⟩, true, none, [⟨2009, 1, 1⟩]⟩,
+  ⟨"FINMA-GebV", "3", "1/a", ⟨2024, 3, 1⟩, ⟨2021, 8, 1⟩, true, some ⟨2027, 1, 1⟩, [⟨2011, 1, 1⟩, ⟨2015, 1, 1⟩, ⟨2016, 1, 1⟩, ⟨2019, 1, 1⟩, ⟨2020, 1, 1⟩, ⟨2021, 8, 1⟩, ⟨2027, 1, 1⟩]⟩,
+  ⟨"FINMA-GebV", "3", "1/abis", ⟨2024, 3, 1⟩, ⟨2021, 8, 1⟩, true, some ⟨2027, 1, 1⟩, [⟨2011, 1, 1⟩, ⟨2015, 1, 1⟩, ⟨2016, 1, 1⟩, ⟨2019, 1, 1⟩, ⟨2020, 1, 1⟩, ⟨2021, 8, 1⟩, ⟨2027, 1, 1⟩]⟩,
+  ⟨"FINMA-GebV", "3", "1/aquater", ⟨2024, 3, 1⟩, ⟨2021, 8, 1⟩, true, none, [⟨2011, 1, 1⟩, ⟨2015, 1, 1⟩, ⟨2016, 1, 1⟩, ⟨2019, 1, 1⟩, ⟨2020, 1, 1⟩, ⟨2021, 8, 1⟩]⟩,
+  ⟨"FINMA-GebV", "3", "1/aquinquies", ⟨2024, 3, 1⟩, ⟨2021, 8, 1⟩, true, none, [⟨2011, 1, 1⟩, ⟨2015, 1, 1⟩, ⟨2016, 1, 1⟩, ⟨2019, 1, 1⟩, ⟨2020, 1, 1⟩, ⟨2021, 8, 1⟩]⟩,
+  ⟨"FINMA-GebV", "3", "1/b", ⟨2024, 3, 1⟩, ⟨2021, 8, 1⟩, true, none, [⟨2011, 1, 1⟩, ⟨2015, 1, 1⟩, ⟨2016, 1, 1⟩, ⟨2019, 1, 1⟩, ⟨2020, 1, 1⟩, ⟨2021, 8, 1⟩]⟩,
+  ⟨"FINMA-GebV", "3", "1/c", ⟨2024, 3, 1⟩, ⟨2021, 8, 1⟩, true, none, [⟨2011, 1, 1⟩, ⟨2015, 1, 1⟩, ⟨2016, 1, 1⟩, ⟨2019, 1, 1⟩, ⟨2020, 1, 1⟩, ⟨2021, 8, 1⟩]⟩,
+  ⟨"FINMA-GebV", "3", "1/d", ⟨2024, 3, 1⟩, ⟨2021, 8, 1⟩, true, none, [⟨2011, 1, 1⟩, ⟨2015, 1, 1⟩, ⟨2016, 1, 1⟩, ⟨2019, 1, 1⟩, ⟨2020, 1, 1⟩, ⟨2021, 8, 1⟩]⟩,
+  ⟨"FINMA-GebV", "3", "1/e", ⟨2024, 3, 1⟩, ⟨2021, 8, 1⟩, true, none, [⟨2011, 1, 1⟩, ⟨2015, 1, 1⟩, ⟨2016, 1, 1⟩, ⟨2019, 1, 1⟩, ⟨2020, 1, 1⟩, ⟨2021, 8, 1⟩]⟩,
   ⟨"FINMA-GebV", "31a", "", ⟨2024, 3, 1⟩, ⟨2021, 8, 1⟩, true, none, []⟩,
   ⟨"FINMA-GebV", "8", "2", ⟨2024, 3, 1⟩, ⟨2016, 1, 1⟩, true, none, [⟨2016, 1, 1⟩, ⟨2023, 1, 1⟩]⟩,
   ⟨"FINMA-GebV", "8", "3", ⟨2024, 3, 1⟩, ⟨2023, 1, 1⟩, false, none, [⟨2016, 1, 1⟩, ⟨2023, 1, 1⟩]⟩,
@@ -1355,8 +1363,8 @@ version in force, and the next change comes after it. -/
 theorem well_dated : entries.all (fun e => sorted e.changes && decide (e.since ≤ e.version) &&
     (match e.next with | some n => decide (e.version < n) | none => true)) = true := by decide +kernel
 
-/-- 1314 formalized provisions. -/
-theorem count : entries.length = 1314 := by decide +kernel
+/-- 1322 formalized provisions. -/
+theorem count : entries.length = 1322 := by decide +kernel
 
 /-- The entries whose wording changes on a day. -/
 def changingOn (d : Date) : List Entry := entries.filter (fun e => e.next == some d)

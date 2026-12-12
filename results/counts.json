@@ -103,7 +103,7 @@
       "inForce": 58
     },
     "FINMA-GebV": {
-      "modelled": 59,
+      "modelled": 68,
       "inForce": 190
     },
     "FINMA-PV": {
@@ -292,9 +292,9 @@
       "mechanicalOnly": 58
     },
     "FINMA-GebV": {
-      "formalized": 59,
+      "formalized": 68,
       "readForFinding": 0,
-      "mechanicalOnly": 131
+      "mechanicalOnly": 122
     },
     "FINMA-PV": {
       "formalized": 0,
@@ -401,8 +401,8 @@
     "crossNew": 0,
     "circularsNew": 0,
     "formalizedGone": 1,
-    "formalizedChanged": 16,
-    "formalizedChangedAhead": 13,
+    "formalizedChanged": 18,
+    "formalizedChangedAhead": 15,
     "tasks": {
       "clauses": 144,
       "namedByOrdinance": 90,
