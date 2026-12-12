@@ -168,9 +168,22 @@ def bounds(words, lang):
     for key, phrase in q.items():
         i = words.find(phrase)
         before = words[max(0, i - 40):i]
+        after = words[i + len(phrase):i + len(phrase) + 20]
+        if lang != "DE":
+            # «de 3000 francs au plus»: in French and Italian the bound may follow the amount.
+            post = [(kind, m) for kind in ("max", "min")
+                    for m in [re.match(r"\s*(?:" + BOUND[lang][kind] + r")\b", after, re.I)] if m]
+            if post:
+                kind, m = post[0]
+                out[key] = (kind, phrase + " " + m.group(0).strip())
+                continue
         best = None   # the bound word nearest to the amount decides
         for kind in ("max", "min"):
             for m in re.finditer(r"\b(?:" + BOUND[lang][kind] + r")\b(?=(?:\s+\S+){0,3}\s*$)", before, re.I):
+                # «30 francs au moins et de 3000 francs»: a bound word right after another
+                # amount belongs to that amount.
+                if lang != "DE" and re.search(r"(?:\d|francs?|franchi|franco|%|cent[o]?)\s*$", before[:m.start()], re.I):
+                    continue
                 if best is None or m.start() > best[1]:
                     best = (kind, m.start())
         if best:

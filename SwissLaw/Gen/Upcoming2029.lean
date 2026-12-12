@@ -18,6 +18,8 @@ open SwissLaw.Fedlex
 
 /-- Citations of the BV of 2029-01-01 in the acts. -/
 def intoBV : List Ref := [
+  { site := "StGB:66d/2", text := "Artikel 25 Absätze 2 und 3", art := "25", path := "2", artIdx := 26, subIdx := some 1 },
+  { site := "StGB:66d/2", text := "Artikel 25 Absätze 2 und 3", art := "25", path := "3", artIdx := 26, subIdx := some 2 },
   { site := "FINMAG:Ingress", text := "Artikel 95 und 98", art := "95", path := "", artIdx := 109, subIdx := none },
   { site := "FINMAG:Ingress", text := "Artikel 95 und 98", art := "98", path := "", artIdx := 112, subIdx := none },
   { site := "GwG:Ingress", text := "Artikel 95 und 98", art := "95", path := "", artIdx := 109, subIdx := none },
@@ -36,7 +38,9 @@ def intoBV : List Ref := [
   { site := "FinfraG:Ingress", text := "Artikel 95 und 98 Absätze 1 und 2", art := "98", path := "1", artIdx := 112, subIdx := some 0 },
   { site := "FinfraG:Ingress", text := "Artikel 95 und 98 Absätze 1 und 2", art := "98", path := "2", artIdx := 112, subIdx := some 1 },
   { site := "BEG:Ingress", text := "Artikel 98 Absatz 1 und 122 Absatz 1", art := "98", path := "1", artIdx := 112, subIdx := some 0 },
-  { site := "BEG:Ingress", text := "Artikel 98 Absatz 1 und 122 Absatz 1", art := "122", path := "1", artIdx := 146, subIdx := some 0 }
+  { site := "BEG:Ingress", text := "Artikel 98 Absatz 1 und 122 Absatz 1", art := "122", path := "1", artIdx := 146, subIdx := some 0 },
+  { site := "StGB:Ingress", text := "Artikel 123 Absätze 1 und 3", art := "123", path := "1", artIdx := 147, subIdx := some 0 },
+  { site := "StGB:Ingress", text := "Artikel 123 Absätze 1 und 3", art := "123", path := "3", artIdx := 147, subIdx := some 2 }
 ]
 
 /-- The ones that will not resolve: exactly these. -/

@@ -115,6 +115,7 @@ import SwissLaw.LiqV.Nsfr
 import SwissLaw.LiqV.OperativeDerivatives
 import SwissLaw.LiqV.Outflows
 import SwissLaw.OffV.Disclosure
+import SwissLaw.Penal.MoneyLaundering
 import SwissLaw.Penal.Table
 import SwissLaw.Params
 import SwissLaw.DelegationBounds

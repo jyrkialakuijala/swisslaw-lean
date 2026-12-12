@@ -82,7 +82,7 @@ Python, the golden numbers and the mutation test. How to regenerate the structur
 the folder (`python3 -m http.server -d docs`) or publish it with GitHub Pages
 from `/docs`.
 
-- **Explore the acts.** For each of the 40 acts, the page shows its articles
+- **Explore the acts.** For each of the 41 acts, the page shows its articles
   and their subdivisions, the citations each article makes and receives, and
   the citation faults, with a link to the text on Fedlex. Deep links take the
   form `index.html#FINMAG/59`.
@@ -98,7 +98,7 @@ on the same inputs. CI fails if the vectors are stale or if a single case
 disagrees.
 
 [`docs/views.html`](docs/views.html) holds the views:
-- the citation graph between the 40 acts;
+- the citation graph between the 41 acts;
 - a treemap of each act coloured by formal coverage, with a table per act;
 - the findings by act, family and basis, as counts or rate per 1 000 subdivisions;
 - a word-level diff viewer between consolidated versions, which marks the
@@ -395,7 +395,7 @@ Consolidated versions as listed by Fedlex on 9 December 2026. The data is in
 [results/swisslaw.sqlite](results/swisslaw.sqlite); see
 [results/SCHEMA.md](results/SCHEMA.md).
 
-| Act | SR | Version | Articles | Subdivisions | Internal citations | Failing | Citations of other acts | into the 40 acts |
+| Act | SR | Version | Articles | Subdivisions | Internal citations | Failing | Citations of other acts | into the 41 acts |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | BV | 101 | 2026-03-08 | 232 | 834 | 40 | 0 | 4 | 0 |
 | FINMAG | 956.1 | 2025-04-01 | 82 | 321 | 40 | 2 | 28 | 10 |
@@ -437,17 +437,18 @@ Consolidated versions as listed by Fedlex on 9 December 2026. The data is in
 | PfG | 211.423.4 | 2023-01-01 | 55 | 67 | 15 | 0 | 13 | 7 |
 | PfV | 211.423.41 | 2025-01-01 | 30 | 128 | 1 | 0 | 19 | 1 |
 | BEG | 957.1 | 2026-10-01 | 40 | 166 | 12 | 0 | 15 | 5 |
-| **All** | | | **3,333** | **13,448** | **1,870** | **2** | **1,976** | **1,406** |
+| StGB | 311.0 | 2026-11-01 | 514 | 1,289 | 512 | 3 | 115 | 3 |
+| **All** | | | **3,847** | **14,737** | **2,384** | **5** | **2,092** | **1,483** |
 
 The other-act citations break down as follows:
 
 | Citations of other acts | Count |
 | --- | ---: |
-| all | 1,976 |
-| act identified | 1,893 |
-| into the 40 acts, checked in `Gen.CrossRefs` | 1,406 |
+| all | 2,092 |
+| act identified | 1,988 |
+| into the 41 acts, checked in `Gen.CrossRefs` | 1,483 |
 
-The ordinances name 1,390 delegation norms in their preambles and basis
+The ordinances name 1,392 delegation norms in their preambles and basis
 lines. Six do not resolve: the KKV basis lines of Art. 36, 40, 85 and 133
 cite KAG provisions repealed or reworded before 2020, and the KKV-FINMA
 ingress cites an Art. 128 Abs. 2 KAG that does not exist.
@@ -468,6 +469,7 @@ ingress cites an Art. 128 Abs. 2 KAG that does not exist.
 | `SwissLaw.Units` | francs, basis points and counts as distinct types at the boundary: only meaningful operations, a rate plus an amount does not elaborate (`#check_failure`), each typed operation proved equal to the `Nat` one of `Money`, and typed input to the shared bank record |
 | `SwissLaw.PfG.Pfandbrief` | PfG Art. 2, 4, 10, 25, 26, 34 and PfV Art. 14b, 15, 18: authorisation of a central and the membership right (more than 60 % domestic mortgage claims), the fifty-fold leverage limit with the ordinance's equity, the lending ceilings of Art. 34 with the 15 % deductions of PfV Art. 15, member cover (110 %, 115 %, 108 %) and non-member cover (105 %) |
 | `SwissLaw.BEG.Custody` | BEG Art. 9, 11, 11a, 14, 15, 17, 19, 22: securities available per class with delivery claims counted at most eight days, segregation at home and abroad, foreign sub-custody consent, the right of use, and in liquidation the shortfall filled from the custodian's own holdings and then borne pro rata with replacement claims |
+| `SwissLaw.Penal.MoneyLaundering` | StGB Art. 10, 102, 103, 305bis, 305ter: the predicate offence (felony or qualified tax offence above 300 000 francs per tax period, double criminality abroad), the five predicate offences among the 52 sanction clauses of the financial market acts, laundering of laundering only in a serious case, corporate liability independent of a natural person |
 | `SwissLaw.BV.*` | Art. 1, 4, 7–34, 36, 54–135, 136–145, 148–159, 165, 175–176, 192–197: cantons, the federal competences by kind (with the deciding words), the fundamental rights as a catalogue (bearer, legal persons) and the conditions of Art. 36 for restricting them, the debt brake, the composition of the Federal Council and the rotation of its presidency, the dated transitional provisions as deadlines, the referendum classification in closed form, political rights, majorities, the Federal Assembly, referendums, revision and its routes, logic findings |
 | `SwissLaw.BankG.Licence` | BankG Art. 1–2, BankV Art. 3–6: licence classification, the 20 depositors and the fintech limit of CHF 100 million |
 | `SwissLaw.BankG.LicenceConditions` | BankG Art. 3, BankV Art. 10–17: the licence conditions as a checklist naming each failed condition, the minimum capital (also on conversion), the notification thresholds of 10, 20, 33 and 50 % |

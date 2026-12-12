@@ -4748,4 +4748,60 @@ def BEGOverrides : List Override := [
 /-- The overrides of the BEG whose target is not a provision in force: exactly these. -/
 theorem BEG_overrides : badOverrides BEG.act BEGOverrides = [] := by decide +kernel
 
+/-- The rules of the StGB articles the meaning layer cites. -/
+def StGB : List ArticleNorms := [
+  { art := "10", norms := [
+      { path := "1", kind := .effect, quote := "Dieses Gesetz unterscheidet die Verbrechen von den Vergehen nach der Schwere der Strafen, mit der die Taten bedroht sind.", modelled := false, models := [] },
+      { path := "2", kind := .penalty, quote := "Verbrechen sind Taten, die mit Freiheitsstrafe von mehr als drei Jahren bedroht sind.", modelled := true, models := ["SwissLaw.Penal.MoneyLaundering"] },
+      { path := "3", kind := .penalty, quote := "Vergehen sind Taten, die mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bedroht sind.", modelled := true, models := ["SwissLaw.Penal.MoneyLaundering"] }] },
+  { art := "102", norms := [
+      { path := "1", kind := .penalty, quote := "Wird in einem Unternehmen in Ausübung geschäftlicher Verrichtung im Rahmen des Unternehmenszwecks ein Verbrechen oder Vergehen begangen und kann diese Tat wegen mangelhafter Organisation des …", modelled := true, models := ["SwissLaw.Penal.MoneyLaundering"] },
+      { path := "2", kind := .penalty, quote := "Handelt es sich dabei um eine Straftat nach den Artikeln 260ter, 260quinquies, 305bis, 322ter, 322quinquies, 322septies Absatz 1 oder 322octies, so wird das Unternehmen unabhängig von der …", modelled := true, models := ["SwissLaw.Penal.MoneyLaundering"] },
+      { path := "3", kind := .effect, quote := "Das Gericht bemisst die Busse insbesondere nach der Schwere der Tat und der Schwere des Organisationsmangels und des angerichteten Schadens sowie nach der wirtschaftlichen Leistungsfähigkeit des …", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Als Unternehmen im Sinne dieses Titels gelten:", modelled := false, models := [] },
+      { path := "4/a", kind := .effect, quote := "juristische Personen des Privatrechts;", modelled := false, models := [] },
+      { path := "4/b", kind := .effect, quote := "juristische Personen des öffentlichen Rechts mit Ausnahme der Gebietskörperschaften;", modelled := false, models := [] },
+      { path := "4/c", kind := .effect, quote := "Gesellschaften;", modelled := false, models := [] },
+      { path := "4/d", kind := .effect, quote := "Einzelfirmen.", modelled := false, models := [] }] },
+  { art := "103", norms := [
+      { path := "", kind := .penalty, quote := "Übertretungen sind Taten, die mit Busse bedroht sind.", modelled := true, models := ["SwissLaw.Penal.MoneyLaundering"] }] },
+  { art := "305bis", norms := [
+      { path := "1", kind := .penalty, quote := "Wer eine Handlung vornimmt, die geeignet ist, die Ermittlung der Herkunft, die Auffindung oder die Einziehung von Vermögenswerten zu vereiteln, die, wie er weiss oder annehmen muss, aus einem …", modelled := true, models := ["SwissLaw.Penal.MoneyLaundering"] },
+      { path := "1bis", kind := .effect, quote := "", modelled := true, models := ["SwissLaw.Penal.MoneyLaundering"] },
+      { path := "2", kind := .penalty, quote := "In schweren Fällen ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe.Ein schwerer Fall liegt insbesondere vor, wenn der Täter:", modelled := true, models := ["SwissLaw.Penal.MoneyLaundering"] },
+      { path := "2/a", kind := .penalty, quote := "als Mitglied einer kriminellen oder terroristischen Organisation (Art. 260ter) handelt;", modelled := true, models := ["SwissLaw.Penal.MoneyLaundering"] },
+      { path := "2/b", kind := .penalty, quote := "als Mitglied einer Bande handelt, die sich zur fortgesetzten Ausübung der Geldwäscherei zusammengefunden hat;", modelled := true, models := ["SwissLaw.Penal.MoneyLaundering"] },
+      { path := "2/c", kind := .penalty, quote := "durch gewerbsmässige Geldwäscherei einen grossen Umsatz oder einen erheblichen Gewinn erzielt.", modelled := true, models := ["SwissLaw.Penal.MoneyLaundering"] },
+      { path := "3", kind := .penalty, quote := "Der Täter wird auch bestraft, wenn die Haupttat im Ausland begangen wurde und diese auch am Begehungsort strafbar ist.", modelled := true, models := ["SwissLaw.Penal.MoneyLaundering"] }] },
+  { art := "305ter", norms := [
+      { path := "1", kind := .penalty, quote := "Wer berufsmässig fremde Vermögenswerte annimmt, aufbewahrt, anlegen oder übertragen hilft und es unterlässt, mit der nach den Umständen gebotenen Sorgfalt die Identität des wirtschaftlich …", modelled := true, models := ["SwissLaw.Penal.MoneyLaundering"] },
+      { path := "2", kind := .right, quote := "Die von Absatz 1 erfassten Personen sind berechtigt, der Meldestelle für Geldwäscherei im Bundesamt für Polizei Wahrnehmungen zu melden, die darauf schliessen lassen, dass Vermögenswerte aus einem …", modelled := true, models := ["SwissLaw.Penal.MoneyLaundering"] }] }
+]
+
+/-- Every subdivision in force of these articles has exactly one entry. -/
+theorem StGB_covers : covers StGB.act StGB = true := by decide +kernel
+
+/-- 14 of the 21 entries are read by a formal model. -/
+theorem StGB_modelled : modelledCount StGB = 14 ∧ normCount StGB = 21 := by decide +kernel
+
+/-- Relations the StGB states between its provisions. -/
+def StGBOverrides : List Override := [
+  { site := "46/1", kind := .appliesByAnalogy, art := "49", path := "" },
+  { site := "66a/1/d", kind := .together, art := "139", path := "" },
+  { site := "66a/1/d", kind := .together, art := "186", path := "" },
+  { site := "90/2bis", kind := .appliesByAnalogy, art := "77a", path := "2" },
+  { site := "90/2bis", kind := .appliesByAnalogy, art := "77a", path := "3" },
+  { site := "90/3", kind := .appliesByAnalogy, art := "81", path := "" },
+  { site := "90/3", kind := .appliesByAnalogy, art := "83", path := "" },
+  { site := "90/4", kind := .appliesByAnalogy, art := "84", path := "" },
+  { site := "90/4bis", kind := .appliesByAnalogy, art := "75a", path := "" },
+  { site := "90/5", kind := .appliesByAnalogy, art := "85", path := "" },
+  { site := "106/5", kind := .appliesByAnalogy, art := "35", path := "" },
+  { site := "106/5", kind := .appliesByAnalogy, art := "36", path := "2" },
+  { site := "374/3", kind := .reserves, art := "73", path := "" }
+]
+
+/-- The overrides of the StGB whose target is not a provision in force: exactly these. -/
+theorem StGB_overrides : badOverrides StGB.act StGBOverrides = [] := by decide +kernel
+
 end SwissLaw.Gen.Norms

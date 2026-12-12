@@ -1,0 +1,15 @@
+{
+ "about": "Subdivisions the statute has but the Fedlex Akoma Ntoso markup does not mark up. tools/generate.py adds them to the parsed structure, so that citations of them are checked rather than reported as faults. Each entry was checked against the text (sources/).",
+ "StGB": [
+  {"art": "305bis", "after": "1", "add": "1bis",
+   "reason": "Ziff. 1bis («Als qualifiziertes Steuervergehen gelten …») is in the text but inside the markup of Ziff. 1; cited by Art. 305ter Abs. 2."},
+  {"art": "187", "after": "1", "add": "1bis",
+   "reason": "Ziff. 1bis («Hat das Kind das 12. Altersjahr noch nicht vollendet …») is in the text but not marked up; cited by Art. 66a Abs. 1 Bst. h and Art. 101 Abs. 1 Bst. e."},
+  {"art": "179bis", "after": "", "add": "1",
+   "reason": "The article has unnumbered paragraphs, marked up as one; its first paragraph is cited as «Absatz 1» by Art. 179bis itself and Art. 179quinquies Abs. 1."},
+  {"art": "179ter", "after": "", "add": "1",
+   "reason": "The article has unnumbered paragraphs, marked up as one; its first paragraph is cited as «Absatz 1» by Art. 179ter itself and Art. 179quinquies Abs. 1."},
+  {"art": "322septies", "after": "", "add": "1",
+   "reason": "The article has unnumbered paragraphs (active and passive bribery of foreign officials), marked up as one; the first is cited as «Absatz 1» by Art. 102 Abs. 2."}
+ ]
+}

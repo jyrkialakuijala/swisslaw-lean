@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Money laundering** (`SwissLaw.Penal.MoneyLaundering`, ROADMAP 70). The StGB is among the acts (41 in all); the penal table's categories are now proved against StGB Art. 10 and 103. The generator stops a top-level Ziffer list at a number the article does not have, reads «−» as a range, and takes subdivisions missing from the Fedlex markup from `data/markup-supplements.json`; the language check reads French and Italian bounds placed after the amount. New generated findings: StGB Art. 66 Abs. 2, 172ter Abs. 2 and 333 Abs. 3 cite repealed provisions; the Italian Art. 349g still cites the data protection act of 1992.
+
 **Bank insolvency** (`SwissLaw.BankG.Insolvency`, ROADMAP 69). The roadmap named BIV-FINMA; it was replaced in 2025 by InsV-FINMA, which this module formalizes. Proved that the Art. 39 waterfall conserves the proceeds and that creditors receive anything only once every estate obligation is paid in full.
 
 **Custody of intermediated securities** (`SwissLaw.BEG.Custody`, ROADMAP 68). Proved that no client receives more than its holding and that the custodian's own holdings, where they cover the gap, make every client whole.

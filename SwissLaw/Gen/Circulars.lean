@@ -1226,4 +1226,13 @@ def intoAVO_FINMA : List Ref := [
 /-- The citations of the AVO-FINMA in FINMA's circulars that do not resolve: exactly these. -/
 theorem intoAVO_FINMA_faults : faults AVO_FINMA.act intoAVO_FINMA = [("FINMA-RS 2017/05:Rz 45", "Art. 5b", .noArticle), ("FINMA-RS 2017/05:Rz 65", "Art. 5a", .noArticle), ("FINMA-RS 2017/05:Rz 66", "Art. 5a", .noArticle)] := by decide +kernel
 
+/-- Citations of the StGB in FINMA's circulars. -/
+def intoStGB : List Ref := [
+  { site := "FINMA-RS 2011/01:Rz 114", text := "Art. 321", art := "321", path := "", artIdx := 405, subIdx := none },
+  { site := "FINMA-RS 2011/01:Rz 115", text := "Art. 321", art := "321", path := "", artIdx := 405, subIdx := none }
+]
+
+/-- The citations of the StGB in FINMA's circulars that do not resolve: exactly these. -/
+theorem intoStGB_faults : faults StGB.act intoStGB = [] := by decide +kernel
+
 end SwissLaw.Gen.Circulars

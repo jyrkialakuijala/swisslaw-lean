@@ -124,7 +124,8 @@
 {"act": "BankG", "site": "37d", "text": "Artikel 16", "art": "16", "path": "", "fault": null}
 {"act": "BankG", "site": "37gter/1", "text": "Artikel 2bis Absatz 1", "art": "2bis", "path": "1", "fault": null}
 {"act": "BankG", "site": "37h/1", "text": "Artikel 37a Absatz 1", "art": "37a", "path": "1", "fault": null}
-{"act": "BankG", "site": "37h/3/a", "text": "Artikel 26 Absatz 1 Buchstaben e", "art": "26", "path": "1/e", "fault": null}
+{"act": "BankG", "site": "37h/3/a", "text": "Artikel 26 Absatz 1 Buchstaben e−h", "art": "26", "path": "1/e", "fault": null}
+{"act": "BankG", "site": "37h/3/a", "text": "Artikel 26 Absatz 1 Buchstaben e−h", "art": "26", "path": "1/h", "fault": null}
 {"act": "BankG", "site": "37h/3/d", "text": "Artikel 37j", "art": "37j", "path": "", "fault": null}
 {"act": "BankG", "site": "37h/4/d", "text": "Artikel 37a Absatz 1", "art": "37a", "path": "1", "fault": null}
 {"act": "BankG", "site": "37i/1", "text": "Artikel 26 Absatz 1 Buchstaben e–h", "art": "26", "path": "1/e", "fault": null}
@@ -349,7 +350,8 @@
 {"act": "ERV", "site": "72e/2", "text": "Artikel 72c Absatz 1 Buchstaben b–f", "art": "72c", "path": "1/b", "fault": null}
 {"act": "ERV", "site": "72e/2", "text": "Artikel 72c Absatz 1 Buchstaben b–f", "art": "72c", "path": "1/f", "fault": null}
 {"act": "ERV", "site": "72e/2", "text": "Artikel 72c Absatz 5 Buchstabe a", "art": "72c", "path": "5/a", "fault": null}
-{"act": "ERV", "site": "72e/3", "text": "Artikel 72c Absatz 1 Buchstaben b", "art": "72c", "path": "1/b", "fault": null}
+{"act": "ERV", "site": "72e/3", "text": "Artikel 72c Absatz 1 Buchstaben b−f", "art": "72c", "path": "1/b", "fault": null}
+{"act": "ERV", "site": "72e/3", "text": "Artikel 72c Absatz 1 Buchstaben b−f", "art": "72c", "path": "1/f", "fault": null}
 {"act": "ERV", "site": "72e/4", "text": "Artikel 72c Absatz 5 Buchstabe a", "art": "72c", "path": "5/a", "fault": null}
 {"act": "ERV", "site": "72f/1", "text": "Art. 61", "art": "61", "path": "", "fault": null}
 {"act": "ERV", "site": "72f/1", "text": "Artikel 72a Absatz 3", "art": "72a", "path": "3", "fault": null}
@@ -1868,3 +1870,515 @@
 {"act": "BEG", "site": "29/1", "text": "Artikel 24, 25 oder 26", "art": "26", "path": "", "fault": null}
 {"act": "BEG", "site": "29/5", "text": "Artikel 28", "art": "28", "path": "", "fault": null}
 {"act": "BEG", "site": "30/2", "text": "Artikel 25 Absatz 1", "art": "25", "path": "1", "fault": null}
+{"act": "StGB", "site": "4/1", "text": "Art. 265–278", "art": "265", "path": "", "fault": null}
+{"act": "StGB", "site": "4/1", "text": "Art. 265–278", "art": "278", "path": "", "fault": null}
+{"act": "StGB", "site": "5/1/a", "text": "Art. 182", "art": "182", "path": "", "fault": null}
+{"act": "StGB", "site": "5/1/a", "text": "Art. 189 Abs. 2 und 3", "art": "189", "path": "2", "fault": null}
+{"act": "StGB", "site": "5/1/a", "text": "Art. 189 Abs. 2 und 3", "art": "189", "path": "3", "fault": null}
+{"act": "StGB", "site": "5/1/a", "text": "Art. 190 Abs. 2 und 3", "art": "190", "path": "2", "fault": null}
+{"act": "StGB", "site": "5/1/a", "text": "Art. 190 Abs. 2 und 3", "art": "190", "path": "3", "fault": null}
+{"act": "StGB", "site": "5/1/a", "text": "Art. 191", "art": "191", "path": "", "fault": null}
+{"act": "StGB", "site": "5/1/a", "text": "Art. 195", "art": "195", "path": "", "fault": null}
+{"act": "StGB", "site": "5/1/abis", "text": "Art. 188", "art": "188", "path": "", "fault": null}
+{"act": "StGB", "site": "5/1/abis", "text": "Art. 196", "art": "196", "path": "", "fault": null}
+{"act": "StGB", "site": "5/1/b", "text": "Art. 187", "art": "187", "path": "", "fault": null}
+{"act": "StGB", "site": "5/1/c", "text": "Art. 197 Abs. 3 und 4", "art": "197", "path": "3", "fault": null}
+{"act": "StGB", "site": "5/1/c", "text": "Art. 197 Abs. 3 und 4", "art": "197", "path": "4", "fault": null}
+{"act": "StGB", "site": "7/1", "text": "Artikel 4, 5 oder 6", "art": "4", "path": "", "fault": null}
+{"act": "StGB", "site": "7/1", "text": "Artikel 4, 5 oder 6", "art": "5", "path": "", "fault": null}
+{"act": "StGB", "site": "7/1", "text": "Artikel 4, 5 oder 6", "art": "6", "path": "", "fault": null}
+{"act": "StGB", "site": "16/1", "text": "Artikel 15", "art": "15", "path": "", "fault": null}
+{"act": "StGB", "site": "19/3", "text": "Artikeln 59–61, 63, 64, 67, 67b und 67e", "art": "59", "path": "", "fault": null}
+{"act": "StGB", "site": "19/3", "text": "Artikeln 59–61, 63, 64, 67, 67b und 67e", "art": "61", "path": "", "fault": null}
+{"act": "StGB", "site": "19/3", "text": "Artikeln 59–61, 63, 64, 67, 67b und 67e", "art": "63", "path": "", "fault": null}
+{"act": "StGB", "site": "19/3", "text": "Artikeln 59–61, 63, 64, 67, 67b und 67e", "art": "64", "path": "", "fault": null}
+{"act": "StGB", "site": "19/3", "text": "Artikeln 59–61, 63, 64, 67, 67b und 67e", "art": "67", "path": "", "fault": null}
+{"act": "StGB", "site": "19/3", "text": "Artikeln 59–61, 63, 64, 67, 67b und 67e", "art": "67b", "path": "", "fault": null}
+{"act": "StGB", "site": "19/3", "text": "Artikeln 59–61, 63, 64, 67, 67b und 67e", "art": "67e", "path": "", "fault": null}
+{"act": "StGB", "site": "28/2", "text": "Artikel 322bis", "art": "322bis", "path": "", "fault": null}
+{"act": "StGB", "site": "28/2", "text": "Artikel 322bis", "art": "322bis", "path": "", "fault": null}
+{"act": "StGB", "site": "28a/2/b", "text": "Artikel 111–113", "art": "111", "path": "", "fault": null}
+{"act": "StGB", "site": "28a/2/b", "text": "Artikel 111–113", "art": "113", "path": "", "fault": null}
+{"act": "StGB", "site": "28a/2/b", "text": "Artikeln 187, 189–191, 197 Absatz 4, 260ter, 260quinquies, 260sexies, 305bis, 305ter und 322ter–322septies", "art": "187", "path": "", "fault": null}
+{"act": "StGB", "site": "28a/2/b", "text": "Artikeln 187, 189–191, 197 Absatz 4, 260ter, 260quinquies, 260sexies, 305bis, 305ter und 322ter–322septies", "art": "189", "path": "", "fault": null}
+{"act": "StGB", "site": "28a/2/b", "text": "Artikeln 187, 189–191, 197 Absatz 4, 260ter, 260quinquies, 260sexies, 305bis, 305ter und 322ter–322septies", "art": "191", "path": "", "fault": null}
+{"act": "StGB", "site": "28a/2/b", "text": "Artikeln 187, 189–191, 197 Absatz 4, 260ter, 260quinquies, 260sexies, 305bis, 305ter und 322ter–322septies", "art": "197", "path": "4", "fault": null}
+{"act": "StGB", "site": "28a/2/b", "text": "Artikeln 187, 189–191, 197 Absatz 4, 260ter, 260quinquies, 260sexies, 305bis, 305ter und 322ter–322septies", "art": "260ter", "path": "", "fault": null}
+{"act": "StGB", "site": "28a/2/b", "text": "Artikeln 187, 189–191, 197 Absatz 4, 260ter, 260quinquies, 260sexies, 305bis, 305ter und 322ter–322septies", "art": "260quinquies", "path": "", "fault": null}
+{"act": "StGB", "site": "28a/2/b", "text": "Artikeln 187, 189–191, 197 Absatz 4, 260ter, 260quinquies, 260sexies, 305bis, 305ter und 322ter–322septies", "art": "260sexies", "path": "", "fault": null}
+{"act": "StGB", "site": "28a/2/b", "text": "Artikeln 187, 189–191, 197 Absatz 4, 260ter, 260quinquies, 260sexies, 305bis, 305ter und 322ter–322septies", "art": "305bis", "path": "", "fault": null}
+{"act": "StGB", "site": "28a/2/b", "text": "Artikeln 187, 189–191, 197 Absatz 4, 260ter, 260quinquies, 260sexies, 305bis, 305ter und 322ter–322septies", "art": "305ter", "path": "", "fault": null}
+{"act": "StGB", "site": "28a/2/b", "text": "Artikeln 187, 189–191, 197 Absatz 4, 260ter, 260quinquies, 260sexies, 305bis, 305ter und 322ter–322septies", "art": "322ter", "path": "", "fault": null}
+{"act": "StGB", "site": "28a/2/b", "text": "Artikeln 187, 189–191, 197 Absatz 4, 260ter, 260quinquies, 260sexies, 305bis, 305ter und 322ter–322septies", "art": "322septies", "path": "", "fault": null}
+{"act": "StGB", "site": "36/1", "text": "Art. 35 Abs. 3", "art": "35", "path": "3", "fault": null}
+{"act": "StGB", "site": "40/1", "text": "Art. 36", "art": "36", "path": "", "fault": null}
+{"act": "StGB", "site": "40/1", "text": "Art. 106", "art": "106", "path": "", "fault": null}
+{"act": "StGB", "site": "41/3", "text": "Art. 36", "art": "36", "path": "", "fault": null}
+{"act": "StGB", "site": "42/4", "text": "Artikel 106", "art": "106", "path": "", "fault": null}
+{"act": "StGB", "site": "43/3", "text": "Art. 86", "art": "86", "path": "", "fault": null}
+{"act": "StGB", "site": "46/1", "text": "Artikel 49", "art": "49", "path": "", "fault": null}
+{"act": "StGB", "site": "46/4", "text": "Artikel 95 Absätze 3–5", "art": "95", "path": "3", "fault": null}
+{"act": "StGB", "site": "46/4", "text": "Artikel 95 Absätze 3–5", "art": "95", "path": "5", "fault": null}
+{"act": "StGB", "site": "55/2", "text": "Artikeln 52, 53 und 54", "art": "52", "path": "", "fault": null}
+{"act": "StGB", "site": "55/2", "text": "Artikeln 52, 53 und 54", "art": "53", "path": "", "fault": null}
+{"act": "StGB", "site": "55/2", "text": "Artikeln 52, 53 und 54", "art": "54", "path": "", "fault": null}
+{"act": "StGB", "site": "55a/1", "text": "Art. 123 Ziff. 2", "art": "123", "path": "2", "fault": null}
+{"act": "StGB", "site": "55a/1", "text": "Art. 126 Abs. 2 Bst. b, bbis und c", "art": "126", "path": "2/b", "fault": null}
+{"act": "StGB", "site": "55a/1", "text": "Art. 126 Abs. 2 Bst. b, bbis und c", "art": "126", "path": "2/bbis", "fault": null}
+{"act": "StGB", "site": "55a/1", "text": "Art. 126 Abs. 2 Bst. b, bbis und c", "art": "126", "path": "2/c", "fault": null}
+{"act": "StGB", "site": "55a/1", "text": "Art. 180 Abs. 2", "art": "180", "path": "2", "fault": null}
+{"act": "StGB", "site": "55a/1", "text": "Art. 181", "art": "181", "path": "", "fault": null}
+{"act": "StGB", "site": "56/1/c", "text": "Artikel 59–61, 63 oder 64", "art": "59", "path": "", "fault": null}
+{"act": "StGB", "site": "56/1/c", "text": "Artikel 59–61, 63 oder 64", "art": "61", "path": "", "fault": null}
+{"act": "StGB", "site": "56/1/c", "text": "Artikel 59–61, 63 oder 64", "art": "63", "path": "", "fault": null}
+{"act": "StGB", "site": "56/1/c", "text": "Artikel 59–61, 63 oder 64", "art": "64", "path": "", "fault": null}
+{"act": "StGB", "site": "56/3", "text": "Artikeln 59–61, 63 und 64", "art": "59", "path": "", "fault": null}
+{"act": "StGB", "site": "56/3", "text": "Artikeln 59–61, 63 und 64", "art": "61", "path": "", "fault": null}
+{"act": "StGB", "site": "56/3", "text": "Artikeln 59–61, 63 und 64", "art": "63", "path": "", "fault": null}
+{"act": "StGB", "site": "56/3", "text": "Artikeln 59–61, 63 und 64", "art": "64", "path": "", "fault": null}
+{"act": "StGB", "site": "56/3", "text": "Artikel 65", "art": "65", "path": "", "fault": null}
+{"act": "StGB", "site": "56/4", "text": "Artikel 64 Absatz 1", "art": "64", "path": "1", "fault": null}
+{"act": "StGB", "site": "56/4bis", "text": "Artikel 64 Absatz 1bis", "art": "64", "path": "1bis", "fault": null}
+{"act": "StGB", "site": "57/2", "text": "Artikeln 59–61", "art": "59", "path": "", "fault": null}
+{"act": "StGB", "site": "57/2", "text": "Artikeln 59–61", "art": "61", "path": "", "fault": null}
+{"act": "StGB", "site": "57/2", "text": "Artikel 62a", "art": "62a", "path": "", "fault": null}
+{"act": "StGB", "site": "58/2", "text": "Artikel 59–61", "art": "59", "path": "", "fault": null}
+{"act": "StGB", "site": "58/2", "text": "Artikel 59–61", "art": "61", "path": "", "fault": null}
+{"act": "StGB", "site": "59/3", "text": "Artikel 76 Absatz 2", "art": "76", "path": "2", "fault": null}
+{"act": "StGB", "site": "62/2", "text": "Artikel 59", "art": "59", "path": "", "fault": null}
+{"act": "StGB", "site": "62/2", "text": "Artikeln 60 und 61", "art": "60", "path": "", "fault": null}
+{"act": "StGB", "site": "62/2", "text": "Artikeln 60 und 61", "art": "61", "path": "", "fault": null}
+{"act": "StGB", "site": "62/4/a", "text": "Artikel 59", "art": "59", "path": "", "fault": null}
+{"act": "StGB", "site": "62/4/b", "text": "Artikeln 60 und 61", "art": "60", "path": "", "fault": null}
+{"act": "StGB", "site": "62/4/b", "text": "Artikeln 60 und 61", "art": "61", "path": "", "fault": null}
+{"act": "StGB", "site": "62/5", "text": "Artikeln 60 und 61", "art": "60", "path": "", "fault": null}
+{"act": "StGB", "site": "62/5", "text": "Artikeln 60 und 61", "art": "61", "path": "", "fault": null}
+{"act": "StGB", "site": "62/6", "text": "Artikel 64 Absatz 1", "art": "64", "path": "1", "fault": null}
+{"act": "StGB", "site": "62a/2", "text": "Artikel 49", "art": "49", "path": "", "fault": null}
+{"act": "StGB", "site": "62a/3", "text": "Artikel 64 Absatz 1", "art": "64", "path": "1", "fault": null}
+{"act": "StGB", "site": "62a/4", "text": "Artikel 59", "art": "59", "path": "", "fault": null}
+{"act": "StGB", "site": "62a/4", "text": "Artikeln 60 und 61", "art": "60", "path": "", "fault": null}
+{"act": "StGB", "site": "62a/4", "text": "Artikeln 60 und 61", "art": "61", "path": "", "fault": null}
+{"act": "StGB", "site": "62a/5/d", "text": "Artikel 59", "art": "59", "path": "", "fault": null}
+{"act": "StGB", "site": "62a/5/d", "text": "Artikeln 60 und 61", "art": "60", "path": "", "fault": null}
+{"act": "StGB", "site": "62a/5/d", "text": "Artikeln 60 und 61", "art": "61", "path": "", "fault": null}
+{"act": "StGB", "site": "62a/6", "text": "Artikel 95 Absätze 3–5", "art": "95", "path": "3", "fault": null}
+{"act": "StGB", "site": "62a/6", "text": "Artikel 95 Absätze 3–5", "art": "95", "path": "5", "fault": null}
+{"act": "StGB", "site": "62b/2", "text": "Artikeln 60 und 61", "art": "60", "path": "", "fault": null}
+{"act": "StGB", "site": "62b/2", "text": "Artikeln 60 und 61", "art": "61", "path": "", "fault": null}
+{"act": "StGB", "site": "62c/1/b", "text": "Artikeln 60 und 61", "art": "60", "path": "", "fault": null}
+{"act": "StGB", "site": "62c/1/b", "text": "Artikeln 60 und 61", "art": "61", "path": "", "fault": null}
+{"act": "StGB", "site": "62c/4", "text": "Artikel 64 Absatz 1", "art": "64", "path": "1", "fault": null}
+{"act": "StGB", "site": "62d/2", "text": "Artikel 64 Absatz 1", "art": "64", "path": "1", "fault": null}
+{"act": "StGB", "site": "63a/4", "text": "Artikel 95 Absätze 3–5", "art": "95", "path": "3", "fault": null}
+{"act": "StGB", "site": "63a/4", "text": "Artikel 95 Absätze 3–5", "art": "95", "path": "5", "fault": null}
+{"act": "StGB", "site": "63b/2", "text": "Art. 63a Abs. 2 Bst. b", "art": "63a", "path": "2/b", "fault": null}
+{"act": "StGB", "site": "63b/2", "text": "Art. 63a Abs. 2 Bst. c", "art": "63a", "path": "2/c", "fault": null}
+{"act": "StGB", "site": "63b/2", "text": "Art. 63a Abs. 3", "art": "63a", "path": "3", "fault": null}
+{"act": "StGB", "site": "63b/5", "text": "Artikeln 59–61", "art": "59", "path": "", "fault": null}
+{"act": "StGB", "site": "63b/5", "text": "Artikeln 59–61", "art": "61", "path": "", "fault": null}
+{"act": "StGB", "site": "64/1/b", "text": "Artikel 59", "art": "59", "path": "", "fault": null}
+{"act": "StGB", "site": "64/2", "text": "Art. 86–88", "art": "86", "path": "", "fault": null}
+{"act": "StGB", "site": "64/2", "text": "Art. 86–88", "art": "88", "path": "", "fault": null}
+{"act": "StGB", "site": "64/3", "text": "Artikel 64a", "art": "64a", "path": "", "fault": null}
+{"act": "StGB", "site": "64/4", "text": "Artikel 76 Absatz 2", "art": "76", "path": "2", "fault": null}
+{"act": "StGB", "site": "64a/1", "text": "Artikel 64 Absatz 1", "art": "64", "path": "1", "fault": null}
+{"act": "StGB", "site": "64a/2", "text": "Artikel 64 Absatz 1", "art": "64", "path": "1", "fault": null}
+{"act": "StGB", "site": "64a/3", "text": "Artikel 64 Absatz 1", "art": "64", "path": "1", "fault": null}
+{"act": "StGB", "site": "64a/4", "text": "Artikel 95 Absätze 3–5", "art": "95", "path": "3", "fault": null}
+{"act": "StGB", "site": "64a/4", "text": "Artikel 95 Absätze 3–5", "art": "95", "path": "5", "fault": null}
+{"act": "StGB", "site": "64b/1/a", "text": "Art. 64a Abs. 1", "art": "64a", "path": "1", "fault": null}
+{"act": "StGB", "site": "64b/1/b", "text": "Art. 65 Abs. 1", "art": "65", "path": "1", "fault": null}
+{"act": "StGB", "site": "64b/2/b", "text": "Artikel 56 Absatz 4", "art": "56", "path": "4", "fault": null}
+{"act": "StGB", "site": "64b/2/c", "text": "Artikel 62d Absatz 2", "art": "62d", "path": "2", "fault": null}
+{"act": "StGB", "site": "64c/1", "text": "Artikel 64 Absatz 1bis", "art": "64", "path": "1bis", "fault": null}
+{"act": "StGB", "site": "64c/3", "text": "Artikeln 59–61", "art": "59", "path": "", "fault": null}
+{"act": "StGB", "site": "64c/3", "text": "Artikeln 59–61", "art": "61", "path": "", "fault": null}
+{"act": "StGB", "site": "64c/4", "text": "Artikel 64a", "art": "64a", "path": "", "fault": null}
+{"act": "StGB", "site": "65/1", "text": "Artikel 64 Absatz 1", "art": "64", "path": "1", "fault": null}
+{"act": "StGB", "site": "66/2", "text": "Art. 79", "art": "79", "path": "", "fault": "repealed"}
+{"act": "StGB", "site": "66a/1/a", "text": "Art. 111", "art": "111", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/a", "text": "Art. 112", "art": "112", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/a", "text": "Art. 113", "art": "113", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/a", "text": "Art. 115", "art": "115", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/a", "text": "Art. 118 Abs. 1 und 2", "art": "118", "path": "1", "fault": null}
+{"act": "StGB", "site": "66a/1/a", "text": "Art. 118 Abs. 1 und 2", "art": "118", "path": "2", "fault": null}
+{"act": "StGB", "site": "66a/1/b", "text": "Art. 122", "art": "122", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/b", "text": "Art. 124 Abs. 1", "art": "124", "path": "1", "fault": null}
+{"act": "StGB", "site": "66a/1/b", "text": "Art. 127", "art": "127", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/b", "text": "Art. 129", "art": "129", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/b", "text": "Art. 134", "art": "134", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/b", "text": "Art. 135 Abs. 1 zweiter Satz", "art": "135", "path": "1", "fault": null}
+{"act": "StGB", "site": "66a/1/c", "text": "Art. 138 Ziff. 2", "art": "138", "path": "2", "fault": null}
+{"act": "StGB", "site": "66a/1/c", "text": "Art. 139 Ziff. 3", "art": "139", "path": "3", "fault": null}
+{"act": "StGB", "site": "66a/1/c", "text": "Art. 140", "art": "140", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/c", "text": "Art. 146 Abs. 2", "art": "146", "path": "2", "fault": null}
+{"act": "StGB", "site": "66a/1/c", "text": "Art. 147 Abs. 2", "art": "147", "path": "2", "fault": null}
+{"act": "StGB", "site": "66a/1/c", "text": "Art. 148 Abs. 2", "art": "148", "path": "2", "fault": null}
+{"act": "StGB", "site": "66a/1/c", "text": "Art. 156 Ziff. 2–4", "art": "156", "path": "2", "fault": null}
+{"act": "StGB", "site": "66a/1/c", "text": "Art. 156 Ziff. 2–4", "art": "156", "path": "4", "fault": null}
+{"act": "StGB", "site": "66a/1/c", "text": "Art. 157 Ziff. 2", "art": "157", "path": "2", "fault": null}
+{"act": "StGB", "site": "66a/1/c", "text": "Art. 160 Ziff. 2", "art": "160", "path": "2", "fault": null}
+{"act": "StGB", "site": "66a/1/d", "text": "Art. 139", "art": "139", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/d", "text": "Art. 186", "art": "186", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/e", "text": "Art. 146 Abs. 1", "art": "146", "path": "1", "fault": null}
+{"act": "StGB", "site": "66a/1/e", "text": "Art. 148a Abs. 1", "art": "148a", "path": "1", "fault": null}
+{"act": "StGB", "site": "66a/1/f", "text": "Art. 146 Abs. 1", "art": "146", "path": "1", "fault": null}
+{"act": "StGB", "site": "66a/1/g", "text": "Art. 181a", "art": "181a", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/g", "text": "Art. 182", "art": "182", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/g", "text": "Art. 183", "art": "183", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/g", "text": "Art. 184", "art": "184", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/g", "text": "Art. 185", "art": "185", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/h", "text": "Art. 187 Ziff. 1 und 1bis", "art": "187", "path": "1", "fault": null}
+{"act": "StGB", "site": "66a/1/h", "text": "Art. 187 Ziff. 1 und 1bis", "art": "187", "path": "1bis", "fault": null}
+{"act": "StGB", "site": "66a/1/h", "text": "Art. 188", "art": "188", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/h", "text": "Art. 189 Abs. 2 und 3", "art": "189", "path": "2", "fault": null}
+{"act": "StGB", "site": "66a/1/h", "text": "Art. 189 Abs. 2 und 3", "art": "189", "path": "3", "fault": null}
+{"act": "StGB", "site": "66a/1/h", "text": "Art. 190", "art": "190", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/h", "text": "Art. 191", "art": "191", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/h", "text": "Art. 193", "art": "193", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/h", "text": "Art. 193a", "art": "193a", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/h", "text": "Art. 195", "art": "195", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/h", "text": "Art. 197 Abs. 4 zweiter Satz", "art": "197", "path": "4", "fault": null}
+{"act": "StGB", "site": "66a/1/i", "text": "Art. 221 Abs. 1 und 2", "art": "221", "path": "1", "fault": null}
+{"act": "StGB", "site": "66a/1/i", "text": "Art. 221 Abs. 1 und 2", "art": "221", "path": "2", "fault": null}
+{"act": "StGB", "site": "66a/1/i", "text": "Art. 223 Ziff. 1", "art": "223", "path": "1", "fault": null}
+{"act": "StGB", "site": "66a/1/i", "text": "Art. 224 Abs. 1", "art": "224", "path": "1", "fault": null}
+{"act": "StGB", "site": "66a/1/i", "text": "Art. 225 Abs. 1", "art": "225", "path": "1", "fault": null}
+{"act": "StGB", "site": "66a/1/i", "text": "Art. 226", "art": "226", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/i", "text": "Art. 226bis", "art": "226bis", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/i", "text": "Art. 226ter", "art": "226ter", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/i", "text": "Art. 227 Ziff. 1", "art": "227", "path": "1", "fault": null}
+{"act": "StGB", "site": "66a/1/i", "text": "Art. 228 Ziff. 1", "art": "228", "path": "1", "fault": null}
+{"act": "StGB", "site": "66a/1/i", "text": "Art. 229 Abs. 1", "art": "229", "path": "1", "fault": null}
+{"act": "StGB", "site": "66a/1/i", "text": "Art. 230 Ziff. 1", "art": "230", "path": "1", "fault": null}
+{"act": "StGB", "site": "66a/1/j", "text": "Art. 230bis Abs. 1", "art": "230bis", "path": "1", "fault": null}
+{"act": "StGB", "site": "66a/1/j", "text": "Art. 231", "art": "231", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/j", "text": "Art. 234 Abs. 1", "art": "234", "path": "1", "fault": null}
+{"act": "StGB", "site": "66a/1/k", "text": "Art. 237 Ziff. 1", "art": "237", "path": "1", "fault": null}
+{"act": "StGB", "site": "66a/1/l", "text": "Art. 260bis Abs. 1 und 3", "art": "260bis", "path": "1", "fault": null}
+{"act": "StGB", "site": "66a/1/l", "text": "Art. 260bis Abs. 1 und 3", "art": "260bis", "path": "3", "fault": null}
+{"act": "StGB", "site": "66a/1/l", "text": "Art. 260ter", "art": "260ter", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/l", "text": "Art. 260quater", "art": "260quater", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/l", "text": "Art. 260quinquies", "art": "260quinquies", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/l", "text": "Art. 260sexies", "art": "260sexies", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/m", "text": "Art. 264", "art": "264", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/m", "text": "Art. 264a", "art": "264a", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/m", "text": "Art. 264c", "art": "264c", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/m", "text": "Art. 264d–264h", "art": "264d", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/1/m", "text": "Art. 264d–264h", "art": "264h", "path": "", "fault": null}
+{"act": "StGB", "site": "66a/3", "text": "Art. 16 Abs. 1", "art": "16", "path": "1", "fault": null}
+{"act": "StGB", "site": "66a/3", "text": "Art. 18 Abs. 1", "art": "18", "path": "1", "fault": null}
+{"act": "StGB", "site": "66abis", "text": "Artikel 66a", "art": "66a", "path": "", "fault": null}
+{"act": "StGB", "site": "66abis", "text": "Artikeln 59–61 oder 64", "art": "59", "path": "", "fault": null}
+{"act": "StGB", "site": "66abis", "text": "Artikeln 59–61 oder 64", "art": "61", "path": "", "fault": null}
+{"act": "StGB", "site": "66abis", "text": "Artikeln 59–61 oder 64", "art": "64", "path": "", "fault": null}
+{"act": "StGB", "site": "66b/1", "text": "Artikel 66a", "art": "66a", "path": "", "fault": null}
+{"act": "StGB", "site": "66d/1", "text": "Artikel 66a", "art": "66a", "path": "", "fault": null}
+{"act": "StGB", "site": "67/3", "text": "Artikeln 59–61, 63 oder 64", "art": "59", "path": "", "fault": null}
+{"act": "StGB", "site": "67/3", "text": "Artikeln 59–61, 63 oder 64", "art": "61", "path": "", "fault": null}
+{"act": "StGB", "site": "67/3", "text": "Artikeln 59–61, 63 oder 64", "art": "63", "path": "", "fault": null}
+{"act": "StGB", "site": "67/3", "text": "Artikeln 59–61, 63 oder 64", "art": "64", "path": "", "fault": null}
+{"act": "StGB", "site": "67/3/a", "text": "Art. 182", "art": "182", "path": "", "fault": null}
+{"act": "StGB", "site": "67/3/b", "text": "Art. 187", "art": "187", "path": "", "fault": null}
+{"act": "StGB", "site": "67/3/b", "text": "Art. 188", "art": "188", "path": "", "fault": null}
+{"act": "StGB", "site": "67/3/b", "text": "Art. 196", "art": "196", "path": "", "fault": null}
+{"act": "StGB", "site": "67/3/c", "text": "Art. 189", "art": "189", "path": "", "fault": null}
+{"act": "StGB", "site": "67/3/c", "text": "Art. 190", "art": "190", "path": "", "fault": null}
+{"act": "StGB", "site": "67/3/c", "text": "Art. 191", "art": "191", "path": "", "fault": null}
+{"act": "StGB", "site": "67/3/c", "text": "Art. 193", "art": "193", "path": "", "fault": null}
+{"act": "StGB", "site": "67/3/c", "text": "Art. 193a", "art": "193a", "path": "", "fault": null}
+{"act": "StGB", "site": "67/3/c", "text": "Art. 194", "art": "194", "path": "", "fault": null}
+{"act": "StGB", "site": "67/3/c", "text": "Art. 195", "art": "195", "path": "", "fault": null}
+{"act": "StGB", "site": "67/3/c", "text": "Art. 197a", "art": "197a", "path": "", "fault": null}
+{"act": "StGB", "site": "67/3/c", "text": "Art. 198", "art": "198", "path": "", "fault": null}
+{"act": "StGB", "site": "67/3/d", "text": "Art. 197", "art": "197", "path": "", "fault": null}
+{"act": "StGB", "site": "67/3/d/1", "text": "Artikel 197 Absatz 1 oder 3", "art": "197", "path": "1", "fault": null}
+{"act": "StGB", "site": "67/3/d/1", "text": "Artikel 197 Absatz 1 oder 3", "art": "197", "path": "3", "fault": null}
+{"act": "StGB", "site": "67/3/d/2", "text": "Artikel 197 Absatz 4 oder 5", "art": "197", "path": "4", "fault": null}
+{"act": "StGB", "site": "67/3/d/2", "text": "Artikel 197 Absatz 4 oder 5", "art": "197", "path": "5", "fault": null}
+{"act": "StGB", "site": "67/4", "text": "Artikeln 59–61, 63 oder 64", "art": "59", "path": "", "fault": null}
+{"act": "StGB", "site": "67/4", "text": "Artikeln 59–61, 63 oder 64", "art": "61", "path": "", "fault": null}
+{"act": "StGB", "site": "67/4", "text": "Artikeln 59–61, 63 oder 64", "art": "63", "path": "", "fault": null}
+{"act": "StGB", "site": "67/4", "text": "Artikeln 59–61, 63 oder 64", "art": "64", "path": "", "fault": null}
+{"act": "StGB", "site": "67/4/a", "text": "Art. 182", "art": "182", "path": "", "fault": null}
+{"act": "StGB", "site": "67/4/a", "text": "Art. 189", "art": "189", "path": "", "fault": null}
+{"act": "StGB", "site": "67/4/a", "text": "Art. 190", "art": "190", "path": "", "fault": null}
+{"act": "StGB", "site": "67/4/a", "text": "Art. 191", "art": "191", "path": "", "fault": null}
+{"act": "StGB", "site": "67/4/a", "text": "Art. 193", "art": "193", "path": "", "fault": null}
+{"act": "StGB", "site": "67/4/a", "text": "Art. 193a", "art": "193a", "path": "", "fault": null}
+{"act": "StGB", "site": "67/4/a", "text": "Art. 194", "art": "194", "path": "", "fault": null}
+{"act": "StGB", "site": "67/4/a", "text": "Art. 195", "art": "195", "path": "", "fault": null}
+{"act": "StGB", "site": "67/4/a", "text": "Art. 197a", "art": "197a", "path": "", "fault": null}
+{"act": "StGB", "site": "67/4/a", "text": "Art. 198", "art": "198", "path": "", "fault": null}
+{"act": "StGB", "site": "67/4/b", "text": "Art. 197 Abs. 2 erster Satz und Abs. 4 oder 5", "art": "197", "path": "2", "fault": null}
+{"act": "StGB", "site": "67/4/b", "text": "Art. 197 Abs. 2 erster Satz und Abs. 4 oder 5", "art": "197", "path": "4", "fault": null}
+{"act": "StGB", "site": "67/4/b", "text": "Art. 197 Abs. 2 erster Satz und Abs. 4 oder 5", "art": "197", "path": "5", "fault": null}
+{"act": "StGB", "site": "67/4bis/a", "text": "Art. 182", "art": "182", "path": "", "fault": null}
+{"act": "StGB", "site": "67/4bis/a", "text": "Art. 189 Abs. 2 und 3", "art": "189", "path": "2", "fault": null}
+{"act": "StGB", "site": "67/4bis/a", "text": "Art. 189 Abs. 2 und 3", "art": "189", "path": "3", "fault": null}
+{"act": "StGB", "site": "67/4bis/a", "text": "Art. 190 Abs. 2 und 3", "art": "190", "path": "2", "fault": null}
+{"act": "StGB", "site": "67/4bis/a", "text": "Art. 190 Abs. 2 und 3", "art": "190", "path": "3", "fault": null}
+{"act": "StGB", "site": "67/4bis/a", "text": "Art. 191", "art": "191", "path": "", "fault": null}
+{"act": "StGB", "site": "67/4bis/a", "text": "Art. 195", "art": "195", "path": "", "fault": null}
+{"act": "StGB", "site": "67a/1", "text": "Artikel 67", "art": "67", "path": "", "fault": null}
+{"act": "StGB", "site": "67a/2", "text": "Artikel 67", "art": "67", "path": "", "fault": null}
+{"act": "StGB", "site": "67a/4", "text": "Artikel 67 Absätze 3 und 4", "art": "67", "path": "3", "fault": null}
+{"act": "StGB", "site": "67a/4", "text": "Artikel 67 Absätze 3 und 4", "art": "67", "path": "4", "fault": null}
+{"act": "StGB", "site": "67c/2", "text": "Art. 59–61 und 64", "art": "59", "path": "", "fault": null}
+{"act": "StGB", "site": "67c/2", "text": "Art. 59–61 und 64", "art": "61", "path": "", "fault": null}
+{"act": "StGB", "site": "67c/2", "text": "Art. 59–61 und 64", "art": "64", "path": "", "fault": null}
+{"act": "StGB", "site": "67c/4", "text": "Artikel 67 Absatz 1", "art": "67", "path": "1", "fault": null}
+{"act": "StGB", "site": "67c/4", "text": "Artikel 67b", "art": "67b", "path": "", "fault": null}
+{"act": "StGB", "site": "67c/5/a", "text": "Artikel 67 Absatz 1", "art": "67", "path": "1", "fault": null}
+{"act": "StGB", "site": "67c/5/a", "text": "Artikel 67b", "art": "67b", "path": "", "fault": null}
+{"act": "StGB", "site": "67c/5/b", "text": "Artikel 67 Absatz 2", "art": "67", "path": "2", "fault": null}
+{"act": "StGB", "site": "67c/5/d", "text": "Artikel 67 Absatz 2bis", "art": "67", "path": "2bis", "fault": null}
+{"act": "StGB", "site": "67c/6bis", "text": "Artikel 67 Absatz 3 oder 4", "art": "67", "path": "3", "fault": null}
+{"act": "StGB", "site": "67c/6bis", "text": "Artikel 67 Absatz 3 oder 4", "art": "67", "path": "4", "fault": null}
+{"act": "StGB", "site": "67c/8", "text": "Artikel 95 Absätze 4 und 5", "art": "95", "path": "4", "fault": null}
+{"act": "StGB", "site": "67c/8", "text": "Artikel 95 Absätze 4 und 5", "art": "95", "path": "5", "fault": null}
+{"act": "StGB", "site": "67c/9", "text": "Artikel 294", "art": "294", "path": "", "fault": null}
+{"act": "StGB", "site": "67d/2", "text": "Artikel 67 Absatz 1 oder 2", "art": "67", "path": "1", "fault": null}
+{"act": "StGB", "site": "67d/2", "text": "Artikel 67 Absatz 1 oder 2", "art": "67", "path": "2", "fault": null}
+{"act": "StGB", "site": "67d/2", "text": "Artikel 67b", "art": "67b", "path": "", "fault": null}
+{"act": "StGB", "site": "67e", "text": "Artikeln 59–64", "art": "59", "path": "", "fault": null}
+{"act": "StGB", "site": "67e", "text": "Artikeln 59–64", "art": "64", "path": "", "fault": null}
+{"act": "StGB", "site": "71/1", "text": "Artikel 70 Absatz 2", "art": "70", "path": "2", "fault": null}
+{"act": "StGB", "site": "72", "text": "Art. 260ter", "art": "260ter", "path": "", "fault": null}
+{"act": "StGB", "site": "75a/1", "text": "Artikel 62d Absatz 2", "art": "62d", "path": "2", "fault": null}
+{"act": "StGB", "site": "75a/1/a", "text": "Artikel 64 Absatz 1", "art": "64", "path": "1", "fault": null}
+{"act": "StGB", "site": "84/7", "text": "Artikel 36", "art": "36", "path": "", "fault": null}
+{"act": "StGB", "site": "87/3", "text": "Artikel 64 Absatz 1", "art": "64", "path": "1", "fault": null}
+{"act": "StGB", "site": "87/3", "text": "Artikel 95 Absatz 5", "art": "95", "path": "5", "fault": null}
+{"act": "StGB", "site": "89/2", "text": "Art. 93–95", "art": "93", "path": "", "fault": null}
+{"act": "StGB", "site": "89/2", "text": "Art. 93–95", "art": "95", "path": "", "fault": null}
+{"act": "StGB", "site": "89/3", "text": "Artikel 95 Absätze 3–5", "art": "95", "path": "3", "fault": null}
+{"act": "StGB", "site": "89/3", "text": "Artikel 95 Absätze 3–5", "art": "95", "path": "5", "fault": null}
+{"act": "StGB", "site": "89/6", "text": "Artikel 49", "art": "49", "path": "", "fault": null}
+{"act": "StGB", "site": "89/6", "text": "Artikel 86 Absätze 1–4", "art": "86", "path": "1", "fault": null}
+{"act": "StGB", "site": "89/6", "text": "Artikel 86 Absätze 1–4", "art": "86", "path": "4", "fault": null}
+{"act": "StGB", "site": "89/7", "text": "Artikeln 59–61", "art": "59", "path": "", "fault": null}
+{"act": "StGB", "site": "89/7", "text": "Artikeln 59–61", "art": "61", "path": "", "fault": null}
+{"act": "StGB", "site": "89/7", "text": "Artikel 57 Absätze 2 und 3", "art": "57", "path": "2", "fault": null}
+{"act": "StGB", "site": "89/7", "text": "Artikel 57 Absätze 2 und 3", "art": "57", "path": "3", "fault": null}
+{"act": "StGB", "site": "90/1", "text": "Artikeln 59–61", "art": "59", "path": "", "fault": null}
+{"act": "StGB", "site": "90/1", "text": "Artikeln 59–61", "art": "61", "path": "", "fault": null}
+{"act": "StGB", "site": "90/2bis", "text": "Artikeln 59–61 und 64", "art": "59", "path": "", "fault": null}
+{"act": "StGB", "site": "90/2bis", "text": "Artikeln 59–61 und 64", "art": "61", "path": "", "fault": null}
+{"act": "StGB", "site": "90/2bis", "text": "Artikeln 59–61 und 64", "art": "64", "path": "", "fault": null}
+{"act": "StGB", "site": "90/2bis", "text": "Artikel 77a Absätze 2 und 3", "art": "77a", "path": "2", "fault": null}
+{"act": "StGB", "site": "90/2bis", "text": "Artikel 77a Absätze 2 und 3", "art": "77a", "path": "3", "fault": null}
+{"act": "StGB", "site": "90/3", "text": "Artikel 81–83", "art": "81", "path": "", "fault": null}
+{"act": "StGB", "site": "90/3", "text": "Artikel 81–83", "art": "83", "path": "", "fault": null}
+{"act": "StGB", "site": "90/4", "text": "Artikel 84", "art": "84", "path": "", "fault": null}
+{"act": "StGB", "site": "90/4bis", "text": "Artikel 75a", "art": "75a", "path": "", "fault": null}
+{"act": "StGB", "site": "90/5", "text": "Artikel 85", "art": "85", "path": "", "fault": null}
+{"act": "StGB", "site": "92a/1/a", "text": "Art. 75a Abs. 2", "art": "75a", "path": "2", "fault": null}
+{"act": "StGB", "site": "97/2", "text": "Art. 187", "art": "187", "path": "", "fault": null}
+{"act": "StGB", "site": "97/2", "text": "Artikeln 111, 113, 122, 124, 182, 189−191, 193, 193a, 195 und 197 Absatz 3", "art": "111", "path": "", "fault": null}
+{"act": "StGB", "site": "97/2", "text": "Artikeln 111, 113, 122, 124, 182, 189−191, 193, 193a, 195 und 197 Absatz 3", "art": "113", "path": "", "fault": null}
+{"act": "StGB", "site": "97/2", "text": "Artikeln 111, 113, 122, 124, 182, 189−191, 193, 193a, 195 und 197 Absatz 3", "art": "122", "path": "", "fault": null}
+{"act": "StGB", "site": "97/2", "text": "Artikeln 111, 113, 122, 124, 182, 189−191, 193, 193a, 195 und 197 Absatz 3", "art": "124", "path": "", "fault": null}
+{"act": "StGB", "site": "97/2", "text": "Artikeln 111, 113, 122, 124, 182, 189−191, 193, 193a, 195 und 197 Absatz 3", "art": "182", "path": "", "fault": null}
+{"act": "StGB", "site": "97/2", "text": "Artikeln 111, 113, 122, 124, 182, 189−191, 193, 193a, 195 und 197 Absatz 3", "art": "189", "path": "", "fault": null}
+{"act": "StGB", "site": "97/2", "text": "Artikeln 111, 113, 122, 124, 182, 189−191, 193, 193a, 195 und 197 Absatz 3", "art": "191", "path": "", "fault": null}
+{"act": "StGB", "site": "97/2", "text": "Artikeln 111, 113, 122, 124, 182, 189−191, 193, 193a, 195 und 197 Absatz 3", "art": "193", "path": "", "fault": null}
+{"act": "StGB", "site": "97/2", "text": "Artikeln 111, 113, 122, 124, 182, 189−191, 193, 193a, 195 und 197 Absatz 3", "art": "193a", "path": "", "fault": null}
+{"act": "StGB", "site": "97/2", "text": "Artikeln 111, 113, 122, 124, 182, 189−191, 193, 193a, 195 und 197 Absatz 3", "art": "195", "path": "", "fault": null}
+{"act": "StGB", "site": "97/2", "text": "Artikeln 111, 113, 122, 124, 182, 189−191, 193, 193a, 195 und 197 Absatz 3", "art": "197", "path": "3", "fault": null}
+{"act": "StGB", "site": "97/4", "text": "Art. 187", "art": "187", "path": "", "fault": null}
+{"act": "StGB", "site": "97/4", "text": "Art. 188", "art": "188", "path": "", "fault": null}
+{"act": "StGB", "site": "97/4", "text": "Artikeln 111–113, 122, 182, 189–191 und 195", "art": "111", "path": "", "fault": null}
+{"act": "StGB", "site": "97/4", "text": "Artikeln 111–113, 122, 182, 189–191 und 195", "art": "113", "path": "", "fault": null}
+{"act": "StGB", "site": "97/4", "text": "Artikeln 111–113, 122, 182, 189–191 und 195", "art": "122", "path": "", "fault": null}
+{"act": "StGB", "site": "97/4", "text": "Artikeln 111–113, 122, 182, 189–191 und 195", "art": "182", "path": "", "fault": null}
+{"act": "StGB", "site": "97/4", "text": "Artikeln 111–113, 122, 182, 189–191 und 195", "art": "189", "path": "", "fault": null}
+{"act": "StGB", "site": "97/4", "text": "Artikeln 111–113, 122, 182, 189–191 und 195", "art": "191", "path": "", "fault": null}
+{"act": "StGB", "site": "97/4", "text": "Artikeln 111–113, 122, 182, 189–191 und 195", "art": "195", "path": "", "fault": null}
+{"act": "StGB", "site": "101/1/a", "text": "Art. 264", "art": "264", "path": "", "fault": null}
+{"act": "StGB", "site": "101/1/b", "text": "Art. 264a Abs. 1 und 2", "art": "264a", "path": "1", "fault": null}
+{"act": "StGB", "site": "101/1/b", "text": "Art. 264a Abs. 1 und 2", "art": "264a", "path": "2", "fault": null}
+{"act": "StGB", "site": "101/1/c", "text": "Art. 264c Abs. 1–3, 264d Abs. 1 und 2, 264e Abs. 1 und 2, 264f, 264g Abs. 1 und 2 und 264h", "art": "264c", "path": "1", "fault": null}
+{"act": "StGB", "site": "101/1/c", "text": "Art. 264c Abs. 1–3, 264d Abs. 1 und 2, 264e Abs. 1 und 2, 264f, 264g Abs. 1 und 2 und 264h", "art": "264c", "path": "3", "fault": null}
+{"act": "StGB", "site": "101/1/c", "text": "Art. 264c Abs. 1–3, 264d Abs. 1 und 2, 264e Abs. 1 und 2, 264f, 264g Abs. 1 und 2 und 264h", "art": "264d", "path": "1", "fault": null}
+{"act": "StGB", "site": "101/1/c", "text": "Art. 264c Abs. 1–3, 264d Abs. 1 und 2, 264e Abs. 1 und 2, 264f, 264g Abs. 1 und 2 und 264h", "art": "264d", "path": "2", "fault": null}
+{"act": "StGB", "site": "101/1/c", "text": "Art. 264c Abs. 1–3, 264d Abs. 1 und 2, 264e Abs. 1 und 2, 264f, 264g Abs. 1 und 2 und 264h", "art": "264e", "path": "1", "fault": null}
+{"act": "StGB", "site": "101/1/c", "text": "Art. 264c Abs. 1–3, 264d Abs. 1 und 2, 264e Abs. 1 und 2, 264f, 264g Abs. 1 und 2 und 264h", "art": "264e", "path": "2", "fault": null}
+{"act": "StGB", "site": "101/1/c", "text": "Art. 264c Abs. 1–3, 264d Abs. 1 und 2, 264e Abs. 1 und 2, 264f, 264g Abs. 1 und 2 und 264h", "art": "264f", "path": "", "fault": null}
+{"act": "StGB", "site": "101/1/c", "text": "Art. 264c Abs. 1–3, 264d Abs. 1 und 2, 264e Abs. 1 und 2, 264f, 264g Abs. 1 und 2 und 264h", "art": "264g", "path": "1", "fault": null}
+{"act": "StGB", "site": "101/1/c", "text": "Art. 264c Abs. 1–3, 264d Abs. 1 und 2, 264e Abs. 1 und 2, 264f, 264g Abs. 1 und 2 und 264h", "art": "264g", "path": "2", "fault": null}
+{"act": "StGB", "site": "101/1/c", "text": "Art. 264c Abs. 1–3, 264d Abs. 1 und 2, 264e Abs. 1 und 2, 264f, 264g Abs. 1 und 2 und 264h", "art": "264h", "path": "", "fault": null}
+{"act": "StGB", "site": "101/1/e", "text": "Art. 187 Ziff. 1 und 1bis", "art": "187", "path": "1", "fault": null}
+{"act": "StGB", "site": "101/1/e", "text": "Art. 187 Ziff. 1 und 1bis", "art": "187", "path": "1bis", "fault": null}
+{"act": "StGB", "site": "101/1/e", "text": "Art. 189", "art": "189", "path": "", "fault": null}
+{"act": "StGB", "site": "101/1/e", "text": "Art. 190", "art": "190", "path": "", "fault": null}
+{"act": "StGB", "site": "101/1/e", "text": "Art. 191", "art": "191", "path": "", "fault": null}
+{"act": "StGB", "site": "101/1/e", "text": "Art. 193", "art": "193", "path": "", "fault": null}
+{"act": "StGB", "site": "101/1/e", "text": "Art. 193a", "art": "193a", "path": "", "fault": null}
+{"act": "StGB", "site": "101/2", "text": "Artikel 97 und 98", "art": "97", "path": "", "fault": null}
+{"act": "StGB", "site": "101/2", "text": "Artikel 97 und 98", "art": "98", "path": "", "fault": null}
+{"act": "StGB", "site": "102/2", "text": "Artikeln 260ter, 260quinquies, 305bis, 322ter, 322quinquies, 322septies Absatz 1 oder 322octies", "art": "260ter", "path": "", "fault": null}
+{"act": "StGB", "site": "102/2", "text": "Artikeln 260ter, 260quinquies, 305bis, 322ter, 322quinquies, 322septies Absatz 1 oder 322octies", "art": "260quinquies", "path": "", "fault": null}
+{"act": "StGB", "site": "102/2", "text": "Artikeln 260ter, 260quinquies, 305bis, 322ter, 322quinquies, 322septies Absatz 1 oder 322octies", "art": "305bis", "path": "", "fault": null}
+{"act": "StGB", "site": "102/2", "text": "Artikeln 260ter, 260quinquies, 305bis, 322ter, 322quinquies, 322septies Absatz 1 oder 322octies", "art": "322ter", "path": "", "fault": null}
+{"act": "StGB", "site": "102/2", "text": "Artikeln 260ter, 260quinquies, 305bis, 322ter, 322quinquies, 322septies Absatz 1 oder 322octies", "art": "322quinquies", "path": "", "fault": null}
+{"act": "StGB", "site": "102/2", "text": "Artikeln 260ter, 260quinquies, 305bis, 322ter, 322quinquies, 322septies Absatz 1 oder 322octies", "art": "322septies", "path": "1", "fault": null}
+{"act": "StGB", "site": "102/2", "text": "Artikeln 260ter, 260quinquies, 305bis, 322ter, 322quinquies, 322septies Absatz 1 oder 322octies", "art": "322octies", "path": "", "fault": null}
+{"act": "StGB", "site": "105/1", "text": "Art. 42 und 43", "art": "42", "path": "", "fault": null}
+{"act": "StGB", "site": "105/1", "text": "Art. 42 und 43", "art": "43", "path": "", "fault": null}
+{"act": "StGB", "site": "105/1", "text": "Art. 66a–66d", "art": "66a", "path": "", "fault": null}
+{"act": "StGB", "site": "105/1", "text": "Art. 66a–66d", "art": "66d", "path": "", "fault": null}
+{"act": "StGB", "site": "105/1", "text": "Art. 102", "art": "102", "path": "", "fault": null}
+{"act": "StGB", "site": "105/3", "text": "Art. 59–61 und 64", "art": "59", "path": "", "fault": null}
+{"act": "StGB", "site": "105/3", "text": "Art. 59–61 und 64", "art": "61", "path": "", "fault": null}
+{"act": "StGB", "site": "105/3", "text": "Art. 59–61 und 64", "art": "64", "path": "", "fault": null}
+{"act": "StGB", "site": "105/3", "text": "Art. 67", "art": "67", "path": "", "fault": null}
+{"act": "StGB", "site": "105/3", "text": "Art. 67b", "art": "67b", "path": "", "fault": null}
+{"act": "StGB", "site": "105/3", "text": "Art. 68", "art": "68", "path": "", "fault": null}
+{"act": "StGB", "site": "106/5", "text": "Artikel 35 und 36 Absatz 2", "art": "35", "path": "", "fault": null}
+{"act": "StGB", "site": "106/5", "text": "Artikel 35 und 36 Absatz 2", "art": "36", "path": "2", "fault": null}
+{"act": "StGB", "site": "118/1", "text": "Artikel 119", "art": "119", "path": "", "fault": null}
+{"act": "StGB", "site": "118/3", "text": "Artikel 119 Absatz 1", "art": "119", "path": "1", "fault": null}
+{"act": "StGB", "site": "120/1", "text": "Artikel 119 Absatz 2", "art": "119", "path": "2", "fault": null}
+{"act": "StGB", "site": "120/2", "text": "Artikel 119 Absatz 5", "art": "119", "path": "5", "fault": null}
+{"act": "StGB", "site": "124/2", "text": "Artikel 7 Absätze 4 und 5", "art": "7", "path": "4", "fault": null}
+{"act": "StGB", "site": "124/2", "text": "Artikel 7 Absätze 4 und 5", "art": "7", "path": "5", "fault": null}
+{"act": "StGB", "site": "137/1", "text": "Artikel 138–140", "art": "138", "path": "", "fault": null}
+{"act": "StGB", "site": "137/1", "text": "Artikel 138–140", "art": "140", "path": "", "fault": null}
+{"act": "StGB", "site": "154/4", "text": "Art. 34 Abs. 2 erster Satz", "art": "34", "path": "2", "fault": null}
+{"act": "StGB", "site": "156/3", "text": "Artikel 140", "art": "140", "path": "", "fault": null}
+{"act": "StGB", "site": "165/1", "text": "Artikel 164", "art": "164", "path": "", "fault": null}
+{"act": "StGB", "site": "171/1", "text": "Artikel 163 Ziffer 1, 164 Ziffer 1, 165 Ziffer 1, 166 und 167", "art": "163", "path": "1", "fault": null}
+{"act": "StGB", "site": "171/1", "text": "Artikel 163 Ziffer 1, 164 Ziffer 1, 165 Ziffer 1, 166 und 167", "art": "164", "path": "1", "fault": null}
+{"act": "StGB", "site": "171/1", "text": "Artikel 163 Ziffer 1, 164 Ziffer 1, 165 Ziffer 1, 166 und 167", "art": "165", "path": "1", "fault": null}
+{"act": "StGB", "site": "171/1", "text": "Artikel 163 Ziffer 1, 164 Ziffer 1, 165 Ziffer 1, 166 und 167", "art": "166", "path": "", "fault": null}
+{"act": "StGB", "site": "171/1", "text": "Artikel 163 Ziffer 1, 164 Ziffer 1, 165 Ziffer 1, 166 und 167", "art": "167", "path": "", "fault": null}
+{"act": "StGB", "site": "172ter/2", "text": "Art. 139 Ziff. 2 und 3", "art": "139", "path": "2", "fault": "repealed"}
+{"act": "StGB", "site": "172ter/2", "text": "Art. 139 Ziff. 2 und 3", "art": "139", "path": "3", "fault": null}
+{"act": "StGB", "site": "178/2", "text": "Artikel 31", "art": "31", "path": "", "fault": null}
+{"act": "StGB", "site": "179quinquies/1", "text": "Artikel 179bis Absatz 1", "art": "179bis", "path": "1", "fault": null}
+{"act": "StGB", "site": "179quinquies/1", "text": "Artikel 179ter Absatz 1", "art": "179ter", "path": "1", "fault": null}
+{"act": "StGB", "site": "179octies/1", "text": "Art. 179bis ff.", "art": "179bis", "path": "", "fault": null}
+{"act": "StGB", "site": "181a/2", "text": "Artikel 7 Absätze 4 und 5", "art": "7", "path": "4", "fault": null}
+{"act": "StGB", "site": "181a/2", "text": "Artikel 7 Absätze 4 und 5", "art": "7", "path": "5", "fault": null}
+{"act": "StGB", "site": "182/4", "text": "Artikel 5 und 6", "art": "5", "path": "", "fault": null}
+{"act": "StGB", "site": "182/4", "text": "Artikel 5 und 6", "art": "6", "path": "", "fault": null}
+{"act": "StGB", "site": "185/4", "text": "Art. 48a", "art": "48a", "path": "", "fault": null}
+{"act": "StGB", "site": "185/5", "text": "Artikel 7 Absätze 4 und 5", "art": "7", "path": "4", "fault": null}
+{"act": "StGB", "site": "185/5", "text": "Artikel 7 Absätze 4 und 5", "art": "7", "path": "5", "fault": null}
+{"act": "StGB", "site": "185bis/2", "text": "Artikel 7 Absätze 4 und 5", "art": "7", "path": "4", "fault": null}
+{"act": "StGB", "site": "185bis/2", "text": "Artikel 7 Absätze 4 und 5", "art": "7", "path": "5", "fault": null}
+{"act": "StGB", "site": "255", "text": "Artikel 251–254", "art": "251", "path": "", "fault": null}
+{"act": "StGB", "site": "255", "text": "Artikel 251–254", "art": "254", "path": "", "fault": null}
+{"act": "StGB", "site": "259/1bis", "text": "Art. 264", "art": "264", "path": "", "fault": null}
+{"act": "StGB", "site": "260bis/1/a", "text": "Art. 111", "art": "111", "path": "", "fault": null}
+{"act": "StGB", "site": "260bis/1/b", "text": "Art. 112", "art": "112", "path": "", "fault": null}
+{"act": "StGB", "site": "260bis/1/c", "text": "Art. 122", "art": "122", "path": "", "fault": null}
+{"act": "StGB", "site": "260bis/1/cbis", "text": "Art. 124", "art": "124", "path": "", "fault": null}
+{"act": "StGB", "site": "260bis/1/d", "text": "Art. 140", "art": "140", "path": "", "fault": null}
+{"act": "StGB", "site": "260bis/1/e", "text": "Art. 183", "art": "183", "path": "", "fault": null}
+{"act": "StGB", "site": "260bis/1/f", "text": "Art. 185", "art": "185", "path": "", "fault": null}
+{"act": "StGB", "site": "260bis/1/fbis", "text": "Art. 185bis", "art": "185bis", "path": "", "fault": null}
+{"act": "StGB", "site": "260bis/1/g", "text": "Art. 221", "art": "221", "path": "", "fault": null}
+{"act": "StGB", "site": "260bis/1/h", "text": "Art. 264", "art": "264", "path": "", "fault": null}
+{"act": "StGB", "site": "260bis/1/i", "text": "Art. 264a", "art": "264a", "path": "", "fault": null}
+{"act": "StGB", "site": "260bis/1/j", "text": "Art. 264c–264h", "art": "264c", "path": "", "fault": null}
+{"act": "StGB", "site": "260bis/1/j", "text": "Art. 264c–264h", "art": "264h", "path": "", "fault": null}
+{"act": "StGB", "site": "260bis/3", "text": "Artikel 3 Absatz 2", "art": "3", "path": "2", "fault": null}
+{"act": "StGB", "site": "260ter/2", "text": "Artikel 3", "art": "3", "path": "", "fault": null}
+{"act": "StGB", "site": "260ter/4", "text": "Art. 48a", "art": "48a", "path": "", "fault": null}
+{"act": "StGB", "site": "260ter/5", "text": "Artikel 7 Absätze 4 und 5", "art": "7", "path": "4", "fault": null}
+{"act": "StGB", "site": "260ter/5", "text": "Artikel 7 Absätze 4 und 5", "art": "7", "path": "5", "fault": null}
+{"act": "StGB", "site": "260sexies/3", "text": "Artikel 7 Absätze 4 und 5", "art": "7", "path": "4", "fault": null}
+{"act": "StGB", "site": "260sexies/3", "text": "Artikel 7 Absätze 4 und 5", "art": "7", "path": "5", "fault": null}
+{"act": "StGB", "site": "264a/1/g", "text": "Artikel 190 Absatz 2 oder 3", "art": "190", "path": "2", "fault": null}
+{"act": "StGB", "site": "264a/1/g", "text": "Artikel 190 Absatz 2 oder 3", "art": "190", "path": "3", "fault": null}
+{"act": "StGB", "site": "264a/1/g", "text": "Artikel 189 Absatz 2 oder 3", "art": "189", "path": "2", "fault": null}
+{"act": "StGB", "site": "264a/1/g", "text": "Artikel 189 Absatz 2 oder 3", "art": "189", "path": "3", "fault": null}
+{"act": "StGB", "site": "264b", "text": "Artikel 264d–264j", "art": "264d", "path": "", "fault": null}
+{"act": "StGB", "site": "264b", "text": "Artikel 264d–264j", "art": "264j", "path": "", "fault": null}
+{"act": "StGB", "site": "264e/1/b", "text": "Artikel 190 Absatz 2 oder 3", "art": "190", "path": "2", "fault": null}
+{"act": "StGB", "site": "264e/1/b", "text": "Artikel 190 Absatz 2 oder 3", "art": "190", "path": "3", "fault": null}
+{"act": "StGB", "site": "264e/1/b", "text": "Artikel 189 Absatz 2 oder 3", "art": "189", "path": "2", "fault": null}
+{"act": "StGB", "site": "264e/1/b", "text": "Artikel 189 Absatz 2 oder 3", "art": "189", "path": "3", "fault": null}
+{"act": "StGB", "site": "264j", "text": "Artikeln 264c–264i", "art": "264c", "path": "", "fault": null}
+{"act": "StGB", "site": "264j", "text": "Artikeln 264c–264i", "art": "264i", "path": "", "fault": null}
+{"act": "StGB", "site": "264m/1", "text": "Artikel 264k", "art": "264k", "path": "", "fault": null}
+{"act": "StGB", "site": "264m/3", "text": "Artikel 7 Absätze 4 und 5", "art": "7", "path": "4", "fault": null}
+{"act": "StGB", "site": "264m/3", "text": "Artikel 7 Absätze 4 und 5", "art": "7", "path": "5", "fault": null}
+{"act": "StGB", "site": "264n", "text": "Artikel 264k", "art": "264k", "path": "", "fault": null}
+{"act": "StGB", "site": "294/1", "text": "Artikel 67", "art": "67", "path": "", "fault": null}
+{"act": "StGB", "site": "294/2", "text": "Artikel 67b", "art": "67b", "path": "", "fault": null}
+{"act": "StGB", "site": "302/3", "text": "Artikel 296 und 297", "art": "296", "path": "", "fault": null}
+{"act": "StGB", "site": "302/3", "text": "Artikel 296 und 297", "art": "297", "path": "", "fault": null}
+{"act": "StGB", "site": "305/1", "text": "Artikeln 59–61, 63 und 64", "art": "59", "path": "", "fault": null}
+{"act": "StGB", "site": "305/1", "text": "Artikeln 59–61, 63 und 64", "art": "61", "path": "", "fault": null}
+{"act": "StGB", "site": "305/1", "text": "Artikeln 59–61, 63 und 64", "art": "63", "path": "", "fault": null}
+{"act": "StGB", "site": "305/1", "text": "Artikeln 59–61, 63 und 64", "art": "64", "path": "", "fault": null}
+{"act": "StGB", "site": "305/1bis", "text": "Artikel 101", "art": "101", "path": "", "fault": null}
+{"act": "StGB", "site": "305/1bis", "text": "Artikel 59–61, 63 oder 64", "art": "59", "path": "", "fault": null}
+{"act": "StGB", "site": "305/1bis", "text": "Artikel 59–61, 63 oder 64", "art": "61", "path": "", "fault": null}
+{"act": "StGB", "site": "305/1bis", "text": "Artikel 59–61, 63 oder 64", "art": "63", "path": "", "fault": null}
+{"act": "StGB", "site": "305/1bis", "text": "Artikel 59–61, 63 oder 64", "art": "64", "path": "", "fault": null}
+{"act": "StGB", "site": "305bis/1", "text": "Artikel 59 Absatz 1", "art": "59", "path": "1", "fault": null}
+{"act": "StGB", "site": "305bis/2/a", "text": "Art. 260ter", "art": "260ter", "path": "", "fault": null}
+{"act": "StGB", "site": "305ter/2", "text": "Artikel 305bis Ziffer 1bis", "art": "305bis", "path": "1bis", "fault": null}
+{"act": "StGB", "site": "308/1", "text": "Art. 303", "art": "303", "path": "", "fault": null}
+{"act": "StGB", "site": "308/1", "text": "Art. 304", "art": "304", "path": "", "fault": null}
+{"act": "StGB", "site": "308/1", "text": "Art. 306 und 307", "art": "306", "path": "", "fault": null}
+{"act": "StGB", "site": "308/1", "text": "Art. 306 und 307", "art": "307", "path": "", "fault": null}
+{"act": "StGB", "site": "308/1", "text": "Art. 48a", "art": "48a", "path": "", "fault": null}
+{"act": "StGB", "site": "308/2", "text": "Art. 306 und 307", "art": "306", "path": "", "fault": null}
+{"act": "StGB", "site": "308/2", "text": "Art. 306 und 307", "art": "307", "path": "", "fault": null}
+{"act": "StGB", "site": "309", "text": "Artikel 306–308", "art": "306", "path": "", "fault": null}
+{"act": "StGB", "site": "309", "text": "Artikel 306–308", "art": "308", "path": "", "fault": null}
+{"act": "StGB", "site": "317bis/1", "text": "Artikeln 251, 252, 255 und 317", "art": "251", "path": "", "fault": null}
+{"act": "StGB", "site": "317bis/1", "text": "Artikeln 251, 252, 255 und 317", "art": "252", "path": "", "fault": null}
+{"act": "StGB", "site": "317bis/1", "text": "Artikeln 251, 252, 255 und 317", "art": "255", "path": "", "fault": null}
+{"act": "StGB", "site": "317bis/1", "text": "Artikeln 251, 252, 255 und 317", "art": "317", "path": "", "fault": null}
+{"act": "StGB", "site": "317bis/2", "text": "Artikeln 251, 252, 255 und 317", "art": "251", "path": "", "fault": null}
+{"act": "StGB", "site": "317bis/2", "text": "Artikeln 251, 252, 255 und 317", "art": "252", "path": "", "fault": null}
+{"act": "StGB", "site": "317bis/2", "text": "Artikeln 251, 252, 255 und 317", "art": "255", "path": "", "fault": null}
+{"act": "StGB", "site": "317bis/2", "text": "Artikeln 251, 252, 255 und 317", "art": "317", "path": "", "fault": null}
+{"act": "StGB", "site": "317bis/3", "text": "Artikeln 251, 252, 255 und 317", "art": "251", "path": "", "fault": null}
+{"act": "StGB", "site": "317bis/3", "text": "Artikeln 251, 252, 255 und 317", "art": "252", "path": "", "fault": null}
+{"act": "StGB", "site": "317bis/3", "text": "Artikeln 251, 252, 255 und 317", "art": "255", "path": "", "fault": null}
+{"act": "StGB", "site": "317bis/3", "text": "Artikeln 251, 252, 255 und 317", "art": "317", "path": "", "fault": null}
+{"act": "StGB", "site": "321bis/1", "text": "Artikel 321", "art": "321", "path": "", "fault": null}
+{"act": "StGB", "site": "321ter/5", "text": "Artikel 179octies", "art": "179octies", "path": "", "fault": null}
+{"act": "StGB", "site": "322/1", "text": "Art. 28 Abs. 2 und 3", "art": "28", "path": "2", "fault": null}
+{"act": "StGB", "site": "322/1", "text": "Art. 28 Abs. 2 und 3", "art": "28", "path": "3", "fault": null}
+{"act": "StGB", "site": "322/3", "text": "Art. 28 Abs. 2 und 3", "art": "28", "path": "2", "fault": null}
+{"act": "StGB", "site": "322/3", "text": "Art. 28 Abs. 2 und 3", "art": "28", "path": "3", "fault": null}
+{"act": "StGB", "site": "322bis/1", "text": "Artikel 28 Absätze 2 und 3", "art": "28", "path": "2", "fault": null}
+{"act": "StGB", "site": "322bis/1", "text": "Artikel 28 Absätze 2 und 3", "art": "28", "path": "3", "fault": null}
+{"act": "StGB", "site": "322bis/2", "text": "Artikel 28 Absatz 1", "art": "28", "path": "1", "fault": null}
+{"act": "StGB", "site": "326bis/1", "text": "Artikel 325quater", "art": "325quater", "path": "", "fault": null}
+{"act": "StGB", "site": "333/3", "text": "Artikel 106 und 107", "art": "106", "path": "", "fault": null}
+{"act": "StGB", "site": "333/3", "text": "Artikel 106 und 107", "art": "107", "path": "", "fault": "repealed"}
+{"act": "StGB", "site": "333/4", "text": "Artikel 41", "art": "41", "path": "", "fault": null}
+{"act": "StGB", "site": "333/4", "text": "Artikel 106", "art": "106", "path": "", "fault": null}
+{"act": "StGB", "site": "333/5", "text": "Artikel 34", "art": "34", "path": "", "fault": null}
+{"act": "StGB", "site": "333/5", "text": "Artikel 34", "art": "34", "path": "", "fault": null}
+{"act": "StGB", "site": "349d/1/c", "text": "Artikel 349c", "art": "349c", "path": "", "fault": null}
+{"act": "StGB", "site": "355a/4", "text": "Art. 349b", "art": "349b", "path": "", "fault": null}
+{"act": "StGB", "site": "356/3", "text": "Artikel 357 Absatz 1", "art": "357", "path": "1", "fault": null}
+{"act": "StGB", "site": "357/2/d", "text": "Artikeln 13 und 14", "art": "13", "path": "", "fault": null}
+{"act": "StGB", "site": "357/2/d", "text": "Artikeln 13 und 14", "art": "14", "path": "", "fault": null}
+{"act": "StGB", "site": "357/4", "text": "Artikel 15", "art": "15", "path": "", "fault": null}
+{"act": "StGB", "site": "362", "text": "Art. 197 Abs. 4", "art": "197", "path": "4", "fault": null}
+{"act": "StGB", "site": "374/3", "text": "Artikel 73", "art": "73", "path": "", "fault": null}
+{"act": "StGB", "site": "379/1", "text": "Artikeln 59–61 und 63", "art": "59", "path": "", "fault": null}
+{"act": "StGB", "site": "379/1", "text": "Artikeln 59–61 und 63", "art": "61", "path": "", "fault": null}
+{"act": "StGB", "site": "379/1", "text": "Artikeln 59–61 und 63", "art": "63", "path": "", "fault": null}
+{"act": "StGB", "site": "380/2/b", "text": "Artikel 81 oder 90 Absatz 3", "art": "81", "path": "", "fault": null}
+{"act": "StGB", "site": "380/2/b", "text": "Artikel 81 oder 90 Absatz 3", "art": "90", "path": "3", "fault": null}
+{"act": "StGB", "site": "380a/1", "text": "Artikel 64 Absatz 1bis", "art": "64", "path": "1bis", "fault": null}
+{"act": "StGB", "site": "387/1/d", "text": "Artikel 80", "art": "80", "path": "", "fault": null}
+{"act": "StGB", "site": "387/1/e", "text": "Artikel 83", "art": "83", "path": "", "fault": null}
+{"act": "StGB", "site": "387/1bis", "text": "Art. 64c Abs. 1", "art": "64c", "path": "1", "fault": null}
+{"act": "StGB", "site": "387/4/b", "text": "Art. 74–85, 91 und 92", "art": "74", "path": "", "fault": null}
+{"act": "StGB", "site": "387/4/b", "text": "Art. 74–85, 91 und 92", "art": "85", "path": "", "fault": null}
+{"act": "StGB", "site": "387/4/b", "text": "Art. 74–85, 91 und 92", "art": "91", "path": "", "fault": null}
+{"act": "StGB", "site": "387/4/b", "text": "Art. 74–85, 91 und 92", "art": "92", "path": "", "fault": null}

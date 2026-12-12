@@ -244,7 +244,23 @@ def parse_act(path):
             more = Article(extra)
             more.status = "repealed"
             arts.append(more)
+    supplement(re.split(r"[.@]", pathlib.Path(path).name)[0], arts)
     return arts
+
+
+SUPPLEMENTS = json.loads((ROOT / "data" / "markup-supplements.json").read_text(encoding="utf-8"))
+
+
+def supplement(abbrev, arts):
+    """Add the subdivisions data/markup-supplements.json lists, which the statute has
+    but the Fedlex markup lacks, after the subdivision named (or first)."""
+    for s in SUPPLEMENTS.get(abbrev, []):
+        for a in arts:
+            if a.id != s["art"] or any(p == s["add"] for p, _ in a.subs):
+                continue
+            paths = [p for p, _ in a.subs]
+            at = paths.index(s["after"]) + 1 if s["after"] in paths else 0
+            a.subs.insert(at, (s["add"], "inForce"))
 
 
 # ---------------------------------------------------------------------------
@@ -263,7 +279,7 @@ TOKEN = re.compile(
     r"|(?P<let>\b" + LET + r"\b)"
     r"|(?P<ff>\bff\.)"
     r"|(?P<satz>\b(?:erster|zweiter|dritter|vierter|letzter)\s+Satz\b)"
-    r"|(?P<sep>,|\bund\b|\boder\b|\bsowie\b|\bbzw\.|\bbeziehungsweise\b|–|-|\bbis\b)"
+    r"|(?P<sep>,|\bund\b|\boder\b|\bsowie\b|\bbzw\.|\bbeziehungsweise\b|–|−|-|\bbis\b)"
     r"|(?P<ws>\s+)"
     r"|(?P<other>\S)")
 
@@ -411,6 +427,12 @@ class Parser:
         one()
         while (self.peek()[0] == "sep" and self.peek(1)[0] == "num"
                and self.peek(2)[0] not in ("abs", "zif")):
+            if not prefix:
+                # «Artikel 165 Ziffer 1, 166 und 167»: at article level a number the
+                # article has no Ziffer of is the next article, as for paragraphs.
+                known = self.paths_of(art)
+                if known is None or self.peek(1)[1] not in known:
+                    break
             self.take()
             one()
 

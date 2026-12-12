@@ -13,6 +13,8 @@ open SwissLaw.Fedlex
 
 /-- Citations of the BV in the other acts. -/
 def intoBV : List Ref := [
+  { site := "StGB:66d/2", text := "Artikel 25 Absätze 2 und 3", art := "25", path := "2", artIdx := 26, subIdx := some 1 },
+  { site := "StGB:66d/2", text := "Artikel 25 Absätze 2 und 3", art := "25", path := "3", artIdx := 26, subIdx := some 2 },
   { site := "FINMAG:Ingress", text := "Artikel 95 und 98", art := "95", path := "", artIdx := 109, subIdx := none },
   { site := "FINMAG:Ingress", text := "Artikel 95 und 98", art := "98", path := "", artIdx := 112, subIdx := none },
   { site := "GwG:Ingress", text := "Artikel 95 und 98", art := "95", path := "", artIdx := 109, subIdx := none },
@@ -31,7 +33,9 @@ def intoBV : List Ref := [
   { site := "FinfraG:Ingress", text := "Artikel 95 und 98 Absätze 1 und 2", art := "98", path := "1", artIdx := 112, subIdx := some 0 },
   { site := "FinfraG:Ingress", text := "Artikel 95 und 98 Absätze 1 und 2", art := "98", path := "2", artIdx := 112, subIdx := some 1 },
   { site := "BEG:Ingress", text := "Artikel 98 Absatz 1 und 122 Absatz 1", art := "98", path := "1", artIdx := 112, subIdx := some 0 },
-  { site := "BEG:Ingress", text := "Artikel 98 Absatz 1 und 122 Absatz 1", art := "122", path := "1", artIdx := 146, subIdx := some 0 }
+  { site := "BEG:Ingress", text := "Artikel 98 Absatz 1 und 122 Absatz 1", art := "122", path := "1", artIdx := 146, subIdx := some 0 },
+  { site := "StGB:Ingress", text := "Artikel 123 Absätze 1 und 3", art := "123", path := "1", artIdx := 147, subIdx := some 0 },
+  { site := "StGB:Ingress", text := "Artikel 123 Absätze 1 und 3", art := "123", path := "3", artIdx := 147, subIdx := some 2 }
 ]
 
 /-- The citations of the BV from other acts that do not resolve: exactly these. -/
@@ -1818,6 +1822,7 @@ def intoKAG : List Ref := [
   { site := "InsV-FINMA:2/1/f", text := "Artikel 118a", art := "118a", path := "", artIdx := 125, subIdx := none },
   { site := "InsV-FINMA:2/1/g", text := "Artikel 110 Absatz 1", art := "110", path := "1", artIdx := 116, subIdx := some 0 },
   { site := "InsV-FINMA:40/2", text := "Artikel 138b", art := "138b", path := "", artIdx := 162, subIdx := none },
+  { site := "StGB:327a/d", text := "Artikel 46 Absatz 3", art := "46", path := "3", artIdx := 49, subIdx := some 2 },
   { site := "KKV:1a:basis", text := "(Art. 2 Abs. 2 Bst. f KAG)", art := "2", path := "2/f", artIdx := 1, subIdx := some 13 },
   { site := "KKV:1b:basis", text := "(Art. 2 Abs. 2 Bst. d KAG)", art := "2", path := "2/d", artIdx := 1, subIdx := some 11 },
   { site := "KKV:2:basis", text := "(Art. 2 Abs. 3 KAG)", art := "2", path := "3", artIdx := 1, subIdx := some 17 },
@@ -2806,5 +2811,86 @@ def intoBEG : List Ref := [
 
 /-- The citations of the BEG from other acts that do not resolve: exactly these. -/
 theorem intoBEG_faults : faults BEG.act intoBEG = [] := by decide +kernel
+
+/-- Citations of the StGB in the other acts. -/
+def intoStGB : List Ref := [
+  { site := "FINMAG:35/5", text := "Artikeln 70–72", art := "70", path := "", artIdx := 93, subIdx := none },
+  { site := "FINMAG:35/5", text := "Artikeln 70–72", art := "72", path := "", artIdx := 95, subIdx := none },
+  { site := "GwG:1", text := "Artikel 305bis", art := "305bis", path := "", artIdx := 387, subIdx := none },
+  { site := "GwG:1", text := "Artikel 260quinquies Absatz 1", art := "260quinquies", path := "1", artIdx := 321, subIdx := some 0 },
+  { site := "GwG:6/2/b", text := "Artikel 305bis Ziffer 1bis", art := "305bis", path := "1bis", artIdx := 387, subIdx := some 1 },
+  { site := "GwG:6/2/b", text := "Art. 260ter", art := "260ter", path := "", artIdx := 319, subIdx := none },
+  { site := "GwG:6/2/b", text := "Art. 260quinquies Abs. 1", art := "260quinquies", path := "1", artIdx := 321, subIdx := some 0 },
+  { site := "GwG:8a/2/b", text := "Artikel 305bis Ziffer 1bis", art := "305bis", path := "1bis", artIdx := 387, subIdx := some 1 },
+  { site := "GwG:8a/2/b", text := "Art. 260ter", art := "260ter", path := "", artIdx := 319, subIdx := none },
+  { site := "GwG:8a/2/b", text := "Art. 260quinquies Abs. 1", art := "260quinquies", path := "1", artIdx := 321, subIdx := some 0 },
+  { site := "GwG:9/1/a/1", text := "Artikel 260ter oder 305bis", art := "260ter", path := "", artIdx := 319, subIdx := none },
+  { site := "GwG:9/1/a/1", text := "Artikel 260ter oder 305bis", art := "305bis", path := "", artIdx := 387, subIdx := none },
+  { site := "GwG:9/1/a/2", text := "Artikel 305bis Ziffer 1bis", art := "305bis", path := "1bis", artIdx := 387, subIdx := some 1 },
+  { site := "GwG:9/1/a/4", text := "Art. 260quinquies Abs. 1", art := "260quinquies", path := "1", artIdx := 321, subIdx := some 0 },
+  { site := "GwG:9/1bis/a", text := "Artikel 260ter oder 305bis", art := "260ter", path := "", artIdx := 319, subIdx := none },
+  { site := "GwG:9/1bis/a", text := "Artikel 260ter oder 305bis", art := "305bis", path := "", artIdx := 387, subIdx := none },
+  { site := "GwG:9/1bis/b", text := "Artikel 305bis Ziffer 1bis", art := "305bis", path := "1bis", artIdx := 387, subIdx := some 1 },
+  { site := "GwG:9/1bis/d", text := "Art. 260quinquies Abs. 1", art := "260quinquies", path := "1", artIdx := 321, subIdx := some 0 },
+  { site := "GwG:9/1ter/a/1", text := "Artikel 260ter oder 305bis", art := "260ter", path := "", artIdx := 319, subIdx := none },
+  { site := "GwG:9/1ter/a/1", text := "Artikel 260ter oder 305bis", art := "305bis", path := "", artIdx := 387, subIdx := none },
+  { site := "GwG:9/1ter/a/2", text := "Artikel 305bis Ziffer 1bis", art := "305bis", path := "1bis", artIdx := 387, subIdx := some 1 },
+  { site := "GwG:9/1ter/a/4", text := "Art. 260quinquies Abs. 1", art := "260quinquies", path := "1", artIdx := 321, subIdx := some 0 },
+  { site := "GwG:9/2/b", text := "Artikel 321", art := "321", path := "", artIdx := 405, subIdx := none },
+  { site := "GwG:9a/1", text := "Artikel 305ter Absatz 2", art := "305ter", path := "2", artIdx := 388, subIdx := some 1 },
+  { site := "GwG:9b/1", text := "Artikel 305ter Absatz 2", art := "305ter", path := "2", artIdx := 388, subIdx := some 1 },
+  { site := "GwG:10/1", text := "Artikel 305ter Absatz 2", art := "305ter", path := "2", artIdx := 388, subIdx := some 1 },
+  { site := "GwG:10a/1", text := "Artikel 305ter Absatz 2", art := "305ter", path := "2", artIdx := 388, subIdx := some 1 },
+  { site := "GwG:10a/3", text := "Artikel 305ter Absatz 2", art := "305ter", path := "2", artIdx := 388, subIdx := some 1 },
+  { site := "GwG:10a/3bis", text := "Artikel 305ter Absatz 2", art := "305ter", path := "2", artIdx := 388, subIdx := some 1 },
+  { site := "GwG:11/2/a", text := "Artikel 305ter Absatz 2", art := "305ter", path := "2", artIdx := 388, subIdx := some 1 },
+  { site := "GwG:11a/1", text := "Artikel 305ter Absatz 2", art := "305ter", path := "2", artIdx := 388, subIdx := some 1 },
+  { site := "GwG:15/5/a", text := "Artikel 260ter oder 305bis", art := "260ter", path := "", artIdx := 319, subIdx := none },
+  { site := "GwG:15/5/a", text := "Artikel 260ter oder 305bis", art := "305bis", path := "", artIdx := 387, subIdx := none },
+  { site := "GwG:15/5/b", text := "Artikel 305bis Ziffer 1bis", art := "305bis", path := "1bis", artIdx := 387, subIdx := some 1 },
+  { site := "GwG:15/5/d", text := "Art. 260quinquies Abs. 1", art := "260quinquies", path := "1", artIdx := 321, subIdx := some 0 },
+  { site := "GwG:16/1/a", text := "Artikel 260ter, 305bis oder 305ter Absatz 1", art := "260ter", path := "", artIdx := 319, subIdx := none },
+  { site := "GwG:16/1/a", text := "Artikel 260ter, 305bis oder 305ter Absatz 1", art := "305bis", path := "", artIdx := 387, subIdx := none },
+  { site := "GwG:16/1/a", text := "Artikel 260ter, 305bis oder 305ter Absatz 1", art := "305ter", path := "1", artIdx := 388, subIdx := some 0 },
+  { site := "GwG:16/1/b", text := "Artikel 305bis Ziffer 1bis", art := "305bis", path := "1bis", artIdx := 387, subIdx := some 1 },
+  { site := "GwG:16/1/d", text := "Art. 260quinquies Abs. 1", art := "260quinquies", path := "1", artIdx := 321, subIdx := some 0 },
+  { site := "GwG:23/4/a", text := "Artikel 260ter, 305bis oder 305ter Absatz 1", art := "260ter", path := "", artIdx := 319, subIdx := none },
+  { site := "GwG:23/4/a", text := "Artikel 260ter, 305bis oder 305ter Absatz 1", art := "305bis", path := "", artIdx := 387, subIdx := none },
+  { site := "GwG:23/4/a", text := "Artikel 260ter, 305bis oder 305ter Absatz 1", art := "305ter", path := "1", artIdx := 388, subIdx := some 0 },
+  { site := "GwG:23/4/b", text := "Artikel 305bis Ziffer 1bis", art := "305bis", path := "1bis", artIdx := 387, subIdx := some 1 },
+  { site := "GwG:23/4/d", text := "Art. 260quinquies Abs. 1", art := "260quinquies", path := "1", artIdx := 321, subIdx := some 0 },
+  { site := "GwG:23/5", text := "Artikel 305ter Absatz 2", art := "305ter", path := "2", artIdx := 388, subIdx := some 1 },
+  { site := "GwG:27/4/a", text := "Artikel 260ter oder 305bis", art := "260ter", path := "", artIdx := 319, subIdx := none },
+  { site := "GwG:27/4/a", text := "Artikel 260ter oder 305bis", art := "305bis", path := "", artIdx := 387, subIdx := none },
+  { site := "GwG:27/4/b", text := "Artikel 305bis Ziffer 1bis", art := "305bis", path := "1bis", artIdx := 387, subIdx := some 1 },
+  { site := "GwG:27/4/d", text := "Art. 260quinquies Abs. 1", art := "260quinquies", path := "1", artIdx := 321, subIdx := some 0 },
+  { site := "GwG:29a/1", text := "Artikeln 260ter, 260quinquies Absatz 1, 305bis und 305ter Absatz 1", art := "260ter", path := "", artIdx := 319, subIdx := none },
+  { site := "GwG:29a/1", text := "Artikeln 260ter, 260quinquies Absatz 1, 305bis und 305ter Absatz 1", art := "260quinquies", path := "1", artIdx := 321, subIdx := some 0 },
+  { site := "GwG:29a/1", text := "Artikeln 260ter, 260quinquies Absatz 1, 305bis und 305ter Absatz 1", art := "305bis", path := "", artIdx := 387, subIdx := none },
+  { site := "GwG:29a/1", text := "Artikeln 260ter, 260quinquies Absatz 1, 305bis und 305ter Absatz 1", art := "305ter", path := "1", artIdx := 388, subIdx := some 0 },
+  { site := "GwG:34/1", text := "Artikel 305ter Absatz 2", art := "305ter", path := "2", artIdx := 388, subIdx := some 1 },
+  { site := "GwV:12a/1", text := "Artikel 305ter Absatz 2", art := "305ter", path := "2", artIdx := 388, subIdx := some 1 },
+  { site := "GwV:12a/2/a", text := "Artikel 305ter Absatz 2", art := "305ter", path := "2", artIdx := 388, subIdx := some 1 },
+  { site := "GwV:12b/1/a", text := "Artikel 305ter Absatz 2", art := "305ter", path := "2", artIdx := 388, subIdx := some 1 },
+  { site := "GwV:12b/1/c", text := "Artikel 305ter Absatz 2", art := "305ter", path := "2", artIdx := 388, subIdx := some 1 },
+  { site := "GwV:12b/2", text := "Artikel 305ter Absatz 2", art := "305ter", path := "2", artIdx := 388, subIdx := some 1 },
+  { site := "GwV:12c", text := "Artikel 305ter Absatz 2", art := "305ter", path := "2", artIdx := 388, subIdx := some 1 },
+  { site := "GwV-FINMA:21", text := "Artikel 305bis Ziffer 1bis", art := "305bis", path := "1bis", artIdx := 387, subIdx := some 1 },
+  { site := "GwV-FINMA:25a", text := "Artikel 305ter Absatz 2", art := "305ter", path := "2", artIdx := 388, subIdx := some 1 },
+  { site := "GwV-FINMA:74/1/f", text := "Artikel 305ter Absatz 2", art := "305ter", path := "2", artIdx := 388, subIdx := some 1 },
+  { site := "FINIG:2/2/c", text := "Artikel 321", art := "321", path := "", artIdx := 405, subIdx := none },
+  { site := "FIDLEG:29/2/a", text := "Artikeln 137–172ter", art := "137", path := "", artIdx := 168, subIdx := none },
+  { site := "FIDLEG:29/2/a", text := "Artikeln 137–172ter", art := "172ter", path := "", artIdx := 212, subIdx := none },
+  { site := "FIDLEV:41/1/i", text := "Artikeln 137–172ter", art := "137", path := "", artIdx := 168, subIdx := none },
+  { site := "FIDLEV:41/1/i", text := "Artikeln 137–172ter", art := "172ter", path := "", artIdx := 212, subIdx := none },
+  { site := "InsV-FINMA:15/2/h", text := "Art. 324 Ziff. 2 und 3", art := "324", path := "2", artIdx := 419, subIdx := some 2 },
+  { site := "InsV-FINMA:15/2/h", text := "Art. 324 Ziff. 2 und 3", art := "324", path := "3", artIdx := 419, subIdx := some 3 },
+  { site := "InsV-FINMA:23/1", text := "Art. 324 Ziff. 2", art := "324", path := "2", artIdx := 419, subIdx := some 2 },
+  { site := "InsV-FINMA:24/1", text := "Art. 324 Ziff. 3", art := "324", path := "3", artIdx := 419, subIdx := some 3 },
+  { site := "PfG:46/2", text := "Artikel 285", art := "285", path := "", artIdx := 366, subIdx := none }
+]
+
+/-- The citations of the StGB from other acts that do not resolve: exactly these. -/
+theorem intoStGB_faults : faults StGB.act intoStGB = [] := by decide +kernel
 
 end SwissLaw.Gen.CrossRefs

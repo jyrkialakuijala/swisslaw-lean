@@ -34,7 +34,8 @@ One row per sanction clause: the intentional offence, an aggravated variant
 table is regular, so that it can feed a chart: every row has the same fields,
 and amounts are whole francs (0 = not provided for).
 
-The category follows the Swiss Criminal Code (StGB, not in this collection):
+The category follows the Swiss Criminal Code (StGB; proved against its Art. 10 and
+103 in `Penal.MoneyLaundering.table_follows_art10`):
 an offence punishable by a custodial sentence of more than three years is a
 felony (Verbrechen, Art. 10 Abs. 2 StGB), one punishable by a custodial
 sentence of up to three years or by a monetary penalty (Geldstrafe) a

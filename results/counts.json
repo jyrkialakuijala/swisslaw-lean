@@ -1,14 +1,14 @@
 {
-  "acts": 40,
-  "articles": 3333,
-  "subdivisions": 13448,
-  "internalCitations": 1870,
-  "externalCitations": 1976,
-  "externalCitationsActIdentified": 1893,
-  "citationsIntoFormalizedActs": 1406,
-  "delegations": 1390,
+  "acts": 41,
+  "articles": 3847,
+  "subdivisions": 14737,
+  "internalCitations": 2384,
+  "externalCitations": 2092,
+  "externalCitationsActIdentified": 1988,
+  "citationsIntoFormalizedActs": 1483,
+  "delegations": 1392,
   "definedTerms": 67,
-  "amendmentEvents": 1458,
+  "amendmentEvents": 1845,
   "coverage": {
     "BV": {
       "modelled": 291,
@@ -169,6 +169,10 @@
     "BEG": {
       "modelled": 22,
       "inForce": 169
+    },
+    "StGB": {
+      "modelled": 14,
+      "inForce": 1426
     }
   },
   "scrutiny": {
@@ -371,6 +375,11 @@
       "formalized": 22,
       "readForFinding": 0,
       "mechanicalOnly": 147
+    },
+    "StGB": {
+      "formalized": 14,
+      "readForFinding": 0,
+      "mechanicalOnly": 1412
     }
   },
   "circulars": {
@@ -424,15 +433,15 @@
   },
   "findings": {
     "proved": {
-      "reference": 18,
+      "reference": 21,
       "numbering": 0,
       "wording": 3,
       "logic": 45,
       "outdated": 0
     },
     "mechanical": {
-      "reference": 7,
-      "numbering": 18,
+      "reference": 9,
+      "numbering": 19,
       "wording": 6,
       "logic": 0,
       "outdated": 20

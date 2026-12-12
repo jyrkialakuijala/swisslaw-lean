@@ -398,5 +398,15 @@
   "file": "SR-957.1-BEG-de-20261001.txt",
   "sha256": "729912ba4b3a859ef8253805d736a43441b8009302035e03db737298b5f1d924",
   "xmlSha256": "777a72a7364e513f69d346390bd8398a5c1f1f23298c18b893d68bbba20b5647"
+ },
+ {
+  "abbrev": "StGB",
+  "sr": "311.0",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/54/757_781_799",
+  "version": "2026-11-01",
+  "language": "de",
+  "file": "SR-311.0-StGB-de-20261101.txt",
+  "sha256": "0e108ecc27451605931ce09701815367391cde552624c150576f820036661f9a",
+  "xmlSha256": "1bcc8bd6d5654c53d3392e922a9f8f657ecd12e44d17a3d14d686f17cd90010b"
  }
 ]
