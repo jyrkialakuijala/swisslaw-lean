@@ -176,9 +176,9 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 142 | PowerPoint and Excel input — **done** (PowerPoint, Excel; tested with a LibreOffice file) | M |
 | 143 | OCR for scanned PDFs, optional — **done** (`--ocr`; untested here, tesseract not installed; scanned pages always named) | M |
 | 144 | French and Italian citations («art. 5 al. 2 LBA») — **done** (62 abbreviations from the Fedlex titles; five FINMA ordinances have none) | M |
-| 145 | English citations («Art. 5 para. 2 AMLA») | M |
-| 146 | Circular margin numbers mapped to their successor provisions (with item 92) | M |
-| 147 | A suggested replacement when a citation fails | M |
+| 145 | English citations («Art. 5 para. 2 AMLA») — **done** (`data/english-abbreviations.json`) | M |
+| 146 | Circular margin numbers mapped to their successor provisions (with item 92) — **done** (closest provision for margin numbers outside the tables, from item 132) | M |
+| 147 | A suggested replacement when a citation fails — **done** (subdivision with the closest wording; example in `data/document-example`) | M |
 | 148 | Quoted text in a document checked against the provision | M |
 | 149 | An annotated copy of the document (comments in Word, notes in PDF) | M |
 | 150 | An HTML report with links to Fedlex | S |

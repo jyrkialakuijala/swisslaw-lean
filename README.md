@@ -251,6 +251,10 @@ against the acts of this project, as in force and as on 1 January 2027 and
 LBCR») are read too: the tool takes the French and Italian abbreviations from
 the titles of the Fedlex texts (62, for all acts but five FINMA ordinances that
 have none) and rewrites each citation in German form before checking it.
+English citations («Art. 5 para. 2 let. a AMLA», «Articles 3 and 4 of the
+BankA») are read the same way, with the short titles of Fedlex's English
+translations ([data/english-abbreviations.json](data/english-abbreviations.json):
+19 from Fedlex's metadata, four from the translations themselves).
 It lists each citation that needs a look:
 
 | Finding | Meaning |
@@ -262,7 +266,13 @@ It lists each citation that needs a look:
 | paragraph omitted | «Art. 2 Bst. e» where the letter sits in Abs. 1: imprecise, not failing |
 | earlier act | «der Bankenverordnung vom 17. Mai 1972»: an earlier act of the name |
 | unknown act | an abbreviation of no act in force («Art. 15 BEHG») |
-| circular | a FINMA circular not in force, or repealed on 1 January 2027; for a margin number of 2013/7, 2015/2 or 2019/1 («FINMA-RS 2015/2 Rz 104–110»), the articles of the ordinance that take it over |
+| circular | a FINMA circular not in force, or repealed on 1 January 2027; for a margin number of 2013/7, 2015/2 or 2019/1 («FINMA-RS 2015/2 Rz 104–110»), the articles of the ordinance that take it over, and for one FINMA's table leaves out, the provision of 2027 that holds most of its words (`results/concordance.csv`) |
+
+A failing citation comes with a suggestion where the words it cited still
+stand somewhere. The suggestion is the subdivision, in the act or in an act new
+on that date, whose wording is closest to the cited one (the matcher of
+`tools/moves.py`, at least 0.7). For example, «Art. 71b Bst. d ERV» fails on
+1 January 2027, and its wording is then in Art. 71b Abs. 1 Bst. d.
 
 The documents and the results stay on the machine where it runs: nothing is
 sent anywhere, and `--csv`/`--json` refuse a path inside the repository.

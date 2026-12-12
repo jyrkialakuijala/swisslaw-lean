@@ -1,0 +1,30 @@
+{
+ "source": "Fedlex SPARQL (jolux:titleShort of the English expression of each act), queried 2026-12-12; the entries under «byHand» are from the English translations on Fedlex, which give no short title in the metadata",
+ "fedlex": {
+  "AMLA": "GwG",
+  "AMLO": "GwV",
+  "CAO": "ERV",
+  "CISA": "KAG",
+  "CISO": "KKV",
+  "CISO-FINMA": "KKV-FINMA",
+  "Cst.": "BV",
+  "FINMASA": "FINMAG",
+  "FINSO": "FIDLEV",
+  "FISA": "BEG",
+  "FinIA": "FINIG",
+  "FinIO": "FINIV",
+  "FinIO-FINMA": "FINIV-FINMA",
+  "FinMIA": "FinfraG",
+  "FinMIO": "FinfraV",
+  "FinMIO-FINMA": "FinfraV-FINMA",
+  "FinSA": "FIDLEG",
+  "LiqO": "LiqV",
+  "SCC": "StGB"
+ },
+ "byHand": {
+  "BankA": "BankG",
+  "BankO": "BankV",
+  "AMLO-FINMA": "GwV-FINMA",
+  "FinSO": "FIDLEV"
+ }
+}

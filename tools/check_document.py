@@ -40,7 +40,9 @@ could be assigned to.
 The parser reads German citations («Art./Artikel, Abs., Bst., Ziff.»). French and Italian ones
 («art. 5 al. 2 let. a LBA», «art. 3 cpv. 1 lett. b LBCR») are rewritten in German form first,
 with the French and Italian abbreviations the Fedlex titles give, and reported in that form;
-long names («de la loi sur les banques») are not read.
+long names («de la loi sur les banques») are not read. English citations («Art. 5 para. 2 let. a
+AMLA») likewise, with the short titles of Fedlex's English translations
+(data/english-abbreviations.json).
 
 The documents and the results stay on this machine: nothing is sent anywhere, and
 --csv and --json refuse a path inside the repository (except .cache/), so that no
@@ -437,18 +439,24 @@ def foreign_abbreviations():
                     _FOREIGN.setdefault(cand, a["abbrev"])
     for k, v in FOREIGN_FIXED.items():
         _FOREIGN.setdefault(k, v)
+    # English: Fedlex's short titles of the English translations (data/english-abbreviations.json).
+    e = json.loads((ROOT / "data" / "english-abbreviations.json").read_text())
+    for k, v in {**e["fedlex"], **e["byHand"]}.items():
+        _FOREIGN.setdefault(k, v)
     return _FOREIGN
 
 
 F_NUM = r"\d+[a-z]?(?:bis|ter|quater|quinquies|sexies|septies|octies|novies|decies)?"
 F_UNIT = {"al.": "Abs.", "alinéa": "Abs.", "alinéas": "Abs.", "cpv.": "Abs.", "capoverso": "Abs.", "capoversi": "Abs.",
           "let.": "Bst.", "lettre": "Bst.", "lettres": "Bst.", "lett.": "Bst.", "lettera": "Bst.", "lettere": "Bst.",
-          "ch.": "Ziff.", "chiffre": "Ziff.", "chiffres": "Ziff.", "n.": "Ziff.", "numero": "Ziff.", "numeri": "Ziff."}
+          "ch.": "Ziff.", "chiffre": "Ziff.", "chiffres": "Ziff.", "n.": "Ziff.", "numero": "Ziff.", "numeri": "Ziff.",
+          "para.": "Abs.", "paras.": "Abs.", "paragraph": "Abs.", "paragraphs": "Abs.", "letter": "Bst.",
+          "letters": "Bst.", "no.": "Ziff.", "number": "Ziff."}
 F_UNITS = "|".join(re.escape(k) for k in sorted(F_UNIT, key=len, reverse=True))
 F_SPAN = re.compile(
-    r"(?<![\wÀ-ÿ])(?:art\.|artt\.|articles?|articol[oi])\s*" + F_NUM +
-    r"(?:(?:\s*,\s*|\s+(?:et|e)\s+|\s+)(?:(?:" + F_UNITS + r")\s*)?(?:" + F_NUM + r"|[a-z](?:bis|ter|quater)?)(?![\wÀ-ÿ]))*"
-    r"(?P<tail>\s*,?\s*(?:(?:de la|du|des|de l’|della|del|dello|dell’)\s*)?(?P<abbr>[A-ZÀ-Ý][\wÀ-ÿ.-]*))?")
+    r"(?<![\wÀ-ÿ])(?:art\.|artt\.|articles?|articol[oi]|Arts?\.|Articles?)\s*" + F_NUM +
+    r"(?:(?:\s*,\s*|\s+(?:et|e|and)\s+|\s+)(?:(?:" + F_UNITS + r")\s*)?(?:" + F_NUM + r"|[a-z](?:bis|ter|quater)?)(?![\wÀ-ÿ]))*"
+    r"(?P<tail>\s*,?\s*(?:(?:de la|du|des|de l’|della|del|dello|dell’|of the|of)\s*)?(?P<abbr>[A-ZÀ-Ý][\wÀ-ÿ.-]*))?")
 
 
 def from_french_italian(words):
@@ -462,9 +470,9 @@ def from_french_italian(words):
         if not ab or ab not in names:
             return m.group(0)
         body = m.group(0)[:m.start("tail") - m.start()] if m.group("tail") else m.group(0)
-        out = re.sub(r"^(?:art\.|artt\.|articles?|articol[oi])\s*", "Art. ", body)
+        out = re.sub(r"^(?:art\.|artt\.|articles?|articol[oi]|Arts?\.|Articles?)\s*", "Art. ", body)
         out = re.sub(r"(?<![\wÀ-ÿ])(" + F_UNITS + r")(?=\s|\d|$)", lambda u: F_UNIT[u.group(1)], out)
-        out = re.sub(r"\s+(?:et|e)\s+", " und ", out)
+        out = re.sub(r"\s+(?:et|e|and)\s+", " und ", out)
         return out + " " + names[ab]
     return F_SPAN.sub(de, words)
 
@@ -509,6 +517,30 @@ def check(documents):
         if a is None:
             return None
         return " ".join(w for q, w, _ in a.texts if not path or q == path or q.startswith(path + "/"))
+
+    def suggestion(old_words, candidates):
+        """The subdivision of the acts `candidates` [(act, arts)] whose wording (with what it contains)
+        is closest to `old_words`, by the matcher of tools/moves.py (at least 0.7), as «Art. 71b
+        Abs. 1 Bst. d ERV (0.98)»; None below that or for a wording under 40 characters."""
+        import moves as mv
+        from textchecks import cite
+        if not old_words or len(old_words) < 40:
+            return None
+        x = mv.norm(old_words)
+        best = (0.0, "", "", "")
+        for ab_, arts in candidates:
+            for a in arts:
+                if a.status != "inForce":
+                    continue
+                for q in [""] + [q for q, _, _ in a.texts if q]:
+                    w = wording([a], a.id, q)
+                    if w and abs(len(w) - len(old_words)) < max(len(w), len(old_words)) * 0.5:
+                        r = mv.ratio(x, mv.norm(w))
+                        if r > best[0]:
+                            best = (r, ab_, a.id, q)
+        if best[0] < mv.THRESHOLD:
+            return None
+        return f"{cite(best[2], best[3])} {best[1]} ({best[0]:.2f})"
 
     rows = []    # document, at, text, act, article, path, finding, detail
     tally = Counter()
@@ -562,11 +594,22 @@ def check(documents):
                     finding = "failsNow"
                     detail = f"{f_now}" + (f"; resolved in the version of {lr}" if lr else "") \
                         + (f"; resolves on {ok_on}" if ok_on else "")
+                    if lr:      # where the words it cited stand now
+                        then_arts = next(arts for v, arts in history[ab] if v == lr)
+                        sug = suggestion(wording(then_arts, target, sub), [(ab, cur)])
+                        if sug:
+                            detail += f"; its wording of {lr} is now in {sug}"
                 elif f_now:
                     finding = "notYetInForce"
                     detail = f"in force from {new_on[ab]}" + (f"; {f_then[1]} on {f_then[0]}" if f_then else "")
                 elif f_then:
                     finding, detail = "failsThen", f"{f_then[1]} on {f_then[0]}"
+                    on = next(w for st, _, _, w, _ in steps if st["date"] == f_then[0])
+                    sug = suggestion(wording(cur, target, sub),
+                                     [(ab, next(arts for d, arts in later if d == f_then[0]))] +
+                                     [(n, on.parsed(n)) for n, d in new_on.items() if d == f_then[0]])
+                    if sug:
+                        detail += f"; its wording is then in {sug}"
                 elif reworded:
                     finding, detail = "rewordedThen", f"wording changes on {reworded}"
                 else:
@@ -620,10 +663,35 @@ def replacement(cid, rz):
     keys = list(margins)
     if lo not in keys or hi not in keys:
         return f"{label}: not a margin number of the circular"
-    provs = []
+    provs, near = [], []
+    closest = closest_provisions(cid)
     for k in keys[keys.index(lo):keys.index(hi) + 1]:
         provs += [p for p in margins[k] if p not in provs]
-    return f"{label} → {', '.join(provs)}" if provs else f"{label}: in no row of FINMA's concordance"
+        if not margins[k] and k in closest:
+            near.append(f"Rz {k} {closest[k]}")
+    if provs:
+        return f"{label} → {', '.join(provs)}" + (f"; not in the table: {'; '.join(near)}" if near else "")
+    return f"{label}: in no row of FINMA's concordance" + (f"; {'; '.join(near)}" if near else "")
+
+
+def closest_provisions(cid, _cache={}):
+    """For the margin numbers FINMA's tables leave out: the provision of 2027 with the largest share of
+    their content words, where it holds at least 40 % of them (results/concordance.csv, ROADMAP 132)."""
+    if cid not in _cache:
+        _cache[cid] = {}
+        p = ROOT / "results" / "concordance.csv"
+        if p.exists():
+            for r in csv.DictReader(p.open(encoding="utf-8")):
+                if r["circular"].replace("/0", "/") == cid.replace("/0", "/") and r.get("closest") in ("carried", "partly"):
+                    word = "taken over by" if r["closest"] == "carried" else "partly in"
+                    act, _, site = r["closestProvision"].partition(" ")
+                    if not site.startswith("Anhang"):
+                        art, *rest = site.split("/")
+                        labels = ["Abs.", "Bst.", "Ziff."] if rest and rest[0][:1].isdigit() else ["Bst.", "Ziff."]
+                        site = " ".join([f"Art. {art}"] + [f"{lab} {x}" for lab, x in zip(labels, rest)])
+                    _cache[cid][r["rz"]] = (f"{word} {site} {act} "
+                                            f"({round(100 * float(r['share']))} % of its words)")
+    return _cache[cid]
 
 
 def selftest(update=False):
@@ -633,7 +701,10 @@ def selftest(update=False):
                       ("art. 42b al. 1 et 2 OB", "Art. 42b Abs. 1 und 2 BankV"),
                       ("l’art. 6 de la LIMF", "l’Art. 6 FinfraG"), ("artt. 5 e 6 LRD", "Art. 5 und 6 GwG"),
                       ("art. 197 ch. 2 Cst.", "Art. 197 Ziff. 2 BV"),
-                      ("art. 8 LTF", "art. 8 LTF"), ("Art. 5 Abs. 2 GwG", "Art. 5 Abs. 2 GwG")):
+                      ("art. 8 LTF", "art. 8 LTF"), ("Art. 5 Abs. 2 GwG", "Art. 5 Abs. 2 GwG"),
+                      ("under Art. 5 para. 2 let. a AMLA and", "under Art. 5 Abs. 2 Bst. a GwG and"),
+                      ("Articles 3 and 4 of the BankA", "Art. 3 und 4 BankG"), ("Art. 14 LiqO", "Art. 14 LiqV"),
+                      ("Art. 10 Abs. 1 GwG and", "Art. 10 Abs. 1 GwG and")):
         assert from_french_italian(fr_it) == de, (fr_it, from_french_italian(fr_it))
     assert markdown_plain("| [Art. 42b Abs. 1 BankV](https://x) | `Art. 14 LiqV` |") == "Art. 42b Abs. 1 BankV Art. 14 LiqV"
     assert markdown_plain("- **Art. 5** _GwG_") == "Art. 5 GwG" and markdown_plain("|---|:--|") == ""
