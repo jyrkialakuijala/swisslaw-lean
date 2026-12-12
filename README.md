@@ -737,6 +737,14 @@ gives `versionOn` and `modelledOn` and proves that every modelled version is one
 Fedlex lists, that no act was modelled with an older version on the day Fedlex
 was asked, and that on each step's date the two agree.
 
+The lag between the AS and the consolidated text (`tools/as_lag.py`, from
+Fedlex's record of which consolidated version each amendment went into; asked
+2026-12-12): of 147 amendments since Fedlex records publication days, the
+consolidation followed the AS after 5 days at the median, 101 within a week, at
+most 321 days; 19 were consolidated only after they had entered into force. One
+is pending: the ERV of 1 January 2029 (AS 2026/207), which the project builds
+from the AS itself.
+
 Every act is also one Lean value indexed by date, `SwissLaw.Gen.Dated.<Act>`
 (`tools/dated.py`): the 122 versions the project has, each with the day it
 applies from (69 earlier versions from the cache, whose structure is generated

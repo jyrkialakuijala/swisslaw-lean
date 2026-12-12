@@ -19,6 +19,7 @@ python3 -I tools/proposed.py        # consultation drafts, apart from law → Sw
 python3 -I tools/finma_projects.py  # FINMA's announced projects as dated steps → SwissLaw/Gen/FinmaProjects.lean
 python3 -I tools/timeline.py        # a timeline per formalized provision → SwissLaw/Gen/Timeline.lean, docs/data/timeline.json
 python3 -I tools/valid_on.py        # the version of every act that applies on a day → SwissLaw/Gen/ValidOn.lean
+python3 -I tools/as_lag.py          # the lag between the AS and the Fedlex consolidation → results/as-lag.csv
 python3 -I tools/dated.py           # act structures indexed by date → SwissLaw/Gen/Dated.lean, Gen/Dated/
 python3 -I tools/step_params.py     # the parameter register under the text of each step → results/step-params.json
 python3 -I tools/check_document.py --selftest   # the document checker on its invented example

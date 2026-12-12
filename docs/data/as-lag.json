@@ -1,0 +1,1522 @@
+{
+ "summary": {
+  "asked": "2026-12-12",
+  "pairs": 147,
+  "median": 5,
+  "max": 321,
+  "within7": 101,
+  "lateAfterForce": 19,
+  "pending": 1,
+  "byAct": {
+   "APV-FINMA": {
+    "pairs": 2,
+    "median": 4.0,
+    "max": 5
+   },
+   "AVO-FINMA": {
+    "pairs": 1,
+    "median": 5,
+    "max": 5
+   },
+   "BEG": {
+    "pairs": 2,
+    "median": 4.5,
+    "max": 6
+   },
+   "BV": {
+    "pairs": 8,
+    "median": 1.0,
+    "max": 3
+   },
+   "BankG": {
+    "pairs": 5,
+    "median": 8,
+    "max": 44
+   },
+   "BankV": {
+    "pairs": 5,
+    "median": 7,
+    "max": 21
+   },
+   "DatV-FINMA": {
+    "pairs": 1,
+    "median": 12,
+    "max": 12
+   },
+   "ERV": {
+    "pairs": 8,
+    "median": 6.5,
+    "max": 44
+   },
+   "FIDLEG": {
+    "pairs": 3,
+    "median": 4,
+    "max": 8
+   },
+   "FIDLEV": {
+    "pairs": 2,
+    "median": 18.0,
+    "max": 29
+   },
+   "FINIG": {
+    "pairs": 3,
+    "median": 4,
+    "max": 8
+   },
+   "FINIV": {
+    "pairs": 5,
+    "median": 6,
+    "max": 29
+   },
+   "FINMA-GebV": {
+    "pairs": 5,
+    "median": 8,
+    "max": 9
+   },
+   "FINMAG": {
+    "pairs": 9,
+    "median": 7,
+    "max": 282
+   },
+   "FinfraG": {
+    "pairs": 4,
+    "median": 4.0,
+    "max": 8
+   },
+   "FinfraV": {
+    "pairs": 6,
+    "median": 3.5,
+    "max": 14
+   },
+   "FinfraV-FINMA": {
+    "pairs": 2,
+    "median": 11.0,
+    "max": 18
+   },
+   "GwG": {
+    "pairs": 9,
+    "median": 14,
+    "max": 33
+   },
+   "GwV": {
+    "pairs": 3,
+    "median": 7,
+    "max": 11
+   },
+   "GwV-FINMA": {
+    "pairs": 2,
+    "median": 1.0,
+    "max": 1
+   },
+   "HBEV-FINMA": {
+    "pairs": 1,
+    "median": 5,
+    "max": 5
+   },
+   "InsV-FINMA": {
+    "pairs": 1,
+    "median": 2,
+    "max": 2
+   },
+   "KAG": {
+    "pairs": 3,
+    "median": 4,
+    "max": 44
+   },
+   "KKV": {
+    "pairs": 3,
+    "median": 5,
+    "max": 29
+   },
+   "KreV-FINMA": {
+    "pairs": 3,
+    "median": 1,
+    "max": 5
+   },
+   "LROV-FINMA": {
+    "pairs": 2,
+    "median": 2.5,
+    "max": 5
+   },
+   "LiqV": {
+    "pairs": 5,
+    "median": 4,
+    "max": 9
+   },
+   "LiqV-FINMA": {
+    "pairs": 1,
+    "median": 1,
+    "max": 1
+   },
+   "MarV-FINMA": {
+    "pairs": 1,
+    "median": 5,
+    "max": 5
+   },
+   "OffV-FINMA": {
+    "pairs": 4,
+    "median": 1.0,
+    "max": 4
+   },
+   "PDV-FINMA": {
+    "pairs": 1,
+    "median": 1,
+    "max": 1
+   },
+   "PfG": {
+    "pairs": 1,
+    "median": 2,
+    "max": 2
+   },
+   "PfV": {
+    "pairs": 2,
+    "median": 1.5,
+    "max": 2
+   },
+   "RVV-FINMA": {
+    "pairs": 1,
+    "median": 9,
+    "max": 9
+   },
+   "StGB": {
+    "pairs": 33,
+    "median": 7,
+    "max": 321
+   }
+  }
+ },
+ "pairs": [
+  {
+   "act": "BV",
+   "applies": "2021-03-07",
+   "as": "2021/310",
+   "asPublished": "2021-05-31",
+   "consolidated": "2021-06-01",
+   "lag": 1,
+   "ahead": -86
+  },
+  {
+   "act": "GwG",
+   "applies": "2021-07-01",
+   "as": "2021/360",
+   "asPublished": "2021-06-21",
+   "consolidated": "2021-06-24",
+   "lag": 3,
+   "ahead": 7
+  },
+  {
+   "act": "StGB",
+   "applies": "2021-07-01",
+   "as": "2021/360",
+   "asPublished": "2021-06-21",
+   "consolidated": "2021-06-28",
+   "lag": 7,
+   "ahead": 3
+  },
+  {
+   "act": "StGB",
+   "applies": "2021-07-01",
+   "as": "2021/365",
+   "asPublished": "2021-06-21",
+   "consolidated": "2021-06-28",
+   "lag": 7,
+   "ahead": 3
+  },
+  {
+   "act": "FinfraV",
+   "applies": "2021-08-01",
+   "as": "2021/400",
+   "asPublished": "2021-06-28",
+   "consolidated": "2021-06-30",
+   "lag": 2,
+   "ahead": 32
+  },
+  {
+   "act": "BankV",
+   "applies": "2021-08-01",
+   "as": "2021/400",
+   "asPublished": "2021-06-28",
+   "consolidated": "2021-07-05",
+   "lag": 7,
+   "ahead": 27
+  },
+  {
+   "act": "ERV",
+   "applies": "2021-08-01",
+   "as": "2021/400",
+   "asPublished": "2021-06-28",
+   "consolidated": "2021-07-05",
+   "lag": 7,
+   "ahead": 27
+  },
+  {
+   "act": "FIDLEV",
+   "applies": "2021-08-01",
+   "as": "2021/400",
+   "asPublished": "2021-06-28",
+   "consolidated": "2021-07-05",
+   "lag": 7,
+   "ahead": 27
+  },
+  {
+   "act": "FINIV",
+   "applies": "2021-08-01",
+   "as": "2021/400",
+   "asPublished": "2021-06-28",
+   "consolidated": "2021-07-05",
+   "lag": 7,
+   "ahead": 27
+  },
+  {
+   "act": "GwV",
+   "applies": "2021-08-01",
+   "as": "2021/400",
+   "asPublished": "2021-06-28",
+   "consolidated": "2021-07-05",
+   "lag": 7,
+   "ahead": 27
+  },
+  {
+   "act": "BankG",
+   "applies": "2021-08-01",
+   "as": "2021/399",
+   "asPublished": "2021-06-28",
+   "consolidated": "2021-07-06",
+   "lag": 8,
+   "ahead": 26
+  },
+  {
+   "act": "FIDLEG",
+   "applies": "2021-08-01",
+   "as": "2021/399",
+   "asPublished": "2021-06-28",
+   "consolidated": "2021-07-06",
+   "lag": 8,
+   "ahead": 26
+  },
+  {
+   "act": "FINIG",
+   "applies": "2021-08-01",
+   "as": "2021/399",
+   "asPublished": "2021-06-28",
+   "consolidated": "2021-07-06",
+   "lag": 8,
+   "ahead": 26
+  },
+  {
+   "act": "FINMA-GebV",
+   "applies": "2021-08-01",
+   "as": "2021/400",
+   "asPublished": "2021-06-28",
+   "consolidated": "2021-07-06",
+   "lag": 8,
+   "ahead": 26
+  },
+  {
+   "act": "FinfraG",
+   "applies": "2021-08-01",
+   "as": "2021/399",
+   "asPublished": "2021-06-28",
+   "consolidated": "2021-07-06",
+   "lag": 8,
+   "ahead": 26
+  },
+  {
+   "act": "GwG",
+   "applies": "2021-08-01",
+   "as": "2021/399",
+   "asPublished": "2021-06-28",
+   "consolidated": "2021-07-31",
+   "lag": 33,
+   "ahead": 1
+  },
+  {
+   "act": "FinfraV",
+   "applies": "2021-10-01",
+   "as": "2021/539",
+   "asPublished": "2021-09-08",
+   "consolidated": "2021-09-13",
+   "lag": 5,
+   "ahead": 18
+  },
+  {
+   "act": "PDV-FINMA",
+   "applies": "2021-10-01",
+   "as": "2021/552",
+   "asPublished": "2021-09-14",
+   "consolidated": "2021-09-15",
+   "lag": 1,
+   "ahead": 16
+  },
+  {
+   "act": "StGB",
+   "applies": "2022-01-01",
+   "as": "2021/565",
+   "asPublished": "2021-09-21",
+   "consolidated": "2021-11-22",
+   "lag": 62,
+   "ahead": 40
+  },
+  {
+   "act": "StGB",
+   "applies": "2022-01-01",
+   "as": "2021/672",
+   "asPublished": "2021-11-15",
+   "consolidated": "2021-11-22",
+   "lag": 7,
+   "ahead": 40
+  },
+  {
+   "act": "FinfraV-FINMA",
+   "applies": "2021-11-26",
+   "as": "2021/775",
+   "asPublished": "2021-11-26",
+   "consolidated": "2021-11-30",
+   "lag": 4,
+   "ahead": -4
+  },
+  {
+   "act": "FINMAG",
+   "applies": "2022-01-01",
+   "as": "2021/656",
+   "asPublished": "2021-11-10",
+   "consolidated": "2021-12-13",
+   "lag": 33,
+   "ahead": 19
+  },
+  {
+   "act": "GwG",
+   "applies": "2022-01-01",
+   "as": "2021/656",
+   "asPublished": "2021-11-10",
+   "consolidated": "2021-12-13",
+   "lag": 33,
+   "ahead": 19
+  },
+  {
+   "act": "StGB",
+   "applies": "2022-01-01",
+   "as": "2021/846",
+   "asPublished": "2021-12-13",
+   "consolidated": "2021-12-21",
+   "lag": 8,
+   "ahead": 11
+  },
+  {
+   "act": "StGB",
+   "applies": "2022-01-01",
+   "as": "2021/848",
+   "asPublished": "2021-12-13",
+   "consolidated": "2021-12-21",
+   "lag": 8,
+   "ahead": 11
+  },
+  {
+   "act": "FIDLEV",
+   "applies": "2022-01-01",
+   "as": "2021/835",
+   "asPublished": "2021-12-09",
+   "consolidated": "2022-01-07",
+   "lag": 29,
+   "ahead": -6
+  },
+  {
+   "act": "KKV",
+   "applies": "2022-01-01",
+   "as": "2021/835",
+   "asPublished": "2021-12-09",
+   "consolidated": "2022-01-07",
+   "lag": 29,
+   "ahead": -6
+  },
+  {
+   "act": "ERV",
+   "applies": "2022-09-30",
+   "as": "2022/53",
+   "asPublished": "2022-02-01",
+   "consolidated": "2022-03-17",
+   "lag": 44,
+   "ahead": 197
+  },
+  {
+   "act": "BankG",
+   "applies": "2023-01-01",
+   "as": "2022/109",
+   "asPublished": "2022-02-22",
+   "consolidated": "2022-04-07",
+   "lag": 44,
+   "ahead": 269
+  },
+  {
+   "act": "KAG",
+   "applies": "2023-01-01",
+   "as": "2022/109",
+   "asPublished": "2022-02-22",
+   "consolidated": "2022-04-07",
+   "lag": 44,
+   "ahead": 269
+  },
+  {
+   "act": "StGB",
+   "applies": "2023-01-01",
+   "as": "2021/656",
+   "asPublished": "2021-11-10",
+   "consolidated": "2022-04-07",
+   "lag": 148,
+   "ahead": 269
+  },
+  {
+   "act": "StGB",
+   "applies": "2023-01-01",
+   "as": "2022/109",
+   "asPublished": "2022-02-22",
+   "consolidated": "2022-04-07",
+   "lag": 44,
+   "ahead": 269
+  },
+  {
+   "act": "StGB",
+   "applies": "2023-01-01",
+   "as": "2022/110",
+   "asPublished": "2022-02-22",
+   "consolidated": "2022-04-07",
+   "lag": 44,
+   "ahead": 269
+  },
+  {
+   "act": "BV",
+   "applies": "2021-11-28",
+   "as": "2022/240",
+   "asPublished": "2022-04-19",
+   "consolidated": "2022-04-20",
+   "lag": 1,
+   "ahead": -143
+  },
+  {
+   "act": "BV",
+   "applies": "2022-02-13",
+   "as": "2022/241",
+   "asPublished": "2022-04-19",
+   "consolidated": "2022-04-21",
+   "lag": 2,
+   "ahead": -67
+  },
+  {
+   "act": "StGB",
+   "applies": "2022-06-01",
+   "as": "2022/300",
+   "asPublished": "2022-05-18",
+   "consolidated": "2022-05-25",
+   "lag": 7,
+   "ahead": 7
+  },
+  {
+   "act": "StGB",
+   "applies": "2023-01-01",
+   "as": "2022/232",
+   "asPublished": "2022-04-12",
+   "consolidated": "2022-05-25",
+   "lag": 43,
+   "ahead": 221
+  },
+  {
+   "act": "StGB",
+   "applies": "2023-01-01",
+   "as": "2022/352",
+   "asPublished": "2022-06-14",
+   "consolidated": "2022-06-16",
+   "lag": 2,
+   "ahead": 199
+  },
+  {
+   "act": "LiqV",
+   "applies": "2022-07-01",
+   "as": "2022/359",
+   "asPublished": "2022-06-16",
+   "consolidated": "2022-06-17",
+   "lag": 1,
+   "ahead": 14
+  },
+  {
+   "act": "LiqV",
+   "applies": "2022-06-21",
+   "as": "2022/366",
+   "asPublished": "2022-06-21",
+   "consolidated": "2022-06-22",
+   "lag": 1,
+   "ahead": -1
+  },
+  {
+   "act": "FINIV",
+   "applies": "2022-08-26",
+   "as": "2022/470",
+   "asPublished": "2022-08-26",
+   "consolidated": "2022-08-29",
+   "lag": 3,
+   "ahead": -3
+  },
+  {
+   "act": "FinfraV",
+   "applies": "2022-10-01",
+   "as": "2022/489",
+   "asPublished": "2022-09-05",
+   "consolidated": "2022-09-06",
+   "lag": 1,
+   "ahead": 25
+  },
+  {
+   "act": "GwG",
+   "applies": "2023-09-01",
+   "as": "2022/491",
+   "asPublished": "2022-09-06",
+   "consolidated": "2022-09-30",
+   "lag": 24,
+   "ahead": 336
+  },
+  {
+   "act": "StGB",
+   "applies": "2023-09-01",
+   "as": "2022/491",
+   "asPublished": "2022-09-06",
+   "consolidated": "2022-09-30",
+   "lag": 24,
+   "ahead": 336
+  },
+  {
+   "act": "FINMAG",
+   "applies": "2023-09-01",
+   "as": "2022/491",
+   "asPublished": "2022-09-06",
+   "consolidated": "2022-10-13",
+   "lag": 37,
+   "ahead": 323
+  },
+  {
+   "act": "GwV",
+   "applies": "2023-01-01",
+   "as": "2022/552",
+   "asPublished": "2022-10-03",
+   "consolidated": "2022-10-14",
+   "lag": 11,
+   "ahead": 79
+  },
+  {
+   "act": "GwG",
+   "applies": "2023-01-01",
+   "as": "2022/551",
+   "asPublished": "2022-10-03",
+   "consolidated": "2022-10-17",
+   "lag": 14,
+   "ahead": 76
+  },
+  {
+   "act": "StGB",
+   "applies": "2023-01-01",
+   "as": "2022/551",
+   "asPublished": "2022-10-03",
+   "consolidated": "2022-10-21",
+   "lag": 18,
+   "ahead": 72
+  },
+  {
+   "act": "FinfraV",
+   "applies": "2023-01-01",
+   "as": "2022/576",
+   "asPublished": "2022-10-11",
+   "consolidated": "2022-10-25",
+   "lag": 14,
+   "ahead": 68
+  },
+  {
+   "act": "StGB",
+   "applies": "2022-11-22",
+   "as": "2022/638",
+   "asPublished": "2022-11-02",
+   "consolidated": "2022-11-09",
+   "lag": 7,
+   "ahead": 13
+  },
+  {
+   "act": "GwG",
+   "applies": "2023-01-23",
+   "as": "2022/600",
+   "asPublished": "2022-10-25",
+   "consolidated": "2022-11-18",
+   "lag": 24,
+   "ahead": 66
+  },
+  {
+   "act": "StGB",
+   "applies": "2023-01-23",
+   "as": "2022/600",
+   "asPublished": "2022-10-25",
+   "consolidated": "2022-11-18",
+   "lag": 24,
+   "ahead": 66
+  },
+  {
+   "act": "GwV-FINMA",
+   "applies": "2023-01-01",
+   "as": "2022/703",
+   "asPublished": "2022-11-23",
+   "consolidated": "2022-11-24",
+   "lag": 1,
+   "ahead": 38
+  },
+  {
+   "act": "PfG",
+   "applies": "2023-01-01",
+   "as": "2022/732",
+   "asPublished": "2022-11-29",
+   "consolidated": "2022-12-01",
+   "lag": 2,
+   "ahead": 31
+  },
+  {
+   "act": "BEG",
+   "applies": "2023-01-01",
+   "as": "2022/732",
+   "asPublished": "2022-11-29",
+   "consolidated": "2022-12-05",
+   "lag": 6,
+   "ahead": 27
+  },
+  {
+   "act": "FinfraG",
+   "applies": "2023-01-01",
+   "as": "2022/732",
+   "asPublished": "2022-11-29",
+   "consolidated": "2022-12-05",
+   "lag": 6,
+   "ahead": 27
+  },
+  {
+   "act": "BankG",
+   "applies": "2023-01-01",
+   "as": "2022/732",
+   "asPublished": "2022-11-29",
+   "consolidated": "2022-12-07",
+   "lag": 8,
+   "ahead": 25
+  },
+  {
+   "act": "StGB",
+   "applies": "2023-01-01",
+   "as": "2022/750",
+   "asPublished": "2022-12-01",
+   "consolidated": "2022-12-09",
+   "lag": 8,
+   "ahead": 23
+  },
+  {
+   "act": "BankV",
+   "applies": "2023-01-23",
+   "as": "2022/698",
+   "asPublished": "2022-11-23",
+   "consolidated": "2022-12-14",
+   "lag": 21,
+   "ahead": 40
+  },
+  {
+   "act": "PfV",
+   "applies": "2023-01-01",
+   "as": "2022/804",
+   "asPublished": "2022-12-13",
+   "consolidated": "2022-12-15",
+   "lag": 2,
+   "ahead": 17
+  },
+  {
+   "act": "BankV",
+   "applies": "2023-01-01",
+   "as": "2022/804",
+   "asPublished": "2022-12-13",
+   "consolidated": "2022-12-22",
+   "lag": 9,
+   "ahead": 10
+  },
+  {
+   "act": "ERV",
+   "applies": "2023-01-01",
+   "as": "2022/804",
+   "asPublished": "2022-12-13",
+   "consolidated": "2022-12-22",
+   "lag": 9,
+   "ahead": 10
+  },
+  {
+   "act": "FINIV",
+   "applies": "2023-01-23",
+   "as": "2022/698",
+   "asPublished": "2022-11-23",
+   "consolidated": "2022-12-22",
+   "lag": 29,
+   "ahead": 32
+  },
+  {
+   "act": "FINMA-GebV",
+   "applies": "2023-01-01",
+   "as": "2022/804",
+   "asPublished": "2022-12-13",
+   "consolidated": "2022-12-22",
+   "lag": 9,
+   "ahead": 10
+  },
+  {
+   "act": "LiqV",
+   "applies": "2023-01-01",
+   "as": "2022/804",
+   "asPublished": "2022-12-13",
+   "consolidated": "2022-12-22",
+   "lag": 9,
+   "ahead": 10
+  },
+  {
+   "act": "FinfraV-FINMA",
+   "applies": "2023-02-01",
+   "as": "2022/845",
+   "asPublished": "2022-12-22",
+   "consolidated": "2023-01-09",
+   "lag": 18,
+   "ahead": 23
+  },
+  {
+   "act": "BV",
+   "applies": "2024-01-01",
+   "as": "2023/91",
+   "asPublished": "2023-02-28",
+   "consolidated": "2023-03-01",
+   "lag": 1,
+   "ahead": 306
+  },
+  {
+   "act": "StGB",
+   "applies": "2023-07-01",
+   "as": "2023/254",
+   "asPublished": "2023-05-30",
+   "consolidated": "2023-06-06",
+   "lag": 7,
+   "ahead": 25
+  },
+  {
+   "act": "StGB",
+   "applies": "2023-07-01",
+   "as": "2023/259",
+   "asPublished": "2023-05-30",
+   "consolidated": "2023-06-06",
+   "lag": 7,
+   "ahead": 25
+  },
+  {
+   "act": "DatV-FINMA",
+   "applies": "2023-09-01",
+   "as": "2023/264",
+   "asPublished": "2023-06-02",
+   "consolidated": "2023-06-14",
+   "lag": 12,
+   "ahead": 79
+  },
+  {
+   "act": "StGB",
+   "applies": "2023-08-01",
+   "as": "2023/309",
+   "asPublished": "2023-06-21",
+   "consolidated": "2023-06-26",
+   "lag": 5,
+   "ahead": 36
+  },
+  {
+   "act": "BankG",
+   "applies": "2024-01-01",
+   "as": "2023/355",
+   "asPublished": "2023-07-05",
+   "consolidated": "2023-07-14",
+   "lag": 9,
+   "ahead": 171
+  },
+  {
+   "act": "FINMA-GebV",
+   "applies": "2024-01-01",
+   "as": "2023/356",
+   "asPublished": "2023-07-05",
+   "consolidated": "2023-07-14",
+   "lag": 9,
+   "ahead": 171
+  },
+  {
+   "act": "FINMAG",
+   "applies": "2024-01-01",
+   "as": "2023/355",
+   "asPublished": "2023-07-05",
+   "consolidated": "2023-07-14",
+   "lag": 9,
+   "ahead": 171
+  },
+  {
+   "act": "StGB",
+   "applies": "2024-01-01",
+   "as": "2023/468",
+   "asPublished": "2023-08-24",
+   "consolidated": "2023-08-28",
+   "lag": 4,
+   "ahead": 126
+  },
+  {
+   "act": "BV",
+   "applies": "2024-01-01",
+   "as": "2023/482",
+   "asPublished": "2023-09-04",
+   "consolidated": "2023-09-05",
+   "lag": 1,
+   "ahead": 118
+  },
+  {
+   "act": "StGB",
+   "applies": "2025-01-01",
+   "as": "2023/628",
+   "asPublished": "2023-11-02",
+   "consolidated": "2023-11-09",
+   "lag": 7,
+   "ahead": 419
+  },
+  {
+   "act": "StGB",
+   "applies": "2024-01-01",
+   "as": "2023/650",
+   "asPublished": "2023-11-15",
+   "consolidated": "2023-11-20",
+   "lag": 5,
+   "ahead": 42
+  },
+  {
+   "act": "ERV",
+   "applies": "2024-01-01",
+   "as": "2023/725",
+   "asPublished": "2023-12-01",
+   "consolidated": "2023-12-06",
+   "lag": 5,
+   "ahead": 26
+  },
+  {
+   "act": "FinfraG",
+   "applies": "2024-01-01",
+   "as": "2023/731",
+   "asPublished": "2023-12-04",
+   "consolidated": "2023-12-06",
+   "lag": 2,
+   "ahead": 26
+  },
+  {
+   "act": "StGB",
+   "applies": "2023-12-06",
+   "as": "2023/739",
+   "asPublished": "2023-12-06",
+   "consolidated": "2023-12-08",
+   "lag": 2,
+   "ahead": -2
+  },
+  {
+   "act": "PfV",
+   "applies": "2025-01-01",
+   "as": "2024/13",
+   "asPublished": "2024-01-11",
+   "consolidated": "2024-01-12",
+   "lag": 1,
+   "ahead": 355
+  },
+  {
+   "act": "BankV",
+   "applies": "2025-01-01",
+   "as": "2024/13",
+   "asPublished": "2024-01-11",
+   "consolidated": "2024-01-15",
+   "lag": 4,
+   "ahead": 352
+  },
+  {
+   "act": "LiqV",
+   "applies": "2025-01-01",
+   "as": "2024/13",
+   "asPublished": "2024-01-11",
+   "consolidated": "2024-01-15",
+   "lag": 4,
+   "ahead": 352
+  },
+  {
+   "act": "ERV",
+   "applies": "2025-01-01",
+   "as": "2024/13",
+   "asPublished": "2024-01-11",
+   "consolidated": "2024-01-17",
+   "lag": 6,
+   "ahead": 350
+  },
+  {
+   "act": "FINIV",
+   "applies": "2025-01-01",
+   "as": "2024/13",
+   "asPublished": "2024-01-11",
+   "consolidated": "2024-01-17",
+   "lag": 6,
+   "ahead": 350
+  },
+  {
+   "act": "FinfraV",
+   "applies": "2025-01-01",
+   "as": "2024/13",
+   "asPublished": "2024-01-11",
+   "consolidated": "2024-01-17",
+   "lag": 6,
+   "ahead": 350
+  },
+  {
+   "act": "StGB",
+   "applies": "2024-07-01",
+   "as": "2024/27",
+   "asPublished": "2024-01-17",
+   "consolidated": "2024-01-19",
+   "lag": 2,
+   "ahead": 164
+  },
+  {
+   "act": "FinfraG",
+   "applies": "2024-02-01",
+   "as": "2024/33",
+   "asPublished": "2024-01-22",
+   "consolidated": "2024-01-23",
+   "lag": 1,
+   "ahead": 9
+  },
+  {
+   "act": "FIDLEG",
+   "applies": "2024-03-01",
+   "as": "2024/53",
+   "asPublished": "2024-02-01",
+   "consolidated": "2024-02-05",
+   "lag": 4,
+   "ahead": 25
+  },
+  {
+   "act": "FINIG",
+   "applies": "2024-03-01",
+   "as": "2024/53",
+   "asPublished": "2024-02-01",
+   "consolidated": "2024-02-05",
+   "lag": 4,
+   "ahead": 25
+  },
+  {
+   "act": "FINMAG",
+   "applies": "2024-03-01",
+   "as": "2024/53",
+   "asPublished": "2024-02-01",
+   "consolidated": "2024-02-05",
+   "lag": 4,
+   "ahead": 25
+  },
+  {
+   "act": "GwG",
+   "applies": "2024-03-01",
+   "as": "2024/53",
+   "asPublished": "2024-02-01",
+   "consolidated": "2024-02-05",
+   "lag": 4,
+   "ahead": 25
+  },
+  {
+   "act": "KAG",
+   "applies": "2024-03-01",
+   "as": "2024/53",
+   "asPublished": "2024-02-01",
+   "consolidated": "2024-02-05",
+   "lag": 4,
+   "ahead": 25
+  },
+  {
+   "act": "FINIV",
+   "applies": "2024-03-01",
+   "as": "2024/73",
+   "asPublished": "2024-02-15",
+   "consolidated": "2024-02-19",
+   "lag": 4,
+   "ahead": 11
+  },
+  {
+   "act": "FINMA-GebV",
+   "applies": "2024-03-01",
+   "as": "2024/73",
+   "asPublished": "2024-02-15",
+   "consolidated": "2024-02-19",
+   "lag": 4,
+   "ahead": 11
+  },
+  {
+   "act": "KKV",
+   "applies": "2024-03-01",
+   "as": "2024/73",
+   "asPublished": "2024-02-15",
+   "consolidated": "2024-02-20",
+   "lag": 5,
+   "ahead": 10
+  },
+  {
+   "act": "ERV",
+   "applies": "2025-01-01",
+   "as": "2024/81",
+   "asPublished": "2024-02-22",
+   "consolidated": "2024-02-26",
+   "lag": 4,
+   "ahead": 310
+  },
+  {
+   "act": "OffV-FINMA",
+   "applies": "2025-01-01",
+   "as": "2024/138",
+   "asPublished": "2024-04-05",
+   "consolidated": "2024-04-09",
+   "lag": 4,
+   "ahead": 267
+  },
+  {
+   "act": "HBEV-FINMA",
+   "applies": "2025-01-01",
+   "as": "2024/139",
+   "asPublished": "2024-04-05",
+   "consolidated": "2024-04-10",
+   "lag": 5,
+   "ahead": 266
+  },
+  {
+   "act": "KreV-FINMA",
+   "applies": "2025-01-01",
+   "as": "2024/141",
+   "asPublished": "2024-04-05",
+   "consolidated": "2024-04-10",
+   "lag": 5,
+   "ahead": 266
+  },
+  {
+   "act": "LROV-FINMA",
+   "applies": "2025-01-01",
+   "as": "2024/140",
+   "asPublished": "2024-04-05",
+   "consolidated": "2024-04-10",
+   "lag": 5,
+   "ahead": 266
+  },
+  {
+   "act": "MarV-FINMA",
+   "applies": "2025-01-01",
+   "as": "2024/142",
+   "asPublished": "2024-04-05",
+   "consolidated": "2024-04-10",
+   "lag": 5,
+   "ahead": 266
+  },
+  {
+   "act": "BV",
+   "applies": "2024-03-03",
+   "as": "2024/197",
+   "asPublished": "2024-05-07",
+   "consolidated": "2024-05-07",
+   "lag": 0,
+   "ahead": -65
+  },
+  {
+   "act": "AVO-FINMA",
+   "applies": "2024-09-01",
+   "as": "2024/377",
+   "asPublished": "2024-07-19",
+   "consolidated": "2024-07-24",
+   "lag": 5,
+   "ahead": 39
+  },
+  {
+   "act": "StGB",
+   "applies": "2025-01-01",
+   "as": "2024/590",
+   "asPublished": "2024-10-24",
+   "consolidated": "2024-10-29",
+   "lag": 5,
+   "ahead": 64
+  },
+  {
+   "act": "APV-FINMA",
+   "applies": "2025-01-01",
+   "as": "2024/643",
+   "asPublished": "2024-11-13",
+   "consolidated": "2024-11-18",
+   "lag": 5,
+   "ahead": 44
+  },
+  {
+   "act": "LROV-FINMA",
+   "applies": "2025-01-01",
+   "as": "2024/798",
+   "asPublished": "2024-12-31",
+   "consolidated": "2024-12-31",
+   "lag": 0,
+   "ahead": 1
+  },
+  {
+   "act": "ERV",
+   "applies": "2025-01-24",
+   "as": "2025/61",
+   "asPublished": "2025-01-24",
+   "consolidated": "2025-01-27",
+   "lag": 3,
+   "ahead": -3
+  },
+  {
+   "act": "FINMAG",
+   "applies": "2025-04-01",
+   "as": "2024/257",
+   "asPublished": "2024-06-10",
+   "consolidated": "2025-03-19",
+   "lag": 282,
+   "ahead": 13
+  },
+  {
+   "act": "FINMAG",
+   "applies": "2025-04-01",
+   "as": "2025/168",
+   "asPublished": "2025-03-17",
+   "consolidated": "2025-03-19",
+   "lag": 2,
+   "ahead": 13
+  },
+  {
+   "act": "FINMAG",
+   "applies": "2025-04-01",
+   "as": "2025/173",
+   "asPublished": "2025-03-18",
+   "consolidated": "2025-03-19",
+   "lag": 1,
+   "ahead": 13
+  },
+  {
+   "act": "APV-FINMA",
+   "applies": "2025-04-04",
+   "as": "2025/227",
+   "asPublished": "2025-04-04",
+   "consolidated": "2025-04-07",
+   "lag": 3,
+   "ahead": -3
+  },
+  {
+   "act": "KreV-FINMA",
+   "applies": "2025-05-19",
+   "as": "2025/321",
+   "asPublished": "2025-05-19",
+   "consolidated": "2025-05-20",
+   "lag": 1,
+   "ahead": -1
+  },
+  {
+   "act": "StGB",
+   "applies": "2025-08-01",
+   "as": "2025/348",
+   "asPublished": "2025-05-28",
+   "consolidated": "2025-06-20",
+   "lag": 23,
+   "ahead": 42
+  },
+  {
+   "act": "StGB",
+   "applies": "2025-08-01",
+   "as": "2025/401",
+   "asPublished": "2025-06-16",
+   "consolidated": "2025-06-20",
+   "lag": 4,
+   "ahead": 42
+  },
+  {
+   "act": "InsV-FINMA",
+   "applies": "2025-10-01",
+   "as": "2025/557",
+   "asPublished": "2025-09-10",
+   "consolidated": "2025-09-12",
+   "lag": 2,
+   "ahead": 19
+  },
+  {
+   "act": "OffV-FINMA",
+   "applies": "2025-10-14",
+   "as": "2025/616",
+   "asPublished": "2025-10-14",
+   "consolidated": "2025-10-15",
+   "lag": 1,
+   "ahead": -1
+  },
+  {
+   "act": "KKV",
+   "applies": "2025-11-25",
+   "as": "2025/756",
+   "asPublished": "2025-11-25",
+   "consolidated": "2025-11-26",
+   "lag": 1,
+   "ahead": -1
+  },
+  {
+   "act": "StGB",
+   "applies": "2026-01-01",
+   "as": "2025/740",
+   "asPublished": "2025-11-21",
+   "consolidated": "2025-11-27",
+   "lag": 6,
+   "ahead": 35
+  },
+  {
+   "act": "OffV-FINMA",
+   "applies": "2026-01-19",
+   "as": "2026/19",
+   "asPublished": "2026-01-19",
+   "consolidated": "2026-01-20",
+   "lag": 1,
+   "ahead": -1
+  },
+  {
+   "act": "FINMAG",
+   "applies": "2027-01-01",
+   "as": "2026/96",
+   "asPublished": "2026-02-27",
+   "consolidated": "2026-03-06",
+   "lag": 7,
+   "ahead": 301
+  },
+  {
+   "act": "BV",
+   "applies": "2029-01-01",
+   "as": "2026/212",
+   "asPublished": "2026-05-12",
+   "consolidated": "2026-05-15",
+   "lag": 3,
+   "ahead": 962
+  },
+  {
+   "act": "BankV",
+   "applies": "2027-01-01",
+   "as": "2026/207",
+   "asPublished": "2026-05-08",
+   "consolidated": "2026-05-15",
+   "lag": 7,
+   "ahead": 231
+  },
+  {
+   "act": "ERV",
+   "applies": "2027-01-01",
+   "as": "2026/207",
+   "asPublished": "2026-05-08",
+   "consolidated": "2026-05-15",
+   "lag": 7,
+   "ahead": 231
+  },
+  {
+   "act": "FINMA-GebV",
+   "applies": "2027-01-01",
+   "as": "2026/207",
+   "asPublished": "2026-05-08",
+   "consolidated": "2026-05-15",
+   "lag": 7,
+   "ahead": 231
+  },
+  {
+   "act": "LiqV",
+   "applies": "2027-01-01",
+   "as": "2026/207",
+   "asPublished": "2026-05-08",
+   "consolidated": "2026-05-15",
+   "lag": 7,
+   "ahead": 231
+  },
+  {
+   "act": "StGB",
+   "applies": "2026-06-12",
+   "as": "2026/231",
+   "asPublished": "2026-05-21",
+   "consolidated": "2026-05-26",
+   "lag": 5,
+   "ahead": 17
+  },
+  {
+   "act": "RVV-FINMA",
+   "applies": "2027-01-01",
+   "as": "2026/247",
+   "asPublished": "2026-05-27",
+   "consolidated": "2026-06-05",
+   "lag": 9,
+   "ahead": 210
+  },
+  {
+   "act": "BankG",
+   "applies": "2026-10-01",
+   "as": "2026/323",
+   "asPublished": "2026-06-16",
+   "consolidated": "2026-06-18",
+   "lag": 2,
+   "ahead": 105
+  },
+  {
+   "act": "FIDLEG",
+   "applies": "2026-10-01",
+   "as": "2026/323",
+   "asPublished": "2026-06-16",
+   "consolidated": "2026-06-18",
+   "lag": 2,
+   "ahead": 105
+  },
+  {
+   "act": "KAG",
+   "applies": "2026-10-01",
+   "as": "2026/323",
+   "asPublished": "2026-06-16",
+   "consolidated": "2026-06-18",
+   "lag": 2,
+   "ahead": 105
+  },
+  {
+   "act": "StGB",
+   "applies": "2026-10-01",
+   "as": "2026/323",
+   "asPublished": "2026-06-16",
+   "consolidated": "2026-06-18",
+   "lag": 2,
+   "ahead": 105
+  },
+  {
+   "act": "BEG",
+   "applies": "2026-10-01",
+   "as": "2026/323",
+   "asPublished": "2026-06-16",
+   "consolidated": "2026-06-19",
+   "lag": 3,
+   "ahead": 104
+  },
+  {
+   "act": "FINIG",
+   "applies": "2026-10-01",
+   "as": "2026/323",
+   "asPublished": "2026-06-16",
+   "consolidated": "2026-06-19",
+   "lag": 3,
+   "ahead": 104
+  },
+  {
+   "act": "GwG",
+   "applies": "2026-10-01",
+   "as": "2026/322",
+   "asPublished": "2026-06-16",
+   "consolidated": "2026-06-19",
+   "lag": 3,
+   "ahead": 104
+  },
+  {
+   "act": "GwG",
+   "applies": "2026-10-01",
+   "as": "2026/323",
+   "asPublished": "2026-06-16",
+   "consolidated": "2026-06-19",
+   "lag": 3,
+   "ahead": 104
+  },
+  {
+   "act": "GwV",
+   "applies": "2026-10-01",
+   "as": "2026/364",
+   "asPublished": "2026-07-06",
+   "consolidated": "2026-07-08",
+   "lag": 2,
+   "ahead": 85
+  },
+  {
+   "act": "LiqV-FINMA",
+   "applies": "2027-01-01",
+   "as": "2026/383",
+   "asPublished": "2026-07-14",
+   "consolidated": "2026-07-15",
+   "lag": 1,
+   "ahead": 170
+  },
+  {
+   "act": "OffV-FINMA",
+   "applies": "2026-09-24",
+   "as": "2026/491",
+   "asPublished": "2026-09-24",
+   "consolidated": "2026-09-25",
+   "lag": 1,
+   "ahead": -1
+  },
+  {
+   "act": "KreV-FINMA",
+   "applies": "2026-10-05",
+   "as": "2026/508",
+   "asPublished": "2026-10-05",
+   "consolidated": "2026-10-06",
+   "lag": 1,
+   "ahead": -1
+  },
+  {
+   "act": "StGB",
+   "applies": "2026-11-01",
+   "as": "2025/739",
+   "asPublished": "2025-11-21",
+   "consolidated": "2026-10-08",
+   "lag": 321,
+   "ahead": 24
+  },
+  {
+   "act": "StGB",
+   "applies": "2026-11-01",
+   "as": "2026/510",
+   "asPublished": "2026-10-06",
+   "consolidated": "2026-10-08",
+   "lag": 2,
+   "ahead": 24
+  },
+  {
+   "act": "FinfraV",
+   "applies": "2027-01-01",
+   "as": "2026/551",
+   "asPublished": "2026-10-19",
+   "consolidated": "2026-10-20",
+   "lag": 1,
+   "ahead": 73
+  },
+  {
+   "act": "GwV-FINMA",
+   "applies": "2027-01-01",
+   "as": "2026/618",
+   "asPublished": "2026-11-11",
+   "consolidated": "2026-11-12",
+   "lag": 1,
+   "ahead": 50
+  },
+  {
+   "act": "FINMAG",
+   "applies": "2027-01-01",
+   "as": "2026/696",
+   "asPublished": "2026-11-30",
+   "consolidated": "2026-12-02",
+   "lag": 2,
+   "ahead": 30
+  },
+  {
+   "act": "BV",
+   "applies": "2026-03-08",
+   "as": "2026/738",
+   "asPublished": "2026-12-10",
+   "consolidated": "2026-12-11",
+   "lag": 1,
+   "ahead": -278
+  }
+ ],
+ "pending": [
+  {
+   "act": "ERV",
+   "applies": "2029-01-01",
+   "as": "2026/207",
+   "asPublished": null,
+   "atLeast": null
+  }
+ ]
+}

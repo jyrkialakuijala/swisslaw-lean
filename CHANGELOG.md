@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**The lag between the AS and the Fedlex consolidation, tracked** (`tools/as_lag.py`, `data/as-lag.json`, ROADMAP 90). From Fedlex's record of the consolidated version each amendment went into (`jolux:impactConsolidatedBy`) and the publication days of both: 147 amendments since publication days are recorded; median lag 5 days, 101 within a week, at most 321; 19 consolidated only after entry into force. Pending: the ERV of 2029-01-01 (AS 2026/207), built from the AS by `tools/consolidate.py`. Results in `results/as-lag.csv` and `docs/data/as-lag.json`.
+
 **Unchanged structures shared between versions** (`tools/dated.py`, ROADMAP 89). An earlier version whose articles and subdivisions are those of the next version is no longer written out again: its module takes the next version's structure with its own date and proves by `rfl` that they agree. 25 of the 69 earlier versions share; `SwissLaw/Gen/Dated/` shrinks from 1.2 MB to 0.8 MB. The steps of the law ahead already generate only the acts they change.
 
 **A changed quotation fails the check until its module is updated** (`tools/check_steps.py`, ROADMAP 88). A module that quotes a wording which a later step of the law ahead changes must also formalize that step for the act; the audit (and so CI) fails until it does. The check found one module, `LiqV.Nsfr`, quoting Art. 17p Abs. 2 in today's wording; it now formalizes the 2027 text of Art. 17l Abs. 1 (SNB liquidity support that FINMA declares eligible counts as funding of a year or more) and Art. 17p (assets and liabilities; the four conditions unchanged). With it every formalized provision reworded in 2027 is formalized in both versions. The self-test covers the new rule.
