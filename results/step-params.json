@@ -1,0 +1,288 @@
+[
+ {
+  "name": "opRiskLower",
+  "act": "ERV",
+  "site": "92c",
+  "value": 1250000000,
+  "unit": "francs",
+  "quote": "1,25 Milliarden Franken",
+  "found": {
+   "inForce": true,
+   "Upcoming": true,
+   "Upcoming2029": true
+  }
+ },
+ {
+  "name": "opRiskUpper",
+  "act": "ERV",
+  "site": "92c",
+  "value": 37500000000,
+  "unit": "francs",
+  "quote": "37,5 Milliarden Franken",
+  "found": {
+   "inForce": true,
+   "Upcoming": true,
+   "Upcoming2029": true
+  }
+ },
+ {
+  "name": "bankMinimumCapital",
+  "act": "BankV",
+  "site": "15/1",
+  "value": 10000000,
+  "unit": "francs",
+  "quote": "Das Mindestkapital beträgt 10 Millionen Franken.",
+  "found": {
+   "inForce": true,
+   "Upcoming": true,
+   "Upcoming2029": true
+  }
+ },
+ {
+  "name": "fcThreshold",
+  "act": "FinfraV",
+  "site": "88/2",
+  "value": 8000000000,
+  "unit": "francs",
+  "quote": "Schwellenwert von 8 Milliarden Franken",
+  "found": {
+   "inForce": true,
+   "Upcoming": true,
+   "Upcoming2029": true
+  }
+ },
+ {
+  "name": "nfcCredit",
+  "act": "FinfraV",
+  "site": "88/1/a",
+  "value": 1100000000,
+  "unit": "francs",
+  "quote": "a. Kreditderivate: 1,1 Milliarden Franken;",
+  "found": {
+   "inForce": true,
+   "Upcoming": true,
+   "Upcoming2029": true
+  }
+ },
+ {
+  "name": "nfcInterestRate",
+  "act": "FinfraV",
+  "site": "88/1/c",
+  "value": 3300000000,
+  "unit": "francs",
+  "quote": "c. Zinsderivate: 3,3 Milliarden Franken;",
+  "found": {
+   "inForce": true,
+   "Upcoming": true,
+   "Upcoming2029": true
+  }
+ },
+ {
+  "name": "pmGrossIncome",
+  "act": "FINIV",
+  "site": "19/1/a",
+  "value": 50000,
+  "unit": "francs",
+  "quote": "damit pro Kalenderjahr einen Bruttoertrag von mehr als 50 000 Franken erzielen;",
+  "found": {
+   "inForce": true,
+   "Upcoming": true,
+   "Upcoming2029": true
+  }
+ },
+ {
+  "name": "pmAssets",
+  "act": "FINIV",
+  "site": "19/1/c",
+  "value": 5000000,
+  "unit": "francs",
+  "quote": "Vermögenswerte haben, die zu einem beliebigen Zeitpunkt 5 Millionen Franken überschreiten.",
+  "found": {
+   "inForce": true,
+   "Upcoming": true,
+   "Upcoming2029": true
+  }
+ },
+ {
+  "name": "pmTrainingHours",
+  "act": "FINIV",
+  "site": "25/1/b",
+  "value": 40,
+  "unit": "hours",
+  "quote": "eine Ausbildung von mindestens 40 Stunden",
+  "found": {
+   "inForce": true,
+   "Upcoming": true,
+   "Upcoming2029": true
+  }
+ },
+ {
+  "name": "sfMinimumCapital",
+  "act": "FINIV",
+  "site": "69/1",
+  "value": 1500000,
+  "unit": "francs",
+  "quote": "Das Mindestkapital von Wertpapierhäusern muss mindestens 1,5 Millionen Franken betragen",
+  "found": {
+   "inForce": true,
+   "Upcoming": true,
+   "Upcoming2029": true
+  }
+ },
+ {
+  "name": "sfOwnFundsCap",
+  "act": "FINIV",
+  "site": "70/1",
+  "value": 20000000,
+  "unit": "francs",
+  "quote": "höchstens aber 20 Millionen Franken zu halten",
+  "found": {
+   "inForce": true,
+   "Upcoming": true,
+   "Upcoming2029": true
+  }
+ },
+ {
+  "name": "sfClients",
+  "act": "FINIV",
+  "site": "65/1",
+  "value": 20,
+  "unit": "count",
+  "quote": "wenn sie direkt oder indirekt für mehr als 20 Kundinnen und Kunden Konten führen",
+  "found": {
+   "inForce": true,
+   "Upcoming": true,
+   "Upcoming2029": true
+  }
+ },
+ {
+  "name": "reProperties",
+  "act": "KKV",
+  "site": "87/1",
+  "value": 10,
+  "unit": "count",
+  "quote": "Immobilienfonds müssen ihre Anlagen auf mindestens zehn Grundstücke verteilen.",
+  "found": {
+   "inForce": true,
+   "Upcoming": true,
+   "Upcoming2029": true
+  }
+ },
+ {
+  "name": "reSingleProperty",
+  "act": "KKV",
+  "site": "87/2",
+  "value": 25,
+  "unit": "percent",
+  "quote": "Der Verkehrswert eines Grundstückes darf nicht mehr als 25 Prozent des Fondsvermögens betragen.",
+  "found": {
+   "inForce": true,
+   "Upcoming": true,
+   "Upcoming2029": true
+  }
+ },
+ {
+  "name": "lqifMinimumAssets",
+  "act": "KKV",
+  "site": "126l/1",
+  "value": 5000000,
+  "unit": "francs",
+  "quote": "muss spätestens ein Jahr nach Lancierung über ein Nettovermögen von mindestens 5 Millionen Franken verfügen",
+  "found": {
+   "inForce": true,
+   "Upcoming": true,
+   "Upcoming2029": true
+  }
+ },
+ {
+  "name": "shareHaircut",
+  "act": "KKV-FINMA",
+  "site": "45/4",
+  "value": 15,
+  "unit": "percent",
+  "quote": "muss mindestens 15 Prozent betragen",
+  "found": {
+   "inForce": true,
+   "Upcoming": true,
+   "Upcoming2029": true
+  }
+ },
+ {
+  "name": "hourlyRateMin",
+  "act": "FINMA-GebV",
+  "site": "8/4",
+  "value": 100,
+  "unit": "francs",
+  "quote": "100–500 Franken",
+  "found": {
+   "inForce": true,
+   "Upcoming": true,
+   "Upcoming2029": true
+  }
+ },
+ {
+  "name": "hourlyRateMax",
+  "act": "FINMA-GebV",
+  "site": "8/4",
+  "value": 500,
+  "unit": "francs",
+  "quote": "100–500 Franken",
+  "found": {
+   "inForce": true,
+   "Upcoming": true,
+   "Upcoming2029": true
+  }
+ },
+ {
+  "name": "refundMinimum",
+  "act": "FINMA-GebV",
+  "site": "13/3",
+  "value": 1000,
+  "unit": "francs",
+  "quote": "erst ab einem Betrag von 1 000 Franken",
+  "found": {
+   "inForce": true,
+   "Upcoming": true,
+   "Upcoming2029": true
+  }
+ },
+ {
+  "name": "disclosureDays",
+  "act": "FinfraV-FINMA",
+  "site": "24/1",
+  "value": 4,
+  "unit": "days",
+  "quote": "innert vier Börsentagen nach Entstehen der Meldepflicht",
+  "found": {
+   "inForce": true,
+   "Upcoming": true,
+   "Upcoming2029": true
+  }
+ },
+ {
+  "name": "cashThreshold",
+  "act": "GwV-FINMA",
+  "site": "51/1/b",
+  "value": 15000,
+  "unit": "francs",
+  "quote": "15 000 Franken",
+  "found": {
+   "inForce": true,
+   "Upcoming": true,
+   "Upcoming2029": true
+  }
+ },
+ {
+  "name": "accountsDays",
+  "act": "FIDLEV",
+  "site": "18",
+  "value": 10,
+  "unit": "days",
+  "quote": "innert zehn Arbeitstagen",
+  "found": {
+   "inForce": true,
+   "Upcoming": true,
+   "Upcoming2029": true
+  }
+ }
+]

@@ -745,6 +745,13 @@ in `SwissLaw/Gen/Dated/`, the 41 in force and those of the law ahead), and
 citations in FINMA circulars recorded as resolving until a given version: each
 resolves in that version and not in the one in force.
 
+Worked examples run under the law of each step (`SwissLaw.StepExamples`):
+fourteen examples of the rules formalized in more than one version, each run on
+the law in force, of 2027 and of 2029. The kernel proves every result and which
+change: twelve in 2027, the foreign venue's recognition in 2029, and one stays
+the same. The 22 figures of the parameter register are in the text of every
+step (`tools/step_params.py`).
+
 Once a week a scheduled job (`.github/workflows/fedlex-watch.yml`) runs
 `tools/watch_fedlex.py`, which asks Fedlex for the versions of every act and
 opens an issue (or updates the open one) when a version in force is newer than
