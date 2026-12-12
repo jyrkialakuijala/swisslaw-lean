@@ -179,9 +179,9 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 145 | English citations («Art. 5 para. 2 AMLA») — **done** (`data/english-abbreviations.json`) | M |
 | 146 | Circular margin numbers mapped to their successor provisions (with item 92) — **done** (closest provision for margin numbers outside the tables, from item 132) | M |
 | 147 | A suggested replacement when a citation fails — **done** (subdivision with the closest wording; example in `data/document-example`) | M |
-| 148 | Quoted text in a document checked against the provision | M |
-| 149 | An annotated copy of the document (comments in Word, notes in PDF) | M |
-| 150 | An HTML report with links to Fedlex | S |
+| 148 | Quoted text in a document checked against the provision — **done** (`quoteDiffers`; fragments around «…») | M |
+| 149 | An annotated copy of the document (comments in Word, notes in PDF) — **done** (`--annotate`: Word comments, PDF notes) | M |
+| 150 | An HTML report with links to Fedlex — **done** (`--html`, links to Fedlex) | S |
 | 151 | A folder at once, with a summary | S |
 | 152 | Re-run on a document set when a new step appears | S |
 | 153 | Exit codes by severity, configurable | S |

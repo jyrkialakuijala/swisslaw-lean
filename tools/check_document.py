@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check the legal citations in a document: a policy, a procedure, a contract, a memo.
 
-  python3 -I tools/check_document.py DOCUMENT... [--all] [--ocr] [--csv FILE] [--json FILE]
+  python3 -I tools/check_document.py DOCUMENT... [--all] [--ocr] [--csv FILE] [--json FILE] [--html FILE] [--annotate DIR]
   python3 -I tools/check_document.py --selftest       the invented example in data/document-example
 
 Reads PDF (with pdftotext; pages without a text layer are named, and read by OCR with --ocr
@@ -29,6 +29,8 @@ Reported for each citation that needs a look:
   not yet in force it cites an act adopted but not yet in force
   earlier act      it names an earlier act of the same name («Bankenverordnung vom 17. Mai 1972»)
   unknown act      it names, by abbreviation, an act not in force (BEHG, VSB)
+  quote differs    a quotation next to the citation («Art. 6 GwG: «…»», «„…“ (Art. 6 GwG)») is not in
+                   the provision's text in force; where it is the text of another version, which
   circular         a FINMA circular that is not in force, or that is repealed on a date ahead;
                    for a margin number («FINMA-RS 2015/2 Rz 104–110») of one the FINMA
                    ordinances replace, the provisions that take it over (tools/concordance.py)
@@ -542,10 +544,35 @@ def check(documents):
             return None
         return f"{cite(best[2], best[3])} {best[1]} ({best[0]:.2f})"
 
+    def quote_check(words, text, ab, cur, later, target, sub):
+        """A quotation next to the citation, against the cited provision: None when there is none,
+        "" when it is in the text in force, else where it stands (an earlier or a later version)."""
+        q = quotation(words, text)
+        if q is None:
+            return None
+        frags = [qnorm(x) for x in re.split(r"\[?(?:…|\.\.\.)\]?", q) if len(x.split()) >= 3]
+        if not frags:
+            return None
+        def holds(arts):
+            w = wording(arts, target, sub) if arts is not None else None
+            return w is not None and all(f in qnorm(w) for f in frags)
+        if holds(cur):
+            return ""
+        for d, arts in later:
+            if holds(arts):
+                return f"the quotation is the text of {d}, not the text in force"
+        if history[ab] is None:
+            last_resolved(ab, target, sub)
+        for ver, arts in reversed(history[ab] or []):
+            if holds(arts):
+                return f"the quotation is the text of the version of {ver}, not the text in force"
+        return "the quotation is not in the cited provision, in force or in a cached version"
+
     rows = []    # document, at, text, act, article, path, finding, detail
     tally = Counter()
     for doc in documents:
         units = [(loc, from_french_italian(t)) for loc, t in read_document(doc)]
+        unit_words = dict(units)
         for loc, text, act, how in find_citations(units, names):
             if how in ("none", "historical"):
                 tally[how] += 1
@@ -616,6 +643,12 @@ def check(documents):
                     finding, detail = "ok", ""
                 tally[finding] += 1
                 rows.append((doc.name, loc, text, ab, target, sub, finding, detail))
+                if not f_now and cur is not None and len(en.parse_targets(text, cur)) == 1:
+                    qc = quote_check(unit_words.get(loc, ""), text, ab, cur, later, target, sub)
+                    if qc is not None:
+                        tally["quoteOk" if not qc else "quoteDiffers"] += 1
+                        if qc:
+                            rows.append((doc.name, loc, text, ab, target, sub, "quoteDiffers", qc))
         for loc, words in units:
             for m in CIRCULAR.finditer(words):
                 y, n = m.group(1), int(m.group(2))
@@ -638,6 +671,189 @@ def check(documents):
                 rows.append((doc.name, loc, g.norm_space(m.group(0)), "FINMA-RS", cid, "", finding, detail))
 
     return rows, tally, dates
+
+
+# ---------------------------------------------------------------------------
+# Annotated copies (--annotate DIR): a comment per paragraph in Word, a note per page in PDF.
+
+FLAGGED_NOT = ("ok", "none", "historical", "notChecked")
+
+
+def notes_by_unit(rows, doc_name):
+    """{location: [note text]} of the citations of one document that need a look."""
+    out = {}
+    for r in rows:
+        if r[0] == doc_name and r[6] not in FLAGGED_NOT:
+            out.setdefault(r[1], []).append(f"{r[2]}: {r[6]}" + (f" – {r[7]}" if r[7] else ""))
+    return out
+
+
+def xml_escape(t):
+    return t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
+
+
+def annotate_docx(src, dst, notes):
+    """A copy of src with a Word comment on each paragraph that has notes («Abs. n» is the n-th
+    w:p of the body, as read_docx counts; «Fn. k» goes on the paragraph with footnote k's mark)."""
+    with zipfile.ZipFile(src) as z:
+        files = {n: z.read(n) for n in z.namelist()}
+    doc = files["word/document.xml"].decode("utf-8")
+    starts = [m.start() for m in re.finditer(r"<w:p[ >/]", doc)]
+    target = {}
+    for loc, ns in notes.items():
+        kind, _, k = loc.partition(" ")
+        if kind == "Abs.":
+            i = int(k) - 1
+        else:
+            m = re.search(r'<w:footnoteReference [^>]*w:id="' + re.escape(k) + '"', doc)
+            if not m:
+                continue
+            i = max(j for j, st in enumerate(starts) if st < m.start())
+        target.setdefault(i, []).extend(ns)
+    comments = files.get("word/comments.xml", b"").decode("utf-8")
+    first = max([int(x) for x in re.findall(r'<w:comment [^>]*w:id="(\d+)"', comments)] + [-1]) + 1
+    new_comments, edits = [], []
+    for n, (i, ns) in enumerate(sorted(target.items())):
+        cid = first + n
+        st = starts[i]
+        end_open = doc.index(">", st) + 1
+        if doc[end_open - 2] == "/":          # an empty paragraph: nothing to anchor to
+            continue
+        close = doc.index("</w:p>", end_open)
+        ppr = re.match(r"\s*<w:pPr>.*?</w:pPr>", doc[end_open:close], re.S)
+        at = end_open + (ppr.end() if ppr else 0)
+        edits.append((at, f'<w:commentRangeStart w:id="{cid}"/>'))
+        edits.append((close, f'<w:commentRangeEnd w:id="{cid}"/><w:r><w:commentReference w:id="{cid}"/></w:r>'))
+        body = "".join(f'<w:p><w:r><w:t xml:space="preserve">{xml_escape(x)}</w:t></w:r></w:p>' for x in ns)
+        new_comments.append(f'<w:comment w:id="{cid}" w:author="check_document" w:initials="CD">{body}</w:comment>')
+    for at, ins in sorted(edits, reverse=True):
+        doc = doc[:at] + ins + doc[at:]
+    files["word/document.xml"] = doc.encode("utf-8")
+    wns = 'xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"'
+    if comments:
+        files["word/comments.xml"] = comments.replace("</w:comments>", "".join(new_comments) + "</w:comments>").encode()
+    else:
+        files["word/comments.xml"] = (f'<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
+                                      f'<w:comments {wns}>{"".join(new_comments)}</w:comments>').encode()
+        rels = files["word/_rels/document.xml.rels"].decode("utf-8")
+        files["word/_rels/document.xml.rels"] = rels.replace("</Relationships>", (
+            '<Relationship Id="rIdCheckDocument1" Type="http://schemas.openxmlformats.org/officeDocument/'
+            '2006/relationships/comments" Target="comments.xml"/></Relationships>')).encode()
+        ct = files["[Content_Types].xml"].decode("utf-8")
+        files["[Content_Types].xml"] = ct.replace("</Types>", (
+            '<Override PartName="/word/comments.xml" ContentType="application/vnd.openxmlformats-'
+            'officedocument.wordprocessingml.comments+xml"/></Types>')).encode()
+    with zipfile.ZipFile(dst, "w", zipfile.ZIP_DEFLATED) as z:
+        for n, data in files.items():
+            z.writestr(n, data)
+    return len(new_comments)
+
+
+def annotate_pdf(src, dst, notes):
+    """A copy of src with a sticky note in the left margin of each page that has notes («S. n»)."""
+    from pypdf import PdfWriter
+    from pypdf.annotations import Text
+    w = PdfWriter(clone_from=str(src))
+    n = 0
+    for loc, ns in sorted(notes.items(), key=lambda x: int(x[0].split()[1])):
+        page = int(loc.split()[1]) - 1
+        if page >= len(w.pages):
+            continue
+        box = w.pages[page].mediabox
+        for k, x in enumerate(ns):
+            top = float(box.top) - 30 - 24 * k
+            w.add_annotation(page_number=page, annotation=Text(rect=(8, top - 18, 26, top), text=x, open=False))
+            n += 1
+    with open(dst, "wb") as f:
+        w.write(f)
+    return n
+
+
+def annotate(documents, rows, outdir):
+    outdir.mkdir(parents=True, exist_ok=True)
+    for doc in documents:
+        notes = notes_by_unit(rows, doc.name)
+        ext = doc.suffix.lower()
+        dst = outdir / f"{doc.stem}.annotated{doc.suffix}"
+        if ext == ".docx":
+            n = annotate_docx(doc, dst, notes)
+        elif ext == ".pdf":
+            n = annotate_pdf(doc, dst, notes)
+        else:
+            print(f"check_document: {doc.name}: annotated copies are made of Word and PDF files only")
+            continue
+        print(f"check_document: {dst} with {n} " + ("comments" if ext == ".docx" else "notes"))
+
+
+# ---------------------------------------------------------------------------
+# The report as one HTML page (--html FILE), each provision linked to its article on Fedlex.
+
+LABEL = {"failsNow": "fails now", "failsThen": "fails ahead", "rewordedThen": "reworded ahead",
+         "notYetInForce": "not yet in force", "paragraphOmitted": "paragraph omitted", "earlierAct": "earlier act",
+         "unknownAct": "unknown act", "quoteDiffers": "quote differs", "circularRepealedThen": "circular repealed ahead",
+         "circularNotInForce": "circular not in force", "ok": "ok", "none": "no act", "historical": "history",
+         "notChecked": "not checked"}
+
+
+def fedlex_url(eli, art):
+    page = f"https://www.fedlex.admin.ch/eli/cc/{eli}/de"
+    m = re.match(r"(\d+)([a-z]*)", art or "")
+    return page + (f"#art_{m.group(1)}{'_' + m.group(2) if m.group(2) else ''}" if m else "")
+
+
+def write_html(rows, path, show_all):
+    import html
+    acts = {a["abbrev"]: a["eli"] for a in json.loads((ROOT / "tools" / "acts.json").read_text())}
+    for st in json.loads((ROOT / "tools" / "upcoming.json").read_text())["steps"]:
+        acts.update({n["abbrev"]: n["eli"] for n in st.get("new", [])})
+    shown = [r for r in rows if show_all or r[6] not in FLAGGED_NOT]
+    count = Counter(r[6] for r in shown)
+    e = html.escape
+    out = ['<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Citations checked</title>',
+           "<style>body{font:15px/1.45 system-ui,sans-serif;margin:2rem;color:#1d1d1f}table{border-collapse:collapse;"
+           "width:100%}th,td{text-align:left;padding:.35rem .5rem;border-bottom:1px solid #e3e3e6;vertical-align:top}"
+           "th{font-weight:600}.f{white-space:nowrap;font-weight:600}.failsNow,.quoteDiffers,.unknownAct{color:#b3261e}"
+           ".failsThen,.circularRepealedThen,.circularNotInForce,.earlierAct{color:#9a5b00}.ok{color:#2e7d32}"
+           "small{color:#6b6b70}</style></head><body>",
+           "<h1>Citations checked</h1>",
+           f"<p><small>tools/check_document.py, against the law in force and the versions ahead. "
+           f"{len(shown)} citations listed: " + ", ".join(f"{n} {LABEL.get(k, k)}" for k, n in count.most_common()) +
+           ". This page stays on this machine.</small></p>",
+           "<table><thead><tr><th>Document</th><th>At</th><th>Citation</th><th>Provision</th><th>Finding</th>"
+           "<th>Detail</th></tr></thead><tbody>"]
+    for d, at, text, act, art, sub, finding, detail in shown:
+        if act in acts and art and act != "FINMA-RS":
+            prov = f'<a href="{e(fedlex_url(acts[act], art))}">{e(act)} Art. {e(art)}{" (" + e(sub) + ")" if sub else ""}</a>'
+        else:
+            prov = e(f"{act} {art}".strip())
+        out.append(f"<tr><td>{e(d)}</td><td>{e(at)}</td><td>{e(text)}</td><td>{prov}</td>"
+                   f'<td class="f {e(finding)}">{e(LABEL.get(finding, finding))}</td><td>{e(detail)}</td></tr>')
+    out.append("</tbody></table></body></html>")
+    path.write_text("\n".join(out) + "\n", encoding="utf-8")
+
+
+# A quotation: «…», „…“, “…” or "…".
+QUOTE = re.compile(r"[«„“\"]([^«»„“”\"]{12,}?)[»“”\"]")
+
+
+def quotation(words, text):
+    """The quotation right after the citation («Art. 6 GwG: „…“», «Art. 6 GwG lautet: «…»») or right
+    before it («„…“ (Art. 6 GwG)»), or None."""
+    i = words.find(text)
+    if i < 0:
+        return None
+    end = i + len(text)
+    for m in QUOTE.finditer(words):
+        if 0 <= m.start() - end <= 60 and not re.search(r"[.;]\s", words[end:m.start()]):
+            return m.group(1)
+        if 0 <= i - m.end() <= 25 and not re.search(r"[.;]\s", words[m.end():i]):
+            return m.group(1)
+    return None
+
+
+def qnorm(s):
+    s = s.replace("’", "'").replace("–", "-").replace("\u00ad", "")
+    return re.sub(r"\s+", " ", re.sub(r"[«»„“”\"]", "", s)).strip().lower().rstrip(".,;:")
 
 
 # «FINMA-RS 2015/2 Rz 104–110», «Rz 84 des FINMA-RS 2019/1».
@@ -734,6 +950,30 @@ def selftest(update=False):
                                                    '<c r="B1"><v>5</v></c><c r="C1" t="inlineStr"><is><t>GwG Art. 6</t></is>'
                                                    '</c></row></sheetData></worksheet>')
         assert read_xlsx(pathlib.Path(d) / "t.xlsx") == [("Kontrollen!A1", "Art. 42b BankV"), ("Kontrollen!C1", "GwG Art. 6")]
+        w = 'xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"'
+        src, dst = pathlib.Path(d) / "t.docx", pathlib.Path(d) / "t.annotated.docx"
+        with zipfile.ZipFile(src, "w") as z:
+            z.writestr("[Content_Types].xml", "<Types></Types>")
+            z.writestr("word/_rels/document.xml.rels", "<Relationships></Relationships>")
+            z.writestr("word/document.xml", f"<w:document {w}><w:body><w:p><w:pPr/><w:r><w:t>Eins</w:t></w:r></w:p>"
+                                            "<w:p><w:r><w:t>Art. 99 BankG</w:t></w:r></w:p></w:body></w:document>")
+        assert annotate_docx(src, dst, {"Abs. 2": ["Art. 99: failsNow"]}) == 1
+        assert read_docx(dst) == read_docx(src)
+        with zipfile.ZipFile(dst) as z:
+            doc, com = z.read("word/document.xml").decode(), z.read("word/comments.xml").decode()
+        assert '<w:commentRangeStart w:id="0"/><w:r><w:t>Art. 99' in doc and "Art. 99: failsNow" in com
+        from pypdf import PdfReader, PdfWriter
+        pw = PdfWriter()
+        pw.add_blank_page(595, 842)
+        with open(pathlib.Path(d) / "t.pdf", "wb") as f:
+            pw.write(f)
+        assert annotate_pdf(pathlib.Path(d) / "t.pdf", pathlib.Path(d) / "t.annotated.pdf", {"S. 1": ["x", "y"]}) == 2
+        annots = PdfReader(pathlib.Path(d) / "t.annotated.pdf").pages[0]["/Annots"]
+        assert [a.get_object()["/Contents"] for a in annots] == ["x", "y"]
+        write_html([("w.txt", "Z. 1", "Art. 42b Abs. 1", "BankV", "42b", "1", "failsNow", "<x>")],
+                   pathlib.Path(d) / "r.html", False)
+        h = (pathlib.Path(d) / "r.html").read_text()
+        assert 'href="https://www.fedlex.admin.ch/eli/cc/2014/273/de#art_42_b"' in h and "&lt;x&gt;" in h
     rows, _, _ = check(sorted(EXAMPLE.glob("*.txt")))
     expected = EXAMPLE / "expected.csv"
     got = [HEAD] + [list(r) for r in rows]
@@ -760,6 +1000,9 @@ def main():
     ap.add_argument("--all", action="store_true", help="list every citation, not only those that need a look")
     ap.add_argument("--csv", type=pathlib.Path)
     ap.add_argument("--json", type=pathlib.Path)
+    ap.add_argument("--html", type=pathlib.Path, metavar="FILE", help="write the report as an HTML page")
+    ap.add_argument("--annotate", type=pathlib.Path, metavar="DIR",
+                    help="write a copy of each Word or PDF document with the findings as comments or notes")
     ap.add_argument("--ocr", action="store_true", help="read PDF pages without a text layer by OCR (needs tesseract)")
     ap.add_argument("--selftest", action="store_true", help="check the example in data/document-example")
     ap.add_argument("--update", action="store_true", help="with --selftest: accept the example's findings")
@@ -768,7 +1011,7 @@ def main():
         return selftest(args.update)
     if not args.documents:
         ap.error("no document given")
-    for out in (args.csv, args.json):
+    for out in (args.csv, args.json, args.annotate, args.html):
         if out is None:
             continue
         r = out.resolve()
@@ -779,6 +1022,11 @@ def main():
             sys.exit(f"check_document: {doc}: no such file")
     OCR["on"] = args.ocr
     rows, tally, dates = check(args.documents)
+    if args.annotate:
+        annotate(args.documents, rows, args.annotate)
+    if args.html:
+        write_html(rows, args.html, args.all)
+        print(f"check_document: {args.html} written")
     ahead = " or ".join(dates)
     flagged = [r for r in rows if r[6] not in ("ok", "none", "historical", "notChecked")]
     show = rows if args.all else flagged
@@ -796,7 +1044,9 @@ def main():
           f"{tally['earlierAct']} name an earlier act, {tally['unknownAct']} an act not in force; "
           f"{circ} circular citations, {tally['circular:circularNotInForce']} not in force, "
           f"{tally['circular:circularRepealedThen']} repealed on {ahead}; "
-          f"{tally['notChecked']} into other acts not checked, {tally['none']} without an act")
+          f"{tally['notChecked']} into other acts not checked, {tally['none']} without an act; "
+          f"{tally['quoteOk'] + tally['quoteDiffers']} quotations next to a citation, {tally['quoteDiffers']} "
+          "not the text in force")
     if NO_TEXT:
         where = ", ".join(f"{d} S. {n}" for d, n in NO_TEXT[:10]) + (" …" if len(NO_TEXT) > 10 else "")
         import shutil

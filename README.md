@@ -264,9 +264,16 @@ It lists each citation that needs a look:
 | reworded 2027 / 2029 | resolves throughout, but the wording changes (the first date is given) |
 | not yet in force | an act adopted but not yet in force (RVV-FINMA, LiqV-FINMA) |
 | paragraph omitted | «Art. 2 Bst. e» where the letter sits in Abs. 1: imprecise, not failing |
+| quote differs | a quotation right next to the citation («Art. 6 Abs. 1 GwG lautet: «…»», «„…“ (Art. 6 GwG)») is not the text in force; it names the version whose text it is, if a cached one is; fragments around «…» are checked one by one |
 | earlier act | «der Bankenverordnung vom 17. Mai 1972»: an earlier act of the name |
 | unknown act | an abbreviation of no act in force («Art. 15 BEHG») |
 | circular | a FINMA circular not in force, or repealed on 1 January 2027; for a margin number of 2013/7, 2015/2 or 2019/1 («FINMA-RS 2015/2 Rz 104–110»), the articles of the ordinance that take it over, and for one FINMA's table leaves out, the provision of 2027 that holds most of its words (`results/concordance.csv`) |
+
+With `--html FILE` it writes the report as one page, each provision linked to
+its article on Fedlex. With `--annotate DIR` the tool writes a copy of each Word and PDF document into
+DIR (never inside the repository). In Word each finding becomes a comment on the
+paragraph that cites; a footnote's finding goes on the paragraph that holds the
+footnote's mark. In a PDF each finding becomes a note in the margin of its page.
 
 A failing citation comes with a suggestion where the words it cited still
 stand somewhere. The suggestion is the subdivision, in the act or in an act new

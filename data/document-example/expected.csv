@@ -20,6 +20,8 @@ weisung.txt,Z. 24,Artikel 28 Absatz 3,,,,none,
 weisung.txt,Z. 24,Art. 6 Abs. 2,,,,none,
 weisung.txt,Z. 24,Art. 10 Abs. 3,,,,none,
 weisung.txt,Z. 28,Art. 71b Bst. d,ERV,71b,d,failsThen,noSubdivision on 2027-01-01; its wording is then in Art. 71b Abs. 1 Bst. d ERV (1.00)
+weisung.txt,Z. 30,Art. 6 Abs. 1,GwG,6,1,ok,
+weisung.txt,Z. 30,Art. 6 Abs. 1,GwG,6,1,quoteDiffers,"the quotation is not in the cited provision, in force or in a cached version"
 weisung.txt,Z. 16,FINMA-RS 2019/1,FINMA-RS,2019/01,,circularRepealedThen,repealed on 2027-01-01 by the RVV-FINMA
 weisung.txt,Z. 16,FINMA-Rundschreiben 2015/2,FINMA-RS,2015/02,,circularRepealedThen,repealed on 2027-01-01 by the LiqV-FINMA
 weisung.txt,Z. 16,FINMA-RS 13/3,FINMA-RS,2013/03,,circularNotInForce,not among FINMA's circulars in force (data/circulars.json)
