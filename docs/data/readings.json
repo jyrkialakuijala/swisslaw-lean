@@ -914,7 +914,17 @@
   "provisions": [
    "Anhang 2 Ziff. 14.1 LiqV"
   ],
-  "reading": "Reading adopted: the rate applies to the commitments of Ziff. 14.1, so that they count in full when they exceed half the contractual inflows of Anhang 3 Ziff. 5.1 and 5.2. A difference of exactly zero is not positive and gives 0 %. The Basel standard counts only the difference; `rolloverOutflow_ge_difference` shows that this reading is never lower. Half the contractual inflows of Ziff. 5.1 and 5.2 is also their weighted amount, both rates being 50 %.",
+  "reading": "Reading adopted: the rate applies to the commitments of Ziff. 14.1, so that they count in full when they exceed half the contractual inflows of Anhang 3 Ziff. 5.1 and 5.2. A difference of exactly zero is not positive and gives 0 %. The Basel standard counts only the difference; `rolloverOutflow_ge_difference` shows that this reading is never lower, and `rollover_gap` that past the threshold it is higher by exactly half the inflows. The French and Italian texts say the same. Only the Italian names the contractual inflows; in German and French the «Zuflüsse» could be the weighted ones of Art. 16 Abs. 5, which would put the threshold at a quarter of the contractual amount.",
+  "review": "not reviewed"
+ },
+ {
+  "module": "SwissLaw.LiqV.Outflows",
+  "declaration": "SwissLaw.LiqV.Lcr.rolloverOutflow",
+  "line": 562,
+  "provisions": [
+   "Anhang 2 Ziff. 14.1 LiqV"
+  ],
+  "reading": "Reading adopted: the contractual amount, as in Basel para. 133. Half of it is also the weighted amount of Ziff. 5.1 and 5.2, both rates being 50 %.",
   "review": "not reviewed"
  },
  {

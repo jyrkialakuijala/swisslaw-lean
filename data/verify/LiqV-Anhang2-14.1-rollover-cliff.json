@@ -1,0 +1,13 @@
+{
+ "id": "LiqV-Anhang2-14.1-rollover-cliff",
+ "verdict": "confirmed",
+ "checked": [
+  "LiqV Anhang 2 Ziff. 14 and 14.1 (German in force, 2020 and 2027; French; Italian)",
+  "LiqV Art. 16 Abs. 3 and 5, Anhang 3 Ziff. 5.1–5.3",
+  "LiqV-FINMA (2027) Art. 43–51: no rule on Ziff. 14",
+  "OffV-FINMA disclosure row for Ziff. 13 and 14: no computation rule",
+  "Basel Committee, LCR (January 2013), para. 132 and 133"
+ ],
+ "note": "Independent second reading. All three languages apply the rate to the position, with the difference as condition; Art. 16 Abs. 3 weights positions by the rates of Anhang 2. Basel para. 133: the difference should be reported as a 100 % outflow. The first draft cited para. 131(b); the second reading corrected it to para. 133. It also noted that only the Italian says contractual inflows; on the weighted reading of Art. 16 Abs. 5 the threshold would be a quarter of the contractual amount, and the gap past it a quarter as well. The finding was rewritten to say so.",
+ "counterReading": "The literal reading is circular: «Abflüssen nach 14.1» are, by Art. 16 Abs. 3, the product of the rate being defined, so «Abflüsse» must mean the gross commitments, and the rate column can then be read as describing the outflow to report: the positive difference at 100 %, as Basel para. 133. On that view there is no cliff and no zero gap. It requires reading «100 Prozent» as a rate on the difference rather than on the position, which the column layout and Art. 16 Abs. 3 do not support on their face."
+}

@@ -555,14 +555,50 @@ Reading adopted: the rate applies to the commitments of Ziff. 14.1, so that
 they count in full when they exceed half the contractual inflows of Anhang 3
 Ziff. 5.1 and 5.2. A difference of exactly zero is not positive and gives 0 %.
 The Basel standard counts only the difference; `rolloverOutflow_ge_difference`
-shows that this reading is never lower. Half the contractual inflows of Ziff. 5.1
-and 5.2 is also their weighted amount, both rates being 50 %. -/
+shows that this reading is never lower, and `rollover_gap` that past the threshold
+it is higher by exactly half the inflows. The French and Italian texts say the
+same. Only the Italian names the contractual inflows; in German and French the
+«Zuflüsse» could be the weighted ones of Art. 16 Abs. 5, which would put the
+threshold at a quarter of the contractual amount. Reading adopted: the
+contractual amount, as in Basel para. 133. Half of it is also the weighted
+amount of Ziff. 5.1 and 5.2, both rates being 50 %. -/
 def rolloverOutflow (commitments contractualInflows : CHF) : CHF :=
   if contractualInflows / 2 < commitments then commitments else 0
 
 theorem rolloverOutflow_ge_difference (c i : CHF) :
     c - i / 2 ≤ rolloverOutflow c i := by
   unfold rolloverOutflow; split <;> omega
+
+/-- The Basel reading of Ziff. 14.1 (LCR standard of January 2013, para. 133): only the excess
+of the commitments over half the contractual inflows counts, at 100 %. -/
+def rolloverOutflowDifference (commitments contractualInflows : CHF) : CHF :=
+  commitments - contractualInflows / 2
+
+/-- The two readings agree exactly when the commitments do not exceed half the
+inflows (both give 0) or there are no inflows to halve. -/
+theorem rollover_readings_agree (c i : CHF) :
+    rolloverOutflow c i = rolloverOutflowDifference c i ↔ c ≤ i / 2 ∨ i / 2 = 0 := by
+  unfold rolloverOutflow rolloverOutflowDifference; split <;> omega
+
+/-- The cliff of the literal reading: one franc of commitments above half the
+inflows brings the whole commitment in, where the Basel reading counts one franc. -/
+theorem rollover_cliff (i : CHF) :
+    rolloverOutflow (i / 2 + 1) i = i / 2 + 1 ∧
+    rolloverOutflowDifference (i / 2 + 1) i = 1 ∧
+    rolloverOutflow (i / 2) i = 0 := by
+  unfold rolloverOutflow rolloverOutflowDifference; refine ⟨?_, ?_, ?_⟩ <;> (try split) <;> omega
+
+/-- The two readings differ by exactly half the inflows once the threshold is
+passed: the gap does not shrink as the commitments grow. -/
+theorem rollover_gap (c i : CHF) (h : i / 2 < c) :
+    rolloverOutflow c i - rolloverOutflowDifference c i = i / 2 := by
+  unfold rolloverOutflow rolloverOutflowDifference; split <;> omega
+
+/-- The text names 100 % for a positive and 0 % for a negative difference; a
+difference of exactly zero gets neither. Both readings give 0 there. -/
+theorem rollover_zero_difference (i : CHF) :
+    rolloverOutflow (i / 2) i = 0 ∧ rolloverOutflowDifference (i / 2) i = 0 := by
+  unfold rolloverOutflow rolloverOutflowDifference; constructor <;> (try split) <;> omega
 
 /-- What a bank reports for the LCR. `consolidated` excludes the intragroup lines
 of Anhang 2 Ziff. 15 and Anhang 3 Ziff. 7 («nur für Einzelinstitut»). -/

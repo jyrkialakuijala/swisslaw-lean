@@ -527,5 +527,14 @@
   "act": "RVV-FINMA",
   "site": "19/4/b",
   "summary": "RVV-FINMA Art. 19 Abs. 4 (in force from 1 January 2027) splits one case at 0.25 %. Bst. a: stakes «kleiner als 0,25 Prozent des nach den Artikeln 31–40 ERV korrigierten anrechenbaren Kernkapitals». Bst. b: «mindestens 0,25 Prozent des nach den Artikeln 31–40 ERV korrigierten Kernkapitals», without «anrechenbaren». The French Bst. b also drops the word; the Italian keeps it. It is the only bare «korrigierten Kernkapitals» in the German texts: the RVV-FINMA writes the full form eight times and the ERV always. The ERV defines no other base, and Abs. 5 replaces the one threshold for Abs. 2–4 together. Read as two bases, a stake between the thresholds would fall under neither letter (`ERV.Positions.abs4_two_bases`). Bst. b means the base of Bst. a."
+ },
+ {
+  "id": "LiqV-Anhang2-14.1-rollover-cliff",
+  "family": "logic",
+  "basis": "proved",
+  "act": "LiqV",
+  "site": "Anhang 2",
+  "summary": "LiqV Anhang 2 Ziff. 14.1 (rollover commitments to retail and non-financial clients) gives «100 Prozent, wenn die Differenz zwischen den Abflüssen nach 14.1 und der Hälfte der Zuflüsse gemäss Anhang 3, Ziffer 5.1 und 5.2. positiv ist» and 0 % if it is «negativ». Under Art. 16 Abs. 3 the rate weights the whole position, so the difference is only a condition: one franc of commitments above the threshold brings the whole commitment in. Basel (LCR, January 2013, para. 133) reports only the difference at 100 %. Past the threshold the two differ by exactly half the inflows (`LiqV.Lcr.rollover_gap`). A difference of exactly zero is neither positive nor negative and gets no rate; the French and Italian say the same, and only the Italian says the inflows are contractual, so the German and French leave open whether the half is taken before or after the 50 % weighting.",
+  "theorem": "LiqV.Lcr.rollover_gap"
  }
 ]
