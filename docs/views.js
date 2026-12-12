@@ -209,7 +209,7 @@ export function timelineData(history, acts) {
     const years = new Map(), seen = new Set();
     for (const e of history[act] || []) {
       // One event per article and amending act, however many subdivisions it touched.
-      const k = `${e.art}|${e.as}|${e.inForce}|${e.adopted}`;
+      const k = `${e.art}|${e.kind}|${e.as}|${e.inForce}|${e.adopted}`;
       if (seen.has(k)) continue;
       seen.add(k);
       const d = e.inForce || e.adopted;
