@@ -1,269 +1,218 @@
-# Hazard analysis: what this project misses, and how checks of the law go wrong
+# Hazard analysis: what two efforts on the same law teach each other
 
-In December 2026 an independent project,
-[swiss-law-audit](https://github.com/mancap314/swiss-law-audit), published 666
-defects in Swiss federal and cantonal law. Eleven of them lie in the 37 acts
-this project covers. Comparing the two showed defects we miss, and a failure
-mode of theirs that our own tools share in part. This document records both,
-names the underlying hazards, and lists the controls that exist and those
-still missing.
+In December 2026 another project,
+[swiss-law-audit](https://github.com/mancap314/swiss-law-audit), set out to find
+defects in Swiss law. It began from Fedlex, as this project does, and used Lean
+4, as this project does. Then it went the other way. It read all federal law
+and all 26 cantons, about 846 000 articles, looking for a few kinds of defect
+everywhere. This project reads 37 acts and tries to understand a few hundred
+provisions thoroughly.
 
-The hazards are general: they apply to any tool that extracts facts from
-statute texts and then checks them, ours included. The comparison only made
-them visible.
+Eleven of its findings lie in our 37 acts. Seven of them are correct, and we
+had not found them. One finding of theirs we had found as well. One we can show
+to be wrong, and one is right in substance but filed under the wrong name.
+This document is about what such an encounter teaches. It is not a score.
 
-## 1. The comparison
+## 1. One text, two ways of reading it
 
-Each of the eleven findings was checked against the Fedlex XML in our cache
-(German, French, Italian).
+There are two ways to come to know a text. You can walk its whole length and
+look at every stone, or you can stay in one place and dig. The first sees much
+and understands little of each thing it sees. The second understands deeply and
+sees little. Neither is the wrong way to read. Each lights up what the other
+leaves in shadow.
 
-| Their finding | Verdict | Our result |
-|---|---|---|
-| FINIV Art. 90 cites BankG Art. 24, which is repealed | correct | found (cross-act fault `FINIV:90`) |
-| BankV Art. 64: German and French cite Art. 124a, Italian «articolo 124» | correct | **missed** |
-| KreV-FINMA Art. 50: German cites Art. 57, French «art. 56» | correct | **missed** |
-| FINMA-PersV Art. 32: German cites Art. 30, French «art. 31» | correct | **missed** |
-| FINMAG Art. 20 (German): «die Gemeinden Gemeinden» | correct | **missed** |
-| BankV Art. 45 (Italian): «banca banca» | correct | **missed** |
-| BankV Art. 48 (French): «la la» | correct | **missed** |
-| KKV Art. 104 (Italian): «può può» | correct | **missed** |
-| GwV-FINMA Art. 40 cites «Art. 29 KAG», which does not exist | **wrong**: Abs. 3 cites GwV-FINMA's own Art. 28 («Voraussetzungen») and Art. 29 («Modalitäten des Beizugs») | correctly not reported |
-| SR 725.116.2 Art. 41 cites BV Art. 36bis and 36ter, which do not exist | probably **misclassified**: the act is of 1985 and almost certainly cites the Constitution of 1874, in which both articles existed. It is an outdated reference, not a reference to a non-existent article | outside our scope (the citing act is not one of ours) |
+The other project walked. It noticed:
 
-So we found 1 of the 8 correct findings in our acts. The 7 we missed fall into
-two kinds: a cited article number that differs between language versions (3),
-and a doubled word (4, one of them in the German text, in our own
-`sources/`). The one wrong finding of theirs is a citation attributed to the
-wrong act.
+- that FINMAG Art. 20 exempts FINMA from taxes levied by «die Gemeinden
+  Gemeinden»;
+- that the Italian BankV Art. 64 cites «articolo 124» where the German and
+  French cite Art. 124a;
+- that the French KreV-FINMA Art. 50 and FINMA-PersV Art. 32 each cite an
+  article one away from the German.
 
-## 2. Why we missed them
+These are small things, but they are in binding text, and nobody had seen
+them.
 
-### H1. The language versions were compared only by their structure
+This project dug. Where it formalizes, it finds things a walker cannot:
 
-`tools/compare.py` compares the article and subdivision **designations** of the
-French and Italian XML with the German ones. If the same articles and
-paragraphs exist in all three, the versions count as agreeing. The citation
-parser (`tools/generate.py`) reads only German. A French paragraph that cites
-«art. 56» where the German cites «Artikel 57» has the same structure in both
-versions, so nothing differs that we compare.
+- ambiguities in what a rate applies to;
+- a line missing from a table of outflow classes;
+- two paragraphs of one article that name the same annex in two different
+  ways.
 
-The assumption behind it, that same structure means same content, was never
-written down, and so never tested. The three versions are equally binding
-(Art. 14 Publikationsgesetz), which is why the project compared them at all.
-But the comparison stopped at the cheapest proxy.
+All four findings of this kind from December 2026 are in provisions that were
+being formalized at the time (ROADMAP items 121–124).
 
-*The general hazard:* a proxy check (structure) standing in for the property
-that matters (content), without the gap being stated.
+Each project found exactly what its way of reading could find. That is not a
+weakness of either. It is the reason to have both.
 
-### H2. Our mechanical checks look only for what we listed
+## 2. What we learned about ourselves
 
-`tools/findings.py` (`mechanical`) searches for a list of outdated terms, for
-transitional deadlines that have passed, and for gaps in the numbering. Every
-one of these began as a defect someone had already seen. No check looks at the
-text without knowing what to look for, and a doubled word belongs to no list.
+An outside result is a mirror, and the reflection is useful only if we are
+willing to look into it. Here is what it showed.
 
-Their pipeline began from the opposite end: generic defect classes run over
-everything (doubled words, impossible dates, numbers that differ between
-languages). That catches errors nobody anticipated, at the cost of more false
-positives.
+**We had mistaken a likeness for an identity.** Our language check confirms
+that the German, French and Italian versions have the same articles and
+paragraphs, and we read that as agreement. But two texts can have the same
+shape and say different things. The three versions are equally binding
+(Art. 14 Publikationsgesetz), and that was why we compared them at all. We
+stopped at the shape because the shape was easy to compare.
 
-*The general hazard:* enumerated checks find only enumerated defects. Recall is
-bounded by the imagination of whoever wrote the list.
+**We looked for what we already knew to look for.** Our text checks search
+for outdated terms, passed deadlines and gaps in the numbering. Each began as
+a defect someone had once seen. A list of known errors is a fine thing to
+have, but it is not a way of finding unknown ones. The other project began
+from general classes of error and ran them over everything, and it found what
+no list of ours contained.
 
-### H3. The source text is treated as the ground truth, never as a subject
+**We trusted the text more than we examined it.** Our strongest controls ask
+whether we are faithful to the source: every quotation is checked word for
+word against it. A doubled word in the source passes, because we copy it
+faithfully. We had been careful about our own fidelity and had not thought to
+examine the source. Respect for a text includes reading it critically.
 
-The quote checker (`tools/check_quotes.py`) asks whether our quotations occur in
-the source. A doubled word in the source passes, because we copy it faithfully.
-The pipeline verifies at length that *we* are faithful to the text. Except for
-citations and numbering, it never asks whether the text is well formed.
+**Our attention followed our models.** The provisions we formalize are read
+slowly and with doubts written down. The rest of each act passes only through
+mechanical checks, and our coverage figures do not show the difference. All
+seven missed defects lie in provisions nobody here had reason to read
+closely.
 
-FINMAG Art. 20 is a clear case. The doubled word is in
-`sources/SR-956.1-FINMAG-de-20250401.txt`, a file the project fetched,
-normalized, hashed and listed in its manifest. No step of the pipeline read the
-words themselves.
+**We had measured how often we are right, never how much we miss.** The
+project has a strict verification culture:
 
-*The general hazard:* the strongest controls point inward, at our faithfulness
-to the source, and leave the source itself unchecked.
+- axioms are audited and mutations are caught;
+- dates are checked against an independent calendar;
+- golden numbers guard against regressions;
+- second readings withdraw findings that do not hold.
 
-### H4. Close reading follows formalization
+All of this asks whether what we say is true. None of it asks what we have
+left unsaid, and that question cannot be answered from the inside. It takes
+another reader. This comparison was our first measure of what we miss, and
+it came to us as a gift.
 
-The modules are where the text is read closely: their quotations are chosen
-word by word, and «reading adopted» notes record the ambiguities. FINMAG Art. 20
-(tax exemption), BankV Art. 45 and 48, KKV Art. 104 and FINMA-PersV Art. 32 are
-not formalized, so they were read only by the mechanical checks.
+## 3. What their one mistake teaches about any reader
 
-The new findings of December 2026 (ROADMAP items 121–124) show the same pattern
-from the other side. All four are in provisions that were just being
-formalized.
+GwV-FINMA Art. 40 Abs. 3 releases fund management companies, under certain
+conditions, from meeting «die Voraussetzungen nach Artikel 28 Absatz 3 und die
+Modalitäten nach Artikel 29 Absatz 2». The other project read this as a citation of the
+KAG, because the article speaks of «KAG-Investmentgesellschaften», and it
+reported that Art. 29 KAG does not exist. The citation is to GwV-FINMA's own
+Art. 28 and 29. By the drafting convention, an article number without an act
+name points to the act in which it stands.
 
-*The general hazard:* scrutiny goes where the modelling goes. Provisions
-outside the models receive only the weakest checks, and the coverage figures
-do not show this.
+The mistake is instructive because it is natural. A reader who is unsure
+reaches for the nearest clue, and here the nearest clue was part of a
+compound word. Our own document checker made the same kind of mistake in an
+earlier version: it gave «Art. 15 BEHG» to a GwG named later in the sentence.
+We learned then to abstain when the text does not settle the question, and a
+test against the GwV-FINMA wording shows that the checker now abstains. The
+lesson came to both projects, only at different times.
 
-### H5. Only the German text is in the repository
+What happened next teaches more. After the wrong attribution, every further
+step agreed with it:
 
-`sources/` holds German texts only, within a 10 MB budget. The French and
-Italian XML is in the untracked cache, and is read only by `compare.py`. A
-check that needs French or Italian words has nothing in `sources/` to run on.
+- the official URL resolved;
+- the cited article was indeed not in force in the KAG;
+- the Lean theorem was proved;
+- the reviewer confirmed it.
 
-*The general hazard:* storage decisions shape which checks feel natural to
-write.
+Four confirmations, all resting on one reading. Agreement means a great deal
+when the witnesses are independent, and very little when they all heard the
+story from the same source. The question to ask of any verification is not
+how many checks there are, but how many independent ones.
 
-### H6. Our verification measures precision and regressions, not recall
+The same project read a law of 1985 that cites «Artikel 36ter der
+Bundesverfassung». It reported that this article does not exist, and in the
+Constitution of 1999 it does not. But a law of 1985 speaks from 1985, and the
+Constitution it cites is almost certainly that of 1874, in which Art. 36ter
+existed. The finding is real, because an in-force text still points to a
+repealed constitution. Only its name is wrong. Every reference has a date it
+speaks from, and a reader must place it there before judging it.
 
-The project has many controls:
-* the audit of axioms;
-* golden numbers;
-* mutation tests;
-* the independent recount;
-* the date check against Python;
-* test vectors;
-* second readings, which withdrew or corrected findings.
+## 4. Several efforts at the same task
 
-Every one of them asks whether what we *report* is right, or whether it has
-changed. None asks what we *fail to report*. Until this comparison we had no
-measure of recall at all. An independent corpus of defects is the only way to
-get one, and this was the first.
+There is a habit of treating two projects on one subject as rivals, where one
+must be better and the other is redundant. The comparison suggests a happier
+view.
 
-*The general hazard:* a verification culture that is strict about false
-positives and blind to false negatives produces confident, incomplete results.
+**Independent efforts measure each other.** No project can count its own
+blind spots. Two projects that differ in method can each count some of the
+other's, and the overlap between their findings estimates what both have
+missed. Here the overlap was a single finding. That tells us how much of the
+law neither project has yet read with care, and the honest answer is: most of
+it.
 
-## 3. Why they made the mistakes they made
+**Disagreement is the most informative result.** Where both projects agree,
+we learn little we did not know. Where one reports a defect and the other does
+not, someone is wrong, and finding out who teaches one of us something. The
+GwV-FINMA case taught a lesson about attribution, and the doubled words taught
+one about scope.
 
-### M1. Attribution by proximity
+**Methods can be borrowed without being adopted.** This project does not need
+to become a corpus scanner, and the other need not become a formalization.
+But a generic check for doubled words costs us an afternoon. So does a
+comparison of cited numbers across languages. In return, the other project
+could adopt our rule that an article cited without an act belongs to the act
+it stands in.
 
-GwV-FINMA Art. 40 Abs. 3 reads: «… so müssen sie die Voraussetzungen nach
-Artikel 28 Absatz 3 und die Modalitäten nach Artikel 29 Absatz 2 nicht
-einhalten.» The article's heading and Abs. 1 mention
-«KAG-Investmentgesellschaften». A parser that gives a citation without its own
-act the nearest act name it can find will take «KAG» out of that compound
-word.
+**Every confirmed result is a test case for everyone.** A defect found by
+anyone, once confirmed, can be kept as a case that every later tool must
+report. A false positive, once understood, can be kept as a case that no tool
+may report. A shared set of such cases would let every effort on Swiss law
+measure what it misses, and not only what it gets wrong.
 
-The drafting convention is the reverse. A citation without an act name refers
-to the citing act itself. Our generator applies it: the citation resolves to
-GwV-FINMA Art. 28 and 29, both of which exist.
+**Plurality is not waste.** The law is read by courts, authorities, scholars,
+lawyers and citizens, each with their own purpose, and its meaning is settled
+among them. Machine readings of the law will be trustworthy in the same way:
+not because any one of them is perfect, but because several, made
+differently, can be held against each other.
 
-*The general hazard:* heuristics that resolve an ambiguity by proximity, where
-the text has a rule.
+## 5. What we will do
 
-### M2. Every later check inherited the error (common-mode failure)
+These follow from the lessons above and are concrete enough to be done.
 
-The wrong attribution was made once, at extraction. Everything after it
-confirmed it:
-* the live URL check (the KAG page exists);
-* the status check (KAG Art. 29 is repealed or absent);
-* the Lean theorem (`by decide` on a record that already says
-  «nonexistent»);
-* the precision audit.
-
-Four layers of verification are no more reliable than the step they all
-depend on. Their README says that Lean does not verify the parsing, which is
-true. But a reader who sees «666 / 666 theorems» will still take the
-theorems as evidence about the findings.
-
-*The general hazard:* checks that share an input share its errors. Adding more
-of them raises confidence without raising reliability.
-
-### M3. The reviewer saw the same evidence the parser produced
-
-Their precision audit was done by a language model on the stored finding. For
-GwV-FINMA Art. 40 the stored quotation is the truncated
-«…Subdelegatare nur dann beiziehen, wenn sie die Voraussetzungen nach Artikel
-28 Absatz 1 oder 2 …». It shows the citation without the words that settle
-which act it belongs to. A reviewer given only the extractor's evidence can
-check that evidence for consistency, but cannot check it against the text.
-
-*The general hazard:* a review that is not independent of the extraction, and
-evidence that is cut where the decision lies.
-
-### M4. Dated references read as current ones
-
-A law of 1985 that cites «Artikel 36ter der Bundesverfassung» cites the
-Constitution of 1874. Read against the Constitution of 1999, the article does
-not exist. The finding is real in a sense: an in-force text points at a
-repealed constitution. But its class is wrong, and its explanation («never
-existed») is false.
-
-Our generator has the distinction: `en.HISTORICAL` («in der Fassung vom …»),
-and `earlierAct` for names of earlier acts. The document checker reports
-«names an earlier act» separately.
-
-*The general hazard:* a reference is resolved against the wrong version of its
-target, because the date it speaks from is ignored.
-
-### M5. A class whose precision is low because its definition is wide
-
-Their largest class, references to a repealed act (315 findings), was audited
-at 64 %. We do not know which of their findings failed. The likely causes are
-the ones our parser had to handle:
-* historical and amending references;
-* references in transitional provisions;
-* references to an act that was replaced under the same name.
-
-A class that mixes these with genuine defects inherits the precision of the
-mixture.
-
-## 4. Our own hazards of the same shapes
-
-The analysis applies to this project as well.
-
-| Hazard | Where it lives here | Existing control | Gap |
-|---|---|---|---|
-| M1 attribution by proximity | `tools/check_document.py` (`ABBREV_AFTER`, `PREFIX_ACT`, `NEXT_PREFIX`) | It abstains: a citation without an adjacent act is reported «without an act». A probe of the GwV-FINMA wording and of «GwG-konforme Abklärungen» gave 4 of 4 abstentions, none misattributed. We hit the hazard before («Art. 15 BEHG» once went to a GwG named later in the sentence) and fixed it | No test with compound words in the self-test example |
-| M2 common mode | The citation theorems check citations against structures generated from the same XML by the same parser | `tools/recount.py` recounts articles independently; second readings | Citations are not resolved by a second, independent parser. The built consolidations of 2029 are checked by the tools that built them |
-| M3 non-independent review | Modules, readings adopted, findings: written and reviewed in the same sessions | Quotations checked mechanically; theorems checked by the kernel | The *readings* are not reviewed independently (ROADMAP 179, 180, 190) |
-| M4 wrong version | Citations resolved against today's version | `earlierAct`, historical detection, versions of 2027 and 2029 | Documents are checked against today's law, not the law of their own date (ROADMAP 155) |
-| H1 proxy checks | Language comparison | — | No comparison of cited numbers, amounts or modal verbs between languages |
-| H2 enumerated checks | `findings.py` | — | No generic text checks |
-| H3 source unchecked | `sources/` | — | — |
-| H4 scrutiny follows modelling | Findings concentrate in formalized provisions | — | Coverage figures do not say which provisions were read closely |
-| H6 no recall measure | All verification | — | No benchmark of known defects |
-
-## 5. Controls to add
-
-1. **Citations compared across languages.** Parse the cited article numbers in
-   French («art. 56 al. 2») and Italian («articolo 124 capoverso 1») and compare
-   them with the German, paragraph by paragraph. This would have found the three
-   missed divergences.
-2. **Amounts, percentages and dates compared across languages** (ROADMAP 127).
-3. **Modal verbs compared across languages** (können / pouvoir / potere against
-   müssen / devoir / dovere): flags for a second reading, not findings.
-4. **Generic text checks over all three languages:**
-   - doubled words (with an exception list for legitimate repetitions such as
-     «die die» used as article and relative pronoun);
+1. **Compare what the language versions cite, not only their structure.**
+   Parse the cited article numbers in French and Italian and compare them,
+   paragraph by paragraph, with the German. Do the same for amounts,
+   percentages and dates (ROADMAP 127), and flag modal verbs that differ
+   (können and pouvoir against müssen and devoir) for a second reading.
+2. **Read the source text as well as our quotations of it.** Add general
+   checks over all three languages, run on every provision, not only on the
+   formalized ones:
+   - doubled words, with exceptions for legitimate repetitions such as
+     «die die»;
    - impossible dates;
    - unbalanced brackets and quotation marks.
-   These run on everything, not only on what is formalized.
-5. **A recall benchmark** (`data/benchmark/`). Every confirmed defect from any
-   outside source becomes a test case that the pipeline must report. The seven
-   missed here are the first cases. The GwV-FINMA case goes in as a negative
-   case: one that must *not* be reported.
-6. **A second, independent citation resolver** for the internal and
-   cross-act citations, written from the text and not from the generator's
-   tokens, compared with the generator like `recount.py`.
-7. **Compound words in the document checker's self-test**
-   («KAG-Investmentgesellschaften», «GwG-konform»), so that abstention is a
-   tested property.
-8. **Evidence that includes the deciding words.** A finding's excerpt must
-   contain the citation together with the words that fix its act, not a cut
-   window.
-9. **A statement of scrutiny per provision:**
+3. **Keep a benchmark of what must be found** (`data/benchmark/`). The seven
+   defects found here are the first cases that the pipeline must report. The
+   GwV-FINMA citation is the first case that it must not report. Every outside
+   result that is confirmed joins it.
+4. **Add an independent witness.** Write a second citation resolver that works
+   from the text, not from the generator's tokens, and compare the two as
+   `recount.py` does for articles.
+5. **Make abstention a tested property.** Add compound words
+   («KAG-Investmentgesellschaften», «GwG-konform») to the document checker's
+   self-test.
+6. **Show evidence whole.** A finding's excerpt should include the words that
+   decide it, not a window that stops short of them.
+7. **Say how closely each provision was read:**
    - formalized and quoted;
    - read for a finding;
-   - only mechanically checked.
-   It goes into the coverage figures, so that «covered» is not read as «read».
-10. **Independent review of the readings adopted** (ROADMAP 179, 180, 190),
-    with the reviewer given the source text, not the module's summary of it.
+   - checked only mechanically.
+   «Covered» should not be taken to mean «read».
+8. **Have the readings we adopt reviewed by someone working from the source
+   text** (ROADMAP 179, 180, 190).
 
-## 6. Lessons
+## 6. In short
 
-- Each project found what its method could see. Depth found ambiguities in the
-  provisions it formalized. Breadth found defects in texts nobody had read.
-  Neither method measures what it misses.
-- A layered verification adds reliability only where the layers are
-  independent. Counting theorems or checks says nothing about independence.
-- A tool that abstains when unsure makes fewer errors than one that guesses
-  from nearby words, but reports less. The choice should be explicit and
-  tested.
-- Outside results are the cheapest test of recall. Each one should become a
-  permanent test case, not a one-time comparison.
+- Each way of reading finds what it can see. Depth and breadth are partners,
+  not alternatives.
+- Faithfulness to a text and scrutiny of it are different virtues, and both
+  are needed.
+- Checks agree reliably only when they are independent. The count of checks
+  does not show that; their sources do.
+- Abstaining is a form of honesty, and it should be designed and tested
+  rather than left to chance.
+- A second project on the same subject is the only instrument that measures
+  what the first has missed. It deserves gratitude, and its confirmed findings
+  deserve a permanent place in our tests.

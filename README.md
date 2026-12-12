@@ -613,4 +613,4 @@ names Abs. 2bis yet.
 - [CHANGELOG.md](CHANGELOG.md): versions;
 - [IMPROVEMENTS.md](IMPROVEMENTS.md): the status of the 100-item plan;
 - [ROADMAP.md](ROADMAP.md): the 300-item plan that follows it;
-- [HazardAnalysis.md](HazardAnalysis.md): what the project misses, and how checks of the law go wrong.
+- [HazardAnalysis.md](HazardAnalysis.md): what two efforts on the same law teach each other.
