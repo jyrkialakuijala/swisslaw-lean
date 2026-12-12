@@ -403,6 +403,14 @@ capture:
      organisational rules FINIV shares with KKV. It also lists 114 pairs that
      are at least 90 % alike without being equal: copies adapted to their
      act, or left behind by an amendment to one of them.
+   - `SwissLaw/Gen/Corrections.lean` (from `tools/corrections.py`) records the
+     21 editorial corrections (Berichtigungen) that the footnotes of the acts
+     in force note, in 11 acts. Each comes with its day, AS reference, who
+     corrected and the languages it concerns. 9 are by the Drafting Committee
+     of the Federal Assembly (Art. 58 ParlG, earlier Art. 33 GVG). 6 concern
+     only the French or Italian text. The annexes of the FINMA ordinances have
+     had six corrections since 2025. The kernel checks that every correction
+     stands at a subdivision or annex of its act.
    - `SwissLaw/Gen/CrossRefs.lean` (from `tools/enrich.py`) does the same for
      citations of *other* acts. An act is identified by its abbreviation,
      short title or date against an index of the whole collection in force.
