@@ -1530,6 +1530,17 @@ def ERV : List ArticleNorms := [
       { path := "3", kind := .effect, quote := "Als KMU gelten Unternehmen, die im letzten Geschäftsjahr einen konsolidierten Jahresumsatz von höchstens 75 Millionen Franken erzielten. Gehört das KMU einem Konzern an, so ist der konsolidierte …", modelled := true, models := ["SwissLaw.ERV.RiskWeights"] },
       { path := "4", kind := .permission, quote := "Banken der Kategorien 3–5 nach Anhang 3 BankV können abweichend von Absatz 3 Unternehmen, die über maximal 250 Mitarbeitende verfügen, ungeachtet des konsolidierten Jahresumsatzes als KMU einstufen. …", modelled := true, models := ["SwissLaw.ERV.RiskWeights"] },
       { path := "5", kind := .exemption, quote := "Positionen gegenüber KMU, ausgenommen direkt und indirekt grundpfandgesicherte Positionen, können der Positionsklasse Retailpositionen (Art. 71) zugeordnet werden, wenn sie die Voraussetzungen für …", modelled := false, models := [] }] },
+  { art := "72b", norms := [
+      { path := "1", kind := .fiction, quote := "Der ursprüngliche Belehnungswert des Grundpfandes ist im Rahmen der Kreditvergabe bei Neugeschäften und bei Krediterhöhungen festzulegen und während fünf Jahren beizubehalten. Werden die bei einer …", modelled := true, models := ["SwissLaw.ERV.Transitional"] },
+      { path := "2", kind := .effect, quote := "Werden während dieser fünf Jahre Änderungen am Grundpfand vorgenommen, die dessen Wert erhöhen, ohne dass der Kredit erhöht wird, so ist eine Erhöhung des Belehnungswerts über den ursprünglichen …", modelled := true, models := ["SwissLaw.ERV.Transitional"] },
+      { path := "3", kind := .duty, quote := "Der Belehnungswert muss geprüft werden bei:", modelled := false, models := [] },
+      { path := "3/a", kind := .duty, quote := "einem aussergewöhnlichen Ereignis mit direkter Auswirkung auf den Wert des Grundpfands;", modelled := false, models := [] },
+      { path := "3/b", kind := .duty, quote := "einem wesentlichen Preisrückgang am Immobilienmarkt.", modelled := false, models := [] },
+      { path := "4", kind := .duty, quote := "Ergibt die Prüfung nach Absatz 3, dass sich der Wert des Grundpfands nachhaltig reduziert hat und unter dem Belehnungswert liegt, so ist dieser entsprechend zu reduzieren. Die Bank muss die FINMA …", modelled := false, models := [] },
+      { path := "5", kind := .permission, quote := "Während der fünf Jahre nach Absatz 1 darf der Belehnungswert nach einer Reduktion im Fall von Absatz 3 Buchstabe b höchstens wieder um den Betrag erhöht werden, um den er nach Absatz 4 reduziert …", modelled := true, models := ["SwissLaw.ERV.Transitional"] },
+      { path := "6", kind := .duty, quote := "Banken müssen durch interne Weisungen sicherstellen, dass Belehnungswerte vorsichtig festgelegt werden.", modelled := false, models := [] },
+      { path := "7", kind := .duty, quote := "Die internen Weisungen müssen ein Niederstwertprinzip vorsehen, wonach bei einer Handänderung als ursprünglicher Belehnungswert der tiefere Wert von Marktwert und Kaufpreis gilt.", modelled := false, models := [] },
+      { path := "8", kind := .power, quote := "Die FINMA regelt die Vorgaben für die internen Weisungen näher; insbesondere präzisiert sie, was als vorsichtige Festlegung der Belehnungswerte gilt.", modelled := false, models := [] }] },
   { art := "77", norms := [
       { path := "1", kind := .effect, quote := "Die Banken, die bei der Berechnung der Mindesteigenmittel für Kreditrisiken den IRB anwenden, haben die Wahl zwischen:", modelled := false, models := [] },
       { path := "1/a", kind := .effect, quote := "dem einfachen IRB (Foundation IRB, F-IRB); oder", modelled := false, models := [] },
@@ -1765,16 +1776,32 @@ def ERV : List ArticleNorms := [
   { art := "148d", norms := [
       { path := "", kind := .effect, quote := "Die Anforderung nach Artikel 132 Absatz 2 Buchstabe b beträgt im Jahr 2025 1,5 Prozent für die Leverage Ratio und 4,5 Prozent für die der RWA-Quote und zusätzlich je die Hälfte der Zuschläge für den …", modelled := true, models := ["SwissLaw.ERV.Systemic"] }] },
   { art := "148e", norms := [
-      { path := "a", kind := .effect, quote := "ab 1. Januar 2025: 60 Prozent;", modelled := true, models := ["SwissLaw.ERV.Countercyclical", "SwissLaw.ERV.OutputFloor"] },
-      { path := "b", kind := .effect, quote := "ab 1. Januar 2026: 65 Prozent;", modelled := true, models := ["SwissLaw.ERV.Countercyclical", "SwissLaw.ERV.OutputFloor"] },
-      { path := "c", kind := .effect, quote := "ab 1. Januar 2027 bis 31. Dezember 2027: 70 Prozent.", modelled := true, models := ["SwissLaw.ERV.Countercyclical", "SwissLaw.ERV.OutputFloor"] }] }
+      { path := "a", kind := .effect, quote := "ab 1. Januar 2025: 60 Prozent;", modelled := true, models := ["SwissLaw.ERV.Countercyclical", "SwissLaw.ERV.OutputFloor", "SwissLaw.ERV.Transitional"] },
+      { path := "b", kind := .effect, quote := "ab 1. Januar 2026: 65 Prozent;", modelled := true, models := ["SwissLaw.ERV.Countercyclical", "SwissLaw.ERV.OutputFloor", "SwissLaw.ERV.Transitional"] },
+      { path := "c", kind := .effect, quote := "ab 1. Januar 2027 bis 31. Dezember 2027: 70 Prozent.", modelled := true, models := ["SwissLaw.ERV.Countercyclical", "SwissLaw.ERV.OutputFloor", "SwissLaw.ERV.Transitional"] }] },
+  { art := "148f", norms := [
+      { path := "", kind := .permission, quote := "Bis am 31. Dezember 2027 dürfen externe Ratings, die sich auf eine implizite Staatsgarantie abstützen, für die Risikogewichtung von Positionen gegenüber Banken verwendet werden, falls kein …", modelled := true, models := ["SwissLaw.ERV.Transitional"] }] },
+  { art := "148g", norms := [
+      { path := "1", kind := .effect, quote := "Das Risikogewicht für Positionen nach Anhang 4 Ziffer 3 beträgt:", modelled := true, models := ["SwissLaw.ERV.Transitional"] },
+      { path := "1/a", kind := .effect, quote := "ab 1. Januar 2025: 220 Prozent;", modelled := true, models := ["SwissLaw.ERV.Transitional"] },
+      { path := "1/b", kind := .effect, quote := "ab 31. Dezember 2025: 280 Prozent;", modelled := true, models := ["SwissLaw.ERV.Transitional"] },
+      { path := "1/c", kind := .effect, quote := "ab 31. Dezember 2026 bis 30. Dezember 2027: 340 Prozent.", modelled := true, models := ["SwissLaw.ERV.Transitional"] },
+      { path := "2", kind := .effect, quote := "Das Risikogewicht für Positionen nach Anhang 4 Ziffer 4 beträgt:", modelled := true, models := ["SwissLaw.ERV.Transitional"] },
+      { path := "2/a", kind := .effect, quote := "ab 1. Januar 2025: 160 Prozent;", modelled := true, models := ["SwissLaw.ERV.Transitional"] },
+      { path := "2/b", kind := .effect, quote := "ab 31. Dezember 2025: 190 Prozent;", modelled := true, models := ["SwissLaw.ERV.Transitional"] },
+      { path := "2/c", kind := .effect, quote := "ab 31. Dezember 2026 bis 30. Dezember 2027: 220 Prozent.", modelled := true, models := ["SwissLaw.ERV.Transitional"] },
+      { path := "3", kind := .exemption, quote := "Die Absätze 1 und 2 gelten nicht für Banken, die den IRB anwenden.", modelled := true, models := ["SwissLaw.ERV.Transitional"] }] },
+  { art := "148h", norms := [
+      { path := "", kind := .effect, quote := "Die Meldungen nach den Artikeln 100 Absatz 2 und 102 mit einem Meldestichtag bis einschliesslich 31. Dezember 2025 sind anstelle der FINMA der Schweizerischen Nationalbank zuzustellen.", modelled := true, models := ["SwissLaw.ERV.Transitional"] }] },
+  { art := "148i", norms := [
+      { path := "", kind := .effect, quote := "Artikel 72b Absätze 1, 2 und 5 findet auf direkt und indirekt grundpfandgesicherte Positionen, die vor dem Inkrafttreten der Änderung vom 29. November 2023 Bestand hatten, erst bei Kreditvergabe bei …", modelled := true, models := ["SwissLaw.ERV.Transitional"] }] }
 ]
 
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem ERV_covers : covers ERV.act ERV = true := by decide +kernel
 
-/-- 227 of the 348 entries are read by a formal model. -/
-theorem ERV_modelled : modelledCount ERV = 227 ∧ normCount ERV = 348 := by decide +kernel
+/-- 242 of the 370 entries are read by a formal model. -/
+theorem ERV_modelled : modelledCount ERV = 242 ∧ normCount ERV = 370 := by decide +kernel
 
 /-- Relations the ERV states between its provisions. -/
 def ERVOverrides : List Override := [

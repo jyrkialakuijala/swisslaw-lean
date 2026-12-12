@@ -355,6 +355,16 @@
   "review": "not reviewed"
  },
  {
+  "module": "SwissLaw.ERV.Transitional",
+  "declaration": "SwissLaw.ERV.Transitional.equityWeight",
+  "line": 56,
+  "provisions": [
+   "Art. 148g ERV"
+  ],
+  "reading": "Reading adopted: from 31 December 2027 the weights of Anhang 4 apply in full; before 1 January 2025 the article was not in force, and the function returns the Anhang 4 weight for those dates too.",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.FIDLEG.Conduct",
   "declaration": "SwissLaw.FIDLEG.inquiry",
   "line": 115,
