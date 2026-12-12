@@ -803,6 +803,17 @@
   "review": "not reviewed"
  },
  {
+  "module": "SwissLaw.LiqV.ForeignCurrency",
+  "declaration": "SwissLaw.LiqV.Fx.creditForChf",
+  "line": 139,
+  "provisions": [
+   "LiqV-FINMA Art. 32 Abs. 3 Bst. a–b",
+   "Abs. 4"
+  ],
+  "reading": "Reading adopted: the threshold is measured on values after the category haircut.",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.LiqV.Horizon90",
   "declaration": "SwissLaw.LiqV.Horizon90.netOutflow",
   "line": 139,

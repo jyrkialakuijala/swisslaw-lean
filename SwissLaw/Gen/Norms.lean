@@ -1958,6 +1958,18 @@ def LiqV : List ArticleNorms := [
       { path := "9", kind := .power, quote := "Die FINMA kann in Abweichung von Anhang 2:", modelled := false, models := [] },
       { path := "9/a", kind := .power, quote := "niedrigere Abflussraten festlegen für stabile Einlagen im Ausland, die einem besonders sicheren Einlagensicherungssystem unterstellt sind;", modelled := false, models := [] },
       { path := "9/b", kind := .power, quote := "einen internen Modellansatz anerkennen für die Berechnung des erhöhten Liquiditätsbedarfs aufgrund von Marktwertveränderungen bei Derivatgeschäften und anderen Finanztransaktionen.", modelled := false, models := [] }] },
+  { art := "17", norms := [
+      { path := "1", kind := .power, quote := "Die FINMA regelt, unter welchen Bedingungen und in welchem Umfang Banken für die Erfüllung der LCR nach Artikel 14 Absatz 2 Buchstabe b HQLA in Fremdwährungen anrechnen dürfen.", modelled := true, models := ["SwissLaw.LiqV.ForeignCurrency"] },
+      { path := "2", kind := .duty, quote := "Für Banken, die aus operativen Gründen keine HQLA in Fremdwährungen halten, legt sie fest, unter welchen Voraussetzungen und wie weit die Aktiva der Kategorie 2a über die Obergrenze von 40 Prozent …", modelled := false, models := [] }] },
+  { art := "17a", norms := [
+      { path := "1", kind := .effect, quote := "Die LCR ist für alle Positionen in jeder wesentlichen Fremdwährung zu ermitteln und zu überwachen.", modelled := true, models := ["SwissLaw.LiqV.ForeignCurrency"] },
+      { path := "2", kind := .effect, quote := "Die Obergrenzen von 15 und 40 Prozent nach Artikel 15c Absatz 1 Buchstaben b und c sind für die Berechnung der LCR in jeder wesentlichen Fremdwährung zu berücksichtigen. Die Obergrenze von 75 Prozent …", modelled := true, models := ["SwissLaw.LiqV.ForeignCurrency"] },
+      { path := "3", kind := .power, quote := "Die FINMA regelt:", modelled := false, models := [] },
+      { path := "3/a", kind := .power, quote := "die Konsolidierungsebene, für welche die Ermittlungs- und Überwachungspflicht gilt;", modelled := false, models := [] },
+      { path := "3/b", kind := .power, quote := "ab welchem Anteil der Verbindlichkeiten in einer Fremdwährung, gemessen an den Gesamtverbindlichkeiten einer Bank, eine Fremdwährung als wesentlich gilt.", modelled := false, models := [] },
+      { path := "4", kind := .power, quote := "Die FINMA kann in begründeten Einzelfällen Untergrenzen für die LCR in wesentlichen Fremdwährungen festlegen, wenn eine Bank übermässige Fremdwährungsrisiken eingeht.", modelled := false, models := [] },
+      { path := "5", kind := .permission, quote := "Sie kann zudem Anforderungen an die Erfüllung der LCR in wesentlichen Fremdwährungen festlegen, falls dies zur Umsetzung anerkannter internationaler Standards notwendig ist.", modelled := false, models := [] },
+      { path := "6", kind := .prohibition, quote := "HQLA in Fremdwährungen, welche gemäss Artikel 17 zur Deckung des Nettomittelabflusses in Schweizerfranken angerechnet werden, dürfen nicht zur Deckung des Nettomittelabflusses in der betreffenden …", modelled := true, models := ["SwissLaw.LiqV.ForeignCurrency"] }] },
   { art := "17f", norms := [
       { path := "1", kind := .effect, quote := "Mit der Finanzierungsquote (Net Stable Funding Ratio, NSFR) soll sichergestellt werden, dass die stabile Finanzierung einer Bank über einen einjährigen Zeithorizont dauernd gewährleistet ist.", modelled := true, models := ["SwissLaw.LiqV.Ratios"] },
       { path := "2", kind := .effect, quote := "Die Finanzierung ist stabil, wenn die Aktiva sowie die Ausserbilanzpositionen nach Anhang 5 Ziffern 8, 9.1 und 9.2 dauerhaft und tragfähig finanziert sind.", modelled := false, models := [] }] },
@@ -2028,8 +2040,8 @@ def LiqV : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem LiqV_covers : covers LiqV.act LiqV = true := by decide +kernel
 
-/-- 50 of the 107 entries are read by a formal model. -/
-theorem LiqV_modelled : modelledCount LiqV = 50 ∧ normCount LiqV = 107 := by decide +kernel
+/-- 54 of the 117 entries are read by a formal model. -/
+theorem LiqV_modelled : modelledCount LiqV = 54 ∧ normCount LiqV = 117 := by decide +kernel
 
 /-- Relations the LiqV states between its provisions. -/
 def LiqVOverrides : List Override := [

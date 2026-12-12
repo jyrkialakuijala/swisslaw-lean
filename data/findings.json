@@ -234,6 +234,15 @@
   "summary": "Anhang 4 (Art. 17k): an equity instrument outside ASF 1.1 with a residual maturity of six to twelve months fits no ASF category. 1.2 requires a year or more, 6.1 less than six months, and 5.3 covers only deposits and borrowings. Same in French and Italian and in the version of 1 January 2027. The book value then adds nothing to the ASF, as under a factor of 0 %."
  },
  {
+  "id": "LiqV-FINMA-32-4-negative",
+  "family": "logic",
+  "basis": "proved",
+  "act": "LiqV-FINMA",
+  "site": "32/4",
+  "theorem": "LiqV.Fx.negative_iff_net_inflow",
+  "summary": "LiqV-FINMA Art. 32 Abs. 4 (in force from 1 January 2027): «Ist die LCR in einer wesentlichen Fremdwährung … negativ, so dürfen die Aktiva der entsprechenden Fremdwährung nicht bei der Berechnung der LCR in Franken angerechnet werden.» The 75 % inflow cap does not apply per currency (LiqV Art. 17a Abs. 2), and HQLA are never negative. So the LCR in a currency is negative only when its inflows exceed its outflows, the case where the currency least needs its HQLA. A currency short of liquidity is never caught. Same in French and Italian."
+ },
+ {
   "id": "FinfraG-98-exact",
   "family": "logic",
   "basis": "proved",

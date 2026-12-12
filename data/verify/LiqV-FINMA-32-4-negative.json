@@ -1,0 +1,10 @@
+{
+ "id": "LiqV-FINMA-32-4-negative",
+ "verdict": "confirmed",
+ "checked": [
+  "LiqV-FINMA Art. 32 Abs. 4, version of 2027-01-01 (German, French, Italian)",
+  "LiqV Art. 13, 17a Abs. 2 (2025 and 2027)"
+ ],
+ "note": "FR «Si le LCR dans une devise significative au sens de l’art. 34, al. 3, est négatif, les actifs libellés dans la devise en question ne peuvent pas être pris en compte dans le calcul du LCR en francs.» IT «Se il requisito LCR in una valuta estera rilevante … è negativo». LiqV Art. 13: the LCR is the quotient of the HQLA stock and the net outflow; Art. 17a Abs. 2: «Die Obergrenze von 75 Prozent für die Mittelzuflüsse nach Artikel 16 Absatz 2 ist nicht zu berücksichtigen.»",
+ "counterReading": "«negativ» may be meant loosely, as an LCR shortfall in the currency (below 100 %) or a negative net liquidity position (HQLA minus net outflow below zero). Either fits the purpose, which is to keep assets needed in their own currency out of the LCR in francs. The literal quotient reading turns the rule around. A FINMA interpretation or the explanatory report may settle which is meant; the module models the literal reading and proves where it leads."
+}

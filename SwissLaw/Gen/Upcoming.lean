@@ -1879,7 +1879,7 @@ def formalizedGwV_FINMA : List (String × String) := [("2", "a"), ("2", "d"), ("
 theorem formalizedGwV_FINMA_gone : formalizedGwV_FINMA.filter (fun c => !SwissLaw.Gen.Upcoming.GwV_FINMA.act.inForce c.1 c.2) = [] := by decide +kernel
 
 /-- The provisions of the LiqV the hand-written modules formalize, in force before 2027-01-01. -/
-def formalizedLiqV : List (String × String) := [("23", "1"), ("23", "2"), ("23", "3"), ("24", ""), ("17g", ""), ("17h", "1"), ("17j", "1"), ("17j", "2"), ("17j", "4"), ("17j", "5"), ("17k", "1"), ("17l", "1"), ("17l", "3"), ("17l", "5"), ("17m", "1"), ("17n", "1"), ("17n", "2"), ("17n", "4"), ("17n", "6"), ("17p", "2"), ("12", "1"), ("13", "a"), ("13", "b"), ("14", "1"), ("15", "2/a"), ("15", "2/b"), ("15c", "1/a"), ("15c", "1/b"), ("15c", "1/c"), ("15c", "2/a"), ("16", "1"), ("16", "2"), ("17f", "1"), ("17g", "a"), ("17g", "b"), ("17h", "4")]
+def formalizedLiqV : List (String × String) := [("17", "1"), ("17a", "1"), ("17a", "2"), ("17a", "6"), ("23", "1"), ("23", "2"), ("23", "3"), ("24", ""), ("17g", ""), ("17h", "1"), ("17j", "1"), ("17j", "2"), ("17j", "4"), ("17j", "5"), ("17k", "1"), ("17l", "1"), ("17l", "3"), ("17l", "5"), ("17m", "1"), ("17n", "1"), ("17n", "2"), ("17n", "4"), ("17n", "6"), ("17p", "2"), ("12", "1"), ("13", "a"), ("13", "b"), ("14", "1"), ("15", "2/a"), ("15", "2/b"), ("15c", "1/a"), ("15c", "1/b"), ("15c", "1/c"), ("15c", "2/a"), ("16", "1"), ("16", "2"), ("17f", "1"), ("17g", "a"), ("17g", "b"), ("17h", "4")]
 
 /-- Those that are not in force in the LiqV of 2027-01-01: exactly these. -/
 theorem formalizedLiqV_gone : formalizedLiqV.filter (fun c => !SwissLaw.Gen.Upcoming.LiqV.act.inForce c.1 c.2) = [] := by decide +kernel

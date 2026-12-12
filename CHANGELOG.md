@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**The LCR in foreign currencies** (`SwissLaw.LiqV.ForeignCurrency`, ROADMAP 34). New logic finding `LiqV-FINMA-32-4-negative` on the LiqV-FINMA in force from 1 January 2027: Art. 32 Abs. 4 excludes a currency's assets from the LCR in francs when its LCR is «negativ». Without the inflow cap (LiqV Art. 17a Abs. 2) that happens only when inflows exceed outflows, so the rule never catches a currency short of liquidity. Second reading in data/verify/. `tools/explore.py` now finds the source of a finding on an act not yet in force in `sources/upcoming/`.
+
 **The 90-day horizon** (`SwissLaw.LiqV.Horizon90`, ROADMAP 32 and 33). Art. 23–24 and Anhänge 6–8 are unchanged in 2027, and the Anhang 2 categories named in Art. 23 Abs. 2 keep their numbers and subjects in the new Anhang 2. Readings adopted: no cap on inflows within the horizon (Art. 23 sets none); which assets are «anrechenbar», and whether assets held against the LCR count again, stays an input.
 
 **NSFR calculator** (`SwissLaw.LiqV.Nsfr`, ROADMAP 31). Computes the ASF and RSF that `LiqV.Ratios` takes as inputs. New logic finding `LiqV-Anhang4-equity-6-12`: an equity instrument outside ASF 1.1 with six to twelve months left fits no ASF category (no effect on the ratio, as an unweighted item adds nothing); second reading in data/verify/. Art. 17l Abs. 1 and 17p change on 1 January 2027 (SNB liquidity support; interdependent «weitere Aktiva und Passiva»); the modelled rules are unaffected, and `upcoming.formalizedChanged` now counts them.

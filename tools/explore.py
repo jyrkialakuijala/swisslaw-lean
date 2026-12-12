@@ -148,6 +148,12 @@ def lean_index():
 def main():
     findings = json.loads((ROOT / "docs" / "data" / "findings.json").read_text())
     manifest = {m["abbrev"]: m for m in json.loads((ROOT / "sources" / "manifest.json").read_text())}
+    # An act not yet in force (a finding about a text of sources/upcoming/): its
+    # earliest upcoming version.
+    for m in sorted(json.loads((ROOT / "sources" / "upcoming" / "manifest.json").read_text()),
+                    key=lambda m: m["version"]):
+        if m["abbrev"] not in manifest:
+            manifest[m["abbrev"]] = dict(m, file="upcoming/" + m["file"])
     texts = {ab: articles(ROOT / "sources" / m["file"]) for ab, m in manifest.items()}
     lean = lean_index()
     out, missing = [], []

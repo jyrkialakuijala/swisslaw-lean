@@ -31,7 +31,7 @@
       "inForce": 1114
     },
     "LiqV": {
-      "modelled": 50,
+      "modelled": 54,
       "inForce": 304
     },
     "GwG": {
@@ -186,9 +186,9 @@
       "mechanicalOnly": 820
     },
     "LiqV": {
-      "formalized": 50,
+      "formalized": 54,
       "readForFinding": 0,
-      "mechanicalOnly": 254
+      "mechanicalOnly": 250
     },
     "GwG": {
       "formalized": 45,
@@ -400,7 +400,7 @@
       "reference": 17,
       "numbering": 0,
       "wording": 2,
-      "logic": 39,
+      "logic": 40,
       "outdated": 0
     },
     "mechanical": {
