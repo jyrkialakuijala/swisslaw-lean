@@ -47,7 +47,7 @@
       "inForce": 382
     },
     "FINIG": {
-      "modelled": 55,
+      "modelled": 58,
       "inForce": 264
     },
     "FIDLEG": {
@@ -79,11 +79,11 @@
       "inForce": 537
     },
     "FINIV": {
-      "modelled": 0,
+      "modelled": 32,
       "inForce": 556
     },
     "FINIV-FINMA": {
-      "modelled": 0,
+      "modelled": 8,
       "inForce": 110
     },
     "RelV-FINMA": {
@@ -206,9 +206,9 @@
       "mechanicalOnly": 290
     },
     "FINIG": {
-      "formalized": 55,
+      "formalized": 58,
       "readForFinding": 0,
-      "mechanicalOnly": 209
+      "mechanicalOnly": 206
     },
     "FIDLEG": {
       "formalized": 148,
@@ -246,14 +246,14 @@
       "mechanicalOnly": 537
     },
     "FINIV": {
-      "formalized": 0,
+      "formalized": 32,
       "readForFinding": 0,
-      "mechanicalOnly": 556
+      "mechanicalOnly": 524
     },
     "FINIV-FINMA": {
-      "formalized": 0,
+      "formalized": 8,
       "readForFinding": 0,
-      "mechanicalOnly": 110
+      "mechanicalOnly": 102
     },
     "RelV-FINMA": {
       "formalized": 0,

@@ -2466,13 +2466,17 @@ def FINIG : List ArticleNorms := [
   { art := "17", norms := [
       { path := "1", kind := .permission, quote := "Als Vermögensverwalter gilt, wer gestützt auf einen Auftrag gewerbsmässig im Namen und für Rechnung der Kundinnen und Kunden über deren Vermögenswerte im Sinne von Artikel 3 Buchstabe c Ziffern 1–4 …", modelled := true, models := ["SwissLaw.FINIG.Cascade"] },
       { path := "2", kind := .effect, quote := "Als Trustee gilt, wer gestützt auf die Errichtungsurkunde eines Trusts im Sinne des Übereinkommens vom 1. Juli 1985 über das auf Trusts anzuwendende Recht und über ihre Anerkennung gewerbsmässig …", modelled := true, models := ["SwissLaw.FINIG.Cascade"] }] },
+  { art := "20", norms := [
+      { path := "1", kind := .duty, quote := "Die Geschäftsführung eines Vermögensverwalters oder Trustees muss aus mindestens zwei qualifizierten Personen bestehen.", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "2", kind := .permission, quote := "Die Geschäftsführung kann aus nur einer qualifizierten Person bestehen, wenn nachgewiesen wird, dass die ordnungsgemässe Fortführung des Geschäftsbetriebs gewährleistet ist.", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "3", kind := .power, quote := "Eine Person ist für die Geschäftsführung qualifiziert, wenn sie über eine der Tätigkeit des Vermögensverwalters oder Trustees angemessene Ausbildung und im Zeitpunkt der Übernahme der …", modelled := false, models := [] }] },
   { art := "22", norms := [
       { path := "1", kind := .duty, quote := "Das Mindestkapital von Vermögensverwaltern und Trustees muss 100 000 Franken betragen und bar einbezahlt sein. Es ist dauernd einzuhalten.", modelled := true, models := ["SwissLaw.FINIG.Capital"] },
-      { path := "2", kind := .duty, quote := "Die Vermögensverwalter und Trustees müssen überdies über angemessene Sicherheiten verfügen oder eine Berufshaftpflichtversicherung abschliessen.", modelled := true, models := ["SwissLaw.FINIG.Capital"] },
+      { path := "2", kind := .duty, quote := "Die Vermögensverwalter und Trustees müssen überdies über angemessene Sicherheiten verfügen oder eine Berufshaftpflichtversicherung abschliessen.", modelled := true, models := ["SwissLaw.FINIG.Capital", "SwissLaw.FINIG.PortfolioManagers"] },
       { path := "3", kind := .effect, quote := "Der Bundesrat legt die Mindestbeträge für die Sicherheiten und die Versicherungssumme der Berufshaftpflichtversicherung fest.", modelled := false, models := [] }] },
   { art := "23", norms := [
-      { path := "1", kind := .duty, quote := "Vermögensverwalter und Trustees haben über angemessene Eigenmittel zu verfügen.", modelled := false, models := [] },
-      { path := "2", kind := .duty, quote := "Die Eigenmittel müssen stets mindestens einen Viertel der Fixkosten der letzten Jahresrechnung, bis höchstens 10 Millionen Franken betragen.", modelled := true, models := ["SwissLaw.FINIG.Capital"] }] },
+      { path := "1", kind := .duty, quote := "Vermögensverwalter und Trustees haben über angemessene Eigenmittel zu verfügen.", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "2", kind := .duty, quote := "Die Eigenmittel müssen stets mindestens einen Viertel der Fixkosten der letzten Jahresrechnung, bis höchstens 10 Millionen Franken betragen.", modelled := true, models := ["SwissLaw.FINIG.Capital", "SwissLaw.FINIG.PortfolioManagers"] }] },
   { art := "24", norms := [
       { path := "1", kind := .effect, quote := "Als Verwalter von Kollektivvermögen gilt, wer gewerbsmässig Vermögenswerte verwaltet im Namen und für Rechnung von:", modelled := true, models := ["SwissLaw.FINIG.Cascade"] },
       { path := "1/a", kind := .effect, quote := "kollektiven Kapitalanlagen;", modelled := true, models := ["SwissLaw.FINIG.Cascade"] },
@@ -2523,8 +2527,8 @@ def FINIG : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem FINIG_covers : covers FINIG.act FINIG = true := by decide +kernel
 
-/-- 55 of the 83 entries are read by a formal model. -/
-theorem FINIG_modelled : modelledCount FINIG = 55 ∧ normCount FINIG = 83 := by decide +kernel
+/-- 58 of the 86 entries are read by a formal model. -/
+theorem FINIG_modelled : modelledCount FINIG = 58 ∧ normCount FINIG = 86 := by decide +kernel
 
 /-- Relations the FINIG states between its provisions. -/
 def FINIGOverrides : List Override := [
@@ -3302,6 +3306,94 @@ def KKV_FINMAOverrides : List Override := [
 
 /-- The overrides of the KKV-FINMA whose target is not a provision in force: exactly these. -/
 theorem KKV_FINMA_overrides : badOverrides KKV_FINMA.act KKV_FINMAOverrides = [] := by decide +kernel
+
+/-- The rules of the FINIV articles the meaning layer cites. -/
+def FINIV : List ArticleNorms := [
+  { art := "19", norms := [
+      { path := "1", kind := .effect, quote := "Vermögensverwalter und Trustees üben ihre Tätigkeit gewerbs- und im Sinne des Geldwäschereirechts berufsmässig aus, wenn sie:", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "1/a", kind := .effect, quote := "damit pro Kalenderjahr einen Bruttoertrag von mehr als 50 000 Franken erzielen;", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "1/b", kind := .effect, quote := "pro Kalenderjahr mit mehr als 20 Vertragsparteien Geschäftsbeziehungen aufnehmen, die sich nicht auf eine einmalige Tätigkeit beschränken, oder pro Kalenderjahr mindestens 20 solche Beziehungen …", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "1/c", kind := .effect, quote := "unbefristete Verfügungsmacht über fremde Vermögenswerte haben, die zu einem beliebigen Zeitpunkt 5 Millionen Franken überschreiten.", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "2", kind := .effect, quote := "Die Tätigkeit für Einrichtungen und Personen nach Artikel 2 Absatz 2 Buchstaben a, b, d und e FINIG wird für die Beurteilung der Gewerbsmässigkeit nicht berücksichtigt.", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "3", kind := .exemption, quote := "Die Absätze 1 und 2 gelten nicht für Vermögensverwalter nach Artikel 24 Absatz 2 FINIG.", modelled := false, models := [] }] },
+  { art := "23", norms := [
+      { path := "1", kind := .duty, quote := "Die unterschriftsberechtigten Personen müssen zu zweien zeichnen. Vorbehalten bleibt Artikel 20 Absatz 2 FINIG.", modelled := false, models := [] },
+      { path := "2", kind := .duty, quote := "Vermögensverwalter und Trustees müssen durch eine Person vertreten werden können, die Wohnsitz in der Schweiz hat. Diese Person muss Mitglied des Organs für die Geschäftsführung oder des Organs für …", modelled := false, models := [] },
+      { path := "3", kind := .permission, quote := "Vorbehältlich Artikel 20 Absatz 2 FINIG kann die FINMA vom Vermögensverwalter oder vom Trustee verlangen, dass er ein Organ für die Oberleitung, Aufsicht und Kontrolle bestimmt, dessen Mitglieder …", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "3/a", kind := .permission, quote := "er zehn oder mehr Vollzeitstellen oder einen jährlichen Bruttoertrag von mehr als 5 Millionen Franken aufweist; und", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "3/b", kind := .permission, quote := "Art und Umfang seiner Tätigkeit es erfordern.", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] }] },
+  { art := "25", norms := [
+      { path := "1", kind := .effect, quote := "Eine qualifizierte Geschäftsführerin oder ein qualifizierter Geschäftsführer erfüllt die Anforderungen an Ausbildung und Berufserfahrung im Zeitpunkt der Übernahme der Geschäftsführung, wenn sie oder …", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "1/a", kind := .effect, quote := "eine Berufserfahrung von fünf Jahren:", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "1/a/1", kind := .effect, quote := "bei Vermögensverwaltern in der Vermögensverwaltung für Dritte,", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "1/a/2", kind := .effect, quote := "bei Trustees im Rahmen von Trusts; und", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "1/b", kind := .effect, quote := "eine Ausbildung von mindestens 40 Stunden:", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "1/b/1", kind := .effect, quote := "bei Vermögensverwaltern in der Vermögensverwaltung für Dritte,", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "1/b/2", kind := .effect, quote := "bei Trustees im Rahmen von Trusts.", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "2", kind := .permission, quote := "In begründeten Fällen kann die FINMA Ausnahmen von diesen Anforderungen gewähren.", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "3", kind := .duty, quote := "Vermögensverwalter und Trustees halten die erworbenen Kompetenzen durch regelmässige Fortbildung aufrecht.", modelled := false, models := [] },
+      { path := "4", kind := .duty, quote := "Sie haben die erforderlichen Vorkehrungen zur Fortführung des Geschäftsbetriebs zu treffen für den Fall, dass die qualifizierte Geschäftsführerin oder der qualifizierte Geschäftsführer verhindert ist …", modelled := false, models := [] }] },
+  { art := "26", norms := [
+      { path := "1", kind := .effect, quote := "Vermögensverwalter und Trustees regeln die Grundzüge des Risikomanagements und bestimmen ihre Risikotoleranz.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Die Unabhängigkeit des Risikomanagements und der internen Kontrolle von ertragsorientierten Tätigkeiten ist nicht erforderlich, wenn der Vermögensverwalter oder Trustee:", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "2/a", kind := .effect, quote := "eine Unternehmensgrösse von fünf oder weniger Vollzeitstellen oder einen jährlichen Bruttoertrag von weniger als 2 Millionen Franken aufweist; und", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "2/b", kind := .effect, quote := "ein Geschäftsmodell ohne erhöhte Risiken verfolgt.", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "3", kind := .duty, quote := "Die Schwellenwerte nach Absatz 2 Buchstabe a müssen in zwei von drei vergangenen Geschäftsjahren erreicht oder in der Geschäftsplanung vorgesehen sein.", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "4", kind := .permission, quote := "Hat der Vermögensverwalter oder der Trustee ein Organ für die Oberleitung, Aufsicht und Kontrolle nach Artikel 23 Absatz 3 und ist sein jährlicher Bruttoertrag höher als 10 Millionen Franken, so kann …", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] }] },
+  { art := "29", norms := [
+      { path := "1", kind := .permission, quote := "Juristische Personen können an die Eigenmittel anrechnen:", modelled := false, models := [] },
+      { path := "1/a", kind := .permission, quote := "das liberierte Aktien- und Partizipationskapital bei der Aktien- und der Kommanditaktiengesellschaft, das Stammkapital bei der Gesellschaft mit beschränkter Haftung und das Genossenschaftskapital bei …", modelled := false, models := [] },
+      { path := "1/b", kind := .permission, quote := "die gesetzlichen und anderen Reserven;", modelled := false, models := [] },
+      { path := "1/c", kind := .permission, quote := "den Gewinnvortrag;", modelled := false, models := [] },
+      { path := "1/d", kind := .permission, quote := "den Gewinn des laufenden Geschäftsjahres nach Abzug des geschätzten Gewinnausschüttungsanteils, sofern eine prüferische Durchsicht oder Revision nach dem OR des Zwischenabschlusses oder der …", modelled := false, models := [] },
+      { path := "1/e", kind := .permission, quote := "stille Reserven, sofern sie auf einem besonderen Konto ausgeschieden und als Eigenmittel gekennzeichnet werden und ihre Anrechenbarkeit im Rahmen der Prüfung nach Artikel 62 FINIG bestätigt wird.", modelled := false, models := [] },
+      { path := "2", kind := .permission, quote := "Personengesellschaften und Einzelunternehmen können an die Eigenmittel anrechnen:", modelled := false, models := [] },
+      { path := "2/a", kind := .permission, quote := "die Kapitalkonten und die Guthaben der unbeschränkt haftenden Gesellschafterinnen und Gesellschafter, wenn die Voraussetzungen nach Artikel 27 Absatz 3 erfüllt sind;", modelled := false, models := [] },
+      { path := "2/b", kind := .permission, quote := "die Kommandite.", modelled := false, models := [] },
+      { path := "3", kind := .permission, quote := "Zudem dürfen Vermögensverwalter und Trustees ihnen gewährte Darlehen, einschliesslich Obligationenanleihen mit einer Laufzeit von mindestens fünf Jahren, an die Eigenmittel anrechnen, sofern aus …", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "3/a", kind := .permission, quote := "die Darlehen im Falle einer Liquidation, eines Konkurses oder eines Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen; und", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "3/b", kind := .duty, quote := "sich der Vermögensverwalter oder der Trustee verpflichtet hat, sie weder mit eigenen Forderungen zu verrechnen noch mit eigenen Vermögenswerten sicherzustellen.", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "4", kind := .effect, quote := "Die Erklärung nach Absatz 3 ist unwiderruflich. Sie ist schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, abzugeben und bei der Aufsichtsorganisation zu hinterlegen.", modelled := false, models := [] }] },
+  { art := "30", norms := [
+      { path := "a", kind := .effect, quote := "der Verlustvortrag und der Verlust des laufenden Geschäftsjahres;", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "b", kind := .effect, quote := "ein ungedeckter Wertberichtigungs- und Rückstellungsbedarf des laufenden Geschäftsjahres;", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "c", kind := .effect, quote := "bei Darlehen nach Artikel 29 Absatz 3: pro Jahr 20 Prozent des ursprünglichen Nominalbetrags für die letzten fünf Jahre vor der Rückzahlung;", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "d", kind := .effect, quote := "immaterielle Werte, einschliesslich der Gründungs- und Organisationskosten und des Goodwills, mit Ausnahme von Software;", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "e", kind := .effect, quote := "bei der Aktiengesellschaft und bei der Kommanditaktiengesellschaft: die von ihnen auf eigenes Risiko gehaltenen Aktien der Gesellschaft;", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "f", kind := .effect, quote := "bei der Gesellschaft mit beschränkter Haftung: die von ihr auf eigenes Risiko gehaltenen Stammanteile der Gesellschaft;", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "g", kind := .effect, quote := "der Buchwert der Beteiligungen.", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] }] },
+  { art := "31", norms := [
+      { path := "1", kind := .effect, quote := "Angemessene Sicherheiten liegen vor, wenn die massgeblichen Bestimmungen betreffend Eigenmittel eingehalten werden.", modelled := false, models := [] },
+      { path := "2", kind := .permission, quote := "An die Hälfte der Eigenmittel angerechnet werden können Berufshaftpflichtversicherungen, soweit sie die Risiken des Geschäftsmodells decken.", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "3", kind := .power, quote := "Die FINMA regelt die Einzelheiten zur Berufshaftpflichtversicherung, insbesondere betreffend Laufzeit, Kündigungsfrist, die Höhe des Versicherungsschutzes, die zu deckenden Berufshaftungsrisiken und …", modelled := false, models := [] }] }
+]
+
+/-- Every subdivision in force of these articles has exactly one entry. -/
+theorem FINIV_covers : covers FINIV.act FINIV = true := by decide +kernel
+
+/-- 32 of the 50 entries are read by a formal model. -/
+theorem FINIV_modelled : modelledCount FINIV = 32 ∧ normCount FINIV = 50 := by decide +kernel
+
+/-- The rules of the FINIV-FINMA articles the meaning layer cites. -/
+def FINIV_FINMA : List ArticleNorms := [
+  { art := "1", norms := [
+      { path := "1", kind := .permission, quote := "Vermögensverwalter und Trustees können die Berufshaftpflichtversicherung an die Eigenmittel gemäss Artikel 31 Absatz 2 FINIV anrechnen, wenn die folgenden Anforderungen erfüllt sind:", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "1/a", kind := .permission, quote := "Die Berufshaftpflichtversicherung wird bei einem gemäss Versicherungsaufsichtsgesetz vom 17. Dezember 2004 (VAG) beaufsichtigten Versicherungsunternehmen abgeschlossen.", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "1/b", kind := .permission, quote := "Die Laufzeit beträgt mindestens ein Jahr.", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "1/c", kind := .permission, quote := "Die Kündigungsfrist beträgt mindestens 90 Tage.", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "1/d", kind := .permission, quote := "Im Falle von Policen mit Anspruchserhebungsprinzip oder Schadeneintrittsprinzip beträgt die Nachhaftung mindestens 5 Jahre.", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "1/e", kind := .permission, quote := "Die Berufshaftpflichtversicherung deckt mindestens die mit dem Geschäftsmodell verbundenen Berufshaftungsrisiken (Art. 2).", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "2", kind := .effect, quote := "Die mit dem Geschäftsmodell verbundenen Berufshaftungsrisiken sind abgedeckt, wenn die Berufshaftpflichtversicherung ausdrücklich die Berufshaftungsrisiken in sämtlichen in den massgebenden …", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "3", kind := .effect, quote := "Die Anforderungen an die Berufshaftpflichtversicherung sind dauernd einzuhalten.", modelled := false, models := [] }] },
+  { art := "3", norms := [
+      { path := "", kind := .effect, quote := "Ein allfälliger Selbstbehalt ist bei der Anrechnung der Berufshaftpflichtversicherung an die Eigenmittel nach Artikel 31 Absatz 2 FINIV in Abzug zu bringen.", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] }] }
+]
+
+/-- Every subdivision in force of these articles has exactly one entry. -/
+theorem FINIV_FINMA_covers : covers FINIV_FINMA.act FINIV_FINMA = true := by decide +kernel
+
+/-- 8 of the 9 entries are read by a formal model. -/
+theorem FINIV_FINMA_modelled : modelledCount FINIV_FINMA = 8 ∧ normCount FINIV_FINMA = 9 := by decide +kernel
 
 /-- Relations the FINIV-FINMA states between its provisions. -/
 def FINIV_FINMAOverrides : List Override := [

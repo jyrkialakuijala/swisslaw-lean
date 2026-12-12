@@ -61,7 +61,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 47 | FIDLEG Art. 10–14 with FIDLEV: suitability at portfolio level — **done** (`FIDLEG.Suitability`) | M |
 | 48 | FIDLEG Art. 74 ff.: ombuds offices, the duty to join — **done** (`FIDLEG.Ombuds`) | S |
 | 49 | FIDLEG Art. 53: prospectus review periods, counted with `Time.lean` — **done** (`FIDLEG.ReviewPeriods`) | S |
-| 50 | FINIG and FINIV: portfolio managers and trustees, capital, insurance and organisation | M |
+| 50 | FINIG and FINIV: portfolio managers and trustees, capital, insurance and organisation — **done** (`FINIG.PortfolioManagers`) | M |
 | 51 | FINIG: securities firms, capital and categories | S |
 | 52 | KAG: fund types and who may invest in each | M |
 | 53 | KKV: risk diversification of real-estate funds and other funds | M |

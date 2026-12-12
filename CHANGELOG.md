@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Portfolio managers and trustees** (`SwissLaw.FINIG.PortfolioManagers`, ROADMAP 50), the first module on the FINIV and FINIV-FINMA. Proved that insurance never replaces more than half the own funds (`half_needed`), that a firm can be small for one test and large for the other (`both_at_once`), and the middle band in which neither applies.
+
 **Prospectus review periods** (`SwissLaw.FIDLEG.ReviewPeriods`, ROADMAP 49). Reading adopted: «Kalendertage» are counted plainly; the VwVG reading is computed alongside and proved to differ around Christmas (27 December against 12 January).
 
 **Ombuds offices** (`SwissLaw.FIDLEG.Ombuds`, ROADMAP 48). New finding FIDLEG-77-optin: the duty to join follows the statutory class of Art. 4, so a provider serving only clients who opted in to retail treatment need not join, and one serving only opted-out clients must.

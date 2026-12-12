@@ -598,6 +598,26 @@
   "review": "not reviewed"
  },
  {
+  "module": "SwissLaw.FINIG.PortfolioManagers",
+  "declaration": "SwissLaw.FINIG.PortfolioManagers.loanCounts",
+  "line": 143,
+  "provisions": [
+   "FINIV Art. 29 Abs. 3 and Art. 30 Bst. c"
+  ],
+  "reading": "Reading adopted: with `yearsLeft` whole years to repayment, a fifth counts for each, up to five.",
+  "review": "not reviewed"
+ },
+ {
+  "module": "SwissLaw.FINIG.PortfolioManagers",
+  "declaration": "SwissLaw.FINIG.PortfolioManagers.ownFundsMet",
+  "line": 177,
+  "provisions": [
+   "FINIV Art. 31 Abs. 2"
+  ],
+  "reading": "Reading adopted: the insurance, net of the deductible, covers at most half of the requirement.",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.FINMAG.Levy",
   "declaration": "SwissLaw.FINMAG.Levy.groupBase",
   "line": 54,

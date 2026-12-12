@@ -79,6 +79,7 @@ import SwissLaw.FIDLEG.ReviewPeriods
 import SwissLaw.FIDLEG.Suitability
 import SwissLaw.FINIG.Capital
 import SwissLaw.FINIG.Cascade
+import SwissLaw.FINIG.PortfolioManagers
 import SwissLaw.FINMAG.Levy
 import SwissLaw.FINMAG.Supervision
 import SwissLaw.FinfraG.Derivatives
