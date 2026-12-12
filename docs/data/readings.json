@@ -269,6 +269,16 @@
   "review": "not reviewed"
  },
  {
+  "module": "SwissLaw.ERV.Mortgages",
+  "declaration": "SwissLaw.ERV.Mortgages.constructionWeight",
+  "line": 199,
+  "provisions": [
+   "Art. 72e ERV"
+  ],
+  "reading": "Reading adopted: construction loans for commercial property not occupied by the owner fall under none of these paragraphs and are weighted 150 % as under Art. 72c Abs. 5 Bst. b.",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.ERV.Systemic",
   "declaration": "SwissLaw.ERV.Systemic.BucketRow",
   "line": 87,
