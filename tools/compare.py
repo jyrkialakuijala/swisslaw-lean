@@ -90,6 +90,44 @@ def cited_by_models():
     return out
 
 
+def article_changes(a, b, ab, cited, limit=1500, added_text=False):
+    """The articles that differ between two versions of an act (dicts id → Article): kind,
+    heading, the hand-written modules that cite the article, and for a reworded or
+    restructured one the text before and after (each up to `limit` characters). With
+    `added_text`, the text of added, reinstated, repealed and removed articles too."""
+    changes = []
+    for aid in sorted(set(a) | set(b), key=lambda x: (int(re.match(r"\d*", x).group() or 0), x)):
+        x, y = a.get(aid), b.get(aid)
+        kind = None
+        if x is None:
+            kind = "added"
+        elif y is None:
+            kind = "removed"
+        elif x.status == "inForce" and y.status == "repealed":
+            kind = "repealed"
+        elif x.status == "repealed" and y.status == "inForce":
+            kind = "reinstated"
+        elif [s for s, _ in x.subs] != [s for s, _ in y.subs] or x.subs != y.subs:
+            kind = "restructured"
+        elif text_of(x) != text_of(y):
+            kind = "reworded"
+        if kind:
+            ch = {"art": aid, "kind": kind, "heading": (y or x).heading,
+                  "models": sorted(cited.get((ab, aid), []))}
+            if kind in ("reworded", "restructured") and x and y:
+                ch["before"] = text_of(x)[:limit]
+                ch["after"] = text_of(y)[:limit]
+            elif added_text and kind in ("added", "reinstated") and y:
+                ch["before"] = text_of(x)[:limit] if x else ""
+                ch["after"] = text_of(y)[:limit]
+            elif added_text and kind == "removed" and x:
+                ch["before"], ch["after"] = text_of(x)[:limit], ""
+            elif added_text and kind == "repealed" and x:
+                ch["before"], ch["after"] = text_of(x)[:limit], text_of(y)[:limit]
+            changes.append(ch)
+    return changes
+
+
 def compare_versions(acts):
     cited = cited_by_models()
     diffs = {}
@@ -98,30 +136,7 @@ def compare_versions(acts):
         chain = g.earlier_versions(act) + [(act["version"], CACHE / f"{ab}.xml")]
         steps = []
         for (d0, p0), (d1, p1) in zip(chain, chain[1:]):
-            a, b = structure(p0), structure(p1)
-            changes = []
-            for aid in sorted(set(a) | set(b), key=lambda x: (int(re.match(r"\d*", x).group() or 0), x)):
-                x, y = a.get(aid), b.get(aid)
-                kind = None
-                if x is None:
-                    kind = "added"
-                elif y is None:
-                    kind = "removed"
-                elif x.status == "inForce" and y.status == "repealed":
-                    kind = "repealed"
-                elif x.status == "repealed" and y.status == "inForce":
-                    kind = "reinstated"
-                elif [s for s, _ in x.subs] != [s for s, _ in y.subs] or x.subs != y.subs:
-                    kind = "restructured"
-                elif text_of(x) != text_of(y):
-                    kind = "reworded"
-                if kind:
-                    ch = {"art": aid, "kind": kind, "heading": (y or x).heading,
-                          "models": sorted(cited.get((ab, aid), []))}
-                    if kind in ("reworded", "restructured") and x and y:
-                        ch["before"] = text_of(x)[:1500]
-                        ch["after"] = text_of(y)[:1500]
-                    changes.append(ch)
+            changes = article_changes(structure(p0), structure(p1), ab, cited)
             steps.append({"from": d0, "to": d1, "changes": changes})
         if steps:
             diffs[ab] = steps

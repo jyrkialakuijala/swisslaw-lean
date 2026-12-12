@@ -606,7 +606,9 @@ as it will stand and compares the results with the law in force
 ([views](docs/views.html#upcoming), [data](docs/data/upcoming.json)). The
 structure of the nine acts is generated in `SwissLaw/Gen/Upcoming/`, their
 text is in `sources/upcoming/`, and the kernel checks the citations into them
-in `SwissLaw/Gen/Upcoming.lean`.
+in `SwissLaw/Gen/Upcoming.lean`. The view shows every changed article of an act
+in force side by side, before and after, with the changed words marked (35 in
+2027, 7 in 2029); the articles the Lean modules formalize are flagged.
 
 - No citation between the acts that resolves today fails in 2027, and none in
   the circulars that stay in force. The two failing citations in the FINMAG of

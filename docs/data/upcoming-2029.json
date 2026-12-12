@@ -123,6 +123,78 @@
    "formalizedAhead": false
   }
  ],
+ "provisions": {
+  "BV": [
+   {
+    "art": "127",
+    "kind": "restructured",
+    "heading": "Grundsätze der Besteuerung",
+    "models": [
+     "SwissLaw.BV.Competences"
+    ],
+    "before": "Die Ausgestaltung der Steuern, namentlich der Kreis der Steuerpflichtigen, der Gegenstand der Steuer und deren Bemessung, ist in den Grundzügen im Gesetz selbst zu regeln. Soweit es die Art der Steuer zulässt, sind dabei insbesondere die Grundsätze der Allgemeinheit und der Gleichmässigkeit der Besteuerung sowie der Grundsatz der Besteuerung nach der wirtschaftlichen Leistungsfähigkeit zu beachten. Die interkantonale Doppelbesteuerung ist untersagt. Der Bund trifft die erforderlichen Massnahmen.",
+    "after": "Die Ausgestaltung der Steuern, namentlich der Kreis der Steuerpflichtigen, der Gegenstand der Steuer und deren Bemessung, ist in den Grundzügen im Gesetz selbst zu regeln. Soweit es die Art der Steuer zulässt, sind dabei insbesondere die Grundsätze der Allgemeinheit und der Gleichmässigkeit der Besteuerung sowie der Grundsatz der Besteuerung nach der wirtschaftlichen Leistungsfähigkeit zu beachten. Die Kantone können bei Liegenschaftssteuern auf überwiegend selbstgenutzten Zweitliegenschaften in den Schranken der Bundesgesetzgebung von den Grundsätzen nach Absatz 2 abweichen, sofern der Mietwert von selbstgenutzten Zweitliegenschaften vom Bund und von den Kantonen nicht besteuert wird. Die interkantonale Doppelbesteuerung ist untersagt. Der Bund trifft die erforderlichen Massnahmen."
+   }
+  ],
+  "ERV": [
+   {
+    "art": "32",
+    "kind": "restructured",
+    "heading": "Abzug vom harten Kernkapital",
+    "models": [],
+    "before": "Vom harten Kernkapital sind vollständig abzuziehen: der Verlustvortrag und der Verlust des laufenden Geschäftsjahres; der ungedeckte Wertberichtigungs- und Rückstellungsbedarf des laufenden Geschäftsjahres; der Goodwill, einschliesslich des Goodwills, der bei der Bewertung wesentlicher Beteiligungen an Unternehmen des Finanzbereichs ausserhalb des Konsolidierungskreises einbezogen wurde, und immaterielle Werte mit Ausnahme von Rechten zur Bedienung von Hypotheken (Mortgage Servicing Rights, MSR); latente Steueransprüche (Deferred Tax Assets, DTA), deren Realisierung von der zukünftigen Rentabilität abhängt, vorbehältlich einer Verrechnung mit latenten Steuerverpflichtungen nach Absatz 2; vom Abzug ausgenommen sind latente Steueransprüche aufgrund zeitlicher Diskrepanzen, die den Abzügen nach Schwellenwerten nach den Artikeln 39 und 40 unterliegen; Erträge aus dem Verkauf von Forderungen im Zusammenhang mit Verbriefungstransaktionen; bilanzierte Forderungen gegenüber leistungsorientierten Einrichtungen der beruflichen Vorsorge; der Abzug dieser Forderungen muss den entsprechenden Vorgaben des CAP entsprechen; die direkt oder indirekt gehaltenen eigenen Beteiligungstitel, die Bestandteil des harten Kernkapitals bilden, im Umfang der Netto-Longpositionen nach Artikel 52, soweit diese Titel nicht bereits zulasten der Erfolgsrechnung verbucht wurden; qualifizierte Beteiligungen am Kapital eines anderen Unternehmens des Finanzbereichs, soweit dieses seinerseits am Kapital der Bank beteiligt ist (Reciprocal Holdings); Abzüge als Folge einer von der Bank gewählten Abzugsoption im Rahmen der Konsolidierungsbestimmungen nach den Artikeln 7 Absatz 4, 8 Absätze 2 und 3 sowie 9 Absätze 1 und 3. Latente Steueransprüche nach Absatz 1 Buchstabe d können innerhalb derselben geografischen und sachlichen Steuerzuständigkeit mit latenten Steuerverpflichtungen verrechnet werden, sofern die entsprechende Steuerbehörde eine Verrechnung zulässt. Banken, die den auf internen Ratings basierenden Ansatz (Internal Ratings-based Approach, IRB) anwenden (Art. 77), müssen zusätzlich zu den Abzügen nach Absatz 1 den Betrag abziehen, um den die nach dem IRB berechneten erwarteten Verluste die Wertberichtigungen gemäss dem CAP übersteigen. Lässt die FINMA eine Risikogewichtung nach Anhang 4 Ziffer 1 oder 2 nicht zu, so sind im Rahmen der Einzelinstitutsberechnung zusätzlich zu den Abzügen nach Absatz 1 die Netto-Longpositionen der direkt gehaltenen Beteiligungen an im Finanzbereich tätigen zu konsolidierenden Unternehmen, die nach Artikel 52 berechnet werden, abzuziehen.",
+    "after": "Vom harten Kernkapital sind vollständig abzuziehen: der Verlustvortrag und der Verlust des laufenden Geschäftsjahres; der ungedeckte Wertberichtigungs- und Rückstellungsbedarf des laufenden Geschäftsjahres; der Goodwill, einschliesslich des Goodwills, der bei der Bewertung wesentlicher Beteiligungen an Unternehmen des Finanzbereichs ausserhalb des Konsolidierungskreises einbezogen wurde, und immaterielle Werte mit Ausnahme von Rechten zur Bedienung von Hypotheken (Mortgage Servicing Rights, MSR); verbuchen systemrelevante Banken Software als immaterielle Werte, so gilt dafür abweichend von diesem Buchstaben Absatz 2bis; latente Steueransprüche (Deferred Tax Assets, DTA), deren Realisierung von der zukünftigen Rentabilität abhängt, vorbehältlich einer Verrechnung mit latenten Steuerverpflichtungen nach Absatz 2; vom Abzug ausgenommen sind latente Steueransprüche aufgrund zeitlicher Diskrepanzen, die den Abzügen nach Schwellenwerten nach den Artikeln 39 und 40 unterliegen; Erträge aus dem Verkauf von Forderungen im Zusammenhang mit Verbriefungstransaktionen; bilanzierte Forderungen gegenüber leistungsorientierten Einrichtungen der beruflichen Vorsorge; der Abzug dieser Forderungen muss den entsprechenden Vorgaben des CAP entsprechen; die direkt oder indirekt gehaltenen eigenen Beteiligungstitel, die Bestandteil des harten Kernkapitals bilden, im Umfang der Netto-Longpositionen nach Artikel 52, soweit diese Titel nicht bereits zulasten der Erfolgsrechnung verbucht wurden; qualifizierte Beteiligungen am Kapital eines anderen Unternehmens des Finanzbereichs, soweit dieses seinerseits am Kapital der Bank beteiligt ist (Reciprocal Holdings); Abzüge als Folge einer von der Bank gewählten Abzugsoption im Rahmen der Konsolidierungsbestimmungen nach den Artikeln 7 Absatz 4, 8 Absätze 2 und 3 sowie 9 Absätze 1 und 3. Latente Steueransprüche nach Absatz 1 Buchstabe d können innerhalb derselben geografischen und sachlichen Steuerzuständigkeit mit latenten Steuerverpflichtungen verrechnet werden, sofern die entsprechende Steuerbehörde eine Verrechnung zulässt. Verbuchen systemrelevante Banken Software in der Bilanz, so müssen sie die Differenz zwischen den aufsichtsrechtlich kumulierten Abschreibungen und den kumulierten Abschreibungen gemäss Rechnungslegung abziehen, sofern diese Differenz positiv ist. Die aufsichtsrechtliche Abschreibungsdauer beträgt dabei maximal drei Jahre. Die FINMA erlässt technische Ausführungsbestimmungen zur aufsichtsrechtlichen Behandlung von Software bei systemrelevanten Banken. Sie richtet sich dabei nach der Delegierten Verordnung (EU) 2020/2176. Banken, die den auf internen Ratings basierenden Ansatz (Internal Ratings-based Approach, IRB) anwenden (Art. 77), müssen zusätzlich zu den Abzügen nach Absatz 1 den Betrag abziehen, um den die nach dem IRB berechneten erwarteten Verluste die Wertberichtigungen gemäss dem CAP übersteigen. Lässt die FINMA eine Risikogewichtung nach Anhang 4 Ziffer 1 oder 2 nicht zu, so sind im Rahmen der Einzelinstitutsberechnung zusätzlich zu den Abzügen nach Absatz 1 die Netto-Longpositionen der direkt gehaltenen Beteiligungen an im Finanzbereich tätigen zu konsolidierenden Unternehmen, die nach Artikel 52 berechnet werden, abzuziehen."
+   },
+   {
+    "art": "66",
+    "kind": "restructured",
+    "heading": "Risikogewichtung der Positionen",
+    "models": [],
+    "before": "Positionen der Positionsklassen nach Artikel 63 Absatz 2 sind für den SA-BIZ nach Anhang 2 zu gewichten. Positionen der Positionsklassen nach Artikel 63 Absatz 3 Buchstaben a–e und g sind für den SA-BIZ nach Anhang 3 zu gewichten. Positionen der Positionsklasse nach Artikel 63 Absatz 3 Buchstabe f sind für den SA-BIZ nach Anhang 4 zu gewichten, sofern sie nicht von den Eigenmitteln abgezogen oder nach Artikel 40 Absatz 2 mit 250 Prozent gewichtet werden. Nettopositionen in Zinsinstrumenten nach Artikel 60 sind der Positionsklasse des Emittenten zuzuordnen und entsprechend nach Risiko zu gewichten. Bei Positionen in Form von Eigenkapitalinstrumenten von im Finanzbereich tätigen Unternehmen bezieht sich die Risikogewichtung nach den Absätzen 3 und 4 auf denjenigen Teil der Nettoposition nach Artikel 52, der nicht nach dem entsprechenden Abzugsverfahren (Art. 33) von den Eigenmitteln abzogen wurde.",
+    "after": "Positionen der Positionsklassen nach Artikel 63 Absatz 2 sind für den SA-BIZ nach Anhang 2 zu gewichten. Positionen der Positionsklassen nach Artikel 63 Absatz 3 Buchstaben a–e und g sind für den SA-BIZ nach Anhang 3 zu gewichten. Positionen der Positionsklasse nach Artikel 63 Absatz 3 Buchstabe f sind für den SA-BIZ nach Anhang 4 zu gewichten, sofern sie nicht von den Eigenmitteln abgezogen oder nach Artikel 40 Absatz 2 mit 250 Prozent gewichtet werden. Nettopositionen in Zinsinstrumenten nach Artikel 60 sind der Positionsklasse des Emittenten zuzuordnen und entsprechend nach Risiko zu gewichten. Bei Positionen in Form von Eigenkapitalinstrumenten von im Finanzbereich tätigen Unternehmen bezieht sich die Risikogewichtung nach den Absätzen 3 und 4 auf denjenigen Teil der Nettoposition nach Artikel 52, der nicht nach dem entsprechenden Abzugsverfahren (Art. 33) von den Eigenmitteln abzogen wurde. Verbuchen systemrelevante Banken Software in der Bilanz, so müssen sie den Buchwert gemäss Rechnungslegung oder, sofern der nach Artikel 32 Absatz 2bis aufsichtsrechtlich begrenzte Buchwert tiefer ist, diesen Buchwert nach Anhang 3 Ziffer 6.6 nach Risiko gewichten."
+   }
+  ],
+  "FinfraG": [
+   {
+    "art": "41a",
+    "kind": "removed",
+    "heading": "Anerkennungspflicht",
+    "models": [
+     "SwissLaw.FinfraG.ForeignVenues"
+    ],
+    "before": "Handelsplätze mit Sitz im Ausland bedürfen vorgängig einer Anerkennung der FINMA, wenn: an ihnen Beteiligungspapiere von Gesellschaften mit Sitz in der Schweiz gehandelt werden oder sie den Handel mit solchen Beteiligungspapieren anderweitig ermöglichen; und die Beteiligungspapiere nach Buchstabe a an einer Börse in der Schweiz kotiert sind oder an einem Schweizer Handelsplatz gehandelt werden. Keine Anerkennung benötigt eine ausländische Börse für den Handel mit Beteiligungspapieren: die mit einem vor dem 30. November 2018 erteilten ausdrücklichen Einverständnis von deren Emittent an der betreffenden Börse kotiert oder zum Handel zugelassen sind; die an der betreffenden Börse vor dem 30. November 2018 kotiert oder zum Handel zugelassen wurden; und deren Emittent an der betreffenden Börse die mit der Kotierung oder Zulassung zum Handel verbundenen Pflichten übernimmt. Die Anerkennung fällt dahin, sobald der Handelsplatz seinen Sitz in einer Jurisdiktion nach Artikel 41c Absatz 2 hat.",
+    "after": ""
+   },
+   {
+    "art": "41b",
+    "kind": "removed",
+    "heading": "Voraussetzungen für die Anerkennung und Verfahren",
+    "models": [
+     "SwissLaw.FinfraG.ForeignVenues"
+    ],
+    "before": "Die FINMA erteilt die Anerkennung auf Gesuch hin, wenn der ausländische Handelsplatz: einer angemessenen Regulierung und Aufsicht untersteht; und seinen Sitz nicht in einer Jurisdiktion hat, die ihre Marktteilnehmer im Handel mit Beteiligungspapieren von Gesellschaften mit Sitz in der Schweiz an Schweizer Handelsplätzen einschränkt und damit den Handel mit solchen Beteiligungspapieren an Schweizer Handelsplätzen erheblich beeinträchtigt. Sie kann einen ausländischen Handelsplatz auch ohne Gesuch anerkennen, wenn er die Anforderungen nach Absatz 1 erfüllt.",
+    "after": ""
+   },
+   {
+    "art": "41c",
+    "kind": "removed",
+    "heading": "Veröffentlichung von Listen",
+    "models": [
+     "SwissLaw.FinfraG.ForeignVenues"
+    ],
+    "before": "Die FINMA publiziert eine Liste der anerkannten ausländischen Handelsplätze. Der Bundesrat publiziert eine Liste der Jurisdiktionen nach Artikel 41b Absatz 1 Buchstabe b.",
+    "after": ""
+   },
+   {
+    "art": "163a",
+    "kind": "removed",
+    "heading": "Übergangsbestimmung zur Änderung vom 17. März 2023",
+    "models": [],
+    "before": "Ausländische Handelsplätze, die bei Inkrafttreten der Änderung vom 17. März 2023 über eine Anerkennung der FINMA nach der Verordnung vom 30. November 2018 über die Anerkennung ausländischer Handelsplätze für den Handel mit Beteiligungspapieren von Gesellschaften mit Sitz in der Schweiz verfügen, bedürfen keiner neuen Anerkennung nach Artikel 41a.",
+    "after": ""
+   }
+  ]
+ },
  "formalizedAhead": {
   "ERV": [
    [

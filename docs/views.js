@@ -526,49 +526,12 @@ async function main() {
         const ss = diffs[actSel.value], nf = (s) => s.changes.filter((c) => c.models.length).length;
         stepSel.value = ss.reduce((b, s, i) => (nf(s) > nf(ss[b]) ? i : b), ss.length - 1);
       };
-      const KIND = { reworded: "reworded", restructured: "restructured", added: "added", repealed: "repealed", reinstated: "reinstated", removed: "removed" };
-      const words = (ops, side, full) => {
-        const keep = side === "before" ? "-" : "+";
-        const out = [];
-        let run = [];
-        const flush = () => {
-          if (!run.length) return;
-          if (!full && run.length > 40) out.push(run.slice(0, 12).join(" ") + " ", el("span", { class: "gap" }, `… ${run.length - 24} unchanged words … `), run.slice(-12).join(" ") + " ");
-          else out.push(run.join(" ") + " ");
-          run = [];
-        };
-        for (const [op, w] of ops) {
-          if (op === "=") run.push(w);
-          else if (op === keep) { flush(); out.push(el(side === "before" ? "del" : "ins", {}, w), " "); }
-        }
-        flush();
-        if (!ops.some(([op]) => op !== "=") && ops.length) out.push(el("span", { class: "gap" }, "(wording unchanged; the subdivisions changed)"));
-        return out.length ? out : [el("span", { class: "gap" }, "(no text)")];
-      };
       const draw = () => {
         const step = diffs[actSel.value][stepSel.value];
         const list = step.changes.filter((c) => !only.checked || c.models.length);
         const nf = step.changes.filter((c) => c.models.length).length;
         $("d-sum").textContent = `${step.changes.length} changed article${step.changes.length === 1 ? "" : "s"} from ${step.from} to ${step.to}; ${nf} touch${nf === 1 ? "es" : ""} formalized provisions.`;
-        $("d-list").replaceChildren(...list.map((c) => {
-          const ops = wordDiff(c.before, c.after);
-          const cols = el("div", { class: "cols" });
-          let full = false;
-          const fill = () => cols.replaceChildren(el("div", {}, el("h4", {}, "Before"), ...words(ops, "before", full)),
-            el("div", {}, el("h4", {}, "After"), ...words(ops, "after", full)));
-          fill();
-          const card = el("article", { class: "diff" + (c.models.length ? " formal" : "") },
-            el("h3", {}, el("a", { href: `index.html#${actSel.value}/${encodeURIComponent(c.art)}` }, `Art. ${c.art}`), c.heading ? " " + c.heading : "",
-              el("span", { class: "badge" }, KIND[c.kind] || c.kind),
-              ...(c.models.length ? [el("span", { class: "badge fault" }, "formalized: " + c.models.join(", "))] : [])),
-            cols);
-          if (ops.length > 40 && ops.some(([o], i) => o === "=" && i > 40)) {
-            const b = el("button", {}, "Show full text");
-            b.onclick = () => { full = !full; b.textContent = full ? "Shorten" : "Show full text"; fill(); };
-            card.append(b);
-          }
-          return card;
-        }));
+        $("d-list").replaceChildren(...list.map((c) => diffCard(actSel.value, c)));
       };
       actSel.onchange = () => { steps(); draw(); };
       stepSel.onchange = only.onchange = draw;
@@ -883,6 +846,23 @@ async function main() {
         el("div", {}, el("b", {}, `Art. ${x.art}${path(x.path)} ${x.act}`), `, formalized in ${x.module}`),
         el("div", { class: "by" }, x.formalizedAhead ? "The module formalizes the new wording too, checked against the version of " + long(u.date) + "." : "The new wording is not formalized yet.")))
         : [el("p", { class: "mute" }, "None.")]));
+      const prov = u.provisions || {};
+      const pacts = Object.keys(prov).filter((a) => prov[a].length);
+      const pSel = $("u-pact"), pOnly = $("u-pformal");
+      pSel.replaceChildren(el("option", { value: "" }, "all acts"), ...pacts.map((a) => el("option", { value: a }, `${a} (${prov[a].length})`)));
+      const drawP = () => {
+        const list = pacts.filter((a) => !pSel.value || a === pSel.value)
+          .flatMap((a) => prov[a].filter((c) => !pOnly.checked || c.models.length).map((c) => [a, c]));
+        const n = pacts.reduce((s, a) => s + prov[a].length, 0);
+        $("u-psum").textContent = `${n} articles of acts in force change on ${long(u.date)} (new acts are not shown); ${list.length} shown.`;
+        $("u-plist").replaceChildren(...list.map(([a, c]) => {
+          const card = diffCard(a, c);
+          card.querySelector("h3").prepend(a + " ");
+          return card;
+        }));
+      };
+      pSel.onchange = pOnly.onchange = drawP;
+      drawP();
       const t = u.tasks;
       const k = [["namedByOrdinance", "named by a FINMA ordinance"], ["circularOnly", "by a circular only"], ["wholeActOnly", "by an ordinance resting on the whole act"], ["neither", "by neither"]];
       $("u-tasks").replaceChildren(el("table", { class: "data" }, row(["Paragraphs giving FINMA rules to make", u.baseline ? long(u.baseline) : "Today", long(u.date)], true),
@@ -898,6 +878,47 @@ async function main() {
           c.faultsNow ? `; ${c.faultsNow} of its citations do not resolve today` : ""))));
     },
   };
+
+  // A card with an article's text before and after, the changed words marked.
+  const KIND = { reworded: "reworded", restructured: "restructured", added: "added", repealed: "repealed", reinstated: "reinstated", removed: "removed" };
+  const words = (ops, side, full) => {
+    const keep = side === "before" ? "-" : "+";
+    const out = [];
+    let run = [];
+    const flush = () => {
+      if (!run.length) return;
+      if (!full && run.length > 40) out.push(run.slice(0, 12).join(" ") + " ", el("span", { class: "gap" }, `… ${run.length - 24} unchanged words … `), run.slice(-12).join(" ") + " ");
+      else out.push(run.join(" ") + " ");
+      run = [];
+    };
+    for (const [op, w] of ops) {
+      if (op === "=") run.push(w);
+      else if (op === keep) { flush(); out.push(el(side === "before" ? "del" : "ins", {}, w), " "); }
+    }
+    flush();
+    if (!ops.some(([op]) => op !== "=") && ops.length) out.push(el("span", { class: "gap" }, "(wording unchanged; the subdivisions changed)"));
+    return out.length ? out : [el("span", { class: "gap" }, "(no text)")];
+  };
+
+  function diffCard(act, c) {
+    const ops = wordDiff(c.before || "", c.after || "");
+    const cols = el("div", { class: "cols" });
+    let full = false;
+    const fill = () => cols.replaceChildren(el("div", {}, el("h4", {}, "Before"), ...words(ops, "before", full)),
+      el("div", {}, el("h4", {}, "After"), ...words(ops, "after", full)));
+    fill();
+    const card = el("article", { class: "diff" + (c.models.length ? " formal" : "") },
+      el("h3", {}, el("a", { href: `index.html#${act}/${encodeURIComponent(c.art)}` }, `Art. ${c.art}`), c.heading ? " " + c.heading : "",
+        el("span", { class: "badge" }, KIND[c.kind] || c.kind),
+        ...(c.models.length ? [el("span", { class: "badge fault" }, "formalized: " + c.models.join(", "))] : [])),
+      cols);
+    if (ops.length > 40 && ops.some(([o], i) => o === "=" && i > 40)) {
+      const b = el("button", {}, "Show full text");
+      b.onclick = () => { full = !full; b.textContent = full ? "Shorten" : "Show full text"; fill(); };
+      card.append(b);
+    }
+    return card;
+  }
 
   function niceStep(max) {
     const raw = max / 4, p = 10 ** Math.floor(Math.log10(raw || 1)), m = raw / p;

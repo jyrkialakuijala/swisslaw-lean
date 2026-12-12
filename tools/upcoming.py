@@ -393,6 +393,7 @@ def run_step(k, step, ns, base, then, moved, all_steps, src_texts, manifest, bui
     (GEN / f"{ns}.lean").write_text("\n".join(L) + "\n")
 
     # Data. ------------------------------------------------------------------------------------
+    cited = cmp.cited_by_models()
     out = {
         "date": date,
         "steps": [s["date"] for s in all_steps],
@@ -414,6 +415,9 @@ def run_step(k, step, ns, base, then, moved, all_steps, src_texts, manifest, bui
         "circularsNew": circ_new,
         "formalizedGone": formal_gone,
         "formalizedChanged": formal_changed,
+        "provisions": {ab: cmp.article_changes({x.id: x for x in parsed.get(ab, [])},
+                                               {x.id: x for x in parsed27[ab]}, ab, cited, 4000, True)
+                       for ab in moved_sorted if ab in parsed},      # a new act is new as a whole
         "formalizedAhead": {ab: sorted(v) for ab, v in ahead.items()},
         "quotesChanged": quotes_changed,
         "tasks": {"now": tally(cl_now), "then": tally(cl27), "moves": task_moves},
