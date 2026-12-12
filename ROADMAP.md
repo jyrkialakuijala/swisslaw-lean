@@ -129,7 +129,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 105 | Identical paragraphs across acts — **done** (`tools/same_text.py`, `SwissLaw.Gen.SameText`) | S |
 | 106 | Amendment history per paragraph, not per article — **done** (`tools/enrich.py` history per subdivision, `tools/timeline.py`) | M |
 | 107 | All consolidations since 2020, not the last three — **done** (`tools/fetch.py --since 2020-01-01`) | M |
-| 108 | A typed path in the kernel instead of strings like `"2/c/1"` | M |
+| 108 | A typed path in the kernel instead of strings like `"2/c/1"` — **done** (`SwissLaw.Kernel.Path`, `SwissLaw.PathCheck`) | M |
 | 109 | `allInForce` checks: faster kernel decision for long lists | S |
 | 110 | Deterministic key order in `docs/data/links.json` (the generator reorders it between runs) | S |
 | 111 | CI regenerates the generated files from a pinned XML snapshot and compares them | M |

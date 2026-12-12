@@ -2,6 +2,7 @@ import SwissLaw.Basic
 import SwissLaw.Money
 import SwissLaw.Time
 import SwissLaw.Kernel.Structure
+import SwissLaw.Kernel.Path
 import SwissLaw.Kernel.Norm
 import SwissLaw.Kernel.Faults
 import SwissLaw.Gen
@@ -36,6 +37,7 @@ import SwissLaw.Gen.CouncilTasks
 import SwissLaw.Gen.SameText
 import SwissLaw.Gen.ValidOn
 import SwissLaw.Gen.Dated
+import SwissLaw.PathCheck
 import SwissLaw.Gen.Circulars
 import SwissLaw.BV.Assembly
 import SwissLaw.BV.Cantons

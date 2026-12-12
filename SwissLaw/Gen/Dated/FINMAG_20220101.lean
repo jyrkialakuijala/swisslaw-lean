@@ -54,7 +54,7 @@ def act : Act :=
       { id := "36", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)] },
       { id := "37", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)] },
       { id := "38", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)] },
-      { id := "39", status := .inForce, subs := [("1", .inForce), ("1/tab", .inForce), ("2", .inForce)] },
+      { id := "39", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
       { id := "40", status := .inForce, subs := [("a", .inForce), ("b", .inForce), ("c", .inForce)] },
       { id := "41", status := .inForce, subs := [] },
       { id := "41a", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },

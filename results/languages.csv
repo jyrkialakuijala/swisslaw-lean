@@ -1,11 +1,8 @@
 act,language,article,subdivision,difference
-BV,ITA,196,Z14/2/tab,subdivision only in ITA
 LiqV,ITA,15b,1/a/4,subdivision missing in ITA
 LiqV,ITA,15b,1/a/5,subdivision missing in ITA
-LiqV,ITA,15b,1/a/tab,subdivision only in ITA
 GwG,FRA,43,,"status inForce in DEU, repealed in FRA"
 GwG,ITA,12,bbis,subdivision missing in ITA
-GwG,ITA,12,tab,subdivision only in ITA
 GwV-FINMA,ITA,62,"IncasoditrasferimentodidenaroedivaloridallaSvizzeraall’estero,ladichiarazioneconcernentel’aventeeconomicamentedirittodeivaloripatrimonialièsemprerichiesta.",subdivision only in ITA
 FIDLEV,ITA,76,c,subdivision missing in ITA
 FIDLEV,ITA,86,2,subdivision missing in ITA
@@ -28,11 +25,10 @@ FinfraV,ITA,75,1/a,subdivision missing in ITA
 FinfraV,ITA,75,1/b,subdivision missing in ITA
 FinfraV,ITA,75,1/c,subdivision missing in ITA
 FinfraV,ITA,75,1/d,subdivision missing in ITA
-FinfraV,ITA,75,u1,subdivision only in ITA
-FinfraV,ITA,75,u1/a,subdivision only in ITA
-FinfraV,ITA,75,u1/b,subdivision only in ITA
-FinfraV,ITA,75,u1/c,subdivision only in ITA
-FinfraV,ITA,75,u1/d,subdivision only in ITA
+FinfraV,ITA,75,a,subdivision only in ITA
+FinfraV,ITA,75,b,subdivision only in ITA
+FinfraV,ITA,75,c,subdivision only in ITA
+FinfraV,ITA,75,d,subdivision only in ITA
 FinfraV,ITA,95,1,subdivision missing in ITA
 FinfraV,ITA,95,2,subdivision missing in ITA
 FinfraV,ITA,95,3,subdivision missing in ITA
@@ -92,9 +88,6 @@ ABV-FINMA,ITA,14,1/a,subdivision only in ITA
 ABV-FINMA,ITA,14,1/b,subdivision only in ITA
 ABV-FINMA,ITA,14,1/c,subdivision only in ITA
 ABV-FINMA,ITA,14,1/d,subdivision only in ITA
-PfG,FRA,46,1/tab,subdivision missing in FRA
 PfG,ITA,5,4,subdivision missing in ITA
-PfG,ITA,46,1/tab,subdivision missing in ITA
 PfV,ITA,11,1/a/10,subdivision missing in ITA
-PfV,ITA,11,1/a/tab,subdivision only in ITA
 StGB,FRA,213,3,subdivision missing in FRA

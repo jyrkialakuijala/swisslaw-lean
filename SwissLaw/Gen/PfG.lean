@@ -60,7 +60,7 @@ def act : Act :=
       { id := "43", status := .repealed, subs := [] },
       { id := "44", status := .inForce, subs := [] },
       { id := "45", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
-      { id := "46", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/tab", .inForce), ("2", .inForce)] },
+      { id := "46", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce)] },
       { id := "47", status := .repealed, subs := [] },
       { id := "48", status := .repealed, subs := [] },
       { id := "49", status := .repealed, subs := [] },

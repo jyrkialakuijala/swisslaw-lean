@@ -366,8 +366,11 @@ def byAct : String → Option Dated
   | "LiqV-FINMA" => some LiqV_FINMA
   | _ => none
 
+/-- Every act. -/
+def all : List Dated := [BV, FINMAG, BankG, BankV, ERV, LiqV, GwG, GwV, GwV_FINMA, FINIG, FIDLEG, FIDLEV, KAG, FinfraG, FinfraV, KKV, KKV_FINMA, FINIV, FINIV_FINMA, RelV_FINMA, ABV_FINMA, FinfraV_FINMA, FINMAG_V, FINMA_GebV, FINMA_PV, AOV, FINMA_PersV, OffV_FINMA, HBEV_FINMA, LROV_FINMA, KreV_FINMA, MarV_FINMA, InsV_FINMA, APV_FINMA, DatV_FINMA, PDV_FINMA, AVO_FINMA, PfG, PfV, BEG, StGB, RVV_FINMA, LiqV_FINMA]
+
 /-- The dated structures are in order of date and each carries its act's abbreviation. -/
-theorem well_formed : [BV, FINMAG, BankG, BankV, ERV, LiqV, GwG, GwV, GwV_FINMA, FINIG, FIDLEG, FIDLEV, KAG, FinfraG, FinfraV, KKV, KKV_FINMA, FINIV, FINIV_FINMA, RelV_FINMA, ABV_FINMA, FinfraV_FINMA, FINMAG_V, FINMA_GebV, FINMA_PV, AOV, FINMA_PersV, OffV_FINMA, HBEV_FINMA, LROV_FINMA, KreV_FINMA, MarV_FINMA, InsV_FINMA, APV_FINMA, DatV_FINMA, PDV_FINMA, AVO_FINMA, PfG, PfV, BEG, StGB, RVV_FINMA, LiqV_FINMA].all (fun x =>
+theorem well_formed : all.all (fun x =>
     x.versions.all (fun v => v.2.short == x.short) &&
     (x.days.zip x.days.tail).all (fun p => decide (p.1 < p.2))) = true := by decide +kernel
 

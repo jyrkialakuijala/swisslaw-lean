@@ -88,6 +88,10 @@ def segment(elem):
     if last == "para":
         return None  # an article with a single, unnumbered paragraph
     m = re.match(r"(?:para|lbl)_(.+)", last)
+    if m and re.fullmatch(r"u\d+|tab", m.group(1)):
+        # An unnumbered introductory sentence («para_u1», StGB Art. 323) or the closing
+        # sentence after a list («[tab]», PfG Art. 46): words of the paragraph, no designation.
+        return None
     if m:
         if last.startswith("lbl_") and re.match(r"\s*\d+\.\d", own_num(elem) or ""):
             # A decimal outline «1.1.2» (PfV Art. 20): keep the dots, it is no «Abs. 112».

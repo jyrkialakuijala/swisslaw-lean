@@ -98,7 +98,7 @@ def act : Act :=
       { id := "76", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce)] },
       { id := "77", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("3", .inForce)] },
       { id := "78", status := .inForce, subs := [] },
-      { id := "79", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/tab", .inForce)] },
+      { id := "79", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce)] },
       { id := "80", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
       { id := "81", status := .inForce, subs := [] },
       { id := "82", status := .inForce, subs := [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce)] },

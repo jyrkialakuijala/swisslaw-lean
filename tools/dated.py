@@ -135,8 +135,10 @@ def main():
         L.append("")
     L += ["/-- Every act, by its abbreviation. -/", "def byAct : String → Option Dated"]
     L += [f"  | {g.lstr(ab)} => some {ident}" for ab, ident, _ in values]
-    L += ["  | _ => none", "", "/-- The dated structures are in order of date and each carries its act's abbreviation. -/",
-          "theorem well_formed : [" + ", ".join(ident for _, ident, _ in values) + "].all (fun x =>",
+    L += ["  | _ => none", "", "/-- Every act. -/",
+          "def all : List Dated := [" + ", ".join(ident for _, ident, _ in values) + "]", "",
+          "/-- The dated structures are in order of date and each carries its act's abbreviation. -/",
+          "theorem well_formed : all.all (fun x =>",
           "    x.versions.all (fun v => v.2.short == x.short) &&",
           "    (x.days.zip x.days.tail).all (fun p => decide (p.1 < p.2))) = true := by decide +kernel", ""]
     if claims:

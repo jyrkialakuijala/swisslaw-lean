@@ -309,7 +309,7 @@
     },
     "ITA": {
      "articles": 232,
-     "differences": 1
+     "differences": 0
     }
    },
    "ERV": {
@@ -333,14 +333,6 @@
     }
    }
   },
-  "differences": [
-   {
-    "act": "BV",
-    "lang": "ITA",
-    "art": "196",
-    "path": "Z14/2/tab",
-    "what": "subdivision only in ITA"
-   }
-  ]
+  "differences": []
  }
 }

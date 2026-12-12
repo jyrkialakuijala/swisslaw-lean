@@ -2293,7 +2293,7 @@
     },
     "ITA": {
      "articles": 68,
-     "differences": 3
+     "differences": 2
     }
    },
    "GwV-FINMA": {
@@ -2361,13 +2361,6 @@
     "art": "15b",
     "path": "1/a/5",
     "what": "subdivision missing in ITA"
-   },
-   {
-    "act": "LiqV",
-    "lang": "ITA",
-    "art": "15b",
-    "path": "1/a/tab",
-    "what": "subdivision only in ITA"
    }
   ]
  }

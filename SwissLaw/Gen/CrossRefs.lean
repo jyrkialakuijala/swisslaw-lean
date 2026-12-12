@@ -2883,10 +2883,10 @@ def intoStGB : List Ref := [
   { site := "FIDLEG:29/2/a", text := "Artikeln 137–172ter", art := "172ter", path := "", artIdx := 212, subIdx := none },
   { site := "FIDLEV:41/1/i", text := "Artikeln 137–172ter", art := "137", path := "", artIdx := 168, subIdx := none },
   { site := "FIDLEV:41/1/i", text := "Artikeln 137–172ter", art := "172ter", path := "", artIdx := 212, subIdx := none },
-  { site := "InsV-FINMA:15/2/h", text := "Art. 324 Ziff. 2 und 3", art := "324", path := "2", artIdx := 419, subIdx := some 2 },
-  { site := "InsV-FINMA:15/2/h", text := "Art. 324 Ziff. 2 und 3", art := "324", path := "3", artIdx := 419, subIdx := some 3 },
-  { site := "InsV-FINMA:23/1", text := "Art. 324 Ziff. 2", art := "324", path := "2", artIdx := 419, subIdx := some 2 },
-  { site := "InsV-FINMA:24/1", text := "Art. 324 Ziff. 3", art := "324", path := "3", artIdx := 419, subIdx := some 3 },
+  { site := "InsV-FINMA:15/2/h", text := "Art. 324 Ziff. 2 und 3", art := "324", path := "2", artIdx := 419, subIdx := some 1 },
+  { site := "InsV-FINMA:15/2/h", text := "Art. 324 Ziff. 2 und 3", art := "324", path := "3", artIdx := 419, subIdx := some 2 },
+  { site := "InsV-FINMA:23/1", text := "Art. 324 Ziff. 2", art := "324", path := "2", artIdx := 419, subIdx := some 1 },
+  { site := "InsV-FINMA:24/1", text := "Art. 324 Ziff. 3", art := "324", path := "3", artIdx := 419, subIdx := some 2 },
   { site := "PfG:46/2", text := "Artikel 285", art := "285", path := "", artIdx := 366, subIdx := none }
 ]
 

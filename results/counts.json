@@ -1,7 +1,7 @@
 {
   "acts": 41,
   "articles": 3847,
-  "subdivisions": 14737,
+  "subdivisions": 14734,
   "internalCitations": 2384,
   "externalCitations": 2092,
   "externalCitationsActIdentified": 1988,
@@ -160,7 +160,7 @@
     },
     "PfG": {
       "modelled": 8,
-      "inForce": 90
+      "inForce": 89
     },
     "PfV": {
       "modelled": 5,
@@ -172,7 +172,7 @@
     },
     "StGB": {
       "modelled": 14,
-      "inForce": 1426
+      "inForce": 1424
     }
   },
   "scrutiny": {
@@ -364,7 +364,7 @@
     "PfG": {
       "formalized": 8,
       "readForFinding": 0,
-      "mechanicalOnly": 82
+      "mechanicalOnly": 81
     },
     "PfV": {
       "formalized": 5,
@@ -379,7 +379,7 @@
     "StGB": {
       "formalized": 14,
       "readForFinding": 0,
-      "mechanicalOnly": 1412
+      "mechanicalOnly": 1410
     }
   },
   "circulars": {

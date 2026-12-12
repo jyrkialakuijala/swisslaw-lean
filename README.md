@@ -816,6 +816,21 @@ One plan comes before its basis: the HBEV-FINMA revision is to carry out ERV Art
 32 Abs. 2bis and is planned for the first quarter of 2028, but that paragraph
 enters into force on 1 January 2029.
 
+Paths are strings in the structure (`"1/d/2"`), and `SwissLaw/Kernel/Path.lean`
+gives them a type: a list of segments, each a number with an optional Latin
+suffix or letter («1bis», «5a»), a letter («abis»), a transitional item («Z14»)
+or a decimal outline number («1.1.2»). It has a parser and renderer the kernel
+evaluates, the parent and containment relations, and the citation form
+(`cite` gives «Abs. 2 Bst. c Ziff. 1»). `SwissLaw/PathCheck.lean` proves that
+every subdivision of every version of every act is well formed: its path
+parses and renders back, occurs once in its article, and its parent exists.
+Exactly two exceptions remain, both in the XML of earlier consolidations that
+Fedlex has since corrected. In LiqV Art. 15b (2020–2023), Abs. 2 is tagged
+inside Abs. 1. In FINMA-GebV Art. 3 (2020–2024), the letter is printed
+«a^ter^ter». The check also found two generator faults, now fixed: an
+unnumbered introductory sentence (StGB Art. 323, 324) and the closing sentence
+after a list (PfG Art. 46) had been given subdivisions of their own.
+
 Each of the 1326 provisions the Lean modules formalize has a timeline
 (`tools/timeline.py`, [view](docs/views.html#timeline)). It shows the
 amendments from the footnotes, its wording in every cached version and in the
@@ -863,7 +878,7 @@ versions are every consolidation since 2020 for which Fedlex publishes XML
 1 January 2020. Nothing is generated twice: 32 earlier
 versions have the articles and subdivisions of the next version and reuse its
 structure (with a proof by `rfl` that they agree), and a step of the law ahead
-generates only the acts it changes, taking the others from the step before. With it the kernel checks the nine
+generates only the acts it changes, taking the others from the step before. With it the kernel checks the eleven
 citations in FINMA circulars recorded as resolving until a given version: each
 resolves in that version and not in the one in force.
 
