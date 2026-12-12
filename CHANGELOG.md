@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Trading venues and OTFs** (`SwissLaw.FinfraG.Venues`, ROADMAP 58). Proved that every facility that is not a venue falls under one letter of Art. 42, that discretionary rules always make an OTF, and which duties are venue-only and which OTF-only.
+
 **Small financial counterparties over time** (`SwissLaw.FinfraG.RollingThreshold`, ROADMAP 57). New finding FinfraG-99-2-dip: one day with the average below the threshold restarts the four months, so status can be kept indefinitely.
 
 **Mandatory-offer minimum price** (`SwissLaw.FinfraG.MinimumPrice`, ROADMAP 56). Proved that the rounded-up average covers the turnover, that trading older than 60 days does not move it, and the twelve-month edge for prior purchases.

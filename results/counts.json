@@ -63,7 +63,7 @@
       "inForce": 600
     },
     "FinfraG": {
-      "modelled": 103,
+      "modelled": 138,
       "inForce": 770
     },
     "FinfraV": {
@@ -226,9 +226,9 @@
       "mechanicalOnly": 568
     },
     "FinfraG": {
-      "formalized": 103,
+      "formalized": 138,
       "readForFinding": 0,
-      "mechanicalOnly": 667
+      "mechanicalOnly": 632
     },
     "FinfraV": {
       "formalized": 24,

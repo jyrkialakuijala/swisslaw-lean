@@ -3064,6 +3064,62 @@ def FinfraG : List ArticleNorms := [
       { path := "h", kind := .definition, quote := "Abwicklung (Settlement): Erfüllung der bei Geschäftsabschluss eingegangenen Verpflichtungen, namentlich durch die Überweisung von Geld oder die Übertragung von Effekten;", modelled := false, models := [] },
       { path := "i", kind := .definition, quote := "öffentliche Kaufangebote: Angebote zum Kauf oder zum Tausch von Aktien, Partizipations- oder Genussscheinen oder von anderen Beteiligungspapieren (Beteiligungspapiere), die sich öffentlich an …", modelled := false, models := [] },
       { path := "j", kind := .definition, quote := "Insiderinformation: vertrauliche Information, deren Bekanntwerden geeignet ist, den Kurs von Effekten, die an einem Handelsplatz oder einem DLT-Handelssystem mit Sitz in der Schweiz zum Handel …", modelled := true, models := ["SwissLaw.FinfraG.MarketAbuse"] }] },
+  { art := "26", norms := [
+      { path := "a", kind := .definition, quote := "Handelsplatz: eine Börse oder ein multilaterales Handelssystem;", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
+      { path := "b", kind := .definition, quote := "Börse: eine Einrichtung zum multilateralen Handel von Effekten, an der Effekten kotiert werden und die den gleichzeitigen Austausch von Angeboten unter mehreren Teilnehmern sowie den …", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
+      { path := "c", kind := .definition, quote := "multilaterales Handelssystem: eine Einrichtung zum multilateralen Handel von Effekten, die den gleichzeitigen Austausch von Angeboten unter mehreren Teilnehmern sowie den Vertragsabschluss nach …", modelled := true, models := ["SwissLaw.FinfraG.Venues"] }] },
+  { art := "28", norms := [
+      { path := "1", kind := .effect, quote := "Der Handelsplatz erlässt ein Reglement zur Organisation eines geordneten und transparenten Handels.", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
+      { path := "2", kind := .duty, quote := "Er führt chronologische Aufzeichnungen über sämtliche bei ihm getätigten Aufträge und Geschäfte sowie über die ihm gemeldeten Geschäfte. Zu erfassen sind namentlich Zeitpunkt, beteiligte Teilnehmer, …", modelled := true, models := ["SwissLaw.FinfraG.Venues"] }] },
+  { art := "29", norms := [
+      { path := "1", kind := .effect, quote := "Der Handelsplatz veröffentlicht die aktuellen Geld- und Briefkurse für Aktien und andere Effekten sowie die Tiefe der Handelspositionen zu diesen Kursen (Vorhandelstransparenz).", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
+      { path := "2", kind := .effect, quote := "Er veröffentlicht zudem umgehend Informationen zu den am Handelsplatz getätigten Abschlüssen und zu den ihm gemeldeten ausserhalb des Handelsplatzes getätigten Abschlüssen in sämtlichen zum Handel …", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
+      { path := "3", kind := .power, quote := "Der Bundesrat regelt unter Berücksichtigung anerkannter internationaler Standards und der ausländischen Rechtsentwicklung:", modelled := false, models := [] },
+      { path := "3/a", kind := .power, quote := "für welche anderen Effekten die Vorhandelstransparenz gilt;", modelled := false, models := [] },
+      { path := "3/b", kind := .power, quote := "Ausnahmen von der Vor- und Nachhandelstransparenz, insbesondere im Zusammenhang mit Effektengeschäften, die ein grosses Volumen aufweisen, oder die von der SNB getätigt werden.", modelled := false, models := [] }] },
+  { art := "30", norms := [
+      { path := "1", kind := .duty, quote := "Der Handelsplatz, der eine technische Plattform betreibt, muss über ein Handelssystem verfügen, das auch bei hoher Handelstätigkeit einen geordneten Handel gewährleistet.", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
+      { path := "2", kind := .duty, quote := "Er trifft wirksame Vorkehrungen, um Störungen in seinem Handelssystem zu vermeiden.", modelled := false, models := [] }] },
+  { art := "31", norms := [
+      { path := "1", kind := .permission, quote := "Der Handelsplatz überwacht die Kursbildung und die am Handelsplatz getätigten Abschlüsse so, dass das Ausnützen von Insiderinformationen, Kurs- und Marktmanipulationen sowie andere Gesetzes- und …", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
+      { path := "2", kind := .duty, quote := "Bei Verdacht auf Gesetzesverletzungen oder sonstige Missstände benachrichtigt die für die Überwachung des Handels zuständige Stelle (Handelsüberwachungsstelle) die FINMA. Betreffen die …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Die FINMA, die zuständige Strafverfolgungsbehörde, die Übernahmekommission und die Handelsüberwachungsstelle tauschen Informationen aus, die sie im Rahmen der Zusammenarbeit und zur Erfüllung ihrer …", modelled := false, models := [] }] },
+  { art := "33", norms := [
+      { path := "1", kind := .effect, quote := "Stellt eine Börse den Handel in einer Effekte, die an ihr kotiert ist, auf Initiative des Emittenten oder aufgrund ausserordentlicher Umstände ein, so veröffentlicht sie diesen Entscheid umgehend.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Wird der Handel in einer Effekte eingestellt, so stellen auch alle anderen Handelsplätze, an denen die betroffene Effekte zum Handel zugelassen ist, den Handel ein.", modelled := true, models := ["SwissLaw.FinfraG.Venues"] }] },
+  { art := "34", norms := [
+      { path := "1", kind := .effect, quote := "Der Handelsplatz erlässt ein Reglement über die Zulassung, die Pflichten und den Ausschluss von Teilnehmern und beachtet dabei insbesondere den Grundsatz der Gleichbehandlung.", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
+      { path := "2", kind := .permission, quote := "Als Teilnehmer eines Handelsplatzes können zugelassen werden:", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
+      { path := "2/a", kind := .permission, quote := "Wertpapierhäuser nach Artikel 41 des Finanzinstitutsgesetzes vom 15. Juni 2018 (FINIG);", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
+      { path := "2/b", kind := .permission, quote := "weitere von der FINMA nach Artikel 3 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007 (FINMAG) Beaufsichtigte, sofern der Handelsplatz sicherstellt, dass sie gleichwertige technische und operative …", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
+      { path := "2/c", kind := .permission, quote := "von der FINMA nach Artikel 40 bewilligte ausländische Teilnehmer;", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
+      { path := "2/d", kind := .permission, quote := "die SNB;", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
+      { path := "2/e", kind := .permission, quote := "der Bund;", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
+      { path := "2/f", kind := .permission, quote := "die Schweizerische Unfallversicherungsanstalt (Suva);", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
+      { path := "2/g", kind := .permission, quote := "die Ausgleichsfonds AHV/IV/EO (compenswiss).", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
+      { path := "3", kind := .permission, quote := "Der Handelsplatz kann weitere Einrichtungen als Teilnehmer zulassen, wenn er sicherstellt, dass sie gleichwertige technische und operative Voraussetzungen erfüllen wie Wertpapierhäuser, und diese …", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
+      { path := "3/a", kind := .permission, quote := "öffentliche Aufgaben wahrnehmen und für die Wahrnehmung dieser Aufgaben auf eine Teilnahme angewiesen sind; und", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
+      { path := "3/b", kind := .permission, quote := "über eine professionelle Tresorerie verfügen.", modelled := true, models := ["SwissLaw.FinfraG.Venues"] }] },
+  { art := "42", norms := [
+      { path := "a", kind := .effect, quote := "multilateralen Handel von Effekten oder anderen Finanzinstrumenten, die den Austausch von Angeboten sowie den Vertragsabschluss nach diskretionären Regeln bezweckt;", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
+      { path := "b", kind := .effect, quote := "multilateralen Handel von Finanzinstrumenten, die keine Effekten sind, die den Austausch von Angeboten sowie den Vertragsabschluss nach nichtdiskretionären Regeln bezweckt;", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
+      { path := "c", kind := .effect, quote := "bilateralen Handel von Effekten oder anderen Finanzinstrumenten, die den Austausch von Angeboten bezweckt.", modelled := true, models := ["SwissLaw.FinfraG.Venues"] }] },
+  { art := "43", norms := [
+      { path := "1", kind := .effect, quote := "Wer ein organisiertes Handelssystem betreibt, bedarf einer Bewilligung als Bank, Wertpapierhaus oder DLT-Handelssystem oder einer Bewilligung oder Anerkennung als Handelsplatz.", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
+      { path := "2", kind := .effect, quote := "Keiner Bewilligung bedarf der Betrieb eines organisierten Handelssystems innerhalb einer Finanzgruppe, wenn er durch eine juristische Person erfolgt, die:", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
+      { path := "2/a", kind := .effect, quote := "direkt von einer Finanzmarktinfrastruktur beherrscht wird; und", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
+      { path := "2/b", kind := .effect, quote := "der konsolidierten Aufsicht durch die FINMA untersteht.", modelled := true, models := ["SwissLaw.FinfraG.Venues"] }] },
+  { art := "44", norms := [
+      { path := "a", kind := .effect, quote := "dieses von den übrigen Geschäftstätigkeiten getrennt betreiben;", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
+      { path := "b", kind := .duty, quote := "wirksame organisatorische Massnahmen zur Feststellung, Verhinderung, Beilegung und Überwachung von Interessenkonflikten treffen;", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
+      { path := "c", kind := .effect, quote := "bei der Tätigung von Eigengeschäften über das von ihm betriebene organisierte Handelssystem sicherstellen, dass die Kundeninteressen umfassend gewahrt werden.", modelled := true, models := ["SwissLaw.FinfraG.Venues"] }] },
+  { art := "45", norms := [
+      { path := "1", kind := .duty, quote := "Wer ein organisiertes Handelssystem betreibt, muss sicherstellen, dass dieses auch bei hoher Handelstätigkeit einen geordneten Handel gewährleistet.", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
+      { path := "2", kind := .duty, quote := "Er trifft wirksame Vorkehrungen, um Störungen im Handelssystem zu vermeiden.", modelled := false, models := [] }] },
+  { art := "46", norms := [
+      { path := "1", kind := .effect, quote := "Wer ein organisiertes Handelssystem betreibt, veröffentlicht Informationen zu den am Handelssystem getätigten Abschlüssen, namentlich den Preis, das Volumen und den Zeitpunkt der Abschlüsse.", modelled := true, models := ["SwissLaw.FinfraG.Venues"] },
+      { path := "2", kind := .power, quote := "Der Bundesrat regelt unter Berücksichtigung anerkannter internationaler Standards und der ausländischen Rechtsentwicklung Ausnahmen von dieser Veröffentlichungspflicht, insbesondere im Zusammenhang …", modelled := false, models := [] },
+      { path := "3", kind := .permission, quote := "Er kann in Übereinstimmung mit anerkannten internationalen Standards die Ausdehnung der Veröffentlichungspflicht auf die Vorhandelstransparenz vorsehen.", modelled := true, models := ["SwissLaw.FinfraG.Venues"] }] },
   { art := "93", norms := [
       { path := "1", kind := .effect, quote := "Dieses Kapitel gilt unter Vorbehalt der nachfolgenden Bestimmungen für Finanzielle und Nichtfinanzielle Gegenparteien, die ihren Sitz in der Schweiz haben.", modelled := false, models := [] },
       { path := "2", kind := .effect, quote := "Als Finanzielle Gegenparteien gelten:", modelled := true, models := ["SwissLaw.FinfraG.Derivatives"] },
@@ -3239,8 +3295,8 @@ def FinfraG : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem FinfraG_covers : covers FinfraG.act FinfraG = true := by decide +kernel
 
-/-- 103 of the 170 entries are read by a formal model. -/
-theorem FinfraG_modelled : modelledCount FinfraG = 103 ∧ normCount FinfraG = 170 := by decide +kernel
+/-- 138 of the 214 entries are read by a formal model. -/
+theorem FinfraG_modelled : modelledCount FinfraG = 138 ∧ normCount FinfraG = 214 := by decide +kernel
 
 /-- The rules of the FinfraV articles the meaning layer cites. -/
 def FinfraV : List ArticleNorms := [
