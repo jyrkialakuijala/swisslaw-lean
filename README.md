@@ -107,6 +107,16 @@ outputs that followed a set's iteration order: the act names in
 `docs/data/links.json` and the order of the language findings. Both are now
 sorted.
 
+The inputs are pinned as well. `tools/snapshot.py --pack` packs the cache the
+generators read into one reproducible archive: the Fedlex XML of every version
+and language, the SR index, FINMA's circulars and the consultation drafts, 313
+files, 84 MB packed into 20 MB. `data/snapshot.json` records the sha256 of the
+archive and of every file. Unpacked into an empty cache, the snapshot lets
+`tools/pipeline.sh` rebuild every generated file without the network, and the
+result is identical to a run on the full cache. Once the archive is published
+and its URL recorded in `data/snapshot.json`, CI unpacks it, reruns the
+pipeline and fails if any generated file differs from the committed one.
+
 [`docs/views.html`](docs/views.html) holds the views:
 - the citation graph between the 41 acts;
 - a treemap of each act coloured by formal coverage, with a table per act;

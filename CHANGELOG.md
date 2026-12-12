@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**CI regenerates the generated files from a pinned snapshot** (`tools/snapshot.py`, `data/snapshot.json`, ROADMAP 111). The pipeline's inputs (313 cached files: Fedlex XML of every version and language, SR index, FINMA circulars, consultation drafts) pack into a reproducible 20 MB archive, with the sha256 of the archive and of every file recorded. Unpacked into an empty cache, the snapshot rebuilds every generated file without the network, identical to a run on the full cache. The CI step unpacks the published archive, reruns the pipeline and fails on any difference; it is skipped until the archive's URL is recorded. `docs/data/links.json` is committed in its now-deterministic order.
+
 **Deterministic outputs** (`tools/check_determinism.py`, ROADMAP 110). The act names in `docs/data/links.json` were written in a set's iteration order, and so were the findings comparing the German text with the French and Italian (`tools/textchecks.py`). Both are now sorted. `tools/check_determinism.py` runs the pipeline under two Python hash seeds and compares all 245 generated files; none differ.
 
 **Faster `allInForce`** (`SwissLaw.Kernel.Structure`, ROADMAP 109). The kernel decides `Act.allInForce` in one pass over articles and citations together when the citations follow the order of the act (`mergeInForce`), as 121 of the 123 lists in the hand-written modules do, and falls back to a search per citation otherwise or for annexes. `Act.allInForce_sound` proves either way means every citation is in force. The 106 citations of `BV.Competences` take 2.6 s instead of 8.3 s. One list (ERV transitional provisions) was put in the act's order.

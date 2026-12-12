@@ -72,6 +72,16 @@ jobs:
         run: python3 -I tools/mutate.py
 
       - name: Generated files match the generator
-        # The generator reads the cached XML, which CI does not download; this
-        # step checks only that the Python runs and that results/ parses.
-        run: python3 -I -c "import json; json.load(open('results/structure.json'))"
+        # The generators read the cache (Fedlex XML, SR index, FINMA circulars, drafts).
+        # data/snapshot.json pins it: the archive's sha256 and every file's. Once the archive
+        # is published (its url set), CI unpacks it, reruns the pipeline without the network,
+        # and requires every generated file to be as committed.
+        run: |
+          python3 -I -c "import json; json.load(open('results/structure.json'))"
+          url=$(python3 -I -c "import json; print(json.load(open('data/snapshot.json'))['url'])")
+          if [ -z "$url" ]; then echo "snapshot not published yet: skipped"; exit 0; fi
+          sudo apt-get install -y -qq poppler-utils ffmpeg > /dev/null
+          curl -sSfL "$url" -o /tmp/snapshot.tar.gz
+          python3 -I tools/snapshot.py --unpack /tmp/snapshot.tar.gz
+          bash tools/pipeline.sh
+          git diff --stat --exit-code -- docs/data results SwissLaw/Gen

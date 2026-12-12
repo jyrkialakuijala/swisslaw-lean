@@ -132,7 +132,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 108 | A typed path in the kernel instead of strings like `"2/c/1"` — **done** (`SwissLaw.Kernel.Path`, `SwissLaw.PathCheck`) | M |
 | 109 | `allInForce` checks: faster kernel decision for long lists — **done** (`mergeInForce`, `Act.allInForce_sound`) | S |
 | 110 | Deterministic key order in `docs/data/links.json` (the generator reorders it between runs) — **done** (sorted in `tools/enrich.py` and `tools/textchecks.py`; `tools/check_determinism.py`) | S |
-| 111 | CI regenerates the generated files from a pinned XML snapshot and compares them | M |
+| 111 | CI regenerates the generated files from a pinned XML snapshot and compares them — **done** (`tools/snapshot.py`, CI step active once the snapshot is published) | M |
 | 112 | The XML snapshot as a release asset with hashes | S |
 | 113 | A minimal published SR index (numbers, titles, abbreviations) | S |
 | 114 | Editorial corrections (Berichtigungen) detected and recorded | S |
