@@ -33,7 +33,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 19 | ERV Art. 124–133: the surcharges and rebates of systemically important banks with the parameters of 2027 — **done** (`ERV.SystemicTable`; new finding ERV-Anhang9-1341) | M |
 | 20 | ERV Art. 148 ff.: the transitional provisions as dated parameters — **done** (`ERV.Transitional`) | S |
 | 21 | `ERV.Software` into `ERV.Capital`: the CET1 after the 2029 deduction feeds the capital ratios — **done** (`ERV.SoftwareCapital`) | S |
-| 22 | `ERV.LargeExposurePositions` into `ERV.Concentration`: one function from a list of counterparties and parts to the limit check of each | S |
+| 22 | `ERV.LargeExposurePositions` into `ERV.Concentration`: one function from a list of counterparties and parts to the limit check of each — **done** (`ERV.LargeExposureCheck`) | S |
 | 23 | RVV-FINMA Art. 7, 9, 10: trading-book positions under the simplified and the full market-risk approaches | M |
 | 24 | RVV-FINMA Art. 14: nth-to-default baskets | S |
 | 25 | RVV-FINMA Art. 1–2: groups of connected counterparties computed from links (a union-find), proved to partition the counterparties | M |

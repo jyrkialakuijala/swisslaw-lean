@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Large-exposure check of a book** (`SwissLaw.ERV.LargeExposureCheck`, ROADMAP 22). Joins `ERV.LargeExposurePositions` (the parts of a total position under the RVV-FINMA) to `ERV.Concentration` (the limits of the ERV): `check`, `violations`, `largeExposures`. Proved `check_length`, `checkOne_violation_large` and `violation_in_large`.
+
 **Software in the capital ratios** (`SwissLaw.ERV.SoftwareCapital`, ROADMAP 21). Connects `ERV.Software` to `ERV.Capital` over a list of software assets. Proved `deducted_split` (full deduction = 2029 deduction + amount weighted) and `minimum_kept`: since the CET1 regained equals the positions added at 100 %, every requirement of Art. 42 and 42c that was met stays met.
 
 **ERV transitional provisions** (`SwissLaw.ERV.Transitional`, ROADMAP 20). Art. 148f–148i as functions of the date, beside the floor phase-in (Art. 148e, `ERV.OutputFloor`) and Art. 148d (`ERV.Systemic`). Proved `equityWeight_mono`, `equityWeight_le_final` and `all_ended`.
