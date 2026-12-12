@@ -43,7 +43,7 @@
       "inForce": 233
     },
     "GwV-FINMA": {
-      "modelled": 66,
+      "modelled": 92,
       "inForce": 382
     },
     "FINIG": {
@@ -201,9 +201,9 @@
       "mechanicalOnly": 228
     },
     "GwV-FINMA": {
-      "formalized": 66,
+      "formalized": 92,
       "readForFinding": 0,
-      "mechanicalOnly": 316
+      "mechanicalOnly": 290
     },
     "FINIG": {
       "formalized": 55,

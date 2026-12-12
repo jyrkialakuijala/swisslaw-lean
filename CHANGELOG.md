@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**GwV-FINMA thresholds** (`SwissLaw.GwG.Thresholds`, ROADMAP 45). The 29 amounts were found by searching the source for «Franken»; the 2027 text states the same ones.
+
 **PEPs and higher-risk criteria** (`SwissLaw.GwG.RiskCriteria`, ROADMAP 42 and 43). Items 41 (the triggers of Art. 6 GwG) and 44 (termination under Art. 9b GwG, counted in Arbeitstage) were already covered by `GwG.mustClarify` and `GwG.mayTerminate`; ROADMAP now says so.
 
 **Rating-downgrade triggers** (`SwissLaw.LiqV.RatingTriggers`, ROADMAP 40). Reading adopted: a trigger the current rating already reaches is no longer contingent.

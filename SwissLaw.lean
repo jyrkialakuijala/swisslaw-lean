@@ -83,6 +83,7 @@ import SwissLaw.FinfraG.MarketAbuse
 import SwissLaw.GwG.DueDiligence
 import SwissLaw.GwG.Reporting
 import SwissLaw.GwG.RiskCriteria
+import SwissLaw.GwG.Thresholds
 import SwissLaw.KAG.Diversification
 import SwissLaw.KAG.QualifiedInvestors
 import SwissLaw.LiqV.RatingTriggers
