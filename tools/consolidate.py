@@ -90,15 +90,18 @@ def index(root):
     return out
 
 
+LATIN = ["", "bis", "ter", "quater", "quinquies", "sexies", "septies", "octies", "novies", "decies"]
+LATIN_RE = "|".join(sorted(LATIN[1:], key=len, reverse=True))
+
+
 def order_key(eid_tail):
-    """«para_2_bis» → (2, 2): paragraphs and items in their printed order."""
-    m = re.match(r"(?:para|lbl|art)_(\d+)?(?:_?([a-z]+))?$", eid_tail)
-    latin = ["", "bis", "ter", "quater", "quinquies", "sexies", "septies", "octies", "novies", "decies"]
-    if not m:
+    """«para_2_bis» → (2, 1), «lbl_d_bis» and «lbl_dbis» → (d, 1): printed order."""
+    m = re.match(r"(?:para|lbl|art)_(\d+|[a-z])?_?(" + LATIN_RE + r")?$", eid_tail)
+    if not m or not (m.group(1) or m.group(2)):
         return (0, 0, eid_tail)
-    num = int(m.group(1)) if m.group(1) else 0
-    suf = m.group(2) or ""
-    return (num, latin.index(suf) if suf in latin else 50, suf)
+    base = m.group(1) or ""
+    num = int(base) if base.isdigit() else (ord(base) - ord("a") + 1 if base else 0)
+    return (num, LATIN.index(m.group(2) or ""), "")
 
 
 def rebase(elem, old, new):
@@ -208,8 +211,120 @@ def renumber(root, mapping):
                 num.text += ". "
 
 
+SENTENCE = re.compile(r"\b(?:(erster|zweiter|dritter|vierter|fünfter|letzter)\s+Satz"
+                      r"|(1re|2e|3e|4e|5e)\s+phrase|(primo|secondo|terzo|quarto|quinto)\s+periodo)")
+ORDINAL = {"erster": 1, "zweiter": 2, "dritter": 3, "vierter": 4, "fünfter": 5, "letzter": -1,
+           "1re": 1, "2e": 2, "3e": 3, "4e": 4, "5e": 5,
+           "primo": 1, "secondo": 2, "terzo": 3, "quarto": 4, "quinto": 5}
+INTRO = re.compile(r"Einleitungssatz|phrase introductive|frase introduttiva")
+PART = re.compile(r"\b(?:Abs\.|al\.|cpv\.|Bst\.|let\.|lett\.|Ziff\.|ch\.|n\.)|Satz|phrase|periodo"
+                  r"|Einleitungssatz|introductive|introduttiva")
+ABBREV = re.compile(r"(?:Art|Abs|Bst|Ziff|Nr|al|art|let|lett|ch|cpv|n|vgl|bzw|z\.\s?B|ff|lit|Rz|cf|etc)\.$")
+
+
+def text_of(el):
+    """Text of an element without its footnotes."""
+    el = copy.deepcopy(el)
+    for parent in list(el.iter()):
+        for ch in list(parent):
+            if ch.tag == A + "authorialNote":
+                tail = ch.tail
+                parent.remove(ch)
+                if tail:
+                    parent.text = (parent.text or "") + tail
+    return re.sub(r"\s+", " ", "".join(el.itertext())).strip()
+
+
+def sentences(text):
+    """Split at «. X», not after an abbreviation such as «Art.»."""
+    out, start = [], 0
+    for m in re.finditer(r"(?<=[.!?])\s+(?=[A-ZÄÖÜÀ-ÝL«])", text):
+        last = text[start:m.start()].split(" ")[-1].lstrip("(")
+        if ABBREV.fullmatch(last):
+            continue
+        out.append(text[start:m.start()])
+        start = m.end()
+    out.append(text[start:])
+    return out
+
+
+def set_text(p, text):
+    for ch in list(p):
+        p.remove(ch)
+    p.text = text
+
+
+def replace_sentence(target, quoted, n):
+    """«Art. 115 Abs. 3 dritter Satz»: the quoted «... X.» replaces the n-th sentence."""
+    p_old = target.find(f".//{A}content/{A}p")
+    new = re.sub(r"^\s*(?:\.\.\.|…)\s*", "", text_of(quoted.find(f".//{A}content")))
+    ss = sentences(text_of(p_old))
+    i = n - 1 if n > 0 else len(ss) - 1
+    if i >= len(ss):
+        ss.append(new)
+    else:
+        ss[i] = new
+    set_text(p_old, " ".join(ss))
+
+
+def replace_intro(target, quoted):
+    """«Art. 17c Abs. 5 Einleitungssatz»: only the sentence before the list changes."""
+    new = text_of(quoted.find(f".//{A}content"))
+    intro = target.find(f".//{A}listIntroduction")
+    if intro is None:
+        set_text(target.find(f".//{A}content/{A}p"), new)
+    else:
+        set_text(intro, new)
+
+
+def number_single_paragraph(art):
+    """An article with one unnumbered paragraph that gets a second: the first becomes 1."""
+    single = [c for c in art if c.tag == A + "paragraph" and c.get("eId", "").endswith("/para")]
+    if single:
+        p = single[0]
+        rebase(p, p.get("eId"), p.get("eId") + "_1")
+        num = ET.Element(A + "num")
+        num.text = "1"
+        p.insert(0, num)
+
+
+def whole_article(root, mod, art_id, ref):
+    """«Art. 42b Privilegierter Betrag»: the quoted paragraphs are the whole article; the
+    heading is in the reference, the basis line in a first unnumbered paragraph."""
+    ix = index(root)
+    m = re.match(r"\s*Art\.\s*\d+\s*(?:" + LATIN_RE + r"|[a-z])?(?![a-z])\s*(.*)$", ref)
+    heading = m.group(1).strip() if m else ""
+    old = ix.get(art_id, (None, None))[0]
+    art = ET.Element(A + "article", {"eId": art_id})
+    if old is not None and old.find(A + "num") is not None:
+        art.append(copy.deepcopy(old.find(A + "num")))
+    else:
+        num = ET.SubElement(art, A + "num")
+        mm = re.match(r"art_(\d+)(?:_(\w+))?$", art_id)
+        num.text = f"Art. {mm.group(1)}"
+        if mm.group(2):
+            ET.SubElement(num, A + "sup").text = mm.group(2)
+    if heading:
+        ET.SubElement(art, A + "heading").text = heading
+    mod_id = mod.get("eId")
+    for q in mod.find(A + "quotedStructure"):
+        q = copy.deepcopy(q)
+        sub = q.find(f".//{A}subheading")
+        if q.find(A + "num") is None and sub is not None:
+            art.append(sub)
+            continue
+        rebase(q, mod_id, art_id)
+        art.append(q)
+    insert_article(root, art)
+
+
 def apply_mod(root, mod):
     """Merge one `mod` of an amending act into the act."""
+    ref = text_of(mod.find(A + "ref"))
+    if not PART.search(re.sub(r"^\s*Art\.\s*\S+", "", ref)) and not any(
+            q.tag == A + "article" for q in mod.find(A + "quotedStructure")):
+        whole_article(root, mod, article_of(mod), ref)
+        return
     mod_id = mod.get("eId")
     qs = mod.find(A + "quotedStructure")
     arts = [q for q in qs if q.tag == A + "article"]
@@ -229,11 +344,22 @@ def apply_mod(root, mod):
     if art_id not in ix:
         raise RuntimeError(f"{art_id} is not in the base version")
     art = ix[art_id][0]
+    sentence = SENTENCE.search(ref)
     for q in list(qs):
         q = copy.deepcopy(q)
         rebase(q, mod_id, art_id)
+        target = ix.get(q.get("eId"))
+        if sentence and target is not None:
+            replace_sentence(target[0], q, ORDINAL[next(g for g in sentence.groups() if g)])
+            continue
+        if INTRO.search(ref) and target is not None:
+            replace_intro(target[0], q)
+            continue
         if repealed(q):
             mark_repealed(q)
+        if q.tag == A + "paragraph" and target is None and q.find(A + "num") is not None:
+            number_single_paragraph(art)
+            ix = index(root)
         target = ix.get(q.get("eId"))
         items = q.findall(f".//{A}item")
         if target is not None and items and len(items) < len(target[0].findall(f".//{A}item")):

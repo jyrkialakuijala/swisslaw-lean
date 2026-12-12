@@ -1,0 +1,13 @@
+{
+ "about": "Amendments whose result Fedlex has published, rebuilt by tools/consolidate.py from the version before and compared with the published text (tools/builder_test.py). Each mod listed comes into force on the target date.",
+ "cases": [
+  {"act": "ERV", "base": "", "target": "2027-01-01", "as": "2026/207",
+   "mods": ["mod_u1", "mod_u4", "mod_u5", "mod_u6", "mod_u7", "mod_u8"]},
+  {"act": "LiqV", "base": "", "target": "2027-01-01", "as": "2026/207",
+   "mods": ["annex_u1/lvl_u1/lvl_2/mod_u4", "annex_u1/lvl_u1/lvl_2/mod_u5", "annex_u1/lvl_u1/lvl_2/mod_u6",
+            "annex_u1/lvl_u1/lvl_2/mod_u7", "annex_u1/lvl_u1/lvl_2/mod_u8", "annex_u1/lvl_u1/lvl_2/mod_u9",
+            "annex_u1/lvl_u1/lvl_2/mod_u10", "annex_u1/lvl_u1/lvl_2/mod_u11"]},
+  {"act": "BankV", "base": "", "target": "2027-01-01", "as": "2026/207",
+   "mods": ["annex_u1/lvl_u1/lvl_1/mod_u1", "annex_u1/lvl_u1/lvl_1/mod_u2"]}
+ ]
+}

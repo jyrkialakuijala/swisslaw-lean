@@ -677,6 +677,14 @@ provisions and with Art. 41 from the version before 2024. The data and the
 generated modules say so. `tools/fetch.py --upcoming` asks Fedlex each time and
 reports when the published version can replace the built one.
 
+The builder is tested against amendments whose result Fedlex has published
+(`tools/builder_test.py`, `data/builder-tests.json`): the ERV, LiqV and BankV of
+2027, rebuilt from the versions before and AS 2026 207 in three languages, agree
+with the published text in 249 of 253 provisions. The four others are one
+editorial change the amendment does not quote: when LiqV Art. 15a Abs. 1 Bst.
+dbis was inserted, the consolidation dropped «sowie» (Italian «nonché») at the
+end of Bst. d. The differences are recorded in `results/builder-tests.json`.
+
 Once a week a scheduled job (`.github/workflows/fedlex-watch.yml`) runs
 `tools/watch_fedlex.py`, which asks Fedlex for the versions of every act and
 opens an issue (or updates the open one) when a version in force is newer than

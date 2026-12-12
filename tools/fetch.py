@@ -105,8 +105,9 @@ def main(argv):
                 if act["abbrev"] in built:
                     # Built until Fedlex publishes it: ask again each time.
                     if xml_urls(act, v):
-                        print(f"fetch: {act['abbrev']} {v}: Fedlex now publishes this version; remove it from "
-                              f"`built` in tools/upcoming.json and fetch it (--force)", file=sys.stderr)
+                        print(f"fetch: {act['abbrev']} {v}: Fedlex now publishes this version; add its build to "
+                              f"data/builder-tests.json (tools/builder_test.py compares the two), then remove it "
+                              f"from `built` in tools/upcoming.json and fetch it (--force)", file=sys.stderr)
                         stale.append(act["abbrev"])
                     to_build.add((act["abbrev"], v))
                     continue

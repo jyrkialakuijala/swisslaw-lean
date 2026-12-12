@@ -9,6 +9,7 @@ python3 -I tools/fetch.py --lang FRA   # French, for the language comparison
 python3 -I tools/fetch.py --lang ITA   # Italian
 python3 -I tools/fetch.py --history 3  # the three previous versions of each act
 python3 -I tools/watch_fedlex.py       # versions on Fedlex the project does not use yet (exit 1 if any)
+python3 -I tools/builder_test.py       # the consolidation builder against published versions
 python3 -I tools/fetch.py --upcoming   # the versions of each step of tools/upcoming.json; fails if an act is out of date;
                                        # builds those Fedlex has no text of yet (tools/consolidate.py)
 python3 -I tools/fetch_finma.py        # FINMA's circulars (PDF) -> .cache/finma/, untracked
