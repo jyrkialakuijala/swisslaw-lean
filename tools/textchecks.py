@@ -2,6 +2,7 @@
 """General checks of the source texts in German, French and Italian.
 
   python3 -I tools/textchecks.py        (report; tools/findings.py imports it)
+  python3 -I tools/textchecks.py --pdf  (also compare the typography with the official PDFs)
 
 HazardAnalysis.md: the earlier checks searched for listed defects (outdated
 terms, deadlines, numbering gaps) and compared the language versions only by
@@ -18,6 +19,16 @@ all three languages, whether formalized or not:
   quoting the deciding words of both. Where only one version cites a number,
   it is usually phrasing, and is a flag for reading;
 * percentages and franc amounts compared in the same way;
+* hyphens left from a line break inside a German word («Risi-kokontrolle»,
+  «Wertpapierfinanzierungs-vehikeln»), in articles and annexes, in force and
+  from 2027: the joined word is written elsewhere in the texts, or the hyphen
+  stands before a lowercase tail that ends other compounds («Spar-gelder»).
+  English loans («Bail-in», «Risk-based») and «nicht-» compounds are exempt.
+  Participles split by a space («fällig werden den Beträge») are found by a
+  narrow pattern: a general one flags mostly correct German («werden den
+  einzelnen Konsorten»). `--pdf` compares each form with the official PDF and
+  records whether the print has it mid-line (the official text is wrong) or
+  only at a line end (data/typography-pdf.json);
 * the bound of an amount: where both versions state the same amount and one
   bounds it from above («höchstens jedoch 20 Millionen Franken») and the other
   from below («ma almeno 20 milioni di franchi»), the difference is a finding.
@@ -231,6 +242,155 @@ def compare(ab, de, other, lang):
     return findings, flags
 
 
+# ---------------------------------------------------------------------------
+# Typography (German): hyphens left over from line breaks, and split words.
+# These read the annexes as well as the articles, of the version in force and
+# of the versions of 2027.
+
+# Hyphenated forms that are correct: English loans, «nicht-» compounds and
+# «öffentlich-rechtlich».
+NOT_RESIDUE_LEFT = {"nicht", "non", "öffentlich", "internal", "external"}
+ENGLISH_TAIL = {"on", "in", "out", "up", "down", "off", "to", "by", "of", "at", "the", "and", "based", "plus"}
+HYPHEN = re.compile(r"\b([A-ZÄÖÜa-zäöü][a-zäöüß]{2,})-([a-zäöü][a-zäöüß]+)\b")
+# Participles split by a space: «innert 30 Kalendertagen fällig werden den Beträge».
+SPLIT = re.compile(r"\b(fällig|wirksam|anwendbar|ausstehend) (werden) (den|der|des|dem|de) (?=[A-ZÄÖÜ])")
+PDF_VERDICTS = ROOT / "data" / "typography-pdf.json"
+
+
+def german_docs():
+    """(act, version, site, words) of every in-force subdivision and annex, German,
+    in force («now») and in the versions of 2027."""
+    import annex_refs
+    out = []
+    for a in acts():
+        ab = a["abbrev"]
+        for p in [g.CACHE / f"{ab}.xml"] + sorted(g.CACHE.glob(f"{ab}@2027-*.xml")):
+            if not p.exists():
+                continue
+            ver = p.stem.split("@")[1] if "@" in p.stem else "now"
+            for art in g.parse_act(p):
+                if art.status == "inForce":
+                    out += [(ab, ver, site(art.id, path), words) for path, words, _ in art.texts]
+            out += [(ab, ver, k, s) for k, s in annex_refs.annex_texts(p)]
+    return out
+
+
+def typography_candidates(docs):
+    """{(act, site, form, joined, kind): sorted versions}."""
+    vocab = collections.Counter(w.lower() for d in docs for w in re.findall(r"\w+", d[3]))
+    suffixes = {w[i:] for w in vocab if len(w) > 8 for i in range(3, len(w) - 4)}
+    out = collections.defaultdict(set)
+    for ab, ver, st, words in docs:
+        for m in HYPHEN.finditer(words):
+            left, right = m.group(1), m.group(2)
+            if left.lower() in NOT_RESIDUE_LEFT or right in ENGLISH_TAIL:
+                continue
+            joined = (left + right).lower()
+            # The joined word is written elsewhere, or (a noun) the tail ends other compounds.
+            if vocab[joined] or (left[0].isupper() and len(right) >= 5 and right in suffixes):
+                out[(ab, st, m.group(0), left + right, "hyphen")].add(ver)
+        for m in SPLIT.finditer(words):
+            out[(ab, st, m.group(0).strip(), f"{m.group(1)} {m.group(2)}{m.group(3)}", "split")].add(ver)
+    return {k: sorted(v) for k, v in out.items()}
+
+
+def source_date(ab):
+    """The date of the version in force, from the name of its source text."""
+    for p in sorted((ROOT / "sources").glob(f"SR-*-{ab}-de-*.txt")):
+        d = p.stem.rsplit("-", 1)[1]
+        return f"{d[:4]}-{d[4:6]}-{d[6:]}"
+    return None
+
+
+def flexible(s):
+    """A pattern for s that also matches it hyphenated at a line end of the PDF
+    («vehi- keln», whitespace collapsed)."""
+    return "(?:- )?".join(re.escape(c) for c in s)
+
+
+_PDF_TEXT = {}
+
+
+def pdf_text(ab, version):
+    import subprocess
+    import fetch
+    if (ab, version) not in _PDF_TEXT:
+        act = next(a for a in acts() if a["abbrev"] == ab)
+        raw = subprocess.run(["pdftotext", str(fetch.fetch_pdf(act, version)), "-"],
+                             capture_output=True, text=True, check=True).stdout
+        _PDF_TEXT[(ab, version)] = re.sub(r"\s+", " ", raw)
+    return _PDF_TEXT[(ab, version)]
+
+
+def pdf_verdict(ab, version, form, kind, before, after):
+    """How the official PDF prints the form, found by the words around it:
+    «mid-line» (the official text has it), «line-break» (the hyphen stands at a
+    line end, where it reads as the print's own hyphenation), «whole» (the PDF
+    writes the word whole) or «absent» (not located)."""
+    text = pdf_text(ab, version)
+    if kind == "hyphen":
+        left, right = form.split("-", 1)
+        shapes = {"mid-line": flexible(left) + "-" + flexible(right),
+                  "line-break": flexible(left) + "- " + flexible(right),
+                  "whole": flexible(left + right)}
+    else:
+        w = form.split()
+        shapes = {"mid-line": r"\s".join(map(flexible, w)), "whole": flexible(w[0]) + " " + flexible(w[1] + w[2])}
+    # Closest context first: two words either side, then one, then none.
+    for n in (2, 1, 0):
+        # Between words: punctuation, brackets, footnote numbers.
+        pre = "".join(flexible(x) + r"[^\wäöüÄÖÜß]{0,3}\d{0,3}[^\wäöüÄÖÜß]{0,3} " for x in before[len(before) - n:])
+        post = "".join(r"[^\wäöüÄÖÜß]{0,3} [^\wäöüÄÖÜß]{0,2}" + flexible(x) for x in after[:n])
+        for verdict, shape in shapes.items():
+            # Without context the joined word proves nothing: it is written elsewhere.
+            if (n or verdict != "whole") and re.search(pre + shape + post, text):
+                return verdict
+    return "absent"
+
+
+def refresh_pdf_verdicts(docs):
+    """Fetch the PDFs and record the verdicts in data/typography-pdf.json."""
+    out = {}
+    for (ab, st, form, joined, kind), vers in sorted(typography_candidates(docs).items()):
+        words = next(d[3] for d in docs if d[0] == ab and d[2] == st and form in d[3])
+        i = words.index(form)
+        before = re.findall(r"[\wäöüÄÖÜß]+", words[:i])[-2:]
+        after = re.findall(r"[\wäöüÄÖÜß]+", words[i + len(form):])[:2]
+        for ver in vers:
+            date = source_date(ab) if ver == "now" else ver
+            if date:
+                out[f"{ab}|{date}|{form}"] = pdf_verdict(ab, date, form, kind, before, after)
+    PDF_VERDICTS.write_text(json.dumps(out, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    return out
+
+
+PDF_SAYS = {"mid-line": "the official PDF prints it so",
+            "line-break": "the official PDF has the hyphen only at the end of a line, where it reads as "
+                          "the print's own hyphenation, so the XML probably took it over",
+            "across lines": "the official PDF prints it so, across a line break",
+            "whole": "the official PDF writes the word whole, so the hyphen came in with the XML",
+            "absent": "the form could not be located in the text of the official PDF"}
+
+
+def typography(docs=None, verdicts=None):
+    docs = german_docs() if docs is None else docs
+    if verdicts is None:
+        verdicts = json.loads(PDF_VERDICTS.read_text()) if PDF_VERDICTS.exists() else {}
+    out = []
+    for (ab, st, form, joined, kind), vers in sorted(typography_candidates(docs).items()):
+        where = " and ".join("in force" if v == "now" else f"from {v}" for v in vers)
+        pdf = sorted({verdicts.get(f"{ab}|{source_date(ab) if v == 'now' else v}|{form}") for v in vers} - {None})
+        said = "; ".join(PDF_SAYS[p] for p in pdf) if pdf else "not compared with the PDF"
+        art, _, path = st.partition("/")
+        cit = st if st.startswith("Anhang") else cite(art, path)
+        what = (f"«{form}» keeps a hyphen inside the word «{joined}»" if kind == "hyphen"
+                else f"«{form}» splits the participle «{joined}»")
+        out.append({"id": f"{ab}-{st.replace(' ', '')}-DE-{kind}-{joined.replace(' ', '')}",
+                    "family": "wording", "basis": "mechanical", "act": ab, "site": st,
+                    "summary": f"{ab} {cit} ({where}): {what}; {said}."})
+    return out
+
+
 def run():
     findings, flags = [], []
     for a in acts():
@@ -243,10 +403,14 @@ def run():
                 f, fl = compare(ab, t["DE"], t[lang], lang)
                 findings += f
                 flags += fl
+    findings += typography()
     return findings, flags
 
 
 def main():
+    if "--pdf" in sys.argv:
+        v = refresh_pdf_verdicts(german_docs())
+        print(f"textchecks: {len(v)} PDF comparisons ({collections.Counter(v.values())})")
     findings, flags = run()
     with open(ROOT / "results" / "language-checks.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, ["act", "language", "site", "check", "german", "other"])

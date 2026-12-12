@@ -151,7 +151,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 122 | LiqV Anhang 2 Ziff. 3: no line for secured funding backed by category 1 or 2a assets with counterparties other than the SNB — **done** (no gap: Art. 15e unwinds; but LiqV Art. 16 Abs. 4 and LiqV-FINMA Anhang 1 disagree on central bank funding, finding LiqV-Anhang2-3.1-3.4-snb) | S |
 | 123 | LiqV Anhang 2 Ziff. 14.1: whether the rate applies to the commitments or to the difference — **done** (all-or-nothing on the commitments, as written; `LiqV.Lcr.rollover_gap`) | S |
 | 124 | RVV-FINMA Art. 19 Abs. 4 Bst. b says «korrigierten Kernkapitals» where the rest of the article says «korrigierten anrechenbaren Kernkapitals» — **done** (finding RVV-FINMA-19-4-b-anrechenbar; `abs4_one_base`, `abs4_two_bases`) | S |
-| 125 | Spacing and hyphenation in the 2027 annexes («fällig werden den», «Wertpapierfinanzierungs-vehikeln»), checked against the official PDF | S |
+| 125 | Spacing and hyphenation in the 2027 annexes («fällig werden den», «Wertpapierfinanzierungs-vehikeln»), checked against the official PDF — **done** (`tools/textchecks.py --pdf`; both LiqV forms are in the official PDF) | S |
 | 126 | Thresholds stated inconsistently («weniger als», «bis», «höchstens») for the same quantity across acts | M |
 | 127 | Amounts and percentages compared across German, French and Italian — **done** (`tools/textchecks.py`, with cited articles; dates still open) | M |
 | 128 | Ordinances of 2027 that still cite repealed circulars | S |

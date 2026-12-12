@@ -226,7 +226,12 @@ analysis».
    so the sentences must be aligned before that check can mean anything.
 2. **General checks of the text.** Doubled words and impossible dates now run
    over every provision in all three languages. They found the four known
-   doubled words. Unbalanced brackets and quotation marks are still to do.
+   doubled words. Hyphens left from line breaks and split participles now run
+   over the German articles and annexes, in force and from 2027, and each
+   form is compared with the official PDF: 28 hyphens and one split word, 5
+   of them in the print too, 13 written whole there (so the XML is wrong), 8
+   at a line end of the print, 3 not located. Unbalanced
+   brackets and quotation marks are still to do.
 3. **Benchmark** (`data/benchmark/cases.json`, `tools/check_benchmark.py`, in
    CI). It holds 12 cases to report and 4 to stay silent on, among them «dem
    dem» and «en en», which the languages allow. The record before these

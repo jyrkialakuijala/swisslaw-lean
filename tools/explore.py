@@ -48,6 +48,11 @@ DETECTORS = {
                 "version another, in the same subdivision (tools/textchecks.py).",
     "bound": "Bounds differ across languages: the same amount is a maximum in one version and a minimum in "
              "the other («höchstens» against «almeno») (tools/textchecks.py).",
+    "hyphen": "Hyphen left from a line break: a German word keeps a hyphen before a lowercase tail, and the "
+              "joined word is written elsewhere in the texts; the official PDF tells whether the print has it "
+              "(tools/textchecks.py).",
+    "split": "Split participle: a space divides a participle («fällig werden den Beträge»); the official PDF "
+             "tells whether the print has it (tools/textchecks.py).",
     "quantity": "Amounts differ across languages: a percentage or a sum in francs in one version is another "
                 "in the other version, in the same subdivision (tools/textchecks.py).",
 }
@@ -85,7 +90,7 @@ def mark(lines, art, path):
             para, letter, num = m.group(1), None, None
         elif (m := LETTER.match(line)):
             letter, num = m.group(1), None
-        elif (m := NUMBER.match(line)) and letter:
+        elif (m := NUMBER.match(line)) and (letter or para is None):  # also items directly under the article
             num = m.group(1)
         else:
             num = None if not line[:1].isdigit() else num
