@@ -854,6 +854,14 @@
   "review": "not reviewed"
  },
  {
+  "module": "SwissLaw.LiqV.RetailAllocation",
+  "declaration": "(section: The deposit-insurance cap allocated across clients — LiqV-FI)",
+  "line": 16,
+  "provisions": [],
+  "reading": "Reading adopted: within each of the two buckets the text sets no order between clients; the clients are taken in the order given. The wholesale bucket of Abs. 3 Bst. b is not part of the retail lines.",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.LiqV.StableDeposits",
   "declaration": "SwissLaw.LiqV.StableDeposits.Deposit.stable",
   "line": 64,

@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Insurance cap across clients** (`SwissLaw.LiqV.RetailAllocation`, ROADMAP 36). Computes what `Lcr.retailLines` took as the input `withinCap`. Reading adopted: within each bucket, clients in the order given (the text sets none).
+
 **HQLA categories** (`SwissLaw.LiqV.Hqla`, ROADMAP 35). `level` decides the category of an asset; `value` applies the haircuts of Art. 15b Abs. 4 and 6. The 2027 text (Art. 15a Abs. 1 Bst. dbis, Abs. 2bis) is modelled ahead of 1 January 2027 behind `v2027`; proved `widening_2027`. The FINMA's designation of 2b assets and the requirements of Art. 15d are inputs.
 
 **The LCR in foreign currencies** (`SwissLaw.LiqV.ForeignCurrency`, ROADMAP 34). New logic finding `LiqV-FINMA-32-4-negative` on the LiqV-FINMA in force from 1 January 2027: Art. 32 Abs. 4 excludes a currency's assets from the LCR in francs when its LCR is «negativ». Without the inflow cap (LiqV Art. 17a Abs. 2) that happens only when inflows exceed outflows, so the rule never catches a currency short of liquidity. Second reading in data/verify/. `tools/explore.py` now finds the source of a finding on an act not yet in force in `sources/upcoming/`.
