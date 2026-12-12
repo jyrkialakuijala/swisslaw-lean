@@ -71,7 +71,7 @@ views. The plan that follows it is [ROADMAP.md](ROADMAP.md). Each item is marked
 | 59 | Time limits | done (`Time.lean`) |
 | 60 | Thresholds as parameters | done for the figures the modules use: `SwissLaw.Params` registers 22 ordinance figures with act, site and quoted source, and proves each tied to the module that applies it; the GwV-FINMA thresholds are in `GwG.Thresholds`, the ERV, LiqV and OffV tables are generated from the sources. The cantonal holidays and the Werktag reading are parameters |
 | 61 | Inclusion across acts | done (institutional ⊆ professional ⊆ qualified, and the two gaps) |
-| 62 | Delegation bounds | partial. Every delegation norm an ordinance names is proved to exist. No numeric bound (an ordinance figure within what its act allows) is proved yet |
+| 62 | Delegation bounds | done for the figures both levels state: `SwissLaw.DelegationBounds` proves the BankV sandbox under the BankG fintech cap, the KKV fund-unit limit within KAG Art. 59, the FINIV security equal to the FINIG minimum capital, and records one figure not within: FINIV Art. 31 Abs. 2 lets insurance stand in for half of the own funds FINIG Art. 23 Abs. 2 requires. Every delegation norm an ordinance names is proved to exist |
 | 63 | Monotonicity | done, across all models |
 | 64 | Totality | done by construction: segments and categories are functions, so every client has exactly one |
 | 65 | Worked cases | done (invented parties) |

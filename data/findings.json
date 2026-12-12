@@ -485,5 +485,14 @@
   "site": "99/2",
   "theorem": "FinfraG.RollingThreshold.dip_restarts_clock",
   "summary": "Art. 99 Abs. 2 ends small status «nach vier Monaten ab dem Zeitpunkt des Übersteigens», but Abs. 1 makes a counterparty small again on any day its 30-day average is below the threshold. One such day restarts the four months, so a counterparty that dips below just before each four-month mark can stay small indefinitely while above the threshold almost all the time. Art. 98 Abs. 2 has the same structure for non-financial counterparties."
+ },
+ {
+  "id": "FINIV-31-2-half",
+  "family": "logic",
+  "basis": "proved",
+  "act": "FINIV",
+  "site": "31/2",
+  "theorem": "DelegationBounds.insurance_below_statutory_floor",
+  "summary": "FINIG Art. 23 Abs. 2 requires that «Die Eigenmittel müssen stets mindestens einen Viertel der Fixkosten der letzten Jahresrechnung, bis höchstens 10 Millionen Franken betragen». FINIV Art. 31 Abs. 2 lets professional liability insurance count towards half of the own funds. A portfolio manager with own funds of one eighth of fixed costs and a matching policy meets the ordinance but not the act. Art. 22 Abs. 2 FINIG (insurance as a security) and Art. 23 are separate requirements in the act; the ordinance merges them."
  }
 ]

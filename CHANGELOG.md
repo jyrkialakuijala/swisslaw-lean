@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Delegation bounds** (`SwissLaw.DelegationBounds`, ROADMAP 64, open item 62). Three ordinance figures proved within their acts; finding FINIV-31-2-half: liability insurance under FINIV Art. 31 Abs. 2 lets own funds fall to half the statutory quarter of fixed costs.
+
 **Ordinance figures as parameters** (`SwissLaw.Params`, ROADMAP 63, open item 60). A change of any registered figure now breaks the register entry, its tie theorem and the quote check together.
 
 **FINMA fee schedule** (`SwissLaw.FINMAG.FeeSchedule`, ROADMAP 62). The Anhang is generated from the source text; proved every range proper, the item numbers distinct, and that 50 million of balance sheet puts a central counterparty in the upper band but an exchange in the middle one.

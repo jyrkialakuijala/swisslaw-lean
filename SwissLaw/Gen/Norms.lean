@@ -976,9 +976,9 @@ def BankG : List ArticleNorms := [
       { path := "b", kind := .effect, quote := "gewerbsmässig Publikumseinlagen bis zu 100 Millionen Franken oder vom Bundesrat bezeichnete kryptobasierte Vermögenswerte entgegennimmt oder sich öffentlich dafür empfiehlt und diese …", modelled := true, models := ["SwissLaw.BankG.Licence"] },
       { path := "c", kind := .effect, quote := "sich in erheblichem Umfang bei mehreren nicht massgebend an ihm beteiligten Banken refinanziert, um damit auf eigene Rechnung eine unbestimmte Zahl von Personen oder Unternehmen, mit denen er keine …", modelled := true, models := ["SwissLaw.BankG.Licence"] }] },
   { art := "1b", norms := [
-      { path := "1", kind := .effect, quote := "Die Bestimmungen dieses Gesetzes finden sinngemäss Anwendung auf Personen, die hauptsächlich im Finanzbereich tätig sind und:", modelled := true, models := ["SwissLaw.BankG.Licence"] },
-      { path := "1/a", kind := .effect, quote := "gewerbsmässig Publikumseinlagen von bis zu 100 Millionen Franken oder vom Bundesrat bezeichnete kryptobasierte Vermögenswerte entgegennehmen oder sich öffentlich dafür empfehlen; und", modelled := true, models := ["SwissLaw.BankG.Licence"] },
-      { path := "1/b", kind := .effect, quote := "diese Publikumseinlagen oder Vermögenswerte weder anlegen noch verzinsen.", modelled := true, models := ["SwissLaw.BankG.Licence"] },
+      { path := "1", kind := .effect, quote := "Die Bestimmungen dieses Gesetzes finden sinngemäss Anwendung auf Personen, die hauptsächlich im Finanzbereich tätig sind und:", modelled := true, models := ["SwissLaw.BankG.Licence", "SwissLaw.DelegationBounds"] },
+      { path := "1/a", kind := .effect, quote := "gewerbsmässig Publikumseinlagen von bis zu 100 Millionen Franken oder vom Bundesrat bezeichnete kryptobasierte Vermögenswerte entgegennehmen oder sich öffentlich dafür empfehlen; und", modelled := true, models := ["SwissLaw.BankG.Licence", "SwissLaw.DelegationBounds"] },
+      { path := "1/b", kind := .effect, quote := "diese Publikumseinlagen oder Vermögenswerte weder anlegen noch verzinsen.", modelled := true, models := ["SwissLaw.BankG.Licence", "SwissLaw.DelegationBounds"] },
       { path := "2", kind := .power, quote := "Der Bundesrat kann den Betrag nach Absatz 1 unter Berücksichtigung der Wettbewerbs- und Innovationsfähigkeit des Finanzplatzes Schweiz anpassen.", modelled := false, models := [] },
       { path := "3", kind := .duty, quote := "Personen nach Absatz 1 müssen insbesondere:", modelled := false, models := [] },
       { path := "3/a", kind := .duty, quote := "ihren Geschäftskreis genau umschreiben und eine ihrer Geschäftstätigkeit entsprechende Verwaltungsorganisation vorsehen;", modelled := false, models := [] },
@@ -1256,12 +1256,12 @@ def BankV : List ArticleNorms := [
       { path := "1", kind := .effect, quote := "Gewerbsmässig im Sinne des BankG handelt, wer:", modelled := true, models := ["SwissLaw.BankG.Licence"] },
       { path := "1/a", kind := .effect, quote := "dauernd mehr als 20 Publikumseinlagen oder sammelverwahrte kryptobasierte Vermögenswerte entgegennimmt; oder", modelled := true, models := ["SwissLaw.BankG.Licence"] },
       { path := "1/b", kind := .effect, quote := "sich öffentlich zur Entgegennahme von Publikumseinlagen oder sammelverwahrten kryptobasierten Vermögenswerten empfiehlt, selbst wenn in der Folge weniger als 20 Publikumseinlagen oder kryptobasierte …", modelled := true, models := ["SwissLaw.BankG.Licence"] },
-      { path := "2", kind := .effect, quote := "Nicht gewerbsmässig im Sinne des BankG handelt, wer dauernd mehr als 20 Publikumseinlagen oder sammelverwahrte kryptobasierte Vermögenswerte entgegennimmt oder sich öffentlich dafür empfiehlt, wenn …", modelled := true, models := ["SwissLaw.BankG.Licence"] },
-      { path := "2/a", kind := .effect, quote := "Publikumseinlagen oder sammelverwahrte kryptobasierte Vermögenswerte von gesamthaft höchstens 1 Million Franken entgegennimmt;", modelled := true, models := ["SwissLaw.BankG.Licence"] },
-      { path := "2/b", kind := .effect, quote := "kein Zinsdifferenzgeschäft betreibt; und", modelled := true, models := ["SwissLaw.BankG.Licence"] },
-      { path := "2/c", kind := .duty, quote := "die Einlegerinnen und Einleger, bevor sie die Einlage tätigen, schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, darüber informiert, dass:", modelled := true, models := ["SwissLaw.BankG.Licence"] },
-      { path := "2/c/1", kind := .duty, quote := "er von der FINMA nicht beaufsichtigt wird, und", modelled := true, models := ["SwissLaw.BankG.Licence"] },
-      { path := "2/c/2", kind := .duty, quote := "die Einlage nicht von der Einlagensicherung erfasst wird.", modelled := true, models := ["SwissLaw.BankG.Licence"] },
+      { path := "2", kind := .effect, quote := "Nicht gewerbsmässig im Sinne des BankG handelt, wer dauernd mehr als 20 Publikumseinlagen oder sammelverwahrte kryptobasierte Vermögenswerte entgegennimmt oder sich öffentlich dafür empfiehlt, wenn …", modelled := true, models := ["SwissLaw.BankG.Licence", "SwissLaw.DelegationBounds"] },
+      { path := "2/a", kind := .effect, quote := "Publikumseinlagen oder sammelverwahrte kryptobasierte Vermögenswerte von gesamthaft höchstens 1 Million Franken entgegennimmt;", modelled := true, models := ["SwissLaw.BankG.Licence", "SwissLaw.DelegationBounds"] },
+      { path := "2/b", kind := .effect, quote := "kein Zinsdifferenzgeschäft betreibt; und", modelled := true, models := ["SwissLaw.BankG.Licence", "SwissLaw.DelegationBounds"] },
+      { path := "2/c", kind := .duty, quote := "die Einlegerinnen und Einleger, bevor sie die Einlage tätigen, schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, darüber informiert, dass:", modelled := true, models := ["SwissLaw.BankG.Licence", "SwissLaw.DelegationBounds"] },
+      { path := "2/c/1", kind := .duty, quote := "er von der FINMA nicht beaufsichtigt wird, und", modelled := true, models := ["SwissLaw.BankG.Licence", "SwissLaw.DelegationBounds"] },
+      { path := "2/c/2", kind := .duty, quote := "die Einlage nicht von der Einlagensicherung erfasst wird.", modelled := true, models := ["SwissLaw.BankG.Licence", "SwissLaw.DelegationBounds"] },
       { path := "4", kind := .power, quote := "Wird der Schwellenwert nach Absatz 2 Buchstabe a überschritten, so muss dies innerhalb von 10 Tagen der FINMA gemeldet und ihr innerhalb von 30 Tagen ein Bewilligungsgesuch nach den Vorschriften des …", modelled := true, models := ["SwissLaw.BankG.Licence"] }] },
   { art := "10", norms := [
       { path := "", kind := .duty, quote := "Die Bank muss tatsächlich von der Schweiz aus geleitet werden. Vorbehalten bleiben allgemeine Weisungen und Entscheide im Rahmen der Konzernüberwachung, sofern die Bank Teil einer im Finanzbereich …", modelled := true, models := ["SwissLaw.BankG.LicenceConditions"] }] },
@@ -2471,12 +2471,12 @@ def FINIG : List ArticleNorms := [
       { path := "2", kind := .permission, quote := "Die Geschäftsführung kann aus nur einer qualifizierten Person bestehen, wenn nachgewiesen wird, dass die ordnungsgemässe Fortführung des Geschäftsbetriebs gewährleistet ist.", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
       { path := "3", kind := .power, quote := "Eine Person ist für die Geschäftsführung qualifiziert, wenn sie über eine der Tätigkeit des Vermögensverwalters oder Trustees angemessene Ausbildung und im Zeitpunkt der Übernahme der …", modelled := false, models := [] }] },
   { art := "22", norms := [
-      { path := "1", kind := .duty, quote := "Das Mindestkapital von Vermögensverwaltern und Trustees muss 100 000 Franken betragen und bar einbezahlt sein. Es ist dauernd einzuhalten.", modelled := true, models := ["SwissLaw.FINIG.Capital"] },
+      { path := "1", kind := .duty, quote := "Das Mindestkapital von Vermögensverwaltern und Trustees muss 100 000 Franken betragen und bar einbezahlt sein. Es ist dauernd einzuhalten.", modelled := true, models := ["SwissLaw.DelegationBounds", "SwissLaw.FINIG.Capital"] },
       { path := "2", kind := .duty, quote := "Die Vermögensverwalter und Trustees müssen überdies über angemessene Sicherheiten verfügen oder eine Berufshaftpflichtversicherung abschliessen.", modelled := true, models := ["SwissLaw.FINIG.Capital", "SwissLaw.FINIG.PortfolioManagers"] },
       { path := "3", kind := .effect, quote := "Der Bundesrat legt die Mindestbeträge für die Sicherheiten und die Versicherungssumme der Berufshaftpflichtversicherung fest.", modelled := false, models := [] }] },
   { art := "23", norms := [
       { path := "1", kind := .duty, quote := "Vermögensverwalter und Trustees haben über angemessene Eigenmittel zu verfügen.", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
-      { path := "2", kind := .duty, quote := "Die Eigenmittel müssen stets mindestens einen Viertel der Fixkosten der letzten Jahresrechnung, bis höchstens 10 Millionen Franken betragen.", modelled := true, models := ["SwissLaw.FINIG.Capital", "SwissLaw.FINIG.PortfolioManagers"] }] },
+      { path := "2", kind := .duty, quote := "Die Eigenmittel müssen stets mindestens einen Viertel der Fixkosten der letzten Jahresrechnung, bis höchstens 10 Millionen Franken betragen.", modelled := true, models := ["SwissLaw.DelegationBounds", "SwissLaw.FINIG.Capital", "SwissLaw.FINIG.PortfolioManagers"] }] },
   { art := "24", norms := [
       { path := "1", kind := .effect, quote := "Als Verwalter von Kollektivvermögen gilt, wer gewerbsmässig Vermögenswerte verwaltet im Namen und für Rechnung von:", modelled := true, models := ["SwissLaw.FINIG.Cascade"] },
       { path := "1/a", kind := .effect, quote := "kollektiven Kapitalanlagen;", modelled := true, models := ["SwissLaw.FINIG.Cascade"] },
@@ -2941,6 +2941,13 @@ def KAG : List ArticleNorms := [
       { path := "3", kind := .permission, quote := "Die Aktien sind frei übertragbar. Die Statuten können den Anlegerkreis auf qualifizierte Anlegerinnen und Anleger einschränken, wenn die Aktien der SICAV nicht an einer Börse kotiert sind. Verweigert …", modelled := true, models := ["SwissLaw.KAG.FundTypes"] },
       { path := "4", kind := .permission, quote := "Die Statuten können verschiedene Kategorien von Aktien vorsehen, denen unterschiedliche Rechte zukommen.", modelled := false, models := [] },
       { path := "5", kind := .prohibition, quote := "Die Ausgabe von Partizipationsscheinen, Genussscheinen und Vorzugsaktien ist untersagt.", modelled := false, models := [] }] },
+  { art := "59", norms := [
+      { path := "1", kind := .effect, quote := "Für Immobilienfonds zulässig sind Anlagen in:", modelled := true, models := ["SwissLaw.DelegationBounds"] },
+      { path := "1/a", kind := .effect, quote := "Grundstücke einschliesslich Zugehör;", modelled := true, models := ["SwissLaw.DelegationBounds"] },
+      { path := "1/b", kind := .effect, quote := "Beteiligungen an und Forderungen gegen Immobiliengesellschaften, deren Zweck einzig der Erwerb und Verkauf oder die Vermietung und Verpachtung eigener Grundstücke ist, sofern mindestens zwei Drittel …", modelled := true, models := ["SwissLaw.DelegationBounds"] },
+      { path := "1/c", kind := .effect, quote := "Anteile an anderen Immobilienfonds und börsenkotierten Immobilieninvestmentgesellschaften bis höchstens 25 Prozent des Gesamtfondsvermögens;", modelled := true, models := ["SwissLaw.DelegationBounds"] },
+      { path := "1/d", kind := .permission, quote := "ausländische Immobilienwerte, deren Wert hinreichend beurteilt werden kann.", modelled := true, models := ["SwissLaw.DelegationBounds"] },
+      { path := "2", kind := .permission, quote := "Miteigentum an Grundstücken ist nur zulässig, sofern die Fondsleitung oder die SICAV einen beherrschenden Einfluss ausüben kann.", modelled := false, models := [] }] },
   { art := "98", norms := [
       { path := "1", kind := .effect, quote := "Die Kommanditgesellschaft für kollektive Kapitalanlagen (KmGK) ist eine Gesellschaft, deren ausschliesslicher Zweck die kollektive Kapitalanlage ist. Wenigstens ein Mitglied haftet unbeschränkt …", modelled := false, models := [] },
       { path := "2", kind := .duty, quote := "Komplementäre müssen Aktiengesellschaften mit Sitz in der Schweiz sein. Aktiengesellschaften ohne Bewilligung als Verwalter von Kollektivvermögen dürfen nur in einer einzigen KmGK als Komplementär …", modelled := false, models := [] },
@@ -3007,8 +3014,8 @@ def KAG : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem KAG_covers : covers KAG.act KAG = true := by decide +kernel
 
-/-- 32 of the 75 entries are read by a formal model. -/
-theorem KAG_modelled : modelledCount KAG = 32 ∧ normCount KAG = 75 := by decide +kernel
+/-- 37 of the 81 entries are read by a formal model. -/
+theorem KAG_modelled : modelledCount KAG = 37 ∧ normCount KAG = 81 := by decide +kernel
 
 /-- Relations the KAG states between its provisions. -/
 def KAGOverrides : List Override := [
@@ -3468,11 +3475,11 @@ def KKV : List ArticleNorms := [
   { art := "87", norms := [
       { path := "1", kind := .fiction, quote := "Immobilienfonds müssen ihre Anlagen auf mindestens zehn Grundstücke verteilen. Siedlungen, die nach den gleichen baulichen Grundsätzen erstellt worden sind, sowie aneinander grenzende Parzellen …", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
       { path := "2", kind := .prohibition, quote := "Der Verkehrswert eines Grundstückes darf nicht mehr als 25 Prozent des Fondsvermögens betragen.", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
-      { path := "3", kind := .effect, quote := "Es gelten folgende Anlagebeschränkungen bezogen auf das Fondsvermögen:", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
-      { path := "3/a", kind := .effect, quote := "Bauland, einschliesslich Abbruchobjekte, und angefangene Bauten bis höchstens 30 Prozent;", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
-      { path := "3/b", kind := .effect, quote := "Baurechtsgrundstücke bis höchstens 30 Prozent;", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
-      { path := "3/c", kind := .effect, quote := "Schuldbriefe und andere vertragliche Grundpfandrechte bis höchstens 10 Prozent;", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
-      { path := "3/d", kind := .effect, quote := "Anteile an anderen Immobilienfonds und Immobilieninvestmentgesellschaften nach Artikel 86 Absatz 3 Buchstabe c bis höchstens 25 Prozent.", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
+      { path := "3", kind := .effect, quote := "Es gelten folgende Anlagebeschränkungen bezogen auf das Fondsvermögen:", modelled := true, models := ["SwissLaw.DelegationBounds", "SwissLaw.KAG.RealEstateFunds"] },
+      { path := "3/a", kind := .effect, quote := "Bauland, einschliesslich Abbruchobjekte, und angefangene Bauten bis höchstens 30 Prozent;", modelled := true, models := ["SwissLaw.DelegationBounds", "SwissLaw.KAG.RealEstateFunds"] },
+      { path := "3/b", kind := .effect, quote := "Baurechtsgrundstücke bis höchstens 30 Prozent;", modelled := true, models := ["SwissLaw.DelegationBounds", "SwissLaw.KAG.RealEstateFunds"] },
+      { path := "3/c", kind := .effect, quote := "Schuldbriefe und andere vertragliche Grundpfandrechte bis höchstens 10 Prozent;", modelled := true, models := ["SwissLaw.DelegationBounds", "SwissLaw.KAG.RealEstateFunds"] },
+      { path := "3/d", kind := .effect, quote := "Anteile an anderen Immobilienfonds und Immobilieninvestmentgesellschaften nach Artikel 86 Absatz 3 Buchstabe c bis höchstens 25 Prozent.", modelled := true, models := ["SwissLaw.DelegationBounds", "SwissLaw.KAG.RealEstateFunds"] },
       { path := "4", kind := .permission, quote := "Die Anlagen nach Absatz 3 Buchstaben a und b dürfen zusammen höchstens 40 Prozent des Fondsvermögens betragen.", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
       { path := "5", kind := .power, quote := "Die FINMA kann in begründeten Einzelfällen Abweichungen zulassen.", modelled := false, models := [] }] },
   { art := "89", norms := [
@@ -3760,6 +3767,28 @@ def FINIV : List ArticleNorms := [
       { path := "2/b", kind := .effect, quote := "ein Geschäftsmodell ohne erhöhte Risiken verfolgt.", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
       { path := "3", kind := .duty, quote := "Die Schwellenwerte nach Absatz 2 Buchstabe a müssen in zwei von drei vergangenen Geschäftsjahren erreicht oder in der Geschäftsplanung vorgesehen sein.", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
       { path := "4", kind := .permission, quote := "Hat der Vermögensverwalter oder der Trustee ein Organ für die Oberleitung, Aufsicht und Kontrolle nach Artikel 23 Absatz 3 und ist sein jährlicher Bruttoertrag höher als 10 Millionen Franken, so kann …", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] }] },
+  { art := "27", norms := [
+      { path := "1", kind := .duty, quote := "Das Mindestkapital muss bei der Aktiengesellschaft und der Kommanditaktiengesellschaft durch das Aktien- und Partizipationskapital, bei der Gesellschaft mit beschränkter Haftung durch das …", modelled := false, models := [] },
+      { path := "2", kind := .duty, quote := "Bei Personengesellschaften und Einzelunternehmen muss das Mindestkapital aufgebracht sein durch:", modelled := false, models := [] },
+      { path := "2/a", kind := .duty, quote := "die Kapitalkonten;", modelled := false, models := [] },
+      { path := "2/b", kind := .duty, quote := "die Kommandite;", modelled := false, models := [] },
+      { path := "2/c", kind := .duty, quote := "die Guthaben der unbeschränkt haftenden Gesellschafterinnen und Gesellschafter.", modelled := false, models := [] },
+      { path := "3", kind := .permission, quote := "Die Kapitalkonten und die Guthaben der unbeschränkt haftenden Gesellschafterinnen und Gesellschafter können nur an das Mindestkapital angerechnet werden, sofern aus einer Erklärung hervorgeht, dass:", modelled := false, models := [] },
+      { path := "3/a", kind := .permission, quote := "sie im Falle einer Liquidation, eines Konkurses oder eines Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen; und", modelled := false, models := [] },
+      { path := "3/b", kind := .permission, quote := "sich der Vermögensverwalter oder der Trustee verpflichtet hat:", modelled := false, models := [] },
+      { path := "3/b/1", kind := .permission, quote := "sie weder mit eigenen Forderungen zu verrechnen noch mit eigenen Vermögenswerten sicherzustellen,", modelled := false, models := [] },
+      { path := "3/b/2", kind := .permission, quote := "keinen der Kapitalbestandteile nach Absatz 2 Buchstaben a und c ohne vorgängige Zustimmung der Aufsichtsorganisation so weit herabzusetzen, dass das Mindestkapital unterschritten wird.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Die Erklärung nach Absatz 3 ist unwiderruflich. Sie ist schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, abzugeben und bei der Aufsichtsorganisation zu hinterlegen.", modelled := false, models := [] },
+      { path := "5", kind := .power, quote := "Die FINMA kann Personengesellschaften und Einzelunternehmen gestatten, anstelle des Mindestkapitals eine Sicherheit, namentlich eine Bankgarantie oder eine Bareinlage, auf einem Sperrkonto bei einer …", modelled := true, models := ["SwissLaw.DelegationBounds"] }] },
+  { art := "28", norms := [
+      { path := "1", kind := .effect, quote := "Die nach Artikel 23 FINIG vorgeschriebenen Eigenmittel sind dauernd einzuhalten.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Als Fixkosten nach Artikel 23 Absatz 2 FINIG gelten:", modelled := false, models := [] },
+      { path := "2/a", kind := .effect, quote := "Personalaufwand;", modelled := false, models := [] },
+      { path := "2/b", kind := .effect, quote := "betrieblicher Geschäftsaufwand;", modelled := false, models := [] },
+      { path := "2/c", kind := .effect, quote := "Abschreibungen auf dem Anlagevermögen;", modelled := false, models := [] },
+      { path := "2/d", kind := .effect, quote := "Aufwand für Wertberichtigungen, Rückstellungen und Verluste.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Der Teil des Personalaufwandes, der ausschliesslich vom Geschäftsergebnis abhängig ist oder auf den kein Rechtsanspruch besteht, ist vom Personalaufwand abzuziehen.", modelled := false, models := [] },
+      { path := "4", kind := .power, quote := "Die FINMA kann in begründeten Fällen Erleichterungen gewähren.", modelled := true, models := ["SwissLaw.DelegationBounds"] }] },
   { art := "29", norms := [
       { path := "1", kind := .permission, quote := "Juristische Personen können an die Eigenmittel anrechnen:", modelled := false, models := [] },
       { path := "1/a", kind := .permission, quote := "das liberierte Aktien- und Partizipationskapital bei der Aktien- und der Kommanditaktiengesellschaft, das Stammkapital bei der Gesellschaft mit beschränkter Haftung und das Genossenschaftskapital bei …", modelled := false, models := [] },
@@ -3784,7 +3813,7 @@ def FINIV : List ArticleNorms := [
       { path := "g", kind := .effect, quote := "der Buchwert der Beteiligungen.", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] }] },
   { art := "31", norms := [
       { path := "1", kind := .effect, quote := "Angemessene Sicherheiten liegen vor, wenn die massgeblichen Bestimmungen betreffend Eigenmittel eingehalten werden.", modelled := false, models := [] },
-      { path := "2", kind := .permission, quote := "An die Hälfte der Eigenmittel angerechnet werden können Berufshaftpflichtversicherungen, soweit sie die Risiken des Geschäftsmodells decken.", modelled := true, models := ["SwissLaw.FINIG.PortfolioManagers"] },
+      { path := "2", kind := .permission, quote := "An die Hälfte der Eigenmittel angerechnet werden können Berufshaftpflichtversicherungen, soweit sie die Risiken des Geschäftsmodells decken.", modelled := true, models := ["SwissLaw.DelegationBounds", "SwissLaw.FINIG.PortfolioManagers"] },
       { path := "3", kind := .power, quote := "Die FINMA regelt die Einzelheiten zur Berufshaftpflichtversicherung, insbesondere betreffend Laufzeit, Kündigungsfrist, die Höhe des Versicherungsschutzes, die zu deckenden Berufshaftungsrisiken und …", modelled := false, models := [] }] },
   { art := "65", norms := [
       { path := "1", kind := .duty, quote := "Wertpapierhäuser im Sinne von Artikel 41 Buchstabe a FINIG üben ihre Tätigkeit gewerbsmässig aus, wenn sie direkt oder indirekt für mehr als 20 Kundinnen und Kunden Konten führen oder Effekten …", modelled := true, models := ["SwissLaw.FINIG.SecuritiesFirms"] },
@@ -3853,8 +3882,8 @@ def FINIV : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem FINIV_covers : covers FINIV.act FINIV = true := by decide +kernel
 
-/-- 60 of the 106 entries are read by a formal model. -/
-theorem FINIV_modelled : modelledCount FINIV = 60 ∧ normCount FINIV = 106 := by decide +kernel
+/-- 62 of the 126 entries are read by a formal model. -/
+theorem FINIV_modelled : modelledCount FINIV = 62 ∧ normCount FINIV = 126 := by decide +kernel
 
 /-- The rules of the FINIV-FINMA articles the meaning layer cites. -/
 def FINIV_FINMA : List ArticleNorms := [
