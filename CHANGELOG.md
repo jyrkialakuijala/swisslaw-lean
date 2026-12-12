@@ -5,6 +5,20 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Folders, severities, a configuration, the document's own date; SR numbers, aArt./nArt., Fedlex links** (ROADMAP 151, 153–155, 159–162). The document checker:
+- reads a folder whole, recursively, with a closing line per document: its citations, how many need a look, and the worst severity;
+- exits with the worst severity found (3 high, 2 medium, 1 low, 0 none); `--fail-on` sets the lowest that counts;
+- takes the date, the threshold and an ignore list from a JSON file (`--config`);
+- with `--date`, also checks each citation against the version in force on the document's own date. A document of 2021 citing Art. 42b Abs. 1 BankV or Art. 71b ERV cites provisions that did not exist then; a provision reworded since is flagged for review.
+
+The parser also reads:
+- an SR number in place of the abbreviation («Art. 42b Abs. 1 SR 952.02», «SR 952.06, Art. 14»);
+- a link to an article on Fedlex («…/eli/cc/2014/273/de#art_42_b»);
+- «aArt.» (the former text: reported, not checked);
+- «nArt.» (the new text: checked against the versions ahead).
+
+Citations of acts outside the project close with a list of which acts they are, by SR number.
+
 **Quotations, annotated copies, an HTML report** (ROADMAP 148–150). The document checker compares a quotation right next to a citation («Art. 6 Abs. 1 GwG lautet: «…»», «„…“ (Art. 6 GwG)») with the cited provision, fragment by fragment around «…». A quotation that is not the text in force is reported as `quoteDiffers`, with the version whose text it is where a cached version has it. `--annotate DIR` writes annotated copies. In a Word file each finding becomes a comment on the paragraph that cites; a footnote's finding goes on the paragraph with the footnote's mark, and an existing comments part is extended. In a PDF each finding becomes a note in the page margin. A copy LibreOffice made from the example opens with its comments. `--html FILE` writes the report as one page, each provision linked to its article on Fedlex. Like the other outputs, these refuse a path inside the repository. The example document has a quotation that is not the text, and the self-test builds a Word, a PDF and an HTML report.
 
 **English citations, margin numbers outside FINMA's tables, suggested replacements** (ROADMAP 145–147). The document checker reads English citations («Art. 5 para. 2 let. a AMLA», «Articles 3 and 4 of the BankA») with the short titles of Fedlex's English translations (`data/english-abbreviations.json`: 19 from Fedlex's metadata, four from the translations). A margin number of a replaced circular that FINMA's concordance table leaves out is now answered with the provision of 2027 that holds most of its words. For example, «FINMA-RS 2015/2 Rz 396» is taken over by Art. 96 Bst. c LiqV-FINMA, all of its words. A failing citation gets a suggestion where the words it cited still stand: the subdivision with the closest wording, in the act or in an act new on that date, by the matcher of `tools/moves.py`. «Art. 71b Bst. d ERV» fails on 1 January 2027, and its wording is then in Art. 71b Abs. 1 Bst. d. The invented example document has a case of it.

@@ -182,18 +182,18 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 148 | Quoted text in a document checked against the provision — **done** (`quoteDiffers`; fragments around «…») | M |
 | 149 | An annotated copy of the document (comments in Word, notes in PDF) — **done** (`--annotate`: Word comments, PDF notes) | M |
 | 150 | An HTML report with links to Fedlex — **done** (`--html`, links to Fedlex) | S |
-| 151 | A folder at once, with a summary | S |
+| 151 | A folder at once, with a summary — **done** (folders, a line per document) | S |
 | 152 | Re-run on a document set when a new step appears | S |
-| 153 | Exit codes by severity, configurable | S |
-| 154 | A configuration file: ignore list, document date | S |
-| 155 | Citations checked against the law on the document's own date | M |
+| 153 | Exit codes by severity, configurable — **done** (exit status = worst severity; `--fail-on`) | S |
+| 154 | A configuration file: ignore list, document date — **done** (`--config`: date, failOn, ignore) | S |
+| 155 | Citations checked against the law on the document's own date — **done** (`--date`: did not exist then, reworded since) | M |
 | 156 | A browser version, so that a document never leaves the machine | L |
 | 157 | Precision and recall on a labelled set of invented documents | M |
 | 158 | Fuzz tests of the citation parser | S |
-| 159 | SR numbers («SR 952.02») recognized as act identifiers | S |
-| 160 | «aArt.» and «nArt.» recognized | S |
-| 161 | Citations of acts outside the project reported with their SR number | S |
-| 162 | Fedlex URLs and ELI identifiers in documents recognized | S |
+| 159 | SR numbers («SR 952.02») recognized as act identifiers — **done** | S |
+| 160 | «aArt.» and «nArt.» recognized — **done** | S |
+| 161 | Citations of acts outside the project reported with their SR number — **done** (closing list by SR number) | S |
+| 162 | Fedlex URLs and ELI identifiers in documents recognized — **done** (Fedlex article links; ELI of the project's acts) | S |
 | 163 | Each finding linked to its page in the views | S |
 | 164 | Which provisions a document set relies on most | S |
 | 165 | Which documents of a set each step ahead affects | S |

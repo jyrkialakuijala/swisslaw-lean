@@ -2,6 +2,7 @@
 """Check the legal citations in a document: a policy, a procedure, a contract, a memo.
 
   python3 -I tools/check_document.py DOCUMENT... [--all] [--ocr] [--csv FILE] [--json FILE] [--html FILE] [--annotate DIR]
+      [--date YYYY-MM-DD] [--fail-on low|medium|high|never] [--config FILE]       DOCUMENT may be a folder
   python3 -I tools/check_document.py --selftest       the invented example in data/document-example
 
 Reads PDF (with pdftotext; pages without a text layer are named, and read by OCR with --ocr
@@ -48,7 +49,11 @@ AMLA») likewise, with the short titles of Fedlex's English translations
 
 The documents and the results stay on this machine: nothing is sent anywhere, and
 --csv and --json refuse a path inside the repository (except .cache/), so that no
-document's citations end up in a commit. Exit status 1 when a citation needs a look.
+document's citations end up in a commit. The exit status is the worst severity found: 3 high
+(fails now, unknown act, quotation not the text, circular not in force, did not exist on the
+document's date), 2 medium (fails ahead, circular repealed ahead, earlier act, not yet in force,
+reworded since the document's date), 1 low (reworded ahead, paragraph omitted), 0 none;
+--fail-on sets the lowest that counts.
 """
 import argparse, csv, json, pathlib, re, subprocess, sys, zipfile
 from collections import Counter
@@ -483,8 +488,9 @@ EXAMPLE = ROOT / "data" / "document-example"
 HEAD = ["document", "at", "text", "act", "article", "path", "finding", "detail"]
 
 
-def check(documents):
-    """([(document, at, text, act, article, path, finding, detail)], tally, dates)."""
+def check(documents, on_date=None):
+    """([(document, at, text, act, article, path, finding, detail)], tally, dates). With on_date
+    (the document's own date), each citation is also checked against the version in force then."""
     acts, up = up_.load()
     steps = up_.worlds(acts, up)     # [(step, ns, world before, world after, acts changed)]
     dates = [st["date"] for st, *_ in steps]
@@ -494,6 +500,8 @@ def check(documents):
     parsed = {a["abbrev"]: g.parse_act(g.CACHE / f"{a['abbrev']}.xml") for a in acts}
     history = {a["abbrev"]: None for a in acts}
     names = en.Names(last.index)
+    sr_names = {a["sr"]: a["abbrev"] for a in last.acts}
+    eli_names = {a["eli"]: a["abbrev"] for a in last.acts if a.get("eli")}
     circs = {c["id"]: c for c in json.loads((ROOT / "data" / "circulars.json").read_text())}
     repealed = {c["id"]: {**c, "date": st["date"]} for st, *_ in steps for c in st.get("repealedCirculars", [])}
 
@@ -568,12 +576,34 @@ def check(documents):
                 return f"the quotation is the text of the version of {ver}, not the text in force"
         return "the quotation is not in the cited provision, in force or in a cached version"
 
+    def version_on(ab, day):
+        """(version, articles) in force on `day`, of the cached ones; None before the first."""
+        if history[ab] is None:
+            a = next(x for x in acts if x["abbrev"] == ab)
+            history[ab] = [(v, g.parse_act(f)) for v, f in g.earlier_versions(a)]
+        a = next(x for x in acts if x["abbrev"] == ab)
+        cands = [(v, arts) for v, arts in history[ab] if v <= day] + \
+                ([(a["version"], parsed[ab])] if a["version"] <= day else [])
+        return max(cands, key=lambda x: x[0]) if cands else None
+
     rows = []    # document, at, text, act, article, path, finding, detail
     tally = Counter()
     for doc in documents:
-        units = [(loc, from_french_italian(t)) for loc, t in read_document(doc)]
+        original = [(loc, from_french_italian(sr_to_abbrev(fedlex_links(t, eli_names), sr_names)))
+                    for loc, t in read_document(doc)]
+        # «aArt. 5» (the former text) and «nArt. 5» (the new text): the parser reads «Art.»; a space
+        # in place of the letter keeps every position, so the original tells which citation had it.
+        units = [(loc, AN_ART.sub(" ", t)) for loc, t in original]
+        orig_words = dict(original)
         unit_words = dict(units)
         for loc, text, act, how in find_citations(units, names):
+            pos = unit_words.get(loc, "").find(text)
+            mark = orig_words[loc][pos - 1] if pos > 0 and AN_ART.match(orig_words[loc], pos - 1) else ""
+            if mark == "a" and how not in ("none",):
+                tally["historical"] += 1
+                rows.append((doc.name, loc, "aArt." + text[4:], act["abbrev"] if isinstance(act, dict) else "",
+                             "", "", "historical", "aArt.: the former text, not checked"))
+                continue
             if how in ("none", "historical"):
                 tally[how] += 1
                 rows.append((doc.name, loc, text, "", "", "", how, ""))
@@ -615,6 +645,13 @@ def check(documents):
                     rows.append((doc.name, loc, text, ab, target, sub, "paragraphOmitted",
                                  f"letter {sub} is in Abs. {', '.join(paras)}"))
                     continue
+                if mark == "n":      # nArt.: the new text, so the versions ahead decide
+                    ok_on = next((d for d, arts in later if not en.check_into(arts, target, sub)[2]), None)
+                    finding, detail = (("ok", f"nArt.: in the text of {ok_on}") if ok_on else
+                                       ("failsThen", "nArt.: in no version ahead"))
+                    tally[finding] += 1
+                    rows.append((doc.name, loc, "nArt." + text[4:], ab, target, sub, finding, detail))
+                    continue
                 if f_now and ab not in new_on:
                     lr = last_resolved(ab, target, sub)
                     ok_on = next((d for d, arts in later if not en.check_into(arts, target, sub)[2]), None)
@@ -643,6 +680,18 @@ def check(documents):
                     finding, detail = "ok", ""
                 tally[finding] += 1
                 rows.append((doc.name, loc, text, ab, target, sub, finding, detail))
+                if on_date and ab not in new_on and not f_now:
+                    then = version_on(ab, on_date)
+                    if then is None:
+                        tally["dateNotChecked"] += 1
+                    elif en.check_into(then[1], target, sub)[2]:
+                        tally["failedOnDate"] += 1
+                        rows.append((doc.name, loc, text, ab, target, sub, "failedOnDate",
+                                     f"did not exist on the document's date {on_date} (version of {then[0]})"))
+                    elif wording(then[1], target, sub) != wording(cur, target, sub):
+                        tally["rewordedSince"] += 1
+                        rows.append((doc.name, loc, text, ab, target, sub, "rewordedSince",
+                                     f"wording changed since the document's date {on_date} (version of {then[0]})"))
                 if not f_now and cur is not None and len(en.parse_targets(text, cur)) == 1:
                     qc = quote_check(unit_words.get(loc, ""), text, ab, cur, later, target, sub)
                     if qc is not None:
@@ -677,6 +726,20 @@ def check(documents):
 # Annotated copies (--annotate DIR): a comment per paragraph in Word, a note per page in PDF.
 
 FLAGGED_NOT = ("ok", "none", "historical", "notChecked")
+# The exit status is the worst severity found: 3 high, 2 medium, 1 low, 0 none (--fail-on).
+LEVEL_NAMES = ["none", "low", "medium", "high"]
+SEVERITY = {"failsNow": 3, "unknownAct": 3, "quoteDiffers": 3, "circularNotInForce": 3, "failedOnDate": 3,
+            "failsThen": 2, "circularRepealedThen": 2, "earlierAct": 2, "notYetInForce": 2, "rewordedSince": 2,
+            "rewordedThen": 1, "paragraphOmitted": 1}
+READABLE = (".pdf", ".docx", ".pptx", ".xlsx", ".html", ".htm", ".md", ".markdown", ".txt", ".text")
+
+
+def ignore_match(row, rules):
+    """Whether a row matches an entry of the configuration's ignore list: every key given must agree
+    (finding, act, article, document; text: a part of the citation)."""
+    keys = dict(zip(["document", "at", "text", "act", "article", "path", "finding"], row))
+    return any(all((keys[k] == v if k != "text" else v in keys["text"]) for k, v in rule.items() if k in keys)
+               for rule in rules)
 
 
 def notes_by_unit(rows, doc_name):
@@ -832,6 +895,35 @@ def write_html(rows, path, show_all):
     path.write_text("\n".join(out) + "\n", encoding="utf-8")
 
 
+AN_ART = re.compile(r"(?<![\wÄÖÜäöü])[an](?=Art\.)")
+# «Art. 5 Abs. 2 SR 952.02», «Art. 5 der Verordnung (SR 952.02)» and «SR 952.02 Art. 5»: the SR number
+# names the act.
+SR_AFTER = re.compile(r"((?:Art\.|Artikel)\s*\d+[a-z]*(?:\s+(?:Abs\.|Absatz|Bst\.|Buchstabe|lit\.|Ziff\.|Ziffer)\s*\w+)*)"
+                      r"\s*,?\s*(?:(?:der|des|in der|im)\s+(?:Verordnung|Gesetzes|Gesetz)\s*)?\(?SR\s+(\d{3}(?:\.\d+)*)\)?")
+SR_BEFORE = re.compile(r"\bSR\s+(\d{3}(?:\.\d+)*)\s*,?\s*(?=(?:Art\.|Artikel)\s*\d)")
+
+
+FEDLEX_URL = re.compile(r"https?://(?:www\.)?fedlex\.(?:admin|data\.admin)\.ch/eli/cc/([\w/]+?)"
+                        r"(?:/\d{8})?(?:/(?:de|fr|it|en|rm))?(?:/[\w.]*)?#art_(\d+)(?:_([a-z]+))?\b")
+
+
+def fedlex_links(words, eli_names):
+    """A link to an article on Fedlex («…/eli/cc/2014/273/de#art_42_b») as the citation it stands for
+    («Art. 42b BankV»), for the project's acts; other links stay."""
+    def cit(m):
+        ab = eli_names.get(m.group(1).strip("/"))
+        return f"Art. {m.group(2)}{m.group(3) or ''} {ab}" if ab else m.group(0)
+    return FEDLEX_URL.sub(cit, words)
+
+
+def sr_to_abbrev(words, sr_names):
+    """SR numbers that name the act of a citation, replaced by the act's abbreviation (only the
+    project's acts: another SR number stays, and the citation is counted as outside)."""
+    words = SR_AFTER.sub(lambda m: f"{m.group(1)} {sr_names[m.group(2)]}" if m.group(2) in sr_names else m.group(0),
+                         words)
+    return SR_BEFORE.sub(lambda m: f"{sr_names[m.group(1)]} " if m.group(1) in sr_names else m.group(0), words)
+
+
 # A quotation: «…», „…“, “…” or "…".
 QUOTE = re.compile(r"[«„“\"]([^«»„“”\"]{12,}?)[»“”\"]")
 
@@ -912,6 +1004,17 @@ def closest_provisions(cid, _cache={}):
 
 def selftest(update=False):
     """The invented example document against its expected findings, and the readers."""
+    assert fedlex_links("siehe https://www.fedlex.admin.ch/eli/cc/2014/273/de#art_42_b.", {"2014/273": "BankV"}) == \
+        "siehe Art. 42b BankV."
+    assert fedlex_links("https://fedlex.data.admin.ch/eli/cc/2014/273/20250101/de/html#art_5", {"2014/273": "BankV"}) == \
+        "Art. 5 BankV"
+    assert sr_to_abbrev("Art. 42b Abs. 1 SR 952.02 und SR 952.06, Art. 14", {"952.02": "BankV", "952.06": "LiqV"}) == \
+        "Art. 42b Abs. 1 BankV und LiqV Art. 14"
+    assert AN_ART.sub(" ", "nach aArt. 5 und nArt. 6, Art. 7") == "nach  Art. 5 und  Art. 6, Art. 7"
+    row = ("w.txt", "Z. 1", "Art. 42b Abs. 1", "BankV", "42b", "1", "rewordedThen", "")
+    assert ignore_match(row, [{"finding": "rewordedThen", "act": "BankV"}])
+    assert not ignore_match(row, [{"finding": "rewordedThen", "act": "ERV"}])
+    assert ignore_match(row, [{"text": "42b"}]) and not ignore_match(row, [])
     for fr_it, de in (("selon l’art. 5 al. 2 let. a LBA, ainsi", "selon l’Art. 5 Abs. 2 Bst. a GwG, ainsi"),
                       ("ai sensi dell’art. 3 cpv. 1 LBCR", "ai sensi dell’Art. 3 Abs. 1 BankG"),
                       ("art. 42b al. 1 et 2 OB", "Art. 42b Abs. 1 und 2 BankV"),
@@ -1003,6 +1106,12 @@ def main():
     ap.add_argument("--html", type=pathlib.Path, metavar="FILE", help="write the report as an HTML page")
     ap.add_argument("--annotate", type=pathlib.Path, metavar="DIR",
                     help="write a copy of each Word or PDF document with the findings as comments or notes")
+    ap.add_argument("--date", metavar="YYYY-MM-DD", help="the document's own date: check against the law then too")
+    ap.add_argument("--fail-on", choices=["low", "medium", "high", "never"],
+                    help="exit with a non-zero status only for findings of this severity or above (default low)")
+    ap.add_argument("--config", type=pathlib.Path, metavar="FILE",
+                    help="JSON: {\"date\": …, \"failOn\": …, \"ignore\": [{\"finding\"|\"act\"|\"article\"|"
+                         "\"document\"|\"text\": …}]}")
     ap.add_argument("--ocr", action="store_true", help="read PDF pages without a text layer by OCR (needs tesseract)")
     ap.add_argument("--selftest", action="store_true", help="check the example in data/document-example")
     ap.add_argument("--update", action="store_true", help="with --selftest: accept the example's findings")
@@ -1017,11 +1126,26 @@ def main():
         r = out.resolve()
         if r.is_relative_to(ROOT) and not r.is_relative_to(ROOT / ".cache"):
             sys.exit(f"check_document: {out}: inside the repository; write the results elsewhere")
+    cfg = json.loads(args.config.read_text()) if args.config else {}
+    on_date = args.date or cfg.get("date")
+    if on_date and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", on_date):
+        sys.exit(f"check_document: {on_date}: not a date (YYYY-MM-DD)")
+    fail_on = args.fail_on or cfg.get("failOn", "low")
+    docs = []
     for doc in args.documents:
-        if not doc.is_file():
-            sys.exit(f"check_document: {doc}: no such file")
+        if doc.is_dir():                    # a folder: every file of a kind the tool reads, recursively
+            docs += sorted(p for p in doc.rglob("*") if p.is_file() and p.suffix.lower() in READABLE)
+        elif doc.is_file():
+            docs.append(doc)
+        else:
+            sys.exit(f"check_document: {doc}: no such file or folder")
+    if not docs:
+        sys.exit("check_document: no document of a kind the tool reads")
+    args.documents = docs
     OCR["on"] = args.ocr
-    rows, tally, dates = check(args.documents)
+    rows, tally, dates = check(args.documents, on_date)
+    ignored = [r for r in rows if ignore_match(r, cfg.get("ignore", []))]
+    rows = [r for r in rows if r not in ignored]
     if args.annotate:
         annotate(args.documents, rows, args.annotate)
     if args.html:
@@ -1054,6 +1178,23 @@ def main():
                 "tesseract could not read them" if args.ocr else
                 "they look scanned; --ocr reads them if tesseract (with German) is installed")
         print(f"check_document: {len(NO_TEXT)} PDF pages without text were not read ({where}): {hint}")
+    if on_date:
+        print(f"check_document: against the law of {on_date} as well: {tally['failedOnDate']} did not exist then, "
+              f"{tally['rewordedSince']} reworded since" +
+              (f", {tally['dateNotChecked']} not checked (no cached version that old)" if tally["dateNotChecked"] else ""))
+    if ignored:
+        print(f"check_document: {len(ignored)} citations ignored by the configuration")
+    outside = Counter(f"{r[3]} ({r[7]})" if r[3] != r[7].removeprefix("SR ") else r[7] for r in rows if r[6] == "notChecked")
+    if outside:
+        print("check_document: acts outside the project, not checked: " +
+              ", ".join(f"{k} ×{n}" for k, n in outside.most_common()))
+    if len(args.documents) > 1:
+        print("\ncheck_document: per document (citations / need a look / worst severity)")
+        for d in sorted({r[0] for r in rows} | {p.name for p in args.documents}):
+            rs = [r for r in rows if r[0] == d]
+            fl = [r for r in rs if r[6] not in FLAGGED_NOT]
+            worst = max((SEVERITY.get(r[6], 1) for r in fl), default=0)
+            print(f"  {d:<40} {len(rs):>4} {len(fl):>4}  {LEVEL_NAMES[worst]}")
     if args.csv:
         with open(args.csv, "w", newline="") as f:
             w = csv.writer(f)
@@ -1063,7 +1204,8 @@ def main():
         args.json.write_text(json.dumps({"dates": dates, "tally": dict(tally),
                                          "citations": [dict(zip(HEAD, r)) for r in rows]},
                                         ensure_ascii=False, indent=1) + "\n")
-    sys.exit(1 if flagged else 0)
+    worst = max((SEVERITY.get(r[6], 1) for r in rows if r[6] not in FLAGGED_NOT), default=0)
+    sys.exit(worst if fail_on != "never" and worst >= LEVEL_NAMES.index(fail_on) else 0)
 
 
 if __name__ == "__main__":

@@ -269,6 +269,30 @@ It lists each citation that needs a look:
 | unknown act | an abbreviation of no act in force («Art. 15 BEHG») |
 | circular | a FINMA circular not in force, or repealed on 1 January 2027; for a margin number of 2013/7, 2015/2 or 2019/1 («FINMA-RS 2015/2 Rz 104–110»), the articles of the ordinance that take it over, and for one FINMA's table leaves out, the provision of 2027 that holds most of its words (`results/concordance.csv`) |
 
+Besides the usual forms the parser reads:
+- an SR number in place of the abbreviation («Art. 42b Abs. 1 SR 952.02»,
+  «SR 952.06, Art. 14», «Art. 3 der Verordnung (SR 952.02)»);
+- a link to an article on Fedlex («…/eli/cc/2014/273/de#art_42_b» is
+  Art. 42b BankV);
+- «aArt.» (the former text, reported and not checked) and «nArt.» (the new
+  text, checked against the versions ahead).
+
+Citations of acts outside the project are counted, with a closing line of
+which acts they are (OR (SR 220) ×1, …).
+
+A folder is read whole, recursively, with a line per document at the end:
+its citations, how many need a look, and the worst severity. The exit status is
+that worst severity: 3 high (fails now, unknown act, a quotation that is not
+the text, a circular not in force, a provision that did not exist on the
+document's date), 2 medium (fails ahead, earlier act, not yet in force,
+reworded since the document's date), 1 low, 0 none. `--fail-on medium` lets
+low ones pass. `--date 2021-06-01` checks each citation against the version in
+force on the document's own date as well. «Art. 42b Abs. 1 BankV» in a
+document of 2021 cites a provision that did not exist then, and a provision
+reworded since is flagged for review. `--config FILE` takes these settings
+from JSON, with an ignore list (`{"ignore": [{"finding": "rewordedThen",
+"act": "BankV"}]}`).
+
 With `--html FILE` it writes the report as one page, each provision linked to
 its article on Fedlex. With `--annotate DIR` the tool writes a copy of each Word and PDF document into
 DIR (never inside the repository). In Word each finding becomes a comment on the
