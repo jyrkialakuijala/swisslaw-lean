@@ -101,6 +101,7 @@ kbd { font: 11px ui-monospace, monospace; border: 1px solid var(--line); border-
       <div class="row" id="bas" role="group" aria-label="Basis"><span class="lbl">Basis</span></div>
       <div class="row" id="sev" role="group" aria-label="Severity"><span class="lbl">Severity</span></div>
       <div class="row" id="sta" role="group" aria-label="Status"><span class="lbl">Status</span></div>
+      <div class="row" id="onrow" title="Only the findings true of the law on this day: the cited provision already had its present wording (amendment notes), and no later version had closed the finding by then. Findings of a cited provision whose wording dates from an unrecorded day count as true throughout."><span class="lbl">True on</span><input type="date" id="on" aria-label="True on date" style="flex:1"><button type="button" class="chip" data-on="today">today</button><button type="button" class="chip" data-on="2027-01-01">2027</button><button type="button" class="chip" data-on="2029-01-01">2029</button></div>
       <div class="count"><span id="count"></span><button id="reset" hidden>Clear filters</button></div>
     </div>
     <ol class="list" id="list" role="listbox" aria-label="Findings" tabindex="0"></ol>
@@ -167,13 +168,14 @@ function cite(act, site) {
 
 const all = await (await fetch("data/explore.json")).json();
 const acts = [...new Set(all.map((f) => f.act))];
-const state = { q: "", act: "", fam: new Set(), bas: new Set(), sev: new Set(), sta: new Set(), id: null, full: false };
+const state = { q: "", act: "", on: "", fam: new Set(), bas: new Set(), sev: new Set(), sta: new Set(), id: null, full: false };
 
 // ------------------------------------------------------------ URL state
 function readUrl() {
   const p = new URLSearchParams(location.search);
   state.q = p.get("q") || "";
   state.act = p.get("act") || "";
+  state.on = /^\d{4}-\d{2}-\d{2}$/.test(p.get("on") || "") ? p.get("on") : "";
   state.fam = new Set((p.get("family") || "").split(",").filter(Boolean));
   state.bas = new Set((p.get("basis") || "").split(",").filter(Boolean));
   state.sev = new Set((p.get("severity") || "").split(",").filter(Boolean));
@@ -184,6 +186,7 @@ function writeUrl() {
   const p = new URLSearchParams();
   if (state.q) p.set("q", state.q);
   if (state.act) p.set("act", state.act);
+  if (state.on) p.set("on", state.on);
   if (state.fam.size) p.set("family", [...state.fam].join(","));
   if (state.bas.size) p.set("basis", [...state.bas].join(","));
   if (state.sev.size) p.set("severity", [...state.sev].join(","));
@@ -202,6 +205,7 @@ function matches(f, skip) {
   if (skip !== "bas" && state.bas.size && !state.bas.has(f.basis)) return false;
   if (skip !== "sev" && state.sev.size && !state.sev.has(f.severity)) return false;
   if (skip !== "sta" && state.sta.size && !state.sta.has(f.status)) return false;
+  if (state.on && ((f.textSince && f.textSince > state.on) || (f.closedIn && f.closedIn <= state.on))) return false;
   if (state.q) {
     const h = HAY.get(f.id);
     if (!state.q.toLowerCase().split(/\s+/).filter(Boolean).every((w) => h.includes(w))) return false;
@@ -225,11 +229,23 @@ const chips = (box, values, set, key, colorOf) => {
 };
 $("q").oninput = (e) => { state.q = e.target.value; render(); };
 $("act").onchange = (e) => { state.act = e.target.value; state.id = null; render(); };
-$("reset").onclick = () => { state.q = ""; state.act = ""; state.fam.clear(); state.bas.clear(); state.sev.clear(); state.sta.clear(); $("q").value = ""; render(); };
+$("on").onchange = (e) => { state.on = e.target.value; state.id = null; render(); };
+for (const b of document.querySelectorAll("#onrow button")) {
+  b.onclick = () => {
+    const v = b.dataset.on === "today" ? new Date().toISOString().slice(0, 10) : b.dataset.on;
+    state.on = state.on === v ? "" : v; state.id = null; render();
+  };
+}
+$("reset").onclick = () => { state.q = ""; state.act = ""; state.on = ""; state.fam.clear(); state.bas.clear(); state.sev.clear(); state.sta.clear(); $("q").value = ""; render(); };
 
 // ------------------------------------------------------------ list
 function render() {
   $("act").value = state.act;
+  $("on").value = state.on;
+  for (const b of document.querySelectorAll("#onrow button")) {
+    const v = b.dataset.on === "today" ? new Date().toISOString().slice(0, 10) : b.dataset.on;
+    b.setAttribute("aria-pressed", String(state.on === v));
+  }
   chips($("fam"), FAMILIES, state.fam, "fam", color);
   chips($("bas"), BASES, state.bas, "bas");
   chips($("sev"), LEVELS, state.sev, "sev");
@@ -237,7 +253,7 @@ function render() {
   const list = shown();
   if (!list.some((f) => f.id === state.id)) state.id = list[0]?.id ?? null;
   $("count").textContent = list.length === all.length ? `${all.length} findings` : `${list.length} of ${all.length} findings`;
-  $("reset").hidden = !(state.q || state.act || state.fam.size || state.bas.size || state.sev.size || state.sta.size);
+  $("reset").hidden = !(state.q || state.act || state.on || state.fam.size || state.bas.size || state.sev.size || state.sta.size);
   $("list").replaceChildren(...(list.length ? list.map((f) => el("li", { role: "option", id: "li-" + f.id, "aria-selected": f.id === state.id,
       onclick: () => select(f.id) },
     el("div", { class: "cite" }, el("span", { class: "dot", style: `--c:${color(f.family)}` }), cite(f.act, f.site),
@@ -294,6 +310,8 @@ function detail() {
       el("span", { class: "badge sev-" + f.severity, title: LEVEL_TEXT[f.severity] }, "severity: " + f.severity),
       f.status === "closed" ? el("span", { class: "badge confirmed", title: STATUS_TEXT.closed },
         `closed: the version of ${f.closedIn} fixes it`) : null,
+      f.textSince ? el("span", { class: "badge", title: "The day the cited provision got its present wording, from the amendment notes" },
+        `wording since ${f.textSince}`) : null,
       v ? el("span", { class: "badge " + v.verdict }, "second reading: " + v.verdict) : null,
       el("span", { style: "margin-left:.6rem" }, el("code", {}, f.id))),
     el("p", { class: "summary" }, f.summary),

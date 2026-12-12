@@ -164,8 +164,8 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 135 | Deadlines in the 2027 texts that have already passed — **done** (none new: 9 transitional deadlines carried over; `deadlinesPassed` in `docs/data/upcoming.json`) | S |
 | 136 | Second readings of the new findings (`data/verify/`) — **done** (63 of 63 curated findings; enforced by `tools/findings.py`) | S |
 | 137 | Findings in a form suited to the publishers' correction channels — **done** (`tools/proposals.py` → `results/proposals.md`) | S |
-| 138 | The findings explorer filtered by version and date | S |
-| 139 | Findings per act and year as a chart | S |
+| 138 | The findings explorer filtered by version and date — **done** (`textSince`; «True on» in `docs/findings.html`) | S |
+| 139 | Findings per act and year as a chart — **done** (`docs/media/findings-years.png`, `tools/charts.py`) | S |
 | 140 | The «reading adopted» notes of the modules collected as findings of ambiguity | S |
 
 ## E. The document checker

@@ -69,6 +69,47 @@ def findings_chart(acts):
     write("findings", svg(x0 + 3 * (panel_w + 20) + 10, ly + 40, "".join(body), "Findings by act, family and basis", take))
 
 
+def true_on(f, day):
+    """Whether a finding holds on `day` (as the explorer's «True on» filter decides)."""
+    return not ((f.get("textSince") and f["textSince"] > day) or (f.get("closedIn") and f["closedIn"] <= day))
+
+
+def years_chart(acts):
+    """Acts × years: the findings true of the law on 1 January of each year (docs/data/explore.json)."""
+    rows = json.loads((ROOT / "docs" / "data" / "explore.json").read_text())
+    years = list(range(2010, 2030))
+    shown = [ab for ab in acts if any(r["act"] == ab for r in rows)]
+    shown += sorted({r["act"] for r in rows} - set(shown))     # acts of a later date (LiqV-FINMA)
+    grid = {(ab, y): sum(1 for r in rows if r["act"] == ab and true_on(r, f"{y}-01-01")) for ab in shown for y in years}
+    top = max(grid.values())
+    x0, cw, row_h = 120, 34, 22
+    body = []
+    for j, y in enumerate(years):
+        body.append(f'<text x="{x0 + j * cw + cw / 2}" y="104" text-anchor="middle" font-size="11" fill="{MUTE}">'
+                    f'{"’" + str(y)[2:] if j else y}</text>')
+    for i, ab in enumerate(shown):
+        yy = 112 + i * row_h
+        body.append(f'<text x="{x0 - 10}" y="{yy + 15}" text-anchor="end" font-size="13" fill="{INK}">{esc(ab)}</text>')
+        for j, y in enumerate(years):
+            n = grid[(ab, y)]
+            if n:
+                op = 0.15 + 0.85 * n / top
+                body.append(f'<rect x="{x0 + j * cw + 1}" y="{yy + 1}" width="{cw - 2}" height="{row_h - 2}" '
+                            f'fill="#0072B2" fill-opacity="{op:.2f}"><title>{ab}, 1 January {y}: {n}</title></rect>')
+                body.append(f'<text x="{x0 + j * cw + cw / 2}" y="{yy + 15}" text-anchor="middle" font-size="11" '
+                            f'fill="{"#ffffff" if op > 0.55 else INK}">{n}</text>')
+    total = {y: sum(1 for r in rows if true_on(r, f"{y}-01-01")) for y in years}
+    yy = 112 + len(shown) * row_h + 4
+    body.append(f'<text x="{x0 - 10}" y="{yy + 15}" text-anchor="end" font-size="13" font-weight="600" fill="{INK}">all</text>')
+    for j, y in enumerate(years):
+        body.append(f'<text x="{x0 + j * cw + cw / 2}" y="{yy + 15}" text-anchor="middle" font-size="11" '
+                    f'font-weight="600" fill="{INK}">{total[y]}</text>')
+    take = (f"Of today's {len(rows)} findings, {total[2010]} were true in 2010 and {total[2020]} in 2020; "
+            f"{len(rows) - total[2027]} are closed by 2027.")
+    write("findings-years", svg(x0 + len(years) * cw + 30, yy + 44, "".join(body),
+                                "Findings true of the law on 1 January of each year", take))
+
+
 def coverage_chart(acts):
     norms = json.loads((ROOT / "docs" / "data" / "norms.json").read_text())["acts"]
     x0, bw, row_h = 120, 600, 26
@@ -95,8 +136,9 @@ def coverage_chart(acts):
 def main():
     acts = [a["abbrev"] for a in json.loads((ROOT / "tools" / "acts.json").read_text())]
     findings_chart(acts)
+    years_chart(acts)
     coverage_chart(acts)
-    print("charts: docs/media/findings.{svg,png}, docs/media/coverage.{svg,png}")
+    print("charts: docs/media/findings.{svg,png}, docs/media/findings-years.{svg,png}, docs/media/coverage.{svg,png}")
 
 
 if __name__ == "__main__":

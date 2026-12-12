@@ -19,7 +19,7 @@ check it without leaving the page:
 Writes docs/data/explore.json. Fails if a cited article or theorem cannot be
 found, so the page never shows a finding without its evidence.
 """
-import json, pathlib, re, sys
+import csv, json, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -185,6 +185,43 @@ def lean_index():
     return idx
 
 
+def amendment_dates():
+    """{(act, article, subdivision): the latest day an amendment set its wording}."""
+    out = {}
+    p = ROOT / "results" / "amendment-notes.csv"
+    for r in csv.DictReader(p.open(encoding="utf-8")):
+        if r["kind"] in ("inserted", "amended") and r["inForce"]:
+            k = (r["act"], r["art"], r["path"])
+            out[k] = max(out.get(k, ""), r["inForce"])
+    return out
+
+
+def entry_into_force(ab, _cache={}):
+    """The day the act entered into force (jolux:dateEntryInForce in the Fedlex XML)."""
+    if ab not in _cache:
+        d = ROOT / ".cache" / "fedlex"
+        p = d / f"{ab}.xml"
+        if not p.exists():                       # an act that enters into force later (LiqV-FINMA)
+            p = min(d.glob(f"{ab}@*.xml"), default=None)
+        x = p.read_text(encoding="utf-8") if p else ""
+        m = re.search(r'<FRBRdate date="(\d{4}-\d{2}-\d{2})" name="jolux:dateEntryInForce"', x)
+        _cache[ab] = m.group(1) if m else None
+    return _cache[ab]
+
+
+def text_since(f, notes):
+    """The day the cited provision got its present wording, as far as the amendment notes tell:
+    the latest amendment of the subdivision or of one containing it, else the act's entry into
+    force; the first day of 2027 for a finding only of the text of 2027."""
+    if re.search(r"\(from 2027-01-01\)", f["summary"]):
+        return "2027-01-01"
+    art, _, path = f["site"].partition("/")
+    parts = path.split("/") if path else []
+    days = [notes.get((f["act"], art, "/".join(parts[:i]))) for i in range(len(parts) + 1)]
+    days = [d for d in days + [entry_into_force(f["act"])] if d]
+    return max(days) if days else None
+
+
 def main():
     findings = json.loads((ROOT / "docs" / "data" / "findings.json").read_text())
     manifest = {m["abbrev"]: m for m in json.loads((ROOT / "sources" / "manifest.json").read_text())}
@@ -197,6 +234,7 @@ def main():
     texts = {ab: articles(ROOT / "sources" / m["file"]) for ab, m in manifest.items()}
     lean = lean_index()
     out, missing = [], []
+    notes = amendment_dates()
     for f in findings:
         r = dict(f)
         m = manifest[f["act"]]
@@ -247,6 +285,7 @@ def main():
                 continue
             r["detector"] = DETECTORS[kind]
         r["severity"], r["severityWhy"] = severity(f)
+        r["textSince"] = text_since(f, notes)
         out.append(r)
     if missing:
         raise SystemExit("explore.py:\n  " + "\n  ".join(missing))

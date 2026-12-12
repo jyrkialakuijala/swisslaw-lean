@@ -150,7 +150,20 @@ deadlines. Each finding names the rule that ranked it. A finding that a
 version already published for a later date fixes is marked closed and listed
 last (`tools/closed.py`): the words it quotes are gone there, or the
 language versions now agree. It stays in the record, since it is true of the
-text in force. Each finding shows the
+text in force. «True on» keeps the findings that were true of the law on a
+given day. Two conditions apply: the cited provision already had its present
+wording (from the latest amendment of it or of a provision containing it, per
+the amendment notes, but never before the act's entry into force), and no
+version in force by then had closed the finding. The date is that of the
+wording, not of the cited target, so a citation that failed only when its
+target was repealed counts from the citing words. Of the 171 findings, 38
+hold on 1 January 2010, 126 on 1 January 2020, all today, and 160 still hold
+in 2027.
+
+![Findings true of the law on 1 January of each year](docs/media/findings-years.png)
+
+Each
+finding shows the
 cited article with the subdivision marked, the Lean theorem as written with a
 link to its line, the detector for mechanical ones, and the second reading.
 The keys <kbd>j</kbd> and <kbd>k</kbd> step through the list, and every
