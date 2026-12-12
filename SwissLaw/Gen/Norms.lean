@@ -1360,6 +1360,40 @@ theorem BankV_overrides : badOverrides BankV.act BankVOverrides = [] := by decid
 
 /-- The rules of the ERV articles the meaning layer cites. -/
 def ERV : List ArticleNorms := [
+  { art := "4b", norms := [
+      { path := "a", kind := .effect, quote := "nicht kotierte Beteiligungstitel;", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "b", kind := .effect, quote := "zur Verbriefung bestimmte Positionen;", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "c", kind := .effect, quote := "direkt gehaltene Liegenschaften;", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "d", kind := .effect, quote := "Kredite und Kreditzusagen an kleine und mittlere Unternehmen (KMU) nach Artikel 70 Absätze 3 und 4 sowie Retailpositionen nach Artikel 71;", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "e", kind := .effect, quote := "Anteile an verwalteten kollektiven Vermögen, ausser wenn mindestens eine der Bedingungen nach Artikel 5 Absatz 3 Buchstabe c erfüllt ist;", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "f", kind := .effect, quote := "Hedge-Funds-Positionen;", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "g", kind := .effect, quote := "Derivate und verwaltete kollektive Vermögen, die Positionen nach den Buchstaben a–f als Basiswert haben, ausser wenn mindestens eine der Bedingungen nach Artikel 5 Absatz 3 Buchstabe c erfüllt ist;", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "h", kind := .effect, quote := "Positionen, die gehalten werden, um Risiken der Positionen nach den Buchstaben a–g abzusichern;", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "i", kind := .effect, quote := "übrige Positionen, die nicht nach Artikel 5 dem Handelsbuch zugeordnet werden.", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] }] },
+  { art := "5", norms := [
+      { path := "1", kind := .permission, quote := "Positionen können nur dann dem Handelsbuch zugeordnet werden, wenn keine rechtlichen Gründe den Handel oder eine vollständige Absicherung der Position verhindern.", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "2", kind := .duty, quote := "Positionen, die bei Bilanzaufnahme zu einem der folgenden Zwecke gehalten werden, müssen dem Handelsbuch zugeordnet werden, ausser wenn es sich um Positionen nach Artikel 4b Buchstaben a–h handelt:", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "2/a", kind := .duty, quote := "Wiederverkauf nach kurzer Haltedauer;", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "2/b", kind := .duty, quote := "Ausnützen von kurzfristigen Preisänderungen;", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "2/c", kind := .duty, quote := "Realisierung von Arbitragegewinnen;", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "2/d", kind := .duty, quote := "Absicherung von Risiken der Positionen, die für Zwecke nach den Buchstaben a–c gehalten werden.", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "3", kind := .duty, quote := "Die folgenden Positionen müssen dem Handelsbuch zugeordnet werden, ausser wenn es sich um Positionen nach Artikel 4b Buchstaben a–h handelt:", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "3/a", kind := .duty, quote := "Positionen, die nach Rechnungslegung dem Handelsgeschäft zugeordnet werden;", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "3/b", kind := .duty, quote := "Market-Making-Positionen;", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "3/c", kind := .duty, quote := "Anteile an verwalteten kollektiven Vermögen, die mindestens eine der folgenden Bedingungen erfüllen:", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "3/c/1", kind := .duty, quote := "die Bank hat vollständige Kenntnis der dem Vermögen zugrunde liegenden Positionen und ihr stehen genügende und häufige, von einer Drittpartei überprüfte Informationen über diese Positionen zur …", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "3/c/2", kind := .duty, quote := "die Bank erhält tägliche Preise für das Vermögen und hat Zugang zum Mandat oder zu den gesetzlichen Vorschriften der Anlagestrategie;", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "3/d", kind := .duty, quote := "kotierte Instrumente mit Beteiligungscharakter;", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "3/e", kind := .duty, quote := "handelsbezogene Repo- und repoähnliche Positionen;", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "3/f", kind := .duty, quote := "Derivate, einschliesslich eingebetteter Derivate, mit Kredit- oder Aktienpreisrisiken in Instrumenten, die die Bank selbst emittiert hat;", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "3/g", kind := .duty, quote := "Positionen, die zu einem Netto-Short-Kredit oder zu einer Netto-Shortposition in Instrumenten mit Beteiligungscharakter im Bankenbuch führen;", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "3/h", kind := .duty, quote := "Positionen des Korrelationshandels;", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "3/i", kind := .permission, quote := "Positionen aus Übernahmeverpflichtungen aus Wertpapieremissionsgeschäften, bei denen davon ausgegangen werden kann, dass die Bank die Position am Abwicklungstag auch kauft.", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "4", kind := .power, quote := "Die Positionen nach Absatz 3 Buchstaben a–g können abweichend von Absatz 3 dem Bankenbuch zugeordnet werden. Die FINMA erlässt technische Ausführungsbestimmungen. Sie richtet sich dabei nach dem …", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "5", kind := .power, quote := "Die FINMA erlässt technische Ausführungsbestimmungen zur Dokumentationspflicht und zum Verfahren der Zuordnung von Positionen zum Handels- und zum Bankenbuch. Sie richtet sich dabei nach dem RBC. Sie …", modelled := false, models := [] }] },
+  { art := "5a", norms := [
+      { path := "1", kind := .effect, quote := "Führt eine Umbuchung von Positionen zwischen den beiden Büchern dazu, dass die über alle Handels- und Bankenbuchpositionen berechneten Mindesteigenmittel sinken, so ist die Differenz als Zuschlag auf …", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "2", kind := .power, quote := "Die FINMA erlässt technische Ausführungsbestimmungen zur Umbuchung und zum internen Risikotransfer. Sie richtet sich dabei nach dem RBC. Sie sieht für Banken der Kategorien 3–5 nach Anhang 3 der …", modelled := false, models := [] }] },
   { art := "35", norms := [
       { path := "1", kind := .effect, quote := "Bei einem Abzug nach Schwellenwert (Threshold Deduction) wird der Anteil, der über dem jeweiligen Schwellenwert 1, 2 oder 3 liegt, vom Kapital abgezogen.", modelled := true, models := ["SwissLaw.ERV.ThresholdDeductions"] },
       { path := "2", kind := .effect, quote := "Der Schwellenwert 1 entspricht 10 Prozent des harten Kernkapitals nach allen Korrekturen gemäss den Artikeln 31 Absatz 3 und 32 Absätze 1 und 3.", modelled := true, models := ["SwissLaw.ERV.ThresholdDeductions"] },
@@ -1835,8 +1869,8 @@ def ERV : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem ERV_covers : covers ERV.act ERV = true := by decide +kernel
 
-/-- 265 of the 399 entries are read by a formal model. -/
-theorem ERV_modelled : modelledCount ERV = 265 ∧ normCount ERV = 399 := by decide +kernel
+/-- 294 of the 430 entries are read by a formal model. -/
+theorem ERV_modelled : modelledCount ERV = 294 ∧ normCount ERV = 430 := by decide +kernel
 
 /-- Relations the ERV states between its provisions. -/
 def ERVOverrides : List Override := [
@@ -3033,6 +3067,28 @@ def FINMA_PersVOverrides : List Override := [
 
 /-- The overrides of the FINMA-PersV whose target is not a provision in force: exactly these. -/
 theorem FINMA_PersV_overrides : badOverrides FINMA_PersV.act FINMA_PersVOverrides = [] := by decide +kernel
+
+/-- The rules of the HBEV-FINMA articles the meaning layer cites. -/
+def HBEV_FINMA : List ArticleNorms := [
+  { art := "3", norms := [
+      { path := "1", kind := .permission, quote := "Bei der Erstzuordnung können Positionen in Abweichung von Artikel 5 Absatz 3 Buchstaben a–f ERV ausnahmsweise dem Bankenbuch statt dem Handelsbuch zugeordnet werden, sofern diese Positionen nicht zu …", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "2", kind := .duty, quote := "In Abweichung von Artikel 5 Absatz 3 Buchstabe g ERV können Kredit- und Aktienderivate, die zur Absicherung von Kredit- oder Aktienrisiken im Bankenbuch gehalten werden und durch Überdeckung zu einer …", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] }] },
+  { art := "4", norms := [
+      { path := "1", kind := .prohibition, quote := "Positionen dürfen nicht vom Handelsbuch ins Bankenbuch oder umgekehrt umgebucht werden.", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "2", kind := .fiction, quote := "Als Umbuchung gilt auch der Verkauf einer Position vom Handelsbuch ans Bankenbuch oder umgekehrt.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Die Umbuchung ist ausnahmsweise zulässig, wenn ausserordentliche Umstände vorliegen, insbesondere bei einer Änderung der Rechnungslegungsstandards oder bei Aufgabe einer Geschäftstätigkeit im …", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "4", kind := .effect, quote := "Wird der Kauf einer neuen Position für das Bankenbuch von einer externen Gegenpartei oder der Verkauf einer bestehenden Position im Bankenbuch an eine externe Gegenpartei aus rein operativen Gründen …", modelled := false, models := [] },
+      { path := "5", kind := .permission, quote := "Wird eine Position aufgrund der Rechnungslegung neu dem Handelsgeschäft zugeordnet, so darf sie nach Artikel 5 Absatz 3 Buchstabe a ERV umgebucht werden.", modelled := false, models := [] }] },
+  { art := "5", norms := [
+      { path := "1", kind := .duty, quote := "Umbuchungen müssen von der Geschäftsleitung der Bank bewilligt werden. Die Geschäftsleitung kann die Erteilung der Bewilligungen delegieren. Die Delegation sowie entsprechende Eskalationsverfahren …", modelled := true, models := ["SwissLaw.ERV.BookBoundary"] },
+      { path := "2", kind := .effect, quote := "Die Umbuchungen sind irreversibel, ausser die Eigenschaften der Position ändern sich.", modelled := false, models := [] }] }
+]
+
+/-- Every subdivision in force of these articles has exactly one entry. -/
+theorem HBEV_FINMA_covers : covers HBEV_FINMA.act HBEV_FINMA = true := by decide +kernel
+
+/-- 5 of the 9 entries are read by a formal model. -/
+theorem HBEV_FINMA_modelled : modelledCount HBEV_FINMA = 5 ∧ normCount HBEV_FINMA = 9 := by decide +kernel
 
 /-- Relations the HBEV-FINMA states between its provisions. -/
 def HBEV_FINMAOverrides : List Override := [

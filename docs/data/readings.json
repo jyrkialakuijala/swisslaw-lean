@@ -197,6 +197,16 @@
   "review": "not reviewed"
  },
  {
+  "module": "SwissLaw.ERV.BookBoundary",
+  "declaration": "SwissLaw.ERV.Books.classify",
+  "line": 122,
+  "provisions": [
+   "Art. 4b, 5 ERV; HBEV-FINMA Art. 3"
+  ],
+  "reading": "Reading adopted: where Art. 5 Abs. 3 requires the trading book but Abs. 1 forbids it, Abs. 1 prevails.",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.ERV.Collateral",
   "declaration": "SwissLaw.ERV.Collateral.byBand",
   "line": 134,

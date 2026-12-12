@@ -44,6 +44,7 @@ import SwissLaw.BankG.LicenceConditions
 import SwissLaw.BankG.Resolution
 import SwissLaw.BankG.Secrecy
 import SwissLaw.BankG.Systemic
+import SwissLaw.ERV.BookBoundary
 import SwissLaw.ERV.Capital
 import SwissLaw.ERV.Collateral
 import SwissLaw.ERV.Concentration
