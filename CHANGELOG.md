@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Distinct unit types** (`SwissLaw.Units`, ROADMAP 66). `Francs`, `Bps` and `Count` keep a rate from being added to an amount where figures come in; the core stays on `Nat` so that `decide` and `omega` still prove the rules, and the typed operations are proved to be the `Nat` ones.
+
 **One bank record** (`SwissLaw.Bank`, ROADMAP 65). The module records are projections of one `Bank`, so Tier 1, balance sheet and category agree by construction; proved that a bank reaching three category-3 thresholds never qualifies for the small-bank regime.
 
 **Delegation bounds** (`SwissLaw.DelegationBounds`, ROADMAP 64, open item 62). Three ordinance figures proved within their acts; finding FINIV-31-2-half: liability insurance under FINIV Art. 31 Abs. 2 lets own funds fall to half the statutory quarter of fixed costs.
