@@ -205,7 +205,7 @@ against the acts of this project, as in force and as on 1 January 2027 and
 | paragraph omitted | «Art. 2 Bst. e» where the letter sits in Abs. 1: imprecise, not failing |
 | earlier act | «der Bankenverordnung vom 17. Mai 1972»: an earlier act of the name |
 | unknown act | an abbreviation of no act in force («Art. 15 BEHG») |
-| circular | a FINMA circular not in force, or repealed on 1 January 2027 |
+| circular | a FINMA circular not in force, or repealed on 1 January 2027; for a margin number of 2013/7, 2015/2 or 2019/1 («FINMA-RS 2015/2 Rz 104–110»), the articles of the ordinance that take it over |
 
 The documents and the results stay on the machine where it runs: nothing is
 sent anywhere, and `--csv`/`--json` refuse a path inside the repository.

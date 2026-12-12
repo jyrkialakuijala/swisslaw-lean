@@ -108,7 +108,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 89 | Unchanged acts shared between steps instead of generated twice — **done** (`tools/dated.py`) | S |
 | 90 | The lag between publication in the AS and the Fedlex consolidation, tracked — **done** (`tools/as_lag.py`) | S |
 | 91 | Circulars 2013/7, 2015/2 and 2019/1: each margin number mapped to the provision that replaces it — **done** (`tools/concordance.py`, `data/concordance.json`) | L |
-| 92 | That concordance as data, used by the document checker | M |
+| 92 | That concordance as data, used by the document checker — **done** (`tools/check_document.py`) | M |
 | 93 | BV Art. 127 of 2029 (AS 2026 212): its effect on the formalized provisions, recorded | S |
 | 94 | The dated steps as a calendar file (iCalendar) | S |
 | 95 | The view explains a built consolidation and links to the amending act | S |

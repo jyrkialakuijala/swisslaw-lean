@@ -25,7 +25,9 @@ Reported for each citation that needs a look:
   not yet in force it cites an act adopted but not yet in force
   earlier act      it names an earlier act of the same name («Bankenverordnung vom 17. Mai 1972»)
   unknown act      it names, by abbreviation, an act not in force (BEHG, VSB)
-  circular         a FINMA circular that is not in force, or that is repealed on a date ahead
+  circular         a FINMA circular that is not in force, or that is repealed on a date ahead;
+                   for a margin number («FINMA-RS 2015/2 Rz 104–110») of one the FINMA
+                   ordinances replace, the provisions that take it over (tools/concordance.py)
 
 Citations of acts outside this project's set are counted, not checked. With --all,
 every citation found is listed, including those that resolve and the articles no act
@@ -351,6 +353,9 @@ def check(documents):
                 elif cid in repealed:
                     finding, detail = "circularRepealedThen", \
                         f"repealed on {repealed[cid]['date']} by the {repealed[cid]['by']}"
+                    rz = margin(words, m)
+                    if rz:
+                        detail += "; " + replacement(cid, rz)
                 elif cid not in circs:
                     finding, detail = "circularNotInForce", "not among FINMA's circulars in force (data/circulars.json)"
                 else:
@@ -359,6 +364,35 @@ def check(documents):
                 rows.append((doc.name, loc, g.norm_space(m.group(0)), "FINMA-RS", cid, "", finding, detail))
 
     return rows, tally, dates
+
+
+# «FINMA-RS 2015/2 Rz 104–110», «Rz 84 des FINMA-RS 2019/1».
+RZ_AFTER = re.compile(r"^\s*,?\s*(?:Rz\.?|Randziffern?)\s*(\d+(?:\.\d+)?)(?:\s*[-–]\s*(\d+(?:\.\d+)?))?")
+RZ_BEFORE = re.compile(r"(?:Rz\.?|Randziffern?)\s*(\d+(?:\.\d+)?)(?:\s*[-–]\s*(\d+(?:\.\d+)?))?"
+                       r"\s+(?:des\s+|der\s+|im\s+|gemäss\s+)?$")
+
+
+def margin(words, m):
+    """The margin numbers a circular citation names: (first, last) or None."""
+    r = RZ_AFTER.match(words[m.end():m.end() + 40]) or RZ_BEFORE.search(words[max(0, m.start() - 40):m.start()])
+    return (r.group(1), r.group(2) or r.group(1)) if r else None
+
+
+def replacement(cid, rz):
+    """What FINMA's concordance (tools/concordance.py) gives for margin numbers rz of cid."""
+    import concordance as co
+    lo, hi = rz
+    label = f"Rz {lo}" + (f"–{hi}" if hi != lo else "")
+    margins = co.margins(cid)
+    if margins is None:
+        return f"{label}: no concordance recorded"
+    keys = list(margins)
+    if lo not in keys or hi not in keys:
+        return f"{label}: not a margin number of the circular"
+    provs = []
+    for k in keys[keys.index(lo):keys.index(hi) + 1]:
+        provs += [p for p in margins[k] if p not in provs]
+    return f"{label} → {', '.join(provs)}" if provs else f"{label}: in no row of FINMA's concordance"
 
 
 def selftest(update=False):
