@@ -12,6 +12,8 @@ open SwissLaw.Fedlex
 def BV : List ArticleNorms := [
   { art := "1", norms := [
       { path := "", kind := .effect, quote := "Das Schweizervolk und die Kantone Zürich, Bern, Luzern, Uri, Schwyz, Obwalden und Nidwalden, Glarus, Zug, Freiburg, Solothurn, Basel-Stadt und Basel-Landschaft, Schaffhausen, Appenzell Ausserrhoden …", modelled := true, models := ["SwissLaw.BV.Cantons"] }] },
+  { art := "4", norms := [
+      { path := "", kind := .effect, quote := "Die Landessprachen sind Deutsch, Französisch, Italienisch und Rätoromanisch.", modelled := true, models := ["SwissLaw.BV.FederalCouncil"] }] },
   { art := "7", norms := [
       { path := "", kind := .effect, quote := "Die Würde des Menschen ist zu achten und zu schützen.", modelled := true, models := ["SwissLaw.BV.FundamentalRights"] }] },
   { art := "8", norms := [
@@ -209,10 +211,14 @@ def BV : List ArticleNorms := [
       { path := "3", kind := .procedure, quote := "Ein dringlich erklärtes Bundesgesetz, das keine Verfassungsgrundlage hat, tritt ein Jahr nach Annahme durch die Bundesversammlung ausser Kraft, wenn es nicht innerhalb dieser Frist von Volk und …", modelled := true, models := ["SwissLaw.BV.Referendum"] },
       { path := "4", kind := .permission, quote := "Ein dringlich erklärtes Bundesgesetz, das in der Abstimmung nicht angenommen wird, kann nicht erneuert werden.", modelled := true, models := ["SwissLaw.BV.Referendum"] }] },
   { art := "175", norms := [
-      { path := "1", kind := .effect, quote := "Der Bundesrat besteht aus sieben Mitgliedern.", modelled := false, models := [] },
+      { path := "1", kind := .effect, quote := "Der Bundesrat besteht aus sieben Mitgliedern.", modelled := true, models := ["SwissLaw.BV.FederalCouncil"] },
       { path := "2", kind := .effect, quote := "Die Mitglieder des Bundesrates werden von der Bundesversammlung nach jeder Gesamterneuerung des Nationalrates gewählt.", modelled := false, models := [] },
       { path := "3", kind := .effect, quote := "Sie werden aus allen Schweizerbürgerinnen und Schweizerbürgern, welche als Mitglieder des Nationalrates wählbar sind, auf die Dauer von vier Jahren gewählt.", modelled := true, models := ["SwissLaw.BV.Assembly"] },
-      { path := "4", kind := .effect, quote := "Dabei ist darauf Rücksicht zu nehmen, dass die Landesgegenden und Sprachregionen angemessen vertreten sind.", modelled := false, models := [] }] },
+      { path := "4", kind := .effect, quote := "Dabei ist darauf Rücksicht zu nehmen, dass die Landesgegenden und Sprachregionen angemessen vertreten sind.", modelled := true, models := ["SwissLaw.BV.FederalCouncil"] }] },
+  { art := "176", norms := [
+      { path := "1", kind := .duty, quote := "Die Bundespräsidentin oder der Bundespräsident führt den Vorsitz im Bundesrat.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Die Bundespräsidentin oder der Bundespräsident und die Vizepräsidentin oder der Vizepräsident des Bundesrates werden von der Bundesversammlung aus den Mitgliedern des Bundesrates auf die Dauer eines …", modelled := true, models := ["SwissLaw.BV.FederalCouncil"] },
+      { path := "3", kind := .permission, quote := "Die Wiederwahl für das folgende Jahr ist ausgeschlossen. Die Bundespräsidentin oder der Bundespräsident kann nicht zur Vizepräsidentin oder zum Vizepräsidenten des folgenden Jahres gewählt werden.", modelled := true, models := ["SwissLaw.BV.FederalCouncil"] }] },
   { art := "192", norms := [
       { path := "1", kind := .permission, quote := "Die Bundesverfassung kann jederzeit ganz oder teilweise revidiert werden.", modelled := true, models := ["SwissLaw.BV.RevisionRoutes"] },
       { path := "2", kind := .effect, quote := "Wo die Bundesverfassung und die auf ihr beruhende Gesetzgebung nichts anderes bestimmen, erfolgt die Revision auf dem Weg der Gesetzgebung.", modelled := false, models := [] }] },
@@ -232,8 +238,8 @@ def BV : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem BV_covers : covers BV.act BV = true := by decide +kernel
 
-/-- 128 of the 162 entries are read by a formal model. -/
-theorem BV_modelled : modelledCount BV = 128 ∧ normCount BV = 162 := by decide +kernel
+/-- 133 of the 166 entries are read by a formal model. -/
+theorem BV_modelled : modelledCount BV = 133 ∧ normCount BV = 166 := by decide +kernel
 
 /-- The rules of the FINMAG articles the meaning layer cites. -/
 def FINMAG : List ArticleNorms := [

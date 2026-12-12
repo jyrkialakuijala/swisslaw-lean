@@ -1,5 +1,25 @@
 [
  {
+  "module": "SwissLaw.BV.FederalCouncil",
+  "declaration": "SwissLaw.BV.FederalCouncil.languagesRepresented",
+  "line": 42,
+  "provisions": [
+   "Art. 175 Abs. 4 BV"
+  ],
+  "reading": "Reading adopted: «Rücksicht zu nehmen» is a duty to take into account, not a condition of the election's validity; what is «angemessen» is for the Federal Assembly. The model reports, it does not judge.",
+  "review": "not reviewed"
+ },
+ {
+  "module": "SwissLaw.BV.FederalCouncil",
+  "declaration": "SwissLaw.BV.FederalCouncil.Presidency.valid",
+  "line": 70,
+  "provisions": [
+   "Art. 176 Abs. 2 BV"
+  ],
+  "reading": "Reading adopted: they are two different members.",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.BV.FundamentalRights",
   "declaration": "SwissLaw.BV.Rights.LegalPersons",
   "line": 42,

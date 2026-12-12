@@ -14,6 +14,12 @@ theorems: the core content is absolute, a serious restriction needs a law in
 the formal sense, and a danger replaces the legal basis but not the
 justification. Example: an activity ban under Art. 33 FINMAG.
 
+**The Federal Council** (`SwissLaw.BV.FederalCouncil`, ROADMAP 5). Art. 175
+Abs. 1 (seven members) as a condition of validity; Abs. 4 (regions and
+language regions) as a report, with a theorem that the two are independent.
+Art. 176 Abs. 2–3: the presidency year by year, and a proof that the
+customary rotation meets the rules for every year.
+
 **Design changes from the hazard analysis** (`HazardAnalysis.md`, section 6).
 - `tools/textchecks.py`: over every provision in German, French and Italian,
   doubled words and impossible dates, and the cited articles, percentages and
