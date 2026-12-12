@@ -1,0 +1,12 @@
+{
+ "id": "ERV-Anhang9-1341",
+ "verdict": "confirmed",
+ "checked": [
+  "ERV Anhang 9 Ziff. 2.1",
+  "ERV Anhang 9 Ziff. 2.2",
+  "ERV Anhang 9 Ziff. 2 (French and Italian)",
+  "ERV Anhang 9 Ziff. 2 version of 2027-01-01"
+ ],
+ "note": "The rows read G1 «< 697», G2 «< 912», G3 «< 1127», G4 «< 1341 Mrd. CHF»; Ziff. 2.2 «über 1341 Milliarden Franken». The heading of 2.1 is «bis zu 1341». French «E4 < 1341 milliards» and «supérieur à 1341», Italian «G4 < 1341 mia.» and «superiore a 1341»: the same. The 2027 text has «G4 | ≤ 1591 Mrd. CHF», consistent with its heading.",
+ "counterReading": "The heading «bis zu 1341» settles the case: exactly 1341 billion is under Ziff. 2.1, and the only candidate is its last bucket, G4. On that reading the rows are imprecise, not the law incomplete; the practical effect is nil, and the 2027 version removes the doubt."
+}

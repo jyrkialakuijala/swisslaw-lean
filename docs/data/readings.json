@@ -337,6 +337,24 @@
   "review": "not reviewed"
  },
  {
+  "module": "SwissLaw.ERV.SystemicTable",
+  "declaration": "(section: Anhang 9 ERV — the surcharges of systemically important bank)",
+  "line": 19,
+  "provisions": [],
+  "reading": "Reading adopted: the rows «Bei einem Marktanteil von 27 Prozent und mehr» and «Bei einem Gesamtengagement von über …» begin a fifth bucket at their lower end, with one more step; each further 5 percentage points, or 215 or 255 billion, adds a step. The tables are generated up to 100 % market share and to twenty steps above the last bucket, beyond any bank's size.",
+  "review": "not reviewed"
+ },
+ {
+  "module": "SwissLaw.ERV.SystemicTable",
+  "declaration": "SwissLaw.ERV.Systemic.Table.gap_at_1341",
+  "line": 140,
+  "provisions": [
+   "The gap of the table in force"
+  ],
+  "reading": "Reading adopted: the heading of Ziff. 2.1 decides, and the amount is in its highest bucket, G4 (`sizeRows2025`).",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.FIDLEG.Conduct",
   "declaration": "SwissLaw.FIDLEG.inquiry",
   "line": 115,

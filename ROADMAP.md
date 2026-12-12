@@ -30,7 +30,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 16 | ERV: operational risk under the standard approach (business indicator component) — **done** (`ERV.OperationalRisk`; Anhang 5a formulas are images, so BI is an input) | M |
 | 17 | ERV: the leverage ratio exposure measure, by component — **done** (`ERV.LeverageExposure`) | M |
 | 18 | ERV: the countercyclical buffer weighted by jurisdiction — **done** (`ERV.Countercyclical`) | S |
-| 19 | ERV Art. 124–133: the surcharges and rebates of systemically important banks with the parameters of 2027 | M |
+| 19 | ERV Art. 124–133: the surcharges and rebates of systemically important banks with the parameters of 2027 — **done** (`ERV.SystemicTable`; new finding ERV-Anhang9-1341) | M |
 | 20 | ERV Art. 148 ff.: the transitional provisions as dated parameters | S |
 | 21 | `ERV.Software` into `ERV.Capital`: the CET1 after the 2029 deduction feeds the capital ratios | S |
 | 22 | `ERV.LargeExposurePositions` into `ERV.Concentration`: one function from a list of counterparties and parts to the limit check of each | S |

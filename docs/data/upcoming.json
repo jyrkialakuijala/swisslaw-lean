@@ -190,6 +190,18 @@
     "5quater"
    ],
    [
+    "129",
+    "2"
+   ],
+   [
+    "129",
+    "3"
+   ],
+   [
+    "129",
+    "4"
+   ],
+   [
     "72a",
     "1"
    ],
@@ -631,6 +643,72 @@
    "module": "SwissLaw/BankG/DepositProtection.lean",
    "line": 109,
    "quote": "Hypotheken, Darlehen oder in anderen Konti vorliegende Überzüge … dürfen nicht berücksichtigt werden"
+  },
+  {
+   "act": "ERV",
+   "module": "SwissLaw/ERV/SystemicTable.lean",
+   "line": 16,
+   "quote": "Je weitere 215 Milliarden Franken"
+  },
+  {
+   "act": "ERV",
+   "module": "SwissLaw/ERV/SystemicTable.lean",
+   "line": 42,
+   "quote": "G1 | < 697 Mrd. CHF"
+  },
+  {
+   "act": "ERV",
+   "module": "SwissLaw/ERV/SystemicTable.lean",
+   "line": 42,
+   "quote": "G2 | < 912 Mrd. CHF"
+  },
+  {
+   "act": "ERV",
+   "module": "SwissLaw/ERV/SystemicTable.lean",
+   "line": 43,
+   "quote": "G3 | < 1127 Mrd. CHF"
+  },
+  {
+   "act": "ERV",
+   "module": "SwissLaw/ERV/SystemicTable.lean",
+   "line": 43,
+   "quote": "G4 | < 1341 Mrd. CHF"
+  },
+  {
+   "act": "ERV",
+   "module": "SwissLaw/ERV/SystemicTable.lean",
+   "line": 43,
+   "quote": "Bei einem Gesamtengagement von über 1341 Milliarden Franken"
+  },
+  {
+   "act": "ERV",
+   "module": "SwissLaw/ERV/SystemicTable.lean",
+   "line": 123,
+   "quote": "< 1341 Mrd. CHF"
+  },
+  {
+   "act": "ERV",
+   "module": "SwissLaw/ERV/SystemicTable.lean",
+   "line": 124,
+   "quote": "über 1341 Milliarden Franken"
+  },
+  {
+   "act": "ERV",
+   "module": "SwissLaw/ERV/SystemicTable.lean",
+   "line": 134,
+   "quote": "< 1341 Mrd. CHF"
+  },
+  {
+   "act": "ERV",
+   "module": "SwissLaw/ERV/SystemicTable.lean",
+   "line": 135,
+   "quote": "über 1341 Milliarden Franken"
+  },
+  {
+   "act": "ERV",
+   "module": "SwissLaw/ERV/SystemicTable.lean",
+   "line": 136,
+   "quote": "Bei einem Gesamtengagement von bis zu 1341 Milliarden Franken"
   },
   {
    "act": "GwV-FINMA",

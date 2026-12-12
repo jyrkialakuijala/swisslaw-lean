@@ -1708,11 +1708,11 @@ def ERV : List ArticleNorms := [
       { path := "2/b", kind := .effect, quote := "dem Anteil an der Gesamtheit der nach Risiko gewichteten Positionen nach Artikel 42b (RWA-Quote).", modelled := true, models := ["SwissLaw.ERV.Systemic"] }] },
   { art := "129", norms := [
       { path := "1", kind := .effect, quote := "Die Gesamtanforderung an die Eigenmittel ergibt sich aus einer Sockelanforderung zuzüglich Zuschlägen je für den Marktanteil und für die dem Gesamtengagement entsprechende Grösse der Bank.", modelled := true, models := ["SwissLaw.ERV.Systemic"] },
-      { path := "2", kind := .effect, quote := "Die Sockelanforderung beträgt:", modelled := true, models := ["SwissLaw.ERV.Systemic"] },
-      { path := "2/a", kind := .effect, quote := "4,5 Prozent Leverage Ratio;", modelled := true, models := ["SwissLaw.ERV.Systemic"] },
-      { path := "2/b", kind := .effect, quote := "12,86 Prozent RWA-Quote.", modelled := true, models := ["SwissLaw.ERV.Systemic"] },
-      { path := "3", kind := .effect, quote := "Zur Festsetzung der Zuschläge weist die FINMA die Banken periodisch Stufen zu, die deren Marktanteil und Gesamtengagement entsprechen («Buckets»). Die dafür massgeblichen Werte und die Zuschläge sind …", modelled := true, models := ["SwissLaw.ERV.Systemic"] },
-      { path := "4", kind := .effect, quote := "Der Marktanteil bestimmt sich nach dem höheren der durchschnittlichen Marktanteile des inländischen Kreditgeschäfts und des inländischen Einlagengeschäfts auf der Grundlage der statistischen …", modelled := true, models := ["SwissLaw.ERV.Systemic"] },
+      { path := "2", kind := .effect, quote := "Die Sockelanforderung beträgt:", modelled := true, models := ["SwissLaw.ERV.Systemic", "SwissLaw.ERV.SystemicTable"] },
+      { path := "2/a", kind := .effect, quote := "4,5 Prozent Leverage Ratio;", modelled := true, models := ["SwissLaw.ERV.Systemic", "SwissLaw.ERV.SystemicTable"] },
+      { path := "2/b", kind := .effect, quote := "12,86 Prozent RWA-Quote.", modelled := true, models := ["SwissLaw.ERV.Systemic", "SwissLaw.ERV.SystemicTable"] },
+      { path := "3", kind := .effect, quote := "Zur Festsetzung der Zuschläge weist die FINMA die Banken periodisch Stufen zu, die deren Marktanteil und Gesamtengagement entsprechen («Buckets»). Die dafür massgeblichen Werte und die Zuschläge sind …", modelled := true, models := ["SwissLaw.ERV.Systemic", "SwissLaw.ERV.SystemicTable"] },
+      { path := "4", kind := .effect, quote := "Der Marktanteil bestimmt sich nach dem höheren der durchschnittlichen Marktanteile des inländischen Kreditgeschäfts und des inländischen Einlagengeschäfts auf der Grundlage der statistischen …", modelled := true, models := ["SwissLaw.ERV.Systemic", "SwissLaw.ERV.SystemicTable"] },
       { path := "5", kind := .procedure, quote := "Das EFD überprüft regelmässig die in Anhang 9 festgelegten Werte und Zuschläge im Zusammenhang mit der Systemstabilität und der Wettbewerbsfähigkeit der systemrelevanten Banken und beantragt dem …", modelled := false, models := [] }] },
   { art := "130", norms := [
       { path := "1", kind := .duty, quote := "Systemrelevante Banken haben dauernd Mindesteigenmittel zu halten in der Höhe von:", modelled := true, models := ["SwissLaw.ERV.Systemic"] },

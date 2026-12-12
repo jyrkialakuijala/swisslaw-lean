@@ -56,6 +56,7 @@ import SwissLaw.ERV.OperationalRisk
 import SwissLaw.ERV.OutputFloor
 import SwissLaw.ERV.RiskWeights
 import SwissLaw.ERV.Systemic
+import SwissLaw.ERV.SystemicTable
 import SwissLaw.ERV.ThresholdDeductions
 import SwissLaw.FIDLEG.Clients
 import SwissLaw.FIDLEG.Conduct

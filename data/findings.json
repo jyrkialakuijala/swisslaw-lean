@@ -198,6 +198,15 @@
   "summary": "Exactly 33⅓ % must be disclosed (Art. 120) but triggers no mandatory offer (Art. 135: «überschreitet»)."
  },
  {
+  "id": "ERV-Anhang9-1341",
+  "family": "logic",
+  "basis": "proved",
+  "act": "ERV",
+  "site": "129/3",
+  "theorem": "ERV.Systemic.Table.gap_at_1341",
+  "summary": "Anhang 9 Ziff. 2 (Art. 129 Abs. 3): a Gesamtengagement of exactly 1341 billion francs is under the heading of Ziff. 2.1 («bis zu 1341 Milliarden Franken») but in none of its buckets (G4 is «< 1341 Mrd. CHF»), and Ziff. 2.2 begins «über 1341». Same in French and Italian. The version of 1 January 2027 makes G4 «≤ 1591 Mrd. CHF»."
+ },
+ {
   "id": "FinfraG-98-exact",
   "family": "logic",
   "basis": "proved",
