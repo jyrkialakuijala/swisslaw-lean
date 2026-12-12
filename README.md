@@ -513,6 +513,7 @@ ingress cites an Art. 128 Abs. 2 KAG that does not exist.
 | `SwissLaw.KAG.Diversification` | KKV Art. 78, 82, 83: risk spreading of securities funds; at least 16 issuers, 5 for an index fund |
 | `SwissLaw.KAG.RealEstateFunds` | KKV Art. 86–89, 96, 100: residential, mixed and commercial buildings by commercial income, at least ten properties none above 25 %, the caps by asset class and the joint 40 % cap, encumbrance of a third (half for a time) with credit lines counted, and the borrowing, pledging and exposure limits of other funds |
 | `SwissLaw.KAG.FundRisk` | KKV-FINMA (with KKV Art. 72 Abs. 3): securities lending and repo limits, 100 % collateral, total exposure under the commitment approach (100 %, 200 %, 210 %), VaR parameters and the twice-the-reference limit, backtesting outliers, cover with a 15 % haircut on shares, collateral diversification, how often prices are published |
+| `SwissLaw.KAG.LQIF` | KAG Art. 118a–118p with KKV Art. 126c–126q: the Limited Qualified Investor Fund: legal forms, who runs it, the change of status from a supervised fund (two thirds of entrepreneur shares for a SICAV), the reporting and start-up deadlines, redemption at least every five years, and its limits, proved equal to those of alternative funds |
 | `SwissLaw.FINMAG.Levy` | FINMA-GebV Art. 8, 9, 13, 16: hourly rate, surcharge, refund threshold, base levy |
 | `SwissLaw.FINMAG.Supervision` | FINMAG Art. 3, 29–37: supervised persons, measures |
 | `SwissLaw.FINIG.Cascade`, `.Capital` | FINIG Art. 6, 11, 22–24: licence cascade, de minimis, capital |

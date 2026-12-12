@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**L-QIF** (`SwissLaw.KAG.LQIF`, ROADMAP 55). Proved that the L-QIF limits of KKV Art. 126p are exactly those of other funds for alternative investments, and that the start-up periods for minimum assets and for the investment limits both end two years after launch at the latest (absent the limits extension).
+
 **KKV-FINMA numbers** (`SwissLaw.KAG.FundRisk`, ROADMAP 54), the first module on the KKV-FINMA. Proved that opposite futures add up in the gross derivative exposure, that more than six outliers in 250 backtests trigger notice and older ones drop out, and that net assets plus 100 % of derivatives never exceed the 200 % ceiling.
 
 **Real-estate and other funds** (`SwissLaw.KAG.RealEstateFunds`, ROADMAP 53). Reading adopted: a building with at most 20 % commercial income is residential; Art. 86 Abs. 2 gives no figure for it.

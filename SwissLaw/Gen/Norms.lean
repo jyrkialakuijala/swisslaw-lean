@@ -2953,12 +2953,40 @@ def KAG : List ArticleNorms := [
       { path := "1/c", kind := .effect, quote := "die nicht an einer Schweizer Börse kotiert ist.", modelled := true, models := ["SwissLaw.KAG.FundTypes"] },
       { path := "2", kind := .power, quote := "Zwischen den eigenen Mitteln der SICAF und deren Gesamtvermögen muss ein angemessenes Verhältnis bestehen. Der Bundesrat regelt dieses Verhältnis.", modelled := false, models := [] }] },
   { art := "118a", norms := [
-      { path := "1", kind := .definition, quote := "Ein L-QIF ist eine kollektive Kapitalanlage, die:", modelled := true, models := ["SwissLaw.KAG.FundTypes"] },
-      { path := "1/a", kind := .definition, quote := "ausschliesslich qualifizierten Anlegerinnen und Anlegern offensteht;", modelled := true, models := ["SwissLaw.KAG.FundTypes"] },
-      { path := "1/b", kind := .definition, quote := "für den Fall, dass sie ihre Mittel direkt in Immobilien anlegt, ausschliesslich Anlegerinnen und Anlegern offensteht, die professionelle Kundinnen und Kunden nach Artikel 4 Absatz 3 Buchstaben a–h …", modelled := true, models := ["SwissLaw.KAG.FundTypes"] },
-      { path := "1/c", kind := .definition, quote := "gemäss den Vorschriften der Artikel 118g und 118h verwaltet wird; und", modelled := true, models := ["SwissLaw.KAG.FundTypes"] },
-      { path := "1/d", kind := .definition, quote := "weder über eine Bewilligung noch eine Genehmigung der FINMA verfügt und auch nicht von der FINMA beaufsichtigt wird.", modelled := true, models := ["SwissLaw.KAG.FundTypes"] },
+      { path := "1", kind := .definition, quote := "Ein L-QIF ist eine kollektive Kapitalanlage, die:", modelled := true, models := ["SwissLaw.KAG.FundTypes", "SwissLaw.KAG.LQIF"] },
+      { path := "1/a", kind := .definition, quote := "ausschliesslich qualifizierten Anlegerinnen und Anlegern offensteht;", modelled := true, models := ["SwissLaw.KAG.FundTypes", "SwissLaw.KAG.LQIF"] },
+      { path := "1/b", kind := .definition, quote := "für den Fall, dass sie ihre Mittel direkt in Immobilien anlegt, ausschliesslich Anlegerinnen und Anlegern offensteht, die professionelle Kundinnen und Kunden nach Artikel 4 Absatz 3 Buchstaben a–h …", modelled := true, models := ["SwissLaw.KAG.FundTypes", "SwissLaw.KAG.LQIF"] },
+      { path := "1/c", kind := .definition, quote := "gemäss den Vorschriften der Artikel 118g und 118h verwaltet wird; und", modelled := true, models := ["SwissLaw.KAG.FundTypes", "SwissLaw.KAG.LQIF"] },
+      { path := "1/d", kind := .definition, quote := "weder über eine Bewilligung noch eine Genehmigung der FINMA verfügt und auch nicht von der FINMA beaufsichtigt wird.", modelled := true, models := ["SwissLaw.KAG.FundTypes", "SwissLaw.KAG.LQIF"] },
       { path := "2", kind := .effect, quote := "Er untersteht diesem Gesetz, soweit dieses nichts anderes bestimmt.", modelled := false, models := [] }] },
+  { art := "118b", norms := [
+      { path := "1", kind := .permission, quote := "Eine kollektive Kapitalanlage, die über eine Bewilligung oder Genehmigung der FINMA verfügt, kann diese zurückgeben, wenn:", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "1/a", kind := .permission, quote := "sie die Voraussetzungen nach Artikel 118a Absatz 1 Buchstaben a−c erfüllt; und", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "1/b", kind := .permission, quote := "sichergestellt ist, dass die Interessen der Anlegerinnen und Anleger gewahrt werden.", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "2", kind := .power, quote := "Der Bundesrat regelt die Einzelheiten. Er legt die Massnahmen fest, die sicherstellen, dass die Interessen der Anlegerinnen und Anleger gewahrt werden.", modelled := false, models := [] }] },
+  { art := "118c", norms := [
+      { path := "", kind := .permission, quote := "Der L-QIF kann die Rechtsform des vertraglichen Anlagefonds, der SICAV oder der KmGK haben.", modelled := true, models := ["SwissLaw.KAG.LQIF"] }] },
+  { art := "118f", norms := [
+      { path := "1", kind := .power, quote := "Das nach Artikel 118g Absatz 1 oder 118h Absatz 1, 2 oder 4 für die Verwaltung zuständige Institut meldet dem Eidgenössischen Finanzdepartement (EFD) die Übernahme oder Aufgabe der Verwaltung eines …", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "2", kind := .duty, quote := "Das EFD führt ein öffentlich zugängliches Verzeichnis über sämtliche L-QIF und die jeweils für die Verwaltung nach Artikel 118g Absatz 1 oder 118h Absatz 1, 2 oder 4 zuständigen Institute.", modelled := false, models := [] },
+      { path := "3", kind := .permission, quote := "Es kann beim L-QIF und den nach Artikel 118g Absatz 1 oder 118h Absatz 1, 2 oder 4 für die Verwaltung zuständigen Instituten zu statistischen Zwecken Daten über die Geschäftstätigkeit des L-QIF …", modelled := false, models := [] },
+      { path := "4", kind := .duty, quote := "Es kann diese Daten durch Dritte erheben lassen oder die in Absatz 3 genannten Personen verpflichten, ihm diese zu melden.", modelled := false, models := [] },
+      { path := "5", kind := .effect, quote := "Artikel 144 Absätze 2 und 3 gilt sinngemäss.", modelled := false, models := [] }] },
+  { art := "118g", norms := [
+      { path := "1", kind := .effect, quote := "Ein L-QIF in der Rechtsform des vertraglichen Anlagefonds wird von einer Fondsleitung verwaltet.", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "2", kind := .permission, quote := "Die Fondsleitung darf die Anlageentscheide unter den Voraussetzungen nach den Artikeln 14 Absatz 1 und 35 FINIG übertragen:", modelled := false, models := [] },
+      { path := "2/a", kind := .permission, quote := "einem Verwalter von Kollektivvermögen nach Artikel 2 Absatz 1 Buchstabe c FINIG;", modelled := false, models := [] },
+      { path := "2/b", kind := .permission, quote := "einem ausländischen Verwalter von Kollektivvermögen, wenn:", modelled := false, models := [] },
+      { path := "2/b/1", kind := .permission, quote := "dieser in seinem Sitzstaat einer angemessenen Regulierung und Aufsicht untersteht, und", modelled := false, models := [] },
+      { path := "2/b/2", kind := .permission, quote := "zwischen der FINMA und der jeweils zuständigen ausländischen Aufsichtsbehörde eine Vereinbarung über die Zusammenarbeit und den Informationsaustausch besteht, sofern das ausländische Recht eine …", modelled := false, models := [] },
+      { path := "3", kind := .permission, quote := "Der Verwalter von Kollektivvermögen darf die Anlageentscheide unter den Voraussetzungen nach den Artikeln 14 Absatz 1 und 27 Absatz 1 FINIG auf Personen nach Absatz 2 dieser Bestimmung übertragen.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Im Fondsvertrag ist anzugeben, wem die Anlageentscheide übertragen werden.", modelled := false, models := [] }] },
+  { art := "118h", norms := [
+      { path := "1", kind := .duty, quote := "Ein L-QIF in der Rechtsform der SICAV muss die Administration und die Anlageentscheide ein und derselben Fondsleitung übertragen.", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "2", kind := .duty, quote := "Ein L-QIF in der Rechtsform der KmGK muss die Geschäftsführung an einen Verwalter von Kollektivvermögen übertragen.", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "3", kind := .effect, quote := "Die Weiterübertragung der Anlageentscheide richtet sich nach Artikel 118g Absätze 2 und 3.", modelled := false, models := [] },
+      { path := "4", kind := .duty, quote := "Ein L-QIF in der Rechtsform der KmGK muss die Geschäftsführung nicht übertragen, wenn die Komplementäre Banken, Versicherungsunternehmen im Sinne des VAG, Wertpapierhäuser, Fondsleitungen oder …", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "5", kind := .effect, quote := "In den Statuten oder im Gesellschaftsvertrag ist anzugeben, wem die Geschäftsführung oder die Administration übertragen wird.", modelled := false, models := [] }] },
   { art := "120", norms := [
       { path := "1", kind := .duty, quote := "Ausländische kollektive Kapitalanlagen müssen von der FINMA genehmigt werden, bevor sie in der Schweiz nicht qualifizierten Anlegerinnen und Anlegern angeboten werden. Der Vertreter legt der FINMA …", modelled := true, models := ["SwissLaw.KAG.FundTypes"] },
       { path := "2", kind := .effect, quote := "Die Genehmigung wird erteilt, wenn:", modelled := false, models := [] },
@@ -2979,8 +3007,8 @@ def KAG : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem KAG_covers : covers KAG.act KAG = true := by decide +kernel
 
-/-- 23 of the 52 entries are read by a formal model. -/
-theorem KAG_modelled : modelledCount KAG = 23 ∧ normCount KAG = 52 := by decide +kernel
+/-- 32 of the 75 entries are read by a formal model. -/
+theorem KAG_modelled : modelledCount KAG = 32 ∧ normCount KAG = 75 := by decide +kernel
 
 /-- Relations the KAG states between its provisions. -/
 def KAGOverrides : List Override := [
@@ -3377,6 +3405,81 @@ def KKV : List ArticleNorms := [
       { path := "2/c", kind := .permission, quote := "ein Gesamtengagement von höchstens 600 Prozent des Nettofondsvermögens eingehen;", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
       { path := "2/d", kind := .permission, quote := "Leerverkäufe tätigen.", modelled := true, models := ["SwissLaw.KAG.RealEstateFunds"] },
       { path := "3", kind := .effect, quote := "Das Fondsreglement nennt die Anlagebeschränkungen ausdrücklich. Es regelt zudem Art und Höhe der zulässigen Leerverkäufe.", modelled := false, models := [] }] },
+  { art := "126c", norms := [
+      { path := "1", kind := .effect, quote := "Der Statuswechsel von einer beaufsichtigten kollektiven Kapitalanlage zu einem L‑QIF bedarf vorgängig der Genehmigung und gegebenenfalls der Bewilligung durch die FINMA.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Die FINMA genehmigt den Statuswechsel und bewilligt ihn gegebenenfalls, wenn:", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "2/a", kind := .effect, quote := "die Voraussetzungen nach Artikel 118a Absatz 1 Buchstaben a–c KAG erfüllt sind;", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "2/b", kind := .effect, quote := "der Fondsvertrag, das Anlagereglement oder der Gesellschaftsvertrag die Möglichkeit eines Statuswechsels vorsehen;", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "2/c", kind := .effect, quote := "weder der kollektiven Kapitalanlage noch den Anlegerinnen und Anlegern aus dem Statuswechsel Kosten erwachsen; und", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "2/d", kind := .effect, quote := "bei einer kollektiven Kapitalanlage in der Rechtsform:", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "2/d/1", kind := .effect, quote := "nur noch Anlegerinnen und Anleger in der kollektiven Kapitalanlage verbleiben, die dem Statuswechsel ausdrücklich zugestimmt haben,", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "2/d/2", kind := .effect, quote := "nur noch Anlegerinnen und Anleger in der kollektiven Kapitalanlage verbleiben, die dem Statuswechsel ausdrücklich zugestimmt haben,", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "2/d/3", kind := .effect, quote := "der Rechtsform der KmGK: sämtliche Anlegerinnen und Anleger dem Statuswechsel zugestimmt haben.", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "3", kind := .power, quote := "Die FINMA kann die Voraussetzungen für einen Statuswechsel zu einem L-QIF näher umschreiben.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Sie legt in ihrem Entscheid über ihre Genehmigung und gegebenenfalls Bewilligung des Statuswechsels das Datum der Entlassung der kollektiven Kapitalanlage aus der Aufsicht fest.", modelled := false, models := [] }] },
+  { art := "126d", norms := [
+      { path := "1", kind := .duty, quote := "Die Fondsleitung, der Verwaltungsrat einer SICAV und die Komplementäre einer KmGK müssen den Beschluss zu einem Statuswechsel zu einem L‑QIF der FINMA unverzüglich mitteilen.", modelled := false, models := [] },
+      { path := "2", kind := .duty, quote := "Bei einer kollektiven Kapitalanlage in der Rechtsform des vertraglichen Anlagefonds oder der SICAV ist der Beschluss zum Statuswechsel in den Publikationsorganen zu veröffentlichen. Die Publikation …", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "2/a", kind := .duty, quote := "einen Hinweis auf die Auswirkungen des Statuswechsels auf den Genehmigungs- oder Bewilligungsstatus der kollektiven Kapitalanlage, insbesondere auf die Entlassung der kollektiven Kapitalanlage aus …", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "2/b", kind := .permission, quote := "den Hinweis, dass die Anlegerinnen und Anleger innert 30 Tagen nach der Publikation wählen können, ob sie:", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "2/b/1", kind := .permission, quote := "in der kollektiven Kapitalanlage verbleiben, falls sie dem Statuswechsel ausdrücklich zustimmen, oder", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "2/b/2", kind := .permission, quote := "ihre Anteile unter Beachtung der vertraglichen oder reglementarischen Rückgabefristen und -termine zurückgeben, falls sie ihre Anteile kündigen;", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "2/c", kind := .duty, quote := "den Hinweis, dass diejenigen Anlegerinnen und Anleger, die ihr Wahlrecht nach Buchstabe b nicht wahrnehmen, den Anlegerinnen und Anlegern gleichgestellt werden, die ihre Anteile am 30. Tag nach der …", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "3", kind := .duty, quote := "Bei einer kollektiven Kapitalanlage in der Rechtsform der KmGK müssen die Komplementäre die Kommanditäre vor der Beschlussfassung zum Statuswechsel auf die damit verbundenen Auswirkungen auf den …", modelled := false, models := [] }] },
+  { art := "126g", norms := [
+      { path := "1", kind := .duty, quote := "Das für die Verwaltung eines L-QIF zuständige Institut muss dem EFD unter Angabe der eigenen Firma und der Bezeichnung oder Firma des L‑QIF Folgendes melden:", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "1/a", kind := .procedure, quote := "die Übernahme der Verwaltung innert 14 Tagen nach der Unterzeichnung des Fondsvertrags oder des Gesellschaftsvertrags oder der Verabschiedung der Statuten;", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "1/b", kind := .procedure, quote := "die Aufgabe der Verwaltung innert 14 Tagen nach der Unterzeichnung des geänderten Fondsvertrags oder des geänderten Gesellschaftsvertrags, der Verabschiedung der geänderten Statuten oder dem …", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "2", kind := .duty, quote := "Bei der Übernahme der Verwaltung muss es dem EFD innert der Frist nach Absatz 1 Buchstabe a zu statistischen Zwecken zudem insbesondere Folgendes melden:", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "2/a", kind := .duty, quote := "die Kontaktdaten des L-QIF und des für die Verwaltung zuständigen Instituts;", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "2/b", kind := .duty, quote := "die Rechtsform, die offene oder geschlossene Natur und die Anlagekategorien des L‑QIF;", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "2/c", kind := .duty, quote := "das Datum der Übernahme der Verwaltung des L-QIF;", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "2/d", kind := .duty, quote := "das voraussichtliche Datum der Lancierung des L-QIF;", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "2/e", kind := .duty, quote := "den Namen und die Kontaktdaten der Depotbank;", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "2/f", kind := .duty, quote := "den Namen und die Kontaktdaten der Prüfgesellschaft;", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "2/g", kind := .duty, quote := "den Namen und die Kontaktdaten des für die Anlageentscheide zuständigen Instituts, sofern die Anlageentscheide übertragen worden sind;", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "2/h", kind := .duty, quote := "den Anlagestil und die Anlagestrategie.", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "3", kind := .duty, quote := "Bei der Aufgabe der Verwaltung muss es dem EFD innert der Frist nach Absatz 1 Buchstabe b zu statistischen Zwecken zudem das Datum der Aufgabe der Verwaltung des L‑QIF melden.", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "4", kind := .duty, quote := "Es muss dem EFD zudem innert jeweils 14 Tagen zu statistischen Zwecken Folgendes melden:", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "4/a", kind := .duty, quote := "das Datum der Lancierung des L-QIF;", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "4/b", kind := .duty, quote := "jede Änderung der nach den Absätzen 2 und 3 gemeldeten Tatsachen;", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "4/c", kind := .duty, quote := "die Eröffnung der Liquidation über den L-QIF.", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "5", kind := .power, quote := "Das EFD kann die Daten nach Absatz 1, Absatz 2 Buchstaben b und e und Absatz 4 Buchstaben a und c in einem Verzeichnis öffentlich zugänglich machen.", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "6", kind := .duty, quote := "Das für die Verwaltung des L-QIF zuständige Institut muss dem EFD oder einem durch das EFD beauftragten Dritten periodisch insbesondere folgende Daten des L‑QIF zu statistischen Zwecken übermitteln:", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "6/a", kind := .duty, quote := "den Vermögensbestand und die Vermögensveränderung;", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "6/b", kind := .duty, quote := "den Wert der herausgegebenen und der zurückgenommenen Anteile;", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "6/c", kind := .duty, quote := "die Vermögenswerte, gegliedert nach:", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "6/c/1", kind := .duty, quote := "Inland und Ausland,", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "6/c/2", kind := .duty, quote := "Währungen,", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "6/c/3", kind := .duty, quote := "den folgenden Anlagekategorien: Geldmarktinstrumente, Forderungen aus Pensionsgeschäften, Obligationen, Aktien und andere Beteiligungspapiere, Anteile an anderen Kollektivanlagen, strukturierte …", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "6/d", kind := .duty, quote := "die Verbindlichkeiten, gegliedert nach Inland und Ausland;", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "6/e", kind := .duty, quote := "die Erfolgsrechnung;", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "6/f", kind := .duty, quote := "die Risikodaten, einschliesslich der Gliederung der Aktiven und Passiven nach Laufzeitenstruktur sowie des Bestands des Ausserbilanzgeschäfts.", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "7", kind := .power, quote := "Das EFD erlässt technische Weisungen über die Form der Meldungen nach diesem Artikel. Es legt darin insbesondere fest, welche Daten ganz oder teilweise in elektronischer Form zu liefern sind.", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "8", kind := .power, quote := "Das EFD oder der beauftragte Dritte kann die nach diesem Artikel erhobenen Daten im Rahmen der jeweiligen gesetzlichen Aufgaben mit schweizerischen Finanzmarktaufsichtsbehörden austauschen.", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "9", kind := .power, quote := "Das EFD oder der beauftragte Dritte kann die nach diesem Artikel erhobenen Daten in aggregierter Form veröffentlichen und an weitere zuständige Stellen des Bundes, insbesondere an das Bundesamt für …", modelled := true, models := ["SwissLaw.KAG.LQIF"] }] },
+  { art := "126l", norms := [
+      { path := "1", kind := .duty, quote := "Ein L-QIF in der Rechtsform des vertraglichen Anlagefonds oder der SICAV muss spätestens ein Jahr nach Lancierung über ein Nettovermögen von mindestens 5 Millionen Franken verfügen.", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "2", kind := .permission, quote := "Die Fondsleitung kann die Frist zwei Mal um sechs Monate verlängern, sofern dies im Fondsvertrag oder im Anlagereglement vorgesehen ist.", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "3", kind := .right, quote := "Macht die Fondsleitung von ihrem Recht auf eine Fristverlängerung Gebrauch, so muss sie die Depotbank und die Prüfgesellschaft unverzüglich darüber informieren und entweder den Entscheid in den …", modelled := false, models := [] }] },
+  { art := "126m", norms := [
+      { path := "1", kind := .permission, quote := "Der Fondsvertrag oder das Anlagereglement eines L-QIF in der Rechtsform des vertraglichen Anlagefonds oder der SICAV mit erschwerter Bewertung oder beschränkter Marktgängigkeit kann vorsehen, dass …", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "2", kind := .permission, quote := "Weiter kann der Fondsvertrag oder das Anlagereglement eine anteilige Kürzung der Rücknahmeanträge bei Erreichen eines bestimmten Prozentsatzes oder Schwellenwerts für einen bestimmten Zeitpunkt …", modelled := false, models := [] },
+      { path := "3", kind := .duty, quote := "Macht die Fondsleitung von einem Gating Gebrauch, so muss sie die Prüfgesellschaft unverzüglich darüber informieren und entweder den Entscheid in den Publikationsorganen veröffentlichen oder ihn den …", modelled := false, models := [] }] },
+  { art := "126p", norms := [
+      { path := "1", kind := .permission, quote := "Ein L-QIF in der Rechtsform des vertraglichen Anlagefonds oder der SICAV darf:", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "1/a", kind := .permission, quote := "Kredite in der Höhe von höchstens 50 Prozent des Nettofondsvermögens aufnehmen;", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "1/b", kind := .permission, quote := "höchstens 100 Prozent des Nettofondsvermögens verpfänden oder zur Sicherung übereignen;", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "1/c", kind := .permission, quote := "ein Gesamtengagement von höchstens 600 Prozent des Nettofondsvermögens eingehen.", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "2", kind := .duty, quote := "Der Fondsvertrag oder das Anlagereglement muss die Anlagebeschränkungen ausdrücklich nennen.", modelled := false, models := [] },
+      { path := "3", kind := .duty, quote := "Der Fondsvertrag oder das Anlagereglement muss zudem die zulässigen Anlagetechniken wie Effektenleihe, Pensionsgeschäft, Einsatz von Derivaten, Kreditaufnahme oder Sicherungsübereignung, Leerverkäufe …", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Die Artikel 1–55 KKV-FINMA in der Fassung vom 1. Januar 2015 über Effektenleihe, Pensionsgeschäft, derivative Finanzinstrumente und Verwaltung der Sicherheiten gelten mit Ausnahme der Pflichten zur …", modelled := false, models := [] }] },
+  { art := "126q", norms := [
+      { path := "1", kind := .duty, quote := "Die prozentualen Beschränkungen nach Artikel 126p beziehen sich auf das Fondsvermögen zu Verkehrswerten; sie müssen ständig eingehalten werden.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Bei L-QIF mit Teilvermögen gelten die Anlagebeschränkungen und -techniken für jedes Teilvermögen einzeln.", modelled := false, models := [] },
+      { path := "3", kind := .duty, quote := "Ein L-QIF in der Rechtsform des vertraglichen Anlagefonds oder der SICAV muss die Anlagebeschränkungen innert zwei Jahren nach der Lancierung erfüllen. Kann diese Frist nicht eingehalten werden, so …", modelled := true, models := ["SwissLaw.KAG.LQIF"] },
+      { path := "4", kind := .duty, quote := "Werden die Beschränkungen durch Marktveränderungen überschritten, so müssen die Anlagen unter Wahrung der Interessen der Anlegerinnen und Anleger innerhalb einer angemessenen Frist auf das zulässige …", modelled := false, models := [] },
+      { path := "5", kind := .duty, quote := "Werden die Anlagevorschriften aktiv verletzt, namentlich durch Käufe oder Verkäufe, so müssen die Anlagen unverzüglich auf das zulässige Mass zurückgeführt werden. Wird den Anlegerinnen und Anlegern …", modelled := false, models := [] }] },
   { art := "129a", norms := [
       { path := "", kind := .duty, quote := "Ausländische kollektive Kapitalanlagen, die qualifizierten Anlegerinnen und Anlegern nach Artikel 5 Absatz 1 des Finanzdienstleistungsgesetzes vom 15. Juni 2018 (FIDLEG) im Rahmen eines auf Dauer …", modelled := true, models := ["SwissLaw.KAG.FundTypes"] }] }
 ]
@@ -3384,8 +3487,8 @@ def KKV : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem KKV_covers : covers KKV.act KKV = true := by decide +kernel
 
-/-- 45 of the 79 entries are read by a formal model. -/
-theorem KKV_modelled : modelledCount KKV = 45 ∧ normCount KKV = 79 := by decide +kernel
+/-- 98 of the 147 entries are read by a formal model. -/
+theorem KKV_modelled : modelledCount KKV = 98 ∧ normCount KKV = 147 := by decide +kernel
 
 /-- Relations the KKV states between its provisions. -/
 def KKVOverrides : List Override := [

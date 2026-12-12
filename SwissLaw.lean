@@ -95,6 +95,7 @@ import SwissLaw.KAG.QualifiedInvestors
 import SwissLaw.KAG.RealEstateFunds
 import SwissLaw.KAG.FundRisk
 import SwissLaw.KAG.FundTypes
+import SwissLaw.KAG.LQIF
 import SwissLaw.LiqV.RatingTriggers
 import SwissLaw.LiqV.Ratios
 import SwissLaw.LiqV.RetailAllocation

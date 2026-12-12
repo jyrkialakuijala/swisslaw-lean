@@ -66,7 +66,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 52 | KAG: fund types and who may invest in each — **done** (`KAG.FundTypes`) | M |
 | 53 | KKV: risk diversification of real-estate funds and other funds — **done** (`KAG.RealEstateFunds`) | M |
 | 54 | KKV-FINMA: the technical rules of fund accounting that are numeric — **done** (`KAG.FundRisk`) | M |
-| 55 | KAG Art. 118a ff.: the Limited Qualified Investor Fund | M |
+| 55 | KAG Art. 118a ff.: the Limited Qualified Investor Fund — **done** (`KAG.LQIF`) | M |
 | 56 | FinfraG Art. 135: the minimum price of a mandatory offer | S |
 | 57 | FinfraV: the threshold of small financial counterparties as a rolling average | M |
 | 58 | FinfraG: trading venues and organised trading facilities, the duties by kind | M |
