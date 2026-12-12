@@ -192,6 +192,19 @@ def main():
                      "site": x["site"].split(":", 1)[1], "theorem": f"Gen.CrossRefs.into{mod}_faults",
                      "summary": f"«{x['text']}» cites Art. {x['art']}{cite_path(x['path'])} "
                                 f"{x['act']}: {FAULT_WORDS.get(x['fault'], x['fault'])}."})
+    # Citations of annex points that do not exist: proved by the AnnexRefs theorems.
+    annex_csv = ROOT / "results" / "annex-refs.csv"
+    if annex_csv.exists():
+        with open(annex_csv, encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                if r["status"] in ("ok", "annexOnly", "notChecked"):
+                    continue
+                rows.append({"id": f"{r['act']}-{r['site'].replace(' ', '')}-to-{r['target']}-{r['annex'].replace(' ', '')}-{r['point']}",
+                             "family": "reference", "basis": "proved", "act": r["act"], "site": r["site"],
+                             "theorem": f"Gen.AnnexRefs.into{g.lean_ident(r['target'])}_faults",
+                             "summary": f"«{r['text']}» cites {r['annex']} Ziff. {r['point']} {r['target']}: "
+                                        + {"noPoint": "the annex has no such point", "noAnnex": "the act has no such annex",
+                                           "repealed": "the point is repealed"}.get(r["status"], r["status"]) + "."})
     # Citations of an earlier act of the same name (tools/enrich.py, Names.dated_other).
     for x in links.get("earlierActs", []):
         cur = re.search(r"vom (\d{1,2}\. \w+ \d{4})", x["currentTitle"])

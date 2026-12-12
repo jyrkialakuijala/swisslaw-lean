@@ -320,6 +320,12 @@ capture:
      - `ids_nodup`: no article designation is used twice;
      - `subs_distinct`: no subdivision designation is used twice within an
        article.
+   - `SwissLaw/Gen/AnnexRefs.lean` (from `tools/annex_refs.py`) checks the
+     181 citations of annex points («Anhang 3 Ziffer 3.1», «Anhang 1 Ziffer 7
+     ERV») in the articles and annexes, against the annexes of the act cited.
+     One fails: OffV-FINMA Anhang 2 cites «Anhang 2 Ziffern 1.1.1 und 2.1.12
+     LiqV»; LiqV Anhang 2 has no Ziff. 2.1.12. The French text reads «2.1.1»,
+     the stable deposits of small businesses; the Italian has «2.1.12» too.
    - `SwissLaw/Gen/CrossRefs.lean` (from `tools/enrich.py`) does the same for
      citations of *other* acts. An act is identified by its abbreviation,
      short title or date against an index of the whole collection in force.

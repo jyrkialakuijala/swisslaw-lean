@@ -27,6 +27,7 @@ import SwissLaw.Gen.FinmaProjects
 import SwissLaw.Gen.Timeline
 import SwissLaw.Gen.Concordance
 import SwissLaw.Gen.AnnexTables
+import SwissLaw.Gen.AnnexRefs
 import SwissLaw.Gen.ValidOn
 import SwissLaw.Gen.Dated
 import SwissLaw.Gen.Circulars

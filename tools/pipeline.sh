@@ -6,6 +6,7 @@ set -e
 cd "$(dirname "$0")/.."
 python3 -I tools/generate.py        # structure, internal citations   → SwissLaw/Gen/<Act>.lean
 python3 -I tools/enrich.py          # other acts, delegations, terms, history, hierarchy
+python3 -I tools/annex_refs.py      # citations into annexes («Anhang 3 Ziff. 3.1 ERV») → SwissLaw/Gen/AnnexRefs.lean
 python3 -I tools/compare.py         # French and Italian, earlier versions
 python3 -I tools/norms.py           # rules layer                       → SwissLaw/Gen/Norms.lean
 python3 -I tools/findings.py        # findings record (with tools/textchecks.py) → SwissLaw/Gen/Findings.lean

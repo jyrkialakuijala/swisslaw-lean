@@ -200,6 +200,30 @@ def Act.inForce (x : Act) (art path : String) : Bool :=
 def Act.allInForce (x : Act) (cs : List (String × String)) : Bool :=
   cs.all fun c => x.inForce c.1 c.2
 
+/-- A citation of an annex point: where it stands, as written, the annex and the
+point (`""` for the whole annex). -/
+structure AnnexRef where
+  site : String
+  text : String
+  annex : String
+  point : String
+  deriving Repr, DecidableEq
+
+/-- The citations of annex points that do not name a point in force. -/
+def annexFaults (x : Act) (rs : List AnnexRef) : List (String × String) :=
+  rs.filterMap fun r => if x.inForce r.annex r.point then none else some (r.site, r.text)
+
+/-- If no annex citation faults, each names a point in force. -/
+theorem annexFaults_nil_sound {x : Act} {rs : List AnnexRef} (h : annexFaults x rs = []) :
+    ∀ r ∈ rs, x.inForce r.annex r.point = true := by
+  intro r hr
+  unfold annexFaults at h
+  rw [List.filterMap_eq_nil_iff] at h
+  have := h r hr
+  by_cases hc : x.inForce r.annex r.point = true
+  · exact hc
+  · simp [hc] at this
+
 /-! ## Numbering -/
 
 /-- Article designations that occur more than once. -/

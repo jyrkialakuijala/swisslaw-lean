@@ -76,6 +76,7 @@ KKV-85-basis-to-KAG-75-,reference,proved,KKV,85:basis,«(Art. 75 KAG)» cites Ar
 KKV-133-basis-to-KAG-75-,reference,proved,KKV,133:basis,"«(Art. 75–77, 83 Abs. 4 und 124 Abs. 2 KAG)» cites Art. 75 KAG: the provision cited is repealed.",Gen.CrossRefs.intoKAG_faults
 KKV-133-basis-to-KAG-77-,reference,proved,KKV,133:basis,"«(Art. 75–77, 83 Abs. 4 und 124 Abs. 2 KAG)» cites Art. 77 KAG: the provision cited is repealed.",Gen.CrossRefs.intoKAG_faults
 KKV-FINMA-Ingress-to-KAG-128-2,reference,proved,KKV-FINMA,Ingress,"«Artikel 55 Absatz 3, 56 Absatz 3, 71 Absatz 2, 91 und 128 Absatz 2» cites Art. 128 Abs. 2 KAG: the article has no such subdivision.",Gen.CrossRefs.intoKAG_faults
+OffV-FINMA-Anhang2-to-LiqV-Anhang2-2.1.12,reference,proved,OffV-FINMA,Anhang 2,«Anhang 2 Ziffern 1.1.1 und 2.1.12» cites Anhang 2 Ziff. 2.1.12 LiqV: the annex has no such point.,Gen.AnnexRefs.intoLiqV_faults
 ABV-FINMA-1/1/c-earlier-act,outdated,mechanical,ABV-FINMA,1/1/c,«Artikel 2a» cites the Bankenverordnung vom 17. Mai 1972; the BankV in force is the one of 30. April 2014.,
 ABV-FINMA-14/c-earlier-act,outdated,mechanical,ABV-FINMA,14/c,«Artikel 5 Absatz 2» cites the Bankenverordnung vom 17. Mai 1972; the BankV in force is the one of 30. April 2014.,
 BV-136/1-term-entmündigt,wording,mechanical,BV,136/1,"«entmündigt»: guardianship terms, replaced by the adult protection law in force since 1 January 2013.",

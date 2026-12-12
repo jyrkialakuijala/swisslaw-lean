@@ -168,6 +168,17 @@ def main():
                 continue
             r["article"] = {"heading": "Ingress", "lines": [[x, x.startswith("gestützt auf")] for x in lines],
                             "fedlex": fedlex(m["eli"], None), "version": m["version"], "sr": m["sr"]}
+        elif f["site"].startswith("Anhang"):
+            # In an annex: the lines around the words the finding quotes.
+            q = re.search(r"«([^»]+)»", f["summary"])
+            lines = (ROOT / "sources" / m["file"]).read_text(encoding="utf-8").splitlines()
+            hit = next((i for i, x in enumerate(lines) if q and q.group(1) in x), None)
+            if hit is None:
+                missing.append(f"{f['id']}: «{q.group(1) if q else ''}» not in {m['file']}")
+                continue
+            r["article"] = {"heading": f["site"], "lines": [[x, k == hit] for k, x in
+                                                            enumerate(lines[max(0, hit - 3):hit + 4], max(0, hit - 3))],
+                            "fedlex": fedlex(m["eli"], None), "version": m["version"], "sr": m["sr"]}
         else:
             site, basis = f["site"].removesuffix(":basis"), f["site"].endswith(":basis")
             art, _, path = site.partition("/")

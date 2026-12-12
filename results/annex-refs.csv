@@ -1,0 +1,182 @@
+act,site,text,target,annex,point,status
+FINMAG,61/2,Anhang Ziffer 4,outside:VGG,,4,notChecked
+ERV,32/4,Anhang 4 Ziffer 1 oder 2,ERV,Anhang 4,1,ok
+ERV,32/4,Anhang 4 Ziffer 1 oder 2,ERV,Anhang 4,2,ok
+ERV,49/2/h,Anhang 3 Ziffer 6,ERV,Anhang 3,6,ok
+ERV,64a/3,Anhang 2 Ziffer 4.1,ERV,Anhang 2,4.1,ok
+ERV,64a/4,Anhang 2 Ziffer 4.1,ERV,Anhang 2,4.1,ok
+ERV,69/1,Anhang 2 Ziffer 4.2,ERV,Anhang 2,4.2,ok
+ERV,69/4,Anhang 3 Ziff. 4,ERV,Anhang 3,4,ok
+ERV,70/3,Anhang 2 Ziffer 6.2,ERV,Anhang 2,6.2,ok
+ERV,70/5,Anhang 3 Ziffern 1.1 und 1.2,ERV,Anhang 3,1.1,ok
+ERV,70/5,Anhang 3 Ziffern 1.1 und 1.2,ERV,Anhang 3,1.2,ok
+ERV,71/2,Anhang 3 Ziffern 1.1 und 1.2,ERV,Anhang 3,1.1,ok
+ERV,71/2,Anhang 3 Ziffern 1.1 und 1.2,ERV,Anhang 3,1.2,ok
+ERV,71a,Anhang 3 Ziffer 2,ERV,Anhang 3,2,ok
+ERV,71b,Anhang 2 Ziffer 8,ERV,Anhang 2,8,ok
+ERV,72c/1,Anhang 3 Ziffer 3,ERV,Anhang 3,3,ok
+ERV,72c/6,Anhang 3 Ziffer 3,ERV,Anhang 3,3,ok
+ERV,72c/6,Anhang 3 Ziffern 3.1–3.4,ERV,Anhang 3,3.1,ok
+ERV,72c/6,Anhang 3 Ziffern 3.1–3.4,ERV,Anhang 3,3.4,ok
+ERV,72e/2,Anhang 3 Ziffer 3.1,ERV,Anhang 3,3.1,ok
+ERV,148e,Anhang 7 Ziffer 2,ERV,Anhang 7,2,ok
+ERV,148g/1,Anhang 4 Ziffer 3,ERV,Anhang 4,3,ok
+ERV,148g/2,Anhang 4 Ziffer 4,ERV,Anhang 4,4,ok
+LiqV,15a/1/d,Anhang 2 Ziffer 1.1,ERV,Anhang 2,1.1,ok
+LiqV,15a/1/e,Anhang 2 Ziffer 1.1,ERV,Anhang 2,1.1,ok
+LiqV,15a/2/a,Anhang 2 Ziffer 1 oder 3.2,ERV,Anhang 2,1,ok
+LiqV,15a/2/a,Anhang 2 Ziffer 1 oder 3.2,ERV,Anhang 2,3.2,ok
+LiqV,15b/2/a,Anhang 2 Ziffern 1–3,ERV,Anhang 2,1,ok
+LiqV,15b/2/a,Anhang 2 Ziffern 1–3,ERV,Anhang 2,3,ok
+LiqV,17f/2,"Anhang 5 Ziffern 8, 9.1 und 9.2",LiqV,Anhang 5,8,ok
+LiqV,17f/2,"Anhang 5 Ziffern 8, 9.1 und 9.2",LiqV,Anhang 5,9.1,ok
+LiqV,17f/2,"Anhang 5 Ziffern 8, 9.1 und 9.2",LiqV,Anhang 5,9.2,ok
+LiqV,17i/3/b,Anhang 1 Ziffer 7,ERV,Anhang 1,7,ok
+LiqV,17j/3,Anhang 1 Ziffer 7,ERV,Anhang 1,7,ok
+LiqV,17j/5,Anhang 1 Ziffer 7,ERV,Anhang 1,7,ok
+LiqV,17m/2,Anhang 1 Ziffer 4,ERV,Anhang 1,4,ok
+LiqV,17m/2,Anhang 1 Ziffer 7,ERV,Anhang 1,7,ok
+LiqV,17m/3,Anhang 5 Ziffern 5.1 und 5.1,LiqV,Anhang 5,5.1,ok
+LiqV,17m/3,Anhang 5 Ziffern 5.1 und 5.1,LiqV,Anhang 5,5.1,ok
+LiqV,17o/3,Anhang 4 Ziffer 6.4,LiqV,Anhang 4,6.4,ok
+LiqV,17o/3,Anhang 5 Ziffer 1.4,LiqV,Anhang 5,1.4,ok
+LiqV,17r/c,Anhang 5 Ziffer 9.2,LiqV,Anhang 5,9.2,ok
+LiqV,18/1/a,Anhang 1 Ziffern 2.3 und 2.7,BankV,Anhang 1,2.3,ok
+LiqV,18/1/a,Anhang 1 Ziffern 2.3 und 2.7,BankV,Anhang 1,2.7,ok
+LiqV,18/3,Anhang 2 Ziffer 8.1.5,LiqV,Anhang 2,8.1.5,ok
+LiqV,Anhang 2,"Anhang 3, Ziffer 5.1 und 5.2",LiqV,Anhang 3,5.1,ok
+LiqV,Anhang 2,"Anhang 3, Ziffer 5.1 und 5.2",LiqV,Anhang 3,5.2,ok
+LiqV,Anhang 2,"Anhang 3, Ziffer 5.1 und 5.2",LiqV,Anhang 3,5.1,ok
+LiqV,Anhang 2,"Anhang 3, Ziffer 5.1 und 5.2",LiqV,Anhang 3,5.2,ok
+LiqV,Anhang 5,Anhang 3 Ziffern 3.1 und 3.2,ERV,Anhang 3,3.1,ok
+LiqV,Anhang 5,Anhang 3 Ziffern 3.1 und 3.2,ERV,Anhang 3,3.2,ok
+LiqV,Anhang 5,Anhang 3 Ziffer 3.1,ERV,Anhang 3,3.1,ok
+LiqV,Anhang 5,Anhang 3 Ziffern 3.1 und 3.2,ERV,Anhang 3,3.1,ok
+LiqV,Anhang 5,Anhang 3 Ziffern 3.1 und 3.2,ERV,Anhang 3,3.2,ok
+LiqV,Anhang 5,Anhang 3 Ziffer 3.1,ERV,Anhang 3,3.1,ok
+FINIG,75/4/a,Anhang Ziff. 2,FINIG,Anhang,2,annexOnly
+FINIG,75/4/b,Anhang Ziff. 3,FINIG,Anhang,3,annexOnly
+FINIG,75/4/c,Anhang Ziff. 14,FINIG,Anhang,14,annexOnly
+FINIG,75/4/d,Anhang Ziff. 15,FINIG,Anhang,15,annexOnly
+FINIG,75/4/e,Anhang Ziff. 16,FINIG,Anhang,16,annexOnly
+FINIG,75/5,Anhang Ziff. 16,FINIG,Anhang,16,annexOnly
+KKV-FINMA,99/1,Anhang 2 Ziff. 1.4,KKV-FINMA,Anhang 2,1.4,ok
+RelV-FINMA,2/e,Anhang 1 Ziffern 1.1–1.8 und 1.11,BankV,Anhang 1,1.1,ok
+RelV-FINMA,2/e,Anhang 1 Ziffern 1.1–1.8 und 1.11,BankV,Anhang 1,1.8,ok
+RelV-FINMA,2/e,Anhang 1 Ziffern 1.1–1.8 und 1.11,BankV,Anhang 1,1.11,ok
+RelV-FINMA,2/e,Anhang 1 Ziffern 2.1–2.8,BankV,Anhang 1,2.1,ok
+RelV-FINMA,2/e,Anhang 1 Ziffern 2.1–2.8,BankV,Anhang 1,2.8,ok
+OffV-FINMA,7/1,Anhang 2 Ziffer 1.5,OffV-FINMA,Anhang 2,1.5,ok
+OffV-FINMA,Anhang 2,Anhang 1 Ziff. 3.1,OffV-FINMA,Anhang 1,3.1,ok
+OffV-FINMA,Anhang 2,Anhang 3 Ziffer 6,ERV,Anhang 3,6,ok
+OffV-FINMA,Anhang 2,Anhang 3 Ziffer 6,ERV,Anhang 3,6,ok
+OffV-FINMA,Anhang 2,Anhang 2 Ziffern 1 und 2.1,LiqV,Anhang 2,1,ok
+OffV-FINMA,Anhang 2,Anhang 2 Ziffern 1 und 2.1,LiqV,Anhang 2,2.1,ok
+OffV-FINMA,Anhang 2,Anhang 2 Ziffern 1.1.1 und 2.1.12,LiqV,Anhang 2,1.1.1,ok
+OffV-FINMA,Anhang 2,Anhang 2 Ziffern 1.1.1 und 2.1.12,LiqV,Anhang 2,2.1.12,noPoint
+OffV-FINMA,Anhang 2,"Anhang 2 Ziffern 1.1.2, 1.2 und 2.1.2",LiqV,Anhang 2,1.1.2,ok
+OffV-FINMA,Anhang 2,"Anhang 2 Ziffern 1.1.2, 1.2 und 2.1.2",LiqV,Anhang 2,1.2,ok
+OffV-FINMA,Anhang 2,"Anhang 2 Ziffern 1.1.2, 1.2 und 2.1.2",LiqV,Anhang 2,2.1.2,ok
+OffV-FINMA,Anhang 2,Anhang 2 Ziffer 2,LiqV,Anhang 2,2,ok
+OffV-FINMA,Anhang 2,Anhang 2 Ziffern 2.2 und 2.3,LiqV,Anhang 2,2.2,ok
+OffV-FINMA,Anhang 2,Anhang 2 Ziffern 2.2 und 2.3,LiqV,Anhang 2,2.3,ok
+OffV-FINMA,Anhang 2,Anhang 2 Ziffern 2.4 und 2.5,LiqV,Anhang 2,2.4,ok
+OffV-FINMA,Anhang 2,Anhang 2 Ziffern 2.4 und 2.5,LiqV,Anhang 2,2.5,ok
+OffV-FINMA,Anhang 2,Anhang 2 Ziffer 2.6,LiqV,Anhang 2,2.6,ok
+OffV-FINMA,Anhang 2,Anhang 2 Ziffern 3 und 4,LiqV,Anhang 2,3,ok
+OffV-FINMA,Anhang 2,Anhang 2 Ziffern 3 und 4,LiqV,Anhang 2,4,ok
+OffV-FINMA,Anhang 2,"Anhang 2 Ziffern 5, 6, 7 und 8.1",LiqV,Anhang 2,5,ok
+OffV-FINMA,Anhang 2,"Anhang 2 Ziffern 5, 6, 7 und 8.1",LiqV,Anhang 2,6,ok
+OffV-FINMA,Anhang 2,"Anhang 2 Ziffern 5, 6, 7 und 8.1",LiqV,Anhang 2,7,ok
+OffV-FINMA,Anhang 2,"Anhang 2 Ziffern 5, 6, 7 und 8.1",LiqV,Anhang 2,8.1,ok
+OffV-FINMA,Anhang 2,Anhang 2 Ziffer 5,LiqV,Anhang 2,5,ok
+OffV-FINMA,Anhang 2,Anhang 2 Ziffern 6 und 7,LiqV,Anhang 2,6,ok
+OffV-FINMA,Anhang 2,Anhang 2 Ziffern 6 und 7,LiqV,Anhang 2,7,ok
+OffV-FINMA,Anhang 2,Anhang 2 Ziffern 8.1,LiqV,Anhang 2,8.1,ok
+OffV-FINMA,Anhang 2,Anhang 2 Ziffern 13 und 14,LiqV,Anhang 2,13,ok
+OffV-FINMA,Anhang 2,Anhang 2 Ziffern 13 und 14,LiqV,Anhang 2,14,ok
+OffV-FINMA,Anhang 2,"Anhang 2 Ziffern 9, 10 und 11",LiqV,Anhang 2,9,ok
+OffV-FINMA,Anhang 2,"Anhang 2 Ziffern 9, 10 und 11",LiqV,Anhang 2,10,ok
+OffV-FINMA,Anhang 2,"Anhang 2 Ziffern 9, 10 und 11",LiqV,Anhang 2,11,ok
+OffV-FINMA,Anhang 2,Anhang 3 Ziffern 1 und 2,LiqV,Anhang 3,1,ok
+OffV-FINMA,Anhang 2,Anhang 3 Ziffern 1 und 2,LiqV,Anhang 3,2,ok
+OffV-FINMA,Anhang 2,Anhang 3 Ziffern 4 und 5,LiqV,Anhang 3,4,ok
+OffV-FINMA,Anhang 2,Anhang 3 Ziffern 4 und 5,LiqV,Anhang 3,5,ok
+OffV-FINMA,Anhang 2,Anhang 3 Ziffer 6,LiqV,Anhang 3,6,ok
+OffV-FINMA,Anhang 3,Anhang 1 Ziff. 3.2,OffV-FINMA,Anhang 1,3.2,ok
+OffV-FINMA,Anhang 4,Anhang 1 Ziff. 3.2,OffV-FINMA,Anhang 1,3.2,ok
+OffV-FINMA,Anhang 5,Anhang 1 Ziff. 3.2,OffV-FINMA,Anhang 1,3.2,ok
+KreV-FINMA,5/1,Anhang 1 Ziffer 1,KreV-FINMA,Anhang 1,1,ok
+KreV-FINMA,6/1,Anhang 1 Ziffer 2,KreV-FINMA,Anhang 1,2,ok
+KreV-FINMA,6/2,Anhang 1 Ziffer 3,KreV-FINMA,Anhang 1,3,ok
+KreV-FINMA,7,Anhang 1 Ziffer 3,KreV-FINMA,Anhang 1,3,ok
+KreV-FINMA,8/2,Anhang 1 Ziffer 4,KreV-FINMA,Anhang 1,4,ok
+KreV-FINMA,8/3,Anhang 1 Ziffer 5,KreV-FINMA,Anhang 1,5,ok
+KreV-FINMA,9/1,Anhang 1 Ziffer 6,KreV-FINMA,Anhang 1,6,ok
+KreV-FINMA,10/1,Anhang 1 Ziffer 7,KreV-FINMA,Anhang 1,7,ok
+KreV-FINMA,10/4,Anhang 1 Ziffer 8,KreV-FINMA,Anhang 1,8,ok
+KreV-FINMA,13/1/a,Anhang 1 Ziffer 9,KreV-FINMA,Anhang 1,9,ok
+KreV-FINMA,14/1/a,Anhang 1 Ziffer 10,KreV-FINMA,Anhang 1,10,ok
+KreV-FINMA,14/1/b,Anhang 1 Ziffer 11,KreV-FINMA,Anhang 1,11,ok
+KreV-FINMA,16/2,Anhang 1 Ziffer 12,KreV-FINMA,Anhang 1,12,ok
+KreV-FINMA,16/3/a,Anhang 1 Ziffer 13,KreV-FINMA,Anhang 1,13,ok
+KreV-FINMA,16/3/b,Anhang 1 Ziffer 14,KreV-FINMA,Anhang 1,14,ok
+KreV-FINMA,17,Anhang 1 Ziffer 15,KreV-FINMA,Anhang 1,15,ok
+KreV-FINMA,22/1/c,Anhang 1 Ziffer 16,KreV-FINMA,Anhang 1,16,ok
+KreV-FINMA,24/b,Anhang 1 Ziffer 17,KreV-FINMA,Anhang 1,17,ok
+KreV-FINMA,25/b,Anhang 1 Ziffer 18,KreV-FINMA,Anhang 1,18,ok
+KreV-FINMA,26/3/b,Anhang 1 Ziffer 19,KreV-FINMA,Anhang 1,19,ok
+KreV-FINMA,31,Anhang 1 Ziffer 10,KreV-FINMA,Anhang 1,10,ok
+KreV-FINMA,32/1/b,Anhang 1 Ziffer 12,KreV-FINMA,Anhang 1,12,ok
+KreV-FINMA,33/2,Anhang 1 Ziffer 9,KreV-FINMA,Anhang 1,9,ok
+KreV-FINMA,36/1,Anhang 2 Ziffer 1,KreV-FINMA,Anhang 2,1,ok
+KreV-FINMA,39/1,Anhang 2 Ziffer 2,KreV-FINMA,Anhang 2,2,ok
+KreV-FINMA,39/2,Anhang 2 Ziffer 2,KreV-FINMA,Anhang 2,2,ok
+KreV-FINMA,40/1,Anhang 2 Ziffer 3,KreV-FINMA,Anhang 2,3,ok
+KreV-FINMA,53/a,Anhang 9 Ziffer 4.2,FIDLEV,Anhang 9,4.2,ok
+KreV-FINMA,54/a/1,Anhang 4 Ziffer 4,ERV,Anhang 4,4,ok
+KreV-FINMA,64/2,Anhang 3 Ziffer 1,KreV-FINMA,Anhang 3,1,ok
+KreV-FINMA,66/2,Anhang 3 Ziffer 2,KreV-FINMA,Anhang 3,2,ok
+KreV-FINMA,77,Anhang 3 Ziffer 3,KreV-FINMA,Anhang 3,3,ok
+KreV-FINMA,94/1,Anhang 3 Ziffer 4,KreV-FINMA,Anhang 3,4,ok
+KreV-FINMA,94/1,Anhang 3 Ziffer 4,KreV-FINMA,Anhang 3,4,ok
+KreV-FINMA,94/4,Anhang 3 Ziffer 5,KreV-FINMA,Anhang 3,5,ok
+KreV-FINMA,95,Anhang 3 Ziffer 6.1,KreV-FINMA,Anhang 3,6.1,ok
+KreV-FINMA,97/1,Anhang 3 Ziffer 2,KreV-FINMA,Anhang 3,2,ok
+KreV-FINMA,97/1,Anhang 3 Ziffer 7,KreV-FINMA,Anhang 3,7,ok
+KreV-FINMA,98/1,Anhang 3 Ziffer 8,KreV-FINMA,Anhang 3,8,ok
+KreV-FINMA,98/2,Anhang 3 Ziffer 6.2,KreV-FINMA,Anhang 3,6.2,ok
+KreV-FINMA,99/1,Anhang 3 Ziffer 2,KreV-FINMA,Anhang 3,2,ok
+KreV-FINMA,100/3,Anhang 3 Ziffer 7,KreV-FINMA,Anhang 3,7,ok
+KreV-FINMA,106,Anhang 2 Ziffer 3.2,ERV,Anhang 2,3.2,ok
+KreV-FINMA,152/3/a,Anhang 1 Ziffer 3,KreV-FINMA,Anhang 1,3,ok
+KreV-FINMA,Anhang 1,Anhang 3 Ziffer 1,KreV-FINMA,Anhang 3,1,ok
+KreV-FINMA,Anhang 5,Anhang 2 Ziffer 3.2,ERV,Anhang 2,3.2,ok
+MarV-FINMA,16/1,Anhang 1 Ziffer 1,MarV-FINMA,Anhang 1,1,ok
+MarV-FINMA,16/2/a,Anhang 1 Ziffer 2.2,MarV-FINMA,Anhang 1,2.2,ok
+MarV-FINMA,16/2/b,Anhang 1 Ziffer 2.3,MarV-FINMA,Anhang 1,2.3,ok
+MarV-FINMA,16/2/c,Anhang 1 Ziffer 1,MarV-FINMA,Anhang 1,1,ok
+MarV-FINMA,16/2/c,Anhang 1 Ziffer 2.4,MarV-FINMA,Anhang 1,2.4,ok
+MarV-FINMA,16/2/d,Anhang 1 Ziffer 2.5,MarV-FINMA,Anhang 1,2.5,ok
+MarV-FINMA,16/2/e,Anhang 1 Ziffer 2.6,MarV-FINMA,Anhang 1,2.6,ok
+MarV-FINMA,16/2/f,Anhang 1 Ziffer 2.7,MarV-FINMA,Anhang 1,2.7,ok
+MarV-FINMA,16/3,Anhang 1 Ziffer 1,MarV-FINMA,Anhang 1,1,ok
+MarV-FINMA,18/2,Anhang 2 Ziffer 1,MarV-FINMA,Anhang 2,1,ok
+MarV-FINMA,18/3,Anhang 2 Ziffer 1,MarV-FINMA,Anhang 2,1,ok
+MarV-FINMA,18/4/a,Anhang 2 Ziffer 2.2,MarV-FINMA,Anhang 2,2.2,ok
+MarV-FINMA,18/4/b,Anhang 2 Ziffer 2.3,MarV-FINMA,Anhang 2,2.3,ok
+MarV-FINMA,18/4/c,Anhang 2 Ziffer 1,MarV-FINMA,Anhang 2,1,ok
+MarV-FINMA,18/4/c,Anhang 2 Ziffer 2.4,MarV-FINMA,Anhang 2,2.4,ok
+MarV-FINMA,18/4/d,Anhang 2 Ziffer 2.5,MarV-FINMA,Anhang 2,2.5,ok
+MarV-FINMA,18/4/e,Anhang 2 Ziffer 2.6,MarV-FINMA,Anhang 2,2.6,ok
+MarV-FINMA,18/4/f,Anhang 2 Ziffer 2.7,MarV-FINMA,Anhang 2,2.7,ok
+MarV-FINMA,18/5,Anhang 2 Ziffer1,MarV-FINMA,Anhang 2,1,ok
+MarV-FINMA,35/2,Anhang 3 Ziffer 1,MarV-FINMA,Anhang 3,1,ok
+MarV-FINMA,35/3/a,Anhang 3 Ziffer 2.2,MarV-FINMA,Anhang 3,2.2,ok
+MarV-FINMA,35/3/b,Anhang 3 Ziffer 2.3,MarV-FINMA,Anhang 3,2.3,ok
+MarV-FINMA,35/3/c,Anhang 3 Ziffer 2.4,MarV-FINMA,Anhang 3,2.4,ok
+MarV-FINMA,35/3/d,Anhang 3 Ziffer 2.5,MarV-FINMA,Anhang 3,2.5,ok
+MarV-FINMA,47/1/a,Anhang 2 Ziffer 1,MarV-FINMA,Anhang 2,1,ok
+MarV-FINMA,49/3/c/1,Anhang 1 Ziffer 1,MarV-FINMA,Anhang 1,1,ok
+BEG,36/2,Ziff. 3 des Anhang,BEG,Anhang,3,annexOnly
+StGB,357/5,Anhang 3 Ziffer 22,outside:SIAG,,22,notChecked

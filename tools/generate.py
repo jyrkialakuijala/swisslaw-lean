@@ -255,8 +255,8 @@ ANNEX_NUM = re.compile(r"^Anhang(?:\s+(\d+[a-z]*|[IVX]+))?\b")
 def parse_annexes(path):
     """The annexes of the act: one `Article` each, with id «Anhang 2» («Anhang» when
     there is only one), and its numbered points (Ziffern «1», «14.1», «2.6.3») as
-    subdivisions: the numbers of its items and levels, and the leading numbers of table
-    cells («1. Einlagen von …»). An annex or point whose only text is «Aufgehoben» or an
+    subdivisions: the numbers of its items and levels, the leading numbers of table
+    rows («1. Einlagen von …») and of paragraphs («1.1 Flüssige Mittel»). An annex or point whose only text is «Aufgehoben» or an
     ellipsis is repealed. An annex without text in the XML (published as a separate
     document) is listed without points."""
     root = ET.parse(path).getroot()
@@ -282,19 +282,32 @@ def parse_annexes(path):
             seen.add(z)
             rest = norm_space("".join(text_without_notes(elem)))
             rest = ZIFF.sub("", rest, count=1).strip()
-            art.subs.append((z, "repealed" if rest in REPEALED or rest.lower().startswith("aufgehoben") else "inForce"))
+            # Only «…» or «Aufgehoben» repeals a point: a number in a cell of its own, with
+            # its words in the next cell, has no words of its own.
+            gone = rest in {"…", "...", "… ."} or rest.lower().startswith("aufgehoben")
+            art.subs.append((z, "repealed" if gone else "inForce"))
 
+        in_tables = {id(p) for t in main.iter(A + "table") for p in t.iter(A + "p")}
         for e in main.iter():
-            if e.tag in (A + "item", A + "level", A + "paragraph", A + "point"):
+            if e.tag == A + "p" and id(e) not in in_tables:
+                # «1.1 Flüssige Mittel»: a point written as a paragraph (BankV Anhang 1).
+                z = ZIFF.match(norm_space("".join(text_without_notes(e))))
+                if z and "." in z.group(1):
+                    add(z.group(1), e)
+            elif e.tag in (A + "item", A + "level", A + "paragraph", A + "point"):
                 n = e.find(A + "num")
                 z = ZIFF.match(norm_space("".join(text_without_notes(n)))) if n is not None else None
                 if z:
                     add(z.group(1), e)
-            elif e.tag == A + "td":
-                first = e.find(A + "p")
+            elif e.tag == A + "tr":
+                # The first cell of a row: «1. Einlagen von …», or the number alone, its words
+                # in the next cell. The row is the point's text.
+                tds = e.findall(A + "td")
+                first = tds[0].find(A + "p") if tds else None
                 if first is not None:
-                    z = ZIFF.match(norm_space("".join(text_without_notes(first))))
-                    if z and "." in z.group(0).strip():
+                    t = norm_space("".join(text_without_notes(first)))
+                    z = ZIFF.match(t)
+                    if z and ("." in z.group(0).strip() or re.fullmatch(r"\d{1,3}", t)):
                         add(z.group(1), e)
         # Without its heading and the articles it rests on: «(Art. 38) Aufgehoben».
         whole = re.sub(r"^\([^)]*\)\s*", "", norm_space("".join(text_without_notes(main))))
