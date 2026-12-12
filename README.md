@@ -615,12 +615,15 @@ in force side by side, before and after, with the changed words marked (35 in
 - No citation between the acts that resolves today fails in 2027, and none in
   the circulars that stay in force. The two failing citations in the FINMAG of
   2027 fail today too.
-- No formalized provision is repealed. Three are reworded: BankV Art. 42b
-  Abs. 1 and 2 (the balances of privileged deposits are fixed at the time of
-  the protective measure, net of debit interest, fees and withholding tax) and
+- No formalized provision is repealed. Ten are reworded, and eight of them are
+  formalized in both versions, the new one checked against the text of 2027:
+  BankV Art. 42b Abs. 1 and 2 (the balances of privileged deposits are fixed at
+  the time of the protective measure, net of debit interest, fees and
+  withholding tax; the 2027 amount is proved never to exceed today's),
   GwV-FINMA Art. 56 Abs. 2 (a declaration on control is required also when
-  there are doubts). The modules formalize both versions, the new one checked
-  against the text of 2027; the 2027 amount is proved never to exceed today's.
+  there are doubts), LiqV Art. 15a Abs. 1, and ERV Art. 72a Abs. 1, 100 Abs. 5
+  and 6 and 115 Abs. 3 (`ERV.Changes2027`). LiqV Art. 17l Abs. 1 and 17p Abs. 2
+  (NSFR) are formalized in today's wording only.
 - The LiqV of 2027 says which retail deposits are stable, and the LiqV-FINMA
   gives the conditions: `SwissLaw.LiqV.StableDeposits` formalizes them, with
   the order in which the deposit insurance is counted.

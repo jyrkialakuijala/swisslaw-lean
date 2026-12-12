@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+README: the formalized provisions reworded in 2027 brought up to date (ten, eight formalized in both versions).
+
 **The ERV changes of 2027 mapped to the formalized rules** (`ERV.Changes2027`, ROADMAP 83). Each provision AS 2026 207 changes from 1 January 2027 is listed with the Lean rule it moves. Proved: the 2027 loan-to-value ratio (undrawn parts of commitments only) never exceeds the wording in force read literally; the exemptions from the annual report of the twenty largest positions grow (supranational organisations, counterparties FINMA designates); a foreign covered bond that fails Art. 71b Abs. 1 takes its issuer's weight; for defaulted positions (Anhang 3 Ziff. 5.2–5.3) the part weighted at 100 % or 150 % grows to include the mortgage-covered part. Art. 100 Abs. 5bis–5quater were already formalized ahead; Art. 5b Abs. 4, 109 Abs. 6 and 115 Abs. 3 move no parameter.
 
 **Act structures indexed by date** (`tools/dated.py`, ROADMAP 82). Each act is one Lean value, `SwissLaw.Gen.Dated.<Act>`: its 122 versions the project has (69 earlier versions from the cache, generated as structures in `SwissLaw/Gen/Dated/`; the versions in force; those of the law ahead), each with the day it applies from, and `on d` for the version of a day. The kernel now checks the nine citations in FINMA circulars recorded as last resolving in a given version: each resolves there and not in the version in force.
