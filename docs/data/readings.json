@@ -269,6 +269,16 @@
   "review": "not reviewed"
  },
  {
+  "module": "SwissLaw.ERV.LeverageExposure",
+  "declaration": "SwissLaw.ERV.LeverageExposure.DerivativeSet.exposure",
+  "line": 56,
+  "provisions": [
+   "Art. 9 Abs. 2 LROV-FINMA"
+  ],
+  "reading": "Reading adopted: the replacement cost after the set-off is not below zero.",
+  "review": "not reviewed"
+ },
+ {
   "module": "SwissLaw.ERV.Mortgages",
   "declaration": "SwissLaw.ERV.Mortgages.constructionWeight",
   "line": 199,

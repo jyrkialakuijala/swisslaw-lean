@@ -49,6 +49,7 @@ import SwissLaw.ERV.Concentration
 import SwissLaw.ERV.Software
 import SwissLaw.ERV.LargeExposurePositions
 import SwissLaw.ERV.Leverage
+import SwissLaw.ERV.LeverageExposure
 import SwissLaw.ERV.Mortgages
 import SwissLaw.ERV.OperationalRisk
 import SwissLaw.ERV.OutputFloor

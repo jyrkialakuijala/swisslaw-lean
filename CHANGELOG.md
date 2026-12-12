@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Leverage exposure** (`SwissLaw.ERV.LeverageExposure`, ROADMAP 17). ERV Art. 42a with LROV-FINMA Art. 3–22, the first module on the LROV-FINMA: balance-sheet positions (Art. 5–6), derivatives (Art. 9–12), written credit derivatives (Art. 15–16), SFTs (Art. 17–19) and off-balance-sheet positions (Art. 22), and the 3 % test of Art. 42 Abs. 1 Bst. a. Proved `netted_le_gross`.
+
 **Lessons from other legal systems.** HazardAnalysis.md section 8 draws on
 the projects in legal-formalization-resources (Catala, L4, OpenFisca,
 LegalRuleML, LegalLean and others): seven hazards they met, the approaches

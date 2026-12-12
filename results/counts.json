@@ -27,7 +27,7 @@
       "inForce": 440
     },
     "ERV": {
-      "modelled": 209,
+      "modelled": 223,
       "inForce": 1114
     },
     "LiqV": {
@@ -127,7 +127,7 @@
       "inForce": 203
     },
     "LROV-FINMA": {
-      "modelled": 0,
+      "modelled": 32,
       "inForce": 204
     },
     "KreV-FINMA": {
@@ -181,9 +181,9 @@
       "mechanicalOnly": 350
     },
     "ERV": {
-      "formalized": 209,
+      "formalized": 223,
       "readForFinding": 0,
-      "mechanicalOnly": 905
+      "mechanicalOnly": 891
     },
     "LiqV": {
       "formalized": 20,
@@ -306,9 +306,9 @@
       "mechanicalOnly": 203
     },
     "LROV-FINMA": {
-      "formalized": 0,
+      "formalized": 32,
       "readForFinding": 0,
-      "mechanicalOnly": 204
+      "mechanicalOnly": 172
     },
     "KreV-FINMA": {
       "formalized": 0,

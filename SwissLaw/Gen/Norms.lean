@@ -1391,13 +1391,13 @@ def ERV : List ArticleNorms := [
       { path := "1/d", kind := .effect, quote := "den zusätzlichen Eigenmitteln.", modelled := true, models := ["SwissLaw.ERV.Capital"] },
       { path := "2", kind := .effect, quote := "Vorbehalten bleiben die höheren besonderen Anforderungen an systemrelevante Banken nach dem 5. Titel.", modelled := true, models := ["SwissLaw.ERV.Capital"] }] },
   { art := "42", norms := [
-      { path := "1", kind := .duty, quote := "Banken müssen nach den Abzügen gemäss den Artikeln 31–40 gesamthaft die folgenden Mindesteigenmittel halten:", modelled := true, models := ["SwissLaw.ERV.Capital", "SwissLaw.ERV.Leverage"] },
-      { path := "1/a", kind := .duty, quote := "Kernkapital in Höhe von 3 Prozent des Gesamtengagements (Art. 42a);", modelled := true, models := ["SwissLaw.ERV.Capital", "SwissLaw.ERV.Leverage"] },
+      { path := "1", kind := .duty, quote := "Banken müssen nach den Abzügen gemäss den Artikeln 31–40 gesamthaft die folgenden Mindesteigenmittel halten:", modelled := true, models := ["SwissLaw.ERV.Capital", "SwissLaw.ERV.Leverage", "SwissLaw.ERV.LeverageExposure"] },
+      { path := "1/a", kind := .duty, quote := "Kernkapital in Höhe von 3 Prozent des Gesamtengagements (Art. 42a);", modelled := true, models := ["SwissLaw.ERV.Capital", "SwissLaw.ERV.Leverage", "SwissLaw.ERV.LeverageExposure"] },
       { path := "1/b", kind := .duty, quote := "Eigenmittel in Höhe von 8 Prozent der Gesamtheit der nach Risiko gewichteten Positionen (Art. 42b).", modelled := true, models := ["SwissLaw.ERV.Capital"] },
       { path := "2", kind := .duty, quote := "Eine Bank muss die FINMA und die Prüfgesellschaft informieren, sobald sie nicht mehr über die Mindesteigenmittel nach Absatz 1 verfügt.", modelled := true, models := ["SwissLaw.ERV.Capital"] },
       { path := "3", kind := .effect, quote := "Hält eine Bank weniger als die Mindesteigenmittel nach Absatz 1, so gilt dies als Nichterfüllung der Eigenmittelvorschriften im Sinne von Artikel 25 Absatz 1 BankG.", modelled := true, models := ["SwissLaw.ERV.Capital"] }] },
   { art := "42a", norms := [
-      { path := "1", kind := .effect, quote := "Das Gesamtengagement entspricht dem Nenner der Leverage Ratio. Es setzt sich aus den ungewichteten Positionen zusammen.", modelled := true, models := ["SwissLaw.ERV.Capital", "SwissLaw.ERV.Leverage"] },
+      { path := "1", kind := .effect, quote := "Das Gesamtengagement entspricht dem Nenner der Leverage Ratio. Es setzt sich aus den ungewichteten Positionen zusammen.", modelled := true, models := ["SwissLaw.ERV.Capital", "SwissLaw.ERV.Leverage", "SwissLaw.ERV.LeverageExposure"] },
       { path := "2", kind := .power, quote := "Die FINMA erlässt technische Ausführungsbestimmungen zur Leverage Ratio und zum Gesamtengagement. Sie richtet sich dabei nach dem LEV. Sie lässt für die Berechnung des Sicherheitszuschlags bei …", modelled := false, models := [] }] },
   { art := "42b", norms := [
       { path := "a", kind := .effect, quote := "den nach den Kreditrisiken gewichteten Positionen (Art. 49);", modelled := true, models := ["SwissLaw.ERV.Capital"] },
@@ -1472,6 +1472,21 @@ def ERV : List ArticleNorms := [
       { path := "1", kind := .effect, quote := "Banken, welche die Voraussetzungen nach Artikel 47b nicht mehr erfüllen, haben dies der FINMA umgehend mitzuteilen.", modelled := false, models := [] },
       { path := "2", kind := .effect, quote := "Stellt die FINMA fest, dass eine Bank nicht mehr der Kategorie 4 oder 5 angehört oder dass ein Ablehnungsgrund nach Artikel 47c vorliegt, so teilt sie dies der Bank mit.", modelled := false, models := [] },
       { path := "3", kind := .permission, quote := "Bei Mitteilungen nach den Absätzen 1 und 2 räumt die FINMA der Bank eine Frist zur Wiedererfüllung der Voraussetzungen ein. Diese beträgt in der Regel ein Jahr, kann jedoch in begründeten …", modelled := true, models := ["SwissLaw.ERV.Leverage"] }] },
+  { art := "53", norms := [
+      { path := "1", kind := .effect, quote := "Ausserbilanzgeschäfte sind mittels Kreditumrechnungsfaktoren in ein Kreditäquivalent umzurechnen. Dieses bildet die nach Risiko zu gewichtende Position.", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "2", kind := .duty, quote := "Banken, die den SA-BIZ anwenden, müssen das Kreditäquivalent berechnen, indem der Nominalwert oder der Barwert des jeweiligen Geschäfts mit dessen Kreditumrechnungsfaktor nach Anhang 1a multipliziert …", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "3", kind := .permission, quote := "Bei Zusagen sind nach dem SA-BIZ die vereinbarten, aber noch nicht in Anspruch genommenen Beträge umzurechnen. Als Zusagen gelten alle vertraglichen Vereinbarungen zwischen der Bank und der Kundin …", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "3/a", kind := .permission, quote := "jederzeit bedingungslos und ohne vorherige Ankündigung aufgehoben werden können;", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "3/b", kind := .permission, quote := "automatisch aufgehoben werden, wenn die Schuldnerin oder der Schuldner die vordefinierten Bedingungen nicht mehr erfüllt.", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "4", kind := .permission, quote := "Wird eine Zusage zur Bereitstellung eines Ausserbilanzgeschäfts gegeben, so kann die Bank nach dem SA-BIZ den niedrigeren der beiden anwendbaren Kreditumrechnungsfaktoren anwenden.", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "5", kind := .permission, quote := "Mit einem Kreditumrechnungsfaktor von 0,0 umgerechnet werden können nach dem SA-BIZ Beträge im Rahmen von Zusagen gegenüber Unternehmen, einschliesslich KMU nach Artikel 70, bei denen:", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "5/a", kind := .permission, quote := "das Unternehmen kontinuierlich durch die Bank überwacht wird;", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "5/b", kind := .permission, quote := "die Bank keine Gebühren oder Provisionen für den Abschluss oder die Aufrechterhaltung der Vereinbarung erhält;", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "5/c", kind := .duty, quote := "das Unternehmen jede einzelne Inanspruchnahme bei der Bank beantragen muss;", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "5/d", kind := .permission, quote := "die Bank unabhängig davon, ob das Unternehmen die in der Vereinbarung festgelegten Bedingungen erfüllt, die uneingeschränkte Entscheidungsbefugnis über die Durchführung jeder Inanspruchnahme hat;", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "5/e", kind := .permission, quote := "die Bank über die Durchführung jeder Inanspruchnahme erst nach der Beurteilung der Kreditwürdigkeit des Unternehmens entscheidet; und", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "5/f", kind := .permission, quote := "die Bank die Beurteilung der Kreditwürdigkeit unmittelbar vor der Inanspruchnahme durchführt.", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "6", kind := .duty, quote := "Banken, die den IRB anwenden, müssen das Kreditäquivalent für Eventualverpflichtungen und unwiderrufliche Zusagen nach den Regeln des SA-BIZ berechnen, wo der IRB keine entsprechende Regelung enthält.", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] }] },
   { art := "64", norms := [
       { path := "1", kind := .permission, quote := "Banken können nach dem SA-BIZ externe Ratings einer von der FINMA nach Artikel 6 anerkannten Ratingagentur zur Bestimmung von Risikogewichten verwenden, sofern die entsprechenden Ratings zu diesem …", modelled := false, models := [] },
       { path := "2", kind := .power, quote := "Die FINMA ordnet die externen Ratings einzelnen Ratingklassen zu. Sie richtet sich dabei nach dem CRE.", modelled := true, models := ["SwissLaw.ERV.RiskWeights"] },
@@ -1758,8 +1773,8 @@ def ERV : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem ERV_covers : covers ERV.act ERV = true := by decide +kernel
 
-/-- 209 of the 334 entries are read by a formal model. -/
-theorem ERV_modelled : modelledCount ERV = 209 ∧ normCount ERV = 334 := by decide +kernel
+/-- 223 of the 348 entries are read by a formal model. -/
+theorem ERV_modelled : modelledCount ERV = 223 ∧ normCount ERV = 348 := by decide +kernel
 
 /-- Relations the ERV states between its provisions. -/
 def ERVOverrides : List Override := [
@@ -2965,6 +2980,116 @@ def HBEV_FINMAOverrides : List Override := [
 
 /-- The overrides of the HBEV-FINMA whose target is not a provision in force: exactly these. -/
 theorem HBEV_FINMA_overrides : badOverrides HBEV_FINMA.act HBEV_FINMAOverrides = [] := by decide +kernel
+
+/-- The rules of the LROV-FINMA articles the meaning layer cites. -/
+def LROV_FINMA : List ArticleNorms := [
+  { art := "3", norms := [
+      { path := "a", kind := .effect, quote := "den Bilanzpositionen (2. Abschnitt);", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "b", kind := .effect, quote := "den Derivaten (3. Abschnitt);", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "c", kind := .effect, quote := "den Wertpapierfinanzierungsgeschäften (4. Abschnitt);", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "d", kind := .effect, quote := "den Ausserbilanzpositionen (5. Abschnitt).", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] }] },
+  { art := "5", norms := [
+      { path := "a", kind := .effect, quote := "Abzüge vom Kernkapital, die nicht in Verbindung mit Verbindlichkeiten stehen, insbesondere Abzüge im Zusammenhang mit:", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "a/1", kind := .effect, quote := "Beteiligungen am Kapital von Unternehmen ausserhalb des Konsolidierungskreises,", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "a/2", kind := .effect, quote := "dem Wertberichtigungsdefizit nach Artikel 32 Absatz 3 ERV im Rahmen des auf internen Ratings basierenden Ansatzes (Internal Ratings-based Approach, IRB) sowie mit übrigen Wertberichtigungen von …", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "a/3", kind := .effect, quote := "aufsichtsrechtlichen Bewertungsanpassungen für weniger liquide Aktiven nach den Artikeln 16–24 der Verordnung der FINMA vom 6. März 2024 über das Handels- und das Bankenbuch sowie die anrechenbaren …", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "b", kind := .effect, quote := "verbriefte Positionen, die die Kriterien nach Ziffer 30.5 LEV in der Fassung nach Anhang 1 ERV erfüllen;", modelled := false, models := [] },
+      { path := "c", kind := .effect, quote := "bilanzierte Treuhandanlagen, die die Kriterien für eine Ausbuchung nach dem «International Financial Reporting Standard» 9 (IFRS 9) des International Accounting Standards Board und die Kriterien für …", modelled := false, models := [] }] },
+  { art := "6", norms := [
+      { path := "a", kind := .exemption, quote := "alle bilanzierten Aktiven zu Buchwerten, einschliesslich aller im Zusammenhang mit Derivaten und Wertpapierfinanzierungsgeschäften bilanzierten Sicherheiten, ausgenommen nach dem 3. und 4. Abschnitt …", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "b", kind := .effect, quote := "im Rahmen von operativen Leasings genutzte Objekte, einschliesslich der Nutzungsrechte aus Mietverträgen, die nach Artikel 21 Absatz 5 der Rechnungslegungsverordnung-FINMA vom 31. Oktober 2019 …", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "c", kind := .effect, quote := "von Banken, die einen anerkannten internationalen Rechnungslegungsstandard anwenden: die jeweils bilanzierten Nutzungsrechte aus Leasinggeschäften.", modelled := false, models := [] }] },
+  { art := "9", norms := [
+      { path := "1", kind := .effect, quote := "Für die Berechnung des Gesamtengagements zu erfassen sind alle Derivate. Zu erfassen sind auch Derivate, deren Wiederbeschaffungswert:", modelled := false, models := [] },
+      { path := "1/a", kind := .permission, quote := "nicht positiv werden kann; oder", modelled := false, models := [] },
+      { path := "1/b", kind := .effect, quote := "nach dem anwendbaren Rechnungslegungsstandard nicht in der Bilanz aufgeführt ist.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Die Derivate sind zu erfassen in der Höhe der 1,4-fachen Summe von:", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "2/a", kind := .effect, quote := "den aufsichtsrechtlichen Wiederbeschaffungskosten (Replacement Costs, RC) (Art. 10); und", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "2/b", kind := .effect, quote := "dem Sicherheitszuschlag (Add-on) (Art. 11).", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "3", kind := .effect, quote := "Vorbehalten bleiben die abweichenden Regelungen für die Behandlung von Sicherheiten nach Artikel 12, für Positionen im Zusammenhang mit Clearing-Dienstleistungen nach den Artikeln 13 und 14 sowie für …", modelled := false, models := [] }] },
+  { art := "10", norms := [
+      { path := "1", kind := .effect, quote := "Die aufsichtsrechtlichen Wiederbeschaffungskosten sind nach der Formel nach Anhang 1 zu berechnen.", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "2", kind := .effect, quote := "Für Derivate nach Artikel 9 Absatz 1 Buchstabe b entsprechen die aufsichtsrechtlichen Wiederbeschaffungskosten der Summe der positiven Wiederbeschaffungswerte.", modelled := false, models := [] }] },
+  { art := "11", norms := [
+      { path := "1", kind := .effect, quote := "Der Sicherheitszuschlag ist gemäss dem Standardansatz zur Berechnung der Kreditäquivalente von Derivaten (Standardised Approach for Measuring Counterparty Credit Risk, SA-CCR), dem vereinfachten …", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "2", kind := .duty, quote := "Banken, die für die Berechnung der nach Risiko gewichteten Positionen den Expected-Positive-Exposure-Modellansatz (EPE-Modellansatz) verwenden, müssen für die Berechnung des Sicherheitszuschlags den …", modelled := false, models := [] },
+      { path := "3", kind := .duty, quote := "Bei geschriebenen Kreditderivaten (Art. 15 und 16) muss der Sicherheitszuschlag nur auf demjenigen Anteil berechnet werden, dessen effektiver Nominalwert in der Berechnung des Gesamtengagements nicht …", modelled := false, models := [] },
+      { path := "4", kind := .permission, quote := "Bei Derivatgeschäften mit Margenausgleich darf der Maturitätsfaktor nach oben begrenzt werden durch den entsprechenden Maturitätsfaktor für Derivatgeschäfte ohne Margenausgleich. Alternativ dürfen …", modelled := false, models := [] }] },
+  { art := "12", norms := [
+      { path := "1", kind := .duty, quote := "Werden nach den Rechnungslegungsvorschriften Derivate mit Sicherheiten verrechnet, so müssen für die Berechnung des Gesamtengagements statt des Verrechnungsergebnisses die Bruttowerte berücksichtigt …", modelled := false, models := [] },
+      { path := "2", kind := .permission, quote := "Die Bank darf:", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "2/a", kind := .permission, quote := "den Baranteil der erhaltenen Margenzahlungen mit den aufsichtsrechtlichen Wiederbeschaffungskosten nach Artikel 10 verrechnen;", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "2/b", kind := .permission, quote := "den Baranteil der an die Gegenpartei geleisteten Margenzahlungen vom Gesamtengagement abziehen, sofern sie diesen Anteil:", modelled := false, models := [] },
+      { path := "2/b/1", kind := .permission, quote := "nach den angewendeten Rechnungslegungsvorschriften als Aktivum ausweist, und", modelled := false, models := [] },
+      { path := "2/b/2", kind := .permission, quote := "in die Berechnung der aufsichtsrechtlichen Wiederbeschaffungskosten nach Artikel 10 einschliesst.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Das Vorgehen nach Absatz 2 ist unter folgenden Voraussetzungen zulässig:", modelled := false, models := [] },
+      { path := "3/a", kind := .exemption, quote := "Die Partei, die Barmittel erhält, hält sie nicht getrennt von ihren eigenen Vermögenswerten; von dieser Voraussetzung ausgenommen sind Sicherheiten im Zusammenhang mit Kontrakten, die über eine …", modelled := false, models := [] },
+      { path := "3/b", kind := .effect, quote := "Die Margenzahlungen werden mindestens täglich entweder aufgrund des aktuellen Marktwerts der Derivatkontrakte oder jeweils am Morgen basierend auf den Tagesendpreisen des Vortages berechnet und …", modelled := false, models := [] },
+      { path := "3/c", kind := .effect, quote := "Die Höhe der geleisteten Margenzahlungen entspricht dem vollen Marktwert der Derivatkontrakte unter Berücksichtigung allfälliger Schwellenwerte und Mindesttransferbeträge.", modelled := false, models := [] },
+      { path := "3/d", kind := .effect, quote := "Die Margenzahlungen und die Derivatkontrakte unterliegen einer Vereinbarung über die Verrechnung (Netting-Vereinbarung) zwischen den beiden Gegenparteien, die:", modelled := false, models := [] },
+      { path := "3/d/1", kind := .effect, quote := "ausdrücklich festhält, dass Zahlungsverpflichtungen im Rahmen der Netting-Vereinbarung netto und unter Berücksichtigung der erhaltenen und geleisteten Margenzahlungen zu begleichen sind, falls eine …", modelled := false, models := [] },
+      { path := "3/d/2", kind := .effect, quote := "in allen relevanten Rechtsordnungen rechtlich durchsetzbar ist, auch im Fall eines Zahlungsausfalls, eines Konkurses oder einer Insolvenz.", modelled := false, models := [] },
+      { path := "3/e", kind := .effect, quote := "Der Baranteil der erhaltenen Margenzahlungen ist in einer Währung, die entweder im Derivatkontrakt, in der Netting-Vereinbarung, im Besicherungsanhang (Credit Support Annex) zur Netting-Vereinbarung …", modelled := false, models := [] },
+      { path := "4", kind := .permission, quote := "Sind die Voraussetzungen nach Absatz 3 Buchstaben b und c aufgrund von Margenstreitigkeiten vorübergehend nicht erfüllt, wird aber der unstrittige Betrag von beiden Gegenparteien täglich berechnet …", modelled := false, models := [] }] },
+  { art := "15", norms := [
+      { path := "1", kind := .exemption, quote := "Bei geschriebenen Kreditderivaten ist für die Berechnung des Gesamtengagements zusätzlich zum nach den Artikeln 9–12 berechneten Wert der effektive Nominalwert zu berücksichtigen. Davon ausgenommen …", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "2", kind := .effect, quote := "Der effektive Nominalwert entspricht dem das tatsächliche Risiko widerspiegelnden Nominalwert eines Kontrakts mit Hebeleffekt oder mit anderen die Transaktionswirkung verstärkenden Effekten.", modelled := false, models := [] }] },
+  { art := "16", norms := [
+      { path := "1", kind := .permission, quote := "Vom effektiven Nominalwert eines geschriebenen Kreditderivats können abgezogen werden:", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "1/a", kind := .permission, quote := "gegebenenfalls der negative Wiederbeschaffungswert des Kreditderivats, sofern dieser zu einer Reduktion des Kernkapitals geführt hat;", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "1/b", kind := .permission, quote := "der effektive Nominalwert von gegenläufigen Kreditderivaten, wenn der gekaufte Kreditschutz mindestens gleichwertig ist zum Kreditschutz des geschriebenen Kreditderivats und folgende Voraussetzungen …", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "1/b/1", kind := .permission, quote := "Die Restlaufzeit des gekauften Kreditschutzes ist mindestens gleich lang wie die Restlaufzeit des geschriebenen Kreditderivats.", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "1/b/2", kind := .permission, quote := "Die Kreditqualität der schutzgebenden Gegenpartei weist keine hohe positive Korrelation mit dem dem geschriebenen Kreditderivat unterliegenden Wert auf, sodass keine unangemessene Reduktion des …", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "1/b/3", kind := .permission, quote := "Das geschriebene Kreditderivat und das gegenläufige Kreditderivat lauten auf den gleichen Referenznamen; zwei Referenznamen werden nur dann als gleich angesehen, wenn sie sich auf dieselbe …", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "2", kind := .duty, quote := "Wird vom effektiven Nominalwert des geschriebenen Kreditderivats nach Absatz 1 Buchstabe a der negative Wiederbeschaffungswert abgezogen, so muss vom effektiven Nominalwert des gegenläufigen …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Bei einem für einen einzelnen Referenznamen gekauften Kreditschutz (Single Name Credit Derivative) ist der Abzug nach Absatz 1 Buchstabe b nur zulässig, wenn folgende Voraussetzungen erfüllt sind:", modelled := false, models := [] },
+      { path := "3/a", kind := .effect, quote := "Der Kreditschutz lautet auf eine Referenzverbindlichkeit (Reference Obligation), die der Referenzverbindlichkeit des geschriebenen Kreditderivats gleich- oder nachrangig ist.", modelled := false, models := [] },
+      { path := "3/b", kind := .duty, quote := "Ein Kreditereignis beim geschriebenen Kreditderivat führt zwangsläufig zu einem Kreditereignis beim gekauften Kreditschutz.", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Bei einem in Form einer Option gekauften Kreditschutz ist der Abzug nach Absatz 1 Buchstabe b nur zulässig, wenn der gekaufte Kreditschutz keinen höheren Ausübungspreis hat als der verkaufte …", modelled := false, models := [] },
+      { path := "5", kind := .effect, quote := "Bei einem für einen Pool von Referenznamen gekauften Kreditschutz ist der Abzug nach Absatz 1 Buchstabe b nur zulässig, wenn der gekaufte Kreditschutz gleichwertig ist zum separaten Kauf von …", modelled := false, models := [] },
+      { path := "6", kind := .effect, quote := "Bei einem für eine Verlusttranche eines Pools gekauften Kreditschutz ist der Abzug nach Absatz 1 Buchstabe b nur zulässig, wenn der gekaufte Kreditschutz auf die gleiche Verlusttranche des gleichen …", modelled := false, models := [] },
+      { path := "7", kind := .effect, quote := "Bei einem in Form eines Total Return Swaps gekauften Kreditschutz ist der Abzug nach Absatz 1 Buchstabe b nur zulässig, wenn die Bank die erhaltenen Nettozahlungen als Einkommen verbucht und …", modelled := false, models := [] }] },
+  { art := "17", norms := [
+      { path := "1", kind := .effect, quote := "Für die Berechnung des Gesamtengagements sind die Wertpapierfinanzierungsgeschäfte zu erfassen als Summe:", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "1/a", kind := .effect, quote := "der ihnen zugrunde liegenden Brutto-Aktiven (Art. 18); und", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "1/b", kind := .effect, quote := "der Engagements gegenüber den Gegenparteien (Art. 19).", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "2", kind := .effect, quote := "Vorbehalten bleibt die Regelung nach Artikel 21 für die Bank als Kommissionärin.", modelled := false, models := [] }] },
+  { art := "18", norms := [
+      { path := "1", kind := .effect, quote := "Für die Berechnung des Gesamtengagements sind die nach Rechnungslegung erfassten Brutto-Aktiven von Wertpapierfinanzierungsgeschäften zu erfassen.", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "2", kind := .permission, quote := "Barverbindlichkeiten und -forderungen aus Wertpapierfinanzierungsgeschäften mit derselben Gegenpartei können unter folgenden Voraussetzungen verrechnet werden:", modelled := false, models := [] },
+      { path := "2/a", kind := .permission, quote := "Die Transaktionen haben dasselbe explizite endgültige Erfüllungsdatum.", modelled := false, models := [] },
+      { path := "2/b", kind := .permission, quote := "Das Verrechnungsrecht ist sowohl im ordentlichen Geschäftsgang als auch bei Ausfall, Insolvenz oder Konkurs der Gegenpartei rechtlich durchsetzbar.", modelled := false, models := [] },
+      { path := "2/c", kind := .permission, quote := "Die Gegengeschäfte werden netto oder gleichzeitig abgewickelt oder sind Gegenstand eines mit einer Nettoabwicklung gleichwertigen Abwicklungsmechanismus.", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Ein gleichwertiger Abwicklungsmechanismus liegt vor, wenn:", modelled := false, models := [] },
+      { path := "3/a", kind := .effect, quote := "beide Transaktionen durch das gleiche Abwicklungssystem abgewickelt werden;", modelled := false, models := [] },
+      { path := "3/b", kind := .effect, quote := "Barmittel oder Intraday-Überziehungskredite sicherstellen, dass beide Transaktionen bis zum Ende des Geschäftstages abgewickelt werden; und", modelled := false, models := [] },
+      { path := "3/c", kind := .effect, quote := "eine allfällige fehlgeschlagene Abwicklung einer einzelnen Wertschrift nur die Abwicklung des mit dieser Wertschrift verknüpften Barbetrags verzögert oder eine Verpflichtung gegenüber dem …", modelled := false, models := [] },
+      { path := "4", kind := .duty, quote := "Wertpapierfinanzierungsgeschäfte, bei denen am Ende des dafür vorgesehenen Abwicklungszeitraums die Abwicklung einer Wertschrift fehlgeschlagen ist, müssen aus der Verrechnung ausgeschlossen und im …", modelled := false, models := [] },
+      { path := "5", kind := .effect, quote := "Aktivseitige Wertpapierfinanzierungsgeschäfte, die über eine QCCP abgewickelt werden und bei denen bestehende Kontrakte durch neue rechtliche Verpflichtungen abgelöst wurden (Novation), sind zum Wert …", modelled := false, models := [] },
+      { path := "6", kind := .effect, quote := "Wertpapiere, die die Bank im Rahmen eines Wertpapierfinanzierungsgeschäfts erhält, sind für die Berechnung des Gesamtengagements auszuschliessen.", modelled := false, models := [] }] },
+  { art := "19", norms := [
+      { path := "1", kind := .duty, quote := "Ist eine vertragliche Verrechnung nach Artikel 100 KreV-FINMA zulässig, so ist das Engagement gegenüber der Gegenpartei zu berechnen aus dem gesamten Marktwert der an die Gegenpartei ausgeliehenen …", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "2", kind := .prohibition, quote := "Ist eine vertragliche Verrechnung nicht zulässig, so ist das Engagement gegenüber der Gegenpartei für jede einzelne Transaktion zu berechnen aus dem Marktwert der für diese Transaktion an die …", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "3", kind := .permission, quote := "Für einzelne Transaktionen darf das Engagement gegenüber der Gegenpartei auf null gesetzt werden, wenn:", modelled := false, models := [] },
+      { path := "3/a", kind := .permission, quote := "aus der Transaktion eine Barforderung der Bank resultiert;", modelled := false, models := [] },
+      { path := "3/b", kind := .permission, quote := "die Transaktion nicht anderweitig verrechnet wird; und", modelled := false, models := [] },
+      { path := "3/c", kind := .permission, quote := "die mit der Transaktion verbundene Barforderung nicht nach Artikel 18 Absatz 2 verrechnet werden darf.", modelled := false, models := [] },
+      { path := "4", kind := .duty, quote := "Wertpapiere, die von der Bank im Rahmen von Dreiparteien-Repo-Geschäften bei der Drittpartei (Triparty Repo Agent) deponiert und an eine Gegenpartei ausgeliehen wurden, müssen bis zur Höhe des …", modelled := false, models := [] }] },
+  { art := "22", norms := [
+      { path := "1", kind := .effect, quote := "Für die Berechnung des Gesamtengagements sind die Positionen aus Ausserbilanzgeschäften nach Artikel 53 ERV auf Basis ihres Nominalwerts oder, falls kein Nominalwert vorhanden ist, auf Basis ihres …", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "2", kind := .effect, quote := "Gilt eine Position aus Ausserbilanzgeschäften nach dem anwendbaren Rechnungslegungsstandard als Derivat, so ist diese Position nach Artikel 9 Absatz 2 im Gesamtengagement zu erfassen.", modelled := false, models := [] },
+      { path := "3", kind := .duty, quote := "Allgemeine und spezifische Rückstellungen für Positionen aus Ausserbilanzgeschäften dürfen von den entsprechenden Kreditäquivalenten abgezogen werden, sofern die Rückstellungen vom Kernkapital …", modelled := true, models := ["SwissLaw.ERV.LeverageExposure"] },
+      { path := "4", kind := .effect, quote := "Noch nicht abgewickelte Transaktionen von Banken, die nach dem Erfüllungstagprinzip (Settlement Date Accounting) bilanzieren, erhalten einen Kreditumrechnungsfaktor von 1 für Zahlungszusagen für noch …", modelled := false, models := [] },
+      { path := "4/a", kind := .effect, quote := "Die zugehörige verkaufte oder gekaufte Position ist Teil des Handelsbuchs und wird erfolgswirksam zum Fair Value bewertet.", modelled := false, models := [] },
+      { path := "4/b", kind := .effect, quote := "Die Transaktion wird nach dem Prinzip der Lieferung gegen Zahlung abgewickelt.", modelled := false, models := [] },
+      { path := "5", kind := .effect, quote := "Für eine Eventualverpflichtung betreffend eine Position aus Ausserbilanzgeschäften ist der tiefere der zugehörigen Umrechnungsfaktoren anzuwenden.", modelled := false, models := [] }] }
+]
+
+/-- Every subdivision in force of these articles has exactly one entry. -/
+theorem LROV_FINMA_covers : covers LROV_FINMA.act LROV_FINMA = true := by decide +kernel
+
+/-- 32 of the 87 entries are read by a formal model. -/
+theorem LROV_FINMA_modelled : modelledCount LROV_FINMA = 32 ∧ normCount LROV_FINMA = 87 := by decide +kernel
 
 /-- Relations the KreV-FINMA states between its provisions. -/
 def KreV_FINMAOverrides : List Override := [

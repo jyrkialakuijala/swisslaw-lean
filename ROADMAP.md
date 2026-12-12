@@ -28,7 +28,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 14 | ERV Art. 31–40: the threshold deductions (10 % and 15 %) as a calculator — **done** (`ERV.ThresholdDeductions`) | M |
 | 15 | ERV: the output floor and its phase-in — **done** (`ERV.OutputFloor`) | M |
 | 16 | ERV: operational risk under the standard approach (business indicator component) — **done** (`ERV.OperationalRisk`; Anhang 5a formulas are images, so BI is an input) | M |
-| 17 | ERV: the leverage ratio exposure measure, by component | M |
+| 17 | ERV: the leverage ratio exposure measure, by component — **done** (`ERV.LeverageExposure`) | M |
 | 18 | ERV: the countercyclical buffer weighted by jurisdiction | S |
 | 19 | ERV Art. 124–133: the surcharges and rebates of systemically important banks with the parameters of 2027 | M |
 | 20 | ERV Art. 148 ff.: the transitional provisions as dated parameters | S |
