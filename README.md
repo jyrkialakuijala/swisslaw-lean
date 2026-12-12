@@ -731,6 +731,14 @@ gives `versionOn` and `modelledOn` and proves that every modelled version is one
 Fedlex lists, that no act was modelled with an older version on the day Fedlex
 was asked, and that on each step's date the two agree.
 
+Every act is also one Lean value indexed by date, `SwissLaw.Gen.Dated.<Act>`
+(`tools/dated.py`): the 122 versions the project has, each with the day it
+applies from (69 earlier versions from the cache, whose structure is generated
+in `SwissLaw/Gen/Dated/`, the 41 in force and those of the law ahead), and
+`on d`, the version that applies on a day. With it the kernel checks the nine
+citations in FINMA circulars recorded as resolving until a given version: each
+resolves in that version and not in the one in force.
+
 Once a week a scheduled job (`.github/workflows/fedlex-watch.yml`) runs
 `tools/watch_fedlex.py`, which asks Fedlex for the versions of every act and
 opens an issue (or updates the open one) when a version in force is newer than

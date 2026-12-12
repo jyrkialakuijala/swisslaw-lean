@@ -98,7 +98,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 79 | A timeline per formalized provision: every version and its dates — **done** (`tools/timeline.py`, `SwissLaw/Gen/Timeline.lean`) | M |
 | 80 | A check that every in-force theorem names the step whose text the module formalizes — **done** (`tools/check_steps.py`, in the audit) | S |
 | 81 | «Valid on»: given a date, the version of every act that applies — **done** (`tools/valid_on.py`, `SwissLaw/Gen/ValidOn.lean`) | M |
-| 82 | Generated act structures indexed by date, one Lean value per act | L |
+| 82 | Generated act structures indexed by date, one Lean value per act — **done** (`tools/dated.py`, `SwissLaw.Gen.Dated`) | L |
 | 83 | The ERV changes of 2027 mapped to the formalized rules whose parameters change | M |
 | 84 | The GwV-FINMA changes of 2027 beyond Art. 56 | S |
 | 85 | The FinfraV changes of 2027 | M |

@@ -5,6 +5,8 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Act structures indexed by date** (`tools/dated.py`, ROADMAP 82). Each act is one Lean value, `SwissLaw.Gen.Dated.<Act>`: its 122 versions the project has (69 earlier versions from the cache, generated as structures in `SwissLaw/Gen/Dated/`; the versions in force; those of the law ahead), each with the day it applies from, and `on d` for the version of a day. The kernel now checks the nine citations in FINMA circulars recorded as last resolving in a given version: each resolves there and not in the version in force.
+
 **«Valid on»: the version of every act that applies on a day** (`tools/valid_on.py`, ROADMAP 81). `data/versions.json` records the dates of applicability of every consolidated version Fedlex lists for the 43 acts (445 versions); `--on DATE` prints, per act, the version Fedlex applies and the one the project models. `SwissLaw/Gen/ValidOn.lean` gives `versionOn` and `modelledOn` and proves that every modelled version is listed by Fedlex, that none was older than Fedlex's on the day it was asked, and that the two agree on each step's date.
 
 **Each module names the step it quotes** (`tools/check_steps.py`, ROADMAP 80). A hand-written module proves its provisions in force against a step (`Gen.ERV.act…` for the law in force, `Gen.Upcoming.ERV.act…` for 2027, `Gen.Upcoming2029…`); every quotation it makes of that act must now be in the text of a step it names. 1045 quotations in 87 modules pass; the check runs in `tools/audit.sh`, with a self-test that turns the 2027 theorems of `BankG.DepositProtection` into theorems of the law in force and expects a report.

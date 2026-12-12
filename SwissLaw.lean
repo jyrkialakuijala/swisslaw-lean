@@ -26,6 +26,7 @@ import SwissLaw.Gen.Proposed
 import SwissLaw.Gen.FinmaProjects
 import SwissLaw.Gen.Timeline
 import SwissLaw.Gen.ValidOn
+import SwissLaw.Gen.Dated
 import SwissLaw.Gen.Circulars
 import SwissLaw.BV.Assembly
 import SwissLaw.BV.Cantons
