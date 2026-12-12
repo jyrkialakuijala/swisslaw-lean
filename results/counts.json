@@ -55,7 +55,7 @@
       "inForce": 434
     },
     "FIDLEV": {
-      "modelled": 0,
+      "modelled": 54,
       "inForce": 494
     },
     "KAG": {
@@ -216,9 +216,9 @@
       "mechanicalOnly": 307
     },
     "FIDLEV": {
-      "formalized": 0,
+      "formalized": 54,
       "readForFinding": 0,
-      "mechanicalOnly": 494
+      "mechanicalOnly": 440
     },
     "KAG": {
       "formalized": 8,

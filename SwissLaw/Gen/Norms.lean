@@ -2751,6 +2751,98 @@ def FIDLEGOverrides : List Override := [
 /-- The overrides of the FIDLEG whose target is not a provision in force: exactly these. -/
 theorem FIDLEG_overrides : badOverrides FIDLEG.act FIDLEGOverrides = [] := by decide +kernel
 
+/-- The rules of the FIDLEV articles the meaning layer cites. -/
+def FIDLEV : List ArticleNorms := [
+  { art := "4", norms := [
+      { path := "1", kind := .effect, quote := "Sind an einem Vermögen mehrere Kundinnen und Kunden berechtigt, so sind sie für dieses gemeinsam demjenigen Kundensegment zuzuweisen, das jeweils den grössten Kundenschutz gewährt.", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "2", kind := .permission, quote := "Kundinnen und Kunden, die durch eine bevollmächtigte Person handeln, können mit dem Finanzdienstleister schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, vereinbaren, …", modelled := false, models := [] }] },
+  { art := "5", norms := [
+      { path := "1", kind := .effect, quote := "Dem Vermögen im Sinne von Artikel 5 Absatz 2 FIDLEG anzurechnen sind Finanzanlagen, die direkt oder indirekt im Eigentum der Privatkundin oder des Privatkunden stehen, namentlich:", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "1/a", kind := .effect, quote := "Guthaben bei Banken und Wertpapierhäusern auf Sicht oder auf Zeit;", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "1/b", kind := .effect, quote := "Wertpapiere und Wertrechte einschliesslich Effekten, kollektiver Kapitalanlagen und strukturierter Produkte;", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "1/c", kind := .effect, quote := "Derivate;", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "1/d", kind := .effect, quote := "Edelmetalle;", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "1/e", kind := .effect, quote := "Lebensversicherungen mit Rückkaufswert;", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "1/f", kind := .effect, quote := "Herausgabeansprüche aus in Treuhandverhältnissen gehaltenen anderen Vermögenswerten nach diesem Absatz.", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "2", kind := .effect, quote := "Nicht als Finanzanlagen im Sinne von Absatz 1 gelten direkte Anlagen in Immobilien und Ansprüche aus Sozialversicherungen sowie Guthaben der beruflichen Vorsorge.", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "3", kind := .permission, quote := "Privatkundinnen und -kunden, die gemeinsam am Vermögen beteiligt sind, das die Werte von Artikel 5 Absatz 2 FIDLEG erreicht, können nur gemeinsam ein Opting-out erklären.", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "4", kind := .duty, quote := "Die nach Artikel 5 Absatz 2 Buchstabe a FIDLEG notwendigen Kenntnisse und Erfahrungen müssen bei mindestens einer am gemeinsamen Vermögen beteiligten Person vorhanden sein.", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] }] },
+  { art := "6", norms := [
+      { path := "1", kind := .effect, quote := "Finanzdienstleister geben die für die Kontaktaufnahme notwendige Angaben an, insbesondere die Adresse.", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "2", kind := .effect, quote := "Beaufsichtigte Finanzdienstleister geben zudem an:", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "2/a", kind := .effect, quote := "Name und Adresse der Behörde, von der sie beaufsichtigt werden;", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "2/b", kind := .effect, quote := "ob sie über eine Bewilligung als Bank, Vermögensverwalter, Verwalter von Kollektivvermögen, Fondsleitung oder Wertpapierhaus verfügen.", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "3", kind := .effect, quote := "Vermögensverwalter geben überdies Name und Adresse der Aufsichtsorganisation an, der sie sich unterstellt haben.", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "4", kind := .effect, quote := "Zweigniederlassungen und Vertretungen von ausländischen Finanzdienstleistern in der Schweiz geben ihre Adresse in der Schweiz sowie andere für eine Kontaktaufnahme erforderlichen Angaben an.", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] }] },
+  { art := "7", norms := [
+      { path := "1", kind := .effect, quote := "Die Information über die Finanzdienstleistung enthält Angaben zu:", modelled := false, models := [] },
+      { path := "1/a", kind := .effect, quote := "der Art der Finanzdienstleistung, ihren Wesensmerkmalen und Funktionsweisen; und", modelled := false, models := [] },
+      { path := "1/b", kind := .effect, quote := "den wesentlichen Rechten und Pflichten, die den Kundinnen und Kunden daraus erwachsen.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Die Information über die Risiken, die mit der Finanzdienstleistung verbunden sind, enthält:", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "2/a", kind := .effect, quote := "bei der Anlageberatung für einzelne Transaktionen: Angaben über die zu erwerbenden oder zu veräussernden Finanzinstrumente;", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "2/b", kind := .effect, quote := "bei der Vermögensverwaltung und der Anlageberatung unter Berücksichtigung des Kundenportfolios: eine Darstellung der Risiken, die sich aus der Anlagestrategie für das Kundenvermögen ergeben.", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "3", kind := .effect, quote := "Die Information zu den allgemeinen Risiken, die mit den Finanzinstrumenten verbunden sind, enthält Angaben zu:", modelled := false, models := [] },
+      { path := "3/a", kind := .effect, quote := "den Wesensmerkmalen und der Funktionsweise der Finanzinstrumente;", modelled := false, models := [] },
+      { path := "3/b", kind := .effect, quote := "den sich aus den Finanzinstrumenten ergebenden Verlustrisiken und allfälligen Verpflichtungen für die Kundin oder den Kunden.", modelled := false, models := [] },
+      { path := "4", kind := .permission, quote := "Soweit die Angaben nach den Absätzen 1–3 im Basisinformationsblatt oder im Prospekt enthalten sind, kann die Information durch Zurverfügungstellung des entsprechenden Dokuments erfolgen.", modelled := false, models := [] }] },
+  { art := "10", norms := [
+      { path := "1", kind := .duty, quote := "Finanzdienstleister informieren die Kundin oder den Kunden insbesondere darüber, ob das bei der Auswahl von Finanzinstrumenten berücksichtigte Marktangebot nur eigene oder auch fremde …", modelled := false, models := [] },
+      { path := "2", kind := .fiction, quote := "Als eigenes Finanzinstrument gilt auch eines, das von Unternehmen emittiert oder angeboten wird, die in enger Verbindung zum Finanzdienstleister stehen.", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "3", kind := .effect, quote := "Eine enge Verbindung besteht insbesondere, wenn:", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "3/a", kind := .duty, quote := "ein Finanzdienstleister eine Mehrheit der Anteile oder Stimmrechte des Anbieters oder des Emittenten des Finanzinstruments direkt oder indirekt hält oder er den Anbieter oder Emittenten in anderer …", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "3/b", kind := .effect, quote := "die Anteile oder Stimmrechte des Finanzdienstleisters mehrheitlich direkt oder indirekt vom Anbieter oder vom Emittenten des Finanzinstruments gehalten werden oder diese den Finanzdienstleister in …", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] }] },
+  { art := "11", norms := [
+      { path := "1", kind := .effect, quote := "Eine Finanzdienstleistung besteht nicht ausschliesslich in der Ausführung oder Übermittlung eines Kundenauftrags, wenn vorgängig eine Beratung stattfand.", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "2", kind := .fiction, quote := "Ein Basisinformationsblatt gilt als vorhanden, wenn es mit verhältnismässigem Aufwand gefunden werden kann.", modelled := false, models := [] },
+      { path := "3", kind := .duty, quote := "Die Privatkundin oder der Privatkunde kann bei Ausführung und Übermittlung von Kundenaufträgen in genereller Weise zustimmen, dass das Basisinformationsblatt erst nach Abschluss des Geschäfts zur …", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] }] },
+  { art := "15", norms := [
+      { path := "1", kind := .effect, quote := "Eine Beratung unter Abwesenden im Sinne von Artikel 9 Absatz 2 FIDLEG liegt vor, wenn:", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "1/a", kind := .effect, quote := "sich die Parteien nicht am selben Ort befinden; und", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "1/b", kind := .effect, quote := "es aufgrund des verwendeten Kommunikationsmittels mit angemessenem Aufwand nicht möglich ist, der Privatkundin oder dem Privatkunden das Basisinformationsblatt vor der Zeichnung oder dem …", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "2", kind := .duty, quote := "Die Privatkundin oder der Privatkunde kann in genereller Weise zustimmen, dass das Basisinformationsblatt bei Beratung unter Abwesenden erst nach Abschluss des Geschäfts zur Verfügung gestellt wird. …", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "3", kind := .permission, quote := "Die Zustimmung nach Absatz 2 kann jederzeit in der gleichen Form widerrufen werden.", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] }] },
+  { art := "18", norms := [
+      { path := "", kind := .duty, quote := "Der Finanzdienstleister muss die Dokumentation so ausgestalten, dass er in der Lage ist, gegenüber den Kundinnen und Kunden in der Regel innert zehn Arbeitstagen Rechenschaft über die erbrachten …", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] }] },
+  { art := "80", norms := [
+      { path := "1", kind := .effect, quote := "Die Pflicht, ein Basisinformationsblatt zu erstellen, entsteht, sobald ein Finanzinstrument Privatkundinnen und ‑kunden in der Schweiz angeboten wird.", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "2", kind := .duty, quote := "Für ein Finanzinstrument, das für eine einzelne Gegenpartei besonders geschaffen wird, muss kein Basisinformationsblatt erstellt werden.", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] }] },
+  { art := "81", norms := [
+      { path := "", kind := .effect, quote := "Für kollektive Kapitalanlagen, die aus mehreren Teilvermögen bestehen, ist für jedes Teilvermögen ein Basisinformationsblatt zu erstellen.", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] }] },
+  { art := "82", norms := [
+      { path := "1", kind := .permission, quote := "Besteht eine kollektive Kapitalanlage aus mehreren Anteilsklassen, so ist für jede Anteilsklasse ein Basisinformationsblatt zu erstellen. Sofern die Anforderungen nach Anhang 9, insbesondere die …", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "2", kind := .duty, quote := "Die Fondsleitung und die SICAV können für eine Anteilsklasse oder mehrere andere Anteilsklassen eine repräsentative Anteilsklasse auswählen, sofern diese Wahl für die Privatkundinnen und ‑kunden in …", modelled := false, models := [] },
+      { path := "3", kind := .prohibition, quote := "Unterschiedliche Anteilsklassen dürfen nicht zu einer repräsentativen Anteilsklasse nach Absatz 2 zusammengefasst werden. Die Fondsleitung und die SICAV führen Buch über die von der repräsentativen …", modelled := false, models := [] }] },
+  { art := "83", norms := [
+      { path := "", kind := .duty, quote := "Der Vermögensverwaltungsvertrag im Sinne von Artikel 58 Absatz 2 FIDLEG muss für eine unbeschränkte Anzahl von Transaktionen und schriftlich oder in einer anderen Form, die den Nachweis durch Text …", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] }] },
+  { art := "86", norms := [
+      { path := "1", kind := .effect, quote := "Effekten in Form von Aktien gleichzustellen sind neben denjenigen nach Artikel 59 Absatz 1 FIDLEG auch:", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "1/a", kind := .effect, quote := "Wandelanleihen mit Bezug auf Beteiligungspapiere, wenn Wandelanleihen und Beteiligungspapiere vom gleichen Emittenten oder der gleichen Unternehmensgruppe emittiert werden;", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "1/b", kind := .effect, quote := "handelbare Bezugs- und Vorwegzeichnungsrechte, die im Rahmen einer Kapitalerhöhung oder durch die Emission von Wandelanleihen bestehenden Aktionärinnen und Aktionären zugeteilt werden;", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "1/c", kind := .effect, quote := "Mitarbeiteroptionen auf Beteiligungspapiere des Arbeitgebers oder eines mit ihm verbundenen Unternehmens;", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "1/d", kind := .effect, quote := "Dividendenausschüttungen in Form von Ansprüchen auf Aktien.", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "2", kind := .effect, quote := "Als Forderungspapiere mit derivativem Charakter gelten Derivate und Forderungspapiere, deren Auszahlungsprofil wie dasjenige eines Derivats nach Artikel 2 Buchstabe c FinfraG strukturiert ist.", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "3", kind := .effect, quote := "Als Forderungspapiere ohne derivativen Charakter gelten namentlich:", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "3/a", kind := .effect, quote := "Anleihensobligationen mit Zinssätzen, die sich auf Referenzzinssätze beziehen;", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "3/b", kind := .effect, quote := "Anleihensobligationen mit Inflationsschutz;", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "3/c", kind := .effect, quote := "Anleihensobligationen mit vorzeitigen Rückzahlungs- oder Kaufrechten;", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "3/d", kind := .effect, quote := "Nullcoupon-Anleihen.", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] }] },
+  { art := "89", norms := [
+      { path := "1", kind := .effect, quote := "Das Basisinformationsblatt ist zu erstellen in:", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "1/a", kind := .effect, quote := "einer Amtssprache;", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "1/b", kind := .effect, quote := "Englisch; oder", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "1/c", kind := .effect, quote := "der Korrespondenzsprache der Privatkundin oder des Privatkunden.", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "2", kind := .duty, quote := "Das Basisinformationsblatt für kollektive Kapitalanlagen muss mindestens in einer Amtssprache oder in Englisch erstellt werden.", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] }] },
+  { art := "91", norms := [
+      { path := "1", kind := .duty, quote := "Die im Basisinformationsblatt enthaltenen Angaben sind regelmässig, mindestens aber einmal pro Jahr zu prüfen, solange das Finanzinstrument Privatkundinnen und ‑kunden angeboten wird.", modelled := true, models := ["SwissLaw.FIDLEG.Fidlev"] },
+      { path := "2", kind := .effect, quote := "Das Basisinformationsblatt, das für kollektive Kapitalanlagen erstellt wurde, sowie dessen Anpassungen sind unverzüglich der FINMA einzureichen.", modelled := false, models := [] }] }
+]
+
+/-- Every subdivision in force of these articles has exactly one entry. -/
+theorem FIDLEV_covers : covers FIDLEV.act FIDLEV = true := by decide +kernel
+
+/-- 54 of the 67 entries are read by a formal model. -/
+theorem FIDLEV_modelled : modelledCount FIDLEV = 54 ∧ normCount FIDLEV = 67 := by decide +kernel
+
 /-- The rules of the KAG articles the meaning layer cites. -/
 def KAG : List ArticleNorms := [
   { art := "10", norms := [

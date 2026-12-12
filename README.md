@@ -504,6 +504,7 @@ ingress cites an Art. 128 Abs. 2 KAG that does not exist.
 | `SwissLaw.OffV.Disclosure` | OffV-FINMA: full or partial disclosure, the special cases of Art. 7, the mandatory tables of Art. 4 Abs. 4, the 77 rows of Anhang 1 with their frequency per column (generated from the source), the deadlines of Art. 14; proved that the annex agrees with Art. 4 Abs. 4 and Art. 5, and a conflict over table CCA |
 | `SwissLaw.FIDLEG.Clients`, `.Conduct` | FIDLEG Art. 3–20: client segments, opting, tests, information duties |
 | `SwissLaw.FIDLEG.Prospectus`, `.Payments` | FIDLEG Art. 25–26, 35–59: conflicts and third-party payments, prospectus and key information document |
+| `SwissLaw.FIDLEG.Fidlev` | FIDLEV Art. 4–18 and 80–91: joint clients (the most protective segment), the assets that count for an opting-out and joint declarations, what providers state about themselves, own instruments, execution only and when the key information document may follow the trade, accounts within ten working days, the mandate that removes the KID duty, instruments treated as shares, the number of KIDs, languages, yearly review |
 | `SwissLaw.KAG.QualifiedInvestors` | KAG Art. 10 |
 | `SwissLaw.KAG.Diversification` | KKV Art. 78, 82, 83: risk spreading of securities funds; at least 16 issuers, 5 for an index fund |
 | `SwissLaw.FINMAG.Levy` | FINMA-GebV Art. 8, 9, 13, 16: hourly rate, surcharge, refund threshold, base levy |

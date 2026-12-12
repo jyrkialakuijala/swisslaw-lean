@@ -71,6 +71,7 @@ import SwissLaw.ERV.Transitional
 import SwissLaw.FIDLEG.Clients
 import SwissLaw.FIDLEG.Conduct
 import SwissLaw.FIDLEG.Examples
+import SwissLaw.FIDLEG.Fidlev
 import SwissLaw.FIDLEG.Payments
 import SwissLaw.FIDLEG.Prospectus
 import SwissLaw.FINIG.Capital
