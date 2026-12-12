@@ -426,6 +426,18 @@ capture:
      subdivisions. The six texts become structures in
      `SwissLaw/Gen/Historical/`, and the kernel proves that all 29 provisions
      cited are in force in the text named.
+   - `SwissLaw/Gen/Amendments.lean` (from `tools/amendments.py`) reads every
+     amendment footnote in full: 2389 changes, one per change even where a
+     footnote records several. Each comes with its kind, which includes terms
+     replaced throughout and restated penalties. It also has the part of the
+     subdivision concerned and the provision of the amending instrument. The
+     instrument is recorded with its adoption day, short title and entry into
+     force, together with every AS and BBl reference. The kernel proves that
+     each of the 238 AS references has one adoption day wherever a footnote
+     cites it, and that no instrument appears in an AS volume older than its
+     adoption. Exactly three changes take effect before their adoption: the
+     FINMA-GebV amendment of 25 March 2009 applies retroactively from
+     1 January 2009.
    - `SwissLaw/Gen/CrossRefs.lean` (from `tools/enrich.py`) does the same for
      citations of *other* acts. An act is identified by its abbreviation,
      short title or date against an index of the whole collection in force.
