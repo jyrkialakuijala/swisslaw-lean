@@ -135,6 +135,30 @@ enough for a supervisory body: the two tests use «oder». -/
 theorem both_at_once :
     Size.small ⟨4, 6000000⟩ = true ∧ boardMayBeRequired ⟨4, 6000000⟩ true = true := by decide
 
+/-- **FINIV Art. 37 Abs. 5** (managers of collective assets). FINMA may grant
+exceptions «insbesondere wenn das Unternehmen zehn oder weniger Vollzeitstellen
+oder einen jährlichen Bruttoertrag von weniger als 5 Millionen Franken aufweist». -/
+def Size.smallCollective (s : Size) : Bool := decide (s.fte ≤ 10) || decide (s.grossIncome < 5000000)
+
+/-- The size line of ten posts and 5 million is drawn twice in the FINIV, with
+the ends the other way round (ROADMAP 126). Art. 23 Abs. 3 Bst. a counts ten posts
+as large («zehn oder mehr»), Art. 37 Abs. 5 as small («zehn oder weniger»). On
+income, Art. 23 needs «mehr als», Art. 37 «weniger als» 5 million. This is a
+difference of style, not a conflict: the articles govern different licence
+holders, Art. 37 Abs. 5 gives examples («insbesondere») of a discretionary
+exception, and both tests use «oder», so they are no partition even away from
+the edges (`both_at_once`). The small-firm tests of Art. 26 Abs. 2 Bst. a and
+GwV-FINMA Art. 75 Abs. 1 Bst. a use the style of Art. 37 (posts inclusive,
+income exclusive). -/
+theorem ten_posts_both_sides :
+    Size.smallCollective ⟨10, 0⟩ = true ∧ boardMayBeRequired ⟨10, 0⟩ true = true := by decide
+
+/-- On income alone, exactly 5 million is the one amount that neither article's
+test reaches. -/
+theorem five_million_neither_side (x : CHF) :
+    (decide (5000000 < x) || decide (x < 5000000)) = false ↔ x = 5000000 := by
+  simp; omega
+
 /-! ## Own funds (FINIV Art. 29–31, FINIV-FINMA Art. 1, 3) -/
 
 /-- **FINIV Art. 29 Abs. 3 and Art. 30 Bst. c.** A subordinated loan counts if

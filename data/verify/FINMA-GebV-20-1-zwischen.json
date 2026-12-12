@@ -1,0 +1,12 @@
+{
+ "id": "FINMA-GebV-20-1-zwischen",
+ "verdict": "confirmed",
+ "checked": [
+  "FINMA-GebV Art. 19a and 20 (German, French, Italian; in force, 2020 and 2027 versions)",
+  "the whole ordinance for a general rule on «zwischen», on overlapping bands or on rounding: none",
+  "the 2012 Erläuterungsbericht and Anhörungsbericht to the amendment of AS 2012 6915: silent on the band edges",
+  "a web search for FINMA practice: none found"
+ ],
+ "note": "Independent second reading. Quotes and arithmetic confirmed: both ends included gives 50 million two bands, both excluded leaves 5 million in none, only [5, 50) partitions. The wording dates from 2013. The second reading corrected the claim that Art. 19a is unambiguous: only its German is; its French and Italian say between and work only if it includes both ends, which cuts against the half-open reading as the plain meaning of between. The finding was rewritten to say so and to state that reasoning, not the text, settles the edges.",
+ "counterReading": "No real gap: read «zwischen» inclusively, as the French and Italian of Art. 19a must be read; 5 million then falls only in Ziff. 2, since Ziff. 3 is an express «weniger als», and at 50 million the express «mindestens 50 Millionen» of Ziff. 1 displaces the loose upper end of Ziff. 2. The result equals the half-open reading. A drafting flaw of low practical weight, since an income of exactly 5 or 50 million is unlikely."
+}

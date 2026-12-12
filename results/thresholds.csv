@@ -1,0 +1,32 @@
+act,version,scale,boundary,verdict,bands
+BankG,now,1a,100000000,ok,1a/a: mehr als 100 Millionen Franken | 1a/b: bis zu 100 Millionen Franken
+ERV,2027-01-01,92d,1250000000,ok,"92d/1: über 1,25 Milliarden Franken | 92d/3: über 1,25 Milliarden Franken | 92d/4: höchstens 1,25 Milliarden Franken"
+ERV,now,92d,1250000000,ok,"92d/1: über 1,25 Milliarden Franken | 92d/3: über 1,25 Milliarden Franken | 92d/4: höchstens 1,25 Milliarden Franken"
+FINMA-GebV,2027-01-01,19a/1/a,25000000,ok,19a/1/a/1: über 50 Millionen Franken | 19a/1/a/2: von 25–50 Millionen Franken | 19a/1/a/3: weniger als 25 Millionen Franken
+FINMA-GebV,2027-01-01,19a/1/a,50000000,ok,19a/1/a/1: über 50 Millionen Franken | 19a/1/a/2: von 25–50 Millionen Franken | 19a/1/a/3: weniger als 25 Millionen Franken
+FINMA-GebV,2027-01-01,19a/1/b,50000000,ok,19a/1/b/1: mindestens 50 Millionen Franken | 19a/1/b/2: weniger als 50 Millionen Franken
+FINMA-GebV,2027-01-01,19a/1/e,20000000,ok,19a/1/e/1: mindestens 20 Millionen Franken | 19a/1/e/2: weniger als 20 Millionen Franken
+FINMA-GebV,2027-01-01,19a/1/f,25000000,ok,19a/1/f/1: über 50 Millionen Franken | 19a/1/f/2: von 25–50 Millionen Franken | 19a/1/f/3: weniger als 25 Millionen Franken
+FINMA-GebV,2027-01-01,19a/1/f,50000000,ok,19a/1/f/1: über 50 Millionen Franken | 19a/1/f/2: von 25–50 Millionen Franken | 19a/1/f/3: weniger als 25 Millionen Franken
+FINMA-GebV,2027-01-01,19a/1/g,25000000,ok,19a/1/g/1: über 50 Millionen Franken | 19a/1/g/2: von 25–50 Millionen Franken | 19a/1/g/3: weniger als 25 Millionen Franken
+FINMA-GebV,2027-01-01,19a/1/g,50000000,ok,19a/1/g/1: über 50 Millionen Franken | 19a/1/g/2: von 25–50 Millionen Franken | 19a/1/g/3: weniger als 25 Millionen Franken
+FINMA-GebV,2027-01-01,20/1/a,5000000,"zwischen: closed, half-open",20/1/a/1: mindestens 50 Millionen Franken | 20/1/a/2: zwischen 5 Millionen und 50 Millionen Franken | 20/1/a/3: weniger als 5 Millionen Franken
+FINMA-GebV,2027-01-01,20/1/a,50000000,"zwischen: open, half-open",20/1/a/1: mindestens 50 Millionen Franken | 20/1/a/2: zwischen 5 Millionen und 50 Millionen Franken | 20/1/a/3: weniger als 5 Millionen Franken
+FINMA-GebV,2027-01-01,20/1/b,5000000,"zwischen: closed, half-open",20/1/b/1: mindestens 50 Millionen Franken | 20/1/b/2: zwischen 5 Millionen und 50 Millionen Franken | 20/1/b/3: weniger als 5 Millionen Franken
+FINMA-GebV,2027-01-01,20/1/b,50000000,"zwischen: open, half-open",20/1/b/1: mindestens 50 Millionen Franken | 20/1/b/2: zwischen 5 Millionen und 50 Millionen Franken | 20/1/b/3: weniger als 5 Millionen Franken
+FINMA-GebV,2027-01-01,20/1/g,5000000,"zwischen: closed, half-open",20/1/g/1: mindestens 50 Millionen Franken | 20/1/g/2: zwischen 5 Millionen und 50 Millionen Franken | 20/1/g/3: weniger als 5 Millionen Franken
+FINMA-GebV,2027-01-01,20/1/g,50000000,"zwischen: open, half-open",20/1/g/1: mindestens 50 Millionen Franken | 20/1/g/2: zwischen 5 Millionen und 50 Millionen Franken | 20/1/g/3: weniger als 5 Millionen Franken
+FINMA-GebV,now,19a/1/a,25000000,ok,19a/1/a/1: über 50 Millionen Franken | 19a/1/a/2: von 25–50 Millionen Franken | 19a/1/a/3: weniger als 25 Millionen Franken
+FINMA-GebV,now,19a/1/a,50000000,ok,19a/1/a/1: über 50 Millionen Franken | 19a/1/a/2: von 25–50 Millionen Franken | 19a/1/a/3: weniger als 25 Millionen Franken
+FINMA-GebV,now,19a/1/b,50000000,ok,19a/1/b/1: mindestens 50 Millionen Franken | 19a/1/b/2: weniger als 50 Millionen Franken
+FINMA-GebV,now,19a/1/e,20000000,ok,19a/1/e/1: mindestens 20 Millionen Franken | 19a/1/e/2: weniger als 20 Millionen Franken
+FINMA-GebV,now,19a/1/f,25000000,ok,19a/1/f/1: über 50 Millionen Franken | 19a/1/f/2: von 25–50 Millionen Franken | 19a/1/f/3: weniger als 25 Millionen Franken
+FINMA-GebV,now,19a/1/f,50000000,ok,19a/1/f/1: über 50 Millionen Franken | 19a/1/f/2: von 25–50 Millionen Franken | 19a/1/f/3: weniger als 25 Millionen Franken
+FINMA-GebV,now,19a/1/g,25000000,ok,19a/1/g/1: über 50 Millionen Franken | 19a/1/g/2: von 25–50 Millionen Franken | 19a/1/g/3: weniger als 25 Millionen Franken
+FINMA-GebV,now,19a/1/g,50000000,ok,19a/1/g/1: über 50 Millionen Franken | 19a/1/g/2: von 25–50 Millionen Franken | 19a/1/g/3: weniger als 25 Millionen Franken
+FINMA-GebV,now,20/1/a,5000000,"zwischen: closed, half-open",20/1/a/1: mindestens 50 Millionen Franken | 20/1/a/2: zwischen 5 Millionen und 50 Millionen Franken | 20/1/a/3: weniger als 5 Millionen Franken
+FINMA-GebV,now,20/1/a,50000000,"zwischen: open, half-open",20/1/a/1: mindestens 50 Millionen Franken | 20/1/a/2: zwischen 5 Millionen und 50 Millionen Franken | 20/1/a/3: weniger als 5 Millionen Franken
+FINMA-GebV,now,20/1/b,5000000,"zwischen: closed, half-open",20/1/b/1: mindestens 50 Millionen Franken | 20/1/b/2: zwischen 5 Millionen und 50 Millionen Franken | 20/1/b/3: weniger als 5 Millionen Franken
+FINMA-GebV,now,20/1/b,50000000,"zwischen: open, half-open",20/1/b/1: mindestens 50 Millionen Franken | 20/1/b/2: zwischen 5 Millionen und 50 Millionen Franken | 20/1/b/3: weniger als 5 Millionen Franken
+FINMA-GebV,now,20/1/g,5000000,"zwischen: closed, half-open",20/1/g/1: mindestens 50 Millionen Franken | 20/1/g/2: zwischen 5 Millionen und 50 Millionen Franken | 20/1/g/3: weniger als 5 Millionen Franken
+FINMA-GebV,now,20/1/g,50000000,"zwischen: open, half-open",20/1/g/1: mindestens 50 Millionen Franken | 20/1/g/2: zwischen 5 Millionen und 50 Millionen Franken | 20/1/g/3: weniger als 5 Millionen Franken

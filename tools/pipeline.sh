@@ -15,6 +15,7 @@ python3 -I tools/same_text.py       # paragraphs with the same wording in severa
 python3 -I tools/corrections.py     # editorial corrections (Berichtigungen) → SwissLaw/Gen/Corrections.lean
 python3 -I tools/historical.py      # citations of earlier versions and repealed acts → SwissLaw/Gen/Historical.lean
 python3 -I tools/moves.py           # provisions carried over from a replaced act → SwissLaw/Gen/Moves.lean
+python3 -I tools/thresholds.py      # scales of amounts whose bands do not meet → results/thresholds.csv
 python3 -I tools/amendments.py      # amendment footnotes read in full → SwissLaw/Gen/Amendments.lean
 python3 -I tools/headings.py        # marginal notes in three languages → SwissLaw/Gen/Headings.lean
 python3 -I tools/annex_articles.py  # citations of articles inside annexes → SwissLaw/Gen/AnnexArticleRefs.lean

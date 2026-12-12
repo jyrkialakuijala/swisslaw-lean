@@ -439,6 +439,15 @@ capture:
      reappear in that of 2014. Art. 7 was split into Art. 9 and 10, and
      Art. 5 Abs. 2, which ABV-FINMA still cites, is Art. 19 Abs. 2 now. The
      kernel checks every pair against the two structures.
+   - `tools/thresholds.py` (→ `results/thresholds.csv`) checks scales of
+     amounts: sibling items that each bound the same amount in francs, such
+     as the base levies by gross income. At every boundary exactly one band
+     should apply. Of 19 scales, in force and from 2027, all meet but one,
+     repeated in three letters of FINMA-GebV Art. 20 Abs. 1. There «zwischen 5
+     Millionen und 50 Millionen Franken» stands between «mindestens 50
+     Millionen» and «weniger als 5 Millionen», and only a half-open reading of
+     «zwischen» gives every income one band
+     (`SwissLaw.FINMAG.FeeSchedule.fund_only_halfOpen`).
    - `SwissLaw/Gen/Amendments.lean` (from `tools/amendments.py`) reads every
      amendment footnote in full: 2389 changes, one per change even where a
      footnote records several. Each comes with its kind, which includes terms

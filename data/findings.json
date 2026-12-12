@@ -536,5 +536,14 @@
   "site": "Anhang 2",
   "summary": "LiqV Anhang 2 Ziff. 14.1 (rollover commitments to retail and non-financial clients) gives «100 Prozent, wenn die Differenz zwischen den Abflüssen nach 14.1 und der Hälfte der Zuflüsse gemäss Anhang 3, Ziffer 5.1 und 5.2. positiv ist» and 0 % if it is «negativ». Under Art. 16 Abs. 3 the rate weights the whole position, so the difference is only a condition: one franc of commitments above the threshold brings the whole commitment in. Basel (LCR, January 2013, para. 133) reports only the difference at 100 %. Past the threshold the two differ by exactly half the inflows (`LiqV.Lcr.rollover_gap`). A difference of exactly zero is neither positive nor negative and gets no rate; the French and Italian say the same, and only the Italian says the inflows are contractual, so the German and French leave open whether the half is taken before or after the 50 % weighting.",
   "theorem": "LiqV.Lcr.rollover_gap"
+ },
+ {
+  "id": "FINMA-GebV-20-1-zwischen",
+  "family": "logic",
+  "basis": "proved",
+  "act": "FINMA-GebV",
+  "site": "20/1/a",
+  "summary": "FINMA-GebV Art. 20 Abs. 1 Bst. a, b and g (unchanged since 2013, in force and from 2027) set the base levy of fund management companies, self-managed SICAVs and managers of collective assets by gross income: 20 000 francs «von mindestens 50 Millionen Franken», 10 000 «zwischen 5 Millionen und 50 Millionen Franken», 5000 «von weniger als 5 Millionen Franken». The French and Italian also say between. Read with both ends, an income of exactly 50 million falls in two bands; read without them, exactly 5 million in none. Only the half-open reading gives every income one band (`FINMAG.FeeSchedule.fund_only_halfOpen`). Reasoning settles it (the express «mindestens 50 Millionen» displaces the loose upper end of «zwischen»), the text does not. Art. 19a Abs. 1 Bst. a writes such a scale unambiguously in German («über 50 Millionen», «25–50 Millionen», «weniger als 25 Millionen»), though its French and Italian say between and must be read with both ends; for central counterparties (Bst. b) the upper band starts at 50 million exactly, for exchanges (Bst. a) only above it.",
+  "theorem": "FINMAG.FeeSchedule.fund_only_halfOpen"
  }
 ]

@@ -600,7 +600,7 @@
  {
   "module": "SwissLaw.FINIG.PortfolioManagers",
   "declaration": "SwissLaw.FINIG.PortfolioManagers.loanCounts",
-  "line": 143,
+  "line": 167,
   "provisions": [
    "FINIV Art. 29 Abs. 3 and Art. 30 Bst. c"
   ],
@@ -610,7 +610,7 @@
  {
   "module": "SwissLaw.FINIG.PortfolioManagers",
   "declaration": "SwissLaw.FINIG.PortfolioManagers.ownFundsMet",
-  "line": 177,
+  "line": 201,
   "provisions": [
    "FINIV Art. 31 Abs. 2"
   ],

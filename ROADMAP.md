@@ -152,7 +152,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 123 | LiqV Anhang 2 Ziff. 14.1: whether the rate applies to the commitments or to the difference — **done** (all-or-nothing on the commitments, as written; `LiqV.Lcr.rollover_gap`) | S |
 | 124 | RVV-FINMA Art. 19 Abs. 4 Bst. b says «korrigierten Kernkapitals» where the rest of the article says «korrigierten anrechenbaren Kernkapitals» — **done** (finding RVV-FINMA-19-4-b-anrechenbar; `abs4_one_base`, `abs4_two_bases`) | S |
 | 125 | Spacing and hyphenation in the 2027 annexes («fällig werden den», «Wertpapierfinanzierungs-vehikeln»), checked against the official PDF — **done** (`tools/textchecks.py --pdf`; both LiqV forms are in the official PDF) | S |
-| 126 | Thresholds stated inconsistently («weniger als», «bis», «höchstens») for the same quantity across acts | M |
+| 126 | Thresholds stated inconsistently («weniger als», «bis», «höchstens») for the same quantity across acts — **done** (`tools/thresholds.py`; finding FINMA-GebV-20-1-zwischen; FINIV's opposite ends are style, not conflict) | M |
 | 127 | Amounts and percentages compared across German, French and Italian — **done** (`tools/textchecks.py`, with cited articles; dates still open) | M |
 | 128 | Ordinances of 2027 that still cite repealed circulars | S |
 | 129 | Severity ranking of findings and a triage view | S |

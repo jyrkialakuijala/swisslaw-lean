@@ -179,6 +179,68 @@ theorem dlt_services_dearer (b : CHF) : venueBase b false < venueBase b true := 
   unfold venueBase
   by_cases h1 : 50000000 < b <;> by_cases h2 : 25000000 ≤ b <;> simp [h1, h2]
 
+/-! ## «zwischen» in Art. 20 Abs. 1 (ROADMAP 126)
+
+The middle band of Art. 20 Abs. 1 Bst. a, b and g is «zwischen 5 Millionen und
+50 Millionen Franken» (French entre 5 et 50 millions, Italian compreso tra 5 e
+50 milioni), next to «mindestens 50 Millionen» and «weniger als 5 Millionen».
+Neither end of «zwischen» is stated. Art. 19a Abs. 1 Bst. a writes the same kind
+of scale in German with «über 50 Millionen» and «25–50 Millionen», which leaves
+no doubt; its French and Italian say between, and must include both ends there.
+Reasoning settles Art. 20: the express «mindestens 50 Millionen» displaces the
+upper end of «zwischen», which gives the half-open reading. -/
+
+/-- How the two ends of «zwischen» are read. -/
+inductive Between where
+  /-- both ends inside -/
+  | closed
+  /-- both ends outside -/
+  | open_
+  /-- the lower end inside, the upper outside -/
+  | halfOpen
+  deriving Repr, DecidableEq
+
+def Between.holds (r : Between) (lo hi x : CHF) : Bool :=
+  match r with
+  | .closed => decide (lo ≤ x) && decide (x ≤ hi)
+  | .open_ => decide (lo < x) && decide (x < hi)
+  | .halfOpen => decide (lo ≤ x) && decide (x < hi)
+
+/-- The base levies of Art. 20 Abs. 1 Bst. a whose band contains the income. -/
+def fundBands (r : Between) (x : CHF) : List CHF :=
+  (if 50000000 ≤ x then [20000] else []) ++
+  (if r.holds 5000000 50000000 x then [10000] else []) ++
+  (if x < 5000000 then [5000] else [])
+
+/-- Both ends inside: 50 million falls in two bands, 20 000 and 10 000 francs. -/
+theorem fund_closed_overlap : fundBands .closed 50000000 = [20000, 10000] := by decide
+
+/-- Both ends outside: 5 million falls in no band. -/
+theorem fund_open_gap : fundBands .open_ 5000000 = [] := by decide
+
+/-- Only the half-open reading gives every income exactly one band, and it is the
+one `fundManagerBase` takes. -/
+theorem fund_halfOpen_partition (x : CHF) :
+    fundBands .halfOpen x = [fundManagerBase x] := by
+  unfold fundBands fundManagerBase Between.holds
+  by_cases h1 : 50000000 ≤ x <;> by_cases h2 : 5000000 ≤ x <;> simp [h1, h2]
+  · omega
+  · have h3 : x < 50000000 := by omega
+    have h4 : ¬ x < 5000000 := by omega
+    simp [h3, h4]
+
+/-- The two other readings fail somewhere, so the text needs the half-open one. -/
+theorem fund_only_halfOpen (r : Between) :
+    (∀ x, (fundBands r x).length = 1) ↔ r = .halfOpen := by
+  constructor
+  · intro h
+    cases r
+    · have := h 50000000; simp [fundBands, Between.holds] at this
+    · have := h 5000000; simp [fundBands, Between.holds] at this
+    · rfl
+  · rintro rfl x; rw [fund_halfOpen_partition]; rfl
+
+
 /-- Every provision cited in this module is in force. -/
 theorem fee_schedule_provisions_in_force :
     SwissLaw.Gen.FINMA_GebV.act.allInForce
