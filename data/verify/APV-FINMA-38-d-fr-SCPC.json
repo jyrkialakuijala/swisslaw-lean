@@ -1,0 +1,17 @@
+{
+ "id": "APV-FINMA-38-d-fr-SCPC",
+ "verdict": "confirmed",
+ "checked": [
+  "APV-FINMA Art. 38 Bst. d",
+  "APV-FINMA Art. 46 Abs. 2",
+  "APV-FINMA 2. Abschnitt (heading)",
+  "KAG Art. 98 Abs. 1",
+  "GwV-FINMA Art. 2 Bst. g",
+  "GwV-FINMA Art. 40 Abs. 3",
+  "KKV",
+  "GwG Art. 2",
+  "InsV-FINMA Art. 2 Bst. f, Art. 6"
+ ],
+ "note": "Second reading of the French, German and Italian XML. KAG Art. 98 Abs. 1: «La société en commandite de placements collectifs (SCmPC)». APV-FINMA writes «SCPC» three times (Art. 38 Bst. d, Art. 46 Abs. 2, heading of Section 2), with «KmGK» and «SAcCol» at the same sites in German and Italian and no footnote. The first reading claimed GwV-FINMA uses both forms: it does not. Its «SCmPC» hits are footnotes to the old «SCPC», and its German and Italian keep «KGK» and «SACol» with the same footnotes. The summary was corrected accordingly.",
+ "counterReading": "GwV-FINMA shows the 2016 renaming handled editorially in all three languages; only APV-FINMA's French is a leftover."
+}

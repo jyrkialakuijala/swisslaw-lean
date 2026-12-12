@@ -1,0 +1,508 @@
+act,site,kind,de,fr,it
+ABV-FINMA,2/1/b,inline,Vertretung,représentation,rappresentanza
+ABV-FINMA,2/1/a,inline,Zweigniederlassung,succursale,succursale
+AOV,2/1,inline,FINMA,FINMA,FINMA
+AOV,7/1,inline,EFD,DFF,DFF
+APV-FINMA,13/2,inline,Stichprobenprüfungen,contrôles par sondages,verifiche a campione
+APV-FINMA,14/1/b,inline,Stichprobenrisiko,risque lié à l’échantillon,rischio di campionamento
+APV-FINMA,15,inline,Nachprüfung,contrôle subséquent,verifica susseguente
+APV-FINMA,16,inline,Prüfpunkte,points d’audit,punti di audit
+APV-FINMA,25/1/c,inline,Risikolage,situation en matière de risques,situazione di rischio
+APV-FINMA,36/1,inline,RAB,ASR,ASR
+APV-FINMA,38/d,inline,KmGK,SCPC,SAcCol
+APV-FINMA,38/e,inline,SICAF,SICAF,SICAF
+APV-FINMA,38/c,inline,SICAV,SICAV,SICAV
+AVO-FINMA,1/1,inline,SST-Ermittlung,calcul du SST,determinazione del SST
+AVO-FINMA,2/1,inline,Einjahresperiode,période d’un an,periodo di un anno
+AVO-FINMA,4/1,inline,SST-Währung,monnaie SST,valuta SST
+AVO-FINMA,9/1,inline,SST-Modell,modèle SST,modello SST
+AVO-FINMA,13/2,inline,Einjahresänderung des risikotragenden Kapitals,variation du capital porteur de risque sur une année,variazione di un anno del capitale sopportante il rischio
+AVO-FINMA,17/4/b,inline,Validierungskonzept,concept de validation,piano di convalida
+AVO-FINMA,22/2,inline,Solo-SST,SST solo,SST singolo
+AVO-FINMA,37/1,inline,Run-Off,run-off,«run‑off»
+AVO-FINMA,45/5,inline,Best Estimate,best estimate,«best estimate»
+AVO-FINMA,45/3,inline,Case Reserves,case reserves,«case reserves»
+AVO-FINMA,61/2/b,inline,High Grade,high grade,«high grade»
+AVO-FINMA,61/2/a,inline,Highest Grade,highest grade,«highest grade»
+AVO-FINMA,61/2/d,inline,Lower Medium Grade,lower medium grade,«lower medium grade»
+AVO-FINMA,61/2/c,inline,Upper Medium Grade,upper medium grade,«upper medium grade»
+AVO-FINMA,65,inline,Referenzwährung,monnaie de référence,valuta di riferimento
+AVO-FINMA,73/1,inline,Securities Lending,securities lending,«securities lending»
+AVO-FINMA,74/c,inline,SNB,BNS,BNS
+AVO-FINMA,77/6/a,inline,IFRS,IFRS,IFRS
+AVO-FINMA,77/5,inline,Prinzip der Bewertungskontinuität,principe de la permanence des méthodes,principio della continuità dei metodi di valutazione
+AVO-FINMA,77/4,inline,Prinzip der Einzelbewertung,principe de l’évaluation individuelle,principio della valutazione su base individuale
+AVO-FINMA,77/6/b,inline,US GAAP,US GAAP,US GAAP
+BEG,5/c,article,Anlegerin oder Anleger,investisseur,investitore
+BEG,5/a,article,Drittverwahrungsstelle,sous-dépositaire,ente di subcustodia
+BEG,5/f,article,Globalurkunde,certificat global,certificato globale
+BEG,5/b,article,Kontoinhaberin oder Kontoinhaber,titulaire d’un compte,titolare del conto
+BEG,5/h,article,Registerwertrechte,droits-valeurs inscrits,diritti valori registrati
+BEG,11/1,inline,Effektenguthaben,titres disponibles,averi in titoli
+BV,95/3/a,inline,Geld und Wert der Sachleistungen,argent et valeur des prestations en nature,
+BV,196/Z3/1,inline,NEAT,NLFA,NFTA
+BV,196/Z3/5,inline,Rückzahlung der Bevorschussung,remboursement des avances,rimborso degli anticipi
+BV,197/Z1/2,inline,UNO,,
+BankG,1/4,inline,FINMA,FINMA,FINMA
+BankG,1/5,inline,Nationalbank,Banque nationale,Banca nazionale
+BankG,1b/3/b,inline,Compliance,compliance,conformità alle norme
+BankG,11/2,inline,Anleihen mit Forderungsverzicht,emprunts assortis d’un abandon de créances,prestiti con rinuncia al credito
+BankG,11/1/a,inline,Vorratskapital,capital de réserve,capitale di riserva
+BankG,11/1/b,inline,Wandlungskapital,capital convertible,capitale convertibile
+BankG,12/3/c,inline,Erhöhung aus Eigenkapital,augmentation au moyen de fonds propres,aumento mediante capitale proprio
+BankG,13/8/a,inline,Mindesteinlage,apport minimal,conferimento minimo
+BankG,13/8/b,inline,Schutz der Wandel- und Optionsberechtigten,,tutela dei titolari di un diritto di conversione o d’opzione
+BankG,13/8/c,inline,Streichung,épuration,abrogazione
+BankG,14/1,inline,Beteiligungsscheine,bons de participation sociale,buoni di partecipazione
+BankG,25/1/c,inline,Bankenkonkurs,faillite bancaire,fallimento della banca
+BankG,28/3,inline,Sanierungsbeauftragter,,incaricato del risanamento
+BankG,30b/7/b,inline,Bail-in-Bonds,bail-in bonds,obbligazioni soggette a bail-in
+BankV,2/2,inline,FINMA,FINMA,FINMA
+BankV,4/1/b,inline,Holdinggesellschaft,société holding,società holding
+BankV,4/2,inline,Versicherungsbereich,domaine des assurances,settore assicurativo
+BankV,5/3/f,inline,Ausfallgarantie,garantie du risque de défaillance,garanzia del rischio di insolvenza
+BankV,5/3/c/2,inline,DLT-Handelssystemen,,sistema di negoziazione TRD
+BankV,5/3/b,inline,Wertrechte,droits-valeurs,diritti-valori
+BankV,14e/1,inline,Compliance,compliance,«compliance»
+BankV,14e/1,inline,Risikomanagement,gestion des risques,gestione dei rischi
+BankV,42c/2/e,inline,Freizügigkeitsstiftungen,fondations de libre passage,fondazioni di libero passaggio
+BankV,42c/2/e,inline,Säule-3a-Stiftungen,fondations du pilier 3a,fondazioni del pilastro 3a
+BankV,42g/c,inline,Beauftragte oder Beauftragter,mandataire,mandatario
+BankV,46/1,inline,Übertragungsvertrag,contrat de transfert,contratto di trasferimento
+BankV,47/4,inline,Datenbank,base de données,banca dati
+BankV,49/1,inline,Meldefrist,délai d’annonce,termine di comunicazione
+BankV,50/1,inline,SHAB,FOSC,FUSC
+BankV,64/1,inline,Recovery-Plan,recovery plan,«recovery plan»
+BankV,64/2,inline,Resolution-Plan,resolution plan,«resolution plan»
+DatV-FINMA,5/1/b,inline,UID,IDE,IDI
+ERV,4/1/d,article,Beteiligungstitel,titre de participation,titolo di partecipazione
+ERV,4/1/f,inline,CAP,"definition of capital, CAP",CAP
+ERV,4/1/e,article,Eigenkapitalinstrument,instrument de capitaux propres,strumento di capitale proprio
+ERV,4/1/g/1,inline,FINMA,FINMA,FINMA
+ERV,4/1/b,inline,Gesamtmarktindex,indice général de marché,indice del mercato globale
+ERV,4/1/b,article,Hauptindex,indice principal,indice principale
+ERV,4/1/dbis,article,Instrument mit Beteiligungscharakter,instrument remplissant un critère de participation,strumento partecipativo
+ERV,4/1/i,inline,LEV,LEV,LEV
+ERV,4/1/i,article,Leverage Ratio,leverage ratio,leverage ratio
+ERV,4/1/fbis,article,Zinsinstrument,instrument de taux d’intérêt,strumento su tassi d’interesse
+ERV,4b/d,inline,KMU,PME,PMI
+ERV,5/4,inline,RBC,"risk-based capital requirements, RBC",RBC
+ERV,6/1,inline,CRE,"calculation of RWA for credit risk, CRE",CRE
+ERV,6/1,inline,International Organization of Securities Commissions,Code of Conduct Fundamentals for Credit Rating Agencies,«International Organization of Securities Commissions»
+ERV,7/1,inline,Konsolidierungspflicht,obligation de consolidation,obbligo di consolidamento
+ERV,10/3,inline,Solokonsolidierung,préconsolidation,consolidamento singolo
+ERV,16/3,inline,DIS,"disclosure requirements, DIS",DIS
+ERV,23/1,inline,Privatbankiers,banquiers privés,banchieri privati
+ERV,32/1/h,inline,Reciprocal Holdings,reciprocal holdings,«reciprocal holdings»
+ERV,34/2,inline,Amortisation,amortissement,ammortamento
+ERV,35/1,inline,Threshold Deduction,threshold deduction,«threshold deduction»
+ERV,40/2,inline,SA-BIZ,approche AS-BRI,
+ERV,42a/2,inline,VSA-CCR,VSA-CCR,
+ERV,45a/1/a,inline,EPE-Modellansatz,"expected positive exposure, EPE; approche des modèles EPE",approccio modello EPE
+ERV,45a/3,inline,Output Floor,output floor,«output floor»
+ERV,57/2,inline,EU,UE,UE
+ERV,59a/1/c,inline,FBA,fallback approach,FBA
+ERV,59a/1/a,inline,LTA,look-through approach,LTA
+ERV,59a/1/b,inline,MBA,,MBA
+ERV,59a/1/d,inline,VA,,
+ERV,61/1/a,inline,Netting,«netting»,«netting»
+ERV,70a/1/a/2,inline,Objektfinanzierungen,financement d’objet,finanziamenti di oggetti
+ERV,70a/1/a/1,inline,Projektfinanzierungen,financement de projet,finanziamenti di progetti
+ERV,70a/1/a/3,inline,Rohstoffhandelsfinanzierungen,financement de matières premières,finanziamenti della negoziazione di materie prime
+ERV,77g/1,inline,MAR,"calculation of RWA for market risk, MAR",MAR
+ERV,81/b,inline,Aktienpreisrisiko,risque de cours des actions,rischio azionario
+ERV,81/d,inline,Goldpreisrisiko,risque de cours de l’or,rischio di prezzo dell’oro
+ERV,81/e,inline,Rohstoffrisiko,risque sur les matières premières,rischio delle materie prime
+ERV,81/c,inline,Währungsrisiko,risque de change,rischio di cambio
+ERV,81/a,inline,Zinsrisiko,risque de taux d’intérêt,rischio di tasso d’interesse
+ERV,81b/2,inline,Eigenmittelquoten,ratios de fonds propres,quote di fondi propri
+ERV,83/3,inline,De-Minimis-Ansatz,approche de minimis,approccio de minimis
+ERV,90/3,inline,OPE,"calculation of RWA for operational risk, OPE",OPE
+ERV,97/2/d,inline,Clearing-Dienstleistungen,services de clearing,prestazioni di servizi di compensazione
+ERV,115/3,inline,LEX,"large exposures, LEX",LEX
+ERV,115/2,inline,Underlyings,underlyings,«underlyings»
+ERV,117/2/d,inline,Residualrisiko,risque résiduel,rischio residuo
+ERV,126a/1,inline,Bail-in-Bonds,bail-in bonds,«bail-in bond»
+ERV,128/2/b,inline,RWA-Quote,part RWA,quota di RWA
+ERV,131/a/1,inline,Wandlungskapital mit hohem Trigger,capital convertible à seuil de déclenchement élevé,capitale convertibile con un «trigger» elevato
+FIDLEG,2/2/c,inline,Vorsorgeeinrichtungen,institutions de prévoyance,istituti di previdenza
+FIDLEG,3/g,article,Angebot,offre,offerta
+FIDLEG,3/c/4,inline,Anlageberatung,conseil en placement,consulenza in investimenti
+FIDLEG,3/a/7,article,Anleihensobligationen,les obligations,le obbligazioni di prestito
+FIDLEG,3/b,article,Effekten,valeurs mobilières,valori mobiliari
+FIDLEG,3/f,article,Emittenten,émetteurs,emittenti
+FIDLEG,3/i,article,Ersteller,producteurs,produttori
+FIDLEG,3/d,article,Finanzdienstleister,prestataires de services financiers,fornitori di servizi finanziari
+FIDLEG,3/c,article,Finanzdienstleistungen,services financiers,servizi finanziari
+FIDLEG,3/a/2,article,Forderungspapiere,les titres de créance,i titoli di credito
+FIDLEG,3/e,article,Kundenberaterinnen und -berater,conseillers à la clientèle,consulenti alla clientela
+FIDLEG,3/c/3,inline,Vermögensverwaltung,gestion de fortune,gestione patrimoniale
+FIDLEG,5/5,inline,Opting-in,opting-in,opting-in
+FIDLEG,5/1,inline,Opting-out,opting-out,opting-out
+FIDLEG,31/1,inline,FINMA,FINMA,FINMA
+FIDLEG,37/1/k,inline,Geldmarktinstrumente,instruments du marché monétaire,strumenti del mercato monetario
+FIDLEG,48/1,inline,SICAV,SICAV,SICAV
+FIDLEG,50/1,inline,L-QIF,L-QIF,L-QIF
+FIDLEG,84/1,inline,EFD,DFF,DFF
+FIDLEV,34/1,inline,FINMA,FINMA,FINMA
+FIDLEV,37/2/c,inline,Compliance,compliance,
+FIDLEV,37/2/c,inline,IKS,SCI,
+FIDLEV,47,inline,DLT-Handelssystem,système de négociation fondé sur la TRD,sistema di negoziazione TRD
+FIDLEV,58/1,inline,SICAV,,
+FIDLEV,93/1,inline,SICAF,SICAF,SICAF
+FIDLEV,100/3,inline,EFD,DFF,DFF
+FINIG,2/2/f,inline,Vorsorgeeinrichtungen,institutions de prévoyance,istituti di previdenza
+FINIG,4/1,inline,FINMA,FINMA,FINMA
+FINIG,21/1,inline,Compliance,compliance,conformità alle norme
+FINIG,34/b,inline,SICAV,SICAV,SICAV
+FINIG,39a/1,inline,L-QIF,L-QIF,L-QIF
+FINIG,41/c,inline,Market Maker,teneur de marché,market maker
+FINIG,51/3,inline,RAB,ASR,
+FINIV,5/a,inline,Konzern,groupe,gruppo
+FINIV,7,inline,FINMA,FINMA,FINMA
+FINIV,24/1,inline,DLT-Handelssystem,système de négociation fondé sur la TRD,sistema di negoziazione TRD
+FINIV,41/1,inline,Compliance,compliance,conformità alle norme
+FINIV,41/4,inline,IKS,SCI,SCI
+FINIV,41/3,inline,Portfoliomanagement,gestion de portefeuille,gestione del portafoglio
+FINIV,49/2,inline,SICAV,SICAV,SICAV
+FINIV-FINMA,14/3,inline,Portfoliomanagement,gestion de portefeuille,gestione del portafoglio
+FINMA-GebV,1/a,inline,FINMA,FINMA,FINMA
+FINMA-GebV,2/b,inline,Strukturkosten,coûts structurels,costi strutturali
+FINMA-GebV,3/1/aquater,inline,DLT-Handelssysteme,systèmes de négociation fondés sur la TRD,sistemi di negoziazione TRD
+FINMA-GebV,20/1/c,inline,SICAF,SICAF,SICAF
+FINMA-GebV,20/1/b,inline,SICAV,SICAV,SICAV
+FINMA-GebV,22/1,inline,Nettovermögen,fortune nette,patrimonio netto
+FINMA-PV,3/1,inline,FINMA,FINMA,FINMA
+FINMA-PV,5/4,inline,Rechnungsprüfung,révision des comptes,verifica dei conti
+FINMA-PersV,25a/1,inline,Eingliederungsmassnahmen des Arbeitgebers,mesures de réadaptation de l’employeur,provvedimenti d’integrazione del datore di lavoro
+FINMA-PersV,32/1,inline,Mitarbeitende mit Vertrauensarbeitszeit,,collaboratori con orario di lavoro basato sulla fiducia
+FINMAG,1/1,inline,Finanzmarktgesetze,lois sur les marchés financiers,leggi sui mercati finanziari
+FINMAG,5/2,inline,FINMA,«FINMA»,FINMA
+FINMAG,7/5,inline,EFD,DFF,DFF
+FINMAG,36/1,inline,Untersuchungsbeauftragte oder Untersuchungsbeauftragter,chargé d’enquête,incaricato dell’inchiesta
+FINMAG-V,1/1/c,inline,EFD,DFF,DFF
+FINMAG-V,1/1/a,inline,FINMA,FINMA,FINMA
+FinfraG,2/g,article,Abrechnung (Clearing),compensation (clearing),
+FinfraG,2/h,article,Abwicklung (Settlement),règlement (settlement),
+FinfraG,2/i,inline,Beteiligungspapiere,titres de participation,titoli di partecipazione
+FinfraG,2/g,inline,Clearing,clearing,«clearing»
+FinfraG,2/bbis,inline,DLT-Effekten,TRD,valori mobiliari TRD
+FinfraG,2/c,article,Derivate oder Derivatgeschäfte,dérivés ou opérations sur dérivés,derivati od operazioni in derivati
+FinfraG,2/bbis,article,Distributed Ledger Technology-Effekten (DLT-Effekten),valeurs mobilières fondées sur la technologie des registres distribués (TRD),valori mobiliari da tecnologia di registro distribuito (valori mobiliari TRD)
+FinfraG,2/b,article,Effekten,valeurs mobilières,valori mobiliari
+FinfraG,2/j,article,Insiderinformation,information d’initié,informazioni privilegiate
+FinfraG,2/f,article,Kotierung,cotation,quotazione
+FinfraG,2/g/3,inline,Netting,netting,«netting»
+FinfraG,2/h,inline,Settlement,settlement,«settlement»
+FinfraG,2/d,article,Teilnehmer,participant,partecipante
+FinfraG,3/1,inline,FINMA,FINMA,FINMA
+FinfraG,4/3,inline,SNB,BNS,BNS
+FinfraG,10/2,inline,Finanzmarktgesetze,lois sur les marchés financiers,leggi sui mercati finanziari
+FinfraG,26/b,article,Börse,bourse,borsa
+FinfraG,26/a,article,Handelsplatz,plate-forme de négociation,sede di negoziazione
+FinfraG,29/2,inline,Nachhandelstransparenz,transparence post-négociation,trasparenza post-negoziazione
+FinfraG,29/1,inline,Vorhandelstransparenz,transparence pré-négociation,trasparenza pre-negoziazione
+FinfraG,31/2,inline,Handelsüberwachungsstelle,organe de surveillance de la négociation,organo di sorveglianza del commercio
+FinfraG,34/2/f,inline,Suva,CNA,INSAI
+FinfraG,49/1,inline,Default Fund,default fund,«default fund»
+FinfraG,49/1,inline,Initial Margins,initial margins,«initial margins»
+FinfraG,49/1,inline,Variation Margins,variation margins,«variation margins»
+FinfraG,54/2/b,inline,Einzelkunden-Kontentrennung,ségrégation individuelle par client,segregazione per singolo cliente
+FinfraG,54/2/b,inline,Omnibus-Kunden-Kontentrennung,ségrégation collective des clients,segregazione omnibus
+FinfraG,56/1,inline,Interoperabilitätsvereinbarungen,accords d’interopérabilité,accordi di interoperabilità
+FinfraG,70/b,inline,Zugangsverbindungen,accès par liaison,collegamenti di accesso
+FinfraG,97/1,inline,OTC-Derivatgeschäfte,opérations sur dérivés de gré à gré,operazioni in derivati OTC
+FinfraG,125/1,inline,Zielgesellschaften,sociétés visées,società bersaglio
+FinfraG,126/1,inline,Übernahmekommission,commission,Commissione
+FinfraG,126/3,inline,Übernahmesachen,OPA,OPA
+FinfraV,4/1,inline,FINMA,FINMA,FINMA
+FinfraV,9/5,inline,Compliance,compliance,«compliance»
+FinfraV,11/2/e,inline,SNB,BNS,BNS
+FinfraV,12/2/f,inline,DLT-Handelssystemen,systèmes de négociation fondés sur la TRD,sistemi di negoziazione TRD
+FinfraV,29/1/c,inline,BIZ,BRI,BRI
+FinfraV,29/3,inline,EFD,DFF,DFF
+FinfraV,29/2/d,inline,EFSF,FESF,FESF
+FinfraV,29/2/e,inline,ESM,MES,MESF
+FinfraV,29/2/b,inline,EZB,BCE,BCE
+FinfraV,50/1/c,inline,Kreditlinien,lignes de crédit,
+FinfraV,75/1/c,inline,Terminhandel,marché à terme,
+FinfraV,87/d,inline,Portfolio- oder Macrohedging,couverture de portefeuille ou macro-hedging,«portfolio hedging» o «macro hedging»
+FinfraV,87/d,inline,Proxy Hedging,proxy hedging,«proxy hedging»
+FinfraV,103/5,inline,SST,"Swiss Solvency Test, SST",SST
+FinfraV,108,inline,Plattformhandelspflicht,obligation de négocier,obbligo di negoziazione su una piattaforma
+FinfraV,123/1,inline,Rückkaufprogramm,programme de rachat,programma di riacquisto
+FinfraV-FINMA,3/1/b,inline,Kauf/Verkauf,achat ou vente,acquisto/vendita
+FinfraV-FINMA,5/4,inline,Meldestelle,instance pour les déclarations,ufficio delle dichiarazioni
+FinfraV-FINMA,13/1,inline,Verpflichtungsgeschäft,conclusion du contrat,negozio obbligatorio
+FinfraV-FINMA,15/2/b,inline,Schreiben,,
+FinfraV-FINMA,17/1,inline,Repo-Geschäfte,pension de titres,operazioni di riporto
+FinfraV-FINMA,18/2/c,inline,SICAV,SICAV,SICAV
+FinfraV-FINMA,20/1,inline,Angebotsprospekt,prospectus d’offre,prospetto dell’offerta
+FinfraV-FINMA,22/2/c,inline,ISIN,ISIN,ISIN
+FinfraV-FINMA,27/1,inline,Offenlegungsstelle,instance pour la publicité des participations,organo per la pubblicità
+FinfraV-FINMA,31,inline,Grenzwert,seuil,valore soglia
+GwG,2/2/dquater,inline,DLT-Handelssysteme,systèmes de négociation fondés sur la TRD,sistemi di negoziazione TRD
+GwG,2/2/dter,inline,FINMA,FINMA,FINMA
+GwG,2/1/b,inline,Händlerinnen und Händler,négociants,commercianti
+GwG,2/4/e,inline,KmGK,SCmPC,SAcCol
+GwG,2/4/e,inline,L-QIF,L-QIF,L-QIF
+GwG,2/4/e,inline,SICAV,SICAV,SICAV
+GwG,2/3/c,inline,Wertpapiere und Wertrechte,papiers-valeurs et droits-valeurs,cartevalori e diritti valori
+GwG,3/5,inline,BAZG,OFDF,UDSC
+GwG,3/5,inline,EJPD,DFJP,DFGP
+GwG,3/5,inline,ESBK,CFMJ,CFCG
+GwG,9/1,inline,Meldestelle,bureau de communication,Ufficio di comunicazione
+GwG,12/bter,inline,Zentralamt,bureau central,Ufficio centrale
+GwG,18a/1,inline,GwG-Kontrollen,contrôles LBA,controlli LRD
+GwG,22a/1,inline,EFD,DFF,DFF
+GwG,29/1/e,inline,BJ,OFJ,UFG
+GwG,29/1bis,inline,SECO,SECO,SECO
+GwG,41a,inline,FATF,GAFI,GAFI
+GwV,1/c,inline,SRO,OAR,OAD
+GwV,6/3/b,inline,Holdinggesellschaften,sociétés holding,società holding
+GwV,12b/1/a,inline,Meldestelle,bureau de communication,Ufficio di comunicazione
+GwV-FINMA,2/c,article,Geld- und Wertübertragung,transmission de fonds et de valeurs,trasferimento di denaro e di valori
+GwV-FINMA,2/a/2,inline,Holding- und Subholdinggesellschaften,sociétés holding et sociétés sous-holding,società holding o sub-holding
+GwV-FINMA,2/g,article,KAG-Investmentgesellschaften,sociétés d’investissement au sens de la LPCC,società di investimento ai sensi della LICol
+GwV-FINMA,2/g,inline,KGK,,
+GwV-FINMA,2/b,article,Kassageschäfte,opération de caisse,operazioni di cassa
+GwV-FINMA,2/f,article,Kontrollinhaberin oder -inhaber,détenteur du contrôle,detentori del controllo
+GwV-FINMA,2/g,inline,SICAF,,
+GwV-FINMA,2/g,inline,SICAV,,
+GwV-FINMA,2/a,article,Sitzgesellschaften,sociétés de domicile,società di sede
+GwV-FINMA,2/h,article,Verwalter von Kollektivvermögen,gestionnaires de fortune collective,gestori di patrimoni collettivi
+GwV-FINMA,13/2/a,inline,FATF,GAFI,GAFI
+GwV-FINMA,35,inline,VSB 20,CDB 20,CDB 20
+HBEV-FINMA,2/4,inline,RBC,RBC,RBC
+HBEV-FINMA,10/c,inline,Handelsdesks,,
+HBEV-FINMA,22/4,inline,Nth-to-Default-Kreditderivate,dérivés de crédit Nth to default,
+HBEV-FINMA,28,inline,Agio,agio,aggio
+HBEV-FINMA,32,inline,Special Purpose Entity,special purpose entity,«special purpose entity»
+HBEV-FINMA,39/1,inline,SA‑BIZ,,
+HBEV-FINMA,40/2,inline,IFRS 9,IFRS 9,IFRS 9
+HBEV-FINMA,41/2,inline,CRE,CRE,CRE
+HBEV-FINMA,47/1,inline,Defined Benefit Pension Fund Assets,defined benefit pension fund assets,«defined benefit pension fund assets»
+HBEV-FINMA,52/e,inline,Cash Flow Hedges,cash flow hedges,«cash flow hedges»
+HBEV-FINMA,53,inline,US-GAAP-Standard,US GAAP,standard US GAAP
+InsV-FINMA,1,inline,Insolvenzverfahren,procédure d’insolvabilité,procedura di insolvenza
+InsV-FINMA,2/1/f,inline,KmGK,SCmPC,SAcCOL
+InsV-FINMA,2/1/g,inline,SICAF,SICAF,SICAF
+InsV-FINMA,2/1/e,inline,SICAV,SICAV,SICAV
+InsV-FINMA,5/1,inline,Insolvenzort,for en cas d’insolvabilité,foro dell’insolvenza
+InsV-FINMA,47/1/g,inline,Master Agreements,master agreements,master agreements
+InsV-FINMA,47/1/c,inline,Terminkontrakte,contrats à terme,contratti a termine
+KAG,2/2/e,inline,Holdinggesellschaften,holdings,società holding
+KAG,7/3,inline,Einanlegerfonds,fonds à investisseur unique,fondi a investitore unico
+KAG,7/4,inline,FINMA,FINMA,FINMA
+KAG,7/4,inline,SICAV,SICAV,SICAV
+KAG,8/3,inline,Fondsvertrag,contrat de fonds de placement,contratto del fondo
+KAG,13/2bis,inline,L-QIF,L-QIF,L-QIF
+KAG,25/1,inline,Anlagefonds,fonds de placement,fondo di investimento
+KAG,54/1,inline,Wertrechte,droits-valeurs,diritti valori
+KAG,69/1,inline,Commodities,commodities,commodities
+KAG,89/1/h,inline,Benchmark,,benchmark
+KAG,89/1/c,inline,Nettoinventarwert,valeur nette d’inventaire,valore netto di inventario
+KAG,89/1/h,inline,Performance,,performance
+KAG,92,inline,Umbrella-Fonds,fonds ombrelle,Umbrella-Funds
+KAG,98/1,inline,KmGK,,SAcCol
+KAG,98/1,inline,Kommanditärinnen und Kommanditäre,,accomandanti
+KAG,98/1,inline,Komplementär,,accomandatario
+KAG,102/1/d,inline,Kapitalband,marge de fluctuation du capital,
+KAG,111/1,inline,SICAF,SICAF,SICAF
+KAG,118f/1,inline,EFD,DFF,DFF
+KKV,5/4,inline,Einanlegerfonds,fonds à investisseur unique,fondi a investitore unico
+KKV,5/6,inline,KmGK,SCmPC,SAcCol
+KKV,5/6,inline,SICAF,SICAF,SICAF
+KKV,5/6,inline,SICAV,SICAV,SICAV
+KKV,7,inline,FINMA,FINMA,FINMA
+KKV,12a/1,inline,IKS,SCI,
+KKV,12a/3,inline,Portfoliomanagement,gestion de portefeuille,gestione del portafoglio
+KKV,33/1,inline,Handel und Abwicklung,négoce et règlement,commercio e svolgimento delle operazioni
+KKV,33/1,inline,Vermögensverwaltung,gestion de fortune,gestione patrimoniale
+KKV,34/2,inline,Performance Fee,performance fee,performance fee
+KKV,35/1,inline,Lancierung,lancement,lancio
+KKV,36/2,inline,L‑QIF,L‑QIF,L-QIF
+KKV,37/2/o,inline,Legal Entity Identifier,Legal Entity Identifier,Legal Entity Identifier
+KKV,72/2,inline,OTC-Geschäften,opérations OTC,operazioni OTC
+KKV,73a/1,inline,Master-Fonds,fonds maître,fondo master
+KKV,74/2/f,inline,OECD,OCDE,OCSE
+KKV,76/5/f,inline,Cash Collateral,cash collateral,cash collateral
+KKV,76/5/e,inline,Revenue Split,revenue split,revenue split
+KKV,77/4,inline,Reverse Repo,Reverse Repo,reverse repo
+KKV,82/1/a,inline,Indexfonds,fonds indiciel,indice del fondo
+KKV,102/1,inline,Warnklausel,clause de mise en garde,clausola d’avvertimento
+KKV,106/1,inline,ETF,ETF,ETF
+KKV,109/5,inline,Gating,gating,gating
+KKV,110a/1,inline,Side Pockets,side pockets,side pocket
+KKV,126a/2,inline,EFD,DFF,DFF
+KKV,126b/3/f,inline,TER,TER,TER
+KKV,126r,inline,Zielfonds,fonds cibles,fondi strategici
+KKV,126s/1,inline,L‑QIF-Master-Fonds,fonds L‑QIF maître,fondo master L-QIF
+KKV-FINMA,1,inline,SICAV,,SICAV
+KKV-FINMA,10/b,inline,Pensionsgeber,,cedente
+KKV-FINMA,10/a,article,Pensionsgeschäft,opérations de pension,operazioni pensionistiche (pronti contro termine)
+KKV-FINMA,10/b,inline,Pensionsnehmer,,cessionario
+KKV-FINMA,10/b,article,Repo,mise en pension (repo),repo
+KKV-FINMA,10/d,article,Repo-Zins,intérêt-repo,
+KKV-FINMA,10/c,article,Reverse Repo,prise en pension (reverse repo),reverse repo
+KKV-FINMA,23/j,article,Brutto-Gesamtengagement aus Derivaten,engagement total brut de dérivés,somma lorda degli impegni da operazioni con strumenti derivati
+KKV-FINMA,23/a/2,inline,CDS,CDS,CDS
+KKV-FINMA,23/a/4,inline,Future oder Forward,future ou forward,«future» o «forward»
+KKV-FINMA,23/i,article,Gesamtengagement,engagement total,somma degli impegni
+KKV-FINMA,23/l,article,Hebelwirkung,effet de levier,effetto leva
+KKV-FINMA,23/e,article,Kontraktgrösse,taille du contrat,entità del contratto
+KKV-FINMA,23/k,article,Netto-Gesamtengagement aus Derivaten,engagement total net de dérivés,somma netta degli impegni da operazioni con strumenti derivati
+KKV-FINMA,23/g,article,OTC (over-the-counter),OTC (over-the-counter),
+KKV-FINMA,29/2,inline,OTC-Geschäfte,opérations OTC,operazioni OTC
+KKV-FINMA,35/4/a,inline,Total Return Swaps,total return swaps,«total return swap»
+KKV-FINMA,36/2,inline,Hedging,hedging,«hedging»
+KKV-FINMA,36/1,inline,Netting,netting,«netting»
+KKV-FINMA,38/1,inline,VaR,VaR,VaR
+KKV-FINMA,41/1,inline,Backtesting,backtesting,«backtesting»
+KKV-FINMA,42/1,inline,Stresstest,simulation de crise,«stress test»
+KKV-FINMA,48/2,inline,Nettingvertrag,contrat de netting,«netting»
+KKV-FINMA,66a/1/c,inline,Gating,gating,gating
+KKV-FINMA,72,inline,Portfoliomanagement,gestion de portefeuille,gestione del portafoglio
+KKV-FINMA,113/a,inline,Aufsichtsprüfung,audit prudentiel,verifica prudenziale
+KKV-FINMA,113/b,inline,Rechnungsprüfung,révision des comptes annuels,verifica dei conti annuali
+KreV-FINMA,2/f,article,CVA-Risiko,risque de CVA,rischio CVA
+KreV-FINMA,2/b,article,Darlehensgeschäfte mit Effekten,opérations de prêt de valeurs mobilières,operazioni di prestito di valori mobiliari
+KreV-FINMA,2/d,article,Derivatgeschäfte mit Margenausgleich,opérations sur dérivés avec compensation des marges,operazioni in derivati con compensazione dei margini
+KreV-FINMA,2/e,article,Geschäfte mit langer Abwicklungsdauer,opérations à durée de règlement longue,operazioni con una liquidazione di lunga durata
+KreV-FINMA,2/d,inline,Margin Agreement,margin agreement,«margin agreement»
+KreV-FINMA,2/b,inline,Margin Lending,margin lending,«margin lending»
+KreV-FINMA,2/c,article,Repo- und repoähnliche Geschäfte mit Effekten,,operazioni pronti contro termine e operazioni analoghe con valori mobiliari
+KreV-FINMA,2/c,inline,Repurchase- und Reverse-Repurchase-Agreements,repurchase- et reverse-repurchase-agreements,«repurchase and reverse repurchase agreements»
+KreV-FINMA,2/a,inline,Securities Financing Transactions,securities financing transactions,«securities financing transactions»
+KreV-FINMA,2/c,inline,Securities Lending und Borrowing,securities lending and borrowing,«securities lending» e «borrowing»
+KreV-FINMA,2/a,article,Wertpapierfinanzierungsgeschäfte (Securities Financing Transactions),opérations de financement de titres (securities financing transactions),
+KreV-FINMA,4/2,inline,Walkaway-Klauseln,walk away,
+KreV-FINMA,9/4/b,inline,Independent Amount,independent amount,«independent amount»
+KreV-FINMA,9/4/a,inline,Variation Margin,variation margin,«variation margin»
+KreV-FINMA,11/1,inline,SEN,SEN,SEN
+KreV-FINMA,13/1/f,inline,Volatilitätstransaktionen,transactions portant sur la volatilité,transazioni basate sulla volatilità
+KreV-FINMA,16/3,inline,CDO-Tranchen,collateralized debt obligations,CDO
+KreV-FINMA,18/2/a,inline,Basistransaktionen,transactions de base,transazioni di base
+KreV-FINMA,28/2,inline,VSA‑CCR,VSA-CCR,SA-CCR semplificato
+KreV-FINMA,41/1,inline,CRE,CRE,CRE
+KreV-FINMA,41/1,inline,EPE-Modellansatz,EPE,EPE
+KreV-FINMA,43/1,inline,VKV,ACG,PCG
+KreV-FINMA,44/5,inline,FBA,,
+KreV-FINMA,44/1,inline,LTA,"look-through approach, LTA",LTA
+KreV-FINMA,44/5,inline,VA,,
+KreV-FINMA,46/1,inline,MBA,MBA,MBA
+KreV-FINMA,56/1,inline,SRP,SRP,SRP
+KreV-FINMA,64/1,inline,Laufzeitinkongruenz,asymétrie d’échéance,disallineamento delle scadenze
+KreV-FINMA,66/1/b,inline,Roll-off-Risiken,risques de roll-off,rischi di roll-off
+KreV-FINMA,76/1,inline,Substitutionsansatz,approche de substitution,approccio di sostituzione
+KreV-FINMA,82/3,inline,Basket Rating,basket rating,«basket rating»
+KreV-FINMA,87/1/d,inline,OTC-Derivatgeschäften,"dérivés Over-The-Counter, OTC","«over-the-counter», OTC"
+KreV-FINMA,87/1/c,inline,SA-BIZ,,
+KreV-FINMA,96/2,inline,MGN,MGN,MGN
+KreV-FINMA,108/a,inline,Projektfinanzierungsgesellschaft,société de financement du projet,società di finanziamento di progetti
+KreV-FINMA,125/1,inline,KMU,PME,PMI
+KreV-FINMA,137,inline,Initial Margin,,«initial margin»
+KreV-FINMA,155/3,inline,BA-CVA,BA-CVA,BA‑CVA
+KreV-FINMA,155/3,inline,F-CVA,A-CVA,F-CVA
+KreV-FINMA,155/2,inline,MAR,MAR,MAR
+KreV-FINMA,155/3/b,inline,RBC,RBC,RBC
+LROV-FINMA,2/b,article,Darlehensgeschäfte mit Effekten,opérations de prêt de valeurs mobilières,operazioni di prestito di valori mobiliari
+LROV-FINMA,2/e,article,Derivatgeschäfte mit Margenausgleich,opérations sur dérivés avec compensation des marges,operazioni in derivati con compensazione dei margini
+LROV-FINMA,2/e,inline,Margin Agreement,margin agreement,«margin agreement»
+LROV-FINMA,2/b,inline,Margin Lending,margin lending,«margin lending»
+LROV-FINMA,2/c,article,Repo- und repoähnliche Geschäfte mit Effekten,,operazioni pronti contro termine e operazioni analoghe con valori mobiliari
+LROV-FINMA,2/c,inline,Repurchase- und Reverse-Repurchase-Agreements,repurchase- and reverse repurchase agreements,«repurchase and reverse repurchase agreements»
+LROV-FINMA,2/a,inline,Securities Financing Transactions,securities financing transactions,«securities financing transactions»
+LROV-FINMA,2/c,inline,Securities Lending und Borrowing,securities lending and borrowing,«securities lending and borrowing»
+LROV-FINMA,2/a,article,Wertpapierfinanzierungsgeschäfte (Securities Financing Transactions),opérations de financement de titres (securities financing transactions),
+LROV-FINMA,4/2,inline,LEV,LEV,LEV
+LROV-FINMA,5/c,inline,IFRS 9,IFRS 9,IFRS 9
+LROV-FINMA,7/2/b,inline,Delivery versus Payment,delivery versus payment,«delivery versus payment»
+LROV-FINMA,7/1,inline,Trade Date Accounting,trade date accounting,«trade date accounting»
+LROV-FINMA,8/1,inline,Cash Pooling,cash pooling,«cash pooling»
+LROV-FINMA,9/2/b,inline,Add-on,add-on,«add-on»
+LROV-FINMA,11/2,inline,EPE-Modellansatz,"expected positive exposure, approche des modèles EPE",approccio modello EPE
+LROV-FINMA,11/1,inline,VSA-CCR,VSA-CCR,SA-CCR semplificato
+LROV-FINMA,12/3/e,inline,Credit Support Annex,credit support annex,«credit support annex»
+LROV-FINMA,12/3/d,inline,Netting-Vereinbarung,,«netting»
+LROV-FINMA,16/3/a,inline,Reference Obligation,reference obligation,«reference obligation»
+LROV-FINMA,16/3,inline,Single Name Credit Derivative,single name credit derivative,«single name credit derivative»
+LROV-FINMA,18/5,inline,Novation,novation,«novation»
+LROV-FINMA,19/1,inline,Haircuts,haircuts,«haircuts»
+LROV-FINMA,19/4,inline,Triparty Repo Agent,triparty repo agent,
+LROV-FINMA,22/1,inline,CRE,CRE,standard CRE
+LROV-FINMA,22/4,inline,Settlement Date Accounting,settlement date accounting,«settlement date accounting»
+LROV-FINMA,23/1,inline,Business Indicator,business indicator,«business indicator»
+LROV-FINMA,23/1,inline,OPE,OPE,OPE
+LROV-FINMA,25,inline,Services Component,services component,«Services Component»
+LROV-FINMA,26,inline,Financial Component,financial component,«Financial Component»
+LROV-FINMA,27/1/f,inline,Buchungsdatum,date de comptabilisation,data di contabilizzazione
+LROV-FINMA,27/1/d,inline,Eintrittsdatum,date d’occurrence,data di occorrenza
+LROV-FINMA,27/1/e,inline,Entdeckungsdatum,date de découverte,data di constatazione
+LROV-FINMA,27/1,inline,Loss Component,loss component,«Loss Component»
+LiqV,6/1,inline,Liquiditätsrisikotoleranz,tolérance au risque de liquidité,tolleranza al rischio di liquidità
+LiqV,15/2/a,inline,Kategorie 1,catégorie 1,categoria 1
+LiqV,15/2/b,inline,Kategorien 2a und 2b,catégories 2a et 2b,categorie 2a e 2b
+LiqV,15a/1/e,inline,SNB,BNS,BNS
+LiqV,15b/5,inline,Aktiva der Kategorie 2b,actifs de la catégorie 2b,attivi della categoria 2b
+LiqV,17c/1,inline,Liquiditätsnachweis,justificatif de liquidité,documentazione sulla liquidità
+LiqV,17i/3/b,inline,LEV,"leverage ratio, LEV",LEV
+LiqV,17m/2,inline,CRE,"calculation of RWA for credit risk, CRE",CRE
+LiqV,17q/1,inline,Finanzierungsnachweis,justificatif de financement,documentazione sul finanziamento
+LiqV,21/b,inline,Klippenrisiken,risques de seuil,rischi di soglia
+MarV-FINMA,9/2,inline,Cross-Currency-Devisentermingeschäfte,cross-currency,operazioni a termine «cross-currency»
+MarV-FINMA,21,inline,MAR,MAR,MAR
+MarV-FINMA,45/4,inline,Cross-Currency-Beziehungen,relations monétaires croisées,relazioni «cross-currency»
+MarV-FINMA,54/a,inline,CVA-Risiko,risque de CVA,rischio CVA
+MarV-FINMA,54,inline,VKV,,PCG
+MarV-FINMA,55/2,inline,Bucket 11 – other sector,bucket 11 – other sector,
+MarV-FINMA,57,inline,Credit quality category – unrated,credit quality category – unrated,«credit quality category – unrated»
+MarV-FINMA,58,inline,SRP,SRP,SRP
+OffV-FINMA,1,inline,Corporate Governance,corporate governance,«corporate governance»
+OffV-FINMA,7/1,inline,Banken des Kleinbankenregimes,établissements du régime des petites banques,banche del regime per le piccole banche
+OffV-FINMA,12/5,inline,DIS,DIS,DIS
+PDV-FINMA,1,inline,Personaldaten,données du personnel,dati del personale
+PDV-FINMA,10,inline,Informationssystem E-Rekrutierung,système d’information E-Recrutement,sistema di reclutamento elettronico
+PDV-FINMA,16,inline,Informationssystem E-Personaldossier,système d’information E-Dossier personnel,sistema d’informazione dossier personale elettronico
+PfG,32/2,inline,FINMA,FINMA,FINMA
+PfV,14a/1,inline,SNB,BNS,BNS
+PfV,14b/2,inline,FINMA,FINMA,FINMA
+RelV-FINMA,2/b,article,Aufwände,charges,costi
+RelV-FINMA,2/i,article,Beteiligungen mit bedeutendem Einfluss,participations permettant d’exercer une influence significative,partecipazioni che consentono di esercitare un influsso importante
+RelV-FINMA,2/c,article,Erträge,produits,ricavi
+RelV-FINMA,2/g,article,Fair Value,juste valeur (fair value),fair value
+RelV-FINMA,2/e,article,Finanzinstrumente,instruments financiers,strumenti finanziari
+RelV-FINMA,2/f,article,Handelsgeschäfte,opérations de négoce,attività di negoziazione
+RelV-FINMA,2/n,article,Mitarbeiterbeteiligungspläne,plans de participation des collaborateurs,piani di partecipazione dei collaboratori
+RelV-FINMA,2/j,article,Netto-Marktwert,valeur nette du marché,valore netto di mercato
+RelV-FINMA,2/k,article,Nutzwert,valeur d’usage,valore di utilizzo
+RelV-FINMA,2/a,article,Positionen,postes,poste
+RelV-FINMA,2/m,article,Wertbeeinträchtigung,dépréciation de valeur,riduzione durevole di valore
+RelV-FINMA,3/1/b,inline,FASB,FASN,FASB
+RelV-FINMA,3/4/a,inline,Hedge Accounting,comptabilité de couverture,hedge accounting
+RelV-FINMA,3/1/a,inline,IASB,IASB,IASB
+RelV-FINMA,3/1/a,inline,IFRS,IFRS,IFRS
+RelV-FINMA,3/1/b,inline,US GAAP,US GAAP,US GAAP
+RelV-FINMA,11/1,inline,Repurchase- und Reverse Repurchase-Geschäfte,repurchase et reverse repurchase,operazioni repurchase e reverse repurchase
+RelV-FINMA,11/1,inline,Securities Lending und Securities Borrowing,securities lending et securities borrowing,securities lending e securities borrowing
+RelV-FINMA,15/1,inline,Fair-Value-Option,option de la juste valeur,opzione fair value
+RelV-FINMA,18/1,inline,Host,hôte,host
+RelV-FINMA,25/4/b,inline,IRB-Ansatz,"internal rating based, IRB",approccio IRB
+RelV-FINMA,26/1,inline,Non Performing Loans,non performing loans,non performing loans
+RelV-FINMA,26/1/c,inline,Teil-Kapitalrückzahlung,remboursement partiel du capital,rimborso parziale del capitale
+RelV-FINMA,32/1/b,inline,Domizilprinzip,principe du domicile,principio della localizzazione
+RelV-FINMA,32/1/c,inline,Risikodomizil,domicile du risque,localizzazione del rischio
+RelV-FINMA,33,inline,Periodenerfolg,résultat de la période,risultato del periodo
+StGB,64/1bis,inline,Zwölfter Titelter,titre 12ter,titolo dodicesimoter
+StGB,317bis/1,inline,NDB,,SIC
+StGB,349b/1,inline,Schengen-Staaten,États Schengen,Stati Schengen
+StGB,349c/1,inline,Drittstaat,État tiers,Stato terzo
+StGB,349c/3,inline,EDÖB,PFPDT,IFPDT
+StGB,350/1,inline,INTERPOL,INTERPOL,INTERPOL
+StGB,354/6,inline,N-SIS,SIS,N-SIS
+StGB,354/2/b,inline,SEM,SEM,SEM
+StGB,354/6,inline,SIS,N-SIS,fedpol
+StGB,355a/1,inline,Europol,Europol,Europol
+StGB,355e/1,inline,SIRENE-Büro,bureau SIRENE,ufficio SIRENE
+StGB,357/2/d,inline,Grossveranstaltungen,manifestations majeures,eventi di rilievo
+StGB,357/2/d,inline,Verhinderung terroristischer Straftaten,prévention des infractions terroristes,prevenzione di reati di terrorismo

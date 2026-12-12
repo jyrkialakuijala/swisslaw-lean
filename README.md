@@ -350,6 +350,18 @@ capture:
      that introduces them. For example, KAG uses «KmGK» from Art. 9 but
      introduces it only in Art. 98, and FinfraV-FINMA uses «Offenlegungsstelle»
      from Art. 18 but introduces it in Art. 27.
+   - `SwissLaw/Gen/TermPairs.lean` (from `tools/term_pairs.py`) pairs 456 of
+     these terms with their French and Italian equivalents, read from the
+     same site of the other language versions. It lists the German terms
+     rendered in more than one way across the acts. Most variants are
+     different concepts sharing a German word («Meldestelle»: the money
+     laundering reporting office in GwG, a disclosure office in
+     FinfraV-FINMA) or loose glosses. One is a real inconsistency. KAG
+     introduces «KmGK» as «SCmPC» in French, and KKV, GwG and InsV-FINMA
+     use that form. APV-FINMA's French still writes «SCPC», the name before
+     the 2016 renaming, at three sites, while its German and Italian use the
+     new forms. GwV-FINMA keeps the old names in all three languages, each
+     with a footnote giving the new one.
    - `SwissLaw/Gen/CrossRefs.lean` (from `tools/enrich.py`) does the same for
      citations of *other* acts. An act is identified by its abbreviation,
      short title or date against an index of the whole collection in force.

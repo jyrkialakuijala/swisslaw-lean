@@ -1,0 +1,5153 @@
+{
+ "pairs": [
+  {
+   "act": "ABV-FINMA",
+   "site": "2/1/b",
+   "kind": "inline",
+   "de": "Vertretung",
+   "fr": "représentation",
+   "it": "rappresentanza",
+   "frClass": "représentation",
+   "itClass": "rappresentanza"
+  },
+  {
+   "act": "ABV-FINMA",
+   "site": "2/1/a",
+   "kind": "inline",
+   "de": "Zweigniederlassung",
+   "fr": "succursale",
+   "it": "succursale",
+   "frClass": "succursale",
+   "itClass": "succursale"
+  },
+  {
+   "act": "AOV",
+   "site": "2/1",
+   "kind": "inline",
+   "de": "FINMA",
+   "fr": "FINMA",
+   "it": "FINMA",
+   "frClass": "finma",
+   "itClass": "finma"
+  },
+  {
+   "act": "AOV",
+   "site": "7/1",
+   "kind": "inline",
+   "de": "EFD",
+   "fr": "DFF",
+   "it": "DFF",
+   "frClass": "dff",
+   "itClass": "dff"
+  },
+  {
+   "act": "APV-FINMA",
+   "site": "13/2",
+   "kind": "inline",
+   "de": "Stichprobenprüfungen",
+   "fr": "contrôles par sondages",
+   "it": "verifiche a campione",
+   "frClass": "contrôles par sondages",
+   "itClass": "verifiche a campione"
+  },
+  {
+   "act": "APV-FINMA",
+   "site": "14/1/b",
+   "kind": "inline",
+   "de": "Stichprobenrisiko",
+   "fr": "risque lié à l’échantillon",
+   "it": "rischio di campionamento",
+   "frClass": "risque lié à l’échantillon",
+   "itClass": "rischio di campionamento"
+  },
+  {
+   "act": "APV-FINMA",
+   "site": "15",
+   "kind": "inline",
+   "de": "Nachprüfung",
+   "fr": "contrôle subséquent",
+   "it": "verifica susseguente",
+   "frClass": "contrôle subséquent",
+   "itClass": "verifica susseguente"
+  },
+  {
+   "act": "APV-FINMA",
+   "site": "16",
+   "kind": "inline",
+   "de": "Prüfpunkte",
+   "fr": "points d’audit",
+   "it": "punti di audit",
+   "frClass": "points d’audit",
+   "itClass": "punti di audit"
+  },
+  {
+   "act": "APV-FINMA",
+   "site": "25/1/c",
+   "kind": "inline",
+   "de": "Risikolage",
+   "fr": "situation en matière de risques",
+   "it": "situazione di rischio",
+   "frClass": "situation en matière de risques",
+   "itClass": "situazione di rischio"
+  },
+  {
+   "act": "APV-FINMA",
+   "site": "36/1",
+   "kind": "inline",
+   "de": "RAB",
+   "fr": "ASR",
+   "it": "ASR",
+   "frClass": "asr",
+   "itClass": "asr"
+  },
+  {
+   "act": "APV-FINMA",
+   "site": "38/d",
+   "kind": "inline",
+   "de": "KmGK",
+   "fr": "SCPC",
+   "it": "SAcCol",
+   "frClass": "scpc",
+   "itClass": "saccol"
+  },
+  {
+   "act": "APV-FINMA",
+   "site": "38/e",
+   "kind": "inline",
+   "de": "SICAF",
+   "fr": "SICAF",
+   "it": "SICAF",
+   "frClass": "sicaf",
+   "itClass": "sicaf"
+  },
+  {
+   "act": "APV-FINMA",
+   "site": "38/c",
+   "kind": "inline",
+   "de": "SICAV",
+   "fr": "SICAV",
+   "it": "SICAV",
+   "frClass": "sicav",
+   "itClass": "sicav"
+  },
+  {
+   "act": "AVO-FINMA",
+   "site": "1/1",
+   "kind": "inline",
+   "de": "SST-Ermittlung",
+   "fr": "calcul du SST",
+   "it": "determinazione del SST",
+   "frClass": "calcul du sst",
+   "itClass": "determinazione del sst"
+  },
+  {
+   "act": "AVO-FINMA",
+   "site": "2/1",
+   "kind": "inline",
+   "de": "Einjahresperiode",
+   "fr": "période d’un an",
+   "it": "periodo di un anno",
+   "frClass": "période d’un an",
+   "itClass": "periodo di un anno"
+  },
+  {
+   "act": "AVO-FINMA",
+   "site": "4/1",
+   "kind": "inline",
+   "de": "SST-Währung",
+   "fr": "monnaie SST",
+   "it": "valuta SST",
+   "frClass": "monnaie sst",
+   "itClass": "valuta sst"
+  },
+  {
+   "act": "AVO-FINMA",
+   "site": "9/1",
+   "kind": "inline",
+   "de": "SST-Modell",
+   "fr": "modèle SST",
+   "it": "modello SST",
+   "frClass": "modèle sst",
+   "itClass": "modello sst"
+  },
+  {
+   "act": "AVO-FINMA",
+   "site": "13/2",
+   "kind": "inline",
+   "de": "Einjahresänderung des risikotragenden Kapitals",
+   "fr": "variation du capital porteur de risque sur une année",
+   "it": "variazione di un anno del capitale sopportante il rischio",
+   "frClass": "variation du capital porteur de risque sur une année",
+   "itClass": "variazione di un anno del capitale sopportante il rischio"
+  },
+  {
+   "act": "AVO-FINMA",
+   "site": "17/4/b",
+   "kind": "inline",
+   "de": "Validierungskonzept",
+   "fr": "concept de validation",
+   "it": "piano di convalida",
+   "frClass": "concept de validation",
+   "itClass": "piano di convalida"
+  },
+  {
+   "act": "AVO-FINMA",
+   "site": "22/2",
+   "kind": "inline",
+   "de": "Solo-SST",
+   "fr": "SST solo",
+   "it": "SST singolo",
+   "frClass": "sst solo",
+   "itClass": "sst singolo"
+  },
+  {
+   "act": "AVO-FINMA",
+   "site": "37/1",
+   "kind": "inline",
+   "de": "Run-Off",
+   "fr": "run-off",
+   "it": "«run‑off»",
+   "frClass": "run off",
+   "itClass": "run off"
+  },
+  {
+   "act": "AVO-FINMA",
+   "site": "45/5",
+   "kind": "inline",
+   "de": "Best Estimate",
+   "fr": "best estimate",
+   "it": "«best estimate»",
+   "frClass": "best estimate",
+   "itClass": "best estimate"
+  },
+  {
+   "act": "AVO-FINMA",
+   "site": "45/3",
+   "kind": "inline",
+   "de": "Case Reserves",
+   "fr": "case reserves",
+   "it": "«case reserves»",
+   "frClass": "case reserves",
+   "itClass": "case reserves"
+  },
+  {
+   "act": "AVO-FINMA",
+   "site": "61/2/b",
+   "kind": "inline",
+   "de": "High Grade",
+   "fr": "high grade",
+   "it": "«high grade»",
+   "frClass": "high grade",
+   "itClass": "high grade"
+  },
+  {
+   "act": "AVO-FINMA",
+   "site": "61/2/a",
+   "kind": "inline",
+   "de": "Highest Grade",
+   "fr": "highest grade",
+   "it": "«highest grade»",
+   "frClass": "highest grade",
+   "itClass": "highest grade"
+  },
+  {
+   "act": "AVO-FINMA",
+   "site": "61/2/d",
+   "kind": "inline",
+   "de": "Lower Medium Grade",
+   "fr": "lower medium grade",
+   "it": "«lower medium grade»",
+   "frClass": "lower medium grade",
+   "itClass": "lower medium grade"
+  },
+  {
+   "act": "AVO-FINMA",
+   "site": "61/2/c",
+   "kind": "inline",
+   "de": "Upper Medium Grade",
+   "fr": "upper medium grade",
+   "it": "«upper medium grade»",
+   "frClass": "upper medium grade",
+   "itClass": "upper medium grade"
+  },
+  {
+   "act": "AVO-FINMA",
+   "site": "65",
+   "kind": "inline",
+   "de": "Referenzwährung",
+   "fr": "monnaie de référence",
+   "it": "valuta di riferimento",
+   "frClass": "monnaie de référence",
+   "itClass": "valuta di riferimento"
+  },
+  {
+   "act": "AVO-FINMA",
+   "site": "73/1",
+   "kind": "inline",
+   "de": "Securities Lending",
+   "fr": "securities lending",
+   "it": "«securities lending»",
+   "frClass": "securities lending",
+   "itClass": "securities lending"
+  },
+  {
+   "act": "AVO-FINMA",
+   "site": "74/c",
+   "kind": "inline",
+   "de": "SNB",
+   "fr": "BNS",
+   "it": "BNS",
+   "frClass": "bns",
+   "itClass": "bns"
+  },
+  {
+   "act": "AVO-FINMA",
+   "site": "77/6/a",
+   "kind": "inline",
+   "de": "IFRS",
+   "fr": "IFRS",
+   "it": "IFRS",
+   "frClass": "ifrs",
+   "itClass": "ifrs"
+  },
+  {
+   "act": "AVO-FINMA",
+   "site": "77/5",
+   "kind": "inline",
+   "de": "Prinzip der Bewertungskontinuität",
+   "fr": "principe de la permanence des méthodes",
+   "it": "principio della continuità dei metodi di valutazione",
+   "frClass": "principe de la permanence des méthodes",
+   "itClass": "principio della continuità dei metodi di valutazione"
+  },
+  {
+   "act": "AVO-FINMA",
+   "site": "77/4",
+   "kind": "inline",
+   "de": "Prinzip der Einzelbewertung",
+   "fr": "principe de l’évaluation individuelle",
+   "it": "principio della valutazione su base individuale",
+   "frClass": "principe de l’évaluation individuelle",
+   "itClass": "principio della valutazione su base individuale"
+  },
+  {
+   "act": "AVO-FINMA",
+   "site": "77/6/b",
+   "kind": "inline",
+   "de": "US GAAP",
+   "fr": "US GAAP",
+   "it": "US GAAP",
+   "frClass": "us gaap",
+   "itClass": "us gaap"
+  },
+  {
+   "act": "BEG",
+   "site": "5/c",
+   "kind": "article",
+   "de": "Anlegerin oder Anleger",
+   "fr": "investisseur",
+   "it": "investitore",
+   "frClass": "investisseur",
+   "itClass": "investitore"
+  },
+  {
+   "act": "BEG",
+   "site": "5/a",
+   "kind": "article",
+   "de": "Drittverwahrungsstelle",
+   "fr": "sous-dépositaire",
+   "it": "ente di subcustodia",
+   "frClass": "sous dépositaire",
+   "itClass": "ente di subcustodia"
+  },
+  {
+   "act": "BEG",
+   "site": "5/f",
+   "kind": "article",
+   "de": "Globalurkunde",
+   "fr": "certificat global",
+   "it": "certificato globale",
+   "frClass": "certificat global",
+   "itClass": "certificato globale"
+  },
+  {
+   "act": "BEG",
+   "site": "5/b",
+   "kind": "article",
+   "de": "Kontoinhaberin oder Kontoinhaber",
+   "fr": "titulaire d’un compte",
+   "it": "titolare del conto",
+   "frClass": "titulaire d’un compte",
+   "itClass": "titolare del conto"
+  },
+  {
+   "act": "BEG",
+   "site": "5/h",
+   "kind": "article",
+   "de": "Registerwertrechte",
+   "fr": "droits-valeurs inscrits",
+   "it": "diritti valori registrati",
+   "frClass": "droits valeurs inscrits",
+   "itClass": "diritti valori registrati"
+  },
+  {
+   "act": "BEG",
+   "site": "11/1",
+   "kind": "inline",
+   "de": "Effektenguthaben",
+   "fr": "titres disponibles",
+   "it": "averi in titoli",
+   "frClass": "titres disponibles",
+   "itClass": "averi in titoli"
+  },
+  {
+   "act": "BV",
+   "site": "95/3/a",
+   "kind": "inline",
+   "de": "Geld und Wert der Sachleistungen",
+   "fr": "argent et valeur des prestations en nature",
+   "it": "",
+   "frClass": "argent et valeur des prestations en nature"
+  },
+  {
+   "act": "BV",
+   "site": "196/Z3/1",
+   "kind": "inline",
+   "de": "NEAT",
+   "fr": "NLFA",
+   "it": "NFTA",
+   "frClass": "nlfa",
+   "itClass": "nfta"
+  },
+  {
+   "act": "BV",
+   "site": "196/Z3/5",
+   "kind": "inline",
+   "de": "Rückzahlung der Bevorschussung",
+   "fr": "remboursement des avances",
+   "it": "rimborso degli anticipi",
+   "frClass": "remboursement des avances",
+   "itClass": "rimborso degli anticipi"
+  },
+  {
+   "act": "BV",
+   "site": "197/Z1/2",
+   "kind": "inline",
+   "de": "UNO",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "BankG",
+   "site": "1/4",
+   "kind": "inline",
+   "de": "FINMA",
+   "fr": "FINMA",
+   "it": "FINMA",
+   "frClass": "finma",
+   "itClass": "finma"
+  },
+  {
+   "act": "BankG",
+   "site": "1/5",
+   "kind": "inline",
+   "de": "Nationalbank",
+   "fr": "Banque nationale",
+   "it": "Banca nazionale",
+   "frClass": "banque nationale",
+   "itClass": "banca nazionale"
+  },
+  {
+   "act": "BankG",
+   "site": "1b/3/b",
+   "kind": "inline",
+   "de": "Compliance",
+   "fr": "compliance",
+   "it": "conformità alle norme",
+   "frClass": "compliance",
+   "itClass": "conformità alle norme"
+  },
+  {
+   "act": "BankG",
+   "site": "11/2",
+   "kind": "inline",
+   "de": "Anleihen mit Forderungsverzicht",
+   "fr": "emprunts assortis d’un abandon de créances",
+   "it": "prestiti con rinuncia al credito",
+   "frClass": "emprunts assortis d’un abandon de créances",
+   "itClass": "prestiti con rinuncia al credito"
+  },
+  {
+   "act": "BankG",
+   "site": "11/1/a",
+   "kind": "inline",
+   "de": "Vorratskapital",
+   "fr": "capital de réserve",
+   "it": "capitale di riserva",
+   "frClass": "capital de réserve",
+   "itClass": "capitale di riserva"
+  },
+  {
+   "act": "BankG",
+   "site": "11/1/b",
+   "kind": "inline",
+   "de": "Wandlungskapital",
+   "fr": "capital convertible",
+   "it": "capitale convertibile",
+   "frClass": "capital convertible",
+   "itClass": "capitale convertibile"
+  },
+  {
+   "act": "BankG",
+   "site": "12/3/c",
+   "kind": "inline",
+   "de": "Erhöhung aus Eigenkapital",
+   "fr": "augmentation au moyen de fonds propres",
+   "it": "aumento mediante capitale proprio",
+   "frClass": "augmentation au moyen de fonds propres",
+   "itClass": "aumento mediante capitale proprio"
+  },
+  {
+   "act": "BankG",
+   "site": "13/8/a",
+   "kind": "inline",
+   "de": "Mindesteinlage",
+   "fr": "apport minimal",
+   "it": "conferimento minimo",
+   "frClass": "apport minimal",
+   "itClass": "conferimento minimo"
+  },
+  {
+   "act": "BankG",
+   "site": "13/8/b",
+   "kind": "inline",
+   "de": "Schutz der Wandel- und Optionsberechtigten",
+   "fr": "",
+   "it": "tutela dei titolari di un diritto di conversione o d’opzione",
+   "itClass": "tutela dei titolari di un diritto di conversione o d’opzione"
+  },
+  {
+   "act": "BankG",
+   "site": "13/8/c",
+   "kind": "inline",
+   "de": "Streichung",
+   "fr": "épuration",
+   "it": "abrogazione",
+   "frClass": "épuration",
+   "itClass": "abrogazione"
+  },
+  {
+   "act": "BankG",
+   "site": "14/1",
+   "kind": "inline",
+   "de": "Beteiligungsscheine",
+   "fr": "bons de participation sociale",
+   "it": "buoni di partecipazione",
+   "frClass": "bons de participation sociale",
+   "itClass": "buoni di partecipazione"
+  },
+  {
+   "act": "BankG",
+   "site": "25/1/c",
+   "kind": "inline",
+   "de": "Bankenkonkurs",
+   "fr": "faillite bancaire",
+   "it": "fallimento della banca",
+   "frClass": "faillite bancaire",
+   "itClass": "fallimento della banca"
+  },
+  {
+   "act": "BankG",
+   "site": "28/3",
+   "kind": "inline",
+   "de": "Sanierungsbeauftragter",
+   "fr": "",
+   "it": "incaricato del risanamento",
+   "itClass": "incaricato del risanamento"
+  },
+  {
+   "act": "BankG",
+   "site": "30b/7/b",
+   "kind": "inline",
+   "de": "Bail-in-Bonds",
+   "fr": "bail-in bonds",
+   "it": "obbligazioni soggette a bail-in",
+   "frClass": "bail in bonds",
+   "itClass": "obbligazioni soggette a bail in"
+  },
+  {
+   "act": "BankV",
+   "site": "2/2",
+   "kind": "inline",
+   "de": "FINMA",
+   "fr": "FINMA",
+   "it": "FINMA",
+   "frClass": "finma",
+   "itClass": "finma"
+  },
+  {
+   "act": "BankV",
+   "site": "4/1/b",
+   "kind": "inline",
+   "de": "Holdinggesellschaft",
+   "fr": "société holding",
+   "it": "società holding",
+   "frClass": "société holding",
+   "itClass": "società holding"
+  },
+  {
+   "act": "BankV",
+   "site": "4/2",
+   "kind": "inline",
+   "de": "Versicherungsbereich",
+   "fr": "domaine des assurances",
+   "it": "settore assicurativo",
+   "frClass": "domaine des assurances",
+   "itClass": "settore assicurativo"
+  },
+  {
+   "act": "BankV",
+   "site": "5/3/f",
+   "kind": "inline",
+   "de": "Ausfallgarantie",
+   "fr": "garantie du risque de défaillance",
+   "it": "garanzia del rischio di insolvenza",
+   "frClass": "garantie du risque de défaillance",
+   "itClass": "garanzia del rischio di insolvenza"
+  },
+  {
+   "act": "BankV",
+   "site": "5/3/c/2",
+   "kind": "inline",
+   "de": "DLT-Handelssystemen",
+   "fr": "",
+   "it": "sistema di negoziazione TRD",
+   "itClass": "sistema di negoziazione trd"
+  },
+  {
+   "act": "BankV",
+   "site": "5/3/b",
+   "kind": "inline",
+   "de": "Wertrechte",
+   "fr": "droits-valeurs",
+   "it": "diritti-valori",
+   "frClass": "droits valeurs",
+   "itClass": "diritti valori"
+  },
+  {
+   "act": "BankV",
+   "site": "14e/1",
+   "kind": "inline",
+   "de": "Compliance",
+   "fr": "compliance",
+   "it": "«compliance»",
+   "frClass": "compliance",
+   "itClass": "compliance"
+  },
+  {
+   "act": "BankV",
+   "site": "14e/1",
+   "kind": "inline",
+   "de": "Risikomanagement",
+   "fr": "gestion des risques",
+   "it": "gestione dei rischi",
+   "frClass": "gestion des risques",
+   "itClass": "gestione dei rischi"
+  },
+  {
+   "act": "BankV",
+   "site": "42c/2/e",
+   "kind": "inline",
+   "de": "Freizügigkeitsstiftungen",
+   "fr": "fondations de libre passage",
+   "it": "fondazioni di libero passaggio",
+   "frClass": "fondations de libre passage",
+   "itClass": "fondazioni di libero passaggio"
+  },
+  {
+   "act": "BankV",
+   "site": "42c/2/e",
+   "kind": "inline",
+   "de": "Säule-3a-Stiftungen",
+   "fr": "fondations du pilier 3a",
+   "it": "fondazioni del pilastro 3a",
+   "frClass": "fondations du pilier 3a",
+   "itClass": "fondazioni del pilastro 3a"
+  },
+  {
+   "act": "BankV",
+   "site": "42g/c",
+   "kind": "inline",
+   "de": "Beauftragte oder Beauftragter",
+   "fr": "mandataire",
+   "it": "mandatario",
+   "frClass": "mandataire",
+   "itClass": "mandatario"
+  },
+  {
+   "act": "BankV",
+   "site": "46/1",
+   "kind": "inline",
+   "de": "Übertragungsvertrag",
+   "fr": "contrat de transfert",
+   "it": "contratto di trasferimento",
+   "frClass": "contrat de transfert",
+   "itClass": "contratto di trasferimento"
+  },
+  {
+   "act": "BankV",
+   "site": "47/4",
+   "kind": "inline",
+   "de": "Datenbank",
+   "fr": "base de données",
+   "it": "banca dati",
+   "frClass": "base de données",
+   "itClass": "banca dati"
+  },
+  {
+   "act": "BankV",
+   "site": "49/1",
+   "kind": "inline",
+   "de": "Meldefrist",
+   "fr": "délai d’annonce",
+   "it": "termine di comunicazione",
+   "frClass": "délai d’annonce",
+   "itClass": "termine di comunicazione"
+  },
+  {
+   "act": "BankV",
+   "site": "50/1",
+   "kind": "inline",
+   "de": "SHAB",
+   "fr": "FOSC",
+   "it": "FUSC",
+   "frClass": "fosc",
+   "itClass": "fusc"
+  },
+  {
+   "act": "BankV",
+   "site": "64/1",
+   "kind": "inline",
+   "de": "Recovery-Plan",
+   "fr": "recovery plan",
+   "it": "«recovery plan»",
+   "frClass": "recovery plan",
+   "itClass": "recovery plan"
+  },
+  {
+   "act": "BankV",
+   "site": "64/2",
+   "kind": "inline",
+   "de": "Resolution-Plan",
+   "fr": "resolution plan",
+   "it": "«resolution plan»",
+   "frClass": "resolution plan",
+   "itClass": "resolution plan"
+  },
+  {
+   "act": "DatV-FINMA",
+   "site": "5/1/b",
+   "kind": "inline",
+   "de": "UID",
+   "fr": "IDE",
+   "it": "IDI",
+   "frClass": "ide",
+   "itClass": "idi"
+  },
+  {
+   "act": "ERV",
+   "site": "4/1/d",
+   "kind": "article",
+   "de": "Beteiligungstitel",
+   "fr": "titre de participation",
+   "it": "titolo di partecipazione",
+   "frClass": "titre de participation",
+   "itClass": "titolo di partecipazione"
+  },
+  {
+   "act": "ERV",
+   "site": "4/1/f",
+   "kind": "inline",
+   "de": "CAP",
+   "fr": "definition of capital, CAP",
+   "it": "CAP",
+   "frClass": "definition of capital, cap",
+   "itClass": "cap"
+  },
+  {
+   "act": "ERV",
+   "site": "4/1/e",
+   "kind": "article",
+   "de": "Eigenkapitalinstrument",
+   "fr": "instrument de capitaux propres",
+   "it": "strumento di capitale proprio",
+   "frClass": "instrument de capitaux propres",
+   "itClass": "strumento di capitale proprio"
+  },
+  {
+   "act": "ERV",
+   "site": "4/1/g/1",
+   "kind": "inline",
+   "de": "FINMA",
+   "fr": "FINMA",
+   "it": "FINMA",
+   "frClass": "finma",
+   "itClass": "finma"
+  },
+  {
+   "act": "ERV",
+   "site": "4/1/b",
+   "kind": "inline",
+   "de": "Gesamtmarktindex",
+   "fr": "indice général de marché",
+   "it": "indice del mercato globale",
+   "frClass": "indice général de marché",
+   "itClass": "indice del mercato globale"
+  },
+  {
+   "act": "ERV",
+   "site": "4/1/b",
+   "kind": "article",
+   "de": "Hauptindex",
+   "fr": "indice principal",
+   "it": "indice principale",
+   "frClass": "indice principal",
+   "itClass": "indice principale"
+  },
+  {
+   "act": "ERV",
+   "site": "4/1/dbis",
+   "kind": "article",
+   "de": "Instrument mit Beteiligungscharakter",
+   "fr": "instrument remplissant un critère de participation",
+   "it": "strumento partecipativo",
+   "frClass": "instrument remplissant un critère de participation",
+   "itClass": "strumento partecipativo"
+  },
+  {
+   "act": "ERV",
+   "site": "4/1/i",
+   "kind": "inline",
+   "de": "LEV",
+   "fr": "LEV",
+   "it": "LEV",
+   "frClass": "lev",
+   "itClass": "lev"
+  },
+  {
+   "act": "ERV",
+   "site": "4/1/i",
+   "kind": "article",
+   "de": "Leverage Ratio",
+   "fr": "leverage ratio",
+   "it": "leverage ratio",
+   "frClass": "leverage ratio",
+   "itClass": "leverage ratio"
+  },
+  {
+   "act": "ERV",
+   "site": "4/1/fbis",
+   "kind": "article",
+   "de": "Zinsinstrument",
+   "fr": "instrument de taux d’intérêt",
+   "it": "strumento su tassi d’interesse",
+   "frClass": "instrument de taux d’intérêt",
+   "itClass": "strumento su tassi d’interesse"
+  },
+  {
+   "act": "ERV",
+   "site": "4b/d",
+   "kind": "inline",
+   "de": "KMU",
+   "fr": "PME",
+   "it": "PMI",
+   "frClass": "pme",
+   "itClass": "pmi"
+  },
+  {
+   "act": "ERV",
+   "site": "5/4",
+   "kind": "inline",
+   "de": "RBC",
+   "fr": "risk-based capital requirements, RBC",
+   "it": "RBC",
+   "frClass": "rbc",
+   "itClass": "rbc"
+  },
+  {
+   "act": "ERV",
+   "site": "6/1",
+   "kind": "inline",
+   "de": "CRE",
+   "fr": "calculation of RWA for credit risk, CRE",
+   "it": "CRE",
+   "frClass": "cre",
+   "itClass": "cre"
+  },
+  {
+   "act": "ERV",
+   "site": "6/1",
+   "kind": "inline",
+   "de": "International Organization of Securities Commissions",
+   "fr": "Code of Conduct Fundamentals for Credit Rating Agencies",
+   "it": "«International Organization of Securities Commissions»",
+   "frClass": "code of conduct fundamentals for credit rating agencies",
+   "itClass": "international organization of securities commissions"
+  },
+  {
+   "act": "ERV",
+   "site": "7/1",
+   "kind": "inline",
+   "de": "Konsolidierungspflicht",
+   "fr": "obligation de consolidation",
+   "it": "obbligo di consolidamento",
+   "frClass": "obligation de consolidation",
+   "itClass": "obbligo di consolidamento"
+  },
+  {
+   "act": "ERV",
+   "site": "10/3",
+   "kind": "inline",
+   "de": "Solokonsolidierung",
+   "fr": "préconsolidation",
+   "it": "consolidamento singolo",
+   "frClass": "préconsolidation",
+   "itClass": "consolidamento singolo"
+  },
+  {
+   "act": "ERV",
+   "site": "16/3",
+   "kind": "inline",
+   "de": "DIS",
+   "fr": "disclosure requirements, DIS",
+   "it": "DIS",
+   "frClass": "dis",
+   "itClass": "dis"
+  },
+  {
+   "act": "ERV",
+   "site": "23/1",
+   "kind": "inline",
+   "de": "Privatbankiers",
+   "fr": "banquiers privés",
+   "it": "banchieri privati",
+   "frClass": "banquiers privés",
+   "itClass": "banchieri privati"
+  },
+  {
+   "act": "ERV",
+   "site": "32/1/h",
+   "kind": "inline",
+   "de": "Reciprocal Holdings",
+   "fr": "reciprocal holdings",
+   "it": "«reciprocal holdings»",
+   "frClass": "reciprocal holdings",
+   "itClass": "reciprocal holdings"
+  },
+  {
+   "act": "ERV",
+   "site": "34/2",
+   "kind": "inline",
+   "de": "Amortisation",
+   "fr": "amortissement",
+   "it": "ammortamento",
+   "frClass": "amortissement",
+   "itClass": "ammortamento"
+  },
+  {
+   "act": "ERV",
+   "site": "35/1",
+   "kind": "inline",
+   "de": "Threshold Deduction",
+   "fr": "threshold deduction",
+   "it": "«threshold deduction»",
+   "frClass": "threshold deduction",
+   "itClass": "threshold deduction"
+  },
+  {
+   "act": "ERV",
+   "site": "40/2",
+   "kind": "inline",
+   "de": "SA-BIZ",
+   "fr": "approche AS-BRI",
+   "it": "",
+   "frClass": "approche as bri"
+  },
+  {
+   "act": "ERV",
+   "site": "42a/2",
+   "kind": "inline",
+   "de": "VSA-CCR",
+   "fr": "VSA-CCR",
+   "it": "",
+   "frClass": "vsa ccr"
+  },
+  {
+   "act": "ERV",
+   "site": "45a/1/a",
+   "kind": "inline",
+   "de": "EPE-Modellansatz",
+   "fr": "expected positive exposure, EPE; approche des modèles EPE",
+   "it": "approccio modello EPE",
+   "frClass": "epe",
+   "itClass": "epe"
+  },
+  {
+   "act": "ERV",
+   "site": "45a/3",
+   "kind": "inline",
+   "de": "Output Floor",
+   "fr": "output floor",
+   "it": "«output floor»",
+   "frClass": "output floor",
+   "itClass": "output floor"
+  },
+  {
+   "act": "ERV",
+   "site": "57/2",
+   "kind": "inline",
+   "de": "EU",
+   "fr": "UE",
+   "it": "UE",
+   "frClass": "ue",
+   "itClass": "ue"
+  },
+  {
+   "act": "ERV",
+   "site": "59a/1/c",
+   "kind": "inline",
+   "de": "FBA",
+   "fr": "fallback approach",
+   "it": "FBA",
+   "frClass": "fallback approach",
+   "itClass": "fba"
+  },
+  {
+   "act": "ERV",
+   "site": "59a/1/a",
+   "kind": "inline",
+   "de": "LTA",
+   "fr": "look-through approach",
+   "it": "LTA",
+   "frClass": "look through approach",
+   "itClass": "lta"
+  },
+  {
+   "act": "ERV",
+   "site": "59a/1/b",
+   "kind": "inline",
+   "de": "MBA",
+   "fr": "",
+   "it": "MBA",
+   "itClass": "mba"
+  },
+  {
+   "act": "ERV",
+   "site": "59a/1/d",
+   "kind": "inline",
+   "de": "VA",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "ERV",
+   "site": "61/1/a",
+   "kind": "inline",
+   "de": "Netting",
+   "fr": "«netting»",
+   "it": "«netting»",
+   "frClass": "netting",
+   "itClass": "netting"
+  },
+  {
+   "act": "ERV",
+   "site": "70a/1/a/2",
+   "kind": "inline",
+   "de": "Objektfinanzierungen",
+   "fr": "financement d’objet",
+   "it": "finanziamenti di oggetti",
+   "frClass": "financement d’objet",
+   "itClass": "finanziamenti di oggetti"
+  },
+  {
+   "act": "ERV",
+   "site": "70a/1/a/1",
+   "kind": "inline",
+   "de": "Projektfinanzierungen",
+   "fr": "financement de projet",
+   "it": "finanziamenti di progetti",
+   "frClass": "financement de projet",
+   "itClass": "finanziamenti di progetti"
+  },
+  {
+   "act": "ERV",
+   "site": "70a/1/a/3",
+   "kind": "inline",
+   "de": "Rohstoffhandelsfinanzierungen",
+   "fr": "financement de matières premières",
+   "it": "finanziamenti della negoziazione di materie prime",
+   "frClass": "financement de matières premières",
+   "itClass": "finanziamenti della negoziazione di materie prime"
+  },
+  {
+   "act": "ERV",
+   "site": "77g/1",
+   "kind": "inline",
+   "de": "MAR",
+   "fr": "calculation of RWA for market risk, MAR",
+   "it": "MAR",
+   "frClass": "mar",
+   "itClass": "mar"
+  },
+  {
+   "act": "ERV",
+   "site": "81/b",
+   "kind": "inline",
+   "de": "Aktienpreisrisiko",
+   "fr": "risque de cours des actions",
+   "it": "rischio azionario",
+   "frClass": "risque de cours des actions",
+   "itClass": "rischio azionario"
+  },
+  {
+   "act": "ERV",
+   "site": "81/d",
+   "kind": "inline",
+   "de": "Goldpreisrisiko",
+   "fr": "risque de cours de l’or",
+   "it": "rischio di prezzo dell’oro",
+   "frClass": "risque de cours de l’or",
+   "itClass": "rischio di prezzo dell’oro"
+  },
+  {
+   "act": "ERV",
+   "site": "81/e",
+   "kind": "inline",
+   "de": "Rohstoffrisiko",
+   "fr": "risque sur les matières premières",
+   "it": "rischio delle materie prime",
+   "frClass": "risque sur les matières premières",
+   "itClass": "rischio delle materie prime"
+  },
+  {
+   "act": "ERV",
+   "site": "81/c",
+   "kind": "inline",
+   "de": "Währungsrisiko",
+   "fr": "risque de change",
+   "it": "rischio di cambio",
+   "frClass": "risque de change",
+   "itClass": "rischio di cambio"
+  },
+  {
+   "act": "ERV",
+   "site": "81/a",
+   "kind": "inline",
+   "de": "Zinsrisiko",
+   "fr": "risque de taux d’intérêt",
+   "it": "rischio di tasso d’interesse",
+   "frClass": "risque de taux d’intérêt",
+   "itClass": "rischio di tasso d’interesse"
+  },
+  {
+   "act": "ERV",
+   "site": "81b/2",
+   "kind": "inline",
+   "de": "Eigenmittelquoten",
+   "fr": "ratios de fonds propres",
+   "it": "quote di fondi propri",
+   "frClass": "ratios de fonds propres",
+   "itClass": "quote di fondi propri"
+  },
+  {
+   "act": "ERV",
+   "site": "83/3",
+   "kind": "inline",
+   "de": "De-Minimis-Ansatz",
+   "fr": "approche de minimis",
+   "it": "approccio de minimis",
+   "frClass": "approche de minimis",
+   "itClass": "approccio de minimis"
+  },
+  {
+   "act": "ERV",
+   "site": "90/3",
+   "kind": "inline",
+   "de": "OPE",
+   "fr": "calculation of RWA for operational risk, OPE",
+   "it": "OPE",
+   "frClass": "ope",
+   "itClass": "ope"
+  },
+  {
+   "act": "ERV",
+   "site": "97/2/d",
+   "kind": "inline",
+   "de": "Clearing-Dienstleistungen",
+   "fr": "services de clearing",
+   "it": "prestazioni di servizi di compensazione",
+   "frClass": "services de clearing",
+   "itClass": "prestazioni di servizi di compensazione"
+  },
+  {
+   "act": "ERV",
+   "site": "115/3",
+   "kind": "inline",
+   "de": "LEX",
+   "fr": "large exposures, LEX",
+   "it": "LEX",
+   "frClass": "large exposures, lex",
+   "itClass": "lex"
+  },
+  {
+   "act": "ERV",
+   "site": "115/2",
+   "kind": "inline",
+   "de": "Underlyings",
+   "fr": "underlyings",
+   "it": "«underlyings»",
+   "frClass": "underlyings",
+   "itClass": "underlyings"
+  },
+  {
+   "act": "ERV",
+   "site": "117/2/d",
+   "kind": "inline",
+   "de": "Residualrisiko",
+   "fr": "risque résiduel",
+   "it": "rischio residuo",
+   "frClass": "risque résiduel",
+   "itClass": "rischio residuo"
+  },
+  {
+   "act": "ERV",
+   "site": "126a/1",
+   "kind": "inline",
+   "de": "Bail-in-Bonds",
+   "fr": "bail-in bonds",
+   "it": "«bail-in bond»",
+   "frClass": "bail in bonds",
+   "itClass": "bail in bond"
+  },
+  {
+   "act": "ERV",
+   "site": "128/2/b",
+   "kind": "inline",
+   "de": "RWA-Quote",
+   "fr": "part RWA",
+   "it": "quota di RWA",
+   "frClass": "part rwa",
+   "itClass": "quota di rwa"
+  },
+  {
+   "act": "ERV",
+   "site": "131/a/1",
+   "kind": "inline",
+   "de": "Wandlungskapital mit hohem Trigger",
+   "fr": "capital convertible à seuil de déclenchement élevé",
+   "it": "capitale convertibile con un «trigger» elevato",
+   "frClass": "capital convertible à seuil de déclenchement élevé",
+   "itClass": "capitale convertibile con un trigger elevato"
+  },
+  {
+   "act": "FIDLEG",
+   "site": "2/2/c",
+   "kind": "inline",
+   "de": "Vorsorgeeinrichtungen",
+   "fr": "institutions de prévoyance",
+   "it": "istituti di previdenza",
+   "frClass": "institutions de prévoyance",
+   "itClass": "istituti di previdenza"
+  },
+  {
+   "act": "FIDLEG",
+   "site": "3/g",
+   "kind": "article",
+   "de": "Angebot",
+   "fr": "offre",
+   "it": "offerta",
+   "frClass": "offre",
+   "itClass": "offerta"
+  },
+  {
+   "act": "FIDLEG",
+   "site": "3/c/4",
+   "kind": "inline",
+   "de": "Anlageberatung",
+   "fr": "conseil en placement",
+   "it": "consulenza in investimenti",
+   "frClass": "conseil en placement",
+   "itClass": "consulenza in investimenti"
+  },
+  {
+   "act": "FIDLEG",
+   "site": "3/a/7",
+   "kind": "article",
+   "de": "Anleihensobligationen",
+   "fr": "les obligations",
+   "it": "le obbligazioni di prestito",
+   "frClass": "les obligations",
+   "itClass": "le obbligazioni di prestito"
+  },
+  {
+   "act": "FIDLEG",
+   "site": "3/b",
+   "kind": "article",
+   "de": "Effekten",
+   "fr": "valeurs mobilières",
+   "it": "valori mobiliari",
+   "frClass": "valeurs mobilières",
+   "itClass": "valori mobiliari"
+  },
+  {
+   "act": "FIDLEG",
+   "site": "3/f",
+   "kind": "article",
+   "de": "Emittenten",
+   "fr": "émetteurs",
+   "it": "emittenti",
+   "frClass": "émetteurs",
+   "itClass": "emittenti"
+  },
+  {
+   "act": "FIDLEG",
+   "site": "3/i",
+   "kind": "article",
+   "de": "Ersteller",
+   "fr": "producteurs",
+   "it": "produttori",
+   "frClass": "producteurs",
+   "itClass": "produttori"
+  },
+  {
+   "act": "FIDLEG",
+   "site": "3/d",
+   "kind": "article",
+   "de": "Finanzdienstleister",
+   "fr": "prestataires de services financiers",
+   "it": "fornitori di servizi finanziari",
+   "frClass": "prestataires de services financiers",
+   "itClass": "fornitori di servizi finanziari"
+  },
+  {
+   "act": "FIDLEG",
+   "site": "3/c",
+   "kind": "article",
+   "de": "Finanzdienstleistungen",
+   "fr": "services financiers",
+   "it": "servizi finanziari",
+   "frClass": "services financiers",
+   "itClass": "servizi finanziari"
+  },
+  {
+   "act": "FIDLEG",
+   "site": "3/a/2",
+   "kind": "article",
+   "de": "Forderungspapiere",
+   "fr": "les titres de créance",
+   "it": "i titoli di credito",
+   "frClass": "les titres de créance",
+   "itClass": "i titoli di credito"
+  },
+  {
+   "act": "FIDLEG",
+   "site": "3/e",
+   "kind": "article",
+   "de": "Kundenberaterinnen und -berater",
+   "fr": "conseillers à la clientèle",
+   "it": "consulenti alla clientela",
+   "frClass": "conseillers à la clientèle",
+   "itClass": "consulenti alla clientela"
+  },
+  {
+   "act": "FIDLEG",
+   "site": "3/c/3",
+   "kind": "inline",
+   "de": "Vermögensverwaltung",
+   "fr": "gestion de fortune",
+   "it": "gestione patrimoniale",
+   "frClass": "gestion de fortune",
+   "itClass": "gestione patrimoniale"
+  },
+  {
+   "act": "FIDLEG",
+   "site": "5/5",
+   "kind": "inline",
+   "de": "Opting-in",
+   "fr": "opting-in",
+   "it": "opting-in",
+   "frClass": "opting in",
+   "itClass": "opting in"
+  },
+  {
+   "act": "FIDLEG",
+   "site": "5/1",
+   "kind": "inline",
+   "de": "Opting-out",
+   "fr": "opting-out",
+   "it": "opting-out",
+   "frClass": "opting out",
+   "itClass": "opting out"
+  },
+  {
+   "act": "FIDLEG",
+   "site": "31/1",
+   "kind": "inline",
+   "de": "FINMA",
+   "fr": "FINMA",
+   "it": "FINMA",
+   "frClass": "finma",
+   "itClass": "finma"
+  },
+  {
+   "act": "FIDLEG",
+   "site": "37/1/k",
+   "kind": "inline",
+   "de": "Geldmarktinstrumente",
+   "fr": "instruments du marché monétaire",
+   "it": "strumenti del mercato monetario",
+   "frClass": "instruments du marché monétaire",
+   "itClass": "strumenti del mercato monetario"
+  },
+  {
+   "act": "FIDLEG",
+   "site": "48/1",
+   "kind": "inline",
+   "de": "SICAV",
+   "fr": "SICAV",
+   "it": "SICAV",
+   "frClass": "sicav",
+   "itClass": "sicav"
+  },
+  {
+   "act": "FIDLEG",
+   "site": "50/1",
+   "kind": "inline",
+   "de": "L-QIF",
+   "fr": "L-QIF",
+   "it": "L-QIF",
+   "frClass": "l qif",
+   "itClass": "l qif"
+  },
+  {
+   "act": "FIDLEG",
+   "site": "84/1",
+   "kind": "inline",
+   "de": "EFD",
+   "fr": "DFF",
+   "it": "DFF",
+   "frClass": "dff",
+   "itClass": "dff"
+  },
+  {
+   "act": "FIDLEV",
+   "site": "34/1",
+   "kind": "inline",
+   "de": "FINMA",
+   "fr": "FINMA",
+   "it": "FINMA",
+   "frClass": "finma",
+   "itClass": "finma"
+  },
+  {
+   "act": "FIDLEV",
+   "site": "37/2/c",
+   "kind": "inline",
+   "de": "Compliance",
+   "fr": "compliance",
+   "it": "",
+   "frClass": "compliance"
+  },
+  {
+   "act": "FIDLEV",
+   "site": "37/2/c",
+   "kind": "inline",
+   "de": "IKS",
+   "fr": "SCI",
+   "it": "",
+   "frClass": "sci"
+  },
+  {
+   "act": "FIDLEV",
+   "site": "47",
+   "kind": "inline",
+   "de": "DLT-Handelssystem",
+   "fr": "système de négociation fondé sur la TRD",
+   "it": "sistema di negoziazione TRD",
+   "frClass": "système de négociation fondé sur la trd",
+   "itClass": "sistema di negoziazione trd"
+  },
+  {
+   "act": "FIDLEV",
+   "site": "58/1",
+   "kind": "inline",
+   "de": "SICAV",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "FIDLEV",
+   "site": "93/1",
+   "kind": "inline",
+   "de": "SICAF",
+   "fr": "SICAF",
+   "it": "SICAF",
+   "frClass": "sicaf",
+   "itClass": "sicaf"
+  },
+  {
+   "act": "FIDLEV",
+   "site": "100/3",
+   "kind": "inline",
+   "de": "EFD",
+   "fr": "DFF",
+   "it": "DFF",
+   "frClass": "dff",
+   "itClass": "dff"
+  },
+  {
+   "act": "FINIG",
+   "site": "2/2/f",
+   "kind": "inline",
+   "de": "Vorsorgeeinrichtungen",
+   "fr": "institutions de prévoyance",
+   "it": "istituti di previdenza",
+   "frClass": "institutions de prévoyance",
+   "itClass": "istituti di previdenza"
+  },
+  {
+   "act": "FINIG",
+   "site": "4/1",
+   "kind": "inline",
+   "de": "FINMA",
+   "fr": "FINMA",
+   "it": "FINMA",
+   "frClass": "finma",
+   "itClass": "finma"
+  },
+  {
+   "act": "FINIG",
+   "site": "21/1",
+   "kind": "inline",
+   "de": "Compliance",
+   "fr": "compliance",
+   "it": "conformità alle norme",
+   "frClass": "compliance",
+   "itClass": "conformità alle norme"
+  },
+  {
+   "act": "FINIG",
+   "site": "34/b",
+   "kind": "inline",
+   "de": "SICAV",
+   "fr": "SICAV",
+   "it": "SICAV",
+   "frClass": "sicav",
+   "itClass": "sicav"
+  },
+  {
+   "act": "FINIG",
+   "site": "39a/1",
+   "kind": "inline",
+   "de": "L-QIF",
+   "fr": "L-QIF",
+   "it": "L-QIF",
+   "frClass": "l qif",
+   "itClass": "l qif"
+  },
+  {
+   "act": "FINIG",
+   "site": "41/c",
+   "kind": "inline",
+   "de": "Market Maker",
+   "fr": "teneur de marché",
+   "it": "market maker",
+   "frClass": "teneur de marché",
+   "itClass": "market maker"
+  },
+  {
+   "act": "FINIG",
+   "site": "51/3",
+   "kind": "inline",
+   "de": "RAB",
+   "fr": "ASR",
+   "it": "",
+   "frClass": "asr"
+  },
+  {
+   "act": "FINIV",
+   "site": "5/a",
+   "kind": "inline",
+   "de": "Konzern",
+   "fr": "groupe",
+   "it": "gruppo",
+   "frClass": "groupe",
+   "itClass": "gruppo"
+  },
+  {
+   "act": "FINIV",
+   "site": "7",
+   "kind": "inline",
+   "de": "FINMA",
+   "fr": "FINMA",
+   "it": "FINMA",
+   "frClass": "finma",
+   "itClass": "finma"
+  },
+  {
+   "act": "FINIV",
+   "site": "24/1",
+   "kind": "inline",
+   "de": "DLT-Handelssystem",
+   "fr": "système de négociation fondé sur la TRD",
+   "it": "sistema di negoziazione TRD",
+   "frClass": "système de négociation fondé sur la trd",
+   "itClass": "sistema di negoziazione trd"
+  },
+  {
+   "act": "FINIV",
+   "site": "41/1",
+   "kind": "inline",
+   "de": "Compliance",
+   "fr": "compliance",
+   "it": "conformità alle norme",
+   "frClass": "compliance",
+   "itClass": "conformità alle norme"
+  },
+  {
+   "act": "FINIV",
+   "site": "41/4",
+   "kind": "inline",
+   "de": "IKS",
+   "fr": "SCI",
+   "it": "SCI",
+   "frClass": "sci",
+   "itClass": "sci"
+  },
+  {
+   "act": "FINIV",
+   "site": "41/3",
+   "kind": "inline",
+   "de": "Portfoliomanagement",
+   "fr": "gestion de portefeuille",
+   "it": "gestione del portafoglio",
+   "frClass": "gestion de portefeuille",
+   "itClass": "gestione del portafoglio"
+  },
+  {
+   "act": "FINIV",
+   "site": "49/2",
+   "kind": "inline",
+   "de": "SICAV",
+   "fr": "SICAV",
+   "it": "SICAV",
+   "frClass": "sicav",
+   "itClass": "sicav"
+  },
+  {
+   "act": "FINIV-FINMA",
+   "site": "14/3",
+   "kind": "inline",
+   "de": "Portfoliomanagement",
+   "fr": "gestion de portefeuille",
+   "it": "gestione del portafoglio",
+   "frClass": "gestion de portefeuille",
+   "itClass": "gestione del portafoglio"
+  },
+  {
+   "act": "FINMA-GebV",
+   "site": "1/a",
+   "kind": "inline",
+   "de": "FINMA",
+   "fr": "FINMA",
+   "it": "FINMA",
+   "frClass": "finma",
+   "itClass": "finma"
+  },
+  {
+   "act": "FINMA-GebV",
+   "site": "2/b",
+   "kind": "inline",
+   "de": "Strukturkosten",
+   "fr": "coûts structurels",
+   "it": "costi strutturali",
+   "frClass": "coûts structurels",
+   "itClass": "costi strutturali"
+  },
+  {
+   "act": "FINMA-GebV",
+   "site": "3/1/aquater",
+   "kind": "inline",
+   "de": "DLT-Handelssysteme",
+   "fr": "systèmes de négociation fondés sur la TRD",
+   "it": "sistemi di negoziazione TRD",
+   "frClass": "systèmes de négociation fondés sur la trd",
+   "itClass": "sistemi di negoziazione trd"
+  },
+  {
+   "act": "FINMA-GebV",
+   "site": "20/1/c",
+   "kind": "inline",
+   "de": "SICAF",
+   "fr": "SICAF",
+   "it": "SICAF",
+   "frClass": "sicaf",
+   "itClass": "sicaf"
+  },
+  {
+   "act": "FINMA-GebV",
+   "site": "20/1/b",
+   "kind": "inline",
+   "de": "SICAV",
+   "fr": "SICAV",
+   "it": "SICAV",
+   "frClass": "sicav",
+   "itClass": "sicav"
+  },
+  {
+   "act": "FINMA-GebV",
+   "site": "22/1",
+   "kind": "inline",
+   "de": "Nettovermögen",
+   "fr": "fortune nette",
+   "it": "patrimonio netto",
+   "frClass": "fortune nette",
+   "itClass": "patrimonio netto"
+  },
+  {
+   "act": "FINMA-PV",
+   "site": "3/1",
+   "kind": "inline",
+   "de": "FINMA",
+   "fr": "FINMA",
+   "it": "FINMA",
+   "frClass": "finma",
+   "itClass": "finma"
+  },
+  {
+   "act": "FINMA-PV",
+   "site": "5/4",
+   "kind": "inline",
+   "de": "Rechnungsprüfung",
+   "fr": "révision des comptes",
+   "it": "verifica dei conti",
+   "frClass": "révision des comptes",
+   "itClass": "verifica dei conti"
+  },
+  {
+   "act": "FINMA-PersV",
+   "site": "25a/1",
+   "kind": "inline",
+   "de": "Eingliederungsmassnahmen des Arbeitgebers",
+   "fr": "mesures de réadaptation de l’employeur",
+   "it": "provvedimenti d’integrazione del datore di lavoro",
+   "frClass": "mesures de réadaptation de l’employeur",
+   "itClass": "provvedimenti d’integrazione del datore di lavoro"
+  },
+  {
+   "act": "FINMA-PersV",
+   "site": "32/1",
+   "kind": "inline",
+   "de": "Mitarbeitende mit Vertrauensarbeitszeit",
+   "fr": "",
+   "it": "collaboratori con orario di lavoro basato sulla fiducia",
+   "itClass": "collaboratori con orario di lavoro basato sulla fiducia"
+  },
+  {
+   "act": "FINMAG",
+   "site": "1/1",
+   "kind": "inline",
+   "de": "Finanzmarktgesetze",
+   "fr": "lois sur les marchés financiers",
+   "it": "leggi sui mercati finanziari",
+   "frClass": "lois sur les marchés financiers",
+   "itClass": "leggi sui mercati finanziari"
+  },
+  {
+   "act": "FINMAG",
+   "site": "5/2",
+   "kind": "inline",
+   "de": "FINMA",
+   "fr": "«FINMA»",
+   "it": "FINMA",
+   "frClass": "finma",
+   "itClass": "finma"
+  },
+  {
+   "act": "FINMAG",
+   "site": "7/5",
+   "kind": "inline",
+   "de": "EFD",
+   "fr": "DFF",
+   "it": "DFF",
+   "frClass": "dff",
+   "itClass": "dff"
+  },
+  {
+   "act": "FINMAG",
+   "site": "36/1",
+   "kind": "inline",
+   "de": "Untersuchungsbeauftragte oder Untersuchungsbeauftragter",
+   "fr": "chargé d’enquête",
+   "it": "incaricato dell’inchiesta",
+   "frClass": "chargé d’enquête",
+   "itClass": "incaricato dell’inchiesta"
+  },
+  {
+   "act": "FINMAG-V",
+   "site": "1/1/c",
+   "kind": "inline",
+   "de": "EFD",
+   "fr": "DFF",
+   "it": "DFF",
+   "frClass": "dff",
+   "itClass": "dff"
+  },
+  {
+   "act": "FINMAG-V",
+   "site": "1/1/a",
+   "kind": "inline",
+   "de": "FINMA",
+   "fr": "FINMA",
+   "it": "FINMA",
+   "frClass": "finma",
+   "itClass": "finma"
+  },
+  {
+   "act": "FinfraG",
+   "site": "2/g",
+   "kind": "article",
+   "de": "Abrechnung (Clearing)",
+   "fr": "compensation (clearing)",
+   "it": "",
+   "frClass": "compensation (clearing)"
+  },
+  {
+   "act": "FinfraG",
+   "site": "2/h",
+   "kind": "article",
+   "de": "Abwicklung (Settlement)",
+   "fr": "règlement (settlement)",
+   "it": "",
+   "frClass": "règlement (settlement)"
+  },
+  {
+   "act": "FinfraG",
+   "site": "2/i",
+   "kind": "inline",
+   "de": "Beteiligungspapiere",
+   "fr": "titres de participation",
+   "it": "titoli di partecipazione",
+   "frClass": "titres de participation",
+   "itClass": "titoli di partecipazione"
+  },
+  {
+   "act": "FinfraG",
+   "site": "2/g",
+   "kind": "inline",
+   "de": "Clearing",
+   "fr": "clearing",
+   "it": "«clearing»",
+   "frClass": "clearing",
+   "itClass": "clearing"
+  },
+  {
+   "act": "FinfraG",
+   "site": "2/bbis",
+   "kind": "inline",
+   "de": "DLT-Effekten",
+   "fr": "TRD",
+   "it": "valori mobiliari TRD",
+   "frClass": "trd",
+   "itClass": "valori mobiliari trd"
+  },
+  {
+   "act": "FinfraG",
+   "site": "2/c",
+   "kind": "article",
+   "de": "Derivate oder Derivatgeschäfte",
+   "fr": "dérivés ou opérations sur dérivés",
+   "it": "derivati od operazioni in derivati",
+   "frClass": "dérivés ou opérations sur dérivés",
+   "itClass": "derivati od operazioni in derivati"
+  },
+  {
+   "act": "FinfraG",
+   "site": "2/bbis",
+   "kind": "article",
+   "de": "Distributed Ledger Technology-Effekten (DLT-Effekten)",
+   "fr": "valeurs mobilières fondées sur la technologie des registres distribués (TRD)",
+   "it": "valori mobiliari da tecnologia di registro distribuito (valori mobiliari TRD)",
+   "frClass": "valeurs mobilières fondées sur la technologie des registres distribués (trd)",
+   "itClass": "valori mobiliari da tecnologia di registro distribuito (valori mobiliari trd)"
+  },
+  {
+   "act": "FinfraG",
+   "site": "2/b",
+   "kind": "article",
+   "de": "Effekten",
+   "fr": "valeurs mobilières",
+   "it": "valori mobiliari",
+   "frClass": "valeurs mobilières",
+   "itClass": "valori mobiliari"
+  },
+  {
+   "act": "FinfraG",
+   "site": "2/j",
+   "kind": "article",
+   "de": "Insiderinformation",
+   "fr": "information d’initié",
+   "it": "informazioni privilegiate",
+   "frClass": "information d’initié",
+   "itClass": "informazioni privilegiate"
+  },
+  {
+   "act": "FinfraG",
+   "site": "2/f",
+   "kind": "article",
+   "de": "Kotierung",
+   "fr": "cotation",
+   "it": "quotazione",
+   "frClass": "cotation",
+   "itClass": "quotazione"
+  },
+  {
+   "act": "FinfraG",
+   "site": "2/g/3",
+   "kind": "inline",
+   "de": "Netting",
+   "fr": "netting",
+   "it": "«netting»",
+   "frClass": "netting",
+   "itClass": "netting"
+  },
+  {
+   "act": "FinfraG",
+   "site": "2/h",
+   "kind": "inline",
+   "de": "Settlement",
+   "fr": "settlement",
+   "it": "«settlement»",
+   "frClass": "settlement",
+   "itClass": "settlement"
+  },
+  {
+   "act": "FinfraG",
+   "site": "2/d",
+   "kind": "article",
+   "de": "Teilnehmer",
+   "fr": "participant",
+   "it": "partecipante",
+   "frClass": "participant",
+   "itClass": "partecipante"
+  },
+  {
+   "act": "FinfraG",
+   "site": "3/1",
+   "kind": "inline",
+   "de": "FINMA",
+   "fr": "FINMA",
+   "it": "FINMA",
+   "frClass": "finma",
+   "itClass": "finma"
+  },
+  {
+   "act": "FinfraG",
+   "site": "4/3",
+   "kind": "inline",
+   "de": "SNB",
+   "fr": "BNS",
+   "it": "BNS",
+   "frClass": "bns",
+   "itClass": "bns"
+  },
+  {
+   "act": "FinfraG",
+   "site": "10/2",
+   "kind": "inline",
+   "de": "Finanzmarktgesetze",
+   "fr": "lois sur les marchés financiers",
+   "it": "leggi sui mercati finanziari",
+   "frClass": "lois sur les marchés financiers",
+   "itClass": "leggi sui mercati finanziari"
+  },
+  {
+   "act": "FinfraG",
+   "site": "26/b",
+   "kind": "article",
+   "de": "Börse",
+   "fr": "bourse",
+   "it": "borsa",
+   "frClass": "bourse",
+   "itClass": "borsa"
+  },
+  {
+   "act": "FinfraG",
+   "site": "26/a",
+   "kind": "article",
+   "de": "Handelsplatz",
+   "fr": "plate-forme de négociation",
+   "it": "sede di negoziazione",
+   "frClass": "plate forme de négociation",
+   "itClass": "sede di negoziazione"
+  },
+  {
+   "act": "FinfraG",
+   "site": "29/2",
+   "kind": "inline",
+   "de": "Nachhandelstransparenz",
+   "fr": "transparence post-négociation",
+   "it": "trasparenza post-negoziazione",
+   "frClass": "transparence post négociation",
+   "itClass": "trasparenza post negoziazione"
+  },
+  {
+   "act": "FinfraG",
+   "site": "29/1",
+   "kind": "inline",
+   "de": "Vorhandelstransparenz",
+   "fr": "transparence pré-négociation",
+   "it": "trasparenza pre-negoziazione",
+   "frClass": "transparence pré négociation",
+   "itClass": "trasparenza pre negoziazione"
+  },
+  {
+   "act": "FinfraG",
+   "site": "31/2",
+   "kind": "inline",
+   "de": "Handelsüberwachungsstelle",
+   "fr": "organe de surveillance de la négociation",
+   "it": "organo di sorveglianza del commercio",
+   "frClass": "organe de surveillance de la négociation",
+   "itClass": "organo di sorveglianza del commercio"
+  },
+  {
+   "act": "FinfraG",
+   "site": "34/2/f",
+   "kind": "inline",
+   "de": "Suva",
+   "fr": "CNA",
+   "it": "INSAI",
+   "frClass": "cna",
+   "itClass": "insai"
+  },
+  {
+   "act": "FinfraG",
+   "site": "49/1",
+   "kind": "inline",
+   "de": "Default Fund",
+   "fr": "default fund",
+   "it": "«default fund»",
+   "frClass": "default fund",
+   "itClass": "default fund"
+  },
+  {
+   "act": "FinfraG",
+   "site": "49/1",
+   "kind": "inline",
+   "de": "Initial Margins",
+   "fr": "initial margins",
+   "it": "«initial margins»",
+   "frClass": "initial margins",
+   "itClass": "initial margins"
+  },
+  {
+   "act": "FinfraG",
+   "site": "49/1",
+   "kind": "inline",
+   "de": "Variation Margins",
+   "fr": "variation margins",
+   "it": "«variation margins»",
+   "frClass": "variation margins",
+   "itClass": "variation margins"
+  },
+  {
+   "act": "FinfraG",
+   "site": "54/2/b",
+   "kind": "inline",
+   "de": "Einzelkunden-Kontentrennung",
+   "fr": "ségrégation individuelle par client",
+   "it": "segregazione per singolo cliente",
+   "frClass": "ségrégation individuelle par client",
+   "itClass": "segregazione per singolo cliente"
+  },
+  {
+   "act": "FinfraG",
+   "site": "54/2/b",
+   "kind": "inline",
+   "de": "Omnibus-Kunden-Kontentrennung",
+   "fr": "ségrégation collective des clients",
+   "it": "segregazione omnibus",
+   "frClass": "ségrégation collective des clients",
+   "itClass": "segregazione omnibus"
+  },
+  {
+   "act": "FinfraG",
+   "site": "56/1",
+   "kind": "inline",
+   "de": "Interoperabilitätsvereinbarungen",
+   "fr": "accords d’interopérabilité",
+   "it": "accordi di interoperabilità",
+   "frClass": "accords d’interopérabilité",
+   "itClass": "accordi di interoperabilità"
+  },
+  {
+   "act": "FinfraG",
+   "site": "70/b",
+   "kind": "inline",
+   "de": "Zugangsverbindungen",
+   "fr": "accès par liaison",
+   "it": "collegamenti di accesso",
+   "frClass": "accès par liaison",
+   "itClass": "collegamenti di accesso"
+  },
+  {
+   "act": "FinfraG",
+   "site": "97/1",
+   "kind": "inline",
+   "de": "OTC-Derivatgeschäfte",
+   "fr": "opérations sur dérivés de gré à gré",
+   "it": "operazioni in derivati OTC",
+   "frClass": "opérations sur dérivés de gré à gré",
+   "itClass": "operazioni in derivati otc"
+  },
+  {
+   "act": "FinfraG",
+   "site": "125/1",
+   "kind": "inline",
+   "de": "Zielgesellschaften",
+   "fr": "sociétés visées",
+   "it": "società bersaglio",
+   "frClass": "sociétés visées",
+   "itClass": "società bersaglio"
+  },
+  {
+   "act": "FinfraG",
+   "site": "126/1",
+   "kind": "inline",
+   "de": "Übernahmekommission",
+   "fr": "commission",
+   "it": "Commissione",
+   "frClass": "commission",
+   "itClass": "commissione"
+  },
+  {
+   "act": "FinfraG",
+   "site": "126/3",
+   "kind": "inline",
+   "de": "Übernahmesachen",
+   "fr": "OPA",
+   "it": "OPA",
+   "frClass": "opa",
+   "itClass": "opa"
+  },
+  {
+   "act": "FinfraV",
+   "site": "4/1",
+   "kind": "inline",
+   "de": "FINMA",
+   "fr": "FINMA",
+   "it": "FINMA",
+   "frClass": "finma",
+   "itClass": "finma"
+  },
+  {
+   "act": "FinfraV",
+   "site": "9/5",
+   "kind": "inline",
+   "de": "Compliance",
+   "fr": "compliance",
+   "it": "«compliance»",
+   "frClass": "compliance",
+   "itClass": "compliance"
+  },
+  {
+   "act": "FinfraV",
+   "site": "11/2/e",
+   "kind": "inline",
+   "de": "SNB",
+   "fr": "BNS",
+   "it": "BNS",
+   "frClass": "bns",
+   "itClass": "bns"
+  },
+  {
+   "act": "FinfraV",
+   "site": "12/2/f",
+   "kind": "inline",
+   "de": "DLT-Handelssystemen",
+   "fr": "systèmes de négociation fondés sur la TRD",
+   "it": "sistemi di negoziazione TRD",
+   "frClass": "systèmes de négociation fondés sur la trd",
+   "itClass": "sistemi di negoziazione trd"
+  },
+  {
+   "act": "FinfraV",
+   "site": "29/1/c",
+   "kind": "inline",
+   "de": "BIZ",
+   "fr": "BRI",
+   "it": "BRI",
+   "frClass": "bri",
+   "itClass": "bri"
+  },
+  {
+   "act": "FinfraV",
+   "site": "29/3",
+   "kind": "inline",
+   "de": "EFD",
+   "fr": "DFF",
+   "it": "DFF",
+   "frClass": "dff",
+   "itClass": "dff"
+  },
+  {
+   "act": "FinfraV",
+   "site": "29/2/d",
+   "kind": "inline",
+   "de": "EFSF",
+   "fr": "FESF",
+   "it": "FESF",
+   "frClass": "fesf",
+   "itClass": "fesf"
+  },
+  {
+   "act": "FinfraV",
+   "site": "29/2/e",
+   "kind": "inline",
+   "de": "ESM",
+   "fr": "MES",
+   "it": "MESF",
+   "frClass": "mes",
+   "itClass": "mesf"
+  },
+  {
+   "act": "FinfraV",
+   "site": "29/2/b",
+   "kind": "inline",
+   "de": "EZB",
+   "fr": "BCE",
+   "it": "BCE",
+   "frClass": "bce",
+   "itClass": "bce"
+  },
+  {
+   "act": "FinfraV",
+   "site": "50/1/c",
+   "kind": "inline",
+   "de": "Kreditlinien",
+   "fr": "lignes de crédit",
+   "it": "",
+   "frClass": "lignes de crédit"
+  },
+  {
+   "act": "FinfraV",
+   "site": "75/1/c",
+   "kind": "inline",
+   "de": "Terminhandel",
+   "fr": "marché à terme",
+   "it": "",
+   "frClass": "marché à terme"
+  },
+  {
+   "act": "FinfraV",
+   "site": "87/d",
+   "kind": "inline",
+   "de": "Portfolio- oder Macrohedging",
+   "fr": "couverture de portefeuille ou macro-hedging",
+   "it": "«portfolio hedging» o «macro hedging»",
+   "frClass": "couverture de portefeuille ou macro hedging",
+   "itClass": "portfolio hedging o macro hedging"
+  },
+  {
+   "act": "FinfraV",
+   "site": "87/d",
+   "kind": "inline",
+   "de": "Proxy Hedging",
+   "fr": "proxy hedging",
+   "it": "«proxy hedging»",
+   "frClass": "proxy hedging",
+   "itClass": "proxy hedging"
+  },
+  {
+   "act": "FinfraV",
+   "site": "103/5",
+   "kind": "inline",
+   "de": "SST",
+   "fr": "Swiss Solvency Test, SST",
+   "it": "SST",
+   "frClass": "swiss solvency test, sst",
+   "itClass": "sst"
+  },
+  {
+   "act": "FinfraV",
+   "site": "108",
+   "kind": "inline",
+   "de": "Plattformhandelspflicht",
+   "fr": "obligation de négocier",
+   "it": "obbligo di negoziazione su una piattaforma",
+   "frClass": "obligation de négocier",
+   "itClass": "obbligo di negoziazione su una piattaforma"
+  },
+  {
+   "act": "FinfraV",
+   "site": "123/1",
+   "kind": "inline",
+   "de": "Rückkaufprogramm",
+   "fr": "programme de rachat",
+   "it": "programma di riacquisto",
+   "frClass": "programme de rachat",
+   "itClass": "programma di riacquisto"
+  },
+  {
+   "act": "FinfraV-FINMA",
+   "site": "3/1/b",
+   "kind": "inline",
+   "de": "Kauf/Verkauf",
+   "fr": "achat ou vente",
+   "it": "acquisto/vendita",
+   "frClass": "achat ou vente",
+   "itClass": "acquisto/vendita"
+  },
+  {
+   "act": "FinfraV-FINMA",
+   "site": "5/4",
+   "kind": "inline",
+   "de": "Meldestelle",
+   "fr": "instance pour les déclarations",
+   "it": "ufficio delle dichiarazioni",
+   "frClass": "instance pour les déclarations",
+   "itClass": "ufficio delle dichiarazioni"
+  },
+  {
+   "act": "FinfraV-FINMA",
+   "site": "13/1",
+   "kind": "inline",
+   "de": "Verpflichtungsgeschäft",
+   "fr": "conclusion du contrat",
+   "it": "negozio obbligatorio",
+   "frClass": "conclusion du contrat",
+   "itClass": "negozio obbligatorio"
+  },
+  {
+   "act": "FinfraV-FINMA",
+   "site": "15/2/b",
+   "kind": "inline",
+   "de": "Schreiben",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "FinfraV-FINMA",
+   "site": "17/1",
+   "kind": "inline",
+   "de": "Repo-Geschäfte",
+   "fr": "pension de titres",
+   "it": "operazioni di riporto",
+   "frClass": "pension de titres",
+   "itClass": "operazioni di riporto"
+  },
+  {
+   "act": "FinfraV-FINMA",
+   "site": "18/2/c",
+   "kind": "inline",
+   "de": "SICAV",
+   "fr": "SICAV",
+   "it": "SICAV",
+   "frClass": "sicav",
+   "itClass": "sicav"
+  },
+  {
+   "act": "FinfraV-FINMA",
+   "site": "20/1",
+   "kind": "inline",
+   "de": "Angebotsprospekt",
+   "fr": "prospectus d’offre",
+   "it": "prospetto dell’offerta",
+   "frClass": "prospectus d’offre",
+   "itClass": "prospetto dell’offerta"
+  },
+  {
+   "act": "FinfraV-FINMA",
+   "site": "22/2/c",
+   "kind": "inline",
+   "de": "ISIN",
+   "fr": "ISIN",
+   "it": "ISIN",
+   "frClass": "isin",
+   "itClass": "isin"
+  },
+  {
+   "act": "FinfraV-FINMA",
+   "site": "27/1",
+   "kind": "inline",
+   "de": "Offenlegungsstelle",
+   "fr": "instance pour la publicité des participations",
+   "it": "organo per la pubblicità",
+   "frClass": "instance pour la publicité des participations",
+   "itClass": "organo per la pubblicità"
+  },
+  {
+   "act": "FinfraV-FINMA",
+   "site": "31",
+   "kind": "inline",
+   "de": "Grenzwert",
+   "fr": "seuil",
+   "it": "valore soglia",
+   "frClass": "seuil",
+   "itClass": "valore soglia"
+  },
+  {
+   "act": "GwG",
+   "site": "2/2/dquater",
+   "kind": "inline",
+   "de": "DLT-Handelssysteme",
+   "fr": "systèmes de négociation fondés sur la TRD",
+   "it": "sistemi di negoziazione TRD",
+   "frClass": "systèmes de négociation fondés sur la trd",
+   "itClass": "sistemi di negoziazione trd"
+  },
+  {
+   "act": "GwG",
+   "site": "2/2/dter",
+   "kind": "inline",
+   "de": "FINMA",
+   "fr": "FINMA",
+   "it": "FINMA",
+   "frClass": "finma",
+   "itClass": "finma"
+  },
+  {
+   "act": "GwG",
+   "site": "2/1/b",
+   "kind": "inline",
+   "de": "Händlerinnen und Händler",
+   "fr": "négociants",
+   "it": "commercianti",
+   "frClass": "négociants",
+   "itClass": "commercianti"
+  },
+  {
+   "act": "GwG",
+   "site": "2/4/e",
+   "kind": "inline",
+   "de": "KmGK",
+   "fr": "SCmPC",
+   "it": "SAcCol",
+   "frClass": "scmpc",
+   "itClass": "saccol"
+  },
+  {
+   "act": "GwG",
+   "site": "2/4/e",
+   "kind": "inline",
+   "de": "L-QIF",
+   "fr": "L-QIF",
+   "it": "L-QIF",
+   "frClass": "l qif",
+   "itClass": "l qif"
+  },
+  {
+   "act": "GwG",
+   "site": "2/4/e",
+   "kind": "inline",
+   "de": "SICAV",
+   "fr": "SICAV",
+   "it": "SICAV",
+   "frClass": "sicav",
+   "itClass": "sicav"
+  },
+  {
+   "act": "GwG",
+   "site": "2/3/c",
+   "kind": "inline",
+   "de": "Wertpapiere und Wertrechte",
+   "fr": "papiers-valeurs et droits-valeurs",
+   "it": "cartevalori e diritti valori",
+   "frClass": "papiers valeurs et droits valeurs",
+   "itClass": "cartevalori e diritti valori"
+  },
+  {
+   "act": "GwG",
+   "site": "3/5",
+   "kind": "inline",
+   "de": "BAZG",
+   "fr": "OFDF",
+   "it": "UDSC",
+   "frClass": "ofdf",
+   "itClass": "udsc"
+  },
+  {
+   "act": "GwG",
+   "site": "3/5",
+   "kind": "inline",
+   "de": "EJPD",
+   "fr": "DFJP",
+   "it": "DFGP",
+   "frClass": "dfjp",
+   "itClass": "dfgp"
+  },
+  {
+   "act": "GwG",
+   "site": "3/5",
+   "kind": "inline",
+   "de": "ESBK",
+   "fr": "CFMJ",
+   "it": "CFCG",
+   "frClass": "cfmj",
+   "itClass": "cfcg"
+  },
+  {
+   "act": "GwG",
+   "site": "9/1",
+   "kind": "inline",
+   "de": "Meldestelle",
+   "fr": "bureau de communication",
+   "it": "Ufficio di comunicazione",
+   "frClass": "bureau de communication",
+   "itClass": "ufficio di comunicazione"
+  },
+  {
+   "act": "GwG",
+   "site": "12/bter",
+   "kind": "inline",
+   "de": "Zentralamt",
+   "fr": "bureau central",
+   "it": "Ufficio centrale",
+   "frClass": "bureau central",
+   "itClass": "ufficio centrale"
+  },
+  {
+   "act": "GwG",
+   "site": "18a/1",
+   "kind": "inline",
+   "de": "GwG-Kontrollen",
+   "fr": "contrôles LBA",
+   "it": "controlli LRD",
+   "frClass": "contrôles lba",
+   "itClass": "controlli lrd"
+  },
+  {
+   "act": "GwG",
+   "site": "22a/1",
+   "kind": "inline",
+   "de": "EFD",
+   "fr": "DFF",
+   "it": "DFF",
+   "frClass": "dff",
+   "itClass": "dff"
+  },
+  {
+   "act": "GwG",
+   "site": "29/1/e",
+   "kind": "inline",
+   "de": "BJ",
+   "fr": "OFJ",
+   "it": "UFG",
+   "frClass": "ofj",
+   "itClass": "ufg"
+  },
+  {
+   "act": "GwG",
+   "site": "29/1bis",
+   "kind": "inline",
+   "de": "SECO",
+   "fr": "SECO",
+   "it": "SECO",
+   "frClass": "seco",
+   "itClass": "seco"
+  },
+  {
+   "act": "GwG",
+   "site": "41a",
+   "kind": "inline",
+   "de": "FATF",
+   "fr": "GAFI",
+   "it": "GAFI",
+   "frClass": "gafi",
+   "itClass": "gafi"
+  },
+  {
+   "act": "GwV",
+   "site": "1/c",
+   "kind": "inline",
+   "de": "SRO",
+   "fr": "OAR",
+   "it": "OAD",
+   "frClass": "oar",
+   "itClass": "oad"
+  },
+  {
+   "act": "GwV",
+   "site": "6/3/b",
+   "kind": "inline",
+   "de": "Holdinggesellschaften",
+   "fr": "sociétés holding",
+   "it": "società holding",
+   "frClass": "sociétés holding",
+   "itClass": "società holding"
+  },
+  {
+   "act": "GwV",
+   "site": "12b/1/a",
+   "kind": "inline",
+   "de": "Meldestelle",
+   "fr": "bureau de communication",
+   "it": "Ufficio di comunicazione",
+   "frClass": "bureau de communication",
+   "itClass": "ufficio di comunicazione"
+  },
+  {
+   "act": "GwV-FINMA",
+   "site": "2/c",
+   "kind": "article",
+   "de": "Geld- und Wertübertragung",
+   "fr": "transmission de fonds et de valeurs",
+   "it": "trasferimento di denaro e di valori",
+   "frClass": "transmission de fonds et de valeurs",
+   "itClass": "trasferimento di denaro e di valori"
+  },
+  {
+   "act": "GwV-FINMA",
+   "site": "2/a/2",
+   "kind": "inline",
+   "de": "Holding- und Subholdinggesellschaften",
+   "fr": "sociétés holding et sociétés sous-holding",
+   "it": "società holding o sub-holding",
+   "frClass": "sociétés holding et sociétés sous holding",
+   "itClass": "società holding o sub holding"
+  },
+  {
+   "act": "GwV-FINMA",
+   "site": "2/g",
+   "kind": "article",
+   "de": "KAG-Investmentgesellschaften",
+   "fr": "sociétés d’investissement au sens de la LPCC",
+   "it": "società di investimento ai sensi della LICol",
+   "frClass": "sociétés d’investissement au sens de la lpcc",
+   "itClass": "società di investimento ai sensi della licol"
+  },
+  {
+   "act": "GwV-FINMA",
+   "site": "2/g",
+   "kind": "inline",
+   "de": "KGK",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "GwV-FINMA",
+   "site": "2/b",
+   "kind": "article",
+   "de": "Kassageschäfte",
+   "fr": "opération de caisse",
+   "it": "operazioni di cassa",
+   "frClass": "opération de caisse",
+   "itClass": "operazioni di cassa"
+  },
+  {
+   "act": "GwV-FINMA",
+   "site": "2/f",
+   "kind": "article",
+   "de": "Kontrollinhaberin oder -inhaber",
+   "fr": "détenteur du contrôle",
+   "it": "detentori del controllo",
+   "frClass": "détenteur du contrôle",
+   "itClass": "detentori del controllo"
+  },
+  {
+   "act": "GwV-FINMA",
+   "site": "2/g",
+   "kind": "inline",
+   "de": "SICAF",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "GwV-FINMA",
+   "site": "2/g",
+   "kind": "inline",
+   "de": "SICAV",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "GwV-FINMA",
+   "site": "2/a",
+   "kind": "article",
+   "de": "Sitzgesellschaften",
+   "fr": "sociétés de domicile",
+   "it": "società di sede",
+   "frClass": "sociétés de domicile",
+   "itClass": "società di sede"
+  },
+  {
+   "act": "GwV-FINMA",
+   "site": "2/h",
+   "kind": "article",
+   "de": "Verwalter von Kollektivvermögen",
+   "fr": "gestionnaires de fortune collective",
+   "it": "gestori di patrimoni collettivi",
+   "frClass": "gestionnaires de fortune collective",
+   "itClass": "gestori di patrimoni collettivi"
+  },
+  {
+   "act": "GwV-FINMA",
+   "site": "13/2/a",
+   "kind": "inline",
+   "de": "FATF",
+   "fr": "GAFI",
+   "it": "GAFI",
+   "frClass": "gafi",
+   "itClass": "gafi"
+  },
+  {
+   "act": "GwV-FINMA",
+   "site": "35",
+   "kind": "inline",
+   "de": "VSB 20",
+   "fr": "CDB 20",
+   "it": "CDB 20",
+   "frClass": "cdb 20",
+   "itClass": "cdb 20"
+  },
+  {
+   "act": "HBEV-FINMA",
+   "site": "2/4",
+   "kind": "inline",
+   "de": "RBC",
+   "fr": "RBC",
+   "it": "RBC",
+   "frClass": "rbc",
+   "itClass": "rbc"
+  },
+  {
+   "act": "HBEV-FINMA",
+   "site": "10/c",
+   "kind": "inline",
+   "de": "Handelsdesks",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "HBEV-FINMA",
+   "site": "22/4",
+   "kind": "inline",
+   "de": "Nth-to-Default-Kreditderivate",
+   "fr": "dérivés de crédit Nth to default",
+   "it": "",
+   "frClass": "dérivés de crédit nth to default"
+  },
+  {
+   "act": "HBEV-FINMA",
+   "site": "28",
+   "kind": "inline",
+   "de": "Agio",
+   "fr": "agio",
+   "it": "aggio",
+   "frClass": "agio",
+   "itClass": "aggio"
+  },
+  {
+   "act": "HBEV-FINMA",
+   "site": "32",
+   "kind": "inline",
+   "de": "Special Purpose Entity",
+   "fr": "special purpose entity",
+   "it": "«special purpose entity»",
+   "frClass": "special purpose entity",
+   "itClass": "special purpose entity"
+  },
+  {
+   "act": "HBEV-FINMA",
+   "site": "39/1",
+   "kind": "inline",
+   "de": "SA‑BIZ",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "HBEV-FINMA",
+   "site": "40/2",
+   "kind": "inline",
+   "de": "IFRS 9",
+   "fr": "IFRS 9",
+   "it": "IFRS 9",
+   "frClass": "ifrs 9",
+   "itClass": "ifrs 9"
+  },
+  {
+   "act": "HBEV-FINMA",
+   "site": "41/2",
+   "kind": "inline",
+   "de": "CRE",
+   "fr": "CRE",
+   "it": "CRE",
+   "frClass": "cre",
+   "itClass": "cre"
+  },
+  {
+   "act": "HBEV-FINMA",
+   "site": "47/1",
+   "kind": "inline",
+   "de": "Defined Benefit Pension Fund Assets",
+   "fr": "defined benefit pension fund assets",
+   "it": "«defined benefit pension fund assets»",
+   "frClass": "defined benefit pension fund assets",
+   "itClass": "defined benefit pension fund assets"
+  },
+  {
+   "act": "HBEV-FINMA",
+   "site": "52/e",
+   "kind": "inline",
+   "de": "Cash Flow Hedges",
+   "fr": "cash flow hedges",
+   "it": "«cash flow hedges»",
+   "frClass": "cash flow hedges",
+   "itClass": "cash flow hedges"
+  },
+  {
+   "act": "HBEV-FINMA",
+   "site": "53",
+   "kind": "inline",
+   "de": "US-GAAP-Standard",
+   "fr": "US GAAP",
+   "it": "standard US GAAP",
+   "frClass": "us gaap",
+   "itClass": "standard us gaap"
+  },
+  {
+   "act": "InsV-FINMA",
+   "site": "1",
+   "kind": "inline",
+   "de": "Insolvenzverfahren",
+   "fr": "procédure d’insolvabilité",
+   "it": "procedura di insolvenza",
+   "frClass": "procédure d’insolvabilité",
+   "itClass": "procedura di insolvenza"
+  },
+  {
+   "act": "InsV-FINMA",
+   "site": "2/1/f",
+   "kind": "inline",
+   "de": "KmGK",
+   "fr": "SCmPC",
+   "it": "SAcCOL",
+   "frClass": "scmpc",
+   "itClass": "saccol"
+  },
+  {
+   "act": "InsV-FINMA",
+   "site": "2/1/g",
+   "kind": "inline",
+   "de": "SICAF",
+   "fr": "SICAF",
+   "it": "SICAF",
+   "frClass": "sicaf",
+   "itClass": "sicaf"
+  },
+  {
+   "act": "InsV-FINMA",
+   "site": "2/1/e",
+   "kind": "inline",
+   "de": "SICAV",
+   "fr": "SICAV",
+   "it": "SICAV",
+   "frClass": "sicav",
+   "itClass": "sicav"
+  },
+  {
+   "act": "InsV-FINMA",
+   "site": "5/1",
+   "kind": "inline",
+   "de": "Insolvenzort",
+   "fr": "for en cas d’insolvabilité",
+   "it": "foro dell’insolvenza",
+   "frClass": "for en cas d’insolvabilité",
+   "itClass": "foro dell’insolvenza"
+  },
+  {
+   "act": "InsV-FINMA",
+   "site": "47/1/g",
+   "kind": "inline",
+   "de": "Master Agreements",
+   "fr": "master agreements",
+   "it": "master agreements",
+   "frClass": "master agreements",
+   "itClass": "master agreements"
+  },
+  {
+   "act": "InsV-FINMA",
+   "site": "47/1/c",
+   "kind": "inline",
+   "de": "Terminkontrakte",
+   "fr": "contrats à terme",
+   "it": "contratti a termine",
+   "frClass": "contrats à terme",
+   "itClass": "contratti a termine"
+  },
+  {
+   "act": "KAG",
+   "site": "2/2/e",
+   "kind": "inline",
+   "de": "Holdinggesellschaften",
+   "fr": "holdings",
+   "it": "società holding",
+   "frClass": "holdings",
+   "itClass": "società holding"
+  },
+  {
+   "act": "KAG",
+   "site": "7/3",
+   "kind": "inline",
+   "de": "Einanlegerfonds",
+   "fr": "fonds à investisseur unique",
+   "it": "fondi a investitore unico",
+   "frClass": "fonds à investisseur unique",
+   "itClass": "fondi a investitore unico"
+  },
+  {
+   "act": "KAG",
+   "site": "7/4",
+   "kind": "inline",
+   "de": "FINMA",
+   "fr": "FINMA",
+   "it": "FINMA",
+   "frClass": "finma",
+   "itClass": "finma"
+  },
+  {
+   "act": "KAG",
+   "site": "7/4",
+   "kind": "inline",
+   "de": "SICAV",
+   "fr": "SICAV",
+   "it": "SICAV",
+   "frClass": "sicav",
+   "itClass": "sicav"
+  },
+  {
+   "act": "KAG",
+   "site": "8/3",
+   "kind": "inline",
+   "de": "Fondsvertrag",
+   "fr": "contrat de fonds de placement",
+   "it": "contratto del fondo",
+   "frClass": "contrat de fonds de placement",
+   "itClass": "contratto del fondo"
+  },
+  {
+   "act": "KAG",
+   "site": "13/2bis",
+   "kind": "inline",
+   "de": "L-QIF",
+   "fr": "L-QIF",
+   "it": "L-QIF",
+   "frClass": "l qif",
+   "itClass": "l qif"
+  },
+  {
+   "act": "KAG",
+   "site": "25/1",
+   "kind": "inline",
+   "de": "Anlagefonds",
+   "fr": "fonds de placement",
+   "it": "fondo di investimento",
+   "frClass": "fonds de placement",
+   "itClass": "fondo di investimento"
+  },
+  {
+   "act": "KAG",
+   "site": "54/1",
+   "kind": "inline",
+   "de": "Wertrechte",
+   "fr": "droits-valeurs",
+   "it": "diritti valori",
+   "frClass": "droits valeurs",
+   "itClass": "diritti valori"
+  },
+  {
+   "act": "KAG",
+   "site": "69/1",
+   "kind": "inline",
+   "de": "Commodities",
+   "fr": "commodities",
+   "it": "commodities",
+   "frClass": "commodities",
+   "itClass": "commodities"
+  },
+  {
+   "act": "KAG",
+   "site": "89/1/h",
+   "kind": "inline",
+   "de": "Benchmark",
+   "fr": "",
+   "it": "benchmark",
+   "itClass": "benchmark"
+  },
+  {
+   "act": "KAG",
+   "site": "89/1/c",
+   "kind": "inline",
+   "de": "Nettoinventarwert",
+   "fr": "valeur nette d’inventaire",
+   "it": "valore netto di inventario",
+   "frClass": "valeur nette d’inventaire",
+   "itClass": "valore netto di inventario"
+  },
+  {
+   "act": "KAG",
+   "site": "89/1/h",
+   "kind": "inline",
+   "de": "Performance",
+   "fr": "",
+   "it": "performance",
+   "itClass": "performance"
+  },
+  {
+   "act": "KAG",
+   "site": "92",
+   "kind": "inline",
+   "de": "Umbrella-Fonds",
+   "fr": "fonds ombrelle",
+   "it": "Umbrella-Funds",
+   "frClass": "fonds ombrelle",
+   "itClass": "umbrella funds"
+  },
+  {
+   "act": "KAG",
+   "site": "98/1",
+   "kind": "inline",
+   "de": "KmGK",
+   "fr": "",
+   "it": "SAcCol",
+   "itClass": "saccol"
+  },
+  {
+   "act": "KAG",
+   "site": "98/1",
+   "kind": "inline",
+   "de": "Kommanditärinnen und Kommanditäre",
+   "fr": "",
+   "it": "accomandanti",
+   "itClass": "accomandanti"
+  },
+  {
+   "act": "KAG",
+   "site": "98/1",
+   "kind": "inline",
+   "de": "Komplementär",
+   "fr": "",
+   "it": "accomandatario",
+   "itClass": "accomandatario"
+  },
+  {
+   "act": "KAG",
+   "site": "102/1/d",
+   "kind": "inline",
+   "de": "Kapitalband",
+   "fr": "marge de fluctuation du capital",
+   "it": "",
+   "frClass": "marge de fluctuation du capital"
+  },
+  {
+   "act": "KAG",
+   "site": "111/1",
+   "kind": "inline",
+   "de": "SICAF",
+   "fr": "SICAF",
+   "it": "SICAF",
+   "frClass": "sicaf",
+   "itClass": "sicaf"
+  },
+  {
+   "act": "KAG",
+   "site": "118f/1",
+   "kind": "inline",
+   "de": "EFD",
+   "fr": "DFF",
+   "it": "DFF",
+   "frClass": "dff",
+   "itClass": "dff"
+  },
+  {
+   "act": "KKV",
+   "site": "5/4",
+   "kind": "inline",
+   "de": "Einanlegerfonds",
+   "fr": "fonds à investisseur unique",
+   "it": "fondi a investitore unico",
+   "frClass": "fonds à investisseur unique",
+   "itClass": "fondi a investitore unico"
+  },
+  {
+   "act": "KKV",
+   "site": "5/6",
+   "kind": "inline",
+   "de": "KmGK",
+   "fr": "SCmPC",
+   "it": "SAcCol",
+   "frClass": "scmpc",
+   "itClass": "saccol"
+  },
+  {
+   "act": "KKV",
+   "site": "5/6",
+   "kind": "inline",
+   "de": "SICAF",
+   "fr": "SICAF",
+   "it": "SICAF",
+   "frClass": "sicaf",
+   "itClass": "sicaf"
+  },
+  {
+   "act": "KKV",
+   "site": "5/6",
+   "kind": "inline",
+   "de": "SICAV",
+   "fr": "SICAV",
+   "it": "SICAV",
+   "frClass": "sicav",
+   "itClass": "sicav"
+  },
+  {
+   "act": "KKV",
+   "site": "7",
+   "kind": "inline",
+   "de": "FINMA",
+   "fr": "FINMA",
+   "it": "FINMA",
+   "frClass": "finma",
+   "itClass": "finma"
+  },
+  {
+   "act": "KKV",
+   "site": "12a/1",
+   "kind": "inline",
+   "de": "IKS",
+   "fr": "SCI",
+   "it": "",
+   "frClass": "sci"
+  },
+  {
+   "act": "KKV",
+   "site": "12a/3",
+   "kind": "inline",
+   "de": "Portfoliomanagement",
+   "fr": "gestion de portefeuille",
+   "it": "gestione del portafoglio",
+   "frClass": "gestion de portefeuille",
+   "itClass": "gestione del portafoglio"
+  },
+  {
+   "act": "KKV",
+   "site": "33/1",
+   "kind": "inline",
+   "de": "Handel und Abwicklung",
+   "fr": "négoce et règlement",
+   "it": "commercio e svolgimento delle operazioni",
+   "frClass": "négoce et règlement",
+   "itClass": "commercio e svolgimento delle operazioni"
+  },
+  {
+   "act": "KKV",
+   "site": "33/1",
+   "kind": "inline",
+   "de": "Vermögensverwaltung",
+   "fr": "gestion de fortune",
+   "it": "gestione patrimoniale",
+   "frClass": "gestion de fortune",
+   "itClass": "gestione patrimoniale"
+  },
+  {
+   "act": "KKV",
+   "site": "34/2",
+   "kind": "inline",
+   "de": "Performance Fee",
+   "fr": "performance fee",
+   "it": "performance fee",
+   "frClass": "performance fee",
+   "itClass": "performance fee"
+  },
+  {
+   "act": "KKV",
+   "site": "35/1",
+   "kind": "inline",
+   "de": "Lancierung",
+   "fr": "lancement",
+   "it": "lancio",
+   "frClass": "lancement",
+   "itClass": "lancio"
+  },
+  {
+   "act": "KKV",
+   "site": "36/2",
+   "kind": "inline",
+   "de": "L‑QIF",
+   "fr": "L‑QIF",
+   "it": "L-QIF",
+   "frClass": "l qif",
+   "itClass": "l qif"
+  },
+  {
+   "act": "KKV",
+   "site": "37/2/o",
+   "kind": "inline",
+   "de": "Legal Entity Identifier",
+   "fr": "Legal Entity Identifier",
+   "it": "Legal Entity Identifier",
+   "frClass": "legal entity identifier",
+   "itClass": "legal entity identifier"
+  },
+  {
+   "act": "KKV",
+   "site": "72/2",
+   "kind": "inline",
+   "de": "OTC-Geschäften",
+   "fr": "opérations OTC",
+   "it": "operazioni OTC",
+   "frClass": "opérations otc",
+   "itClass": "operazioni otc"
+  },
+  {
+   "act": "KKV",
+   "site": "73a/1",
+   "kind": "inline",
+   "de": "Master-Fonds",
+   "fr": "fonds maître",
+   "it": "fondo master",
+   "frClass": "fonds maître",
+   "itClass": "fondo master"
+  },
+  {
+   "act": "KKV",
+   "site": "74/2/f",
+   "kind": "inline",
+   "de": "OECD",
+   "fr": "OCDE",
+   "it": "OCSE",
+   "frClass": "ocde",
+   "itClass": "ocse"
+  },
+  {
+   "act": "KKV",
+   "site": "76/5/f",
+   "kind": "inline",
+   "de": "Cash Collateral",
+   "fr": "cash collateral",
+   "it": "cash collateral",
+   "frClass": "cash collateral",
+   "itClass": "cash collateral"
+  },
+  {
+   "act": "KKV",
+   "site": "76/5/e",
+   "kind": "inline",
+   "de": "Revenue Split",
+   "fr": "revenue split",
+   "it": "revenue split",
+   "frClass": "revenue split",
+   "itClass": "revenue split"
+  },
+  {
+   "act": "KKV",
+   "site": "77/4",
+   "kind": "inline",
+   "de": "Reverse Repo",
+   "fr": "Reverse Repo",
+   "it": "reverse repo",
+   "frClass": "reverse repo",
+   "itClass": "reverse repo"
+  },
+  {
+   "act": "KKV",
+   "site": "82/1/a",
+   "kind": "inline",
+   "de": "Indexfonds",
+   "fr": "fonds indiciel",
+   "it": "indice del fondo",
+   "frClass": "fonds indiciel",
+   "itClass": "indice del fondo"
+  },
+  {
+   "act": "KKV",
+   "site": "102/1",
+   "kind": "inline",
+   "de": "Warnklausel",
+   "fr": "clause de mise en garde",
+   "it": "clausola d’avvertimento",
+   "frClass": "clause de mise en garde",
+   "itClass": "clausola d’avvertimento"
+  },
+  {
+   "act": "KKV",
+   "site": "106/1",
+   "kind": "inline",
+   "de": "ETF",
+   "fr": "ETF",
+   "it": "ETF",
+   "frClass": "etf",
+   "itClass": "etf"
+  },
+  {
+   "act": "KKV",
+   "site": "109/5",
+   "kind": "inline",
+   "de": "Gating",
+   "fr": "gating",
+   "it": "gating",
+   "frClass": "gating",
+   "itClass": "gating"
+  },
+  {
+   "act": "KKV",
+   "site": "110a/1",
+   "kind": "inline",
+   "de": "Side Pockets",
+   "fr": "side pockets",
+   "it": "side pocket",
+   "frClass": "side pockets",
+   "itClass": "side pocket"
+  },
+  {
+   "act": "KKV",
+   "site": "126a/2",
+   "kind": "inline",
+   "de": "EFD",
+   "fr": "DFF",
+   "it": "DFF",
+   "frClass": "dff",
+   "itClass": "dff"
+  },
+  {
+   "act": "KKV",
+   "site": "126b/3/f",
+   "kind": "inline",
+   "de": "TER",
+   "fr": "TER",
+   "it": "TER",
+   "frClass": "ter",
+   "itClass": "ter"
+  },
+  {
+   "act": "KKV",
+   "site": "126r",
+   "kind": "inline",
+   "de": "Zielfonds",
+   "fr": "fonds cibles",
+   "it": "fondi strategici",
+   "frClass": "fonds cibles",
+   "itClass": "fondi strategici"
+  },
+  {
+   "act": "KKV",
+   "site": "126s/1",
+   "kind": "inline",
+   "de": "L‑QIF-Master-Fonds",
+   "fr": "fonds L‑QIF maître",
+   "it": "fondo master L-QIF",
+   "frClass": "fonds l qif maître",
+   "itClass": "fondo master l qif"
+  },
+  {
+   "act": "KKV-FINMA",
+   "site": "1",
+   "kind": "inline",
+   "de": "SICAV",
+   "fr": "",
+   "it": "SICAV",
+   "itClass": "sicav"
+  },
+  {
+   "act": "KKV-FINMA",
+   "site": "10/b",
+   "kind": "inline",
+   "de": "Pensionsgeber",
+   "fr": "",
+   "it": "cedente",
+   "itClass": "cedente"
+  },
+  {
+   "act": "KKV-FINMA",
+   "site": "10/a",
+   "kind": "article",
+   "de": "Pensionsgeschäft",
+   "fr": "opérations de pension",
+   "it": "operazioni pensionistiche (pronti contro termine)",
+   "frClass": "opérations de pension",
+   "itClass": "operazioni pensionistiche (pronti contro termine)"
+  },
+  {
+   "act": "KKV-FINMA",
+   "site": "10/b",
+   "kind": "inline",
+   "de": "Pensionsnehmer",
+   "fr": "",
+   "it": "cessionario",
+   "itClass": "cessionario"
+  },
+  {
+   "act": "KKV-FINMA",
+   "site": "10/b",
+   "kind": "article",
+   "de": "Repo",
+   "fr": "mise en pension (repo)",
+   "it": "repo",
+   "frClass": "mise en pension (repo)",
+   "itClass": "repo"
+  },
+  {
+   "act": "KKV-FINMA",
+   "site": "10/d",
+   "kind": "article",
+   "de": "Repo-Zins",
+   "fr": "intérêt-repo",
+   "it": "",
+   "frClass": "intérêt repo"
+  },
+  {
+   "act": "KKV-FINMA",
+   "site": "10/c",
+   "kind": "article",
+   "de": "Reverse Repo",
+   "fr": "prise en pension (reverse repo)",
+   "it": "reverse repo",
+   "frClass": "reverse repo",
+   "itClass": "reverse repo"
+  },
+  {
+   "act": "KKV-FINMA",
+   "site": "23/j",
+   "kind": "article",
+   "de": "Brutto-Gesamtengagement aus Derivaten",
+   "fr": "engagement total brut de dérivés",
+   "it": "somma lorda degli impegni da operazioni con strumenti derivati",
+   "frClass": "engagement total brut de dérivés",
+   "itClass": "somma lorda degli impegni da operazioni con strumenti derivati"
+  },
+  {
+   "act": "KKV-FINMA",
+   "site": "23/a/2",
+   "kind": "inline",
+   "de": "CDS",
+   "fr": "CDS",
+   "it": "CDS",
+   "frClass": "cds",
+   "itClass": "cds"
+  },
+  {
+   "act": "KKV-FINMA",
+   "site": "23/a/4",
+   "kind": "inline",
+   "de": "Future oder Forward",
+   "fr": "future ou forward",
+   "it": "«future» o «forward»",
+   "frClass": "future ou forward",
+   "itClass": "future o forward"
+  },
+  {
+   "act": "KKV-FINMA",
+   "site": "23/i",
+   "kind": "article",
+   "de": "Gesamtengagement",
+   "fr": "engagement total",
+   "it": "somma degli impegni",
+   "frClass": "engagement total",
+   "itClass": "somma degli impegni"
+  },
+  {
+   "act": "KKV-FINMA",
+   "site": "23/l",
+   "kind": "article",
+   "de": "Hebelwirkung",
+   "fr": "effet de levier",
+   "it": "effetto leva",
+   "frClass": "effet de levier",
+   "itClass": "effetto leva"
+  },
+  {
+   "act": "KKV-FINMA",
+   "site": "23/e",
+   "kind": "article",
+   "de": "Kontraktgrösse",
+   "fr": "taille du contrat",
+   "it": "entità del contratto",
+   "frClass": "taille du contrat",
+   "itClass": "entità del contratto"
+  },
+  {
+   "act": "KKV-FINMA",
+   "site": "23/k",
+   "kind": "article",
+   "de": "Netto-Gesamtengagement aus Derivaten",
+   "fr": "engagement total net de dérivés",
+   "it": "somma netta degli impegni da operazioni con strumenti derivati",
+   "frClass": "engagement total net de dérivés",
+   "itClass": "somma netta degli impegni da operazioni con strumenti derivati"
+  },
+  {
+   "act": "KKV-FINMA",
+   "site": "23/g",
+   "kind": "article",
+   "de": "OTC (over-the-counter)",
+   "fr": "OTC (over-the-counter)",
+   "it": "",
+   "frClass": "otc (over the counter)"
+  },
+  {
+   "act": "KKV-FINMA",
+   "site": "29/2",
+   "kind": "inline",
+   "de": "OTC-Geschäfte",
+   "fr": "opérations OTC",
+   "it": "operazioni OTC",
+   "frClass": "opérations otc",
+   "itClass": "operazioni otc"
+  },
+  {
+   "act": "KKV-FINMA",
+   "site": "35/4/a",
+   "kind": "inline",
+   "de": "Total Return Swaps",
+   "fr": "total return swaps",
+   "it": "«total return swap»",
+   "frClass": "total return swaps",
+   "itClass": "total return swap"
+  },
+  {
+   "act": "KKV-FINMA",
+   "site": "36/2",
+   "kind": "inline",
+   "de": "Hedging",
+   "fr": "hedging",
+   "it": "«hedging»",
+   "frClass": "hedging",
+   "itClass": "hedging"
+  },
+  {
+   "act": "KKV-FINMA",
+   "site": "36/1",
+   "kind": "inline",
+   "de": "Netting",
+   "fr": "netting",
+   "it": "«netting»",
+   "frClass": "netting",
+   "itClass": "netting"
+  },
+  {
+   "act": "KKV-FINMA",
+   "site": "38/1",
+   "kind": "inline",
+   "de": "VaR",
+   "fr": "VaR",
+   "it": "VaR",
+   "frClass": "var",
+   "itClass": "var"
+  },
+  {
+   "act": "KKV-FINMA",
+   "site": "41/1",
+   "kind": "inline",
+   "de": "Backtesting",
+   "fr": "backtesting",
+   "it": "«backtesting»",
+   "frClass": "backtesting",
+   "itClass": "backtesting"
+  },
+  {
+   "act": "KKV-FINMA",
+   "site": "42/1",
+   "kind": "inline",
+   "de": "Stresstest",
+   "fr": "simulation de crise",
+   "it": "«stress test»",
+   "frClass": "simulation de crise",
+   "itClass": "stress test"
+  },
+  {
+   "act": "KKV-FINMA",
+   "site": "48/2",
+   "kind": "inline",
+   "de": "Nettingvertrag",
+   "fr": "contrat de netting",
+   "it": "«netting»",
+   "frClass": "contrat de netting",
+   "itClass": "netting"
+  },
+  {
+   "act": "KKV-FINMA",
+   "site": "66a/1/c",
+   "kind": "inline",
+   "de": "Gating",
+   "fr": "gating",
+   "it": "gating",
+   "frClass": "gating",
+   "itClass": "gating"
+  },
+  {
+   "act": "KKV-FINMA",
+   "site": "72",
+   "kind": "inline",
+   "de": "Portfoliomanagement",
+   "fr": "gestion de portefeuille",
+   "it": "gestione del portafoglio",
+   "frClass": "gestion de portefeuille",
+   "itClass": "gestione del portafoglio"
+  },
+  {
+   "act": "KKV-FINMA",
+   "site": "113/a",
+   "kind": "inline",
+   "de": "Aufsichtsprüfung",
+   "fr": "audit prudentiel",
+   "it": "verifica prudenziale",
+   "frClass": "audit prudentiel",
+   "itClass": "verifica prudenziale"
+  },
+  {
+   "act": "KKV-FINMA",
+   "site": "113/b",
+   "kind": "inline",
+   "de": "Rechnungsprüfung",
+   "fr": "révision des comptes annuels",
+   "it": "verifica dei conti annuali",
+   "frClass": "révision des comptes",
+   "itClass": "verifica dei conti"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "2/f",
+   "kind": "article",
+   "de": "CVA-Risiko",
+   "fr": "risque de CVA",
+   "it": "rischio CVA",
+   "frClass": "risque de cva",
+   "itClass": "rischio cva"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "2/b",
+   "kind": "article",
+   "de": "Darlehensgeschäfte mit Effekten",
+   "fr": "opérations de prêt de valeurs mobilières",
+   "it": "operazioni di prestito di valori mobiliari",
+   "frClass": "opérations de prêt de valeurs mobilières",
+   "itClass": "operazioni di prestito di valori mobiliari"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "2/d",
+   "kind": "article",
+   "de": "Derivatgeschäfte mit Margenausgleich",
+   "fr": "opérations sur dérivés avec compensation des marges",
+   "it": "operazioni in derivati con compensazione dei margini",
+   "frClass": "opérations sur dérivés avec compensation des marges",
+   "itClass": "operazioni in derivati con compensazione dei margini"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "2/e",
+   "kind": "article",
+   "de": "Geschäfte mit langer Abwicklungsdauer",
+   "fr": "opérations à durée de règlement longue",
+   "it": "operazioni con una liquidazione di lunga durata",
+   "frClass": "opérations à durée de règlement longue",
+   "itClass": "operazioni con una liquidazione di lunga durata"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "2/d",
+   "kind": "inline",
+   "de": "Margin Agreement",
+   "fr": "margin agreement",
+   "it": "«margin agreement»",
+   "frClass": "margin agreement",
+   "itClass": "margin agreement"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "2/b",
+   "kind": "inline",
+   "de": "Margin Lending",
+   "fr": "margin lending",
+   "it": "«margin lending»",
+   "frClass": "margin lending",
+   "itClass": "margin lending"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "2/c",
+   "kind": "article",
+   "de": "Repo- und repoähnliche Geschäfte mit Effekten",
+   "fr": "",
+   "it": "operazioni pronti contro termine e operazioni analoghe con valori mobiliari",
+   "itClass": "operazioni pronti contro termine e operazioni analoghe con valori mobiliari"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "2/c",
+   "kind": "inline",
+   "de": "Repurchase- und Reverse-Repurchase-Agreements",
+   "fr": "repurchase- et reverse-repurchase-agreements",
+   "it": "«repurchase and reverse repurchase agreements»",
+   "frClass": "repurchase et reverse repurchase agreements",
+   "itClass": "repurchase and reverse repurchase agreements"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "2/a",
+   "kind": "inline",
+   "de": "Securities Financing Transactions",
+   "fr": "securities financing transactions",
+   "it": "«securities financing transactions»",
+   "frClass": "securities financing transactions",
+   "itClass": "securities financing transactions"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "2/c",
+   "kind": "inline",
+   "de": "Securities Lending und Borrowing",
+   "fr": "securities lending and borrowing",
+   "it": "«securities lending» e «borrowing»",
+   "frClass": "securities lending and borrowing",
+   "itClass": "securities lending e borrowing"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "2/a",
+   "kind": "article",
+   "de": "Wertpapierfinanzierungsgeschäfte (Securities Financing Transactions)",
+   "fr": "opérations de financement de titres (securities financing transactions)",
+   "it": "",
+   "frClass": "opérations de financement de titres (securities financing transactions)"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "4/2",
+   "kind": "inline",
+   "de": "Walkaway-Klauseln",
+   "fr": "walk away",
+   "it": "",
+   "frClass": "walk away"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "9/4/b",
+   "kind": "inline",
+   "de": "Independent Amount",
+   "fr": "independent amount",
+   "it": "«independent amount»",
+   "frClass": "independent amount",
+   "itClass": "independent amount"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "9/4/a",
+   "kind": "inline",
+   "de": "Variation Margin",
+   "fr": "variation margin",
+   "it": "«variation margin»",
+   "frClass": "variation margin",
+   "itClass": "variation margin"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "11/1",
+   "kind": "inline",
+   "de": "SEN",
+   "fr": "SEN",
+   "it": "SEN",
+   "frClass": "sen",
+   "itClass": "sen"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "13/1/f",
+   "kind": "inline",
+   "de": "Volatilitätstransaktionen",
+   "fr": "transactions portant sur la volatilité",
+   "it": "transazioni basate sulla volatilità",
+   "frClass": "transactions portant sur la volatilité",
+   "itClass": "transazioni basate sulla volatilità"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "16/3",
+   "kind": "inline",
+   "de": "CDO-Tranchen",
+   "fr": "collateralized debt obligations",
+   "it": "CDO",
+   "frClass": "collateralized debt obligations",
+   "itClass": "cdo"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "18/2/a",
+   "kind": "inline",
+   "de": "Basistransaktionen",
+   "fr": "transactions de base",
+   "it": "transazioni di base",
+   "frClass": "transactions de base",
+   "itClass": "transazioni di base"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "28/2",
+   "kind": "inline",
+   "de": "VSA‑CCR",
+   "fr": "VSA-CCR",
+   "it": "SA-CCR semplificato",
+   "frClass": "vsa ccr",
+   "itClass": "sa ccr semplificato"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "41/1",
+   "kind": "inline",
+   "de": "CRE",
+   "fr": "CRE",
+   "it": "CRE",
+   "frClass": "cre",
+   "itClass": "cre"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "41/1",
+   "kind": "inline",
+   "de": "EPE-Modellansatz",
+   "fr": "EPE",
+   "it": "EPE",
+   "frClass": "epe",
+   "itClass": "epe"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "43/1",
+   "kind": "inline",
+   "de": "VKV",
+   "fr": "ACG",
+   "it": "PCG",
+   "frClass": "acg",
+   "itClass": "pcg"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "44/5",
+   "kind": "inline",
+   "de": "FBA",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "44/1",
+   "kind": "inline",
+   "de": "LTA",
+   "fr": "look-through approach, LTA",
+   "it": "LTA",
+   "frClass": "look through approach",
+   "itClass": "lta"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "44/5",
+   "kind": "inline",
+   "de": "VA",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "46/1",
+   "kind": "inline",
+   "de": "MBA",
+   "fr": "MBA",
+   "it": "MBA",
+   "frClass": "mba",
+   "itClass": "mba"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "56/1",
+   "kind": "inline",
+   "de": "SRP",
+   "fr": "SRP",
+   "it": "SRP",
+   "frClass": "srp",
+   "itClass": "srp"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "64/1",
+   "kind": "inline",
+   "de": "Laufzeitinkongruenz",
+   "fr": "asymétrie d’échéance",
+   "it": "disallineamento delle scadenze",
+   "frClass": "asymétrie d’échéance",
+   "itClass": "disallineamento delle scadenze"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "66/1/b",
+   "kind": "inline",
+   "de": "Roll-off-Risiken",
+   "fr": "risques de roll-off",
+   "it": "rischi di roll-off",
+   "frClass": "risques de roll off",
+   "itClass": "rischi di roll off"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "76/1",
+   "kind": "inline",
+   "de": "Substitutionsansatz",
+   "fr": "approche de substitution",
+   "it": "approccio di sostituzione",
+   "frClass": "approche de substitution",
+   "itClass": "approccio di sostituzione"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "82/3",
+   "kind": "inline",
+   "de": "Basket Rating",
+   "fr": "basket rating",
+   "it": "«basket rating»",
+   "frClass": "basket rating",
+   "itClass": "basket rating"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "87/1/d",
+   "kind": "inline",
+   "de": "OTC-Derivatgeschäften",
+   "fr": "dérivés Over-The-Counter, OTC",
+   "it": "«over-the-counter», OTC",
+   "frClass": "dérivés over the counter, otc",
+   "itClass": "over the counter, otc"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "87/1/c",
+   "kind": "inline",
+   "de": "SA-BIZ",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "96/2",
+   "kind": "inline",
+   "de": "MGN",
+   "fr": "MGN",
+   "it": "MGN",
+   "frClass": "mgn",
+   "itClass": "mgn"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "108/a",
+   "kind": "inline",
+   "de": "Projektfinanzierungsgesellschaft",
+   "fr": "société de financement du projet",
+   "it": "società di finanziamento di progetti",
+   "frClass": "société de financement du projet",
+   "itClass": "società di finanziamento di progetti"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "125/1",
+   "kind": "inline",
+   "de": "KMU",
+   "fr": "PME",
+   "it": "PMI",
+   "frClass": "pme",
+   "itClass": "pmi"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "137",
+   "kind": "inline",
+   "de": "Initial Margin",
+   "fr": "",
+   "it": "«initial margin»",
+   "itClass": "initial margin"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "155/3",
+   "kind": "inline",
+   "de": "BA-CVA",
+   "fr": "BA-CVA",
+   "it": "BA‑CVA",
+   "frClass": "ba cva",
+   "itClass": "ba cva"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "155/3",
+   "kind": "inline",
+   "de": "F-CVA",
+   "fr": "A-CVA",
+   "it": "F-CVA",
+   "frClass": "a cva",
+   "itClass": "f cva"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "155/2",
+   "kind": "inline",
+   "de": "MAR",
+   "fr": "MAR",
+   "it": "MAR",
+   "frClass": "mar",
+   "itClass": "mar"
+  },
+  {
+   "act": "KreV-FINMA",
+   "site": "155/3/b",
+   "kind": "inline",
+   "de": "RBC",
+   "fr": "RBC",
+   "it": "RBC",
+   "frClass": "rbc",
+   "itClass": "rbc"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "2/b",
+   "kind": "article",
+   "de": "Darlehensgeschäfte mit Effekten",
+   "fr": "opérations de prêt de valeurs mobilières",
+   "it": "operazioni di prestito di valori mobiliari",
+   "frClass": "opérations de prêt de valeurs mobilières",
+   "itClass": "operazioni di prestito di valori mobiliari"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "2/e",
+   "kind": "article",
+   "de": "Derivatgeschäfte mit Margenausgleich",
+   "fr": "opérations sur dérivés avec compensation des marges",
+   "it": "operazioni in derivati con compensazione dei margini",
+   "frClass": "opérations sur dérivés avec compensation des marges",
+   "itClass": "operazioni in derivati con compensazione dei margini"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "2/e",
+   "kind": "inline",
+   "de": "Margin Agreement",
+   "fr": "margin agreement",
+   "it": "«margin agreement»",
+   "frClass": "margin agreement",
+   "itClass": "margin agreement"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "2/b",
+   "kind": "inline",
+   "de": "Margin Lending",
+   "fr": "margin lending",
+   "it": "«margin lending»",
+   "frClass": "margin lending",
+   "itClass": "margin lending"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "2/c",
+   "kind": "article",
+   "de": "Repo- und repoähnliche Geschäfte mit Effekten",
+   "fr": "",
+   "it": "operazioni pronti contro termine e operazioni analoghe con valori mobiliari",
+   "itClass": "operazioni pronti contro termine e operazioni analoghe con valori mobiliari"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "2/c",
+   "kind": "inline",
+   "de": "Repurchase- und Reverse-Repurchase-Agreements",
+   "fr": "repurchase- and reverse repurchase agreements",
+   "it": "«repurchase and reverse repurchase agreements»",
+   "frClass": "repurchase and reverse repurchase agreements",
+   "itClass": "repurchase and reverse repurchase agreements"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "2/a",
+   "kind": "inline",
+   "de": "Securities Financing Transactions",
+   "fr": "securities financing transactions",
+   "it": "«securities financing transactions»",
+   "frClass": "securities financing transactions",
+   "itClass": "securities financing transactions"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "2/c",
+   "kind": "inline",
+   "de": "Securities Lending und Borrowing",
+   "fr": "securities lending and borrowing",
+   "it": "«securities lending and borrowing»",
+   "frClass": "securities lending and borrowing",
+   "itClass": "securities lending and borrowing"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "2/a",
+   "kind": "article",
+   "de": "Wertpapierfinanzierungsgeschäfte (Securities Financing Transactions)",
+   "fr": "opérations de financement de titres (securities financing transactions)",
+   "it": "",
+   "frClass": "opérations de financement de titres (securities financing transactions)"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "4/2",
+   "kind": "inline",
+   "de": "LEV",
+   "fr": "LEV",
+   "it": "LEV",
+   "frClass": "lev",
+   "itClass": "lev"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "5/c",
+   "kind": "inline",
+   "de": "IFRS 9",
+   "fr": "IFRS 9",
+   "it": "IFRS 9",
+   "frClass": "ifrs 9",
+   "itClass": "ifrs 9"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "7/2/b",
+   "kind": "inline",
+   "de": "Delivery versus Payment",
+   "fr": "delivery versus payment",
+   "it": "«delivery versus payment»",
+   "frClass": "delivery versus payment",
+   "itClass": "delivery versus payment"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "7/1",
+   "kind": "inline",
+   "de": "Trade Date Accounting",
+   "fr": "trade date accounting",
+   "it": "«trade date accounting»",
+   "frClass": "trade date accounting",
+   "itClass": "trade date accounting"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "8/1",
+   "kind": "inline",
+   "de": "Cash Pooling",
+   "fr": "cash pooling",
+   "it": "«cash pooling»",
+   "frClass": "cash pooling",
+   "itClass": "cash pooling"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "9/2/b",
+   "kind": "inline",
+   "de": "Add-on",
+   "fr": "add-on",
+   "it": "«add-on»",
+   "frClass": "add on",
+   "itClass": "add on"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "11/2",
+   "kind": "inline",
+   "de": "EPE-Modellansatz",
+   "fr": "expected positive exposure, approche des modèles EPE",
+   "it": "approccio modello EPE",
+   "frClass": "epe",
+   "itClass": "epe"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "11/1",
+   "kind": "inline",
+   "de": "VSA-CCR",
+   "fr": "VSA-CCR",
+   "it": "SA-CCR semplificato",
+   "frClass": "vsa ccr",
+   "itClass": "sa ccr semplificato"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "12/3/e",
+   "kind": "inline",
+   "de": "Credit Support Annex",
+   "fr": "credit support annex",
+   "it": "«credit support annex»",
+   "frClass": "credit support annex",
+   "itClass": "credit support annex"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "12/3/d",
+   "kind": "inline",
+   "de": "Netting-Vereinbarung",
+   "fr": "",
+   "it": "«netting»",
+   "itClass": "netting"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "16/3/a",
+   "kind": "inline",
+   "de": "Reference Obligation",
+   "fr": "reference obligation",
+   "it": "«reference obligation»",
+   "frClass": "reference obligation",
+   "itClass": "reference obligation"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "16/3",
+   "kind": "inline",
+   "de": "Single Name Credit Derivative",
+   "fr": "single name credit derivative",
+   "it": "«single name credit derivative»",
+   "frClass": "single name credit derivative",
+   "itClass": "single name credit derivative"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "18/5",
+   "kind": "inline",
+   "de": "Novation",
+   "fr": "novation",
+   "it": "«novation»",
+   "frClass": "novation",
+   "itClass": "novation"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "19/1",
+   "kind": "inline",
+   "de": "Haircuts",
+   "fr": "haircuts",
+   "it": "«haircuts»",
+   "frClass": "haircuts",
+   "itClass": "haircuts"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "19/4",
+   "kind": "inline",
+   "de": "Triparty Repo Agent",
+   "fr": "triparty repo agent",
+   "it": "",
+   "frClass": "triparty repo agent"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "22/1",
+   "kind": "inline",
+   "de": "CRE",
+   "fr": "CRE",
+   "it": "standard CRE",
+   "frClass": "cre",
+   "itClass": "cre"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "22/4",
+   "kind": "inline",
+   "de": "Settlement Date Accounting",
+   "fr": "settlement date accounting",
+   "it": "«settlement date accounting»",
+   "frClass": "settlement date accounting",
+   "itClass": "settlement date accounting"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "23/1",
+   "kind": "inline",
+   "de": "Business Indicator",
+   "fr": "business indicator",
+   "it": "«business indicator»",
+   "frClass": "business indicator",
+   "itClass": "business indicator"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "23/1",
+   "kind": "inline",
+   "de": "OPE",
+   "fr": "OPE",
+   "it": "OPE",
+   "frClass": "ope",
+   "itClass": "ope"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "25",
+   "kind": "inline",
+   "de": "Services Component",
+   "fr": "services component",
+   "it": "«Services Component»",
+   "frClass": "services component",
+   "itClass": "services component"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "26",
+   "kind": "inline",
+   "de": "Financial Component",
+   "fr": "financial component",
+   "it": "«Financial Component»",
+   "frClass": "financial component",
+   "itClass": "financial component"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "27/1/f",
+   "kind": "inline",
+   "de": "Buchungsdatum",
+   "fr": "date de comptabilisation",
+   "it": "data di contabilizzazione",
+   "frClass": "date de comptabilisation",
+   "itClass": "data di contabilizzazione"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "27/1/d",
+   "kind": "inline",
+   "de": "Eintrittsdatum",
+   "fr": "date d’occurrence",
+   "it": "data di occorrenza",
+   "frClass": "date d’occurrence",
+   "itClass": "data di occorrenza"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "27/1/e",
+   "kind": "inline",
+   "de": "Entdeckungsdatum",
+   "fr": "date de découverte",
+   "it": "data di constatazione",
+   "frClass": "date de découverte",
+   "itClass": "data di constatazione"
+  },
+  {
+   "act": "LROV-FINMA",
+   "site": "27/1",
+   "kind": "inline",
+   "de": "Loss Component",
+   "fr": "loss component",
+   "it": "«Loss Component»",
+   "frClass": "loss component",
+   "itClass": "loss component"
+  },
+  {
+   "act": "LiqV",
+   "site": "6/1",
+   "kind": "inline",
+   "de": "Liquiditätsrisikotoleranz",
+   "fr": "tolérance au risque de liquidité",
+   "it": "tolleranza al rischio di liquidità",
+   "frClass": "tolérance au risque de liquidité",
+   "itClass": "tolleranza al rischio di liquidità"
+  },
+  {
+   "act": "LiqV",
+   "site": "15/2/a",
+   "kind": "inline",
+   "de": "Kategorie 1",
+   "fr": "catégorie 1",
+   "it": "categoria 1",
+   "frClass": "catégorie 1",
+   "itClass": "categoria 1"
+  },
+  {
+   "act": "LiqV",
+   "site": "15/2/b",
+   "kind": "inline",
+   "de": "Kategorien 2a und 2b",
+   "fr": "catégories 2a et 2b",
+   "it": "categorie 2a e 2b",
+   "frClass": "catégories 2a et 2b",
+   "itClass": "categorie 2a e 2b"
+  },
+  {
+   "act": "LiqV",
+   "site": "15a/1/e",
+   "kind": "inline",
+   "de": "SNB",
+   "fr": "BNS",
+   "it": "BNS",
+   "frClass": "bns",
+   "itClass": "bns"
+  },
+  {
+   "act": "LiqV",
+   "site": "15b/5",
+   "kind": "inline",
+   "de": "Aktiva der Kategorie 2b",
+   "fr": "actifs de la catégorie 2b",
+   "it": "attivi della categoria 2b",
+   "frClass": "actifs de la catégorie 2b",
+   "itClass": "attivi della categoria 2b"
+  },
+  {
+   "act": "LiqV",
+   "site": "17c/1",
+   "kind": "inline",
+   "de": "Liquiditätsnachweis",
+   "fr": "justificatif de liquidité",
+   "it": "documentazione sulla liquidità",
+   "frClass": "justificatif de liquidité",
+   "itClass": "documentazione sulla liquidità"
+  },
+  {
+   "act": "LiqV",
+   "site": "17i/3/b",
+   "kind": "inline",
+   "de": "LEV",
+   "fr": "leverage ratio, LEV",
+   "it": "LEV",
+   "frClass": "lev",
+   "itClass": "lev"
+  },
+  {
+   "act": "LiqV",
+   "site": "17m/2",
+   "kind": "inline",
+   "de": "CRE",
+   "fr": "calculation of RWA for credit risk, CRE",
+   "it": "CRE",
+   "frClass": "cre",
+   "itClass": "cre"
+  },
+  {
+   "act": "LiqV",
+   "site": "17q/1",
+   "kind": "inline",
+   "de": "Finanzierungsnachweis",
+   "fr": "justificatif de financement",
+   "it": "documentazione sul finanziamento",
+   "frClass": "justificatif de financement",
+   "itClass": "documentazione sul finanziamento"
+  },
+  {
+   "act": "LiqV",
+   "site": "21/b",
+   "kind": "inline",
+   "de": "Klippenrisiken",
+   "fr": "risques de seuil",
+   "it": "rischi di soglia",
+   "frClass": "risques de seuil",
+   "itClass": "rischi di soglia"
+  },
+  {
+   "act": "MarV-FINMA",
+   "site": "9/2",
+   "kind": "inline",
+   "de": "Cross-Currency-Devisentermingeschäfte",
+   "fr": "cross-currency",
+   "it": "operazioni a termine «cross-currency»",
+   "frClass": "cross currency",
+   "itClass": "operazioni a termine cross currency"
+  },
+  {
+   "act": "MarV-FINMA",
+   "site": "21",
+   "kind": "inline",
+   "de": "MAR",
+   "fr": "MAR",
+   "it": "MAR",
+   "frClass": "mar",
+   "itClass": "mar"
+  },
+  {
+   "act": "MarV-FINMA",
+   "site": "45/4",
+   "kind": "inline",
+   "de": "Cross-Currency-Beziehungen",
+   "fr": "relations monétaires croisées",
+   "it": "relazioni «cross-currency»",
+   "frClass": "relations monétaires croisées",
+   "itClass": "relazioni cross currency"
+  },
+  {
+   "act": "MarV-FINMA",
+   "site": "54/a",
+   "kind": "inline",
+   "de": "CVA-Risiko",
+   "fr": "risque de CVA",
+   "it": "rischio CVA",
+   "frClass": "risque de cva",
+   "itClass": "rischio cva"
+  },
+  {
+   "act": "MarV-FINMA",
+   "site": "54",
+   "kind": "inline",
+   "de": "VKV",
+   "fr": "",
+   "it": "PCG",
+   "itClass": "pcg"
+  },
+  {
+   "act": "MarV-FINMA",
+   "site": "55/2",
+   "kind": "inline",
+   "de": "Bucket 11 – other sector",
+   "fr": "bucket 11 – other sector",
+   "it": "",
+   "frClass": "bucket 11 other sector"
+  },
+  {
+   "act": "MarV-FINMA",
+   "site": "57",
+   "kind": "inline",
+   "de": "Credit quality category – unrated",
+   "fr": "credit quality category – unrated",
+   "it": "«credit quality category – unrated»",
+   "frClass": "credit quality category unrated",
+   "itClass": "credit quality category unrated"
+  },
+  {
+   "act": "MarV-FINMA",
+   "site": "58",
+   "kind": "inline",
+   "de": "SRP",
+   "fr": "SRP",
+   "it": "SRP",
+   "frClass": "srp",
+   "itClass": "srp"
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "1",
+   "kind": "inline",
+   "de": "Corporate Governance",
+   "fr": "corporate governance",
+   "it": "«corporate governance»",
+   "frClass": "corporate governance",
+   "itClass": "corporate governance"
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "7/1",
+   "kind": "inline",
+   "de": "Banken des Kleinbankenregimes",
+   "fr": "établissements du régime des petites banques",
+   "it": "banche del regime per le piccole banche",
+   "frClass": "établissements du régime des petites banques",
+   "itClass": "banche del regime per le piccole banche"
+  },
+  {
+   "act": "OffV-FINMA",
+   "site": "12/5",
+   "kind": "inline",
+   "de": "DIS",
+   "fr": "DIS",
+   "it": "DIS",
+   "frClass": "dis",
+   "itClass": "dis"
+  },
+  {
+   "act": "PDV-FINMA",
+   "site": "1",
+   "kind": "inline",
+   "de": "Personaldaten",
+   "fr": "données du personnel",
+   "it": "dati del personale",
+   "frClass": "données du personnel",
+   "itClass": "dati del personale"
+  },
+  {
+   "act": "PDV-FINMA",
+   "site": "10",
+   "kind": "inline",
+   "de": "Informationssystem E-Rekrutierung",
+   "fr": "système d’information E-Recrutement",
+   "it": "sistema di reclutamento elettronico",
+   "frClass": "système d’information e recrutement",
+   "itClass": "sistema di reclutamento elettronico"
+  },
+  {
+   "act": "PDV-FINMA",
+   "site": "16",
+   "kind": "inline",
+   "de": "Informationssystem E-Personaldossier",
+   "fr": "système d’information E-Dossier personnel",
+   "it": "sistema d’informazione dossier personale elettronico",
+   "frClass": "système d’information e dossier personnel",
+   "itClass": "sistema d’informazione dossier personale elettronico"
+  },
+  {
+   "act": "PfG",
+   "site": "32/2",
+   "kind": "inline",
+   "de": "FINMA",
+   "fr": "FINMA",
+   "it": "FINMA",
+   "frClass": "finma",
+   "itClass": "finma"
+  },
+  {
+   "act": "PfV",
+   "site": "14a/1",
+   "kind": "inline",
+   "de": "SNB",
+   "fr": "BNS",
+   "it": "BNS",
+   "frClass": "bns",
+   "itClass": "bns"
+  },
+  {
+   "act": "PfV",
+   "site": "14b/2",
+   "kind": "inline",
+   "de": "FINMA",
+   "fr": "FINMA",
+   "it": "FINMA",
+   "frClass": "finma",
+   "itClass": "finma"
+  },
+  {
+   "act": "RelV-FINMA",
+   "site": "2/b",
+   "kind": "article",
+   "de": "Aufwände",
+   "fr": "charges",
+   "it": "costi",
+   "frClass": "charges",
+   "itClass": "costi"
+  },
+  {
+   "act": "RelV-FINMA",
+   "site": "2/i",
+   "kind": "article",
+   "de": "Beteiligungen mit bedeutendem Einfluss",
+   "fr": "participations permettant d’exercer une influence significative",
+   "it": "partecipazioni che consentono di esercitare un influsso importante",
+   "frClass": "participations permettant d’exercer une influence significative",
+   "itClass": "partecipazioni che consentono di esercitare un influsso importante"
+  },
+  {
+   "act": "RelV-FINMA",
+   "site": "2/c",
+   "kind": "article",
+   "de": "Erträge",
+   "fr": "produits",
+   "it": "ricavi",
+   "frClass": "produits",
+   "itClass": "ricavi"
+  },
+  {
+   "act": "RelV-FINMA",
+   "site": "2/g",
+   "kind": "article",
+   "de": "Fair Value",
+   "fr": "juste valeur (fair value)",
+   "it": "fair value",
+   "frClass": "juste valeur (fair value)",
+   "itClass": "fair value"
+  },
+  {
+   "act": "RelV-FINMA",
+   "site": "2/e",
+   "kind": "article",
+   "de": "Finanzinstrumente",
+   "fr": "instruments financiers",
+   "it": "strumenti finanziari",
+   "frClass": "instruments financiers",
+   "itClass": "strumenti finanziari"
+  },
+  {
+   "act": "RelV-FINMA",
+   "site": "2/f",
+   "kind": "article",
+   "de": "Handelsgeschäfte",
+   "fr": "opérations de négoce",
+   "it": "attività di negoziazione",
+   "frClass": "opérations de négoce",
+   "itClass": "attività di negoziazione"
+  },
+  {
+   "act": "RelV-FINMA",
+   "site": "2/n",
+   "kind": "article",
+   "de": "Mitarbeiterbeteiligungspläne",
+   "fr": "plans de participation des collaborateurs",
+   "it": "piani di partecipazione dei collaboratori",
+   "frClass": "plans de participation des collaborateurs",
+   "itClass": "piani di partecipazione dei collaboratori"
+  },
+  {
+   "act": "RelV-FINMA",
+   "site": "2/j",
+   "kind": "article",
+   "de": "Netto-Marktwert",
+   "fr": "valeur nette du marché",
+   "it": "valore netto di mercato",
+   "frClass": "valeur nette du marché",
+   "itClass": "valore netto di mercato"
+  },
+  {
+   "act": "RelV-FINMA",
+   "site": "2/k",
+   "kind": "article",
+   "de": "Nutzwert",
+   "fr": "valeur d’usage",
+   "it": "valore di utilizzo",
+   "frClass": "valeur d’usage",
+   "itClass": "valore di utilizzo"
+  },
+  {
+   "act": "RelV-FINMA",
+   "site": "2/a",
+   "kind": "article",
+   "de": "Positionen",
+   "fr": "postes",
+   "it": "poste",
+   "frClass": "postes",
+   "itClass": "poste"
+  },
+  {
+   "act": "RelV-FINMA",
+   "site": "2/m",
+   "kind": "article",
+   "de": "Wertbeeinträchtigung",
+   "fr": "dépréciation de valeur",
+   "it": "riduzione durevole di valore",
+   "frClass": "dépréciation de valeur",
+   "itClass": "riduzione durevole di valore"
+  },
+  {
+   "act": "RelV-FINMA",
+   "site": "3/1/b",
+   "kind": "inline",
+   "de": "FASB",
+   "fr": "FASN",
+   "it": "FASB",
+   "frClass": "fasn",
+   "itClass": "fasb"
+  },
+  {
+   "act": "RelV-FINMA",
+   "site": "3/4/a",
+   "kind": "inline",
+   "de": "Hedge Accounting",
+   "fr": "comptabilité de couverture",
+   "it": "hedge accounting",
+   "frClass": "comptabilité de couverture",
+   "itClass": "hedge accounting"
+  },
+  {
+   "act": "RelV-FINMA",
+   "site": "3/1/a",
+   "kind": "inline",
+   "de": "IASB",
+   "fr": "IASB",
+   "it": "IASB",
+   "frClass": "iasb",
+   "itClass": "iasb"
+  },
+  {
+   "act": "RelV-FINMA",
+   "site": "3/1/a",
+   "kind": "inline",
+   "de": "IFRS",
+   "fr": "IFRS",
+   "it": "IFRS",
+   "frClass": "ifrs",
+   "itClass": "ifrs"
+  },
+  {
+   "act": "RelV-FINMA",
+   "site": "3/1/b",
+   "kind": "inline",
+   "de": "US GAAP",
+   "fr": "US GAAP",
+   "it": "US GAAP",
+   "frClass": "us gaap",
+   "itClass": "us gaap"
+  },
+  {
+   "act": "RelV-FINMA",
+   "site": "11/1",
+   "kind": "inline",
+   "de": "Repurchase- und Reverse Repurchase-Geschäfte",
+   "fr": "repurchase et reverse repurchase",
+   "it": "operazioni repurchase e reverse repurchase",
+   "frClass": "repurchase et reverse repurchase",
+   "itClass": "operazioni repurchase e reverse repurchase"
+  },
+  {
+   "act": "RelV-FINMA",
+   "site": "11/1",
+   "kind": "inline",
+   "de": "Securities Lending und Securities Borrowing",
+   "fr": "securities lending et securities borrowing",
+   "it": "securities lending e securities borrowing",
+   "frClass": "securities lending et securities borrowing",
+   "itClass": "securities lending e securities borrowing"
+  },
+  {
+   "act": "RelV-FINMA",
+   "site": "15/1",
+   "kind": "inline",
+   "de": "Fair-Value-Option",
+   "fr": "option de la juste valeur",
+   "it": "opzione fair value",
+   "frClass": "option de la juste valeur",
+   "itClass": "opzione fair value"
+  },
+  {
+   "act": "RelV-FINMA",
+   "site": "18/1",
+   "kind": "inline",
+   "de": "Host",
+   "fr": "hôte",
+   "it": "host",
+   "frClass": "hôte",
+   "itClass": "host"
+  },
+  {
+   "act": "RelV-FINMA",
+   "site": "25/4/b",
+   "kind": "inline",
+   "de": "IRB-Ansatz",
+   "fr": "internal rating based, IRB",
+   "it": "approccio IRB",
+   "frClass": "internal rating based, irb",
+   "itClass": "approccio irb"
+  },
+  {
+   "act": "RelV-FINMA",
+   "site": "26/1",
+   "kind": "inline",
+   "de": "Non Performing Loans",
+   "fr": "non performing loans",
+   "it": "non performing loans",
+   "frClass": "non performing loans",
+   "itClass": "non performing loans"
+  },
+  {
+   "act": "RelV-FINMA",
+   "site": "26/1/c",
+   "kind": "inline",
+   "de": "Teil-Kapitalrückzahlung",
+   "fr": "remboursement partiel du capital",
+   "it": "rimborso parziale del capitale",
+   "frClass": "remboursement partiel du capital",
+   "itClass": "rimborso parziale del capitale"
+  },
+  {
+   "act": "RelV-FINMA",
+   "site": "32/1/b",
+   "kind": "inline",
+   "de": "Domizilprinzip",
+   "fr": "principe du domicile",
+   "it": "principio della localizzazione",
+   "frClass": "principe du domicile",
+   "itClass": "principio della localizzazione"
+  },
+  {
+   "act": "RelV-FINMA",
+   "site": "32/1/c",
+   "kind": "inline",
+   "de": "Risikodomizil",
+   "fr": "domicile du risque",
+   "it": "localizzazione del rischio",
+   "frClass": "domicile du risque",
+   "itClass": "localizzazione del rischio"
+  },
+  {
+   "act": "RelV-FINMA",
+   "site": "33",
+   "kind": "inline",
+   "de": "Periodenerfolg",
+   "fr": "résultat de la période",
+   "it": "risultato del periodo",
+   "frClass": "résultat de la période",
+   "itClass": "risultato del periodo"
+  },
+  {
+   "act": "StGB",
+   "site": "64/1bis",
+   "kind": "inline",
+   "de": "Zwölfter Titelter",
+   "fr": "titre 12ter",
+   "it": "titolo dodicesimoter",
+   "frClass": "titre 12ter",
+   "itClass": "titolo dodicesimoter"
+  },
+  {
+   "act": "StGB",
+   "site": "317bis/1",
+   "kind": "inline",
+   "de": "NDB",
+   "fr": "",
+   "it": "SIC",
+   "itClass": "sic"
+  },
+  {
+   "act": "StGB",
+   "site": "349b/1",
+   "kind": "inline",
+   "de": "Schengen-Staaten",
+   "fr": "États Schengen",
+   "it": "Stati Schengen",
+   "frClass": "états schengen",
+   "itClass": "stati schengen"
+  },
+  {
+   "act": "StGB",
+   "site": "349c/1",
+   "kind": "inline",
+   "de": "Drittstaat",
+   "fr": "État tiers",
+   "it": "Stato terzo",
+   "frClass": "état tiers",
+   "itClass": "stato terzo"
+  },
+  {
+   "act": "StGB",
+   "site": "349c/3",
+   "kind": "inline",
+   "de": "EDÖB",
+   "fr": "PFPDT",
+   "it": "IFPDT",
+   "frClass": "pfpdt",
+   "itClass": "ifpdt"
+  },
+  {
+   "act": "StGB",
+   "site": "350/1",
+   "kind": "inline",
+   "de": "INTERPOL",
+   "fr": "INTERPOL",
+   "it": "INTERPOL",
+   "frClass": "interpol",
+   "itClass": "interpol"
+  },
+  {
+   "act": "StGB",
+   "site": "354/6",
+   "kind": "inline",
+   "de": "N-SIS",
+   "fr": "SIS",
+   "it": "N-SIS",
+   "frClass": "sis",
+   "itClass": "n sis"
+  },
+  {
+   "act": "StGB",
+   "site": "354/2/b",
+   "kind": "inline",
+   "de": "SEM",
+   "fr": "SEM",
+   "it": "SEM",
+   "frClass": "sem",
+   "itClass": "sem"
+  },
+  {
+   "act": "StGB",
+   "site": "354/6",
+   "kind": "inline",
+   "de": "SIS",
+   "fr": "N-SIS",
+   "it": "fedpol",
+   "frClass": "n sis",
+   "itClass": "fedpol"
+  },
+  {
+   "act": "StGB",
+   "site": "355a/1",
+   "kind": "inline",
+   "de": "Europol",
+   "fr": "Europol",
+   "it": "Europol",
+   "frClass": "europol",
+   "itClass": "europol"
+  },
+  {
+   "act": "StGB",
+   "site": "355e/1",
+   "kind": "inline",
+   "de": "SIRENE-Büro",
+   "fr": "bureau SIRENE",
+   "it": "ufficio SIRENE",
+   "frClass": "bureau sirene",
+   "itClass": "ufficio sirene"
+  },
+  {
+   "act": "StGB",
+   "site": "357/2/d",
+   "kind": "inline",
+   "de": "Grossveranstaltungen",
+   "fr": "manifestations majeures",
+   "it": "eventi di rilievo",
+   "frClass": "manifestations majeures",
+   "itClass": "eventi di rilievo"
+  },
+  {
+   "act": "StGB",
+   "site": "357/2/d",
+   "kind": "inline",
+   "de": "Verhinderung terroristischer Straftaten",
+   "fr": "prévention des infractions terroristes",
+   "it": "prevenzione di reati di terrorismo",
+   "frClass": "prévention des infractions terroristes",
+   "itClass": "prevenzione di reati di terrorismo"
+  }
+ ],
+ "variants": [
+  {
+   "from": "de",
+   "to": "fr",
+   "term": "holdinggesellschaften",
+   "renderings": [
+    "holdings",
+    "sociétés holding"
+   ],
+   "acts": [
+    "GwV",
+    "KAG"
+   ]
+  },
+  {
+   "from": "de",
+   "to": "fr",
+   "term": "kmgk",
+   "renderings": [
+    "SCPC",
+    "SCmPC"
+   ],
+   "acts": [
+    "APV-FINMA",
+    "GwG",
+    "InsV-FINMA",
+    "KKV"
+   ]
+  },
+  {
+   "from": "de",
+   "to": "fr",
+   "term": "meldestelle",
+   "renderings": [
+    "bureau de communication",
+    "instance pour les déclarations"
+   ],
+   "acts": [
+    "FinfraV-FINMA",
+    "GwG",
+    "GwV"
+   ]
+  },
+  {
+   "from": "de",
+   "to": "fr",
+   "term": "repurchase und reverse repurchase agreements",
+   "renderings": [
+    "repurchase- and reverse repurchase agreements",
+    "repurchase- et reverse-repurchase-agreements"
+   ],
+   "acts": [
+    "KreV-FINMA",
+    "LROV-FINMA"
+   ]
+  },
+  {
+   "from": "de",
+   "to": "it",
+   "term": "bail in bonds",
+   "renderings": [
+    "obbligazioni soggette a bail-in",
+    "«bail-in bond»"
+   ],
+   "acts": [
+    "BankG",
+    "ERV"
+   ]
+  },
+  {
+   "from": "de",
+   "to": "it",
+   "term": "compliance",
+   "renderings": [
+    "conformità alle norme",
+    "«compliance»"
+   ],
+   "acts": [
+    "BankG",
+    "BankV",
+    "FINIG",
+    "FINIV",
+    "FinfraV"
+   ]
+  },
+  {
+   "from": "de",
+   "to": "it",
+   "term": "dlt handelssystemen",
+   "renderings": [
+    "sistema di negoziazione TRD",
+    "sistemi di negoziazione TRD"
+   ],
+   "acts": [
+    "BankV",
+    "FinfraV"
+   ]
+  },
+  {
+   "from": "de",
+   "to": "it",
+   "term": "meldestelle",
+   "renderings": [
+    "Ufficio di comunicazione",
+    "ufficio delle dichiarazioni"
+   ],
+   "acts": [
+    "FinfraV-FINMA",
+    "GwG",
+    "GwV"
+   ]
+  },
+  {
+   "from": "de",
+   "to": "it",
+   "term": "securities lending und borrowing",
+   "renderings": [
+    "«securities lending and borrowing»",
+    "«securities lending» e «borrowing»"
+   ],
+   "acts": [
+    "KreV-FINMA",
+    "LROV-FINMA"
+   ]
+  },
+  {
+   "from": "it",
+   "to": "de",
+   "term": "netting",
+   "renderings": [
+    "Netting",
+    "Netting-Vereinbarung",
+    "Nettingvertrag"
+   ],
+   "acts": [
+    "ERV",
+    "FinfraG",
+    "KKV-FINMA",
+    "LROV-FINMA"
+   ]
+  }
+ ]
+}

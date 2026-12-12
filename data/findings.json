@@ -494,5 +494,13 @@
   "site": "31/2",
   "theorem": "DelegationBounds.insurance_below_statutory_floor",
   "summary": "FINIG Art. 23 Abs. 2 requires that «Die Eigenmittel müssen stets mindestens einen Viertel der Fixkosten der letzten Jahresrechnung, bis höchstens 10 Millionen Franken betragen». FINIV Art. 31 Abs. 2 lets professional liability insurance count towards half of the own funds. A portfolio manager with own funds of one eighth of fixed costs and a matching policy meets the ordinance but not the act. Art. 22 Abs. 2 FINIG (insurance as a security) and Art. 23 are separate requirements in the act; the ordinance merges them."
+ },
+ {
+  "id": "APV-FINMA-38-d-fr-SCPC",
+  "family": "wording",
+  "basis": "reading",
+  "act": "APV-FINMA",
+  "site": "38/d",
+  "summary": "The French text still names the limited partnership for collective investment «SCPC», the form renamed «SCmPC» on 1 July 2016: APV-FINMA Art. 38 Bst. d, Art. 46 Abs. 2 and the heading of Section 2 (before Art. 37). APV-FINMA's German and Italian texts already use the new «KmGK» and «SAcCol» at the same sites. KAG Art. 98 Abs. 1 introduces «SCmPC», and KKV, GwG and InsV-FINMA use it. GwV-FINMA keeps the old names in all three languages and footnotes the new ones («Depuis le 1er juil. 2016 «SCmPC»»); APV-FINMA has no such note (tools/term_pairs.py)."
  }
 ]
