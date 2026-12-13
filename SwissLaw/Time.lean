@@ -117,7 +117,7 @@ def countSuspendedN (t : Nat) : (n fuel : Nat) → Nat
 /-- **Art. 44–46 BGG** together: a period of `n` days fixed by statute or by
 the court, triggered on `event`. -/
 def periodEndSuspended (holiday : Date → Bool) (event : Date) (n : Nat) : Date :=
-  Date.ofDays (nextWorkingDayN holiday (countSuspendedN event.toDays n 400) 31)
+  Date.ofDays (nextWorkingDayN holiday (countSuspendedN event.toDays n (n * 2 + 100)) 31)
 
 /-! ## Properties -/
 

@@ -110,7 +110,7 @@ theorem threshold2_cautious (i : Inputs) :
 theorem deduction1_cautious (i : Inputs) (h : 0 < i.smallHoldings) :
     excess i.smallHoldings i.threshold1 * i.smallHoldingsCet1 ≤ i.smallHoldings * i.deduction1Cet1 := by
   unfold Inputs.deduction1Cet1
-  rw [if_neg (by omega)]
+  rw [ite_eq_right (by omega)]
   have := Nat.div_add_mod (excess i.smallHoldings i.threshold1 * i.smallHoldingsCet1 + i.smallHoldings - 1)
     i.smallHoldings
   have := Nat.mod_lt (excess i.smallHoldings i.threshold1 * i.smallHoldingsCet1 + i.smallHoldings - 1) h

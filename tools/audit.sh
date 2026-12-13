@@ -10,8 +10,54 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 status=0
 
-if grep -rnE '\b(sorry|admit|native_decide)\b|^\s*axiom\s' --include='*.lean' SwissLaw SwissLaw.lean \
-     | grep -v '^\s*--'; then
+if ! python3 -I - <<'PY'
+import pathlib, re, sys
+
+pat = re.compile(r"\b(sorry|admit|native_decide)\b|^\s*axiom\s", re.M)
+
+def strip_comments(s):
+    out = []
+    i, n, depth = 0, len(s), 0
+    in_str = False
+    while i < n:
+        c = s[i]
+        if depth > 0:
+            if s[i:i+2] == "/-":
+                depth += 1; i += 2; continue
+            if s[i:i+2] == "-/":
+                depth -= 1; i += 2; continue
+            if c == "\n":
+                out.append("\n")
+            i += 1
+        elif in_str:
+            out.append(c)
+            if c == "\\" and i + 1 < n:
+                out.append(s[i+1]); i += 2; continue
+            if c == '"':
+                in_str = False
+            i += 1
+        else:
+            if s[i:i+2] == "--":
+                while i < n and s[i] != "\n":
+                    i += 1
+            elif s[i:i+2] == "/-":
+                depth += 1; i += 2
+            else:
+                if c == '"':
+                    in_str = True
+                out.append(c); i += 1
+    return "".join(out)
+
+bad = False
+for p in sorted([pathlib.Path("SwissLaw.lean"), *pathlib.Path("SwissLaw").rglob("*.lean")]):
+    stripped = strip_comments(p.read_text(encoding="utf-8"))
+    for m in pat.finditer(stripped):
+        line = stripped[:m.start()].count("\n") + 1
+        print(f"{p}:{line}: {m.group(0).strip()}")
+        bad = True
+sys.exit(1 if bad else 0)
+PY
+then
   echo "audit: forbidden construct found (above)" >&2
   status=1
 fi

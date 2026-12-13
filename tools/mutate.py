@@ -6,10 +6,10 @@ part of the rule down.
 
   python3 -I tools/mutate.py          (needs a built library: lake build)
 """
-import os, pathlib, subprocess, sys
+import os, pathlib, shutil, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-LEAN = pathlib.Path.home() / ".elan" / "bin" / "lean"
+LEAN = pathlib.Path(shutil.which("lean") or (pathlib.Path.home() / ".elan" / "bin" / "lean"))
 
 # (file, original text, mutated text, what the mutation means)
 MUTATIONS = [

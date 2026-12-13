@@ -13,7 +13,7 @@ elab "#audit_axioms" : command => do
   let mut bad : Array (Name × Array Name) := #[]
   for (n, ci) in env.constants.toList do
     unless (`SwissLaw).isPrefixOf n do continue
-    unless ci matches .thmInfo _ do continue
+    unless ci matches .thmInfo _ | .defnInfo _ do continue
     if n.isInternal then continue
     checked := checked + 1
     let axs ← liftCoreM <| Lean.collectAxioms n

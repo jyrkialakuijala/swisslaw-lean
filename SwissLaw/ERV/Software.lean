@@ -77,7 +77,7 @@ straight-line amount (capped at the cost). -/
 theorem prudential_cautious (a : Asset) (p : Nat) (hp : 0 < p) :
     min (p * a.cost) (a.cost * a.months) ≤ p * prudential a p := by
   unfold prudential
-  rw [if_neg (by omega)]
+  rw [ite_eq_right (by omega)]
   have h1 := Nat.div_add_mod (a.cost * a.months + p - 1) p
   have h2 := Nat.mod_lt (a.cost * a.months + p - 1) hp
   have h3 : p * min a.cost ((a.cost * a.months + p - 1) / p) =
