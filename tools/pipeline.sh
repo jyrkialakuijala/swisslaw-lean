@@ -46,6 +46,7 @@ python3 -I tools/mutate_tools.py                # each mutated tool fails its te
 for a in $(python3 -I -c "import json; print(' '.join(x['abbrev'] for x in json.load(open('tools/acts.json'))))"); do
   python3 -I tools/totext.py "$a" > /dev/null
 done
+python3 -I tools/second_rendering.py  # the texts against Fedlex's HTML → results/second-rendering.csv
 python3 -I tools/sr_cited.py       # the part of the SR index the results refer to → docs/data/sr-index.json
 python3 -I tools/results.py         # counts, JSONL, SQLite, manifest
 python3 -I tools/proposals.py       # open editorial findings by addressee → results/proposals.md

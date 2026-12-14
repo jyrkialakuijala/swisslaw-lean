@@ -3,7 +3,7 @@ Consolidated version of 2020-02-01, rendered from the Fedlex Akoma Ntoso XML
 (https://fedlex.data.admin.ch/eli/cc/2020/23). Footnotes omitted.
 
 956.11
-Verordnungzum Finanzmarktaufsichtsgesetz
+Verordnung zum Finanzmarktaufsichtsgesetz
 vom 13. Dezember 2019 (Stand am 1. Februar 2020)
 
 Der Schweizerische Bundesrat,

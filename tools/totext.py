@@ -21,7 +21,12 @@ def render(elem, out, prefix=""):
     tag = elem.tag.replace(A, "")
     if tag == "authorialNote":
         return
-    if tag in ("title", "chapter", "section", "subsection", "part", "level"):
+    # «proviso» and «transitional»: the final and transitional provisions of an amendment
+    # («Schlussbestimmungen der Änderung vom 11. März 1971»); «unknown»: a title Fedlex inserted
+    # later («4a. Titel», KKV-FINMA). Without their headings their paragraphs ran on from the
+    # article before (found by tools/second_rendering.py against Fedlex's HTML).
+    if tag in ("title", "chapter", "section", "subsection", "part", "level", "book",
+               "proviso", "transitional", "unknown"):
         num = elem.find(A + "num")
         head = elem.find(A + "heading")
         line = " ".join(norm_space("".join(text_without_notes(x)))
@@ -65,6 +70,14 @@ def render(elem, out, prefix=""):
             if c.tag in (A + "content",) or c.tag == A + "p":
                 kids = list(c) if c.tag == A + "content" else [c]
                 for k in kids:
+                    if k.tag == A + "table":
+                        # A table in an article (APV-FINMA Art. 30): one row per line, «a | b».
+                        for tr in k.iter(A + "tr"):
+                            cells = [norm_space("".join(text_without_notes(c))) for c in tr
+                                     if c.tag in (A + "td", A + "th")]
+                            if any(cells):
+                                out.append(" | ".join(cells))
+                        continue
                     if k.tag == A + "blockList":
                         at = len(out)
                         render(k, out)

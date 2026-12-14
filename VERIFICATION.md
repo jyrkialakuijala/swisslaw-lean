@@ -60,6 +60,21 @@ new definition without an example fails the audit, and so does one that gains an
 still listed. Matching is by the short name, so two definitions of the same name in different
 modules count as one, which can overstate the reach slightly.
 
+## The texts against a second rendering
+
+`tools/totext.py` renders the texts of `sources/` from the Akoma Ntoso XML. `tools/second_rendering.py` (in the pipeline) compares them with Fedlex's own HTML of the same versions, a second rendering made by Fedlex's pipeline.
+
+- **Articles:** each article is compared as a sequence of words, without footnotes. 3648 of 3662 are word for word the same.
+- **Headings:** each heading of the body must be a line of the text. All 905 are.
+- **The first run found three defects of the renderer, now fixed:**
+  - the headings of the final and transitional provisions of amendments («Schlussbestimmungen der Änderung vom 11. März 1971», 8 in BankG alone), whose paragraphs had run on from the article before;
+  - a line break between two words, rendered as nothing (118 places, «kollektivenKapitalanlagen»);
+  - the cells of a table inside an article, run together.
+- **The 14 differences left are recorded with their reasons** in `data/second-rendering-reviewed.json`:
+  - eleven are words with no space between them in Fedlex's XML that the HTML separates («Inhaltdes Geschäftsberichts», Art. 30 BankV);
+  - three are the HTML's own presentation.
+- Annexes are not compared.
+
 ## Unused hypotheses and definitions
 
 `tools/lint.py` (in `tools/audit.sh`) runs `tools/Lint.lean` on the built library.

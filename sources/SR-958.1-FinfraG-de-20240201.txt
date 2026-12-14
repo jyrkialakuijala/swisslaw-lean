@@ -3,7 +3,7 @@ Consolidated version of 2024-02-01, rendered from the Fedlex Akoma Ntoso XML
 (https://fedlex.data.admin.ch/eli/cc/2015/853). Footnotes omitted.
 
 958.1
-Bundesgesetzüber die Finanzmarktinfrastrukturen und das Marktverhalten im Effekten- und Derivatehandel
+Bundesgesetz über die Finanzmarktinfrastrukturen und das Marktverhalten im Effekten- und Derivatehandel
 (Finanzmarktinfrastrukturgesetz, FinfraG)
 vom 19. Juni 2015 (Stand am 1. Februar 2024)
 
@@ -151,9 +151,9 @@ b. die Voraussetzungen für die Teilnahme;
 c. die Rechte und Pflichten der Teilnehmer und Emittenten.
 2 Sie orientiert sich dabei an anerkannten internationalen Standards.
 
-2. Abschnitt: Besondere Anforderungen für systemisch bedeutsameFinanzmarktinfrastrukturen
+2. Abschnitt: Besondere Anforderungen für systemisch bedeutsame Finanzmarktinfrastrukturen
 
-Art. 22 Systemisch bedeutsame Finanzmarktinfrastrukturen undGeschäftsprozesse
+Art. 22 Systemisch bedeutsame Finanzmarktinfrastrukturen und Geschäftsprozesse
 1 Zentrale Gegenparteien, Zentralverwahrer, Zahlungssysteme und die DLT-Handelssysteme, die Dienstleistungen im Bereich der zentralen Verwahrung, der Abrechnung oder der Abwicklung anbieten, sind systemisch bedeutsam, wenn:
 a. ihre Nichtverfügbarkeit, namentlich aufgrund technischer oder operationeller Probleme oder finanzieller Schwierigkeiten, zu schwerwiegenden Verlusten, Liquiditätsengpässen oder operationellen Problemen bei Finanzintermediären oder anderen Finanzmarktinfrastrukturen führen oder schwerwiegende Störungen an den Finanzmärkten zur Folge haben kann; oder
 b. Zahlungs- oder Lieferschwierigkeiten einzelner Teilnehmer über sie auf andere Teilnehmer oder verbundene Finanzmarktinfrastrukturen übertragen werden können und bei diesen zu schwerwiegenden Verlusten, Liquiditätsengpässen oder operationellen Problemen führen oder schwerwiegende Störungen an den Finanzmärkten zur Folge haben können.
@@ -474,7 +474,7 @@ Art. 61 Begriffe
 2 Als zentrale Verwahrungsstelle gilt eine Einrichtung, die gestützt auf einheitliche Regeln und Verfahren Effekten und andere Finanzinstrumente zentral verwahrt.
 3 Als Effektenabwicklungssystem gilt eine Einrichtung, die gestützt auf einheitliche Regeln und Verfahren, Geschäfte mit Effekten und anderen Finanzinstrumenten abrechnet und abwickelt.
 
-Art. 62 Grundsätze der Verwahrung, Verbuchung und Übertragungvon Effekten
+Art. 62 Grundsätze der Verwahrung, Verbuchung und Übertragung von Effekten
 1 Der Zentralverwahrer gewährleistet eine sachgerechte und rechtskonforme Verwahrung, Verbuchung und Übertragung von Effekten.
 2 Er untersagt seinen Teilnehmern das Überziehen von Effektenkonten für bei ihm zentral verwahrte Effekten.
 3 Er prüft täglich, ob die Anzahl der von einem Emittenten bei ihm ausgegebenen Effekten der Anzahl der Effekten entspricht, die auf den Effektenkonten der Teilnehmer erfasst sind.

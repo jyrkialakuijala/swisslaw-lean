@@ -3,13 +3,13 @@ Consolidated version of 2025-01-01, rendered from the Fedlex Akoma Ntoso XML
 (https://fedlex.data.admin.ch/eli/cc/2012/883). Footnotes omitted.
 
 952.06
-Verordnungüber die Liquidität der Banken und Wertpapierhäuser
+Verordnung über die Liquidität der Banken und Wertpapierhäuser
 Fassung gemäss Anhang 1 Ziff. II 11 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
 (Liquiditätsverordnung, LiqV)
 vom 30. November 2012 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 4 Absatz 2, 10 Absatz 4 Buchstabe a und 56 des Bankengesetzes vom 8. November 1934 (BankG)und auf die Artikel 46 Absatz 3 und 72 des Finanzinstitutsgesetzes vom 15. Juni 2018 (FINIG),
+gestützt auf die Artikel 4 Absatz 2, 10 Absatz 4 Buchstabe a und 56 des Bankengesetzes vom 8. November 1934 (BankG) und auf die Artikel 46 Absatz 3 und 72 des Finanzinstitutsgesetzes vom 15. Juni 2018 (FINIG),
 SR 952.0
 SR 954.1
 Fassung gemäss Anhang 1 Ziff. II 11 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
@@ -543,7 +543,7 @@ C. Nicht als Finanzinstitut gelten Finanzierungstöchter von Nicht-Finanzinstitu
 
 (Art. 16 Abs. 3)
 Mittelabflüsse und Abflussraten
-Abflusskategorien |  | Abflussrate(in Prozent)
+Abflusskategorien |  | Abflussrate (in Prozent)
 1. Einlagen von Privatkundinnen und Privatkunden |  | 
 1.1 Einlagen von Privatkundinnen und Privatkunden umfassen alle Sicht- und Termineinlagen mit einer Restlaufzeit oder Kündigungsfrist von bis zu 30 Kalendertagen. Termineinlagen mit einer Restlaufzeit von mehr als 30 Kalendertagen sind nicht zu berücksichtigen |  | 
 1.1.1 Stabile Einlagen |  | 5
@@ -629,7 +629,7 @@ Abflusskategorien |  | Abflussrate(in Prozent)
 
 (Art. 16 Abs. 5)
 Mittelzuflüsse und Zuflussraten
-Zuflusskategorien |  | Zuflussrate(in Prozent)
+Zuflusskategorien |  | Zuflussrate (in Prozent)
 1. Innert 30 Kalendertagen fällig werdende besicherte Finanzierungsgeschäfte, die durch Sicherheiten nach den Ziffern 1.1−1.6 gedeckt sind, und Sicherheitenswaps, wenn deren Sicherheiten nicht zur Deckung von Short-Positionen verwendet werden |  | 
 1.1 Sicherheitenswaps, die den Austausch von Aktiva der gleichen Kategorie beinhalten und nicht glattgestellt werden |  | 0
 1.2 Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 2a gegen Aktiva der Kategorie 2b beinhalten |  | 35
@@ -740,7 +740,7 @@ i. ausgefallene Wertpapiere. |
 
 (Art. 23 Abs. 3)
 Mittelabflüsse und Abflussraten bei systemrelevanten Banken im Zeitraum von Kalendertag 31 bis 90
-Abflusskategorien | Abflussrate(in Prozent)
+Abflusskategorien | Abflussrate (in Prozent)
 1. Einlagen von Privatkundinnen und Privatkunden sowie Kleinunternehmen: | 
 – mit einer Restlaufzeit oder Kündigungsfrist von 31 bis 60 Kalendertagen | 5
 – mit einer Restlaufzeit oder Kündigungsfrist von 61 bis 90 Kalendertagen | 2,5
@@ -759,7 +759,7 @@ Abflusskategorien | Abflussrate(in Prozent)
 
 (Art. 23 Abs. 3)
 Mittelzuflüsse und Zuflussraten bei systemrelevanten Banken im Zeitraum von Kalendertag 31 bis 90
-Zuflusskategorien | Zuflussrate(in Prozent)
+Zuflusskategorien | Zuflussrate (in Prozent)
 1. Besicherte Finanzierungsgeschäfte, die durch Nicht-HQLA besichert sind, und Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 1 gegen Nicht-HQLA beinhalten: | 
 – mit einer Restlaufzeit oder Kündigungsfrist von 31 bis 60 Kalendertagen | 100
 – mit einer Restlaufzeit oder Kündigungsfrist von 61 bis 90 Kalendertagen | 50
@@ -772,7 +772,7 @@ Zuflusskategorien | Zuflussrate(in Prozent)
 
 (Art. 24)
 Anrechenbare Wertpapiere bei systemrelevanten Banken
-Wertpapiere | Wertabschlag(in Prozent)
+Wertpapiere | Wertabschlag (in Prozent)
 1. Wertpapiere, die Forderungen sind gegenüber einer Zentralregierung, einer Zentralbank, einer untergeordneten Gebietskörperschaft mit Haushaltsautonomie und dem Recht, Steuern zu erheben, oder einer sonstigen öffentlich-rechtlichen Körperschaft, der Bank für Internationalen Zahlungsausgleich, dem Internationalen Währungsfonds, der Europäischen Zentralbank, der Europäischen Union oder multilateralen Entwicklungsbanken, falls diese Wertpapiere: | 
 – aufgrund von Artikel 15d nicht als HQLA angerechnet werden können | 25
 – aus anderen Gründen nicht als HQLA angerechnet werden können | 60

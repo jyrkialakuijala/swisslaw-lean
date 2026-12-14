@@ -3,12 +3,12 @@ Consolidated version of 2027-01-01, rendered from the Fedlex Akoma Ntoso XML
 (https://fedlex.data.admin.ch/eli/cc/2026/247). Footnotes omitted.
 
 952.034.1
-Verordnung der FINMAüber die Risikoverteilung der Banken und Wertpapierhäuser
+Verordnung der FINMA über die Risikoverteilung der Banken und Wertpapierhäuser
 (RVV-FINMA)
 vom 8. Mai 2026 (Stand am 1. Januar 2027)
 
 Die Eidgenössische Finanzmarktaufsicht (FINMA),
-gestützt auf Artikel 3g des Bankengesetzes vom 8. November 1934, auf die Artikel 100 Absatz 1bis, 109 Absatz 6, 111a Absatz 2, 112 Absatz 1, 115 Absatz 3, 118 Absatz 1, 119 Absätze 3 und 4 der Eigenmittelverordnung vom 1. Juni 2012 (ERV)und auf Artikel 46 Absatz 5 des Finanzinstitutsgesetzes vom 15. Juni 2018,
+gestützt auf Artikel 3g des Bankengesetzes vom 8. November 1934, auf die Artikel 100 Absatz 1bis, 109 Absatz 6, 111a Absatz 2, 112 Absatz 1, 115 Absatz 3, 118 Absatz 1, 119 Absätze 3 und 4 der Eigenmittelverordnung vom 1. Juni 2012 (ERV) und auf Artikel 46 Absatz 5 des Finanzinstitutsgesetzes vom 15. Juni 2018,
 SR 952.0
 SR 952.03
 SR 954.1

@@ -3,12 +3,12 @@ Consolidated version of 2027-01-01, rendered from the Fedlex Akoma Ntoso XML
 (https://fedlex.data.admin.ch/eli/cc/2026/383). Footnotes omitted.
 
 952.061
-Verordnung der FINMAüber die Liquidität der Banken und Wertpapierhäuser
+Verordnung der FINMA über die Liquidität der Banken und Wertpapierhäuser
 (LiqV-FINMA)
 vom 24. Juni 2026 (Stand am 1. Januar 2027)
 
 Die Eidgenössische Finanzmarktaufsicht (FINMA),
-gestützt auf das Bankengesetz vom 8. November 1934,auf die Liquiditätsverordnung vom 30. November 2012 (LiqV)und auf das Finanzinstitutsgesetz vom 15. Juni 2018,
+gestützt auf das Bankengesetz vom 8. November 1934, auf die Liquiditätsverordnung vom 30. November 2012 (LiqV) und auf das Finanzinstitutsgesetz vom 15. Juni 2018,
 SR 952.0
 SR 952.06
 SR 954.1
@@ -847,7 +847,7 @@ Behandlung von Repos und gedeckten Wertpapierfinanzierungen, die innerhalb von 3
 Geldnehmer/Darleiher | Abflussgewichtung
 Transaktionen, die mit der SNB oder einer anderen Zentralbank durchgeführt wurden, davon:
 – durch Aktiva der Kategorie 1 oder 2a besichert | glattgestellt
-– durch Aktiva der Kategorie 2b besichert | 0 %(Art. 15e Abs. 4 LiqV)
+– durch Aktiva der Kategorie 2b besichert | 0 % (Art. 15e Abs. 4 LiqV)
 – durch Nicht-HQLA-Aktiva besichert | 0 %
 Transaktionen, die nicht mit einer Zentralbank durchgeführt wurden, davon
 – durch Aktiva der Kategorie 1 oder 2a besichert | glattgestellt

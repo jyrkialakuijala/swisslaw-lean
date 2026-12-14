@@ -3,7 +3,7 @@ Consolidated version of 2023-02-01, rendered from the Fedlex Akoma Ntoso XML
 (https://fedlex.data.admin.ch/eli/cc/2015/855). Footnotes omitted.
 
 958.111
-Verordnungder Eidgenössischen Finanzmarktaufsichtüber die Finanzmarktinfrastrukturen und das Marktverhalten im Effekten- und Derivatehandel
+Verordnung der Eidgenössischen Finanzmarktaufsicht über die Finanzmarktinfrastrukturen und das Marktverhalten im Effekten- und Derivatehandel
 (Finanzmarktinfrastrukturverordnung-FINMA, FinfraV-FINMA)
 vom 3. Dezember 2015 (Stand am 1. Februar 2023)
 

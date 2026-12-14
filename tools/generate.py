@@ -153,13 +153,21 @@ def text_without_notes(elem, skip_struct=False):
     if skip_struct, nested structural elements (they are read on their own)."""
     if elem.text:
         yield elem.text
+    before = elem.text or ""
     for c in elem:
         if c.tag == A + "authorialNote":
             pass
+        elif c.tag == A + "br":
+            # A line break separates words («kollektiven<br/>Kapitalanlagen», GwV-FINMA Art. 41;
+            # found by tools/second_rendering.py against Fedlex's HTML), except after a hyphen,
+            # where it continues them («Skalierungs-<br/>faktor», ERV Anhang 4).
+            if not before.rstrip(" ").endswith("-"):
+                yield " "
         elif skip_struct and c.tag in STRUCT_TAGS:
             pass
         else:
             yield from text_without_notes(c, skip_struct)
+        before = c.tail or ("".join(c.itertext()) if c.tag != A + "br" else before)
         if c.tail:
             yield c.tail
 

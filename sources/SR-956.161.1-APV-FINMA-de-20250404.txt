@@ -3,7 +3,7 @@ Consolidated version of 2025-04-04, rendered from the Fedlex Akoma Ntoso XML
 (https://fedlex.data.admin.ch/eli/cc/2024/643). Footnotes omitted.
 
 956.161.1
-Verordnung der FINMAüber die Aufsichtsprüfung
+Verordnung der FINMA über die Aufsichtsprüfung
 (Aufsichtsprüfverordnung FINMA)
 vom 31. Oktober 2024 (Stand am 4. April 2025)
 
@@ -215,7 +215,11 @@ e. Personen nach Artikel 1b BankG.
 
 Art. 30 Prüfperiodizität und Prüftiefe
 Die Prüfperiodizität und die Prüftiefe bestimmen sich wie folgt:
-NettorisikoPrüfperiodizitätPrüftiefesehr hochjährlich«Prüfung»hochalle drei Jahreabwechslungsweise «Prüfung» und «kritische Beurteilung»mittelalle sechs Jahre«Prüfung»tiefkeine Aufsichtsprüfung
+Nettorisiko | Prüfperiodizität | Prüftiefe
+sehr hoch | jährlich | «Prüfung»
+hoch | alle drei Jahre | abwechslungsweise «Prüfung» und «kritische Beurteilung»
+mittel | alle sechs Jahre | «Prüfung»
+tief | keine Aufsichtsprüfung | 
 
 Art. 31 Reduzierte Prüfkadenz
 1 Die FINMA kann auf Antrag des Oberleitungsorgans einer oder eines Beaufsichtigten der Aufsichtskategorie 4 oder 5 eine reduzierte Prüfkadenz genehmigen, wenn bei der oder dem Beaufsichtigten keine erhöhte Risikolage und keine erheblichen Schwachstellen bestehen.
@@ -282,7 +286,11 @@ Bei der Ermittlung der Risiken im Rahmen der Risikoanalyse sind auch die von den
 
 Art. 40 Prüfperiodizität und Prüftiefe
 Die Prüfperiodizität und die Prüftiefe bestimmen sich wie folgt:
-NettorisikoPrüfperiodizitätPrüftiefesehr hochjährlich«Prüfung»hochalle zwei Jahreabwechslungsweise «Prüfung» und «kritische Beurteilung»mittelalle vier Jahreabwechslungsweise «Prüfung» und «kritische Beurteilung»tiefalle sechs Jahre«kritische Beurteilung»
+Nettorisiko | Prüfperiodizität | Prüftiefe
+sehr hoch | jährlich | «Prüfung»
+hoch | alle zwei Jahre | abwechslungsweise «Prüfung» und «kritische Beurteilung»
+mittel | alle vier Jahre | abwechslungsweise «Prüfung» und «kritische Beurteilung»
+tief | alle sechs Jahre | «kritische Beurteilung»
 
 Art. 41 Reduzierte Prüfkadenz
 1 Die FINMA kann auf Antrag des Oberleitungsorgans einer oder eines Beaufsichtigten der Aufsichtskategorie 5 eine reduzierte Prüfkadenz genehmigen, wenn bei der oder dem Beaufsichtigten keine erhöhte Risikolage und keine erheblichen Schwachstellen bestehen.

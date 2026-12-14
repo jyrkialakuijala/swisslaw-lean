@@ -5,6 +5,14 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**The texts of `sources/` compared with a second rendering, Fedlex's HTML** (ROADMAP 189).
+- `tools/second_rendering.py` (in the pipeline) reads Fedlex's HTML of each version and compares every article word for word and every heading of the body: 3648 of 3662 articles and all 905 headings agree.
+- Three defects of `tools/totext.py` it found are fixed:
+  - the headings of the final and transitional provisions of amendments were missing (`proviso`, `transitional`, also `book` and an `unknown` title);
+  - a line break (`<br/>`) joined two words (in `generate.py`, so the generated modules gain the space too);
+  - tables inside articles ran their cells together.
+- The 14 differences left are recorded in `data/second-rendering-reviewed.json`. Eleven are words Fedlex's XML joins and its HTML separates («Inhaltdes Geschäftsberichts», Art. 30 BankV); three are the HTML's own presentation.
+
 **The dates of the amendment footnotes checked against the AS publications** (ROADMAP 188).
 - `tools/as_dates.py --fetch` asks Fedlex for the adoption day and entry into force of every AS publication the footnotes cite (`data/as-dates.json`), matched on the typed identifier «AS 2003 1949». The check compares them offline (`results/as-dates.csv`, in the pipeline).
 - Of 2420 footnotes, 2149 agree, and 270 give a later entry into force (an act entering into force in stages; Fedlex keeps the first). One differs: Fedlex dates the federal decree on the initiative for a 13th AHV pension (AS 2024 197) 3 March 2023, where the footnote has 17 March 2023. It is recorded in `data/as-dates-reviewed.json`.

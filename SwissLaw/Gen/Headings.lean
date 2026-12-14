@@ -247,8 +247,8 @@ def BV : List (String × String × String) := [
   ("193", "Révision totale", "Revisione totale"),
   ("194", "Révision partielle", "Revisione parziale"),
   ("195", "Entrée en vigueur", "Entrata in vigore"),
-  ("196", "Dispositions transitoires selon l’arrêté fédéral du 18 décembre 1998 relatif à une mise à jour de la Constitution fédérale", "Disposizioni transitorie secondo il decreto federaledel 18 dicembre 1998 su una nuova Costituzione federale"),
-  ("197", "Dispositions transitoires après acceptation de la Constitution du 18 avril 1999", "Disposizioni transitorie successive all’accettazionedella Costituzione federale del 18 aprile 1999")
+  ("196", "Dispositions transitoires selon l’arrêté fédéral du 18 décembre 1998 relatif à une mise à jour de la Constitution fédérale", "Disposizioni transitorie secondo il decreto federale del 18 dicembre 1998 su una nuova Costituzione federale"),
+  ("197", "Dispositions transitoires après acceptation de la Constitution du 18 avril 1999", "Disposizioni transitorie successive all’accettazione della Costituzione federale del 18 aprile 1999")
 ]
 
 theorem BV_agree : agree SwissLaw.Gen.BV.act BV = true := by decide +kernel
@@ -353,7 +353,7 @@ def BankG : List (String × String × String) := [
   ("14a", "Réserves, dividendes et acquisition par la banque coopérative de ses propres bons de participation sociale", "Riserva, dividendi e acquisto di buoni di partecipazione propri di banche cooperative"),
   ("25", "Conditions", "Condizioni"),
   ("26", "Mesures protectrices", "Misure di protezione"),
-  ("27", "Primauté des accords de compensation, de réalisation et de transfert", "Prevalenza degli accordi di compensazione, di valorizzazionee di trasferimento"),
+  ("27", "Primauté des accords de compensation, de réalisation et de transfert", "Prevalenza degli accordi di compensazione, di valorizzazione e di trasferimento"),
   ("28", "Procédure d’assainissement", "Procedura di risanamento"),
   ("28a", "Assainissement des banques cantonales", "Risanamento di banche cantonali"),
   ("29", "Assainissement de la banque", "Risanamento della banca"),
@@ -923,11 +923,11 @@ def GwV_FINMA : List (String × String × String) := [
   ("71", "Vérification de l’identité du cocontractant et identification du détenteur du contrôle et de l’ayant droit économique des valeurs patrimoniales au sein d’un groupe", "Identificazione della controparte e accertamento del detentore del controllo e dell’avente economicamente diritto dei valori patrimoniali nell’ambito di un gruppo"),
   ("72", "Critères des relations d’affaires comportant des risques accrus", "Criteri per relazioni d’affari che comportano un rischio superiore"),
   ("73", "Transmission de fonds et de valeurs", "Trasferimento di denaro e di valori"),
-  ("75", "Service spécialisé de lutte contre le blanchiment d’argentpour les intermédiaires financiers", "Servizio di lotta contro il riciclaggio di denaro per intermediari finanziari"),
+  ("75", "Service spécialisé de lutte contre le blanchiment d’argent pour les intermédiaires financiers", "Servizio di lotta contro il riciclaggio di denaro per intermediari finanziari"),
   ("75a", "Service spécialisé de lutte contre le blanchiment pour les personnes au sens de l’art. 1b LB", "Servizio di lotta contro il riciclaggio di denaro per le persone ai sensi dell’articolo 1b LBCR"),
   ("77", "Abrogation d’un autre acte", "Abrogazione di un altro atto normativo"),
   ("78", "Dispositions transitoires", "Disposizioni transitorie"),
-  ("78a", "Dispositions transitoires concernant la modificationdu 4 novembre 2020", "Disposizioni transitorie della modifica del 4 novembre 2020"),
+  ("78a", "Dispositions transitoires concernant la modification du 4 novembre 2020", "Disposizioni transitorie della modifica del 4 novembre 2020"),
   ("78b", "Disposition transitoire relative à la modification du 27 octobre 2022", "Disposizione transitoria della modifica del 27 ottobre 2022"),
   ("79", "Entrée en vigueur", "Entrata in vigore")
 ]
@@ -2100,13 +2100,13 @@ def FINIV_FINMA : List (String × String × String) := [
   ("3", "Montant de couverture de l’assurance", "Ammontare della copertura assicurativa"),
   ("4", "Communication des résiliations et des modifications", "Obbligo di comunicazione in caso di disdette e mutamenti"),
   ("5", "Valeurs patrimoniales à prendre en compte", "Valori patrimoniali da considerare"),
-  ("6", "Évaluation des valeurs patrimoniales des placementscollectifs administrés", "Valutazione dei patrimoni gestiti di investimenti collettivi di capitale"),
+  ("6", "Évaluation des valeurs patrimoniales des placements collectifs administrés", "Valutazione dei patrimoni gestiti di investimenti collettivi di capitale"),
   ("7", "Évaluation de la fortune de prévoyance gérée", "Valutazione dei patrimoni di previdenza gestiti"),
   ("8", "Principes de gestion des risques et de contrôle interne", "Principi della gestione dei rischi e del controllo interno"),
   ("9", "Mise en œuvre de la gestion des risques", "Attuazione della gestione dei rischi"),
   ("10", "Évaluation des risques d’un placement collectif", "Valutazione dei rischi di un investimento collettivo di capitale"),
   ("11", "Directives internes relatives à la gestion et au contrôle des risques", "Direttive interne sulla gestione e il controllo dei rischi"),
-  ("12", "Directives internes relatives aux techniques de placementet aux dérivés", "Direttive interne sulle tecniche d’investimento e i derivati"),
+  ("12", "Directives internes relatives aux techniques de placement et aux dérivés", "Direttive interne sulle tecniche d’investimento e i derivati"),
   ("13", "Autres obligations liées à la gestion des risques", "Altri obblighi concernenti la gestione dei rischi"),
   ("14", "Contrôle des risques", "Controllo dei rischi"),
   ("15", "Exigences", "Requisiti"),
@@ -2460,7 +2460,7 @@ def FINMA_PersV : List (String × String × String) := [
   ("40", "Procédure", "Procedura"),
   ("41", "Prescription", "Prescrizione"),
   ("42", "Disposition transitoire concernant les rentes transitoires", "Disposizioni transitorie concernenti le rendite transitorie"),
-  ("42a", "Dispositions transitoires relatives à la modificationdu 25 février 2015", "Disposizioni transitorie della modifica del 25 febbraio 2015"),
+  ("42a", "Dispositions transitoires relatives à la modification du 25 février 2015", "Disposizioni transitorie della modifica del 25 febbraio 2015"),
   ("43", "Entrée en vigueur", "Entrata in vigore")
 ]
 

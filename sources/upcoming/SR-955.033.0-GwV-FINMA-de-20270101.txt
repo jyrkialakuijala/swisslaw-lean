@@ -339,7 +339,7 @@ Art. 40 Fondsleitungen und KAG-Investmentgesellschaften
 3 Betrauen Fondsleitungen, SICAV oder SICAF die Depotbank oder betraut die KGK eine in der Schweiz bewilligte Bank mit der Erfüllung der Sorgfalts- und Dokumentationspflichten, so müssen sie die Voraussetzungen nach Artikel 28 Absatz 3 und die Modalitäten nach Artikel 29 Absatz 2 nicht einhalten. Die Depotbank beziehungsweise die Bank darf Subdelegatare nur dann beiziehen, wenn sie die Voraussetzungen nach Artikel 28 Absatz 1 oder 2 und die Modalitäten nach Artikel 29 Absätze 2 und 3 einhalten. Die Fondsleitung und die KAG-Investmentgesellschaften bleiben aufsichtsrechtlich für die Einhaltung dieser Pflichten verantwortlich.
 4 Für die Methoden zur Identifizierung der Vertragspartei und zur Feststellung der Kontrollinhaberin oder des Kontrollinhabers und der an Vermögenswerten wirtschaftlich berechtigten Person sowie für allfällige andere GwG-relevante Tätigkeiten der Fondsleitung gilt die VSB 27.
 
-Art. 41 Verwalter von Kollektivvermögen von ausländischen kollektivenKapitalanlagen
+Art. 41 Verwalter von Kollektivvermögen von ausländischen kollektiven Kapitalanlagen
 1 Verwalter von Kollektivvermögen von nicht börsenkotierten ausländischen kollektiven Kapitalanlagen müssen den Zeichner identifizieren sowie die Kontrollinhaberin, den Kontrollinhaber oder die an Vermögenswerten wirtschaftlich berechtigte Person der ausländischen kollektiven Kapitalanlage feststellen, wenn:
 a. weder die ausländische kollektive Kapitalanlagen noch deren Verwaltungsgesellschaft einer angemessenen prudenziellen Aufsicht und einer angemessenen Regelung in Bezug auf die Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung unterstehen;
 b. sie die Anwendung einer angemessenen Regelung in Bezug auf die Geldwäscherei und die Terrorismusfinanzierung durch einen anderen Finanzintermediär, der einer angemessenen prudenziellen Aufsicht untersteht, nicht nachweisen; und
@@ -548,9 +548,9 @@ Art. 68
 1 Alle zur Feststellung der Kontrollinhaberin, des Kontrollinhabers oder der an Vermögenwerten wirtschaftlich berechtigten Person erforderlichen Dokumente und Angaben müssen vollständig vorliegen, bevor im Rahmen einer Geschäftsbeziehung Transaktionen ausgeführt werden.
 2 Bleiben Zweifel an der Richtigkeit der Erklärung der Vertragspartei bestehen und können diese nicht durch weitere Abklärungen beseitigt werden, so lehnt der Finanzintermediär die Aufnahme der Geschäftsbeziehung ab oder bricht sie unter Einhaltung von Artikel 9b GwG sowie Artikel 12a und 12b GwV ab.
 
-3. Kapitel: Erneute Identifizierung der Vertragspartei oder Feststellungder wirtschaftlich berechtigten Person (Art. 5 GwG)
+3. Kapitel: Erneute Identifizierung der Vertragspartei oder Feststellung der wirtschaftlich berechtigten Person (Art. 5 GwG)
 
-Art. 69 Erneute Identifizierung oder Feststellung der Kontrollinhaberin,des Kontrollinhabers und der an Vermögenswerten wirtschaftlichberechtigten Person
+Art. 69 Erneute Identifizierung oder Feststellung der Kontrollinhaberin, des Kontrollinhabers und der an Vermögenswerten wirtschaftlich berechtigten Person
 Die Identifizierung der Vertragspartei oder die Feststellung der Kontrollinhaberin oder des Kontrollinhabers und der an Vermögenswerten wirtschaftlich berechtigten Person muss im Laufe der Geschäftsbeziehung wiederholt werden, wenn Zweifel aufkommen, ob:
 a. die Angaben über die Identität der Vertragspartei, der Kontrollinhaberin oder des Kontrollinhabers zutreffen;
 b. die Vertragspartei, die Kontrollinhaberin oder der Kontrollinhaber mit der an Vermögenswerten wirtschaftlich berechtigten Person identisch ist;
@@ -561,7 +561,7 @@ Der Finanzintermediär bricht die Geschäftsbeziehung unter Einhaltung von Artik
 a. die Zweifel an den Angaben der Vertragspartei, der Kontrollinhaberin oder des Kontrollinhabers auch nach der Durchführung des Verfahrens nach Artikel 69 bestehen bleiben;
 b. sich ihm der Verdacht aufdrängt, dass ihm wissentlich falsche Angaben über die Identität der Vertragspartei, der Kontrollinhaberin, des Kontrollinhabers oder der an Vermögenswerten wirtschaftlich berechtigten Person gemacht wurden.
 
-Art. 71 Identifizierung der Vertragspartei und Feststellungder Kontrollinhaberin, des Kontrollinhabers und der anVermögenswerten wirtschaftlich berechtigten Person im Konzern
+Art. 71 Identifizierung der Vertragspartei und Feststellung der Kontrollinhaberin, des Kontrollinhabers und der an Vermögenswerten wirtschaftlich berechtigten Person im Konzern
 1 Ist die Vertragspartei im Rahmen des Konzerns, dem der Finanzintermediär angehört, bereits in einer mit den Bestimmungen dieser Verordnung gleichwertigen Weise identifiziert worden, so braucht sie nach den Bestimmungen des 8. Kapitels des 1. Titels nicht erneut identifiziert zu werden.
 2 Das Gleiche gilt, wenn im Rahmen des Konzerns bereits eine Erklärung über die Kontrollinhaberin, den Kontrollinhaber oder die an Vermögenswerten wirtschaftlich berechtigte Person eingeholt wurde.
 

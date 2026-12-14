@@ -225,8 +225,8 @@ BV,192,Grundsatz,Principe,Principio
 BV,193,Totalrevision,Révision totale,Revisione totale
 BV,194,Teilrevision,Révision partielle,Revisione parziale
 BV,195,Inkrafttreten,Entrée en vigueur,Entrata in vigore
-BV,196,Übergangsbestimmungen gemäss Bundesbeschluss vom 18. Dezember 1998 über eine neue Bundesverfassung,Dispositions transitoires selon l’arrêté fédéral du 18 décembre 1998 relatif à une mise à jour de la Constitution fédérale,Disposizioni transitorie secondo il decreto federaledel 18 dicembre 1998 su una nuova Costituzione federale
-BV,197,Übergangsbestimmungen nach Annahme der Bundesverfassung vom 18. April 1999,Dispositions transitoires après acceptation de la Constitution du 18 avril 1999,Disposizioni transitorie successive all’accettazionedella Costituzione federale del 18 aprile 1999
+BV,196,Übergangsbestimmungen gemäss Bundesbeschluss vom 18. Dezember 1998 über eine neue Bundesverfassung,Dispositions transitoires selon l’arrêté fédéral du 18 décembre 1998 relatif à une mise à jour de la Constitution fédérale,Disposizioni transitorie secondo il decreto federale del 18 dicembre 1998 su una nuova Costituzione federale
+BV,197,Übergangsbestimmungen nach Annahme der Bundesverfassung vom 18. April 1999,Dispositions transitoires après acceptation de la Constitution du 18 avril 1999,Disposizioni transitorie successive all’accettazione della Costituzione federale del 18 aprile 1999
 FINMAG,1,Gegenstand,Objet,Oggetto
 FINMAG,2,Verhältnis zu den Finanzmarktgesetzen,Relation avec les lois sur les marchés financiers,Relazione con le leggi sui mercati finanziari
 FINMAG,3,Beaufsichtigte,Assujettis,Assoggettati alla vigilanza
@@ -321,7 +321,7 @@ BankG,14,Beteiligungskapital von Genossenschaftsbanken,Capital de participation 
 BankG,14a,"Reserve, Dividenden und Erwerb eigener Beteiligungsscheine von Genossenschaftsbanken","Réserves, dividendes et acquisition par la banque coopérative de ses propres bons de participation sociale","Riserva, dividendi e acquisto di buoni di partecipazione propri di banche cooperative"
 BankG,25,Voraussetzungen,Conditions,Condizioni
 BankG,26,Schutzmassnahmen,Mesures protectrices,Misure di protezione
-BankG,27,"Vorrang von Aufrechnungs-, Verwertungs- und Übertragungsvereinbarungen","Primauté des accords de compensation, de réalisation et de transfert","Prevalenza degli accordi di compensazione, di valorizzazionee di trasferimento"
+BankG,27,"Vorrang von Aufrechnungs-, Verwertungs- und Übertragungsvereinbarungen","Primauté des accords de compensation, de réalisation et de transfert","Prevalenza degli accordi di compensazione, di valorizzazione e di trasferimento"
 BankG,28,Sanierungsverfahren,Procédure d’assainissement,Procedura di risanamento
 BankG,28a,Sanierung von Kantonalbanken,Assainissement des banques cantonales,Risanamento di banche cantonali
 BankG,29,Sanierung der Bank,Assainissement de la banque,Risanamento della banca
@@ -828,7 +828,7 @@ GwV-FINMA,37,Korrespondenzbankbeziehungen mit ausländischen Banken,Relations de
 GwV-FINMA,38,Kriterien für Transaktionen mit erhöhten Risiken,Critères des transactions comportant des risques accrus,Criteri per transazioni che comportano un rischio superiore
 GwV-FINMA,39,Dokumentationspflicht,Obligation d’établir et de conserver des documents,Obbligo di allestire documenti
 GwV-FINMA,40,Fondsleitungen und KAG-Investmentgesellschaften,Directions de fonds et sociétés d’investissement au sens de la LPCC,Direzioni dei fondi e società d’investimento ai sensi della LICol
-GwV-FINMA,41,Verwalter von Kollektivvermögen von ausländischen kollektivenKapitalanlagen,Gestionnaires de fortune collective de placements collectifs de capitaux étrangers,Gestori di patrimoni collettivi di investimenti collettivi di capitali esteri
+GwV-FINMA,41,Verwalter von Kollektivvermögen von ausländischen kollektiven Kapitalanlagen,Gestionnaires de fortune collective de placements collectifs de capitaux étrangers,Gestori di patrimoni collettivi di investimenti collettivi di capitali esteri
 GwV-FINMA,42,Reglement der Selbstregulierungsorganisation des Schweizerischen Versicherungsverbandes zur Bekämpfung der Geldwäscherei und Terrorismusfinanzierung,Règlement de l’organisme d’autorégulation de l’Association Suisse d’Assurances pour la lutte contre le blanchiment d’argent et le financement du terrorisme,Regolamento dell’Organismo di autodisciplina dell’Associazione Svizzera d’Assicurazioni per la lotta contro il riciclaggio di denaro e il finanziamento del terrorismo
 GwV-FINMA,43,Ausnahmen,Exceptions,Eccezioni
 GwV-FINMA,44,Erforderliche Angaben,Informations requises,Informazioni necessarie
@@ -856,16 +856,16 @@ GwV-FINMA,65,Spezialgesetzlich beaufsichtigter Finanzintermediär oder steuerbef
 GwV-FINMA,65a,Lebensversicherung mit separater Konto- oder Depotführung (Insurance Wrapper),Assurance-vie avec gestion séparée du compte ou du dépôt (insurance wrapper),Assicurazione sulla vita con tenuta di conto o di deposito separata (insurance wrapper)
 GwV-FINMA,66,Kollektive Anlageform oder Beteiligungsgesellschaft als Vertragspartei,Forme de placement collectif ou société de participations en tant que cocontractant,Forma d’investimento collettivo o società di partecipazione come controparte
 GwV-FINMA,67,Einfache Gesellschaften,Société simple,Società semplici
-GwV-FINMA,69,"Erneute Identifizierung oder Feststellung der Kontrollinhaberin,des Kontrollinhabers und der an Vermögenswerten wirtschaftlichberechtigten Person",Renouvellement de la vérification de l’identité du cocontractant ou de l’identification du détenteur du contrôle et de l’ayant droit économique des valeurs patrimoniales,Rinnovo dell’identificazione o accertamento del detentore del controllo e dell’avente economicamente diritto dei valori patrimoniali
+GwV-FINMA,69,"Erneute Identifizierung oder Feststellung der Kontrollinhaberin, des Kontrollinhabers und der an Vermögenswerten wirtschaftlich berechtigten Person",Renouvellement de la vérification de l’identité du cocontractant ou de l’identification du détenteur du contrôle et de l’ayant droit économique des valeurs patrimoniales,Rinnovo dell’identificazione o accertamento del detentore del controllo e dell’avente economicamente diritto dei valori patrimoniali
 GwV-FINMA,70,Abbruch der Geschäftsbeziehung,Rupture de la relation d’affaires,Interruzione della relazione d’affari
-GwV-FINMA,71,"Identifizierung der Vertragspartei und Feststellungder Kontrollinhaberin, des Kontrollinhabers und der anVermögenswerten wirtschaftlich berechtigten Person im Konzern",Vérification de l’identité du cocontractant et identification du détenteur du contrôle et de l’ayant droit économique des valeurs patrimoniales au sein d’un groupe,Identificazione della controparte e accertamento del detentore del controllo e dell’avente economicamente diritto dei valori patrimoniali nell’ambito di un gruppo
+GwV-FINMA,71,"Identifizierung der Vertragspartei und Feststellung der Kontrollinhaberin, des Kontrollinhabers und der an Vermögenswerten wirtschaftlich berechtigten Person im Konzern",Vérification de l’identité du cocontractant et identification du détenteur du contrôle et de l’ayant droit économique des valeurs patrimoniales au sein d’un groupe,Identificazione della controparte e accertamento del detentore del controllo e dell’avente economicamente diritto dei valori patrimoniali nell’ambito di un gruppo
 GwV-FINMA,72,Kriterien für Geschäftsbeziehungen mit erhöhten Risiken,Critères des relations d’affaires comportant des risques accrus,Criteri per relazioni d’affari che comportano un rischio superiore
 GwV-FINMA,73,Geld- und Wertübertragung,Transmission de fonds et de valeurs,Trasferimento di denaro e di valori
-GwV-FINMA,75,Geldwäschereifachstelle für Finanzintermediäre,Service spécialisé de lutte contre le blanchiment d’argentpour les intermédiaires financiers,Servizio di lotta contro il riciclaggio di denaro per intermediari finanziari
+GwV-FINMA,75,Geldwäschereifachstelle für Finanzintermediäre,Service spécialisé de lutte contre le blanchiment d’argent pour les intermédiaires financiers,Servizio di lotta contro il riciclaggio di denaro per intermediari finanziari
 GwV-FINMA,75a,Geldwäschereifachstelle für Personen nach Artikel 1b BankG,Service spécialisé de lutte contre le blanchiment pour les personnes au sens de l’art. 1b LB,Servizio di lotta contro il riciclaggio di denaro per le persone ai sensi dell’articolo 1b LBCR
 GwV-FINMA,77,Aufhebung eines anderen Erlasses,Abrogation d’un autre acte,Abrogazione di un altro atto normativo
 GwV-FINMA,78,Übergangsbestimmungen,Dispositions transitoires,Disposizioni transitorie
-GwV-FINMA,78a,Übergangsbestimmungen zur Änderung vom 4. November 2020,Dispositions transitoires concernant la modificationdu 4 novembre 2020,Disposizioni transitorie della modifica del 4 novembre 2020
+GwV-FINMA,78a,Übergangsbestimmungen zur Änderung vom 4. November 2020,Dispositions transitoires concernant la modification du 4 novembre 2020,Disposizioni transitorie della modifica del 4 novembre 2020
 GwV-FINMA,78b,Übergangsbestimmung zur Änderung vom 27. Oktober 2022,Disposition transitoire relative à la modification du 27 octobre 2022,Disposizione transitoria della modifica del 27 ottobre 2022
 GwV-FINMA,79,Inkrafttreten,Entrée en vigueur,Entrata in vigore
 FINIG,1,Gegenstand und Zweck,Objet et but,Oggetto e scopo
@@ -1304,7 +1304,7 @@ FinfraG,18,Diskriminierungsfreier und offener Zugang,Accès libre et non discrim
 FinfraG,19,Dokumentations- und Aufbewahrungspflichten,Obligation de consigner et de conserver des documents,Obblighi di documentazione e di conservazione
 FinfraG,20,Vermeidung von Interessenkonflikten,Prévention des conflits d’intérêts,Prevenzione di conflitti di interessi
 FinfraG,21,Veröffentlichung wesentlicher Informationen,Publication des informations essentielles,Pubblicazione delle informazioni essenziali
-FinfraG,22,Systemisch bedeutsame Finanzmarktinfrastrukturen undGeschäftsprozesse,Infrastructures des marchés financiers et processus opérationnels d’importance systémique,Infrastrutture del mercato finanziario e processi operativi di rilevanza sistemica
+FinfraG,22,Systemisch bedeutsame Finanzmarktinfrastrukturen und Geschäftsprozesse,Infrastructures des marchés financiers et processus opérationnels d’importance systémique,Infrastrutture del mercato finanziario e processi operativi di rilevanza sistemica
 FinfraG,23,Besondere Anforderungen,Exigences spéciales,Requisiti particolari
 FinfraG,24,Stabilisierungs- und Abwicklungsplanung,Plan de stabilisation et plan de liquidation,Piano di stabilizzazione e piano di liquidazione
 FinfraG,26,Begriffe,Définitions,Definizioni
@@ -1344,7 +1344,7 @@ FinfraG,57,Genehmigung,Approbation,Approvazione
 FinfraG,58,Preisbekanntgabe,Publication des prix,Comunicazione dei prezzi
 FinfraG,59,Segregierung,Ségrégation,Segregazione
 FinfraG,61,Begriffe,Définitions,Definizioni
-FinfraG,62,"Grundsätze der Verwahrung, Verbuchung und Übertragungvon Effekten","Principes de la conservation, de la comptabilisation et du transfert de valeurs mobilières","Principi di custodia, registrazione e trasferimento di valori mobiliari"
+FinfraG,62,"Grundsätze der Verwahrung, Verbuchung und Übertragung von Effekten","Principes de la conservation, de la comptabilisation et du transfert de valeurs mobilières","Principi di custodia, registrazione e trasferimento di valori mobiliari"
 FinfraG,63,Abwicklungsfristen,Délais de règlement,Termini per il regolamento delle operazioni
 FinfraG,64,Sicherheiten,Garanties,Garanzie
 FinfraG,65,Erfüllung der Zahlungsverpflichtungen,Respect des obligations de paiement,Adempimento delle obbligazioni di pagamento
@@ -1988,13 +1988,13 @@ FINIV-FINMA,2,Zu deckende Berufshaftungsrisiken,Risques de responsabilité civil
 FINIV-FINMA,3,Höhe des Versicherungsschutzes,Montant de couverture de l’assurance,Ammontare della copertura assicurativa
 FINIV-FINMA,4,Meldepflicht bei Kündigungen und Änderungen,Communication des résiliations et des modifications,Obbligo di comunicazione in caso di disdette e mutamenti
 FINIV-FINMA,5,Zu berücksichtigende Vermögenswerte,Valeurs patrimoniales à prendre en compte,Valori patrimoniali da considerare
-FINIV-FINMA,6,Bewertung der verwalteten Vermögen kollektiver Kapitalanlagen,Évaluation des valeurs patrimoniales des placementscollectifs administrés,Valutazione dei patrimoni gestiti di investimenti collettivi di capitale
+FINIV-FINMA,6,Bewertung der verwalteten Vermögen kollektiver Kapitalanlagen,Évaluation des valeurs patrimoniales des placements collectifs administrés,Valutazione dei patrimoni gestiti di investimenti collettivi di capitale
 FINIV-FINMA,7,Bewertung der verwalteten Vorsorgevermögen,Évaluation de la fortune de prévoyance gérée,Valutazione dei patrimoni di previdenza gestiti
 FINIV-FINMA,8,Grundsätze des Risikomanagements und der internen Kontrolle,Principes de gestion des risques et de contrôle interne,Principi della gestione dei rischi e del controllo interno
 FINIV-FINMA,9,Umsetzung des Risikomanagements,Mise en œuvre de la gestion des risques,Attuazione della gestione dei rischi
 FINIV-FINMA,10,Beurteilung der Risiken einer kollektiven Kapitalanlage,Évaluation des risques d’un placement collectif,Valutazione dei rischi di un investimento collettivo di capitale
 FINIV-FINMA,11,Interne Richtlinien zu Risikomanagement und -kontrolle,Directives internes relatives à la gestion et au contrôle des risques,Direttive interne sulla gestione e il controllo dei rischi
-FINIV-FINMA,12,Interne Richtlinien zu Anlagetechniken und Derivaten,Directives internes relatives aux techniques de placementet aux dérivés,Direttive interne sulle tecniche d’investimento e i derivati
+FINIV-FINMA,12,Interne Richtlinien zu Anlagetechniken und Derivaten,Directives internes relatives aux techniques de placement et aux dérivés,Direttive interne sulle tecniche d’investimento e i derivati
 FINIV-FINMA,13,Weitere Pflichten betreffend das Risikomanagement,Autres obligations liées à la gestion des risques,Altri obblighi concernenti la gestione dei rischi
 FINIV-FINMA,14,Risikokontrolle,Contrôle des risques,Controllo dei rischi
 FINIV-FINMA,15,Anforderungen,Exigences,Requisiti
@@ -2308,7 +2308,7 @@ FINMA-PersV,39,Vergünstigungen,Avantages,Agevolazioni
 FINMA-PersV,40,Verfahren,Procédure,Procedura
 FINMA-PersV,41,Verjährung,Prescription,Prescrizione
 FINMA-PersV,42,Übergangsbestimmung Überbrückungsrente,Disposition transitoire concernant les rentes transitoires,Disposizioni transitorie concernenti le rendite transitorie
-FINMA-PersV,42a,Übergangsbestimmungen zur Änderung vom 25. Februar 2015,Dispositions transitoires relatives à la modificationdu 25 février 2015,Disposizioni transitorie della modifica del 25 febbraio 2015
+FINMA-PersV,42a,Übergangsbestimmungen zur Änderung vom 25. Februar 2015,Dispositions transitoires relatives à la modification du 25 février 2015,Disposizioni transitorie della modifica del 25 febbraio 2015
 FINMA-PersV,43,Inkrafttreten,Entrée en vigueur,Entrata in vigore
 OffV-FINMA,1,Gegenstand,Objet,Oggetto
 OffV-FINMA,2,Geltungsbereich,Champ d’application,Campo di applicazione

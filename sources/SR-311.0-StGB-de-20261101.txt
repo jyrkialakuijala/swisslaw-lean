@@ -13,6 +13,8 @@ Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 in Kraft seit 1. Juli 2012 (AS
 BBl 1918 IV 1
 beschliesst:
 
+Erstes Buch: Allgemeine Bestimmungen
+
 Erster Teil: Verbrechen und Vergehen
 
 Erster Titel: Geltungsbereich
@@ -1258,6 +1260,8 @@ Art. 110
 5 Öffentliche Urkunden sind Urkunden, die von Mitgliedern einer Behörde, Beamten und Personen öffentlichen Glaubens in Wahrnehmung hoheitlicher Funktionen ausgestellt werden. Nicht als öffentliche Urkunden gelten Urkunden, die von der Verwaltung der wirtschaftlichen Unternehmungen und Monopolbetriebe des Staates oder anderer öffentlich-rechtlicher Körperschaften und Anstalten in zivilrechtlichen Geschäften ausgestellt werden.
 6 Der Tag hat 24 aufeinander folgende Stunden. Der Monat und das Jahr werden nach der Kalenderzeit berechnet.
 7 Untersuchungshaft ist jede in einem Strafverfahren verhängte Haft, Untersuchungs‑, Sicherheits- und Auslieferungshaft.
+
+Zweites Buch: Besondere Bestimmungen
 
 Erster Titel: Strafbare Handlungen gegen Leib und Leben
 
@@ -3298,6 +3302,8 @@ Wer unbefugt die Uniform des schweizerischen Heeres trägt, wird mit Busse bestr
 
 Art. 332
 
+Drittes Buch: Einführung und Anwendung des Gesetzes
+
 Erster Titel: Verhältnis dieses Gesetzes zu andern Gesetzen des Bundes und zu den Gesetzen der Kantone
 
 Anwendung des Allgemeinen Teils auf andere Bundesgesetze
@@ -3732,6 +3738,10 @@ Die Kantone teilen dem Bund die nötigen Einführungsbestimmungen zum Schweizeri
 
 Art. 392
 Dieses Gesetz tritt am 1. Januar 1942 in Kraft.
+
+Schlussbestimmungen der Änderung vom 18. März 1971
+
+Schlussbestimmungen der Änderung vom 13. Dezember 2002
 1. Vollzug von Strafen
 1 Artikel 46 ist auf den Widerruf des bedingten Strafvollzugs, der nach bisherigem Recht angeordnet wurde, anwendbar. Das Gericht kann an Stelle der Freiheitsstrafe eine Geldstrafe (Art. 34–36) oder gemeinnützige Arbeit (Art. 37–39) anordnen.
 2 Die nach bisherigem Recht ausgesprochenen Nebenstrafen Amtsunfähigkeit (alt-Art. 51), Entziehung der elterlichen Gewalt und der Vormundschaft (alt-Art. 53), Landesverweisung auf Grund eines Strafurteils (alt-Art. 55), Wirtshausverbot (alt-Art. 56) sind mit Inkrafttreten des neuen Rechts aufgehoben.
@@ -3744,6 +3754,12 @@ b. Die Einweisung junger Erwachsener in eine Arbeitserziehungsanstalt (Art. 100b
 3. …
 4. Einrichtungen für den Massnahmenvollzug
 Die Kantone errichten bis spätestens zehn Jahre nach Inkrafttreten dieser Änderungen Einrichtungen für den Vollzug der Massnahmen nach den Artikeln 59 Absatz 3 sowie 64 Absatz 3.
+
+Übergangsbestimmung zur Änderung vom 26. September 2014
 Das Informationsrecht nach Artikel 92a ist auch auf den Vollzug anwendbar, der nach bisherigem Recht angeordnet worden ist.
+
+Übergangsbestimmung der Änderung vom 12. Dezember 2014
 Artikel 305bis ist nicht anwendbar auf qualifizierte Steuervergehen im Sinne von Artikel 305bis Ziffer 1bis, die vor dem Inkrafttreten der Änderung vom 12. Dezember 2014 begangen wurden.
+
+Übergangsbestimmung zur Änderung vom 19. Juni 2015
 Wurde der Täter innerhalb der letzten fünf Jahre vor der Tat nach bisherigem Recht zu einer Geldstrafe von mehr als 180 Tagessätzen verurteilt, so ist der Aufschub des Vollzugs einer Strafe (Art. 42 Abs. 1) nur zulässig, wenn besonders günstige Umstände vorliegen.

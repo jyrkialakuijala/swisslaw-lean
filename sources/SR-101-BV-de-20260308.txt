@@ -1348,7 +1348,17 @@ Die Verlagerung des Gütertransitverkehrs auf die Schiene muss zehn Jahre nach d
 Übergangsbestimmung zu Art. 85 (Pauschale Schwerverkehrsabgabe)
 1 Der Bund erhebt für die Benützung der dem allgemeinen Verkehr geöffneten Strassen auf in- und ausländischen Motorfahrzeugen und Anhängern mit einem Gesamtgewicht von je über 3,5 t eine jährliche Abgabe.
 2 Diese Abgabe beträgt:
-Fr. a. für Lastwagen und Sattelmotorfahrzeuge von – über 3,5 bis 12 t 650 – über 12 bis 18 t 2000 – über 18 bis 26 t 3000 – über 26 t 4000 b. für Anhänger von – über 3,5 bis 8 t 650 – über 8 bis 10 t 1500 – über 10 t 2000 c. für Gesellschaftswagen 650
+ | Fr.
+a. für Lastwagen und Sattelmotorfahrzeuge von | 
+– über 3,5 bis 12 t | 650
+– über 12 bis 18 t | 2000
+– über 18 bis 26 t | 3000
+– über 26 t | 4000
+b. für Anhänger von
+– über 3,5 bis 8 t | 650
+– über 8 bis 10 t | 1500
+– über 10 t | 2000
+c. für Gesellschaftswagen | 650
 3 Die Abgabesätze können in der Form eines Bundesgesetzes angepasst werden, sofern die Strassenverkehrskosten dies rechtfertigen.
 4 Ausserdem kann der Bundesrat die Tarifkategorie ab 12 t nach Absatz 2 auf dem Verordnungsweg an allfällige Änderungen der Gewichtskategorien im Strassenverkehrsgesetz vom 19. Dezember 1958 anpassen.
 5 Der Bundesrat bestimmt für Fahrzeuge, die nicht das ganze Jahr in der Schweiz im Verkehr stehen, entsprechend abgestufte Abgabesätze; er berücksichtigt den Erhebungsaufwand.
@@ -1461,6 +1471,8 @@ e. die Übergangsregelungen.
 2 Der Anspruch auf den jährlichen Zuschlag entsteht spätestens mit Beginn des zweiten Kalenderjahres, das der Annahme dieser Bestimmung durch Volk und Stände folgt.
 3 Das Gesetz stellt sicher, dass der jährliche Zuschlag weder zu einer Reduktion der Ergänzungsleistungen noch zum Verlust des Anspruchs auf diese Leistungen führt.
 Datum des Inkrafttretens: 1. Januar 2000
+
+Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998
 II
 1 Die Bundesverfassung der Schweizerischen Eidgenossenschaft vom 29. Mai 1874 wird aufgehoben.
 2 Die folgenden Bestimmungen der Bundesverfassung, die in Gesetzesrecht zu überführen sind, gelten weiter bis zum Inkrafttreten der entsprechenden gesetzlichen Bestimmungen:
@@ -1482,6 +1494,8 @@ III
 IV
 1 Dieser Beschluss wird Volk und Ständen zur Abstimmung unterbreitet.
 2 Die Bundesversammlung bestimmt das Inkrafttreten.
+
+Sachverzeichnis
 Die arabischen Zahlen beziehen sich auf die Artikelnummern, römische Ziffern auf die Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998.
 Die Hinweise sind bloss informell und haben keine rechtliche Verbindlichkeit.
 

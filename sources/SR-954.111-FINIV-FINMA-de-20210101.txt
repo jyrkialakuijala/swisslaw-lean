@@ -3,12 +3,12 @@ Consolidated version of 2021-01-01, rendered from the Fedlex Akoma Ntoso XML
 (https://fedlex.data.admin.ch/eli/cc/2020/922). Footnotes omitted.
 
 954.111
-Verordnungder Eidgenössischen Finanzmarktaufsichtüber die Finanzinstitute
+Verordnung der Eidgenössischen Finanzmarktaufsicht über die Finanzinstitute
 (Finanzinstitutsverordnung-FINMA, FINIV-FINMA)
 vom 4. November 2020 (Stand am 1. Januar 2021)
 
 Die Eidgenössische Finanzmarktaufsicht (FINMA),
-gestützt auf Artikel 46 Absatz 5 des Finanzinstitutsgesetzes vom 15. Juni 2018 (FINIG), die Artikel 11, 31 Absatz 3, 34 Absatz 4, 41 Absatz 9, 44 Absatz 3, 57 Absatz 8 der Finanzinstitutsverordnung vom 6. November 2019 (FINIV) undauf Artikel 5 Absatz 5 der Finanzmarktprüfverordnung vom 5. November 2014 (FINMA-PV),
+gestützt auf Artikel 46 Absatz 5 des Finanzinstitutsgesetzes vom 15. Juni 2018 (FINIG), die Artikel 11, 31 Absatz 3, 34 Absatz 4, 41 Absatz 9, 44 Absatz 3, 57 Absatz 8 der Finanzinstitutsverordnung vom 6. November 2019 (FINIV) und auf Artikel 5 Absatz 5 der Finanzmarktprüfverordnung vom 5. November 2014 (FINMA-PV),
 SR 954.1
 SR 954.11
 SR 956.161
@@ -173,7 +173,7 @@ Art. 18
 1 Für Fondsleitungen gelten die Artikel 8–14 sinngemäss.
 2 Beim Risikomanagement kann die Fondsleitung die entsprechenden Massnahmen des Vermögensverwalters für Kollektivvermögen im Rahmen ihrer risikobasierten Beurteilung berücksichtigen.
 
-4. Kapitel: Aufsichtsprüfung und Rechnungsprüfung für Verwaltervon Kollektivvermögen und Fondsleitungen
+4. Kapitel: Aufsichtsprüfung und Rechnungsprüfung für Verwalter von Kollektivvermögen und Fondsleitungen
 
 Art. 19 Aufteilung in Rechnungsprüfung und Aufsichtsprüfung
 (Art. 5 Abs. 5 FINMA-PV)

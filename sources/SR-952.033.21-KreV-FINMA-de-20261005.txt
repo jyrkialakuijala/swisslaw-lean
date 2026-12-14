@@ -3,7 +3,7 @@ Consolidated version of 2026-10-05, rendered from the Fedlex Akoma Ntoso XML
 (https://fedlex.data.admin.ch/eli/cc/2024/141). Footnotes omitted.
 
 952.033.21
-Verordnung der FINMAüber die Kreditrisiken der Banken und Wertpapierhäuser
+Verordnung der FINMA über die Kreditrisiken der Banken und Wertpapierhäuser
 (KreV-FINMA)
 vom 6. März 2024 (Stand am 5. Oktober 2026)
 

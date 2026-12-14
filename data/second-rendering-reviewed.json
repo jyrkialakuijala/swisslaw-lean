@@ -1,0 +1,16 @@
+{
+ "BV article 196": "Fedlex's HTML numbers the transitional provisions of Art. 196 «1.», «2.», …; the XML has no number on these subdivisions. Presentation of the HTML.",
+ "BV article 197": "As Art. 196: the HTML numbers the subdivisions of Art. 197, the XML does not.",
+ "KKV article 126z": "The XML numbers Art. 126ztredecies «Art. 126z» with «tredecies» at the start of the heading; Fedlex's HTML keeps that and gives it the id of Art. 126z. tools/totext.py restores «Art. 126ztredecies», so the comparison pairs the HTML's article with the real Art. 126z.",
+ "BankV article 30": "The XML of Fedlex has no space here; Fedlex's HTML of the same version has one. The text keeps the XML: a typo in the XML.",
+ "BankV article 39": "The XML of Fedlex has no space here; Fedlex's HTML of the same version has one. The text keeps the XML: a typo in the XML.",
+ "LiqV article 6": "The XML of Fedlex has no space here; Fedlex's HTML of the same version has one. The text keeps the XML: a typo in the XML.",
+ "FIDLEG article 46": "The XML of Fedlex has no space here; Fedlex's HTML of the same version has one. The text keeps the XML: a typo in the XML.",
+ "FIDLEV article 7": "The XML of Fedlex has no space here; Fedlex's HTML of the same version has one. The text keeps the XML: a typo in the XML.",
+ "FinfraG article 103": "The XML of Fedlex has no space here; Fedlex's HTML of the same version has one. The text keeps the XML: a typo in the XML.",
+ "FinfraG article 111": "The XML of Fedlex has no space here; Fedlex's HTML of the same version has one. The text keeps the XML: a typo in the XML.",
+ "FinfraG article 115": "The XML of Fedlex has no space here; Fedlex's HTML of the same version has one. The text keeps the XML: a typo in the XML.",
+ "KKV article 31a": "The XML of Fedlex has no space here; Fedlex's HTML of the same version has one. The text keeps the XML: a typo in the XML.",
+ "KKV article 108a": "The XML of Fedlex has no space here; Fedlex's HTML of the same version has one. The text keeps the XML: a typo in the XML.",
+ "KKV article 126d": "The XML of Fedlex has no space here; Fedlex's HTML of the same version has one. The text keeps the XML: a typo in the XML."
+}

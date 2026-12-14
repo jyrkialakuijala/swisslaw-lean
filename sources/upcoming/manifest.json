@@ -16,7 +16,7 @@
   "version": "2027-01-01",
   "language": "de",
   "file": "SR-952.02-BankV-de-20270101.txt",
-  "sha256": "ae641f7680f2145f93e0675f717f8aa80a8ba58c12d5649f9c1c5dcc90f9a2fc",
+  "sha256": "2be8d97dcff01cc81c3d50cea9624de003de7efd285dd9accaa091f4926f34da",
   "xmlSha256": "6a0a457aad74e50182cbc56f9bf28ce8448b24360998467ef9efed2061d86183"
  },
  {
@@ -36,7 +36,7 @@
   "version": "2027-01-01",
   "language": "de",
   "file": "SR-952.06-LiqV-de-20270101.txt",
-  "sha256": "04488137160fddfaa9b516e4f9ce5a6ac8cecaec683a814052668ccce8a3c7f3",
+  "sha256": "c855058a111a4daccffc16a7621984fe8978a63e5e08f6ed981f4498d5eb4e85",
   "xmlSha256": "79b339bd1320345a44411356f777dea1fd1a1f6e40b80e126208a9ac4478900e"
  },
  {
@@ -46,7 +46,7 @@
   "version": "2027-01-01",
   "language": "de",
   "file": "SR-955.033.0-GwV-FINMA-de-20270101.txt",
-  "sha256": "f7cf70b6ba35b7cf066ddfd77a9991cd3cf1244500deec2c89cabb3150a3c421",
+  "sha256": "8ceab61899071dbd5d5d75689ffeb5770c7e6e5b21399e0f5ee0175f4be677f1",
   "xmlSha256": "066a088e80435c747279ee7f8f2f94572f2dde8a32769a66106cfd1c1467b744"
  },
  {
@@ -56,7 +56,7 @@
   "version": "2027-01-01",
   "language": "de",
   "file": "SR-958.11-FinfraV-de-20270101.txt",
-  "sha256": "54bdc405ad2e839deed807c9d91d7f7672e48c5745f39cdfe398fa8672d00591",
+  "sha256": "af5c930b70c7f63248bc75429f90841a5e43efa5b686791134dc1b17b971aed5",
   "xmlSha256": "c0acf0d7d0dd07a1e95a9d5fcae680d399039203b1d5693fd078f2e0c8ee7dbc"
  },
  {
@@ -66,7 +66,7 @@
   "version": "2027-01-01",
   "language": "de",
   "file": "SR-956.122-FINMA-GebV-de-20270101.txt",
-  "sha256": "2e02e0b096c6516459f83ce238dda1813654153f9d9b4e898df4525f233547de",
+  "sha256": "4990333cfd99d6d56ebc237fea01758d8aa5cabb599b77e6ae9ed1287bbb2213",
   "xmlSha256": "cb5b1f576e1d7bd29996c302d782784ffa824eb5628582839e38b02b425fc596"
  },
  {
@@ -76,7 +76,7 @@
   "version": "2027-01-01",
   "language": "de",
   "file": "SR-952.034.1-RVV-FINMA-de-20270101.txt",
-  "sha256": "689c859583dcda1f1623148c75743515a5426d270f085c0508e7b618b806016a",
+  "sha256": "e913288b17f3ae66aa26c0547b80d1e3fc3130c1ed7f1c5184abda6885b51dd6",
   "xmlSha256": "1fc42776acad4e403dfe789788c00a8fe07457dc9473f49e126f02308f8fe23b"
  },
  {
@@ -86,7 +86,7 @@
   "version": "2027-01-01",
   "language": "de",
   "file": "SR-952.061-LiqV-FINMA-de-20270101.txt",
-  "sha256": "dffbfcd5bc0cf470e3e54b6e4ed9e32db64f3acbe83c3f8460a07e6ce4c8f130",
+  "sha256": "2387d2ad810538928518ae651e845d23ee0fed3be7c10514dbd2cc97ad0c2328",
   "xmlSha256": "b2d75081ff38b1e54e97c33918a1d328761e59463cd5d2b97e740c1b216c57e3"
  },
  {
@@ -96,7 +96,7 @@
   "version": "2029-01-01",
   "language": "de",
   "file": "SR-101-BV-de-20290101.txt",
-  "sha256": "b4077bba92d263182dd3fb16c5559bc6df3be7ec55041246149c887f05eebbd0",
+  "sha256": "0f51dbf173febb445efb2932287ab03091818288028560a717135cfe49b837f0",
   "xmlSha256": "a1c68ad2b078baee614e8a04332a83d5021935e194886625b98810ddd159af7f"
  },
  {
@@ -131,7 +131,7 @@
   "version": "2029-01-01",
   "language": "de",
   "file": "SR-958.1-FinfraG-de-20290101.txt",
-  "sha256": "105d525c10c911612a733563efa95bcb958f77137ae4ea8ebd098342d436ca35",
+  "sha256": "55a089ac410aee7cef2407e6dde1a30d50318b5a722f1b33fedc6ac161e8d738",
   "xmlSha256": "61133de2738d5c5d050bd67246516447a24df5846898f173584bc7162025d68e",
   "builtFrom": [
    {

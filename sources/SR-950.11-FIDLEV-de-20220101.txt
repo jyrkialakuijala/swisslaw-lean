@@ -3,7 +3,7 @@ Consolidated version of 2022-01-01, rendered from the Fedlex Akoma Ntoso XML
 (https://fedlex.data.admin.ch/eli/cc/2019/759). Footnotes omitted.
 
 950.11
-Verordnungüber die Finanzdienstleistungen
+Verordnung über die Finanzdienstleistungen
 (Finanzdienstleistungsverordnung, FIDLEV)
 vom 6. November 2019 (Stand am 1. Januar 2022)
 
@@ -928,7 +928,7 @@ Art. 112
 Diese Verordnung tritt am 1. Januar 2020 in Kraft.
 
 (Art. 50, 54 und 57)
-Mindestinhalt des ProspektsSchema für Beteiligungspapiere
+Mindestinhalt des Prospekts Schema für Beteiligungspapiere
 0
 Erleichterungen und Angaben auf der ersten Seite
 0.1
@@ -2408,7 +2408,7 @@ Das Basisinformationsblatt kann eine Beschreibung der Privatkundinnen und -kunde
 3.4
 Möglichkeit der Darstellung der Angaben nach Ziffer 3
 Die Angaben nach Ziffer 3 können wie im folgenden Beispiel in tabellarischer Form gemacht werden.
-Basiswert(ISIN) | Aktie der Z-AG(CH0001234565) | Referenzpreis | Schlusskurs der Aktie an der massgeblichen Börse am Bewertungstag
+Basiswert (ISIN) | Aktie der Z-AG (CH0001234565) | Referenzpreis | Schlusskurs der Aktie an der massgeblichen Börse am Bewertungstag
 Währung des Produkts | CHF | Massgebliche Börse | SIX Swiss Exchange
 Währung des Basiswerts | CHF | Bewertungstag | 1. April 2019
 Emissionstag | 1. April 2018 | Rückzahlungstag (Fälligkeit) | 10. April 2019
