@@ -78,6 +78,14 @@ For each change it checks that a theorem or test in the same module then fails.
   - Five constants no rule uses yet are pinned to the statute's figure: the countercyclical cap, the corporate fine cap, the sandbox cap, the flat fee base of FINMA-GebV and the seven-day payout deadlines.
 - **The first run caught 7 of 8.** Nothing pinned the first day of the summer suspension of Art. 46 BGG, so every edge of the three suspension periods is now tested.
 
+## Mutation test of the Python tools
+
+`tools/mutate_tools.py` (in `tools/pipeline.sh`; it needs the Fedlex cache) does the same for the tools: 27 mutations in the document checker, the matcher of moved provisions, the threshold checker, the random number generator, the consolidation builder, the step checker, the scorer of the labelled documents and the recall benchmark. Each runs in a scratch copy of the repository, so a mutated tool writes nothing into the working tree, and each must make the tool's self-test fail.
+
+- **Current result:** 27 of 27 caught.
+- **The first run caught 15 of 27.** The twelve survivors each got a test: a quotation before its citation, the normalisation of quotations, a version in force from its first day (`in_force_on`), the severity of a failing citation, Fedlex anchors, `below()` rejecting the biased top of the range, printed order of paragraphs and their insertion, provisions sharing only boilerplate, precision and recall on invented flags, and a finding about a subdivision counting for its article.
+- **One survivor was a bug.** French and Italian citations of an article with a Latin suffix («art. 5bis LBA») were not read: the optional letter took the «b» of «bis». They are now.
+
 ## Independent recount of the structure
 
 `tools/recount.py` shares no code with the generator. It reads the raw XML with regular expressions (not ElementTree), expands article ranges itself, and also counts the article headings in the plain text.

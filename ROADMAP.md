@@ -213,7 +213,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 174 | Look-through: each asset assigned to exactly one counterparty — **done** (`assignees_ne_nil`, `assignees_nodup`, `assignees_forced`) | M |
 | 175 | The software deduction and the CET1 ratio of `ERV.Capital` proved consistent — **done** (`counted_once`, `cet1_rate_kept`, `cet1_not_lower`) | S |
 | 176 | Mutation tests for the new modules (from 10 mutants to 30) — **done** (33 mutations, all caught; 9 survivors pinned) | S |
-| 177 | Mutation tests for the Python tools | M |
+| 177 | Mutation tests for the Python tools — **done** (`tools/mutate_tools.py`; 27 of 27 caught; one bug found, «art. 5bis» in French and Italian) | M |
 | 178 | A check that every definition has at least one worked example — **done** (`tools/worked_examples.py`, a list that may only shrink; 815 of 1162 reached) | S |
 | 179 | A register of every «reading adopted», each with its alternative — **changed**: the register is done (`tools/readings.py`, 58 readings, in CI); the alternatives are 180 | M |
 | 180 | Each alternative reading executable, with the cases where the results differ | M |

@@ -41,6 +41,7 @@ python3 -I tools/dated.py           # act structures indexed by date → SwissLa
 python3 -I tools/step_params.py     # the parameter register under the text of each step → results/step-params.json
 python3 -I tools/check_document.py --selftest   # the document checker on its invented example
 python3 -I tools/doc_score.py                   # precision and recall on the labelled invented documents
+python3 -I tools/mutate_tools.py                # each mutated tool fails its test (ROADMAP 177)
 for a in $(python3 -I -c "import json; print(' '.join(x['abbrev'] for x in json.load(open('tools/acts.json'))))"); do
   python3 -I tools/totext.py "$a" > /dev/null
 done

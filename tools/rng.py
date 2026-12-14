@@ -67,6 +67,11 @@ def selftest():
     xs = [r.below(10) for _ in range(10000)]
     assert all(0 <= x < 10 for x in xs) and all(900 < xs.count(k) < 1100 for k in range(10))
     assert Rng(7).next64() == Rng(7).next64() and Rng(7).next64() != Rng(8).next64()
+    # below() rejects the top of the range that would bias it: for n = 10 the last 6 values of 2^64
+    # (MASK % 10 == 5); the next value in range is taken instead.
+    r = Rng(0)
+    r.next64 = iter([MASK, MASK - 3, 13]).__next__
+    assert r.below(10) == 3
     print("rng: xoshiro256** and splitmix64 agree with the reference values")
 
 

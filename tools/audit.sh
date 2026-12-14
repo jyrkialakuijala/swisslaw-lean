@@ -89,6 +89,8 @@ python3 -I tools/rng.py --selftest > /dev/null || { echo "audit: tools/rng.py --
 python3 -I tools/worked_examples.py > /dev/null || { echo "audit: tools/worked_examples.py failed (a definition without a worked example, or the list to shrink)" >&2; status=1; }
 python3 -I tools/proposals.py --selftest > /dev/null || { echo "audit: tools/proposals.py --selftest failed" >&2; status=1; }
 python3 -I tools/readings.py --selftest > /dev/null || { echo "audit: tools/readings.py --selftest failed" >&2; status=1; }
+python3 -I tools/doc_score.py --selftest > /dev/null || { echo "audit: tools/doc_score.py --selftest failed" >&2; status=1; }
+python3 -I tools/consolidate.py --selftest > /dev/null || { echo "audit: tools/consolidate.py --selftest failed" >&2; status=1; }
 
 # Every module must be reachable from a root (SwissLaw.lean, Gen.lean, Gen/Dated.lean, Gen/Historical.lean, Gen/Findings.lean).
 missing=$(find SwissLaw -name '*.lean' | sed 's#\.lean$##; s#/#.#g' | sort | while read -r m; do

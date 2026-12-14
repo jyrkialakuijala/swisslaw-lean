@@ -21,7 +21,18 @@ def matches(case, f):
             and all(s in f["summary"] for s in case["contains"]))
 
 
+def selftest():
+    """The matching rule on invented findings: a subdivision counts for its article, a longer
+    number does not, and every string of 'contains' must be in the summary."""
+    case = {"act": "BankG", "site": "5", "contains": ["Lücke", "Abs."]}
+    f = lambda site, summary="Eine Lücke in Abs. 2": {"act": "BankG", "site": site, "summary": summary}
+    assert matches(case, f("5")) and matches(case, f("5/2")) and matches(case, f("5/2/a"))
+    assert not matches(case, f("50/1")) and not matches(case, f("5", "Eine Lücke"))
+    assert not matches(case, dict(f("5"), act="BankV"))
+
+
 def main():
+    selftest()
     cases = json.loads((ROOT / "data" / "benchmark" / "cases.json").read_text())["cases"]
     findings = json.loads((ROOT / "docs" / "data" / "findings.json").read_text())
     failed = []

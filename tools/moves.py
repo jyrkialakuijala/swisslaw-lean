@@ -106,6 +106,11 @@ def selftest():
     split = [art("9", [("", w1)]), art("10", [("", w2)])]
     assert concordance(list(old.values())[:1], split) == [("7", "1", "9", "", 1.0), ("7", "2", "10", "", 1.0)]
     assert article_moves(old, old) == {}
+    # Shared boilerplate is not a move: «… gelten sinngemäss für …» about other institutions (similarity 0.64).
+    b1 = "Die Bestimmungen über die Banken und ihre Prüfgesellschaften gelten sinngemäss für die Wertpapierhäuser."
+    b2 = "Die Bestimmungen über die Banken gelten sinngemäss für die Finanzgruppen und Finanzkonglomerate."
+    assert article_moves({"9": art("9", [("", b1)])}, {"9": rep, "9a": art("9a", [("", b2)])}) == {}
+    assert concordance([art("9", [("", b1)])], [art("9", [("", b2)])]) == []
     print("moves: selftest passed")
 
 

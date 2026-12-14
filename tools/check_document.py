@@ -454,7 +454,8 @@ def foreign_abbreviations():
     return _FOREIGN
 
 
-F_NUM = r"\d+[a-z]?(?:bis|ter|quater|quinquies|sexies|septies|octies|novies|decies)?"
+# The letter is optional and «bis» starts with a letter: the lookahead makes «5bis» backtrack to 5 + bis.
+F_NUM = r"\d+[a-z]?(?:bis|ter|quater|quinquies|sexies|septies|octies|novies|decies)?(?![a-z])"
 F_UNIT = {"al.": "Abs.", "alinéa": "Abs.", "alinéas": "Abs.", "cpv.": "Abs.", "capoverso": "Abs.", "capoversi": "Abs.",
           "let.": "Bst.", "lettre": "Bst.", "lettres": "Bst.", "lett.": "Bst.", "lettera": "Bst.", "lettere": "Bst.",
           "ch.": "Ziff.", "chiffre": "Ziff.", "chiffres": "Ziff.", "n.": "Ziff.", "numero": "Ziff.", "numeri": "Ziff.",
@@ -586,9 +587,7 @@ def check(documents, on_date=None):
             a = next(x for x in acts if x["abbrev"] == ab)
             history[ab] = [(v, g.parse_act(f)) for v, f in g.earlier_versions(a)]
         a = next(x for x in acts if x["abbrev"] == ab)
-        cands = [(v, arts) for v, arts in history[ab] if v <= day] + \
-                ([(a["version"], parsed[ab])] if a["version"] <= day else [])
-        return max(cands, key=lambda x: x[0]) if cands else None
+        return in_force_on(history[ab] + [(a["version"], parsed[ab])], day)
 
     rows = []    # document, at, text, act, article, path, finding, detail
     tally = Counter()
@@ -736,6 +735,13 @@ def check(documents, on_date=None):
 
 FLAGGED_NOT = ("ok", "none", "historical", "notChecked")
 # The exit status is the worst severity found: 3 high, 2 medium, 1 low, 0 none (--fail-on).
+def in_force_on(versions, day):
+    """Of (version, articles) pairs, the one in force on `day`: the latest version that entered
+    into force on that day or before (a version is in force from its first day); None before the first."""
+    cands = [(v, arts) for v, arts in versions if v <= day]
+    return max(cands, key=lambda x: x[0]) if cands else None
+
+
 LEVEL_NAMES = ["none", "low", "medium", "high"]
 SEVERITY = {"failsNow": 3, "unknownAct": 3, "quoteDiffers": 3, "circularNotInForce": 3, "failedOnDate": 3,
             "failsThen": 2, "circularRepealedThen": 2, "earlierAct": 2, "notYetInForce": 2, "rewordedSince": 2,
@@ -1126,6 +1132,16 @@ def selftest(update=False):
     assert sr_to_abbrev("Art. 42b Abs. 1 SR 952.02 und SR 952.06, Art. 14", {"952.02": "BankV", "952.06": "LiqV"}) == \
         "Art. 42b Abs. 1 BankV und LiqV Art. 14"
     assert AN_ART.sub(" ", "nach aArt. 5 und nArt. 6, Art. 7") == "nach  Art. 5 und  Art. 6, Art. 7"
+    vs = [("2020-01-01", "a"), ("2025-01-01", "b"), ("2027-01-01", "c")]
+    assert in_force_on(vs, "2026-12-31")[1] == "b" and in_force_on(vs, "2027-01-01")[1] == "c"
+    assert in_force_on(vs, "2019-12-31") is None
+    q = "„Der Finanzintermediär muss die Vertragspartei identifizieren“ (Art. 3 GwG)"
+    assert quotation(q, "Art. 3 GwG") == "Der Finanzintermediär muss die Vertragspartei identifizieren"
+    assert quotation("Art. 3 GwG: «Der Finanzintermediär muss identifizieren». Dann «noch ein Satz mehr»",
+                     "Art. 3 GwG") == "Der Finanzintermediär muss identifizieren"
+    assert qnorm(" «Die  Bank» – „muss“ melden. ") == "die bank - muss melden"
+    # The exit status: a citation that fails, an unknown act or a wrong quotation is «high».
+    assert all(LEVEL_NAMES[SEVERITY[f]] == "high" for f in ("failsNow", "unknownAct", "quoteDiffers"))
     summ = set_summary([("a.txt", "Z. 1", "Art. 5", "BankG", "5", "", "rewordedThen", "wording changes on 2027-01-01"),
                         ("b.txt", "Z. 2", "Art. 5", "BankG", "5", "", "ok", "")])
     assert "  Art. 5 BankG                    2    2" in summ and "  2027-01-01: 1 document(s), 1 citations" in summ, summ
@@ -1138,6 +1154,7 @@ def selftest(update=False):
                       ("art. 42b al. 1 et 2 OB", "Art. 42b Abs. 1 und 2 BankV"),
                       ("l’art. 6 de la LIMF", "l’Art. 6 FinfraG"), ("artt. 5 e 6 LRD", "Art. 5 und 6 GwG"),
                       ("art. 197 ch. 2 Cst.", "Art. 197 Ziff. 2 BV"),
+                      ("art. 5bis al. 1 LBA", "Art. 5bis Abs. 1 GwG"),
                       ("art. 8 LTF", "art. 8 LTF"), ("Art. 5 Abs. 2 GwG", "Art. 5 Abs. 2 GwG"),
                       ("under Art. 5 para. 2 let. a AMLA and", "under Art. 5 Abs. 2 Bst. a GwG and"),
                       ("Articles 3 and 4 of the BankA", "Art. 3 und 4 BankG"), ("Art. 14 LiqO", "Art. 14 LiqV"),

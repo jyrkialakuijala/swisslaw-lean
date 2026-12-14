@@ -5,6 +5,11 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Mutation tests for the Python tools** (ROADMAP 177).
+- `tools/mutate_tools.py` (in the pipeline) mutates the document checker, the matcher of moved provisions, the threshold checker, the random number generator, the consolidation builder, the step checker, the scorer and the recall benchmark, one change at a time in a scratch copy, and requires the tool's test to fail: 27 of 27 caught.
+- The first run left 12 uncaught; each now has a test. `doc_score.py` and `check_benchmark.py` gained self-tests, `check_document.py` the function `in_force_on`.
+- Fixed on the way: French and Italian citations with a Latin suffix («art. 5bis LBA», «art. 3ter cpv. 2 LBCR») were left unread.
+
 **The roll-over prepared** (ROADMAP 326; [REPRODUCE.md](REPRODUCE.md), «When a step enters into force»).
 - **Steps named by year.** The first step of `tools/upcoming.json` was `Gen.Upcoming` and `docs/data/upcoming.json`, the later ones `Gen.Upcoming2029`; all are named by year now (`Gen.Upcoming2027`, `docs/data/upcoming-2027.json`, `results/upcoming-2027.csv`), and `docs/data/upcoming.json` lists the steps. A step that enters into force leaves, and no other step is renamed.
 - **One reader of the steps.** `tools/steps.py` gives a step's date, namespace and files; `annex_tables.py`, `concordance.py`, `readings.py`, `explore.py`, `textchecks.py`, `dated.py`, `check_steps.py`, `finma_projects.py` and `results.py` ask it instead of naming 2027.

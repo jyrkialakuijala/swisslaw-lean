@@ -501,6 +501,15 @@ def flat(e):
     return re.sub(r"\s+", " ", "".join(e.itertext())).strip()
 
 
+def placed_order():
+    """Paragraphs 1, 2 and 3 with 2bis placed among them."""
+    art = ET.Element(A + "article")
+    for n in ("para_1", "para_2", "para_3"):
+        ET.SubElement(art, A + "paragraph", eId="art_1/" + n)
+    place(art, ET.Element(A + "paragraph", eId="art_1/para_2_bis"), "paragraph")
+    return [c.get("eId").split("/")[-1] for c in art]
+
+
 def selftest():
     root = ET.fromstring(SELFTEST_ACT)
     renumber(root, {"art_5": "art_6"})
@@ -516,6 +525,11 @@ def selftest():
         ("renumbered article has its new number", "".join(ix["art_6"][0].find(A + "num").itertext()) == "Art. 6"),
         ("renumbered paragraphs follow", "art_6/para_1" in ix and "art_5/para_1" not in ix),
         ("amendment applies to the new number", flat(ix["art_6/para_2"][0]) == "2 Zusatz."),
+        ("printed order of numbers, letters and Latin suffixes",
+         sorted(["para_10", "para_2_bis", "para_9", "para_2", "para_1"], key=order_key)
+         == ["para_1", "para_2", "para_2_bis", "para_9", "para_10"]
+         and sorted(["lbl_b", "lbl_a_bis", "lbl_a"], key=order_key) == ["lbl_a", "lbl_a_bis", "lbl_b"]),
+        ("a paragraph inserted after its predecessor", placed_order() == ["para_1", "para_2", "para_2_bis", "para_3"]),
     ]
     for what, ok in checks:
         print(("ok   " if ok else "FAIL ") + what)

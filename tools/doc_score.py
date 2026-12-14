@@ -58,14 +58,28 @@ def score(label_dir):
                         "yes" if want == have else "no"])
     flag_l = [o[4] not in ("ok",) for o in out]
     flag_t = [o[6] not in ("ok", "(missed)") for o in out]
-    tp = sum(a and b for a, b in zip(flag_l, flag_t))
-    precision = tp / max(1, sum(flag_t))
-    recall = tp / max(1, sum(flag_l))
+    precision, recall, tp = rates(flag_l, flag_t)
     exact = sum(o[8] == "yes" for o in out) / max(1, len(out))
     return out, conf, precision, recall, exact, (tp, sum(flag_t), sum(flag_l))
 
 
+def rates(flag_l, flag_t):
+    """(precision, recall, true positives) of the checker's flags against the labels' flags."""
+    tp = sum(a and b for a, b in zip(flag_l, flag_t))
+    return tp / max(1, sum(flag_t)), tp / max(1, sum(flag_l)), tp
+
+
+def selftest():
+    # Labels flag 1 and 3, the checker 1 and 2: one of two flags right, one of two problems found.
+    assert rates([True, False, True, False], [True, True, False, False]) == (0.5, 0.5, 1)
+    assert rates([False, False], [False, False]) == (0.0, 0.0, 0)
+    assert rates([True, True, True, False], [True, False, False, False]) == (1.0, 1 / 3, 1)
+    print("doc_score: selftest passed")
+
+
 def main():
+    if "--selftest" in sys.argv:
+        return selftest()
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--labels", type=pathlib.Path, default=LABELS)
     ap.add_argument("--csv", type=pathlib.Path, default=ROOT / "results" / "doc-score.csv")
