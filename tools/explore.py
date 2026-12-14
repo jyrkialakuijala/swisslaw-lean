@@ -202,10 +202,18 @@ def amendment_dates():
     return out
 
 
+ENTRY_INTO_FORCE = ROOT / "data" / "entry-into-force.json"
+
+
 def entry_into_force(ab, _cache={}):
-    """The day the act entered into force (jolux:dateEntryInForce in the Fedlex XML)."""
+    """The day the act entered into force (jolux:dateEntryInForce in the Fedlex XML of the
+    cache). Without the cache (CI) the days are read from data/entry-into-force.json, which
+    main() writes whenever the cache is there."""
     if ab not in _cache:
         d = ROOT / ".cache" / "fedlex"
+        if not d.is_dir():
+            _cache.update(json.loads(ENTRY_INTO_FORCE.read_text(encoding="utf-8")))
+            return _cache.get(ab)
         p = d / f"{ab}.xml"
         if not p.exists():                       # an act that enters into force later (LiqV-FINMA)
             p = min(d.glob(f"{ab}@*.xml"), default=None)
@@ -213,6 +221,14 @@ def entry_into_force(ab, _cache={}):
         m = re.search(r'<FRBRdate date="(\d{4}-\d{2}-\d{2})" name="jolux:dateEntryInForce"', x)
         _cache[ab] = m.group(1) if m else None
     return _cache[ab]
+
+
+def save_entry_into_force(acts):
+    """Record the days for CI, which has no cache; only when the cache is there."""
+    if (ROOT / ".cache" / "fedlex").is_dir():
+        days = {ab: entry_into_force(ab) for ab in sorted(acts)}
+        ENTRY_INTO_FORCE.write_text(json.dumps(days, indent=1, ensure_ascii=False) + "\n",
+                                    encoding="utf-8")
 
 
 def text_since(f, notes):
@@ -305,6 +321,7 @@ def main():
         raise SystemExit(f"explore.py: cited subdivision not found in the text: {unmarked}")
     # Open before closed (tools/closed.py), most severe first; within that, the order of the record.
     out.sort(key=lambda r: (r.get("status") == "closed", LEVELS.index(r["severity"])))
+    save_entry_into_force({f["act"] for f in findings})
     (ROOT / "docs" / "data" / "explore.json").write_text(
         json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     print(f"explore.json: {len(out)} findings; severity "
