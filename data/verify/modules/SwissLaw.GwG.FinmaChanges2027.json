@@ -1,0 +1,31 @@
+{
+ "module": "SwissLaw/GwG/FinmaChanges2027.lean",
+ "version": "2027-01-01",
+ "reviewer": "an independent agent that read the module and the statute texts only (2026-12-14)",
+ "verdict": "issues",
+ "checked": [
+  "GwV-FINMA (2023 and 2027) full diff",
+  "GwV-FINMA Art. 1 Abs. 1",
+  "GwV-FINMA Art. 9b",
+  "GwV-FINMA Art. 10 Abs. 2-3",
+  "GwV-FINMA Art. 30",
+  "GwV-FINMA Art. 35",
+  "GwV-FINMA Art. 37 Abs. 3, 5",
+  "GwV-FINMA Art. 40 Abs. 4",
+  "GwV-FINMA Art. 41 Abs. 3",
+  "GwV-FINMA Art. 42 Abs. 1",
+  "GwV-FINMA Art. 56 Abs. 2 (mentioned only)",
+  "GwV-FINMA Art. 65 Abs. 2 Bst. a-d"
+ ],
+ "issues": [
+  {
+   "where": "module docstring, line 8-24 («The other changes of 2027»)",
+   "provision": "GwV-FINMA Art. 1 Abs. 1 (version of 1 January 2027)",
+   "problem": "The list of changes beyond Art. 56 omits the amended Art. 1 Abs. 1, which widens the ordinance's subject: in force «wie die Finanzintermediäre ... die Pflichten zur Bekämpfung von Geldwäscherei und Terrorismusfinanzierung umsetzen müssen»; 2027 adds «sowie die Sorgfalt bei Finanzgeschäften, einschliesslich zur Verhinderung von Verstössen gegen Zwangsmassnahmen nach dem Embargogesetz vom 22. März 2002 (EmbG), sicherstellen müssen». It is the counterpart of the new Art. 30 and of the restructuring (4. Kapitel now «Massnahmen zur Bekämpfung von Geldwäscherei und Terrorismusfinanzierung», 5. Kapitel the EmbG measures). The diff shows no other substantive change missing.",
+   "severity": 1,
+   "counterReading": "Art. 1 Abs. 1 states the subject matter and has no operative content of its own beyond Art. 30, which the module covers; the chapter renumbering is editorial.",
+   "status": "open"
+  }
+ ],
+ "note": "Diffed the 2023-01-01 and 2027-01-01 texts line by line: changes are Art. 1 Abs. 1, the chapter/section headings, Art. 9b (new), Art. 10 Abs. 3 (repealed), Art. 30 (new), Art. 35, 40 Abs. 4, 41 Abs. 3 (VSB 20 → VSB 27), Art. 37 Abs. 3 («je nach Umständen» dropped) and Abs. 5 (new), Art. 42 Abs. 1 (Reglement of 25 Oct 2022 → 23 Oct 2026), Art. 56 Abs. 2 («oder bestehen Zweifel daran», formalized elsewhere), Art. 65 Abs. 2 Bst. d (new). Every quotation in the module matches the text word for word; embargoApplies matches «Die Artikel 10, 20, 23, 24, 25 Absätze 1 Buchstaben a–c, 2 und 3, 26 Absatz 1 sowie 27–29»; the Art. 10 Abs. 3 reading is flagged as a reading and defensible. Theorems art65_grows, art10_narrows, art37_2027, vsb_consistent state what their docstrings say. Did not check the generated allInForce structures."
+}

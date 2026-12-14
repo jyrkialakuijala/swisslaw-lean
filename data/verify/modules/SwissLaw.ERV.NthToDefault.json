@@ -1,0 +1,21 @@
+{
+ "module": "SwissLaw/ERV/NthToDefault.lean",
+ "version": "2027-01-01",
+ "reviewer": "an independent agent that read the module and the statute texts only (2026-12-14)",
+ "verdict": "issues",
+ "checked": [
+  "RVV-FINMA Art. 14 Bst. a",
+  "RVV-FINMA Art. 14 Bst. b"
+ ],
+ "issues": [
+  {
+   "where": "module docstring line 8-10 and boughtPosition, line 86",
+   "provision": "RVV-FINMA Art. 14 Bst. a",
+   "problem": "The module labels Bst. a as protection bought and adds the premium-capped credit equivalent to the position towards the reference entity. The text does not say 'gekauft': «Bei Nth-to-Default-Swaps, N>0, darf die Gesamtposition gegenüber der Schuldnerin oder dem Schuldner nicht um die durch diese Swaps abgesicherten Beträge reduziert werden; in der Gesamtposition gegenüber der jeweiligen Schuldnerin oder dem jeweiligen Schuldner ist ein Kreditäquivalent zu berücksichtigen, das höchstens der Summe der noch ausstehenden, nicht abdiskontierten Prämienzahlungen entspricht.» A credit equivalent bounded by the premiums still outstanding is the exposure of a party to whom premiums are owed, i.e. the protection seller towards the buyer (the counterparty), not a protection buyer's exposure to a reference entity (a buyer owes the premiums). Adding it to the reference-entity position for protection bought is an economically doubtful reading of an ambiguous sentence.",
+   "severity": 2,
+   "counterReading": "The module flags it as «Reading adopted»: the second half-sentence literally places the credit equivalent in the position «gegenüber der jeweiligen Schuldnerin», and the first half-sentence (no reduction by hedged amounts) can only concern a buyer of protection; reading both halves about the same party is the literal reading.",
+   "status": "open"
+  }
+ ],
+ "note": "Recomputed both basket examples: sorted by weight D10, B20, A50, E60, C80; N=3 drops 2 -> A, E, C; after E defaults N=2 drops 1 of D, B, A, C -> B, A, C. counted_length / first_to_default_all / default_adds_back state what the docstrings say (N-1 smallest left out, N reduced by one per default). 'höchstens' rendered as min with the premiums: correct. «N>0» is not a guard but currentN - 1 truncates at 0, harmless. Did not run Lean."
+}

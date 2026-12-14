@@ -1,0 +1,59 @@
+{
+ "module": "SwissLaw/GwG/Thresholds.lean",
+ "version": "2027-01-01",
+ "reviewer": "an independent agent that read the module and the statute texts only (2026-12-14)",
+ "verdict": "issues",
+ "checked": [
+  "GwV-FINMA Art. 11 Abs. 1 Bst. a-c, 2, 3 Bst. b-c, 4bis",
+  "GwV-FINMA Art. 12 Abs. 2 Bst. a-d, 4",
+  "GwV-FINMA Art. 14 Abs. 3 Bst. a",
+  "GwV-FINMA Art. 21",
+  "StGB Art. 305bis Ziff. 1bis",
+  "GwV-FINMA Art. 40 Abs. 1",
+  "GwV-FINMA Art. 41 Abs. 1 Bst. c",
+  "GwV-FINMA Art. 51 Abs. 1 Bst. a-b",
+  "GwV-FINMA Art. 51a Abs. 1",
+  "GwV-FINMA Art. 52 Abs. 2",
+  "GwV-FINMA Art. 56 Abs. 5",
+  "GwV-FINMA Art. 61 Abs. 1",
+  "GwV-FINMA Art. 73 Abs. 2",
+  "GwV-FINMA Art. 75 Abs. 1 Bst. a, Abs. 3",
+  "all «Franken» occurrences in the 2023-01-01 and 2027-01-01 texts"
+ ],
+ "issues": [
+  {
+   "where": "table, line 61-90; table_length, line 92; module docstring line 9-13",
+   "provision": "GwV-FINMA Art. 75 Abs. 1 Bst. a (both versions)",
+   "problem": "The module claims «All amounts in francs that the GwV-FINMA states», extracted «by searching for «Franken»», and «the same 29 amounts». Both texts state a 30th: Art. 75 Abs. 1 Bst. a, «einen jährlichen Bruttoertrag von weniger als 2 Millionen Franken» (relief for the money-laundering unit of small intermediaries). It is missing, and table_length = 29 pins the wrong count. It also bears on waivers_are_upper_limits (line 124-130): Art. 75 eases a duty with a strict upper limit («weniger als»), but its site '75/1/a' does not start with '11' or '12', so it would land in the group the theorem says imposes duties as lower limits; the Cmp type has no strict-below variant to encode it at all.",
+   "severity": 2,
+   "counterReading": "The threshold concerns organisation (size of the intermediary), not a transaction amount, and is written in «Millionen Franken» rather than a figure followed by «Franken»; the table may have meant only transaction thresholds. But the docstring says «every franc amount» and names the search method, which finds it.",
+   "status": "open"
+  },
+  {
+   "where": "theorem linked_mixed, docstring line 109-111",
+   "provision": "GwV-FINMA Art. 51, 51a, 52 Abs. 2, 56 Abs. 5, 61 Abs. 1, 73 Abs. 2",
+   "problem": "The docstring says «Five thresholds sum transactions «die miteinander verbunden erscheinen»; three apply from the amount, two only above it.» The statement (correctly) lists seven linked thresholds, five `.reaches` (51/1/a, 51/1/b, 51a/1, 61/1, 73/2) and two `.exceeds` (52/2, 56/5). The docstring miscounts.",
+   "severity": 1,
+   "counterReading": "The proven statement is right and checked by decide; only the prose count is stale.",
+   "status": "fixed",
+   "response": "Fixed: the docstring says seven thresholds, five from the amount and two above it."
+  },
+  {
+   "where": "table entry ⟨\"21\", 300000, .reaches, .perYear, ...⟩, line 81",
+   "provision": "GwV-FINMA Art. 21; StGB Art. 305bis Ziff. 1bis",
+   "problem": "The entry's subject is the «threshold of Art. 305bis StGB», and `holds 300000 = true`. GwV-FINMA Art. 21 does say «die ... festgelegte Schwelle von 300 000 Franken erreichen», but the threshold it refers to is in StGB Art. 305bis Ziff. 1bis: «wenn die hinterzogenen Steuern pro Steuerperiode mehr als 300 000 Franken betragen» — strictly above. At exactly 300 000 the offence is not qualified. The period is also «pro Steuerperiode», not a calendar year.",
+   "severity": 1,
+   "counterReading": "The module states that it records «the word that compares» in the GwV-FINMA text, and Art. 21 says «erreichen»; Art. 21 is only an estimation method for flagging risk, where the boundary is immaterial. A note on the entry would suffice.",
+   "status": "open"
+  },
+  {
+   "where": "table entry ⟨\"14/3/a\", 100000, .exceeds, .once, ...⟩, line 80",
+   "provision": "GwV-FINMA Art. 14 Abs. 3 Bst. a",
+   "problem": "The text aggregates: «am Anfang der Geschäftsbeziehung auf einmal oder gestaffelt Vermögenswerte im Gegenwert von mehr als 100 000 Franken physisch eingebracht». Period `.once` describes a single contribution; staggered contributions at the start are summed. The comparison (.exceeds, «mehr als») is right.",
+   "severity": 1,
+   "counterReading": "Period is descriptive metadata used by no computation except the `.linked` filters, which this entry is rightly not part of; `.once` may be meant as 'once, at the start of the relationship'.",
+   "status": "open"
+  }
+ ],
+ "note": "Listed every «Franken» occurrence in both versions with its article (awk over the source texts) and matched each against the table: 29 of 30 present with the right amount, site and comparison word («nicht mehr als» → atMost, «übersteigen»/«mehr als» → exceeds, «erreichen oder übersteigen»/«erreichen» → reaches); none written as CHF/Fr. Recomputed cash_boundary at 15 000 (51/1/b true, 56/5 false, 61/1 true). Checked the four constants in GwG/DueDiligence.lean (5000, 15000, 1000, 1000) against Art. 51 Abs. 1 Bst. a-b, 51a Abs. 1, 52 Abs. 2. The 2023 and 2027 texts state identical amounts. Did not check the generated allInForce structures."
+}

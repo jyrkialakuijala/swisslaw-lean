@@ -1,0 +1,35 @@
+{
+ "module": "SwissLaw/LiqV/ForeignCurrency.lean",
+ "version": "2027-01-01",
+ "reviewer": "an independent agent that read the module and the statute texts only (2026-12-14)",
+ "verdict": "issues",
+ "checked": [
+  "LiqV Art. 17 Abs. 1",
+  "LiqV Art. 17a Abs. 1, 2, 3, 6",
+  "LiqV Art. 16 Abs. 2",
+  "LiqV-FINMA Art. 31 Abs. 1-3",
+  "LiqV-FINMA Art. 32 Abs. 1",
+  "LiqV-FINMA Art. 32 Abs. 3 Bst. a Ziff. 1-2, Bst. b, c, d",
+  "LiqV-FINMA Art. 32 Abs. 4",
+  "LiqV-FINMA Art. 34 Abs. 3"
+ ],
+ "issues": [
+  {
+   "where": "mainCurrencies / minorCurrencies (lines 91-95), FxHqla (lines 107-117), creditForChf (lines 133-142)",
+   "provision": "LiqV-FINMA Art. 32 Abs. 1",
+   "problem": "Art. 32 Abs. 1 limits foreign-currency HQLA for the franc LCR in kind as well as currency: «Die Anrechnung von HQLA in Fremdwährungen zur Deckung des Nettomittelabflusses in Franken ist auf Wertpapiere beschränkt, die in den vier Hauptfremdwährungen … denominiert sind». The docstring quotes from «… in den vier Hauptfremdwährungen», eliding «auf Wertpapiere beschränkt», and FxHqla.level1Main/level1Minor accept any category 1 amount, so foreign banknotes or foreign central-bank reserves (Art. 15a Abs. 1 Bst. a-b) count in creditForChf.",
+   "severity": 2,
+   "counterReading": "The buckets are caller inputs and can be filled with securities only; but nothing in the type or docstring says so, while the currency half of the same sentence is encoded.",
+   "status": "open"
+  },
+  {
+   "where": "creditForChf docstring (lines 133-140)",
+   "provision": "LiqV-FINMA Art. 32 Abs. 4",
+   "problem": "The docstring cites Abs. 4 («nothing counts from a currency whose LCR is negative») and says «the flag `excluded` removes such holdings before the call», but no `excluded` flag exists in FxHqla or anywhere in the module; creditForChf does not consult `negative` at all. Abs. 4 («so dürfen die Aktiva der entsprechenden Fremdwährung nicht bei der Berechnung der LCR in Franken angerechnet werden») is left entirely to the caller, while the docstring presents it as part of the function.",
+   "severity": 1,
+   "counterReading": "The sentence does say the removal happens before the call, so the function's behaviour is correctly described; only the reference to a non-existent flag is wrong.",
+   "status": "open"
+  }
+ ],
+ "note": "Recomputed: significant is 100·x > 5·total (strictly more than 5 %); at_most_nineteen is sound (20 shares each > 5 % would exceed the total). fxHaircut 8/10 matches Ziff. 1-2; totals_stated: 85·92/10 = 782 → 218 ‰ = 21,8 %, 85·90/10 = 765 → 235 ‰ = 23,5 %, as stated in the text. countBuckets follows the order «zuerst Aktiva der Kategorie 1 … Haupt…, danach … Neben…, im Anschluss Aktiva der Kategorie 2a in gleicher Reihenfolge»; examples recomputed (25 + floor(10·0,92) = 34; 25 + floor(75·0,92) = 94 → capped at 40). Only categories 1 and 2a (Bst. c) are representable. netOutflow is signed because Art. 17a Abs. 2 drops the 75 % inflow cap; the finding negative_iff_net_inflow follows and its statement matches the docstring. Art. 32 Abs. 3 Bst. d (2a/2b cap accounting) and Abs. 2 (organisation) are not modelled and not claimed. LiqV-FINMA exists only in the 2027 version in sources/, so 'from 2027' is correct."
+}

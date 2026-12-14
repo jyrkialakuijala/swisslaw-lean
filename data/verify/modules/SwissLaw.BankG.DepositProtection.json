@@ -1,0 +1,45 @@
+{
+ "module": "SwissLaw/BankG/DepositProtection.lean",
+ "version": "2027-01-01",
+ "reviewer": "an independent agent that read the module and the statute texts only (2026-12-14)",
+ "verdict": "issues",
+ "checked": [
+  "BankG Art. 1b Abs. 4 Bst. d",
+  "BankG Art. 37a Abs. 1, 3, 4, 5, 6, 7",
+  "BankG Art. 37b Abs. 1 Bst. a-b, Abs. 2",
+  "BankG Art. 37h Abs. 1, 3 Bst. a-c, 4, 5",
+  "BankG Art. 37i Abs. 2",
+  "BankG Art. 37j Abs. 3, 4",
+  "BankG Art. 37jbis Abs. 1",
+  "BankV (2025) Art. 42a Abs. 1, 3",
+  "BankV (2025) Art. 42b Abs. 1-2",
+  "BankV (2025) Art. 42c Abs. 2 Bst. a-f, 3, 4",
+  "BankV (2025) Art. 42d Abs. 2",
+  "BankV (2025) Art. 42f",
+  "BankV (2025) Art. 42h Abs. 2",
+  "BankV (2025) Art. 42i Abs. 1-2",
+  "BankV (2025) Art. 44 Abs. 2",
+  "BankV (2027) Art. 42b Abs. 1-2",
+  "BankV (2027) Art. 42a, 42c, 42d, 42e-44a (diffed against 2025: unchanged)"
+ ],
+ "issues": [
+  {
+   "where": "theorem collateral_half, line 387-389",
+   "provision": "BankG Art. 37h Abs. 3 Bst. c",
+   "problem": "The docstring says the collateral is «never more than the obligation», but the statement proves only `collateralRequired x ≤ x + 1`, which is weaker. The stronger claim `collateralRequired x ≤ x` holds for every natural x ((x+1)/2 ≤ x, including x = 0) and is what the docstring promises. The figure itself (half, «im Umfang der Hälfte ihrer Beitragsverpflichtungen», rounded up) is right.",
+   "severity": 1,
+   "counterReading": "The bound x + 1 is still true and the second conjunct (x ≤ 2·collateral) carries the substantive content: the collateral covers half. Only the first conjunct is weaker than its gloss.",
+   "status": "fixed",
+   "response": "Fixed: collateral_half now proves collateralRequired x ≤ x, as its docstring says."
+  },
+  {
+   "where": "structure Creditor (line 85-113) and Creditor.secured (line 149)",
+   "provision": "BankV Art. 42a Abs. 1 Bst. c-d; Art. 42i Abs. 2 Bst. c",
+   "problem": "The privileged deposits include payments in transit: «durch die Einlegerin oder den Einleger in Auftrag gegebene Zahlungen im Zahlungsverkehr, welche die Bank ... noch nicht verlassen haben» (Bst. c) and incoming payments «auch wenn sie noch nicht dem Konto ... gutgeschrieben wurden» (Bst. d). The module selects only Bst. a and b, so `privileged` undercounts for a creditor with payments in transit, and `secured` (= privilegedSwiss) cannot express that these are privileged but, under Art. 42i Abs. 2 Bst. c, not secured. Not a wrong figure, an omitted case.",
+   "severity": 1,
+   "counterReading": "The Creditor docstring states plainly that only Abs. 1 Bst. a and b are selected; the caller can add transit payments to swissBalances when only the privilege matters. Since secured = privilegedSwiss, doing so would wrongly make them secured, which is why the omission is reported at all.",
+   "status": "open"
+  }
+ ],
+ "note": "Recomputed: 1,6 % = 160 bp of 10 000 in rateOfCeil; 6e9 / 0.016 = 375e9, so floor_binds_iff is exact (at 375e9 the ceiling gives 6e9, at 375e9+1 it gives 6e9+1); 900e9 × 1,6 % = 14,4e9; 125 % = 12500 bp; pro-rata example 150 000 / 250 000 = 3/5 gives 60 000, 60 000, 30 000; worked privileges 100 000 / 210 000 / 100 000 / 99 650 (35 % withholding tax on 1 000 = 350) / 60 000. Diffed the BankV 2027 against 2025 from Art. 42a to Art. 45: only Art. 42b changed, as the module says. The '2027 overdrawn account counts as zero' and 'one depositor per foreign office' readings are flagged as readings in the module and are defensible, not reported. Did not check the Gen.* allInForce structures (generated) nor Money.lean beyond rateOfCeil/atLeastRate."
+}

@@ -1,0 +1,17 @@
+{
+ "module": "SwissLaw/LiqV/RetailClassifiers.lean",
+ "version": "2027-01-01",
+ "reviewer": "an independent agent that read the module and the statute texts only (2026-12-14)",
+ "verdict": "confirmed",
+ "checked": [
+  "LiqV-FINMA Art. 44 Abs. 1-2",
+  "LiqV-FINMA Art. 45 Bst. a-b",
+  "LiqV-FINMA Art. 48 Abs. 1-2",
+  "LiqV-FINMA Art. 49 Bst. a, b Ziff. 1-2",
+  "LiqV-FINMA Art. 51 Bst. a-b",
+  "LiqV-FINMA Art. 52",
+  "LiqV Anhang 2 Ziff. 1.1.1, 1.1.2, 1.2, 2.6, 13 (2027)"
+ ],
+ "issues": [],
+ "note": "Each quoted passage compared word for word with LiqV-FINMA 2027; the quotations are exact (ellipses in Art. 49 omit only «oder Gutschrift auf einem Verrechnungskonto zum erzielten Kurs vertraglich» and «oder das von ihr vorgenommene Absicherungsgeschäft», which do not change the conditions). Rates from Outflows.rate checked against Anhang 2 2027: 1.1.1 5 %, 1.1.2 10 %, 1.2 20 %, 2.6 100 %, 13 100 %; so noticed_le (retail ≤ Ziff. 13) and note_not_stable (≥ 10 %, never 1.1.1 since Art. 51 names only «Ziffer 1.1.2 oder 1.2») hold as stated. Considered and dropped: (1) Art. 44 Abs. 2, 49 and 51 are permissive («kann», «können»); the module applies the favourable class whenever the conditions hold, which is the bank's obvious choice. (2) note puts the whole note in 1.2 when the holder's deposits exceed 1,5 million, whereas Art. 50 would split the client's total; Art. 51 names Ziff. 1.2 directly and the module's choice is the conservative one. (3) Art. 52 extends Art. 43-49 and 51 to wholesale clients; the module is scoped to retail and says so."
+}

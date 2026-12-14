@@ -1,0 +1,42 @@
+{
+ "module": "SwissLaw/ERV/LargeExposurePositions.lean",
+ "version": "2027-01-01",
+ "reviewer": "an independent agent that read the module and the statute texts only (2026-12-14)",
+ "verdict": "issues",
+ "checked": [
+  "RVV-FINMA Art. 1 Abs. 1 Bst. a-b",
+  "RVV-FINMA Art. 2 Abs. 2 Bst. a",
+  "RVV-FINMA Art. 4 Abs. 2",
+  "RVV-FINMA Art. 5 Abs. 1 Bst. a-b, Abs. 2",
+  "RVV-FINMA Art. 6 Abs. 1 Bst. a-b, Abs. 2",
+  "RVV-FINMA Art. 8 Abs. 3",
+  "RVV-FINMA Art. 11 Abs. 1-2",
+  "RVV-FINMA Art. 12 Abs. 1-2",
+  "RVV-FINMA Art. 13 Abs. 1-4",
+  "RVV-FINMA Art. 15 Abs. 1 Bst. a-f",
+  "RVV-FINMA Art. 17 Abs. 1-2",
+  "RVV-FINMA Art. 19 Abs. 2-5",
+  "RVV-FINMA Art. 20",
+  "RVV-FINMA Art. 21",
+  "RVV-FINMA Art. 23",
+  "RVV-FINMA Art. 25 Abs. 1, 3",
+  "RVV-FINMA Art. 27",
+  "RVV-FINMA Art. 28 Abs. 1-2",
+  "RVV-FINMA Art. 29 Abs. 1-3",
+  "RVV-FINMA Art. 30",
+  "RVV-FINMA Art. 32",
+  "ERV Art. 64 Abs. 6 (2027)",
+  "ERV Art. 72a Abs. 1 and 4 (2027)"
+ ],
+ "issues": [
+  {
+   "where": "residentialWeighted, line 598",
+   "provision": "RVV-FINMA Art. 30 with ERV Art. 72a Abs. 1 and 4 (2027)",
+   "problem": "Art. 30 zero-weights «denjenigen Teil der Position, der unterhalb eines Belehnungsgrads nach Artikel 72a Absatz 1 ERV von 50 Prozent liegt». The Belehnungsgrad of Art. 72a Abs. 1 has «dem ursprünglichen Belehnungswert des Grundpfandes» as denominator, and its numerator includes «den noch nicht als Kredit ausgezahlten Teilen aller Kreditzusagen»; Abs. 4: «Allfällige gleich- oder vorrangige Forderungen sind bei der Berechnung des Belehnungsgrads einzurechnen». The function zero-weights min(position, propertyValue / 2) with no parameter for prior- or equal-ranking claims or undrawn commitments, and names its denominator 'propertyValue' / «half the value of the property» instead of the original lending value. For a second-rank mortgage of 300 000 behind a first-rank 600 000 claim on a lending value of 1 200 000, the LTV band up to 50 % is already filled by the prior claim, so nothing of the position lies below 50 %; the function gives residentialWeighted .c5 300000 1200000 = 0 (all of it zero-weighted).",
+   "severity": 2,
+   "counterReading": "Art. 30 cites only Art. 72a Abs. 1; the caller may pass the lending value (Art. 72b) as propertyValue and can emulate prior claims by reducing it (propertyValue - 2 * prior). The example in the module (a single first-rank mortgage) is computed correctly.",
+   "status": "open"
+  }
+ ],
+ "note": "Recomputed every #guard and example: look-through threshold 2 % of 300 million = 6 million (assignees cases), Art. 20/21 (4 000 000; 40 % of min(25, 30) million = 10 000 000), Art. 25 (0,25 % of 300 million = 750 000; 2 % = 6 million), Art. 6 (excess 150 million vs 50 % of 400 million; 110 million > 10 % of CET1), Art. 12 greedy netting examples (100; 50), groupX (20 + 13 + 3 + 2 = 38 million = 12,7 %; 11,5 % with 30 million reserves), interbank 50 %/100 % with the Art. 32 cut-off 31.12.2027. Checked the inequalities (more than half / at least half / exceed / smaller than) against the wording. Checked the claim about «korrigierten Kernkapitals» in Art. 19 Abs. 4 Bst. b (7 genitive + 1 dative occurrences of the full phrase in the RVV-FINMA; none of the short form in the ERV). Considered and dropped: Art. 6 'excess <= sum of guarantees' as proxy for «ausschliesslich aus Garantien» (flagged reading); usableRating for a state-owned bank holding both kinds of rating (Art. 29 Abs. 2 / ERV Art. 64 Abs. 6 would combine them; the module takes the rating class as an input; edge case only); Art. 25 Abs. 1 'umfassender Ansatz' condition not a parameter (stated in docstring). Did not run Lean; the in-force key lists were not checked against Gen files. Did not check Concentration/isLargeExposure itself or the Proofs of offsetFrom_maximal beyond reading the statement."
+}

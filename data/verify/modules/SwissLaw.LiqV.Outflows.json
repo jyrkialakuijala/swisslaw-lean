@@ -1,0 +1,68 @@
+{
+ "module": "SwissLaw/LiqV/Outflows.lean",
+ "version": "2027-01-01",
+ "reviewer": "an independent agent that read the module and the statute texts only (2026-12-14)",
+ "verdict": "issues",
+ "checked": [
+  "LiqV Art. 15e Abs. 1, 3, 4 (2027)",
+  "LiqV Art. 16 Abs. 2, 3, 3ter, 4, 5, 6, 7 (2027)",
+  "LiqV Anhang 2 Ziff. 1.1, 1.1.1, 1.1.2, 1.2",
+  "LiqV Anhang 2 Ziff. 2.1.1, 2.1.2, 2.2.1, 2.2.2, 2.3, 2.4.1, 2.4.2, 2.4.3, 2.5, 2.6, 2.7",
+  "LiqV Anhang 2 Ziff. 3.1-3.7",
+  "LiqV Anhang 2 Ziff. 4.1-4.6",
+  "LiqV Anhang 2 Ziff. 5.1-5.7",
+  "LiqV Anhang 2 Ziff. 6, 7.1-7.3",
+  "LiqV Anhang 2 Ziff. 8.1.1-8.1.6, 8.2",
+  "LiqV Anhang 2 Ziff. 9.1, 9.2, 9.3.1-9.3.6",
+  "LiqV Anhang 2 Ziff. 10-13",
+  "LiqV Anhang 2 Ziff. 14.1, 14.2, 15",
+  "LiqV Anhang 3 Ziff. 1.1-1.6, 2, 3, 4, 5.1-5.3, 6.1-6.3, 7",
+  "LiqV Anhang 2 and 3, version 2025-01-01 (diff against 2027: rates unchanged; 1.1/1.2 pillar deposits, 3.1 wording, 9.3.5 exception new)",
+  "LiqV-FINMA Art. 45, 46, 50, 54, 56 Abs. 2, 3, 6, 58, 60 Abs. 1-2, 68 Abs. 1-2, 69 Abs. 2-3, 70 Abs. 3, 71 Abs. 1-3, 73 Abs. 3-4, 74 Abs. 1, 76, 80",
+  "LiqV-FINMA Anhang 1 Ziff. 1 (Art. 30 Abs. 3)",
+  "BankG Art. 37a Abs. 1"
+ ],
+ "issues": [
+  {
+   "where": "retailLines, lines 405-421 (docstring line 415), with #guard line 746",
+   "provision": "LiqV-FINMA Art. 50 Bst. a; LiqV Art. 16 Abs. 3ter; BankG Art. 37a Abs. 1",
+   "problem": "The docstring says «`stable` is `StableDeposits.Deposit.stable` of the client's deposit». `Deposit.stable` requires `fullyInsured`, i.e. Art. 16 Abs. 3ter «vollständig durch eine Einlagensicherung ... gesichert». A deposit above 1,5 million is never fully covered (BankG Art. 37a Abs. 1: «bis zum Höchstbetrag von 100 000 Franken je Gläubiger»), so a caller who follows the docstring always gets `stable = false` in the Art. 50 branch and Art. 50 Bst. a («Einlagen bis 100 000 Franken können als stabile Einlagen erfasst werden») never applies. The module's own #guard (line 746, «2 million of a stable client») passes `stable = true`, i.e. it reads `stable` as the client-level conditions (transaction account / established relationship) with the first 100 000 treated as covered, which contradicts the docstring.",
+   "severity": 2,
+   "counterReading": "`fullyInsured` is marked an *assessment* in StableDeposits, so a caller may set it for the insured first 100 000 francs; RetailAllocation.lean also calls retailLines with `true`. The function itself computes Art. 50 correctly; only the instruction on what to pass is misleading.",
+   "status": "open"
+  },
+  {
+   "where": "nonOperativeShare, lines 438-453 (case `.serviceProvider true => 0`)",
+   "provision": "LiqV-FINMA Art. 56 Abs. 2, Abs. 3 Satz 2, Abs. 6 Bst. c",
+   "problem": "For a bank of category 4 or 5 receiving a demand deposit (Sichteinlage) from another Swiss bank under an Abs. 2 agreement, the two modules' adopted readings give opposite results: `Lcr.nonOperativeShare (.serviceProvider true) = 0` (Outflows.lean line 453) makes it operative in full, while `Operative.bankDepositOperative true d = false` (OperativeDerivatives.lean line 94; `agreement_only_term`) makes it non-operative, because it lets Art. 56 Abs. 3 Satz 2 LiqV-FINMA («müssen Sichteinlagen von anderen inländischen Banken ... bei der Ermittlung der operativen Einlagen als nicht-operativ erfassen») prevail over Abs. 2 for every bank. Abs. 6 Bst. c excepts «die Einlagen, bei denen nach Absatz 2 vertraglich vereinbart wurde, dass diese beidseitig als operativ gelten» without distinguishing demand and term deposits. Neither module says which reading governs for categories 4 and 5; OperativeDerivatives' header notes the tension but its definition is not restricted to categories 1-3.",
+   "severity": 2,
+   "counterReading": "Abs. 3 sits in the paragraph about the internal model of banks of categories 1-3, and Abs. 6 is the special rule for categories 4 and 5 that excepts Abs. 2 agreements expressly; on that reading Abs. 6 Bst. c governs for categories 4/5 and `bankDepositOperative` only for categories 1-3, and both modules are right within their scope. The OperativeDerivatives header states the Abs. 6 exception; the gap is only that the scope of `bankDepositOperative` is not stated.",
+   "status": "open"
+  },
+  {
+   "where": "otherLegal_affiliate, lines 732-736",
+   "provision": "LiqV-FINMA Art. 60 Abs. 2",
+   "problem": "Docstring: «A legal person whose deposits fail one condition of Art. 60 Abs. 2 is in Ziff. 2.5, at 100 %». The statement only covers `lp.bankAffiliate = true` (Bst. c Ziff. 3, «keine mit einer Bank verbundene Gesellschaft»), not any failing condition. The general claim is true of `otherLegalClass` but is not what is proved.",
+   "severity": 1,
+   "counterReading": "«one condition» may be read as «a certain one»; the general fact follows by unfolding `otherLegalClass` and is not used elsewhere.",
+   "status": "open"
+  },
+  {
+   "where": "examples, lines 752-756",
+   "provision": "LiqV Art. 16 Abs. 4 and 6; LiqV-FINMA Art. 45",
+   "problem": "(a) The comment on line 754-755 («A margin loan that also qualifies as a 2b-secured transaction ...; a claim on a bank that is also a derivative inflow: 100 %») describes cases different from the guard on line 756, which tests a financial claim against a retail claim. (b) Line 752 illustrates Art. 16 Abs. 4 with a retail deposit that «could also be a structured product (2.6)» going to 100 %, but LiqV-FINMA Art. 45 lets structured products be treated as retail deposits «in Abweichung von Anhang 2 Ziffer 2.6 LiqV» when its conditions are met, so the example is wrong for exactly such a product.",
+   "severity": 1,
+   "counterReading": "Comments on examples only; no definition is affected. For (b), the example does not say the Art. 45 conditions are met, and then 2.6 applies.",
+   "status": "open"
+  },
+  {
+   "where": "backupLiquidityAmount and isLiquidityFacility, lines 528-539",
+   "provision": "LiqV-FINMA Art. 70 Abs. 3; Art. 71 Abs. 2-3",
+   "problem": "`backupLiquidityAmount undrawn maturingCovered = min undrawn maturingCovered` keeps only the liquidity-facility part; the remainder, which Art. 70 Abs. 3 makes a credit facility («der Teil, der Schuldtitel deckt, die nicht innerhalb von 30 Kalendertagen fällig werden, als Kreditfazilität zu erfassen, sofern ...»), has no line and no note. Nor does the amount function know Art. 71 Abs. 3 («ungeachtet der Absätze 1 und 2 ... vollständig als Liquiditätsfazilität»): for a hedge fund, money-market fund or SPV the Abs. 2 cap must not be applied, but nothing ties `isLiquidityFacility`'s `fundOrVehicle` to `backupLiquidityAmount`.",
+   "severity": 1,
+   "counterReading": "The module is a calculator whose lines are inputs; the helpers transcribe single sentences, and a caller is expected to report the remainder as a credit-facility line and not to call `backupLiquidityAmount` for funds.",
+   "status": "open"
+  }
+ ],
+ "note": "Compared every rate of `securedRate`, `shortSwapRate`, `facilityRate`, `rate` and `inflowRate` against Anhang 2 and 3 LiqV 2027 one by one: all agree (also unchanged from 2025). Recomputed by hand the exampleBank figures (outflows 100+150+160+100+240+150+50+50 = 1000 M, rollover 200 M > 150 M, inflows 230 M, cap 900 M not binding, net 970 M, HQLA 900+85 = 985 M, 101 %), the variant with 150 M (0 %), the consolidated variant (1150 M), retailLines 2 M split (100 000 / 1 400 000 / 500 000), operativeSplit 1 M (200 000 / 800 000), afterProvision (980 000), the facility example. Checked the secured-funding section: line31/32/34/37 against Ziff. 3.1, 3.2, 3.4, 3.7; finmaSecuredRate against LiqV-FINMA Anhang 1 Ziff. 1 (risk weight «0 % oder 20 %» = «höchstens 20 Prozent»); enumerated the 8 non-unwound cases of secured_levels_disagree by hand (differences exactly snb/2b, otherCB/2b, otherCB/nonHQLA). Rollover reading of Ziff. 14.1 and threshold strictness, marketTriggerClass (< 1 %), isSmallBusiness (< 1,5 M both), inflowEligible (Art. 74 Bst. a-c, Art. 80 Satz 1, Satz 2 noted) agree with the text. Not checked: the French/Italian claims in the 14.1 docstring, the Basel paragraph references, the generated `allInForce` tables (kernel-decided), the 9.3.4/9.3.5 exclusions (classification inputs, no line is made when excluded; the 9.3.5 exception is new in 2027 and not mentioned in the module)."
+}

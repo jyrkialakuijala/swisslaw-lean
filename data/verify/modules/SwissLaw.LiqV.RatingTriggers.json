@@ -1,0 +1,30 @@
+{
+ "module": "SwissLaw/LiqV/RatingTriggers.lean",
+ "version": "2027-01-01",
+ "reviewer": "an independent agent that read the module and the statute texts only (2026-12-14)",
+ "verdict": "issues",
+ "checked": [
+  "LiqV-FINMA Art. 65 Abs. 1, 2, 3",
+  "LiqV Anhang 2 Ziff. 5.2 (2027)",
+  "ERV Art. 6 (2027)"
+ ],
+ "issues": [
+  {
+   "where": "example docstring, lines 50-52",
+   "provision": "LiqV-FINMA Art. 65 Abs. 1 (notch scale of the module header, line 14)",
+   "problem": "The header fixes «0 is the best rating, each step down adds one». On that scale AAA=0, AA+=1, AA=2, AA−=3, A+=4, A=5, A−=6, BBB+=7, BBB=8. The docstring labels notch 4 as «AA−», 5 as «A+», 7 as «A−», 8 as «BBB+», i.e. a scale starting at AAA=1. The computed result (5 and 7 within 4+3, 8 outside) is right; only the rating names are off by one notch.",
+   "severity": 1,
+   "counterReading": "The labels are illustrative; the theorem is about notch differences, which are unaffected.",
+   "status": "open"
+  },
+  {
+   "where": "module header lines 8-11; whole module",
+   "provision": "LiqV-FINMA Art. 65 Abs. 1-3",
+   "problem": "The header says obligations «to post collateral, repay early or honour a contingent liability ... count in full». Abs. 1 covers only «zusätzliche Sicherheiten zu hinterlegen» and says «vollständig»; early repayment and contingent liabilities appear only in Abs. 2, which is tied to the short-term rating and says «den Gesamtbetrag dieser Sicherheiten als Liquiditätsabfluss erfassen». Abs. 3 («Bei einer Herabstufung muss die Bank die Auswirkungen auf alle Arten von hinterlegten Sicherheiten und vertraglichen Auslösern berücksichtigen, die die Weiterverpfändungsrechte an nicht getrennt gehaltenen Sicherheiten verändern») is neither formalized nor listed as left out.",
+   "severity": 1,
+   "counterReading": "`Trigger.amount` is an input that can carry any of these amounts, and both Abs. 1 and 2 lead to 100 % in Ziff. 5.2, so the result is the same; Abs. 3 is an instruction on what to include in the amounts rather than a separate rule.",
+   "status": "open"
+  }
+ ],
+ "note": "Checked `counts`: Abs. 1/2 «Herabstufung ... bis einschliesslich drei Ratingstufen» is `t.notch ≤ current + 3` (inclusive), correct; `fourth_notch_out` and `third_notch_in` state the boundary as their docstrings say. The exclusion of triggers already reached (`current < t.notch`) is a flagged adopted reading. `rate .ratingTrigger = 10000` matches Ziff. 5.2 «100». ERV Art. 6 is the article on rating agencies; I did not verify that its Abs. 2 mentions the concordance table (only Abs. 1 was read), nor the generated allInForce table."
+}

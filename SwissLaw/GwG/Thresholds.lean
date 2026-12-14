@@ -106,8 +106,8 @@ theorem inbound_in_table :
 
 /-! ## What the table shows -/
 
-/-- **The linked-transaction thresholds do not agree on the boundary.** Five
-thresholds sum transactions «die miteinander verbunden erscheinen»; three apply
+/-- **The linked-transaction thresholds do not agree on the boundary.** Seven
+thresholds sum transactions «die miteinander verbunden erscheinen»; five apply
 from the amount, two only above it. -/
 theorem linked_mixed :
     ((table.filter (·.period == .linked)).map (·.cmp)) =

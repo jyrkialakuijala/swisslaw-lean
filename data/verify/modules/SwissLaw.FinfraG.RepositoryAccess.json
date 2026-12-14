@@ -1,0 +1,32 @@
+{
+ "module": "SwissLaw/FinfraG/RepositoryAccess.lean",
+ "version": "2027-01-01",
+ "reviewer": "an independent agent that read the module and the statute texts only (2026-12-14)",
+ "verdict": "issues",
+ "checked": [
+  "FinfraV (2025 and 2027) full diff, whitespace-normalised",
+  "FinfraV Art. 62 Abs. 1 Bst. a-f, Abs. 2 (both versions)",
+  "FinfraV Art. 63 Abs. 1-2",
+  "FinfraG Art. 77 Abs. 1-2 (2024 and 2029)",
+  "FinfraG Art. 78 Abs. 1-2 (2024 and 2029)"
+ ],
+ "issues": [
+  {
+   "where": "def grants, case .foreignSupervisor, line 67",
+   "provision": "FinfraG Art. 78 Abs. 1 (FinfraV Art. 63 Abs. 1 implements it)",
+   "problem": "`grants` answers «Does the trade repository grant access?» for a foreign supervisor on the purpose test of FinfraV Art. 63 Abs. 1 alone. The statute adds a precondition: access only «wenn in einer Vereinbarung über die Zusammenarbeit zwischen den zuständigen schweizerischen und ausländischen Aufsichtsbehörden bestätigt worden ist, dass folgende Voraussetzungen erfüllt sind», namely a legal duty of secrecy (Bst. a), onward transfer only where mutual assistance in criminal matters is possible (Bst. b), and reciprocal direct access for the Swiss authorities (Bst. c). A foreign supervisor without such an agreement gets `true`.",
+   "severity": 2,
+   "counterReading": "The module declares its scope as FinfraV Art. 62–63 and the 2027 change; the FinfraG conditions are unchanged and could be read as presupposed by `enforcingFinancialMarketLaw`. Still, a field for the agreement is needed for `grants` to decide what its docstring says.",
+   "status": "open"
+  },
+  {
+   "where": "def grants, case .finma | .snb, line 62; theorem finma_snb_all, line 88",
+   "provision": "FinfraG Art. 77 Abs. 1",
+   "problem": "FINMA and SNB get `true` for every request not aimed at central banks. The FinfraV says «zu allen Transaktionsdaten», but the statute limits access to «den Daten, die sie für die Erfüllung ihrer Aufgaben benötigen». finma_snb_all («FINMA and the SNB see all data apart from that on central banks») thus leaves out the statutory need condition.",
+   "severity": 1,
+   "counterReading": "FinfraV Art. 62 Abs. 1 Bst. a-b, which the module formalizes, grants «allen Transaktionsdaten» without qualification; for the two general supervisors the need condition is practically always met.",
+   "status": "open"
+  }
+ ],
+ "note": "Normalised whitespace and diffed FinfraV 2025-01-01 against 2027-01-01: the only substantive change is Art. 62 Abs. 1 Bst. f («Strom» → «Strom oder Gas»); the other diff lines are rendering differences in the annex table. So the module's claim «The one change» holds, and widens / only_gas state exactly that. All quotations match. FinfraG Art. 77-78 are identical in the 2024 and 2029 versions. Did not check the generated allInForce structures."
+}

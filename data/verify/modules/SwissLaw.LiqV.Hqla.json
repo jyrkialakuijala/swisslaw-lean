@@ -1,0 +1,48 @@
+{
+ "module": "SwissLaw/LiqV/Hqla.lean",
+ "version": "2027-01-01",
+ "reviewer": "an independent agent that read the module and the statute texts only (2026-12-14)",
+ "verdict": "issues",
+ "checked": [
+  "LiqV Art. 15 Abs. 1-2",
+  "LiqV Art. 15a Abs. 1 Bst. a-e (2025 and 2027)",
+  "LiqV Art. 15a Abs. 2 Bst. a-c",
+  "LiqV Art. 15a Abs. 2bis Bst. a-c (2027)",
+  "LiqV Art. 15a Abs. 3",
+  "LiqV Art. 15b Abs. 1 Bst. a, abis, b, c",
+  "LiqV Art. 15b Abs. 2 Bst. a-b",
+  "LiqV Art. 15b Abs. 3 Bst. a-d",
+  "LiqV Art. 15b Abs. 4",
+  "LiqV Art. 15b Abs. 5 Bst. a-b",
+  "LiqV Art. 15b Abs. 6",
+  "LiqV Art. 15c Abs. 5",
+  "LiqV-FINMA Art. 20, 21, 22, 23 (2027)"
+ ],
+ "issues": [
+  {
+   "where": "isLevel1 / isLevel2a (lines 146-169); module docstring 'Not modelled' (lines 17-20)",
+   "provision": "LiqV-FINMA Art. 22 and Art. 23 (2027), read with LiqV Art. 15a Abs. 1 Bst. dbis and Art. 15b Abs. 1 Bst. a Ziff. 3",
+   "problem": "The 2027 change the module is about (Bst. dbis: «marktgängige Wertpapiere, die Forderungen gegenüber Kantonen in Schweizerfranken darstellen») is limited in the same 2027 package by LiqV-FINMA Art. 22: «Eine Kantonalbank, die über eine Garantie des Kantons für die Verbindlichkeiten verfügt, darf keine Anleihen des Kantons, der die Staatsgarantie für die Kantonalbank stellt, als … HQLA anrechnen.» isLevel1 true makes every canton franc bond category 1 (example at line 200), with no input for a guaranteed cantonal bank holding its own canton's paper. Likewise LiqV-FINMA Art. 23 admits Swiss city/municipal bonds to 2a under Art. 15b Abs. 1 Bst. a Ziff. 3 only «wenn die Anleihen ein Rating der Ratingklasse 1 oder 2 … aufweisen», whereas isLevel2a's publicDebt branch checks only riskWeight ≤ 20. The 'Not modelled' list names Art. 15b Abs. 5, Art. 15d and the Bst. e cap, but not these FINMA limits (nor the Bst. d cap of LiqV-FINMA Art. 20 Abs. 1).",
+   "severity": 2,
+   "counterReading": "The module says it formalizes LiqV Art. 15a-15b (the Federal Council ordinance), not the FINMA ordinance; the holder-specific bar of Art. 22 and the rating test of Art. 23 can be applied by the caller. Still, the omission should be listed with the other unmodelled limits.",
+   "status": "open"
+  },
+  {
+   "where": "Obligor.publicBody docstring (lines 30-32) and publicLevel1 (lines 133-135)",
+   "provision": "LiqV Art. 15a Abs. 1 Bst. c Ziff. 3",
+   "problem": "For category 1 the text reads «einer untergeordneten Gebietskörperschaft mit Haushaltsautonomie und dem Recht, Steuern zu erheben, oder einer sonstigen öffentlich-rechtlichen Körperschaft»; the docstring quotes it with an ellipsis exactly over «mit Haushaltsautonomie und dem Recht, Steuern zu erheben», and publicLevel1 does not test it (the `autonomy` field is used only for Abs. 2bis). A 0 %-weighted sub-sovereign without budget autonomy or taxing power is category 1 in the module.",
+   "severity": 1,
+   "counterReading": "The second limb «oder einer sonstigen öffentlich-rechtlichen Körperschaft» carries no such condition, so a sub-sovereign lacking autonomy will usually still qualify as a public-law body; with the 0 % risk-weight requirement of Abs. 2 Bst. a the difference is mostly theoretical.",
+   "status": "open"
+  },
+  {
+   "where": "bank_debt_not_level1 (lines 203-211)",
+   "provision": "LiqV Art. 15a Abs. 2 Bst. c, Art. 15b Abs. 2 Bst. b",
+   "problem": "The docstring says «A bank's own debt is never HQLA, however it is rated, unless a promotional lender issued it or it is a covered bond», but the theorem also assumes hs (swissInForeignCurrency = false), hc (obligor ≠ canton) and hl (localCurrencyAtRisk = false). It holds only because the Bst. d, dbis and e branches of isLevel1 do not look at financialInstitution; the docstring does not mention these hypotheses.",
+   "severity": 1,
+   "counterReading": "The extra hypotheses exclude descriptions that cannot be a bank's debt (a canton's, a central government's, the Confederation's paper), so the statement is not materially weaker; together with bank_debt_not_level2 the docstring's claim holds for consistent descriptions.",
+   "status": "open"
+  }
+ ],
+ "note": "Read Art. 15-15e of LiqV 2025 and 2027 and diffed them: the only changes in 15a-15b are Bst. dbis and Abs. 2bis, both modelled behind v2027. Checked each Boolean branch of isLevel1/isLevel2a/isLevel2b against the letters: Abs. 2 (0 % weight, firm guarantee, no financial-institution liability except promotional lenders) applied to c/cbis only; Abs. 2bis requires Abs. 2 Bst. b and c but not a (module correct: no riskWeight test, sovereignWeight = 0); Bst. d requires sovereign weight > 0; 2a obligors Ziff. 1-3, 6 (Ziff. 4-5 repealed), weight ≤ 20 %, Abs. 3 rating as an input; covered bonds (!own || Pfandbriefzentrale). Haircuts recomputed: 2a 85/100, 2b (50 - extra)/100, i.e. at least 50 %. Example at lines 198-201 traced field by field (canton, weight 20 %): 2a in 2025, category 1 in 2027 via both dbis and 2bis. widening_2027 statement and proof structure checked. Not checked: the in-force tables in SwissLaw.Gen (decided by kernel); the Art. 15c Abs. 5 foreign-issue condition is not claimed by this module."
+}

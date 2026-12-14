@@ -50,9 +50,14 @@ theorem candidate_large_le (k : Client) : k.candidate + k.large ≤ k.deposit :=
   unfold Client.candidate Client.large
   cases k.stable <;> cases h : k.splits <;> simp [Client.splits] at * <;> omega
 
-/-- The lines of one client once `cov` of its candidate is covered. -/
+/-- The lines of one client once `cov` of its candidate is covered. A term deposit of more
+than 30 days takes its share of the cap (Art. 46 Abs. 3 Bst. a Ziff. 1) but is no outflow of
+the 30 days: Anhang 2 Ziff. 1.1 LiqV, «Termineinlagen mit einer Restlaufzeit von mehr als 30
+Kalendertagen sind nicht zu berücksichtigen» (found by the independent review of
+data/verify/modules/). -/
 def Client.lines (k : Client) (cov : CHF) : List (Outflow × CHF) :=
-  [(.retailStable, cov), (.retailLessStable, k.deposit - k.large - cov), (.retailLarge, k.large)]
+  if k.longTerm then []
+  else [(.retailStable, cov), (.retailLessStable, k.deposit - k.large - cov), (.retailLarge, k.large)]
 
 /-- Cover the candidates in order, as far as the cap reaches. -/
 def go : CHF → List Client → List (Outflow × CHF)
@@ -85,23 +90,42 @@ theorem stableAmt_append (a b : List (Outflow × CHF)) :
   | nil => simp [stableAmt]
   | cons x xs ih => simp [stableAmt, ih]; omega
 
+/-- The deposits that are outflows of the 30 days: those of a term up to 30 days. -/
 def deposits : List Client → CHF
   | [] => 0
-  | k :: ks => k.deposit + deposits ks
+  | k :: ks => (if k.longTerm then 0 else k.deposit) + deposits ks
 
 def candidates : List Client → CHF
   | [] => 0
   | k :: ks => k.candidate + candidates ks
 
-/-- **Nothing is lost**: the lines add up to the deposits. -/
+/-- The candidates that become lines (a term up to 30 days). -/
+def shortCandidates : List Client → CHF
+  | [] => 0
+  | k :: ks => (if k.longTerm then 0 else k.candidate) + shortCandidates ks
+
+/-- **Nothing is lost**: the lines add up to the deposits of a term up to 30 days. -/
+theorem lines_long (k : Client) (cov : CHF) (h : k.longTerm = true) : k.lines cov = [] := by
+  simp [Client.lines, h]
+
+theorem lines_short (k : Client) (cov : CHF) (h : k.longTerm = false) :
+    k.lines cov = [(.retailStable, cov), (.retailLessStable, k.deposit - k.large - cov),
+      (.retailLarge, k.large)] := by
+  simp [Client.lines, h]
+
 theorem go_total (c : CHF) (ks : List Client) : sumAmt (go c ks) = deposits ks := by
   induction ks generalizing c with
   | nil => rfl
   | cons k ks ih =>
     have := candidate_large_le k
     have : min c k.candidate ≤ k.candidate := Nat.min_le_right _ _
-    simp only [go, sumAmt_append, ih, Client.lines, sumAmt, deposits]
-    omega
+    cases hl : k.longTerm
+    · rw [go, sumAmt_append, ih, lines_short k _ hl]
+      simp only [sumAmt, deposits, hl]
+      simp
+      omega
+    · rw [go, sumAmt_append, ih, lines_long k _ hl]
+      simp [sumAmt, deposits, hl]
 
 /-- **The cap holds**: no more is stable than the cap. -/
 theorem go_stable_le (c : CHF) (ks : List Client) : stableAmt (go c ks) ≤ c := by
@@ -110,21 +134,28 @@ theorem go_stable_le (c : CHF) (ks : List Client) : stableAmt (go c ks) ≤ c :=
   | cons k ks ih =>
     have := ih (c - min c k.candidate)
     have : min c k.candidate ≤ c := Nat.min_le_left _ _
-    simp only [go, stableAmt_append, Client.lines, stableAmt, ite_true]
-    simp
-    omega
+    cases hl : k.longTerm
+    · rw [go, stableAmt_append, lines_short k _ hl]
+      simp [stableAmt]
+      omega
+    · rw [go, stableAmt_append, lines_long k _ hl]
+      simp [stableAmt]
+      omega
 
-/-- **Below the cap everything stable stays stable.** -/
+/-- **Below the cap everything stable stays stable**: the stable lines are the candidates
+of a term up to 30 days; the longer terms took their share of the cap without a line. -/
 theorem go_full (c : CHF) (ks : List Client) (h : candidates ks ≤ c) :
-    stableAmt (go c ks) = candidates ks := by
+    stableAmt (go c ks) = shortCandidates ks := by
   induction ks generalizing c with
   | nil => rfl
   | cons k ks ih =>
     simp only [candidates] at h
     have e : min c k.candidate = k.candidate := Nat.min_eq_right (by omega)
-    simp only [go, e, stableAmt_append, Client.lines, stableAmt, ite_true]
-    rw [ih (c - k.candidate) (by omega)]
-    simp [candidates]
+    cases hl : k.longTerm
+    · rw [go, e, stableAmt_append, lines_short k _ hl, ih (c - k.candidate) (by omega)]
+      simp [stableAmt, shortCandidates, hl]
+    · rw [go, e, stableAmt_append, lines_long k _ hl, ih (c - k.candidate) (by omega)]
+      simp [stableAmt, shortCandidates, hl]
 
 /-- **Agreement with `retailLines`.** With room in the cap, a client's lines are
 those of `Lcr.retailLines` with `withinCap` true, up to zero amounts. -/
@@ -134,11 +165,16 @@ example : lines 10000000 [⟨2000000, true, false, false⟩] =
     [(.retailStable, 100000), (.retailLessStable, 1400000), (.retailLarge, 500000)] := by decide
 
 /-- **The order binds.** A cap of 150 000 for two stable clients of 100 000:
-the long-term deposit is covered in full, the short-term one for 50 000 even
-though it comes first in the list. -/
+the long-term deposit takes 100 000 of the cap first, even though it comes second in the
+list, so the short-term one is stable for 50 000 only. The long-term deposit itself is
+no outflow of the 30 days (Anhang 2 Ziff. 1.1 LiqV) and has no line. -/
 example : lines 150000 [⟨100000, true, false, false⟩, ⟨100000, true, false, true⟩] =
-    [(.retailStable, 100000), (.retailLessStable, 0), (.retailLarge, 0),
-     (.retailStable, 50000), (.retailLessStable, 50000), (.retailLarge, 0)] := by decide
+    [(.retailStable, 50000), (.retailLessStable, 50000), (.retailLarge, 0)] := by decide
+
+/-- Of two stable clients of 100 000, one with a term of more than 30 days, only the
+other's 100 000 can become a stable line. -/
+example : shortCandidates [⟨100000, true, false, false⟩, ⟨100000, true, false, true⟩] = 100000 := by
+  decide
 
 /-- Every provision cited in this module is in force from 2027. -/
 theorem allocation_provisions_in_force :

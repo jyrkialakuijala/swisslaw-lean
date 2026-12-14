@@ -1,0 +1,19 @@
+{
+ "module": "SwissLaw/LiqV/Horizon90.lean",
+ "version": "2027-01-01",
+ "reviewer": "an independent agent that read the module and the statute texts only (2026-12-14)",
+ "verdict": "confirmed",
+ "checked": [
+  "LiqV Art. 21",
+  "LiqV Art. 23 Abs. 1 Bst. a-b",
+  "LiqV Art. 23 Abs. 2 Bst. a-b",
+  "LiqV Art. 23 Abs. 3",
+  "LiqV Art. 24",
+  "LiqV Anhang 6 Ziff. 1-5",
+  "LiqV Anhang 7 Ziff. 1-3",
+  "LiqV Anhang 8 Ziff. 1-4",
+  "LiqV Anhang 2 Ziff. 1.1, 1.2, 2.1, 2.2, 2.4 (2025 and 2027)"
+ ],
+ "issues": [],
+ "note": "Diffed LiqV 2025 against 2027: Art. 23, 24 and Anhänge 6-8 differ only in rendering artefacts ([tab] cells), so the claim that they read the same holds. Anhang 2 Ziff. 1.1/1.2 changed subject in 2027 (pillar deposits moved into 1.1 regardless of size, the 1.5 million bound moved into 1.1), but both carry the same additional 5 % under Art. 23 Abs. 2 Bst. a, so the mapping in additionalRate is unaffected; 2.4 includes 2.4.3 (pension foundations), mapped to 17 %. All ten Anhang 6 and six Anhang 7 rates and the eight Anhang 8 haircuts compared figure by figure; band limits 31-60 / 61-90 match «von 31 bis 60» / «von 61 bis 90». Recomputed the examples: 5 % of 1000 = 50, 75 % of 400 = 300, 50 % of 200 = 100, total 250; equities 500 at (100-60) % = 200, cap 30 % of 250 = 75. The 30 % cap of Art. 24 is on the sum of Abs. 2 and 3 outflows, as `required` computes. The absence of an inflow cap in Art. 23 Abs. 3 is flagged by the module as a reading. Remarks not raised as issues: the Anhang 8 categories carry conditions (Ziff. 2 issuer not a financial institution, Ziff. 3 not own or affiliate, Ziff. 1 sub-sovereign «mit Haushaltsautonomie …») and Anhang 8 applies only to securities that are not HQLA; the module takes the category tag and dueToArt15d as inputs, which the constructor names reasonably imply."
+}

@@ -1,0 +1,26 @@
+{
+ "module": "SwissLaw/LiqV/OperativeDerivatives.lean",
+ "version": "2027-01-01",
+ "reviewer": "an independent agent that read the module and the statute texts only (2026-12-14)",
+ "verdict": "issues",
+ "checked": [
+  "LiqV-FINMA Art. 56 Abs. 1 Bst. a-e",
+  "LiqV-FINMA Art. 56 Abs. 2",
+  "LiqV-FINMA Art. 56 Abs. 3 Satz 2",
+  "LiqV-FINMA Art. 56 Abs. 6 Bst. c",
+  "LiqV-FINMA Art. 64 Abs. 1, 2 Bst. a Ziff. 1-3, Bst. b-d, Abs. 3",
+  "LiqV Anhang 1a Bst. A Ziff. 1-2.10, B, C (2027)",
+  "LiqV Anhang 2 Ziff. 5.1, Anhang 3 Ziff. 6.1 (2027)"
+ ],
+ "issues": [
+  {
+   "where": "bankDepositOperative, lines 92-95 (with agreement_only_term, line 98)",
+   "provision": "LiqV-FINMA Art. 56 Abs. 2, Abs. 3 Satz 2, Abs. 6 Bst. c",
+   "problem": "For a bank of category 4 or 5 receiving a demand deposit (Sichteinlage) from another Swiss bank under an Abs. 2 agreement, the two modules' adopted readings give opposite results: `Lcr.nonOperativeShare (.serviceProvider true) = 0` (Outflows.lean line 453) makes it operative in full, while `Operative.bankDepositOperative true d = false` (OperativeDerivatives.lean line 94; `agreement_only_term`) makes it non-operative, because it lets Art. 56 Abs. 3 Satz 2 LiqV-FINMA («müssen Sichteinlagen von anderen inländischen Banken ... bei der Ermittlung der operativen Einlagen als nicht-operativ erfassen») prevail over Abs. 2 for every bank. Abs. 6 Bst. c excepts «die Einlagen, bei denen nach Absatz 2 vertraglich vereinbart wurde, dass diese beidseitig als operativ gelten» without distinguishing demand and term deposits. Neither module says which reading governs for categories 4 and 5; OperativeDerivatives' header notes the tension but its definition is not restricted to categories 1-3. (Same finding as reported for SwissLaw/LiqV/Outflows.lean `nonOperativeShare`.)",
+   "severity": 2,
+   "counterReading": "Abs. 3 sits in the paragraph about the internal model of banks of categories 1-3, and Abs. 6 is the special rule for categories 4 and 5 that excepts Abs. 2 agreements expressly; on that reading Abs. 6 Bst. c governs for categories 4/5 and `bankDepositOperative` only for categories 1-3, and both modules are right within their scope. The OperativeDerivatives header states the Abs. 6 exception; the gap is only that the scope of `bankDepositOperative` is not stated.",
+   "status": "open"
+  }
+ ],
+ "note": "operativeAbs1 transcribes the chapeau (deposits «aus Clearing-Beziehungen, Depotbank- oder Cash-Management-Dienstleistungen») and Bst. a-e, with Bst. b negated, as the text says. operativeAbs2, nonOperativeAbs3 (demand deposits of domestic banks or foreign banks from LCR states) and abs2_abs3_conflict match the text; agreement_only_term states what its docstring says. nettable matches Art. 64 Abs. 2 Bst. a Ziff. 1-3 (Ziff. 3 conjunctive: CHF LCR and same day and simultaneous exchange); exercised matches Bst. b. Recomputed the examples: [60/100, 50/20] netted gives outflow 40 and inflow 30. net_le_gross and net_ge_overall state what their docstrings say (netting is per counterparty, Bst. a «pro Gegenpartei»). annex1a_points matches the 2027 text of Anhang 1a (A, 1, 1.1, 1.1.1, 1.1.2, 1.2, 2, 2.1-2.10 with 2.6.1-2.6.6, B, C), so «Anhang 1a Ziffer 2» and «Buchstabe A Ziffer 2» name the same point. Art. 64 Abs. 3 (other transactions) is not formalized, but the module does not claim it. Generated allInForce tables not inspected (kernel-decided)."
+}

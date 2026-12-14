@@ -1,0 +1,15 @@
+{
+ "module": "SwissLaw/ERV/Software.lean",
+ "version": "2029-01-01",
+ "reviewer": "an independent agent that read the module and the statute texts only (2026-12-14)",
+ "verdict": "confirmed",
+ "checked": [
+  "ERV Art. 32 Abs. 1 Bst. c (2029)",
+  "ERV Art. 32 Abs. 2bis (2029)",
+  "ERV Art. 66 Abs. 6 (2029)",
+  "ERV Anhang 3 Ziff. 6.6 (2029)",
+  "AS 2026 207 Ziff. I and IV Abs. 2"
+ ],
+ "issues": [],
+ "note": "Compared against the ERV of 1.1.2029 as built (git HEAD copy of sources/upcoming/SR-952.03-ERV-de-20290101.txt, deleted in the working tree during the running build) and against the AS 2026 207 XML in .cache/fedlex/oc. Deduction = max(0, prudential - accounting) matches «sofern diese Differenz positiv ist»; weighted = min(book value, limited book value) matches «oder, sofern ... tiefer ist»; 100 % = Anhang 3 Ziff. 6.6 «Übrige Positionen | 100 %»; 36 months = «maximal drei Jahre». Showed deduction + weighted = book value algebraically. Recomputed example1: 3 600 000 x 12/36 = 1 200 000; deduction 480 000; weighted min(2 880 000, 2 400 000) = 2 400 000; after 40 months deduction 1 200 000 = book value, weighted 0; faster accounting amortisation -> 0. Straight-line, monthly counting from readiness for use and rounding up are flagged readings pending FINMA's rules (Abs. 2bis third sentence). In-force: Ziff. IV Abs. 2 puts exactly Art. 32 Abs. 1 Bst. c and 2bis and 66 Abs. 6 into force on 1.1.2029. Did not run Lean."
+}

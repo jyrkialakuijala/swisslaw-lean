@@ -1,0 +1,41 @@
+{
+ "module": "SwissLaw/LiqV/RetailAllocation.lean",
+ "version": "2027-01-01",
+ "reviewer": "an independent agent that read the module and the statute texts only (2026-12-14)",
+ "verdict": "issues",
+ "checked": [
+  "LiqV-FINMA Art. 46 Abs. 2",
+  "LiqV-FINMA Art. 46 Abs. 3 Bst. a Ziff. 1-2, Bst. b",
+  "LiqV-FINMA Art. 50 Bst. a-c",
+  "LiqV Art. 16 Abs. 3ter (2027)",
+  "LiqV Anhang 2 Ziff. 1.1, 1.1.1, 1.1.2, 1.2 (2027)"
+ ],
+ "issues": [
+  {
+   "where": "lines / go / Client.lines (lines 53-65); example «The order binds» (lines 136-141)",
+   "provision": "LiqV Anhang 2 Ziff. 1.1 (2027); LiqV-FINMA Art. 46 Abs. 3 Bst. a Ziff. 1",
+   "problem": "Clients with longTerm = true (a term of more than 30 days) are not only placed first for the insurance cap, which is right, but also emitted as 30-day outflow lines (.retailStable / .retailLessStable / .retailLarge), e.g. the second client in the example yields (.retailStable, 100000). Anhang 2 Ziff. 1.1 says «Diese Einlagen umfassen alle Sicht- und Termineinlagen mit einer Restlaufzeit oder Kündigungsfrist von bis zu 30 Kalendertagen. Termineinlagen mit einer Restlaufzeit von mehr als 30 Kalendertagen sind nicht zu berücksichtigen». The long-term deposits should use up the cap but produce no LCR line. Because go concatenates the lines without marking which client they come from, a caller cannot filter them out afterwards. go_total («the lines add up to the deposits») builds the error into a theorem.",
+   "severity": 3,
+   "counterReading": "The module may mean 'lines' as a breakdown of the whole retail book (for the Liquiditätsnachweis rather than the 30-day outflow), and the caller could run `lines` on the short-term clients alone after subtracting the long-term cover from the cap. But the header calls them the retail lines that SwissLaw.LiqV.Lcr.retailLines forms, i.e. LCR outflow lines, and the example compares them with retailLines directly.",
+   "status": "fixed",
+   "response": "Fixed: a term deposit of more than 30 days takes its share of the cap but yields no outflow line (Anhang 2 Ziff. 1.1 LiqV); go_total and go_full restated, the example «The order binds» corrected."
+  },
+  {
+   "where": "lines (lines 62-65); module header reading (lines 16-18)",
+   "provision": "LiqV-FINMA Art. 46 Abs. 3 Bst. a Ziff. 1-2",
+   "problem": "Ziff. 1 sets the long-term-first order within a client: «bei Kundinnen und Kunden, die sowohl Einlagen mit einer Laufzeit von mehr als 30 Kalendertagen wie auch solche von weniger als 30 Kalendertagen aufweisen, die Einlagensicherung zuerst den Einlagen mit einer Laufzeit von mehr als 30 Kalendertagen zuzurechnen». The module applies it across the whole book (all long-term deposits of all clients before any short-term deposit), so a client holding only long-term deposits takes priority over another client's short-term deposits. The stated 'Reading adopted' covers only the order within each bucket, not this book-wide reading of Ziff. 1.",
+   "severity": 2,
+   "counterReading": "Ziff. 2 «Danach können bis zur Obergrenze Einlagen mit einer Laufzeit von weniger als 30 Kalendertagen zugerechnet werden» can be read as a book-wide second step, which implies a book-wide first step; the result is the more conservative one for the LCR. It should still be declared as a reading.",
+   "status": "open"
+  },
+  {
+   "where": "module header (lines 16-18); lines (lines 62-65)",
+   "provision": "LiqV-FINMA Art. 46 Abs. 3 Bst. a",
+   "problem": "Bst. a puts small businesses in the first bucket with retail clients: «Zuerst sind die stabilen Einlagen von Privatkundinnen und Privatkunden einschliesslich der Einlagen von Kleinunternehmen … anzurechnen». The module allocates the cap over retail clients only (lines in classes 1.1.1/1.1.2/1.2) and mentions only the exclusion of the wholesale bucket Bst. b; stable small-business deposits (Anhang 2 Ziff. 2.1.1) competing for the same cap are neither modelled nor mentioned, so with the full cap passed in, retail can receive cover that belongs to small businesses.",
+   "severity": 2,
+   "counterReading": "The caller can pass a cap net of small-business cover, and since the text sets no order within the bucket any split between retail and small businesses is a reading; but the module should say so.",
+   "status": "open"
+  }
+ ],
+ "note": "Checked Client.candidate against Art. 50 Bst. a (100 000 stable if the cap allows), Bst. b (further 1,4 million less stable) and Bst. c (remainder above 1,5 million large), and the pillar exception against Anhang 2 Ziff. 1.1/1.2 2027 («unabhängig von ihrer Höhe», «mit Ausnahme von Einlagen aus Freizügigkeitskonten …»). Recomputed both examples: 2 000 000 → 100 000 / 1 400 000 / 500 000; cap 150 000 → long-term client 100 000 stable, short-term client 50 000 stable and 50 000 less stable. candidate_large_le, go_total, go_stable_le and go_full say what their docstrings claim. The cap value itself (Art. 46 Abs. 2: 1,6 % of insured deposits or 6 billion) is an input and is not computed, which the module does not claim to do."
+}

@@ -8,7 +8,7 @@ import SwissLaw.ERV.LargeExposurePositions
 /-!
 # The ERV changes of 1 January 2027 and the formalized rules they move
 
-ROADMAP 83. AS 2026 207 amends the ERV in ten places. Three enter into force
+ROADMAP 83. AS 2026 207 amends the ERV and its Anhänge 3 and 9. Three provisions enter into force
 on 1 January 2029 (Art. 32 Abs. 1 Bst. c and 2bis, Art. 66 Abs. 6: see
 `Gen.FinmaProjects`). The others, from 1 January 2027, are listed in
 `changes` with the formalized rule each moves and what in it changes; the
@@ -32,6 +32,9 @@ theorems below state the effect of each change on its parameter.
   Ziffern 3.2–3.4 gelten für diesen Zweck als unbesichert», so the part of a
   defaulted mortgage loan weighted at 100 % or 150 % grows to the whole
   (`defaulted_mortgage_part_grows`).
+* **Anhang 9 Ziff. 2**, the size buckets of the surcharge for systemically
+  important banks: replaced (G1 «< 826 Mrd. CHF» … «bis zu 1591 Milliarden
+  Franken»), formalized in `SystemicTable.sizeRows2027`.
 * **Art. 5b Abs. 4, Art. 109 Abs. 6, Art. 115 Abs. 3**: FINMA's technical rules
   and the standards they follow; no parameter of a formalized rule.
 -/
@@ -66,11 +69,15 @@ def changes : List Change := [
   ⟨"Art. 100 Abs. 5bis, 5ter, 5quater und 6", .parameter, ["Concentration.interbankReport2027"]⟩,
   ⟨"Art. 109 Abs. 6", .none, []⟩,
   ⟨"Art. 115 Abs. 3 dritter Satz", .none, []⟩,
-  ⟨"Anhang 3 Ziff. 5.2 und 5.3", .parameter, ["Changes2027.defaultedWeightedPart"]⟩]
+  ⟨"Anhang 3 Ziff. 5.2 und 5.3", .parameter, ["Changes2027.defaultedWeightedPart"]⟩,
+  -- AS 2026 207 Ziff. II also replaces Anhang 9 Ziff. 2, the size buckets of the surcharge
+  -- for systemically important banks (missing at first; found by the independent review of
+  -- data/verify/modules/).
+  ⟨"Anhang 9 Ziff. 2", .parameter, ["SystemicTable.sizeRows2027"]⟩]
 
-/-- Five provisions of 2027 move a formalized rule or add one; three move none. -/
+/-- Six provisions of 2027 move a formalized rule or add one; three move none. -/
 theorem effects :
-    (changes.filter (·.effect != .none)).length = 5 ∧
+    (changes.filter (·.effect != .none)).length = 6 ∧
     (changes.filter (·.effect == .none)).length = 3 := by decide
 
 /-! ## Art. 72a Abs. 1: the loan-to-value ratio -/

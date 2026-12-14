@@ -1,0 +1,15 @@
+{
+ "module": "SwissLaw/ERV/SystemicTable.lean",
+ "version": "2027-01-01",
+ "reviewer": "an independent agent that read the module and the statute texts only (2026-12-14)",
+ "verdict": "confirmed",
+ "checked": [
+  "ERV Anhang 9 Ziff. 1.1-1.2 (in force and 2027)",
+  "ERV Anhang 9 Ziff. 2.1-2.2 (in force, 2025-01-24 version)",
+  "ERV Anhang 9 Ziff. 2.1-2.2 (2027)",
+  "ERV Art. 129 Abs. 1-4",
+  "AS 2026 207 Ziff. II (Anhang 9 Ziff. 2)"
+ ],
+ "issues": [],
+ "note": "Thresholds checked: M 12/17/22/27 % and +5 points; G 697/912/1127/1341 bn and +215 bn (in force), 826/1081/1336/≤1591 bn and +255 bn (2027); steps 0,125 % = 1250 ppm and 0,36 % = 3600 ppm. Bucket boundaries: '<' upper bounds give a step at the bound (threshold ≤ x); fifth size bucket from bound + 1 franc matches «über»; at exactly 1341 bn the in-force table has no row (gap_at_1341 true; the module puts it in G4 per the Ziff. 2.1 heading «bis zu 1341», a flagged reading). Recomputed examples: 15 % share and 900 bn -> 4,5 + 0,125 + 0,125 = 4,75 % and 12,86 + 0,36 + 0,36 = 13,58 % in both tables; 1200 bn -> 3 steps (0,375 %/1,08 %) in force, 2 steps (0,25 %/0,72 %) in 2027. size2027_le_2025 follows from rows_later + stepSum_le_of_later, which state what the docstrings claim. Did not run Lean; did not review SwissLaw.ERV.Systemic beyond the definitions used."
+}

@@ -1,0 +1,37 @@
+{
+ "module": "SwissLaw/ERV/Changes2027.lean",
+ "version": "2027-01-01",
+ "reviewer": "an independent agent that read the module and the statute texts only (2026-12-14)",
+ "verdict": "issues",
+ "checked": [
+  "AS 2026 207 Ziff. I, II and IV",
+  "ERV Art. 5b Abs. 4 (in force and 2027)",
+  "ERV Art. 71b Abs. 1-2 (2027)",
+  "ERV Art. 72a Abs. 1 (in force and 2027)",
+  "ERV Art. 100 Abs. 5, 5bis-5quater, 6 (in force and 2027)",
+  "ERV Art. 109 Abs. 6 (2027)",
+  "ERV Art. 115 Abs. 3 (in force and 2027)",
+  "ERV Anhang 3 Ziff. 5.1-5.3 (in force and 2027)",
+  "ERV Anhang 9 Ziff. 2 (in force and 2027)"
+ ],
+ "issues": [
+  {
+   "where": "module docstring lines 10-14, `changes` line 64, theorem `effects` line 74",
+   "provision": "AS 2026 207 Ziff. II (Anhang 9 Ziff. 2)",
+   "problem": "The docstring says the provisions of AS 2026 207 in force from 1 January 2027 «are listed in `changes`», but AS 2026 207 Ziff. II reads «Die Anhänge 3 und 9 werden wie folgt geändert» and replaces Anhang 9 Ziff. 2 (G1 «< 826 Mrd. CHF» … G4 «≤ 1591 Mrd. CHF», «Je weitere 255 Milliarden Franken»), in force on 1 January 2027 under Ziff. IV Abs. 1. That change moves a formalized rule (SystemicTable.sizeRows2027 / Systemic surcharges) but is missing from `changes`, so `effects` («Five provisions of 2027 move a formalized rule or add one») counts an incomplete list; with Anhang 9 it would be six. The ten places of the amendment are Art. 5b, 32, 66, 71b, 72a, 100, 109, 115, Anhang 3 and Anhang 9.",
+   "severity": 3,
+   "counterReading": "The Anhang 9 change is formalized and proved monotone in SwissLaw/ERV/SystemicTable.lean (size2027_le_2025, no_gap_2027); Changes2027 may have been meant as a list of the Ziff. I changes plus Anhang 3. But its own docstring claims completeness for the 2027 part of the amendment.",
+   "status": "fixed",
+   "response": "Fixed: Anhang 9 Ziff. 2 added to `changes` (formalized in SystemicTable.sizeRows2027); `effects` counts six; the module header lists it."
+  },
+  {
+   "where": "defaultedWeightedPart, line 151",
+   "provision": "ERV Anhang 3 Ziff. 5.2-5.3 (2027)",
+   "problem": "From 2027 the function returns outstanding - provisions, i.e. it treats the whole position as unsecured. The 2027 text only deems the mortgage-secured part unsecured: «die um die Einzelwertberichtigungen korrigierten unbesicherten oder nicht garantierten Positionsanteile …; die grundpfandgesicherten Positionen nach den Ziffern 3.2–3.4 gelten für diesen Zweck als unbesichert». Parts secured by other collateral or guaranteed remain outside Ziff. 5.2-5.3, and defaulted Ziff. 3.1 positions are weighted under Ziff. 5.1 at 100 %; the function has no parameter for either, so it is correct only for a position whose only security is a Ziff. 3.2-3.4 mortgage.",
+   "severity": 2,
+   "counterReading": "The docstring and the example restrict the function to defaulted mortgage loans of Ziff. 3.2-3.4 («the part covered by a mortgage under Ziff. 3.2–3.4»), where the result is right; the monotonicity theorem holds in any case.",
+   "status": "open"
+  }
+ ],
+ "note": "Diffed the ERV of 24.1.2025 against the ERV of 1.1.2027 line by line and read the AS 2026 207 XML (.cache/fedlex/oc/2026-207.xml): the changes are Art. 5b Abs. 4, 71b Abs. 2, 72a Abs. 1, 100 Abs. 5-6, 109 Abs. 6, 115 Abs. 3 third sentence, Anhang 3 Ziff. 5.2-5.3, Anhang 9 Ziff. 2 (2027) and Art. 32 Abs. 1 Bst. c, 2bis, 66 Abs. 6 (2029). Quotes in the module match the texts. Recomputed: LTV 1 600 000 / 1 000 000 = 160 % vs 80 %; defaulted example 1 000 000 with 100 000 provisions (10 % < 20 % -> 150 %): 200 000 vs 900 000; 5 * provisions ≥ outstanding = «mindestens 20 Prozent». ltv_2027_le, top20_exempt_grows and coveredBond_issuer state what their docstrings claim. Did not run Lean or check Gen in-force tables."
+}

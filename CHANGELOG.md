@@ -5,6 +5,15 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**An independent review of the modules of 2027 and 2029** (ROADMAP 190).
+- Four agents, each given only the modules and the statute texts, read 18 modules. Their records are in `data/verify/modules/`: every provision compared, each issue with severity, defence and status. No figure was found wrong. Four modules are confirmed. The other 14 have 30 issues: 2 of severity 3, 13 of severity 2, 15 of severity 1.
+- Fixed:
+  - `LiqV.RetailAllocation` no longer counts term deposits of more than 30 days as outflows; they still take their share of the deposit-insurance cap (Anhang 2 Ziff. 1.1 LiqV, Art. 46 Abs. 3 LiqV-FINMA);
+  - `ERV.Changes2027` lists the new Anhang 9 Ziff. 2;
+  - `collateral_half` proves the bound its docstring states;
+  - the docstring of `linked_mixed` has the right count.
+- The 26 open issues stay on record.
+
 **The texts of `sources/` compared with a second rendering, Fedlex's HTML** (ROADMAP 189).
 - `tools/second_rendering.py` (in the pipeline) reads Fedlex's HTML of each version and compares every article word for word and every heading of the body: 3648 of 3662 articles and all 905 headings agree.
 - Three defects of `tools/totext.py` it found are fixed:

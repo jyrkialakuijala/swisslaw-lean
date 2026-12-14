@@ -222,6 +222,7 @@
  "SwissLaw/LiqV/Ratios.lean | eligibleHqla ⟨0, 0, 1000000⟩": "0",
  "SwissLaw/LiqV/Ratios.lean | eligibleHqla ⟨100, 100, 0⟩": "166",
  "SwissLaw/LiqV/Ratios.lean | eligibleHqla ⟨1000, 200, 400⟩": "1370",
+ "SwissLaw/LiqV/RetailAllocation.lean | shortCandidates [⟨100000, true, false, false⟩, ⟨100000, true, false, true⟩]": "100000",
  "SwissLaw/LiqV/StableDeposits.lean | insuranceCap 500000000000": "8000000000",
  "SwissLaw/Money.lean | pct 8": "800",
  "SwissLaw/Money.lean | rateOfCeil 450 1001": "46",

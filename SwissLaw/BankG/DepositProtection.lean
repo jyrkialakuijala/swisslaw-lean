@@ -385,7 +385,7 @@ theorem floor_binds_iff (s : CHF) : systemContribution s = 6000000000 ↔ s ≤ 
 /-- The collateral of Art. 37h Abs. 3 Bst. c is half the obligation: never
 more than the obligation, and twice it covers the obligation. -/
 theorem collateral_half (x : CHF) :
-    collateralRequired x ≤ x + 1 ∧ x ≤ 2 * collateralRequired x := by
+    collateralRequired x ≤ x ∧ x ≤ 2 * collateralRequired x := by
   unfold collateralRequired; omega
 
 /-! ## Worked cases (invented parties) -/

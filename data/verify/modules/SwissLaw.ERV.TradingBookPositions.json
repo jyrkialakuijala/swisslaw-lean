@@ -1,0 +1,24 @@
+{
+ "module": "SwissLaw/ERV/TradingBookPositions.lean",
+ "version": "2027-01-01",
+ "reviewer": "an independent agent that read the module and the statute texts only (2026-12-14)",
+ "verdict": "issues",
+ "checked": [
+  "RVV-FINMA Art. 7 Bst. a-e",
+  "RVV-FINMA Art. 8 Abs. 1-6",
+  "RVV-FINMA Art. 9",
+  "RVV-FINMA Art. 10 Abs. 1-2",
+  "RVV-FINMA Art. 33"
+ ],
+ "issues": [
+  {
+   "where": "positions / effectiveApproach, lines 38 and 93",
+   "provision": "RVV-FINMA Art. 33",
+   "problem": "The transitional rule is not modelled: «Banken, die die Mindesteigenmittel zur Unterlegung der Marktrisiken nach dem Marktrisiko-Standardansatz (Art. 82 Abs. 1 Bst. b ERV) oder dem Marktrisiko-Modellansatz (Art. 82 Abs. 1 Bst. c ERV) berechnen, können bis zum 31. Dezember 2027 Artikel 7 statt Artikel 10 anwenden.» `positions .standard` / `.model` always take the LEX value for securities; for all of 2027 a bank on these approaches may use book value under Art. 7 Bst. a. effectiveApproach covers only Art. 9, and the module never mentions Art. 33.",
+   "severity": 2,
+   "counterReading": "The approach is an input; a bank using the transitional option can be passed as `.simplified`, which yields exactly the Art. 7 values. The omission is of an option, not a wrong figure.",
+   "status": "open"
+  }
+ ],
+ "note": "Recomputed the book examples: simplified A = 10 + 5 + 3 = 18, standard A = 12 + 5 + 3 = 20, B = 5, CH = 0 (mapped government bond dropped, Art. 8 Abs. 2 second sentence), effectiveApproach true .model -> 18 (Art. 9). Art. 8 Abs. 3 (payout less absolute value) and Abs. 4 (CLN at nominal towards issuer and underlying) match. Art. 10 Abs. 2 treatment of derivatives via the same mapped form is a flagged reading; Art. 8 Abs. 1 second sentence (only positions affected by a default) is left to the inputs. Did not check LEX 30.17-30.18 (Basel text not among the sources). Did not run Lean."
+}

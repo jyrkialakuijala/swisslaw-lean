@@ -60,6 +60,23 @@ new definition without an example fails the audit, and so does one that gains an
 still listed. Matching is by the short name, so two definitions of the same name in different
 modules count as one, which can overstate the reach slightly.
 
+## Independent review of the modules of 2027 and 2029
+
+Four agents, each given only the modules and the statute texts, read the 18 modules that formalize the rules entering into force in 2027 and 2029. Their records are in `data/verify/modules/`, one per module, with:
+- every provision compared;
+- each issue, with its severity and the best defence of the module's reading;
+- a status (`fixed` or `open`).
+
+- **Figures:** no rate, threshold, weight, cap or deadline was found wrong, and every worked example was recomputed by hand.
+- **Four modules were confirmed without issues:** Software, SystemicTable, Horizon90 and RetailClassifiers.
+- **30 issues in the other 14: two of severity 3, 13 of severity 2, 15 of severity 1.**
+  - **Severity 3, both fixed:**
+    - Term deposits of more than 30 days were counted as retail outflows. They take their share of the deposit-insurance cap but «sind nicht zu berücksichtigen» (Anhang 2 Ziff. 1.1 LiqV).
+    - The ERV's list of the changes of 2027 lacked the new size buckets of Anhang 9 Ziff. 2.
+  - **Two severity-1 issues, fixed:** a theorem weaker than its docstring (`collateral_half`), and a docstring with the wrong count (`linked_mixed`).
+  - **The open issues** are mostly conditions the modules leave out. Examples: the limits LiqV-FINMA 2027 places on HQLA (Art. 20, 22, 23, 32); the cooperation agreement of Art. 78 FinfraG; prior-ranking claims in Art. 72a ERV; the transitional rule of Art. 33 RVV-FINMA.
+  - **One open issue is a conflict between two modules:** a bank deposit under an agreement of Art. 56 Abs. 2 LiqV-FINMA is operative in `Outflows` and non-operative in `OperativeDerivatives` for banks of categories 4 and 5.
+
 ## The texts against a second rendering
 
 `tools/totext.py` renders the texts of `sources/` from the Akoma Ntoso XML. `tools/second_rendering.py` (in the pipeline) compares them with Fedlex's own HTML of the same versions, a second rendering made by Fedlex's pipeline.
