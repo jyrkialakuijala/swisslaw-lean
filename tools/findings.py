@@ -204,7 +204,10 @@ def main():
             for r in csv.DictReader(f):
                 if r["status"] in ("ok", "annexOnly", "notChecked"):
                     continue
-                rows.append({"id": f"{r['act']}-{r['site'].replace(' ', '')}-to-{r['target']}-{r['annex'].replace(' ', '')}-{r['point']}",
+                key = f"{r['act']}-{r['site'].replace(' ', '')}-to-{r['target']}-{r['annex'].replace(' ', '')}-{r['point']}"
+                if any(x["id"] == key for x in rows):       # the same point cited twice at one place: one finding
+                    continue
+                rows.append({"id": key,
                              "family": "reference", "basis": "proved", "act": r["act"], "site": r["site"],
                              "theorem": f"Gen.AnnexRefs.into{g.lean_ident(r['target'])}_faults",
                              "summary": f"«{r['text']}» cites {r['annex']} Ziff. {r['point']} {r['target']}: "

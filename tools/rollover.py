@@ -14,7 +14,10 @@ On the date of the first step its versions are the law in force. This makes the 
    (`tools/fetch.py --force <abbrev>`, and `--lang FRA`, `--lang ITA`) and compare, because Fedlex
    may have corrected a text between its publication and its entry into force; the hashes this
    prints are those of the texts the project was checked against.
-3. data/circulars.json: the circulars the step repeals leave the register.
+3. data/circulars.json: the circulars the step repeals leave the register and are recorded in
+   data/repealed-circulars.json with the date and the ordinance that replaced them, so that
+   tools/check_document.py still says why a citation of one fails. .cache/sr-index.json gets the
+   acts the step brings (tools/srindex.py writes the same once Fedlex lists them as in force).
 4. tools/upcoming.json: the step is removed. The later steps keep their names (tools/steps.py
    names them by year), so nothing that names them changes.
 5. The hand-written modules and documents: `Gen.Upcoming<year>.<Act>` becomes `Gen.<Act>`,
@@ -152,6 +155,17 @@ def main():
         shutil.move(src, cur)
         print(f"    {cur.name:28} {hashlib.sha256(cur.read_bytes()).hexdigest()}")
     dump(circ_path, [c for c in circulars if c["id"] not in gone])
+    past_path = ROOT / "data" / "repealed-circulars.json"
+    past = json.loads(past_path.read_text()) if past_path.exists() else []
+    titles = {c["id"]: c["title"] for c in circulars}
+    dump(past_path, past + [{**c, "date": date, "title": titles.get(c["id"], "")} for c in step.get("repealedCirculars", [])])
+    index_path = ROOT / ".cache" / "sr-index.json"
+    if index_path.exists():
+        index = json.loads(index_path.read_text())
+        known = {a["sr"] for a in index}
+        index_path.write_text(json.dumps(index + [
+            {"sr": n["sr"], "eli": n["eli"], "abbrev": n["abbrev"], "short": "", "title": n["fullTitle"]}
+            for n in step["new"] if n["sr"] not in known], ensure_ascii=False) + "\n", encoding="utf-8")
     up_path = ROOT / "tools" / "upcoming.json"
     up = json.loads(up_path.read_text())
     up["steps"] = up["steps"][1:]
@@ -163,8 +177,10 @@ def main():
     left = [str(p.relative_to(ROOT)) for p in hand_written() if year in p.name]
     print(f"""rollover: done. By hand, in this order:
   python3 -I tools/fetch.py --force {' '.join(steps.moved(step))}     # and --lang FRA, --lang ITA: Fedlex's texts of today
+  python3 -I tools/srindex.py           # the SR index of today (the acts the step brought are in it now)
   tools/pipeline.sh           # a tool that stops names what still expects the law of before
   lake build                  # each in-force theorem that fails: a provision of the step; follow it or date it
+  python3 -I tools/check_document.py --selftest --update     # after reading what changed in the example's findings
   tools/audit.sh
   python3 -I tools/check_golden.py      # read the list before --update: many numbers move at once
 Modules and documents whose name or prose says {year} ({', '.join(left) or 'none'}), the labels
