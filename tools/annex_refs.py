@@ -68,7 +68,11 @@ def annex_texts(path):
 
 
 # «Ziffern 2.3 und 2.7», «Ziffern 5, 6, 7 und 8.1», «Ziffern 1.1 bis 1.3»: the further points.
-MORE = re.compile(r"\s*(?:,|und|sowie|oder|bis|–|-)\s*" + POINT + r"(?![\d.]*\d)")
+# A point of a list may carry a letter («Ziffern 5.1, 5.1a und 5.3 LiqV»).
+MORE = re.compile(r"\s*(?:,|und|sowie|oder|bis|–|-)\s*" + POINT[:-1] + r"[a-z]?)(?![\d.]*\d)(?![a-zäöü])")
+# «Anhang 4 Ziff. 6.5 und Anhang 5 Ziff. 6.1 LiqV», «Anhang 2, Ziff. 4.1; Anhang 3, Ziff. 1.1 LiqV»:
+# the act named after the last citation of a chain is the act of each.
+CHAIN = re.compile(r"\s*(?:,|;|und|sowie|oder)\s*$")
 
 
 def citations(words):
@@ -87,7 +91,13 @@ def citations(words):
     for m in BACKWARD.finditer(words):
         if not any(s <= m.start() < s + len(t) for t, _, _, _, s in out):
             out.append((m.group(0), m.group(2) or "", m.group(1), words[m.end():m.end() + 160], m.start()))
-    return sorted(out, key=lambda x: x[4])
+    out = sorted(out, key=lambda x: x[4])
+    for k in range(len(out) - 2, -1, -1):
+        text, annex, pt, rest, start = out[k]
+        nxt = next((o for o in out[k + 1:] if int(o[4]) != int(start)), None)
+        if nxt is not None and CHAIN.fullmatch(words[int(start) + len(text):int(nxt[4])]):
+            out[k] = (text, annex, pt, nxt[3], start)
+    return out
 
 
 def target(names, rest, own, ours):
