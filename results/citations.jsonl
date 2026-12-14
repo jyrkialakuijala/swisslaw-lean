@@ -610,7 +610,8 @@
 {"act": "GwG", "site": "11a/4", "text": "Artikel 10a Absätze 1 und 5", "art": "10a", "path": "1", "fault": null}
 {"act": "GwG", "site": "11a/4", "text": "Artikel 10a Absätze 1 und 5", "art": "10a", "path": "5", "fault": null}
 {"act": "GwG", "site": "11a/5", "text": "Artikel 11", "art": "11", "path": "", "fault": null}
-{"act": "GwG", "site": "12/a", "text": "Artikel 2 Absatz 2 Buchstaben a", "art": "2", "path": "2/a", "fault": null}
+{"act": "GwG", "site": "12/a", "text": "Artikel 2 Absatz 2 Buchstaben a‒dquater", "art": "2", "path": "2/a", "fault": null}
+{"act": "GwG", "site": "12/a", "text": "Artikel 2 Absatz 2 Buchstaben a‒dquater", "art": "2", "path": "2/dquater", "fault": null}
 {"act": "GwG", "site": "12/b", "text": "Artikel 2 Absatz 2 Buchstabe e", "art": "2", "path": "2/e", "fault": null}
 {"act": "GwG", "site": "12/bbis", "text": "Artikel 2 Absatz 2 Buchstabe f", "art": "2", "path": "2/f", "fault": null}
 {"act": "GwG", "site": "12/bter", "text": "Artikel 2 Absatz 2 Buchstabe g", "art": "2", "path": "2/g", "fault": null}
@@ -881,7 +882,6 @@
 {"act": "KAG", "site": "43/2/d", "text": "Art. 51", "art": "51", "path": "", "fault": null}
 {"act": "KAG", "site": "44a/1", "text": "Artikeln 72–74", "art": "72", "path": "", "fault": null}
 {"act": "KAG", "site": "44a/1", "text": "Artikeln 72–74", "art": "74", "path": "", "fault": null}
-{"act": "KAG", "site": "45", "text": "Art. 125", "art": "125", "path": "", "fault": null}
 {"act": "KAG", "site": "49", "text": "Artikel 78 ff.", "art": "78", "path": "", "fault": null}
 {"act": "KAG", "site": "61", "text": "Art. 56", "art": "56", "path": "", "fault": null}
 {"act": "KAG", "site": "72/2", "text": "Artikel 14 Absatz 1 Buchstaben a und abis", "art": "14", "path": "1/a", "fault": null}
@@ -1050,7 +1050,6 @@
 {"act": "FinfraG", "site": "91/1", "text": "Artikel 90 Absatz 1 Buchstaben a-c", "art": "90", "path": "1/c", "fault": null}
 {"act": "FinfraG", "site": "91/2", "text": "Artikel 90 Absatz 1 Buchstaben a und b", "art": "90", "path": "1/a", "fault": null}
 {"act": "FinfraG", "site": "91/2", "text": "Artikel 90 Absatz 1 Buchstaben a und b", "art": "90", "path": "1/b", "fault": null}
-{"act": "FinfraG", "site": "93/2/g", "text": "Artikel 48", "art": "48", "path": "", "fault": null}
 {"act": "FinfraG", "site": "93/4", "text": "Artikel 104", "art": "104", "path": "", "fault": null}
 {"act": "FinfraG", "site": "97/1", "text": "Artikel 101", "art": "101", "path": "", "fault": null}
 {"act": "FinfraG", "site": "97/4", "text": "Artikel 112", "art": "112", "path": "", "fault": null}

@@ -879,7 +879,10 @@ def intoKAG : List Ref := [
   { site := "FINMA-RS 2013/08:Rechtliche Grundlagen", text := "Art. 13, 14, 20, 72", art := "14", path := "", artIdx := 13, subIdx := none },
   { site := "FINMA-RS 2013/08:Rechtliche Grundlagen", text := "Art. 13, 14, 20, 72", art := "20", path := "", artIdx := 22, subIdx := none },
   { site := "FINMA-RS 2013/08:Rechtliche Grundlagen", text := "Art. 13, 14, 20, 72", art := "72", path := "", artIdx := 76, subIdx := none },
-  { site := "FINMA-RS 2018/03:Rechtliche Grundlagen", text := "Art. 14 Abs. 1 let. c, 16, 36, 51", art := "14", path := "1", artIdx := 13, subIdx := some 0 },
+  { site := "FINMA-RS 2018/03:Rechtliche Grundlagen", text := "Art. 14 Abs. 1 Bst. c, 16, 36, 51", art := "14", path := "1/c", artIdx := 13, subIdx := some 4 },
+  { site := "FINMA-RS 2018/03:Rechtliche Grundlagen", text := "Art. 14 Abs. 1 Bst. c, 16, 36, 51", art := "16", path := "", artIdx := 15, subIdx := none },
+  { site := "FINMA-RS 2018/03:Rechtliche Grundlagen", text := "Art. 14 Abs. 1 Bst. c, 16, 36, 51", art := "36", path := "", artIdx := 38, subIdx := none },
+  { site := "FINMA-RS 2018/03:Rechtliche Grundlagen", text := "Art. 14 Abs. 1 Bst. c, 16, 36, 51", art := "51", path := "", artIdx := 55, subIdx := none },
   { site := "FINMA-RS 2025/01:S. 3", text := "Art. 13 Abs. 2", art := "13", path := "2", artIdx := 12, subIdx := some 1 }
 ]
 

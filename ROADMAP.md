@@ -1,7 +1,7 @@
 # The 300-item plan
 
-The [100-item plan](IMPROVEMENTS.md) is complete except for four partial items
-(60, 62, 69, 95), which reappear here. This plan lists 300 further improvements (and, in section M, eight more from the hazard analysis),
+The [100-item plan](IMPROVEMENTS.md) is complete except for one partial item
+(95), which reappears here. This plan lists 300 further improvements (and, in section M, eight more from the hazard analysis),
 drawn from the state of the repository at the end of 2026: 37 acts, the law of
 2027 and 2029, about 2 200 theorems, the document checker and the views.
 
@@ -137,7 +137,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 113 | A minimal published SR index (numbers, titles, abbreviations) — **done** (`tools/sr_cited.py`, `docs/data/sr-index.json`) | S |
 | 114 | Editorial corrections (Berichtigungen) detected and recorded — **done** (`tools/corrections.py`, `SwissLaw.Gen.Corrections`) | S |
 | 115 | Repealed acts kept as structures, for historical citations — **done** (`tools/historical.py`: 29 provisions in 6 earlier texts, 5 read from PDF/A, all resolve) | M |
-| 116 | Footnote texts parsed into amendment events with their AS reference — **done** (`tools/amendments.py`: 2389 changes; one adoption day per AS reference; 3 retroactive) | S |
+| 116 | Footnote texts parsed into amendment events with their AS reference — **done** (`tools/amendments.py`: 2432 changes; one adoption day per AS reference; 3 retroactive) | S |
 | 117 | Marginal notes (Sachüberschriften) as part of the structure — **done** (`Article.heading`; 2902 notes, the same articles in German, French and Italian) | S |
 | 118 | Cross-references inside annexes — **done** (`tools/annex_articles.py`: 453 citations, all in force; finding BankV Anhang 1 Ziff. 22) | S |
 | 119 | Lists that continue across paragraphs (Bst. after a sentence) parsed exactly — **done** (`parse_annexes`: points after a sentence; 12 points added; `PathCheck.continued_lists`) | S |
@@ -166,7 +166,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 137 | Findings in a form suited to the publishers' correction channels — **done** (`tools/proposals.py` → `results/proposals.md`) | S |
 | 138 | The findings explorer filtered by version and date — **done** (`textSince`; «True on» in `docs/findings.html`) | S |
 | 139 | Findings per act and year as a chart — **done** (`docs/media/findings-years.png`, `tools/charts.py`) | S |
-| 140 | The «reading adopted» notes of the modules collected as findings of ambiguity — **done** (100 readings, `tools/readings.py`; tags checked one by one) | S |
+| 140 | The «reading adopted» notes of the modules collected as findings of ambiguity — **done** (102 readings, `tools/readings.py`; tags checked one by one) | S |
 
 ## E. The document checker
 
@@ -438,3 +438,31 @@ From the projects in
 | 323 | Questions from a seat (bank, client, FINMA): «may I», «must I», «how much», each a CLI rule with a description (after L4) | M |
 | 324 | A disclosure policy: exploitable defects told to the drafting office before publication | S |
 | 325 | Rounding and truncation choices entered in the register of readings adopted | S |
+
+## P. From the review of December 2026
+
+A panel review of 115 claims was checked against the tree. The claims that were right and small
+are fixed (CHANGELOG); those declined are in [DECISIONS.md](DECISIONS.md) with the reasons; what
+is right and still to do is here.
+
+| # | Item | Size |
+|---|---|---|
+| 326 | The roll-over on 1 January 2027, written down and done: the versions of the first step of `tools/upcoming.json` become the versions of `tools/acts.json`, `Gen.Upcoming` becomes `Gen` in the 26 hand-written modules that name it, and the date `2027-01-01` leaves `annex_tables.py`, `concordance.py`, `readings.py`, `explore.py` and `textchecks.py` | L |
+| 327 | The snapshot packed again and published, its `url` set, so that CI runs the pipeline: 29 cache files are not pinned (`historical.json`, a KKV-FINMA version, 27 PDFs), and `historical.py`, `moves.py` and `textchecks.py --pdf` read them | M |
+| 328 | `generate.py --selftest` on an inline Akoma Ntoso fixture (bis and ter articles, a repealed range, letters and Ziffern, one failing citation), and the same fixture mutated: with 177 | M |
+| 329 | Provisions formalized only against `Gen.Upcoming*` (175, most of RVV-FINMA and LiqV-FINMA) in the timeline; one shared reader of the in-force lists for `proposed.py`, `timeline.py`, `upcoming.py` and `check_steps.py` | M |
+| 330 | The risk weights of Anhang 2 ERV (`ERV/RiskWeights.lean`, about 100 cells typed by hand) read from the XML and proved equal cell by cell, as `LiqV/AnnexCheck.lean` does; until then a mutation per row | L |
+| 331 | Thresholds typed in more than one module named once: Art. 14 Abs. 3 Bst. a and Art. 73 Abs. 2 GwV-FINMA (and tied to `Thresholds.table`), the 1.5 million and 100 000 of the retail split in three LiqV modules, with an example at each boundary | S |
+| 332 | One rule for the `**Finding.**` tag in docstrings: 11 tagged declarations are not in `data/findings.json`, and one registered finding has no tag | S |
+| 333 | The explorer on adopted readings: a link to the Lean declaration (the register has module and line), a basis text that does not say «no interpretation involved», and the text of 2027 for the two entries that cite subdivisions the text in force lacks (ERV Art. 100, LiqV Art. 16) | M |
+| 334 | A markup supplement that adds a subdivision also gives it its words: StGB Art. 305bis Ziff. 1bis has an empty quotation in `Gen/Norms.lean` because its text stays inside Ziff. 1 | M |
+| 335 | A reference fault names the target that failed, not only the whole citation: `article` and `path` in `results/ref-faults.csv` and in the summary (FINMAG Art. 61 Abs. 2 cites 20 provisions) | S |
+| 336 | Circular citations whose act is named before the citation (`names.before`), and a count of those left without an act: 10 of 900 are dropped today, 4 of them recoverable | S |
+| 337 | The letter of `professionalLetter` among the test vectors, so that the website's letters e, h and i are compared with Lean | S |
+| 338 | The trilingual comparison over the versions ahead as well; strict against inclusive bounds across languages («mindestens» / «plus de»); fractions («¾ Prozent») and «Absatz N und» in the quantity and citation readers | M |
+| 339 | `upcoming.py` renders the base text itself instead of reading `sources/` before `totext.py` has written it; `annex_tables.py` compares the rates stated in words and the lists of points, not only the numeric rate; `fetch.py --force ABBREV` renews all three languages | S |
+| 340 | BV: Art. 196 Ziff. 14 Abs. 4 (2030) and the periods counted from a later act among the transitional deadlines; `UrgentAct.inForce` decidable, with examples at its boundaries; `passed_at_version` tied to `Gen.BV.act.version` | S |
+| 341 | A sentence per finding family in CONTRIBUTING saying what puts a finding in it; the scale verdict «half-open» of `results/thresholds.csv` defined in `results/SCHEMA.md` | S |
+| 342 | The website's calculators and Act Explorer with SR number, version date and paragraph on each source line, and the models and findings of an article beside it: with 217–219, 236, 244, 319 | M |
+| 343 | Footnote wordings of Fedlex that the amendment reader now gets past, as candidate findings: «des BG 14. Dez. 2018» without «vom» (StGB Art. 261bis), «Eingefügt duch» (GwG Art. 2 Abs. 4 Bst. e), «Fassung gemäss des zweiten Satzes gemäss» (KAG Art. 36 Abs. 3), the note printed twice at StGB Art. 216; and in the Italian FinfraV Art. 13 Abs. 1 Bst. a «1 milioni di franchi» | S |
+| 344 | The amendment notes still not read (`tools/amendments.py` prints them): instruments cited without a date («Ziff. 3 des Anhangs zum VStrR») and «in der Fassung des BG vom …» (PfG Art. 45) | S |

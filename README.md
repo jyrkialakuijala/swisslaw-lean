@@ -42,7 +42,8 @@ tools/audit.sh
 
 Needs only the Lean toolchain named in `lean-toolchain` (installed through
 [elan](https://github.com/leanprover/elan)); there are no dependencies, not
-even Mathlib. The whole library checks in seconds.
+even Mathlib. A full build is dominated by the kernel-checked facts about the generated
+structures: about 20 minutes of checking on the reference machine ([VERIFICATION.md](VERIFICATION.md), slow theorems).
 
 `tools/audit.sh` confirms the following:
 - there is no `sorry`, `admit` or `native_decide`;
@@ -570,7 +571,7 @@ capture:
      «zwischen» gives every income one band
      (`SwissLaw.FINMAG.FeeSchedule.fund_only_halfOpen`).
    - `SwissLaw/Gen/Amendments.lean` (from `tools/amendments.py`) reads every
-     amendment footnote in full: 2389 changes, one per change even where a
+     amendment footnote in full: 2432 changes, one per change even where a
      footnote records several. Each comes with its kind, which includes terms
      replaced throughout and restated penalties. It also has the part of the
      subdivision concerned and the provision of the amending instrument. The
@@ -646,7 +647,7 @@ all in `SwissLaw/Gen/Findings.lean`).
   provision, its doc comment says so: «Reading adopted [ERV Art. 22 Abs. 1
   Bst. a]: …». The bracket names the provision whose wording is ambiguous, and
   the pipeline stops at a note without one. `tools/readings.py` takes each of
-  the 100 notes (58 modules) as a finding of ambiguity: family wording, id
+  the 102 notes (59 modules) as a finding of ambiguity: family wording, id
   `…-adopted-…`, severity medium. They are collected, not judged again; the
   register keeps a review field for a reader who works from the source.
 - **Corrections to propose:** [results/proposals.md](results/proposals.md)
@@ -758,7 +759,7 @@ The other-act citations break down as follows:
 | act identified | 1,988 |
 | into the 41 acts, checked in `Gen.CrossRefs` | 1,483 |
 
-The ordinances name 1,392 delegation norms in their preambles and basis
+The ordinances name 1,388 delegation norms in their preambles and basis
 lines. Six do not resolve: the KKV basis lines of Art. 36, 40, 85 and 133
 cite KAG provisions repealed or reworded before 2020, and the KKV-FINMA
 ingress cites an Art. 128 Abs. 2 KAG that does not exist.
@@ -799,7 +800,7 @@ ingress cites an Art. 128 Abs. 2 KAG that does not exist.
 | `SwissLaw.ERV.MarketRiskSimple` | ERV Art. 83–86a with MarV-FINMA: the simplified standard approach for market risk: eligibility, scaling (1.3, 3.5, 1.2, 1.9), specific interest-rate risk with the rates of Anhang 5, equity, currencies and gold, commodities under the simplified procedure; proved a gap in Anhang 5 at exactly 6 and 24 months |
 | `SwissLaw.ERV.Collateral` | KreV-FINMA Art. 85–101 and Anhang 3: financial collateral under the simple approach (20 % floor, the 0 % and 10 % cases, core market participants, qualified repos) and the comprehensive approach (the standard haircut table, the 8 % currency haircut, holding periods, the adjusted exposure); proved that haircuts never fall with longer maturity or lower quality |
 | `SwissLaw.ERV.SaCcr` | ERV Art. 57 Abs. 1, KreV-FINMA Art. 3–27 and Anhang 1 Ziff. 15: SA-CCR as far as the text states it: netting conditions, the 1.4 × (RC + PFE) credit equivalent and its zero and capped cases, the supervisory factors, correlations and volatilities, adjusted notionals, MPOR floors, the scaled effective notional, maturity bands and full netting by hedging set (currencies; interest with the stated alternative to partial netting); the image formulas of Anhang 1 are inputs |
-| `SwissLaw.ERV.ConnectedGroups` | ERV Art. 96 Abs. 5, 109 with RVV-FINMA Art. 1–2: groups of connected counterparties computed from links of control and dependence (a union-find as relabelling); proved that two counterparties share a group exactly when a chain of links joins them, so the groups partition the counterparties |
+| `SwissLaw.ERV.ConnectedGroups` | ERV Art. 96 Abs. 5, 109 with RVV-FINMA Art. 1–2 (from 2027): groups of connected counterparties computed from links of control and dependence (a union-find as relabelling); proved that two counterparties share a group exactly when a chain of links joins them, so the groups partition the counterparties |
 | `SwissLaw.ERV.NthToDefault` | from 2027: RVV-FINMA Art. 14: nth-to-default swaps: protection bought does not reduce the position and adds at most the outstanding premiums; protection sold leaves out the N−1 smallest names by risk-weighted amount, with N falling by one per default; proved how many names are left out |
 | `SwissLaw.ERV.TradingBookPositions` | from 2027: RVV-FINMA Art. 7–10: trading-book holdings turned into positions towards counterparties under the simplified, standard and model approaches (book or LEX value, mapped derivatives without generated government bonds, sold protection, credit-linked notes twice, jump-to-zero, credit equivalents); proved that the approach matters only for securities |
 | `SwissLaw.ERV.LargeExposureCheck` | ERV Art. 95–101 with RVV-FINMA: one function from a book of counterparties and the parts of their positions to the check of each (total, large exposure, limit outcome); proved that every violation is among the large exposures |
@@ -1181,4 +1182,5 @@ names Abs. 2bis yet.
 - [CHANGELOG.md](CHANGELOG.md): versions;
 - [IMPROVEMENTS.md](IMPROVEMENTS.md): the status of the 100-item plan;
 - [ROADMAP.md](ROADMAP.md): the 300-item plan that follows it;
+- [DECISIONS.md](DECISIONS.md): proposals of reviews that were declined, and why;
 - [HazardAnalysis.md](HazardAnalysis.md): what several efforts on the same law teach each other, and the design changes that followed.

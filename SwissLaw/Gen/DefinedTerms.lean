@@ -137,7 +137,7 @@ def terms : List Term := [
   ⟨"ERV", "32/1/h", .inline, "Reciprocal Holdings", 0, 0, []⟩,
   ⟨"ERV", "34/2", .inline, "Amortisation", 0, 0, []⟩,
   ⟨"ERV", "35/1", .inline, "Threshold Deduction", 0, 0, []⟩,
-  ⟨"ERV", "40/2", .inline, "SA-BIZ", 16, 0, []⟩,
+  ⟨"ERV", "40/2", .inline, "SA-BIZ", 17, 0, []⟩,
   ⟨"ERV", "42a/2", .inline, "VSA-CCR", 2, 0, []⟩,
   ⟨"ERV", "45a/1/a", .inline, "EPE-Modellansatz", 3, 0, []⟩,
   ⟨"ERV", "45a/3", .inline, "Output Floor", 0, 0, []⟩,
@@ -191,9 +191,9 @@ def terms : List Term := [
   ⟨"FIDLEG", "3/d", .article, "Finanzdienstleister", 72, 66, []⟩,
   ⟨"FIDLEG", "3/c", .article, "Finanzdienstleistungen", 16, 18, []⟩,
   ⟨"FIDLEG", "3/a/2", .article, "Forderungspapiere", 4, 5, []⟩,
-  ⟨"FIDLEG", "3/e", .article, "Kundenberaterinnen und -berater", 4, 3, []⟩,
+  ⟨"FIDLEG", "3/e", .article, "Kundenberaterinnen und -berater", 15, 8, []⟩,
   ⟨"FIDLEG", "3/c/3", .inline, "Vermögensverwaltung", 2, 1, []⟩,
-  ⟨"FIDLEG", "4/2", .als, "Privatkundinnen und -kunden", 9, 5, []⟩,
+  ⟨"FIDLEG", "4/2", .als, "Privatkundinnen und -kunden", 12, 10, []⟩,
   ⟨"FIDLEG", "5/5", .inline, "Opting-in", 1, 0, []⟩,
   ⟨"FIDLEG", "5/1", .inline, "Opting-out", 0, 1, []⟩,
   ⟨"FIDLEG", "26/3", .als, "Entschädigung", 6, 2, []⟩,
@@ -394,7 +394,7 @@ def terms : List Term := [
   ⟨"KAG", "7/4", .inline, "FINMA", 74, 130, []⟩,
   ⟨"KAG", "7/4", .inline, "SICAV", 72, 188, []⟩,
   ⟨"KAG", "8/3", .inline, "Fondsvertrag", 13, 45, []⟩,
-  ⟨"KAG", "13/2bis", .inline, "L-QIF", 41, 55, ["12/2"]⟩,
+  ⟨"KAG", "13/2bis", .inline, "L-QIF", 41, 84, ["12/2"]⟩,
   ⟨"KAG", "25/1", .inline, "Anlagefonds", 31, 44, ["11", "12/2", "15/1/a", "15/2", "23/2"]⟩,
   ⟨"KAG", "54/1", .inline, "Wertrechte", 0, 2, []⟩,
   ⟨"KAG", "69/1", .inline, "Commodities", 0, 4, []⟩,
@@ -419,7 +419,7 @@ def terms : List Term := [
   ⟨"KKV", "33/1", .inline, "Vermögensverwaltung", 0, 0, []⟩,
   ⟨"KKV", "34/2", .inline, "Performance Fee", 0, 0, []⟩,
   ⟨"KKV", "35/1", .inline, "Lancierung", 9, 0, []⟩,
-  ⟨"KKV", "36/2", .inline, "L‑QIF", 28, 0, []⟩,
+  ⟨"KKV", "36/2", .inline, "L‑QIF", 83, 0, []⟩,
   ⟨"KKV", "37/2/o", .inline, "Legal Entity Identifier", 0, 0, []⟩,
   ⟨"KKV", "69/2", .als, "Fondsarten", 0, 0, []⟩,
   ⟨"KKV", "71/1", .als, "Effekten", 51, 0, []⟩,
@@ -439,7 +439,7 @@ def terms : List Term := [
   ⟨"KKV", "126a/2", .inline, "EFD", 10, 0, []⟩,
   ⟨"KKV", "126b/3/f", .inline, "TER", 0, 0, []⟩,
   ⟨"KKV", "126r", .inline, "Zielfonds", 14, 0, ["31/4", "31/5", "73/1", "73/1/a", "73/1/c"]⟩,
-  ⟨"KKV", "126s/1", .inline, "L‑QIF-Master-Fonds", 0, 0, []⟩,
+  ⟨"KKV", "126s/1", .inline, "L‑QIF-Master-Fonds", 1, 0, []⟩,
   ⟨"KKV", "129b", .als, "Mitarbeiterbeteiligungspläne", 0, 0, []⟩,
   ⟨"KKV-FINMA", "1", .inline, "SICAV", 58, 0, []⟩,
   ⟨"KKV-FINMA", "10/b", .inline, "Pensionsgeber", 5, 0, []⟩,
@@ -629,7 +629,7 @@ def count (k : Kind) : Nat := (terms.filter (·.kind == k)).length
 theorem counts : (count .article, count .inline, count .als, count .following) = (67, 440, 86, 2) := by decide +kernel
 
 /-- Terms used nowhere else, in the act or its ordinances: this many. -/
-theorem unused : (terms.filter (fun t => t.uses == 0 && t.usesInOrdinances == 0)).length = 213 := by
+theorem unused : (terms.filter (fun t => t.uses == 0 && t.usesInOrdinances == 0)).length = 212 := by
   decide +kernel
 
 /-- Short forms an act uses before the article that introduces them: exactly these. -/

@@ -5,6 +5,9 @@ import SwissLaw.Gen.ERV
 /-!
 # Groups of connected counterparties — ERV Art. 109, RVV-FINMA Art. 1–2
 
+Sources: ERV, SR 952.03, version of 24 January 2025; Verordnung der FINMA über die
+Risikoverteilung (RVV-FINMA), SR 952.034.1, in force from 1 January 2027 (`Gen.Upcoming`).
+
 ROADMAP 25. Art. 109 Abs. 1 Bst. a ERV joins counterparties that are linked by
 control (RVV-FINMA Art. 1, `Positions.controls`) or by economic dependence
 (Art. 2, `Positions.dependentByFlows` and the further cases of Abs. 2) into a

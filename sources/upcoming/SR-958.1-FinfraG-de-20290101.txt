@@ -1,5 +1,5 @@
 Finanzmarktinfrastrukturgesetz (FinfraG), SR 958.1
-Consolidated version of 2029-01-01, rendered from the Fedlex Akoma Ntoso XML
+Consolidated version of 2029-01-01, built by tools/consolidate.py from FinfraG.xml and FinfraG@2023-01-01.xml; Fedlex has not published this version
 (https://fedlex.data.admin.ch/eli/cc/2015/853). Footnotes omitted.
 
 958.1

@@ -195,9 +195,10 @@ def amendment_dates():
     out = {}
     p = ROOT / "results" / "amendment-notes.csv"
     for r in csv.DictReader(p.open(encoding="utf-8")):
-        if r["kind"] in ("inserted", "amended") and r["inForce"]:
+        day = r["inForce"] or (r["adopted"] if r["kind"] == "vote" else "")   # a vote takes effect when adopted (Art. 195 BV)
+        if r["kind"] in ("inserted", "amended", "vote") and day:
             k = (r["act"], r["art"], r["path"])
-            out[k] = max(out.get(k, ""), r["inForce"])
+            out[k] = max(out.get(k, ""), day)
     return out
 
 

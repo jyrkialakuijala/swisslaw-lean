@@ -52,9 +52,9 @@ The modules that say they round in the cautious direction prove it (ROADMAP 181)
 
 `tools/worked_examples.py` (in `tools/audit.sh`) counts the definitions reached by an `example`,
 `#guard` or `#eval` with concrete figures. A definition counts as reached if an example names it,
-or names a definition that uses it. Theorems do not count. 815 of 1162 definitions are reached.
+or names a definition that uses it. Theorems do not count. 816 of 1162 definitions are reached.
 
-The other 347 are listed in `data/worked-examples-missing.txt`, and the list may only shrink. A
+The other 346 are listed in `data/worked-examples-missing.txt`, and the list may only shrink. A
 new definition without an example fails the audit, and so does one that gains an example while
 still listed. Matching is by the short name, so two definitions of the same name in different
 modules count as one, which can overstate the reach slightly.

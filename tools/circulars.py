@@ -202,7 +202,8 @@ def check():
         site0 = f"FINMA-RS {c['id']}"
         rec = {k: c[k] for k in ("id", "title", "url", "issued", "inForceFrom", "lastChange", "concordance")}
         rec["bases"], rec["faults"], rec["imprecise"], rec["citedActs"] = [], [], [], defaultdict(int)
-        items = [("Rechtliche Grundlagen", b["act"], None, b["text"]) for b in c["bases"]] + \
+        # «Art. 14 Abs. 1 let. c» (2018/3): the French abbreviation in a German list of bases.
+        items = [("Rechtliche Grundlagen", b["act"], None, re.sub(r"\blet\.", "Bst.", b["text"])) for b in c["bases"]] + \
                 [(x["at"], x["act"], x["sr"], x["text"]) for x in c["citations"]]
         seen = set()
         for at, abbrev, sr, text in items:

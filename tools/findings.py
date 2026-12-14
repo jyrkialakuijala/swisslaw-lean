@@ -44,7 +44,9 @@ def cite_path(path):
     """«2/a» → « Abs. 2 Bst. a»; a number after a letter is a Ziffer."""
     out, letter = [], False
     for p in path.split("/") if path else []:
-        if p[0].isdigit():
+        if re.fullmatch(r"Z\d+\w*", p):   # BV Art. 196 and 197: «Z15/2/g» is Ziff. 15 Abs. 2 Bst. g
+            out.append("Ziff. " + p[1:])
+        elif p[0].isdigit():
             out.append(("Ziff. " if letter else "Abs. ") + p)
         else:
             out.append("Bst. " + p)

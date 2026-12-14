@@ -318,13 +318,15 @@ def cross_citations(acts, parsed, roots, names):
             entry = next((x for x in index if x["sr"] == sr), None)
             arts_t = parsed[tgt] if tgt else []
             found = False
+            last_end = -1
             for cm in g.ART_START.finditer(chunk):
-                if any(cm.start() < e for e in [-1]):
-                    continue
+                if cm.start() < last_end:
+                    continue   # a second «Artikel» inside a list already read
                 p = g.Parser(chunk, cm.start(), (lambda aid, at=arts_t: next(
                     ({q.split("/")[0] for q, _ in x.subs} for x in at if x.id == aid), None)) if tgt else (lambda aid: None))
                 if not p.group():
                     continue
+                last_end = p.end
                 for target, sub in dict.fromkeys(p.targets):
                     found = True
                     fault = ""
@@ -431,6 +433,7 @@ def main():
                 terms_json.append({"act": ab, "art": a.id, "path": p, "term": term, "uses": uses})
 
     # 4. amendment history ---------------------------------------------------
+    import amendments   # here, not at the top: tools/amendments.py imports this module
     history = {}
     for act in acts:
         ab = act["abbrev"]
@@ -451,21 +454,21 @@ def main():
             seen = set()
             for path, n in notes(e, ""):
                 t = g.norm_space("".join(n.itertext()))
-                kind = ("inserted" if t.startswith("Eingefügt") else "amended" if t.startswith("Fassung")
-                        else "repealed" if t.startswith("Aufgehoben") else "vote" if t.startswith("Angenommen")
-                        else "corrected" if t.startswith("Berichtigt") else None)
-                if not kind:
-                    continue
-                vom = DATE.search(t)
-                force = re.search(r"(?:in Kraft seit|mit Wirkung (?:seit|ab))\s+" + DATE.pattern, t)
-                asref = re.search(r"AS\s+(\d{4})\s+(\d+)", t)
-                ev = {"art": aid, "path": path, "kind": kind, "adopted": iso(vom) if vom else "",
-                      "inForce": iso(re.search(DATE, force.group(0))) if force else "",
-                      "as": f"AS {asref.group(1)} {asref.group(2)}" if asref else ""}
-                key = tuple(ev.values())
-                if key not in seen:
-                    seen.add(key)
-                    events.append(ev)
+                # One reading of the footnotes for all: tools/amendments.py splits a note into its
+                # changes, each with its own instrument, day, entry into force and AS reference.
+                found = [{"art": aid, "path": path, "kind": x["kind"], "adopted": x["adopted"],
+                          "inForce": x["inForce"], "as": x["as"].split(";")[0]}
+                         for x in amendments.events(t) if x["kind"] in ("inserted", "amended", "repealed", "vote")]
+                if t.startswith("Berichtigt"):
+                    vom = DATE.search(t)
+                    asref = re.search(r"AS\s+(\d{4})\s+(\d+)", t)
+                    found.append({"art": aid, "path": path, "kind": "corrected", "adopted": iso(vom) if vom else "",
+                                  "inForce": "", "as": f"AS {asref.group(1)} {asref.group(2)}" if asref else ""})
+                for ev in found:
+                    key = tuple(ev.values())
+                    if key not in seen:
+                        seen.add(key)
+                        events.append(ev)
         history[ab] = sorted(events, key=lambda x: (x["inForce"] or x["adopted"], x["art"], x["path"]))
 
     # 5. hierarchy -----------------------------------------------------------

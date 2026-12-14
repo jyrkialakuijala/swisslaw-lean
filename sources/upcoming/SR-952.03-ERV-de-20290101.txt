@@ -1,5 +1,5 @@
 Eigenmittelverordnung (ERV), SR 952.03
-Consolidated version of 2029-01-01, rendered from the Fedlex Akoma Ntoso XML
+Consolidated version of 2029-01-01, built by tools/consolidate.py from ERV@2027-01-01.xml and AS 2026/207; Fedlex has not published this version
 (https://fedlex.data.admin.ch/eli/cc/2012/629). Footnotes omitted.
 
 952.03

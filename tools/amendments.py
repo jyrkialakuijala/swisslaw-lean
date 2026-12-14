@@ -9,7 +9,7 @@ Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359)». t
 keeps a short form of those that begin «Eingefügt», «Fassung», «Aufgehoben» for the
 timelines. Here each is read completely, one event per change (a footnote may record
 several): what changed (inserted, new wording, repealed, a term replaced throughout,
-penalties restated, renumbered, adopted by vote), the part of the subdivision it concerns
+penalties restated, renumbered, adopted or repealed by vote), the part of the subdivision it concerns
 («Zweiter Satz», «Bst. b»), the provision of the amending instrument that made the change
 («Ziff. I», «Anhang Ziff. 4»), the instrument (BG, V, BB, V der FINMA, or a named act) with
 its date and short title, the entry into force, and every AS and BBl reference.
@@ -35,10 +35,16 @@ D = en.DATE.pattern
 KINDS = [("inserted", r"[Ee]ingefügt"), ("repealed", r"[Aa]ufgehoben"), ("term", r"Ausdruck|Bezeichnung"),
          ("penalty", r"Strafdrohungen"), ("renumbered", r"Ursprünglich|[Nn]eu nummeriert"),
          ("vote", r"Angenommen"), ("cleaned", r"Bereinigt"), ("amended", r"Fassung|[Gg]eändert")]
-INSTR = re.compile(r"(?:gemäss|durch)\s+(?:(?P<place>(?:Ziff\.|Anhang|Art\.|Anh\.)[^,()]*?)\s+)?"
-                   r"(?:des|der|dem|die)\s+(?P<instr>[^,()]*?)\s+vom\s+(?P<day>" + D + r")"
+INSTR = re.compile(r"(?:(?:gemäss|durch|duch)\s+|(?<=Eingefügt )|(?<=Aufgehoben ))"
+                   r"(?:(?P<place>(?:Ziff\.|Anhang|Art\.|Anh\.|Beilage)[^,()]*?)\s+)?"
+                   r"(?:(?:des|der|dem|die)\s+(?P<instr>(?:(?!gemäss |durch )[^,()])*?)|(?P<bare>BRB|BB|BG))\s+(?:vom\s+)?(?P<day>" + D + r")"
                    r"(?:\s*\((?P<title>(?!AS |SR |BBl )[^)]*?)\)|\s+(?P<about>über [^,(]*))?")
-VOTE = re.compile(r"Angenommen in der Volksabstimmung vom\s+(" + D + ")")
+VOTE = re.compile(r"(Angenommen|Aufgehoben) in der Volksabstimmung vom\s+(" + D + ")")
+ORIGINALLY = re.compile(r"(Ursprünglich.*?\.)\s+(?=(?:Fassung|Eingefügt|Aufgehoben|Bereinigt|Geändert)\b)")
+# A further instrument of the same sentence: «…, Anhang Ziff. 5 der Finanzmarktprüfverordnung vom 5. Nov. 2014 (AS …) und …».
+MORE = re.compile(r"(?:,|\sund)\s+(?P<place>(?:Ziff\.|Anhang|Art\.|Anh\.|Beilage)[^,()]*?)\s+"
+                  r"(?:des|der)\s+(?P<instr>[^,()]*?)\s+vom\s+(?P<day>" + D + r")")
+SKIPPED = []   # parts that name a kind of change and gave no event
 FORCE = re.compile(r"(?:in Kraft seit|mit Wirkung (?:seit|ab)|in Kraft ab)\s+(" + D + ")")
 
 
@@ -47,40 +53,69 @@ def iso(text):
     return en.iso(m) if m else ""
 
 
+def refs_of(text):
+    return ("; ".join(f"AS {y} {p}" for y, p in re.findall(r"AS\s+(\d{4})\s+(\d+)", text)),
+            "; ".join(f"BBl {y} {p}" for y, p in re.findall(r"BBl\s+(\d{4})\s+(?:I+V?\s+)?(\d+)", text)))
+
+
+def force_of(text):
+    m = FORCE.search(text)
+    return iso(m.group(1)) if m else ""
+
+
 def events(note):
     """The changes one footnote records."""
     t = g.norm_space(note)
-    if re.search(r"[Bb]erichtig", t):
-        return []   # editorial corrections: tools/corrections.py
     out = []
+    parts = []
     # «Eingefügt durch … (AS 2008 1199). Fassung gemäss … (AS 2015 5339).»: one change each.
     for part in re.split(r"(?<=\))\.?\s+(?=[A-ZÄÖÜ])", t):
+        # «Ursprünglich: Anhang 1. Fassung gemäss …»: the renumbering and the change apart.
+        m = ORIGINALLY.match(part)
+        parts += [m.group(1), part[m.end():]] if m else [part]
+    for part in parts:
+        if re.search(r"[Bb]erichtig", part):
+            continue   # editorial corrections: tools/corrections.py
         v = VOTE.search(part)
         if v:
-            out.append({"kind": "vote", "scope": "", "place": "", "instrument": "Volksabstimmung",
-                        "adopted": iso(v.group(1)), "title": "",
-                        "inForce": iso(FORCE.search(part).group(1)) if FORCE.search(part) else "",
-                        "as": "; ".join(f"AS {y} {p}" for y, p in re.findall(r"AS\s+(\d{4})\s+(\d+)", part)),
-                        "bbl": "; ".join(f"BBl {y} {p}" for y, p in re.findall(r"BBl\s+(\d{4})\s+(?:I+V?\s+)?(\d+)", part)),
-                        "note": t})
+            ref, bbl = refs_of(part)
+            out.append({"kind": "vote" if v.group(1) == "Angenommen" else "repealed", "scope": "", "place": "",
+                        "instrument": "Volksabstimmung", "adopted": iso(v.group(2)), "title": "",
+                        "inForce": force_of(part), "as": ref, "bbl": bbl, "note": t})
             continue
-        m = INSTR.search(part)
-        head = part[:m.start()] if m else part.split("(")[0]
+        found, same = [], set()
+        for m in sorted(list(INSTR.finditer(part)) + list(MORE.finditer(part)), key=lambda m: m.start()):
+            what = (m.group("place"), m.group("instr") or m.group("bare"), m.group("day"))
+            if what not in same and not (found and m.start() < found[-1].end()):   # Fedlex prints StGB Art. 216's note twice
+                same.add(what)
+                found.append(m)
+        head = part[:found[0].start()] if found else part.split("(")[0]
         kind = next((k for k, pat in KINDS if re.search(pat, head)), None)
-        if kind is None or (m is None and kind != "renumbered"):
+        if kind is None:
             continue
-        scope = re.sub(r"\s*(?:" + "|".join(p for _, p in KINDS) + r")\s*", " ", head).strip(" ,.")
-        refs = part[m.end():] if m else part
-        out.append({
-            "kind": kind, "scope": scope,
-            "place": (m.group("place") or "").strip() if m else "",
-            "instrument": m.group("instr").strip() if m else "",
-            "adopted": iso(m.group("day")) if m else "",
-            "title": (m.group("title") or m.group("about") or "").strip() if m else "",
-            "inForce": iso(FORCE.search(part).group(1)) if FORCE.search(part) else "",
-            "as": "; ".join(f"AS {y} {p}" for y, p in re.findall(r"AS\s+(\d{4})\s+(\d+)", refs)),
-            "bbl": "; ".join(f"BBl {y} {p}" for y, p in re.findall(r"BBl\s+(\d{4})\s+(?:I+V?\s+)?(\d+)", refs)),
-            "note": t})
+        scope = re.sub(r"\s*(?:" + "|".join(p for _, p in KINDS) + r")\s*", " ", head)
+        scope = re.sub(r"^\s*gemäss\s+(?:des\s+|der\s+)?", "", scope).strip(" ,.:")
+        if not found:
+            if kind == "renumbered":
+                ref, bbl = refs_of(part)
+                out.append({"kind": kind, "scope": scope, "place": "", "instrument": "", "adopted": "", "title": "",
+                            "inForce": force_of(part), "as": ref, "bbl": bbl, "note": t})
+            elif re.search(r"\b(?:gemäss|durch|duch)\b", part):
+                SKIPPED.append(part)
+            continue
+        # «Bereinigt gemäss … der V vom 13. Febr. 2013 (AS 2013 607), … und … der V vom 23. Nov. 2022,
+        # in Kraft seit 1. Jan. 2023 (AS 2022 804)»: one change per instrument, each with the
+        # references and the entry into force that follow it and precede the next.
+        for i, m in enumerate(found):
+            own = part[m.end():found[i + 1].start() if i + 1 < len(found) else len(part)]
+            ref, bbl = refs_of(own)
+            out.append({
+                "kind": kind, "scope": scope,
+                "place": (m.group("place") or "").strip(),
+                "instrument": (m.group("instr") or m.group("bare")).strip(),
+                "adopted": iso(m.group("day")),
+                "title": (m.groupdict().get("title") or m.groupdict().get("about") or "").strip(),
+                "inForce": force_of(own), "as": ref, "bbl": bbl, "note": t})
     return out
 
 
@@ -176,6 +211,9 @@ def main():
     print(f"amendments: {len(rows)} changes in footnotes ({', '.join(f'{k} {v}' for k, v in sorted(c.items()))}); "
           f"{len({r['as'].split(';')[0] for r in rows if r['as']})} AS references, one adoption day each; "
           f"{len(retro)} retroactive")
+    # Nothing is dropped unseen: a note that names a change and an instrument, and was not read.
+    for part in sorted(set(SKIPPED)):
+        print(f"  not read: {part[:160]}")
 
 
 if __name__ == "__main__":

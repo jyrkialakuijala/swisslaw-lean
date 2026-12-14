@@ -372,9 +372,9 @@ statutory conditions for measure `m` are met in case `c`.
   schwere Verletzung aufsichtsrechtlicher Bestimmungen erzielt hat.» Abs. 2
   extends this to a loss avoided. «Das Recht zur Einziehung verjährt nach
   sieben Jahren.» «Die strafrechtliche Einziehung nach den Artikeln 70–72 des
-  Strafgesetzbuches geht der Einziehung nach dieser Bestimmung vor.» Reading
-  adopted: the seven years run from the day the gain was made (the act does not
-  say), and a criminal confiscation excludes the FINMA's.
+  Strafgesetzbuches geht der Einziehung nach dieser Bestimmung vor.»
+  Reading adopted [FINMAG Art. 35 Abs. 4; FINMAG Art. 35 Abs. 5]: the seven years run from the
+  day the gain was made (the act does not say), and a criminal confiscation excludes the FINMA's.
 * **Art. 36 Abs. 1**: see `Examiner.powers`.
 * **Art. 37 Abs. 1** «Die FINMA entzieht einer oder einem Beaufsichtigten die
   Bewilligung, die Anerkennung, die Zulassung oder die Registrierung, wenn die

@@ -67,7 +67,6 @@ SwissLaw/ERV/Collateral.lean simpleWeight
 SwissLaw/ERV/Concentration.lean dependenceCheckRequired
 SwissLaw/ERV/Concentration.lean groupPosition
 SwissLaw/ERV/Concentration.lean intraGroupWithinLimit
-SwissLaw/ERV/Countercyclical.lean extendedApplies
 SwissLaw/ERV/Countercyclical.lean totalBuffer
 SwissLaw/ERV/LargeExposurePositions.lean abs4a
 SwissLaw/ERV/LargeExposurePositions.lean abs4b

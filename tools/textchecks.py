@@ -47,7 +47,7 @@ modal verbs needs the sentences aligned first.
 Findings go into the record (tools/findings.py). Flags go to
 results/language-checks.csv.
 """
-import collections, csv, json, re, sys
+import collections, csv, decimal, json, re, sys
 
 sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
 import generate as g  # noqa: E402
@@ -76,17 +76,19 @@ DAYS = [31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
 
 SUF = r"(?:bis|ter|quater|quinquies|sexies|septies|octies|novies|decies|[a-z])?"
 NUM = r"\d+" + SUF
-SEP = r"(?:\s*(?:,|–|-|und|oder|bis|sowie|et|ou|à|e|o|ed|od|a|nonché)\s*)"
+SEP = r"(?:\s*(?:,|–|‒|-|und|oder|bis|sowie|et|ou|à|e|o|ed|od|a|nonché)\s*)"
 KEYWORD = {"DE": r"\b(?:Art\.|Artikel[ns]?)", "FRA": r"\b(?:art\.|articles?)",
            "ITA": r"\b(?:art\.|articol[oi])"}
-PERCENT = {"DE": r"(?<![\d,])(\d+(?:,\d+)?)\s*(?:Prozent|%)", "FRA": r"(\d+(?:,\d+)?)\s*(?:%|pour cent)",
+PERCENT = {"DE": r"(?<![\d,])(\d+(?:,\d+)?)\s*(?:Prozent(?!punkt)|%)", "FRA": r"(\d+(?:,\d+)?)\s*(?:%|pour cent)",
            "ITA": r"(\d+(?:,\d+)?)\s*(?:%|per cento)"}
 # A whole amount: digits with optional thousands groups, not the tail of a
 # longer number (lookbehinds), so that «7500» and «7 500» compare equal.
-AMOUNT = r"(?<![\d,])(?<!\d[' ’\u00a0\u202f])(\d+(?:[' ’\u00a0\u202f]\d{3})*(?:,\d+)?)"
-FRANCS = {"DE": AMOUNT + r"\s*(?:Millionen |Milliarden )?Franken",
-          "FRA": AMOUNT + r"\s*(?:millions? de |milliards? de )?francs",
-          "ITA": AMOUNT + r"\s*(?:milioni di |miliardi di )?franchi"}
+# Only a group of exactly three digits can be such a tail: «Absatz 1 15 000 Franken» is 15 000.
+AMOUNT = (r"(?<![\d,])(?:(?<!\d[' ’\u00a0\u202f])(?=\d{3}(?!\d))|(?!\d{3}(?!\d)))"
+          r"(\d+(?:[' ’\u00a0\u202f]\d{3})*(?:,\d+)?)")
+FRANCS = {"DE": AMOUNT + r"\s*(?P<unit>Million(?:en)? |Milliarden? )?Franken",
+          "FRA": AMOUNT + r"\s*(?P<unit>millions? de |milliards? de )?francs",
+          "ITA": AMOUNT + r"\s*(?P<unit>milion[ei] di |miliard[io] di )?franchi"}
 
 
 def acts():
@@ -161,6 +163,9 @@ def quantities(words, lang):
     for kind, table in (("percent", PERCENT), ("francs", FRANCS)):
         for m in re.finditer(table[lang], words, re.I):
             v = re.sub(r"[' ’\u00a0\u202f]", "", m.group(1)).replace(",", ".")
+            unit = (m.groupdict().get("unit") or "").lower()
+            if unit:   # «50 Millionen Franken» is not «50 Franken»
+                v = format(decimal.Decimal(v) * (10 ** 9 if "milliard" in unit or "miliard" in unit else 10 ** 6), "f")
             v = v.rstrip("0").rstrip(".") if "." in v else v
             out.setdefault(f"{kind}:{v}", m.group(0))
     return out
@@ -416,9 +421,12 @@ def amendment_notes():
     """{(act, article, subdivision): the latest amendment note}, from results/amendment-notes.csv."""
     p = ROOT / "results" / "amendment-notes.csv"
     out = {}
-    if p.exists():
-        for r in csv.DictReader(p.open(encoding="utf-8")):
-            if r["kind"] in ("inserted", "amended"):
+    if not p.exists():
+        sys.exit("textchecks: results/amendment-notes.csv is missing (run tools/amendments.py first)")
+    for r in csv.DictReader(p.open(encoding="utf-8")):
+        if r["kind"] in ("inserted", "amended"):
+            was = out.get((r["act"], r["art"], r["path"]))
+            if was is None or (r["inForce"] or r["adopted"]) >= (was["inForce"] or was["adopted"]):
                 out[(r["act"], r["art"], r["path"])] = r
     return out
 

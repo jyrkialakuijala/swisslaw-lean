@@ -31,8 +31,8 @@ import textchecks  # noqa: E402
 ROOT = textchecks.ROOT
 INF = float("inf")
 N = r"(\d+(?:['’ ]\d{3})*(?:,\d+)?)"
-U = r"\s*(Milliarden|Millionen|Million)?\s*Franken"
-UO = r"\s*(Milliarden|Millionen|Million)?"
+U = r"\s*(Milliarden|Milliarde|Millionen|Million)?\s*Franken"
+UO = r"\s*(Milliarden|Milliarde|Millionen|Million)?"
 FORMS = [
     # A dash range bounds a quantity («Bilanzsumme von 25–50 Millionen»), not a fee («beträgt 500–2500»).
     ("dash", r"von " + N + UO + r"\s*[–-]\s*" + N + U),
@@ -43,7 +43,7 @@ FORMS = [
     ("lt", r"(?:weniger als|unter|bis unter) " + N + U),
     ("le", r"(?:höchstens|bis zu|bis|nicht mehr als) " + N + U),
 ]
-SCALE = {"Milliarden": 10**9, "Millionen": 10**6, "Million": 10**6, None: 1}
+SCALE = {"Milliarden": 10**9, "Milliarde": 10**9, "Millionen": 10**6, "Million": 10**6, None: 1}
 
 
 def amount(n, unit):
@@ -116,7 +116,9 @@ def run(docs=None):
         if b:
             groups.setdefault((ab, ver, site.rsplit("/", 1)[0]), []).append((site, *b))
     out = []
+    dated = {a["abbrev"]: a["version"] for a in textchecks.acts()}
     for (ab, ver, parent), items in sorted(groups.items()):
+        ver = dated.get(ab, ver) if ver == "now" else ver   # the date of the version in force, not «now»
         for p, verdict, counts in check(items):
             out.append({"act": ab, "version": ver, "scale": parent, "boundary": p, "verdict": verdict,
                         "bands": " | ".join(f"{s}: {w}" for s, _, _, w in items)})

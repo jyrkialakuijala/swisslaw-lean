@@ -20,6 +20,12 @@ it further, to the Tier 1 not used for the gone-concern requirements.
 The aggregated position (*Gesamtposition*, Art. 96, 113–119, after the risk
 mitigation of Art. 119) is an input, as are the classifications of
 counterparties.
+
+Not modelled: FINMA's powers in the individual case under Art. 112 Abs. 2 (lower upper limits,
+Bst. a; withdrawing the exception for positions within the group, Bst. d; other weights, Bst. g;
+declaring counterparties connected or not, Bst. i and j). Only the period of Bst. h is a
+parameter (`periodMonths`). A lowered limit or a changed weight enters through the inputs; the
+outcomes computed here are those of the ordinance's own limits.
 -/
 
 namespace SwissLaw.ERV.Concentration

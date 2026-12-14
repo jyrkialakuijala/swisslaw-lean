@@ -6,6 +6,6 @@
   "BV Art. 141 Abs. 1 Bst. a-b",
   "BV Art. 165 Abs. 1-4"
  ],
- "note": "The theorem compares Bst. a and Bst. b of Art. 141 Abs. 1; Art. 140 Abs. 1 Bst. c plays no part. It shows only that the model (Bst. b read as the complete rule for urgent acts) gives no referendum for an urgent act valid for one year or less, while an ordinary act gets the optional referendum. The literal Bst. a reading is not modelled; it is shown only by analogy with a non-urgent act. Summary and site corrected to say this.",
+ "note": "The theorem compares Bst. a and Bst. b of Art. 141 Abs. 1; Art. 140 Abs. 1 Bst. c plays no part in the difference. At the first reading the literal reading of Bst. a was not modelled and was shown only by analogy with a non-urgent act; the summary was corrected to say so. Since then the literal reading is a function of its own (BV.Logic.literalReferendum), and the theorem proves that it and the model differ exactly for an urgent act valid for one year or less. Summary rewritten to that statement; this second version has not had a second reading by another reader.",
  "counterReading": "The model's reading, Bst. b as lex specialis for urgent acts, is the usual one. Against it, Art. 165 Abs. 2 («Wird zu einem dringlich erklärten Bundesgesetz die Volksabstimmung verlangt») does not distinguish by validity period, which supports the literal reading that every federal act falls under Bst. a."
 }

@@ -5,7 +5,7 @@ import SwissLaw.Basic
 # Die Kantone — Art. 1, Art. 142 Abs. 4, Art. 150 Abs. 2 BV
 
 Source: Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999
-(SR 101), Stand 3. März 2024.
+(SR 101), Stand 8. März 2026.
 -/
 
 namespace SwissLaw.BV

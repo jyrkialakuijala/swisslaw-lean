@@ -15,7 +15,7 @@ Never edit a file under `SwissLaw/Gen/` by hand.
 
 - **One module per topic**, imported from `SwissLaw.lean` (the audit fails otherwise).
 - **Quote the German text** in the docstring of the definition that formalizes it, in «…», word for word from `sources/` (`tools/check_quotes.py`). Paraphrase without guillemets.
-- **Adopted readings.** State every reading adopted where it is made ("Reading adopted: …"), with the counter-reading if one is obvious.
+- **Adopted readings.** State every reading adopted where it is made, tagged with the provision it reads: "Reading adopted [FIDLEG Art. 5 Abs. 2]: …" (several provisions separated by ";"), with the counter-reading if one is obvious. `tools/readings.py` stops on a note without a valid tag.
 - **Legal assessments are inputs.** Suspicion, materiality, unity of subject matter and the like are fields the caller sets.
 - **The in-force theorem.** End the module with a theorem that every provision it formalizes is in force:
   `Gen.<Act>.act.allInForce [("art", "path"), …] = true := by decide +kernel`. `tools/norms.py` reads these lists to link the rules layer to your module.
@@ -43,9 +43,15 @@ lake build
 tools/audit.sh
 python3 -I tools/check_golden.py   # if numbers moved on purpose: --update, and say why in CHANGELOG.md
 python3 -I tools/mutate.py
+lake exe vectors && node tools/check_vectors.mjs   # if a calculator or its Lean rule changed
+lake exe api                                       # if a declaration or docstring changed: docs/data/api.json
+python3 -I tools/readings.py && python3 -I tools/explore.py   # if a reading or a finding changed
 ```
 
-Errors found in published work go into `CORRECTIONS.md`.
+CI runs all of these and fails on a difference in the generated files.
+
+Errors found in published work go into `CORRECTIONS.md`. Proposals that were looked into and
+declined are in `DECISIONS.md` with the reasons: read it before proposing a change of design.
 
 ## The public surface
 

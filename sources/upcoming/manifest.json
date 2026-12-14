@@ -106,7 +106,7 @@
   "version": "2029-01-01",
   "language": "de",
   "file": "SR-952.03-ERV-de-20290101.txt",
-  "sha256": "b770a36c3739e6f909f7470a01ba64191a6cbf810e4617870549132a63293144",
+  "sha256": "4cd3602c843a962ac92906f5b4b3dafeb8920d4c1f644b09c7f18e9aa1d56ad3",
   "xmlSha256": "a05ef93ee1efe2551a2a90b7ea69a93e11a646f96e52f1ae2aba3ea975518859",
   "builtFrom": [
    {
@@ -131,7 +131,7 @@
   "version": "2029-01-01",
   "language": "de",
   "file": "SR-958.1-FinfraG-de-20290101.txt",
-  "sha256": "5d9af24253356b2f81bf0e4564b7f7d3661faef374345fa3266ad4a66f45db2f",
+  "sha256": "105d525c10c911612a733563efa95bcb958f77137ae4ea8ebd098342d436ca35",
   "xmlSha256": "61133de2738d5c5d050bd67246516447a24df5846898f173584bc7162025d68e",
   "builtFrom": [
    {

@@ -58,7 +58,7 @@ def entries():
         found = [(m, None) for m in DOC.finditer(text)] + [(m, "section") for m in SECTION.finditer(text)]
         for m, kind in sorted(found, key=lambda x: x[0].start()):
             body = m.group(1)
-            starts = [x.start() for x in re.finditer("Reading adopted", body)]
+            starts = [x.start() for x in re.finditer(r"Reading\s+adopted", body)]   # the two words may be wrapped
             if not starts:
                 continue
             stack = []
@@ -74,7 +74,7 @@ def entries():
                 name = m.group(3) or m.group(4) or m.group(2)
             for i, k in enumerate(starts):   # one comment may state several readings
                 end = starts[i + 1] if i + 1 < len(starts) else len(body)
-                reading = body[k:end].split("\n\n")[0]
+                reading = re.split(r"\n\s*\n|\n\s*\* ", body[k:end])[0]   # to the end of its paragraph or list item
                 out.append({
                     "module": mod,
                     "declaration": ".".join(stack + [name]),

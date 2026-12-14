@@ -57,6 +57,13 @@ def extendedApplies (balanceSheet foreign : CHF) : Bool :=
 theorem large_foreign_applies (b f : CHF) (h : f ≥ 25000000000) : extendedApplies b f = true := by
   unfold extendedApplies; simp [h]
 
+/-- The three thresholds, each at its boundary: «mindestens» includes the amount itself. -/
+example : extendedApplies 250000000000 10000000000 = true := by decide
+example : extendedApplies 249999999999 10000000000 = false := by decide
+example : extendedApplies 250000000000 9999999999 = false := by decide
+example : extendedApplies 1000000000 25000000000 = true := by decide
+example : extendedApplies 1000000000 24999999999 = false := by decide
+
 /-- One member state: the bank's capital requirement for private-sector credit
 exposures located there (Abs. 3), and the buffer rate there in basis points (Abs.
 2; for Switzerland, Abs. 4). Exposures to banks and the public sector are not
@@ -67,6 +74,9 @@ structure Jurisdiction where
   deriving Repr
 
 private def sum (l : List Nat) : Nat := l.foldl (· + ·) 0
+
+/-- **Art. 44 Abs. 1** and **Art. 44a Abs. 2 ERV**: «maximal 2,5 Prozent». -/
+def cap : BasisPoints := 250
 
 /-- **Art. 44a Abs. 2–3 ERV.** «der gewichteten durchschnittlichen Höhe der
 antizyklischen Puffer», weighted by «der gesamten Eigenmittelanforderung für
@@ -80,10 +90,10 @@ exposures, including those with a rate of zero. -/
 def extendedRate (js : List Jurisdiction) : BasisPoints :=
   let total := sum (js.map (·.requirement))
   if total = 0 then 0
-  else min 250 ((sum (js.map fun j => j.requirement * j.rateBp) + total - 1) / total)
+  else min cap ((sum (js.map fun j => j.requirement * j.rateBp) + total - 1) / total)
 
 theorem extendedRate_le_cap (js : List Jurisdiction) : extendedRate js ≤ 250 := by
-  unfold extendedRate; simp only; split
+  unfold extendedRate cap; simp only; split
   · omega
   · exact Nat.min_le_left _ _
 

@@ -171,21 +171,6 @@ def status (cat : Category) (c : Capital) (e : Exposure) (ccyb : BasisPoints := 
 
 /-! ## Extended countercyclical buffer (Art. 44a) -/
 
-/-- **Art. 44a Abs. 1 ERV.** «Banken mit einer Bilanzsumme von mindestens 250
-Milliarden Franken, deren gesamtes Auslandengagement mindestens 10 Milliarden
-Franken beträgt, oder mit einem gesamten Auslandengagement von mindestens 25
-Milliarden Franken sind verpflichtet, … einen erweiterten antizyklischen Puffer
-zu halten.» -/
-def extendedCcybApplies (balanceSheetTotal foreignExposure : CHF) : Bool :=
-  (decide (250000000000 ≤ balanceSheetTotal) && decide (10000000000 ≤ foreignExposure)) ||
-    decide (25000000000 ≤ foreignExposure)
-
-/-- **Art. 44 Abs. 1** and **Art. 44a Abs. 2**: at most 2,5 %. -/
-def ccybCap : BasisPoints := 250
-
-/-- «maximal 2,5 Prozent»: no rule uses the cap yet, so it is pinned to the statute's figure. -/
-example : ccybCap = 250 := rfl
-
 /-! ## Consequences -/
 
 /-- Anhang 8 adds up: in every category, the buffer components sum to the
@@ -243,12 +228,6 @@ theorem upgrade_t2_to_cet1 (cat : Category) (c : Capital) (e : Exposure) (k : Ba
   · exact atLeastRate_mono (by dsimp only [Capital.tier1]; omega) ht
   · exact atLeastRate_mono (by dsimp only [Capital.total]; omega) hT
 
-/-- A bank with a balance-sheet total of CHF 300 billion and foreign exposure
-of CHF 12 billion must hold the extended buffer; with CHF 9 billion abroad it
-need not; any bank with CHF 25 billion abroad must. -/
-example : extendedCcybApplies 300000000000 12000000000 = true := by decide
-example : extendedCcybApplies 300000000000 9000000000 = false := by decide
-example : extendedCcybApplies 1000000000 25000000000 = true := by decide
 
 /-! ## Worked cases (invented figures)
 

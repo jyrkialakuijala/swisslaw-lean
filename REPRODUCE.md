@@ -7,7 +7,7 @@ from the official sources:
 python3 -I tools/fetch.py              # official Akoma Ntoso XML (German) -> .cache/fedlex/
 python3 -I tools/fetch.py --lang FRA   # French, for the language comparison
 python3 -I tools/fetch.py --lang ITA   # Italian
-python3 -I tools/fetch.py --history 3  # the three previous versions of each act
+python3 -I tools/fetch.py --since 2020-01-01  # every earlier version in force since 1 January 2020
 python3 -I tools/watch_fedlex.py       # versions on Fedlex the project does not use yet (exit 1 if any)
 python3 -I tools/builder_test.py       # the consolidation builder against published versions
 python3 -I tools/proposed.py --fetch   # consultation drafts (needs pdftotext): download and extract again
@@ -48,7 +48,15 @@ python3 -I tools/recite.py             # independent reading of citations (needs
 the consolidated version. `fetch.py` asks the Fedlex SPARQL endpoint
 (`https://fedlex.data.admin.ch/sparqlendpoint`) for the address of the German
 XML of that version and downloads it. To move an act to a newer version,
-change its date in `acts.json` and run `fetch.py --force ABBREV`.
+change its date in `acts.json` and fetch all of it again, since `--force ABBREV` alone renews only
+the German text and leaves the French and Italian of the version before in the cache:
+
+```
+python3 -I tools/fetch.py --force ABBREV
+python3 -I tools/fetch.py --force --lang FRA ABBREV
+python3 -I tools/fetch.py --force --lang ITA ABBREV
+python3 -I tools/fetch.py --since 2020-01-01 ABBREV   # the version just replaced, as an earlier one
+```
 
 The dates of the versions in force on a given day can be listed with:
 

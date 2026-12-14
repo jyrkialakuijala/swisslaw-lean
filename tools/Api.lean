@@ -36,7 +36,9 @@ unsafe def main : IO Unit := do
     let stmt ← if kind == "theorem" then
         (do
           let r ← ((ppExpr ci.type).run' {} |>.run' { fileName := "", fileMap := default } { env }).toBaseIO
-          pure (match r with | .ok f => toString f | .error _ => ""))
+          -- `CHF` and `BasisPoints` are notations for `Nat` (SwissLaw/Money.lean); the printer would
+          -- write the one declared last for every `Nat`, a year or a count included.
+          pure (match r with | .ok f => (toString f).replace "BasisPoints" "Nat" | .error _ => ""))
       else pure ""
     out := out.push <| Json.mkObj [("name", toJson n.toString), ("module", toJson modName.toString),
       ("kind", toJson kind), ("doc", toJson (doc.getD "")), ("statement", toJson stmt)]

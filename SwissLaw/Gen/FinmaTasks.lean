@@ -175,7 +175,7 @@ def clauses : List Clause := [
   { act := "FINMA-PV", site := "3/1", kind := .rules, namedBy := ["APV-FINMA"], circulars := [] },
   { act := "FINMA-PV", site := "5/5", kind := .rules, namedBy := ["FINIV-FINMA", "FINIV-FINMA", "FINIV-FINMA", "FINIV-FINMA", "FINIV-FINMA", "APV-FINMA"], circulars := [] },
   { act := "FINMA-PV", site := "10/1", kind := .rules, namedBy := ["APV-FINMA"], circulars := [] },
-  { act := "FINMA-PV", site := "12", kind := .rules, namedBy := ["APV-FINMA", "APV-FINMA"], circulars := [] },
+  { act := "FINMA-PV", site := "12", kind := .rules, namedBy := ["APV-FINMA"], circulars := [] },
   { act := "PfV", site := "14b/2", kind := .rules, namedBy := [], circulars := [] }
 ]
 
@@ -286,14 +286,13 @@ def ingress : List (String × String × String × String × String) := [
   ("APV-FINMA", "FINMA-PV", "5", "5", "delegation"),
   ("APV-FINMA", "FINMA-PV", "10", "1", "delegation"),
   ("APV-FINMA", "FINMA-PV", "12", "", "delegation"),
-  ("APV-FINMA", "FINMA-PV", "12", "", "delegation"),
   ("DatV-FINMA", "FINMAG", "23", "4", "delegation"),
   ("PDV-FINMA", "FINMAG", "13a", "3", "delegation"),
   ("AVO-FINMA", "VAG", "", "", "outside"),
   ("AVO-FINMA", "AVO", "", "", "outside")
 ]
 
-theorem ingress_count : ingress.length = 101 := by decide +kernel
+theorem ingress_count : ingress.length = 100 := by decide +kernel
 /-- The ingress bases that give FINMA no rule-making power: repealed, or a power for the single case. -/
 theorem ingress_without_delegation :
     (ingress.filter (fun (_, _, _, _, k) => k = "caseByCase" ∨ k = "otherPower" ∨ k = "fault")) =

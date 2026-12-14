@@ -1,5 +1,5 @@
 import SwissLaw.Gen.BV
-import SwissLaw.Gen.Upcoming2029
+import SwissLaw.Gen.Upcoming2029.BV
 
 /-!
 # Zuständigkeiten — Art. 54–135 BV

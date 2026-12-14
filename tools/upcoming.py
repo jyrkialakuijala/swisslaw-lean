@@ -255,6 +255,13 @@ def run_step(k, step, ns, base, then, moved, all_steps, src_texts, manifest, bui
     for ab in moved_sorted:
         a = by27[ab]
         text = tt.render_text(a, then.xml[ab])
+        if then.xml[ab].name in built_info:
+            # Not a text Fedlex publishes: say so in the file itself, not only in the manifest.
+            b = built_info[then.xml[ab].name]
+            text = text.replace("rendered from the Fedlex Akoma Ntoso XML",
+                                "built by tools/consolidate.py from "
+                                + " and ".join(x.get("as") and f"AS {x['as']}" or x["file"] for x in b["from"])
+                                + "; Fedlex has not published this version", 1)
         name = f"SR-{a['sr']}-{ab}-de-{a['version'].replace('-', '')}.txt"
         (SRC / name).write_text(text, encoding="utf-8")
         texts27[ab] = cq.norm(text)

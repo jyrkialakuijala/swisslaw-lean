@@ -33,9 +33,11 @@ SKIP = re.compile(r"^(?:Art|Artikel|Absatz|Abs|Ziff|Ziffer|SR|AS|BBl|Stand|Bst|A
 
 
 def uses_pattern(term, exact):
+    # Fedlex writes «L‑QIF» with U+2011 in one place and «L-QIF» in another: one term.
+    hyphens = lambda pat: re.sub(r"\\-|[‐‑]", "[‐‑-]", pat)
     if exact:
-        return re.compile(r"(?<![\wÄÖÜäöü‑-])" + re.escape(term) + r"(?![\wÄÖÜäöü‑-])")
-    return re.compile(r"\s+".join(re.escape(x[:-1] if len(x) > 5 else x) + r"[\wäöü]*" for x in term.split()))
+        return re.compile(r"(?<![\wÄÖÜäöü‑-])" + hyphens(re.escape(term)) + r"(?![\wÄÖÜäöü‑-])")
+    return re.compile(r"\s+".join(hyphens(re.escape(x[:-1] if len(x) > 5 else x)) + r"[\wäöü]*" for x in term.split()))
 
 
 def main():

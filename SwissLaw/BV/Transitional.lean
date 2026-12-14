@@ -113,8 +113,11 @@ theorem all_valid : deadlines.all (fun d => (d.date).all Date.valid) = true := b
 def passed (asOf : Date) : List (String × String) :=
   (deadlines.filter fun d => (d.date).any (· < asOf)).map fun d => (d.art, d.path)
 
-/-- On the date of the consolidated BV used here, every dated transitional
-provision has run out except the two powers to tax, which end with 2035. -/
+/-- On the date of the consolidated BV used here (8 March 2026), every deadline listed in
+`deadlines` has run out except the two powers to tax, which end with 2035. The list is not
+every date in Art. 196 and 197: Art. 196 Ziff. 14 Abs. 4 («bis längstens 31. Dezember 2030»,
+conditional on an extension under Abs. 1) and the periods counted from a later act (Art. 197
+Ziff. 9, 13 and 15) are not in it. -/
 theorem passed_at_version :
     deadlines.length - (passed ⟨2026, 3, 8⟩).length = 2 ∧
     (deadlines.filter fun d => !(passed ⟨2026, 3, 8⟩).contains (d.art, d.path)).map (·.path)

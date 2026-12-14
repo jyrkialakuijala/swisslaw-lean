@@ -1,22 +1,14 @@
 act,language,site,check,german,other
-BV,FRA,130/3,quantity,"0,3 Prozent; 1 Prozent",
-BV,FRA,130/3bis,quantity,"0,1 Prozent",
-BV,FRA,130/3ter,quantity,"0,1 Prozent; 0,4 Prozent",
 BV,FRA,131/3,quantity,10 Prozent,
 BV,FRA,132/2,quantity,10 Prozent,
-BV,FRA,196/Z14/4,quantity,"0,1 Prozent",
-BV,ITA,130/3,quantity,"0,3 Prozent; 1 Prozent",
-BV,ITA,130/3bis,quantity,"0,1 Prozent",
-BV,ITA,130/3ter,quantity,"0,1 Prozent; 0,4 Prozent",
-BV,ITA,196/Z14/4,quantity,"0,1 Prozent",
 BankG,FRA,14/6,quantity,2 Millionen Franken,
 BankG,FRA,8/1,citation,,art. 7
 BankV,FRA,19/1/a,citation,Artikel 1b,
 BankV,FRA,19/2,citation,Artikel 1b,
 BankV,FRA,50/4,citation,,art. 1b
-BankV,FRA,6/2/a,quantity,,1 million de francs
 BankV,ITA,14g/2,citation,,articolo 1b
 BankV,ITA,53/2,citation,,articolo 1b
+BankV,ITA,6/2/a,quantity,1 Million Franken,
 ERV,FRA,124/4,quantity,,5 %
 ERV,FRA,136/1,citation,Artikel 95,
 ERV,FRA,30/3,citation,,art. 28 et 29; art. 28 et 29
@@ -38,10 +30,8 @@ LiqV,ITA,20/2,quantity,,5 per cento
 GwG,FRA,14/2,citation,,art. 2
 GwG,FRA,2/4ter/b,quantity,,5 millions de francs
 GwG,FRA,2/5,citation,Artikel 2,
-GwG,FRA,8a/2bis,quantity,,15 000 francs
 GwG,ITA,12,citation,,articolo 105; articolo 2
 GwG,ITA,2/5,citation,Artikel 2,
-GwG,ITA,8a/2bis,quantity,,15 000 franchi
 GwV,ITA,22c/3,citation,Artikel 728,
 GwV-FINMA,FRA,55/2,citation,Artikel 12a und 12b; Artikel 12a und 12b,
 GwV-FINMA,FRA,68/2,citation,Artikel 12a und 12b; Artikel 12a und 12b,
@@ -55,30 +45,23 @@ FIDLEV,FRA,57/2/b,quantity,,1 milliard de francs
 FIDLEV,ITA,105/4,citation,Artikel 120,
 FIDLEV,ITA,106/4,citation,Artikel 120,
 FIDLEV,ITA,86/1,citation,,articolo 2
-KAG,FRA,45,citation,,art. 125 à 141
-KAG,ITA,45,citation,,art. 125–141
 FinfraG,FRA,139/3,quantity,,3 %
 FinfraG,FRA,154/2,quantity,,1 million de francs
 FinfraG,FRA,155/2,quantity,,1 million de francs
-FinfraG,FRA,93/2/g,citation,,art. 48 à 53k
 FinfraG,ITA,2/a/3,citation,Art. 48,
-FinfraG,ITA,93/2/g,citation,,articoli 48–53k
-FinfraV,FRA,13/1/a,quantity,,1 million de francs
-FinfraV,FRA,13/1/f,quantity,,1 million de francs
 FinfraV,FRA,87/c,citation,Artikel 1,
-FinfraV,ITA,13/1/a,quantity,,1 milioni di franchi
 KKV,FRA,118/3,citation,,art. 15
+KKV,FRA,132,quantity,1 Million Franken,
 KKV,FRA,144/1,citation,,art. 107 à 107d; art. 107 à 107d
 KKV,FRA,62a,citation,Artikel 53,
 KKV,FRA,91a/1/f,quantity,100 Prozent,
 KKV,ITA,122b/d,quantity,250 Millionen Franken,
 FINIV,FRA,14/2,citation,Artikel 65,
-FINIV,FRA,58,quantity,,1 million de francs
 FINIV,FRA,6/m,citation,Artikel 67; Artikel 88,
 FINIV,FRA,6/n,citation,Artikel 137; Artikel 53; Artikel 67; Artikel 88,
 FINIV,FRA,6/o,citation,Artikel 134; Artikel 52; Artikel 66; Artikel 87,
 FINIV,FRA,64,citation,Artikel 41,
-FINIV,FRA,70a/5,quantity,,"1,5 million de francs"
+FINIV,ITA,70a/5,quantity,"1,5 Millionen Franken",
 FINIV,ITA,89,citation,,art. 63
 FINIV-FINMA,FRA,10/2,quantity,,25 millions de francs
 FINIV-FINMA,FRA,7/1,quantity,,100 millions de francs
@@ -145,7 +128,6 @@ StGB,FRA,66a/1/n,citation,Artikel 118,
 StGB,FRA,67c/5/a,citation,Artikel 67b,
 StGB,FRA,97/2,citation,,"art. 111, 113, 122, 124, 182, 189 à 191, 193, 193a, 195 et 197; art. 111, 113, 122, 124, 182, 189 à 191, 193, 193a, 195 et 197; art. 111, 113, 122, 124, 182, 189 à 191, 193, 193a, 195 et 197; art. 111, 113, 122, 124, 182, 189 à 191, 193, 193a, 195 et 197; art. 111, 113, 122, 124, 182, 189 à 191, 193, 193a, 195 et 197"
 StGB,ITA,102/1,quantity,5 Millionen Franken,
-StGB,ITA,105/1,citation,Art. 66a–66d,
 StGB,ITA,106/1,quantity,10 000 Franken,
 StGB,ITA,294/1,citation,Artikel 16a; Artikel 50; Artikel 67,
 StGB,ITA,294/2,citation,Artikel 16a; Artikel 50b; Artikel 67b,

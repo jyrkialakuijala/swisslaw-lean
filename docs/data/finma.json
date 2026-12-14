@@ -3701,12 +3701,6 @@
 "where": "Ingress",
 "path": "",
 "exact": true
-},
-{
-"ordinance": "APV-FINMA",
-"where": "Ingress",
-"path": "",
-"exact": true
 }
 ],
 "circulars": [],
@@ -6341,14 +6335,6 @@
 "act": "FINMA-PV",
 "article": "10",
 "path": "1",
-"class": "delegation",
-"text": ""
-},
-{
-"ordinance": "APV-FINMA",
-"act": "FINMA-PV",
-"article": "12",
-"path": "",
 "class": "delegation",
 "text": ""
 },

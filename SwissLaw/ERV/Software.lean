@@ -33,7 +33,9 @@ Readings adopted:
   Absatz 2bis aufsichtsrechtlich begrenzte Buchwert» is cost less prudential amortisation.
 * Each software asset is treated on its own; a bank's total is the sum.
 
-Whether a bank is systemically important (Art. 8 BankG) is an input.
+Whether a bank is systemically important (Art. 8 BankG) is an input. Abs. 2bis applies from
+1 January 2029: for a day before that, `deductionFor`, `weightedFor` and what builds on them
+take `systemic := false` for every bank, systemically important or not.
 -/
 
 namespace SwissLaw.ERV.Software

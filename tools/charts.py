@@ -37,7 +37,9 @@ def findings_chart(acts):
     rows = json.loads((ROOT / "docs" / "data" / "findings.json").read_text())
     bases = ["proved", "mechanical", "reading"]
     panel_w, x0, row_h = 300, 120, 24
-    unit = 18
+    # The longest row, with its count after it, stays inside its panel.
+    longest = max(Counter((r["basis"], r["act"]) for r in rows).values(), default=1)
+    unit = min(18, (panel_w - 30) / longest)
     body = []
     for j, b in enumerate(bases):
         px = x0 + j * (panel_w + 20)
@@ -53,10 +55,10 @@ def findings_chart(acts):
             for fam, col in FAMILY.items():
                 if c[fam]:
                     w = c[fam] * unit
-                    body.append(f'<rect x="{x}" y="{y + 4}" width="{w}" height="15" fill="{col}"><title>{ab} {fam}: {c[fam]}</title></rect>')
+                    body.append(f'<rect x="{x:.1f}" y="{y + 4}" width="{w:.1f}" height="15" fill="{col}"><title>{ab} {fam}: {c[fam]}</title></rect>')
                     x += w
             if sum(c.values()):
-                body.append(f'<text x="{x + 5}" y="{y + 16}" font-size="12" fill="{MUTE}">{sum(c.values())}</text>')
+                body.append(f'<text x="{x + 5:.1f}" y="{y + 16}" font-size="12" fill="{MUTE}">{sum(c.values())}</text>')
     ly = 116 + len(acts) * row_h + 20
     lx = x0
     for fam, col in FAMILY.items():
@@ -93,11 +95,12 @@ def years_chart(acts):
         for j, y in enumerate(years):
             n = grid[(ab, y)]
             if n:
-                op = 0.15 + 0.85 * n / top
+                # At most 0.80: dark ink on the cell keeps a contrast of 4.6:1 or more (WCAG AA) throughout.
+                op = 0.15 + 0.65 * n / top
                 body.append(f'<rect x="{x0 + j * cw + 1}" y="{yy + 1}" width="{cw - 2}" height="{row_h - 2}" '
                             f'fill="#0072B2" fill-opacity="{op:.2f}"><title>{ab}, 1 January {y}: {n}</title></rect>')
                 body.append(f'<text x="{x0 + j * cw + cw / 2}" y="{yy + 15}" text-anchor="middle" font-size="11" '
-                            f'fill="{"#ffffff" if op > 0.55 else INK}">{n}</text>')
+                            f'fill="{INK}">{n}</text>')
     total = {y: sum(1 for r in rows if true_on(r, f"{y}-01-01")) for y in years}
     yy = 112 + len(shown) * row_h + 4
     body.append(f'<text x="{x0 - 10}" y="{yy + 15}" text-anchor="end" font-size="13" font-weight="600" fill="{INK}">all</text>')

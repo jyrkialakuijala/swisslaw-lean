@@ -12,7 +12,7 @@ import SwissLaw.Gen.FinfraG
 # Strafbestimmungen der Finanzmarktgesetze — eine Tabelle
 
 Sources (each in the version of its generated structure):
-* Bundesverfassung (BV), SR 101, version of 3 March 2024: Art. 95 Abs. 3 Bst. d;
+* Bundesverfassung (BV), SR 101, version of 8 March 2026: Art. 95 Abs. 3 Bst. d;
 * Bankengesetz (BankG), SR 952.0, version of 1 October 2026: Art. 46–49;
 * Finanzmarktaufsichtsgesetz (FINMAG), SR 956.1, version of 1 April 2025:
   Art. 44–48 and 50;

@@ -2,13 +2,13 @@
   "acts": 41,
   "articles": 3847,
   "subdivisions": 14734,
-  "internalCitations": 2384,
-  "externalCitations": 2092,
-  "externalCitationsActIdentified": 1988,
-  "citationsIntoFormalizedActs": 1483,
-  "delegations": 1392,
+  "internalCitations": 2383,
+  "externalCitations": 2096,
+  "externalCitationsActIdentified": 1992,
+  "citationsIntoFormalizedActs": 1485,
+  "delegations": 1388,
   "definedTerms": 67,
-  "amendmentEvents": 2181,
+  "amendmentEvents": 2321,
   "coverage": {
     "BV": {
       "modelled": 291,
@@ -442,7 +442,7 @@
     "mechanical": {
       "reference": 9,
       "numbering": 19,
-      "wording": 138,
+      "wording": 140,
       "logic": 0,
       "outdated": 20
     },

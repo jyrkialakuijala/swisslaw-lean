@@ -496,9 +496,6 @@ def intoBankG : List Ref := [
   { site := "ERV:Ingress", text := "Artikel 3 Absatz 2 Buchstabe b, 3g, 4 Absätze 2 und 4, Artikel 4bis Absatz 2, 10 Absatz 4 Buchstabe a und 56", art := "4bis", path := "2", artIdx := 19, subIdx := some 1 },
   { site := "ERV:Ingress", text := "Artikel 3 Absatz 2 Buchstabe b, 3g, 4 Absätze 2 und 4, Artikel 4bis Absatz 2, 10 Absatz 4 Buchstabe a und 56", art := "10", path := "4/a", artIdx := 31, subIdx := some 4 },
   { site := "ERV:Ingress", text := "Artikel 3 Absatz 2 Buchstabe b, 3g, 4 Absätze 2 und 4, Artikel 4bis Absatz 2, 10 Absatz 4 Buchstabe a und 56", art := "56", path := "", artIdx := 116, subIdx := none },
-  { site := "ERV:Ingress", text := "Artikel 4bis Absatz 2, 10 Absatz 4 Buchstabe a und 56", art := "4bis", path := "2", artIdx := 19, subIdx := some 1 },
-  { site := "ERV:Ingress", text := "Artikel 4bis Absatz 2, 10 Absatz 4 Buchstabe a und 56", art := "10", path := "4/a", artIdx := 31, subIdx := some 4 },
-  { site := "ERV:Ingress", text := "Artikel 4bis Absatz 2, 10 Absatz 4 Buchstabe a und 56", art := "56", path := "", artIdx := 116, subIdx := none },
   { site := "LiqV:Ingress", text := "Artikel 4 Absatz 2, 10 Absatz 4 Buchstabe a und 56", art := "4", path := "2", artIdx := 18, subIdx := some 1 },
   { site := "LiqV:Ingress", text := "Artikel 4 Absatz 2, 10 Absatz 4 Buchstabe a und 56", art := "10", path := "4/a", artIdx := 31, subIdx := some 4 },
   { site := "LiqV:Ingress", text := "Artikel 4 Absatz 2, 10 Absatz 4 Buchstabe a und 56", art := "56", path := "", artIdx := 116, subIdx := none },
@@ -2122,6 +2119,8 @@ def intoFinfraG : List Ref := [
   { site := "FIDLEG:35/1bis", text := "Artikel 73a", art := "73a", path := "", artIdx := 76, subIdx := none },
   { site := "FIDLEV:46/3", text := "Artikel 127", art := "127", path := "", artIdx := 135, subIdx := none },
   { site := "FIDLEV:86/2", text := "Artikel 2 Buchstabe c", art := "2", path := "c", artIdx := 1, subIdx := some 12 },
+  { site := "KAG:45", text := "Art. 125‒141", art := "125", path := "", artIdx := 133, subIdx := none },
+  { site := "KAG:45", text := "Art. 125‒141", art := "141", path := "", artIdx := 149, subIdx := none },
   { site := "FinfraV:10/1", text := "Artikel 9 Absatz 2", art := "9", path := "2", artIdx := 8, subIdx := some 1 },
   { site := "FinfraV:10/1", text := "Artikel 9 Absatz 3", art := "9", path := "3", artIdx := 8, subIdx := some 2 },
   { site := "FinfraV:11/1", text := "Artikel 11 Absatz 1", art := "11", path := "1", artIdx := 10, subIdx := some 0 },
@@ -2750,8 +2749,7 @@ def intoFINMA_PV : List Ref := [
   { site := "APV-FINMA:Ingress", text := "Artikel 3 Absatz 1, 5 Absatz 5, 10 Absatz 1 und Artikel 12", art := "3", path := "1", artIdx := 2, subIdx := some 0 },
   { site := "APV-FINMA:Ingress", text := "Artikel 3 Absatz 1, 5 Absatz 5, 10 Absatz 1 und Artikel 12", art := "5", path := "5", artIdx := 4, subIdx := some 4 },
   { site := "APV-FINMA:Ingress", text := "Artikel 3 Absatz 1, 5 Absatz 5, 10 Absatz 1 und Artikel 12", art := "10", path := "1", artIdx := 9, subIdx := some 0 },
-  { site := "APV-FINMA:Ingress", text := "Artikel 3 Absatz 1, 5 Absatz 5, 10 Absatz 1 und Artikel 12", art := "12", path := "", artIdx := 11, subIdx := none },
-  { site := "APV-FINMA:Ingress", text := "Artikel 12", art := "12", path := "", artIdx := 11, subIdx := none }
+  { site := "APV-FINMA:Ingress", text := "Artikel 3 Absatz 1, 5 Absatz 5, 10 Absatz 1 und Artikel 12", art := "12", path := "", artIdx := 11, subIdx := none }
 ]
 
 /-- The citations of the FINMA-PV from other acts that do not resolve: exactly these. -/

@@ -235,7 +235,8 @@ def parse_act(path):
         walk(e, art, "")
         head = e.find(A + "heading")
         if head is not None:
-            art.heading = norm_space("".join(text_without_notes(head)))
+            # A «*» after the heading marks a transitional provision (BV); it is no part of the heading.
+            art.heading = norm_space("".join(text_without_notes(head))).rstrip("*").rstrip()
             if stranded:
                 art.heading = norm_space(art.heading.removeprefix(stranded))
         sub = e.find(A + "subheading")
@@ -369,7 +370,7 @@ TOKEN = re.compile(
     r"|(?P<let>\b" + LET + r"\b)"
     r"|(?P<ff>\bff\.)"
     r"|(?P<satz>\b(?:erster|zweiter|dritter|vierter|letzter)\s+Satz\b)"
-    r"|(?P<sep>,|\bund\b|\boder\b|\bsowie\b|\bbzw\.|\bbeziehungsweise\b|–|−|-|\bbis\b)"
+    r"|(?P<sep>,|\bund\b|\boder\b|\bsowie\b|\bbzw\.|\bbeziehungsweise\b|–|−|‒|-|\bbis\b)"
     r"|(?P<ws>\s+)"
     r"|(?P<other>\S)")
 
@@ -478,6 +479,9 @@ class Parser:
             self.para(art)
 
     def para(self, art):
+        if self.peek()[0] != "num":   # «Art. 12 Abs.» at the end of a unit: the article alone
+            self.targets.append((art, ""))
+            return
         num = self.take()[1]
         kind = self.peek()[0]
         if kind == "bst":
@@ -791,8 +795,7 @@ def main():
     for act in acts:
         xml = CACHE / f"{act['abbrev']}.xml"
         if not xml.exists():
-            print(f"{act['abbrev']}: no XML, skipped (run tools/fetch.py)", file=sys.stderr)
-            continue
+            sys.exit(f"{act['abbrev']}: no XML (run tools/fetch.py); nothing written for it would leave a stale module")
         arts = parse_act(xml)
         refs, ext, fault_list, dup_arts, dup_subs = internal(act["abbrev"], arts, implicit_rows)
         site_acts.append({

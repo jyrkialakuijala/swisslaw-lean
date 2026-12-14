@@ -87,7 +87,10 @@ theorem small_bank_one (bi : CHF) (h : bi ≤ lower) (d : Bool) (c : Nat) :
     multiplier bi d false c = .one := by
   unfold multiplier; simp [Nat.not_lt.mpr h]
 
-/-- Loss data that fall short always give a multiplier of one. -/
+/-- Loss data that fall short give a multiplier of one under the rule as modelled: Art. 92d
+Abs. 5 ERV (SR 952.03, version of 24 January 2025), first sentence. The second sentence,
+«Die FINMA kann im Einzelfall einen internen Verlustmultiplikator höher als eins verlangen»,
+is left out of `multiplier`, so one is the statutory default and not an upper bound. -/
 theorem shortfall_one (bi : CHF) (a : Bool) (c : Nat) :
     multiplier bi false a c = .one := by
   unfold multiplier; split <;> simp

@@ -7,9 +7,11 @@ found word for word in the source text of an act.
 A quotation may be abridged with « … » (or «...»): each piece between the
 ellipses must occur, in order, in the same act. Line breaks and spaces are
 normalized, soft hyphens and the narrow no-break space are ignored. A
-quotation is checked against the act the surrounding citation names
-(«Art. 5 Abs. 2 FIDLEG») when it can tell, otherwise against all acts, including
-the versions ahead in sources/upcoming/.
+quotation is looked for first in the act named nearest before it («Art. 5 Abs. 2
+FIDLEG») and then in every act, including the versions ahead in
+sources/upcoming/: the check is that the words stand in a source, not that they
+stand in the act named. (The nearest name is often another act: about one
+quotation in eight of those with a name before them is found only elsewhere.)
 
 Quotation marks inside quotations are German ‹…› and are kept. Short phrases
 of one or two words are not checked (they are terms, not quotations).
@@ -103,7 +105,8 @@ def main():
             cands = ([named[-1]] if named else []) + ([default] if default else []) + list(src)
             if not any(found_in(q, src[c]) for c in dict.fromkeys(cands)):
                 line = text[:start].count("\n") + 1
-                missing.append(f"{p.relative_to(ROOT)}:{line}: «{q[:120]}{'…' if len(q) > 120 else ''}»")
+                missing.append(f"{p.relative_to(ROOT)}:{line}: «{q[:120]}{'…' if len(q) > 120 else ''}»: in no source"
+                               + (f" (nearest act named: {named[-1]})" if named else ""))
             elif verbose:
                 print("ok", p.relative_to(ROOT), q[:60])
     for m in missing:

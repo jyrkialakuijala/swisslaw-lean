@@ -15,7 +15,7 @@
   "act": "BV",
   "site": "141/1/b",
   "theorem": "BV.Logic.urgent_short_act_readings_differ",
-  "summary": "Art. 141 Abs. 1 Bst. a («Bundesgesetze») literally covers every federal act, yet Bst. b names urgent acts only «deren Geltungsdauer ein Jahr übersteigt». Read literally, an urgent act valid for one year or less is subject to the optional referendum; the model reads Bst. b as the complete rule for urgent acts, under which it is subject to none. The theorem shows the model's outcome next to the ordinary act's."
+  "summary": "Art. 141 Abs. 1 Bst. a («Bundesgesetze») read as written covers every federal act, so Bst. b («dringlich erklärte Bundesgesetze, deren Geltungsdauer ein Jahr übersteigt») overlaps it. The two readings are both modelled: Bst. a as written, and Bst. b as the complete rule for urgent acts (the reading adopted, and the usual one). The theorem proves that they give a federal act different answers in exactly one case, an urgent act valid for one year or less: optional referendum as written, none as adopted. An overlap in the drafting, not an open question of the law in force."
  },
  {
   "id": "BV-194-textual-limit",

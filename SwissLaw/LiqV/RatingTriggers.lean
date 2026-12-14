@@ -27,8 +27,8 @@ structure Trigger where
   deriving Repr, DecidableEq
 
 /-- **Art. 65 Abs. 1–2 LiqV-FINMA.** A trigger counts if a downgrade of the
-long-term rating «bis einschliesslich drei Ratingstufen» reaches it. Reading
-adopted: a trigger the current rating already reaches is no longer contingent
+long-term rating «bis einschliesslich drei Ratingstufen» reaches it.
+Reading adopted [LiqV-FINMA Art. 65 Abs. 1]: a trigger the current rating already reaches is no longer contingent
 (the collateral is due now) and is reported elsewhere. -/
 def counts (current : Nat) (t : Trigger) : Bool :=
   decide (current < t.notch) && decide (t.notch ≤ current + 3)

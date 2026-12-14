@@ -9,7 +9,11 @@ let failures = 0, total = 0;
 
 // Canonical JSON: BigInt as number, object keys sorted (Lean sorts them).
 const canon = (x) => JSON.stringify(x, (_, v) => {
-  if (typeof v === "bigint") return Number(v);
+  // Above 2^53 two different amounts can become the same double and agree falsely.
+  if (typeof v === "bigint" || typeof v === "number") {
+    if (!Number.isSafeInteger(Number(v)) && Number.isInteger(Number(v))) throw new Error(`integer beyond 2^53: ${v}`);
+    return Number(v);
+  }
   if (v && typeof v === "object" && !Array.isArray(v))
     return Object.fromEntries(Object.keys(v).sort().map((k) => [k, v[k]]));
   return v;

@@ -1,6 +1,6 @@
 #!/bin/sh
 # Regenerate everything derived from the Fedlex XML, in dependency order.
-# Needs the cache: python3 -I tools/fetch.py (and --lang FRA, --lang ITA, --history 3, --upcoming
+# Needs the cache: python3 -I tools/fetch.py (and --lang FRA, --lang ITA, --since 2020-01-01, --upcoming
 # for the language and version comparisons). Then run lake build and tools/audit.sh.
 set -e
 cd "$(dirname "$0")/.."

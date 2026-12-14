@@ -254,7 +254,6 @@ def refs : List Ref := [
   { site := "91/1", text := "Artikel 90 Absatz 1 Buchstaben a-c", art := "90", path := "1/c", artIdx := 98, subIdx := some 3 },
   { site := "91/2", text := "Artikel 90 Absatz 1 Buchstaben a und b", art := "90", path := "1/a", artIdx := 98, subIdx := some 1 },
   { site := "91/2", text := "Artikel 90 Absatz 1 Buchstaben a und b", art := "90", path := "1/b", artIdx := 98, subIdx := some 2 },
-  { site := "93/2/g", text := "Artikel 48", art := "48", path := "", artIdx := 50, subIdx := none },
   { site := "93/4", text := "Artikel 104", art := "104", path := "", artIdx := 112, subIdx := none },
   { site := "97/1", text := "Artikel 101", art := "101", path := "", artIdx := 109, subIdx := none },
   { site := "97/4", text := "Artikel 112", art := "112", path := "", artIdx := 120, subIdx := none },

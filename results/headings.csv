@@ -10,7 +10,7 @@ BV,7,Menschenwürde,Dignité humaine,Dignità umana
 BV,8,Rechtsgleichheit,Égalité,Uguaglianza giuridica
 BV,9,Schutz vor Willkür und Wahrung von Treu und Glauben,Protection contre l’arbitraire et protection de la bonne foi,Protezione dall’arbitrio e tutela della buona fede
 BV,10,Recht auf Leben und auf persönliche Freiheit,Droit à la vie et liberté personnelle,Diritto alla vita e alla libertà personale
-BV,10a,Verbot der Verhüllung des eigenen Gesichts*,Interdiction de se dissimuler le visage*,Divieto di dissimulare il proprio viso*
+BV,10a,Verbot der Verhüllung des eigenen Gesichts,Interdiction de se dissimuler le visage,Divieto di dissimulare il proprio viso
 BV,11,Schutz der Kinder und Jugendlichen,Protection des enfants et des jeunes,Protezione dei fanciulli e degli adolescenti
 BV,12,Recht auf Hilfe in Notlagen,Droit d’obtenir de l’aide dans des situations de détresse,Diritto all’aiuto in situazioni di bisogno
 BV,13,Schutz der Privatsphäre,Protection de la sphère privée,Protezione della sfera privata
@@ -64,7 +64,7 @@ BV,59,Militär- und Ersatzdienst,Service militaire et service de remplacement,Se
 BV,60,"Organisation, Ausbildung und Ausrüstung der Armee","Organisation, instruction et équipement de l’armée","Organizzazione, istruzione e equipaggiamento dell’esercito"
 BV,61,Zivilschutz,Protection civile,Protezione civile
 BV,61a,Bildungsraum Schweiz,Espace suisse de formation,Spazio formativo svizzero
-BV,62,Schulwesen*,Instruction publique*,Scuola*
+BV,62,Schulwesen,Instruction publique,Scuola
 BV,63,Berufsbildung,Formation professionnelle,Formazione professionale
 BV,63a,Hochschulen,Hautes écoles,Scuole universitarie
 BV,64,Forschung,Recherche,Ricerca
@@ -82,7 +82,7 @@ BV,73,Nachhaltigkeit,Développement durable,Sviluppo sostenibile
 BV,74,Umweltschutz,Protection de l’environnement,Protezione dell’ambiente
 BV,75,Raumplanung,Aménagement du territoire,Pianificazione del territorio
 BV,75a,Vermessung,Mensuration,Misurazione
-BV,75b,Zweitwohnungen*,Résidences secondaires*,Abitazionisecondarie*
+BV,75b,Zweitwohnungen,Résidences secondaires,Abitazionisecondarie
 BV,76,Wasser,Eaux,Acque
 BV,77,Wald,Forêts,Foreste
 BV,78,Natur- und Heimatschutz,Protection de la nature et du patrimoine,Protezione della natura e del paesaggio
@@ -92,29 +92,29 @@ BV,81,Öffentliche Werke,Travaux publics,Opere pubbliche
 BV,81a,Öffentlicher Verkehr,Transports publics,Trasporti pubblici
 BV,82,Strassenverkehr,Circulation routière,Circolazione stradale
 BV,83,Strasseninfrastruktur,Infrastructure routière,Infrastruttura stradale
-BV,84,Alpenquerender Transitverkehr*,Transit alpin*,Transito alpino*
-BV,85,Schwerverkehrsabgabe*,Redevance sur la circulation des poids lourds*,Tassa sul traffico pesante*
+BV,84,Alpenquerender Transitverkehr,Transit alpin,Transito alpino
+BV,85,Schwerverkehrsabgabe,Redevance sur la circulation des poids lourds,Tassa sul traffico pesante
 BV,85a,Abgabe für die Benützung der Nationalstrassen,Redevance pour l’utilisation des routes nationales,Tassa per l’utilizzazione delle strade nazionali
-BV,86,Verwendung von Abgaben für Aufgaben und Aufwendungen im Zusammenhang mit dem Strassenverkehr*,Utilisation de redevances pour des tâches et des dépenses liées à la circulation routière*,Impiego di tasse per compiti e spese connessi alla circolazione stradale*
-BV,87,Eisenbahnen und weitere Verkehrsträger*,Chemins de fer et autres moyens de transport *,Ferrovie e altri mezzi di trasporto*
-BV,87a,Eisenbahninfrastruktur*,Infrastructure ferroviaire*,Infrastruttura ferroviaria *
+BV,86,Verwendung von Abgaben für Aufgaben und Aufwendungen im Zusammenhang mit dem Strassenverkehr,Utilisation de redevances pour des tâches et des dépenses liées à la circulation routière,Impiego di tasse per compiti e spese connessi alla circolazione stradale
+BV,87,Eisenbahnen und weitere Verkehrsträger,Chemins de fer et autres moyens de transport,Ferrovie e altri mezzi di trasporto
+BV,87a,Eisenbahninfrastruktur,Infrastructure ferroviaire,Infrastruttura ferroviaria
 BV,87b,Verwendung von Abgaben für Aufgaben und Aufwendungen im Zusammenhang mit dem Luftverkehr,Utilisation de redevances pour des tâches et des dépenses liées au trafic aérien,Impiego di tasse per compiti e spese connessi al traffico aereo
 BV,88,"Fuss-, Wander- und Velowege",Chemins et sentiers pédestres et voies cyclables,"Sentieri, percorsi pedonali e vie ciclabili"
 BV,89,Energiepolitik,Politique énergétique,Politica energetica
-BV,90,Kernenergie*,Énergie nucléaire*,Energia nucleare*
+BV,90,Kernenergie,Énergie nucléaire,Energia nucleare
 BV,91,Transport von Energie,Transport d’énergie,Trasporto di energia
 BV,92,Post- und Fernmeldewesen,Services postaux et télécommunications,Poste e telecomunicazioni
 BV,93,Radio und Fernsehen,Radio et télévision,Radiotelevisione
 BV,94,Grundsätze der Wirtschaftsordnung,Principes de l’ordre économique,Principi dell’ordinamento economico
-BV,95,Privatwirtschaftliche Erwerbstätigkeit*,Activité économique lucrative privée*,Attività economica privata*
+BV,95,Privatwirtschaftliche Erwerbstätigkeit,Activité économique lucrative privée,Attività economica privata
 BV,96,Wettbewerbspolitik,Politique en matière de concurrence,Politica di concorrenza
 BV,97,Schutz der Konsumentinnen und Konsumenten,Protection des consommateurs et des consommatrices,Protezione dei consumatori
 BV,98,Banken und Versicherungen,Banques et assurances,Banche e assicurazioni
 BV,99,Geld- und Währungspolitik,Politique monétaire,Politica monetaria
 BV,100,Konjunkturpolitik,Politique conjoncturelle,Politica congiunturale
 BV,101,Aussenwirtschaftspolitik,Politique économique extérieure,Politica economica esterna
-BV,102,Landesversorgung*,Approvisionnement du pays*,Approvvigionamento del Paese*
-BV,103,Strukturpolitik*,Politique structurelle*,Politica strutturale*
+BV,102,Landesversorgung,Approvisionnement du pays,Approvvigionamento del Paese
+BV,103,Strukturpolitik,Politique structurelle,Politica strutturale
 BV,104,Landwirtschaft,Agriculture,Agricoltura
 BV,104a,Ernährungssicherheit,Sécurité alimentaire,Sicurezza alimentare
 BV,105,Alkohol,Alcool,Alcol
@@ -122,27 +122,27 @@ BV,106,Geldspiele,Jeux d’argent,Giochi in denaro
 BV,107,Waffen und Kriegsmaterial,Armes et matériel de guerre,Armi e materiale bellico
 BV,108,Wohnbau- und Wohneigentumsförderung,Encouragement de la construction de logements et de l’accession à la propriété,Promozione della costruzione d’abitazioni e dell’accesso alla proprietà
 BV,109,Mietwesen,Bail à loyer,Settore locativo
-BV,110,Arbeit*,Travail*,Lavoro*
+BV,110,Arbeit,Travail,Lavoro
 BV,111,"Alters-, Hinterlassenen- und Invalidenvorsorge","Prévoyance vieillesse, survivants et invalidité","Previdenza vecchiaia, superstiti e invalidità"
-BV,112,"Alters‑, Hinterlassenen‑ und Invalidenversicherung*","Assurance-vieillesse, survivants et invalidité","Assicurazione vecchiaia, superstiti e invalidità"
+BV,112,"Alters‑, Hinterlassenen‑ und Invalidenversicherung","Assurance-vieillesse, survivants et invalidité","Assicurazione vecchiaia, superstiti e invalidità"
 BV,112a,Ergänzungsleistungen,Prestations complémentaires,Prestazioni complementari
-BV,112b,Förderung der Eingliederung Invalider*,Encouragement de l’intégration des invalides*,Promozione dell’integrazione degli invalidi*
-BV,112c,Betagten- und Behindertenhilfe*,Aide aux personnes âgées et aux personnes handicapées*,Aiuto agli anziani e ai disabili*
-BV,113,Berufliche Vorsorge*,Prévoyance professionnelle*,Previdenza professionale*
+BV,112b,Förderung der Eingliederung Invalider,Encouragement de l’intégration des invalides,Promozione dell’integrazione degli invalidi
+BV,112c,Betagten- und Behindertenhilfe,Aide aux personnes âgées et aux personnes handicapées,Aiuto agli anziani e ai disabili
+BV,113,Berufliche Vorsorge,Prévoyance professionnelle,Previdenza professionale
 BV,114,Arbeitslosenversicherung,Assurance-chômage,Assicurazione contro la disoccupazione
 BV,115,Unterstützung Bedürftiger,Assistance des personnes dans le besoin,Assistenza agli indigenti
 BV,116,Familienzulagen und Mutterschaftsversicherung,Allocations familiales et assurance-maternité,Assegni familiari e assicurazione per la maternità
 BV,117,Kranken- und Unfallversicherung,Assurance-maladie et assurance-accidents,Assicurazione contro le malattie e gli infortuni
 BV,117a,Medizinische Grundversorgung,Soins médicaux de base,Cure mediche di base
-BV,117b,Pflege*,Soins infirmiers*,Cure infermieristiche*
+BV,117b,Pflege,Soins infirmiers,Cure infermieristiche
 BV,118,Schutz der Gesundheit,Protection de la santé,Protezione della salute
 BV,118a,Komplementärmedizin,Médecines complémentaires,Medicina complementare
 BV,118b,Forschung am Menschen,Recherche sur l’être humain,Ricerca sull’essere umano
 BV,119,Fortpflanzungsmedizin und Gentechnologie im Humanbereich,Procréation médicalement assistée et génie génétique dans le domaine humain,Medicina riproduttiva e ingegneria genetica in ambito umano
 BV,119a,Transplantationsmedizin,Médecine de la transplantation,Medicina dei trapianti
-BV,120,Gentechnologie im Ausserhumanbereich*,Génie génétique dans le domaine non humain*,Ingegneria genetica in ambito non umano*
-BV,121,Gesetzgebung im Ausländer- und Asylbereich*,Législation dans le domaine des étrangers et de l’asile*,Legislazione sugli stranieri e sull’asilo*
-BV,121a,Steuerung der Zuwanderung*,Gestion de l’immigration*,Regolazione dell’immigrazione*
+BV,120,Gentechnologie im Ausserhumanbereich,Génie génétique dans le domaine non humain,Ingegneria genetica in ambito non umano
+BV,121,Gesetzgebung im Ausländer- und Asylbereich,Législation dans le domaine des étrangers et de l’asile,Legislazione sugli stranieri e sull’asilo
+BV,121a,Steuerung der Zuwanderung,Gestion de l’immigration,Regolazione dell’immigrazione
 BV,122,Zivilrecht,Droit civil,Diritto civile
 BV,123,Strafrecht,Droit pénal,Diritto penale
 BV,123b,Unverjährbarkeit der Strafverfolgung und der Strafe bei sexuellen und bei pornografischen Straftaten an Kindern vor der Pubertät,Imprescriptibilité de l’action pénale et de la peine pour les auteurs d’actes d’ordre sexuel ou pornographique sur des enfants impubères,Imprescrittibilità dell’azione penale e della pena per gli autori di reati sessuali o di pornografia commessi su fanciulli impuberi
@@ -151,11 +151,11 @@ BV,124,Opferhilfe,Aide aux victimes,Aiuto alle vittime di reati
 BV,125,Messwesen,Métrologie,Metrologia
 BV,126,Haushaltführung,Gestion des finances,Gestione finanziaria
 BV,127,Grundsätze der Besteuerung,Principes régissant l’imposition,Principi dell’imposizione fiscale
-BV,128,Direkte Steuern*,Impôts directs*,Imposte dirette*
+BV,128,Direkte Steuern,Impôts directs,Imposte dirette
 BV,129,Steuerharmonisierung,Harmonisation fiscale,Armonizzazione fiscale
 BV,129a,Besondere Besteuerung grosser Unternehmensgruppen,Imposition particulière des grands groupes d’entreprises,Imposizione speciale dei grandi gruppi di imprese
-BV,130,Mehrwertsteuer*,Taxe sur la valeur ajoutée*,Imposta sul valore aggiunto*
-BV,131,Besondere Verbrauchssteuern*,Impôts à la consommation spéciaux*,Imposte speciali di consumo
+BV,130,Mehrwertsteuer,Taxe sur la valeur ajoutée,Imposta sul valore aggiunto
+BV,131,Besondere Verbrauchssteuern,Impôts à la consommation spéciaux,Imposte speciali di consumo
 BV,132,Stempelsteuer und Verrechnungssteuer,Droit de timbre et impôt anticipé,Tassa di bollo e imposta preventiva
 BV,133,Zölle,Droits de douane,Dazi
 BV,134,Ausschluss kantonaler und kommunaler Besteuerung,Exclusion d’impôts cantonaux et communaux,Esclusione dell’imposizione cantonale e comunale
