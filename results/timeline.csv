@@ -528,6 +528,44 @@ BV,130,1,2024-01-01,text,inForce,,,earlier
 BV,130,1,2024-03-03,text,inForce,,,earlier
 BV,130,1,2026-03-08,text,inForce,,,inForce
 BV,130,1,2029-01-01,text,inForce,,,ahead
+BV,130,2,2007-01-01,vote,,,AS 2006 1057,
+BV,130,2,2021-01-01,text,inForce,,,earlier
+BV,130,2,2021-03-07,text,inForce,,,earlier
+BV,130,2,2021-11-28,text,inForce,,,earlier
+BV,130,2,2022-02-13,text,inForce,,,earlier
+BV,130,2,2024-01-01,text,inForce,,,earlier
+BV,130,2,2024-03-03,text,inForce,,,earlier
+BV,130,2,2026-03-08,text,inForce,,,inForce
+BV,130,2,2029-01-01,text,inForce,,,ahead
+BV,130,3,2007-01-01,vote,,,AS 2006 1057,
+BV,130,3,2021-01-01,text,inForce,,,earlier
+BV,130,3,2021-03-07,text,inForce,,,earlier
+BV,130,3,2021-11-28,text,inForce,,,earlier
+BV,130,3,2022-02-13,text,inForce,,,earlier
+BV,130,3,2024-01-01,text,inForce,,,earlier
+BV,130,3,2024-03-03,text,inForce,,,earlier
+BV,130,3,2026-03-08,text,inForce,,,inForce
+BV,130,3,2029-01-01,text,inForce,,,ahead
+BV,130,3bis,2007-01-01,vote,,,AS 2006 1057,
+BV,130,3bis,2016-01-01,vote,,,AS 2015 645,
+BV,130,3bis,2021-01-01,text,inForce,,,earlier
+BV,130,3bis,2021-03-07,text,inForce,,,earlier
+BV,130,3bis,2021-11-28,text,inForce,,,earlier
+BV,130,3bis,2022-02-13,text,inForce,,,earlier
+BV,130,3bis,2024-01-01,text,inForce,,,earlier
+BV,130,3bis,2024-03-03,text,inForce,,,earlier
+BV,130,3bis,2026-03-08,text,inForce,,,inForce
+BV,130,3bis,2029-01-01,text,inForce,,,ahead
+BV,130,3ter,2007-01-01,vote,,,AS 2006 1057,
+BV,130,3ter,2021-01-01,text,absent,,,earlier
+BV,130,3ter,2021-03-07,text,absent,,,earlier
+BV,130,3ter,2021-11-28,text,absent,,,earlier
+BV,130,3ter,2022-02-13,text,absent,,,earlier
+BV,130,3ter,2024-01-01,text,inForce,yes,,earlier
+BV,130,3ter,2024-01-01,vote,,,AS 2023 91,
+BV,130,3ter,2024-03-03,text,inForce,,,earlier
+BV,130,3ter,2026-03-08,text,inForce,,,inForce
+BV,130,3ter,2029-01-01,text,inForce,,,ahead
 BV,131,1,2021-01-01,text,inForce,,,earlier
 BV,131,1,2021-03-07,text,inForce,,,earlier
 BV,131,1,2021-11-28,text,inForce,,,earlier
@@ -1098,6 +1136,18 @@ BV,196,Z14/1,2024-01-01,text,inForce,,,earlier
 BV,196,Z14/1,2024-03-03,text,inForce,,,earlier
 BV,196,Z14/1,2026-03-08,text,inForce,,,inForce
 BV,196,Z14/1,2029-01-01,text,inForce,,,ahead
+BV,196,Z14/4,2002-03-03,vote,,,AS 2002 885,
+BV,196,Z14/4,2007-01-01,vote,,,AS 2006 1057,
+BV,196,Z14/4,2011-01-01,vote,,,AS 2010 3821,
+BV,196,Z14/4,2016-01-01,vote,,,AS 2015 645,
+BV,196,Z14/4,2021-01-01,text,inForce,,,earlier
+BV,196,Z14/4,2021-03-07,text,inForce,,,earlier
+BV,196,Z14/4,2021-11-28,text,inForce,,,earlier
+BV,196,Z14/4,2022-02-13,text,inForce,,,earlier
+BV,196,Z14/4,2024-01-01,text,inForce,,,earlier
+BV,196,Z14/4,2024-03-03,text,inForce,,,earlier
+BV,196,Z14/4,2026-03-08,text,inForce,,,inForce
+BV,196,Z14/4,2029-01-01,text,inForce,,,ahead
 BV,196,Z4,2002-03-03,vote,,,AS 2002 885,
 BV,196,Z4,2021-01-01,text,inForce,,,earlier
 BV,196,Z4,2021-03-07,text,inForce,,,earlier
@@ -8525,6 +8575,292 @@ LiqV,Anhang 5,7.3,2022-07-01,text,absent,,,earlier
 LiqV,Anhang 5,7.3,2023-01-01,text,absent,,,earlier
 LiqV,Anhang 5,7.3,2025-01-01,text,absent,,,inForce
 LiqV,Anhang 5,7.3,2027-01-01,text,absent,,,ahead
+MWSTG,10,2/a,2020-01-01,text,inForce,,,earlier
+MWSTG,10,2/a,2022-01-01,text,inForce,,,earlier
+MWSTG,10,2/a,2023-01-01,text,inForce,,,earlier
+MWSTG,10,2/a,2023-09-01,text,inForce,,,earlier
+MWSTG,10,2/a,2024-01-01,text,inForce,,,earlier
+MWSTG,10,2/a,2025-01-01,text,inForce,,,earlier
+MWSTG,10,2/a,2025-02-27,text,inForce,,,earlier
+MWSTG,10,2/a,2025-03-31,text,inForce,,,inForce
+MWSTG,10,2/b,2020-01-01,text,inForce,,,earlier
+MWSTG,10,2/b,2022-01-01,text,inForce,,,earlier
+MWSTG,10,2/b,2023-01-01,text,inForce,,,earlier
+MWSTG,10,2/b,2023-09-01,text,inForce,,,earlier
+MWSTG,10,2/b,2024-01-01,text,inForce,,,earlier
+MWSTG,10,2/b,2025-01-01,text,inForce,yes,,earlier
+MWSTG,10,2/b,2025-01-01,amended,,,AS 2024 438,
+MWSTG,10,2/b,2025-01-01,inserted,,,AS 2024 438,
+MWSTG,10,2/b,2025-02-27,text,inForce,,,earlier
+MWSTG,10,2/b,2025-03-31,text,inForce,,,inForce
+MWSTG,10,2/c,2020-01-01,text,inForce,,,earlier
+MWSTG,10,2/c,2022-01-01,text,inForce,,,earlier
+MWSTG,10,2/c,2023-01-01,text,inForce,yes,,earlier
+MWSTG,10,2/c,2023-09-01,text,inForce,,,earlier
+MWSTG,10,2/c,2024-01-01,text,inForce,,,earlier
+MWSTG,10,2/c,2025-01-01,text,inForce,yes,,earlier
+MWSTG,10,2/c,2025-01-01,amended,,,AS 2024 438,
+MWSTG,10,2/c,2025-02-27,text,inForce,,,earlier
+MWSTG,10,2/c,2025-03-31,text,inForce,,,inForce
+MWSTG,10,2/d,2018-01-01,amended,,,AS 2017 3575,
+MWSTG,10,2/d,2020-01-01,text,absent,,,earlier
+MWSTG,10,2/d,2022-01-01,text,absent,,,earlier
+MWSTG,10,2/d,2023-01-01,text,absent,,,earlier
+MWSTG,10,2/d,2023-09-01,text,absent,,,earlier
+MWSTG,10,2/d,2024-01-01,text,absent,,,earlier
+MWSTG,10,2/d,2025-01-01,text,inForce,yes,,earlier
+MWSTG,10,2/d,2025-01-01,inserted,,,AS 2024 438,
+MWSTG,10,2/d,2025-02-27,text,inForce,,,earlier
+MWSTG,10,2/d,2025-03-31,text,inForce,,,inForce
+MWSTG,10,2bis,2018-01-01,inserted,,,AS 2017 3575,
+MWSTG,10,2bis,2020-01-01,text,inForce,,,earlier
+MWSTG,10,2bis,2022-01-01,text,inForce,,,earlier
+MWSTG,10,2bis,2023-01-01,text,inForce,,,earlier
+MWSTG,10,2bis,2023-09-01,text,inForce,,,earlier
+MWSTG,10,2bis,2024-01-01,text,inForce,,,earlier
+MWSTG,10,2bis,2025-01-01,text,inForce,,,earlier
+MWSTG,10,2bis,2025-02-27,text,inForce,,,earlier
+MWSTG,10,2bis,2025-03-31,text,inForce,,,inForce
+MWSTG,11,1,2020-01-01,text,inForce,,,earlier
+MWSTG,11,1,2022-01-01,text,inForce,,,earlier
+MWSTG,11,1,2023-01-01,text,inForce,,,earlier
+MWSTG,11,1,2023-09-01,text,inForce,,,earlier
+MWSTG,11,1,2024-01-01,text,inForce,,,earlier
+MWSTG,11,1,2025-01-01,text,inForce,,,earlier
+MWSTG,11,1,2025-02-27,text,inForce,,,earlier
+MWSTG,11,1,2025-03-31,text,inForce,,,inForce
+MWSTG,12,3,2018-01-01,amended,,,AS 2017 3575,
+MWSTG,12,3,2020-01-01,text,inForce,,,earlier
+MWSTG,12,3,2022-01-01,text,inForce,,,earlier
+MWSTG,12,3,2023-01-01,text,inForce,,,earlier
+MWSTG,12,3,2023-09-01,text,inForce,,,earlier
+MWSTG,12,3,2024-01-01,text,inForce,,,earlier
+MWSTG,12,3,2025-01-01,text,inForce,,,earlier
+MWSTG,12,3,2025-02-27,text,inForce,,,earlier
+MWSTG,12,3,2025-03-31,text,inForce,,,inForce
+MWSTG,21,2,2018-01-01,amended,,,AS 2017 3575,
+MWSTG,21,2,2018-01-01,repealed,,,AS 2017 3575,
+MWSTG,21,2,2018-01-01,inserted,,,AS 2017 3575,
+MWSTG,21,2,2019-01-01,amended,,,AS 2018 5103,
+MWSTG,21,2,2020-01-01,text,inForce,,,earlier
+MWSTG,21,2,2020-01-01,amended,,,AS 2018 5247,
+MWSTG,21,2,2022-01-01,text,inForce,,,earlier
+MWSTG,21,2,2023-01-01,text,inForce,,,earlier
+MWSTG,21,2,2023-09-01,text,inForce,,,earlier
+MWSTG,21,2,2024-01-01,text,inForce,yes,,earlier
+MWSTG,21,2,2025-01-01,text,inForce,yes,,earlier
+MWSTG,21,2,2025-01-01,amended,,,AS 2024 438,
+MWSTG,21,2,2025-01-01,inserted,,,AS 2024 438,
+MWSTG,21,2,2025-02-27,text,inForce,,,earlier
+MWSTG,21,2,2025-03-31,text,inForce,,,inForce
+MWSTG,23,,2011-06-01,inserted,,,AS 2011 1743,
+MWSTG,23,,2018-01-01,amended,,,AS 2017 3575,
+MWSTG,23,,2018-01-01,inserted,,,AS 2017 3575,
+MWSTG,23,,2020-01-01,text,inForce,,,earlier
+MWSTG,23,,2022-01-01,text,inForce,yes,,earlier
+MWSTG,23,,2022-01-01,amended,,,AS 2020 2743,
+MWSTG,23,,2023-01-01,text,inForce,,,earlier
+MWSTG,23,,2023-09-01,text,inForce,,,earlier
+MWSTG,23,,2024-01-01,text,inForce,,,earlier
+MWSTG,23,,2025-01-01,text,inForce,yes,,earlier
+MWSTG,23,,2025-01-01,inserted,,,AS 2024 438,
+MWSTG,23,,2025-02-27,text,inForce,,,earlier
+MWSTG,23,,2025-03-31,text,inForce,,,inForce
+MWSTG,25,1,2020-01-01,text,inForce,,,earlier
+MWSTG,25,1,2022-01-01,text,inForce,,,earlier
+MWSTG,25,1,2023-01-01,text,inForce,,,earlier
+MWSTG,25,1,2023-09-01,text,inForce,,,earlier
+MWSTG,25,1,2024-01-01,text,inForce,yes,,earlier
+MWSTG,25,1,2024-01-01,amended,,,AS 2022 863,
+MWSTG,25,1,2025-01-01,text,inForce,,,earlier
+MWSTG,25,1,2025-02-27,text,inForce,,,earlier
+MWSTG,25,1,2025-03-31,text,inForce,,,inForce
+MWSTG,25,2,2017-05-01,amended,,,AS 2017 249,
+MWSTG,25,2,2018-01-01,inserted,,,AS 2017 3575,
+MWSTG,25,2,2020-01-01,text,inForce,,,earlier
+MWSTG,25,2,2022-01-01,text,inForce,,,earlier
+MWSTG,25,2,2023-01-01,text,inForce,,,earlier
+MWSTG,25,2,2023-09-01,text,inForce,,,earlier
+MWSTG,25,2,2024-01-01,text,inForce,yes,,earlier
+MWSTG,25,2,2024-01-01,amended,,,AS 2022 863,
+MWSTG,25,2,2025-01-01,text,inForce,yes,,earlier
+MWSTG,25,2,2025-01-01,inserted,,,AS 2024 438,
+MWSTG,25,2,2025-02-27,text,inForce,,,earlier
+MWSTG,25,2,2025-03-31,text,inForce,,,inForce
+MWSTG,25,4,2018-01-01,amended,,,AS 2017 7667,
+MWSTG,25,4,2020-01-01,text,inForce,,,earlier
+MWSTG,25,4,2022-01-01,text,inForce,,,earlier
+MWSTG,25,4,2023-01-01,text,inForce,,,earlier
+MWSTG,25,4,2023-09-01,text,inForce,,,earlier
+MWSTG,25,4,2024-01-01,text,inForce,yes,,earlier
+MWSTG,25,4,2024-01-01,amended,,,AS 2022 863,
+MWSTG,25,4,2025-01-01,text,inForce,,,earlier
+MWSTG,25,4,2025-02-27,text,inForce,,,earlier
+MWSTG,25,4,2025-03-31,text,inForce,,,inForce
+MWSTG,34,2,2020-01-01,text,inForce,,,earlier
+MWSTG,34,2,2022-01-01,text,inForce,,,earlier
+MWSTG,34,2,2023-01-01,text,inForce,,,earlier
+MWSTG,34,2,2023-09-01,text,inForce,,,earlier
+MWSTG,34,2,2024-01-01,text,inForce,,,earlier
+MWSTG,34,2,2025-01-01,text,inForce,,,earlier
+MWSTG,34,2,2025-02-27,text,inForce,,,earlier
+MWSTG,34,2,2025-03-31,text,inForce,,,inForce
+MWSTG,35,1,2020-01-01,text,inForce,,,earlier
+MWSTG,35,1,2022-01-01,text,inForce,,,earlier
+MWSTG,35,1,2023-01-01,text,inForce,,,earlier
+MWSTG,35,1,2023-09-01,text,inForce,,,earlier
+MWSTG,35,1,2024-01-01,text,inForce,,,earlier
+MWSTG,35,1,2025-01-01,text,inForce,yes,,earlier
+MWSTG,35,1,2025-01-01,amended,,,AS 2024 438,
+MWSTG,35,1,2025-02-27,text,inForce,,,earlier
+MWSTG,35,1,2025-03-31,text,inForce,,,inForce
+MWSTG,35,1bis/b,2020-01-01,text,absent,,,earlier
+MWSTG,35,1bis/b,2022-01-01,text,absent,,,earlier
+MWSTG,35,1bis/b,2023-01-01,text,absent,,,earlier
+MWSTG,35,1bis/b,2023-09-01,text,absent,,,earlier
+MWSTG,35,1bis/b,2024-01-01,text,absent,,,earlier
+MWSTG,35,1bis/b,2025-01-01,text,inForce,yes,,earlier
+MWSTG,35,1bis/b,2025-01-01,inserted,,,AS 2024 438,
+MWSTG,35,1bis/b,2025-02-27,text,inForce,,,earlier
+MWSTG,35,1bis/b,2025-03-31,text,inForce,,,inForce
+MWSTG,37,1,2020-01-01,text,inForce,,,earlier
+MWSTG,37,1,2022-01-01,text,inForce,,,earlier
+MWSTG,37,1,2023-01-01,text,inForce,,,earlier
+MWSTG,37,1,2023-09-01,text,inForce,,,earlier
+MWSTG,37,1,2024-01-01,text,inForce,yes,,earlier
+MWSTG,37,1,2024-01-01,amended,,,AS 2022 863,
+MWSTG,37,1,2025-01-01,text,inForce,,,earlier
+MWSTG,37,1,2025-02-27,text,inForce,,,earlier
+MWSTG,37,1,2025-03-31,text,inForce,,,inForce
+MWSTG,37,2,2020-01-01,text,inForce,,,earlier
+MWSTG,37,2,2022-01-01,text,inForce,,,earlier
+MWSTG,37,2,2023-01-01,text,inForce,,,earlier
+MWSTG,37,2,2023-09-01,text,inForce,,,earlier
+MWSTG,37,2,2024-01-01,text,inForce,,,earlier
+MWSTG,37,2,2025-01-01,text,inForce,,,earlier
+MWSTG,37,2,2025-02-27,text,inForce,,,earlier
+MWSTG,37,2,2025-03-31,text,inForce,,,inForce
+MWSTG,42,1,2020-01-01,text,inForce,,,earlier
+MWSTG,42,1,2022-01-01,text,inForce,,,earlier
+MWSTG,42,1,2023-01-01,text,inForce,,,earlier
+MWSTG,42,1,2023-09-01,text,inForce,,,earlier
+MWSTG,42,1,2024-01-01,text,inForce,,,earlier
+MWSTG,42,1,2025-01-01,text,inForce,,,earlier
+MWSTG,42,1,2025-02-27,text,inForce,,,earlier
+MWSTG,42,1,2025-03-31,text,inForce,,,inForce
+MWSTG,42,3,2020-01-01,text,inForce,,,earlier
+MWSTG,42,3,2022-01-01,text,inForce,,,earlier
+MWSTG,42,3,2023-01-01,text,inForce,,,earlier
+MWSTG,42,3,2023-09-01,text,inForce,,,earlier
+MWSTG,42,3,2024-01-01,text,inForce,,,earlier
+MWSTG,42,3,2025-01-01,text,inForce,,,earlier
+MWSTG,42,3,2025-02-27,text,inForce,,,earlier
+MWSTG,42,3,2025-03-31,text,inForce,,,inForce
+MWSTG,42,6,2020-01-01,text,inForce,,,earlier
+MWSTG,42,6,2022-01-01,text,inForce,,,earlier
+MWSTG,42,6,2023-01-01,text,inForce,,,earlier
+MWSTG,42,6,2023-09-01,text,inForce,,,earlier
+MWSTG,42,6,2024-01-01,text,inForce,,,earlier
+MWSTG,42,6,2025-01-01,text,inForce,,,earlier
+MWSTG,42,6,2025-02-27,text,inForce,,,earlier
+MWSTG,42,6,2025-03-31,text,inForce,,,inForce
+MWSTG,45,2/a,2018-01-01,amended,,,AS 2017 3575,
+MWSTG,45,2/a,2020-01-01,text,inForce,,,earlier
+MWSTG,45,2/a,2022-01-01,text,inForce,,,earlier
+MWSTG,45,2/a,2023-01-01,text,inForce,,,earlier
+MWSTG,45,2/a,2023-09-01,text,inForce,,,earlier
+MWSTG,45,2/a,2024-01-01,text,inForce,,,earlier
+MWSTG,45,2/a,2025-01-01,text,inForce,,,earlier
+MWSTG,45,2/a,2025-02-27,text,inForce,,,earlier
+MWSTG,45,2/a,2025-03-31,text,inForce,,,inForce
+MWSTG,45,2/b,2018-01-01,amended,,,AS 2017 3575,
+MWSTG,45,2/b,2020-01-01,text,inForce,,,earlier
+MWSTG,45,2/b,2022-01-01,text,inForce,,,earlier
+MWSTG,45,2/b,2023-01-01,text,inForce,,,earlier
+MWSTG,45,2/b,2023-09-01,text,inForce,,,earlier
+MWSTG,45,2/b,2024-01-01,text,inForce,,,earlier
+MWSTG,45,2/b,2025-01-01,text,inForce,,,earlier
+MWSTG,45,2/b,2025-02-27,text,inForce,,,earlier
+MWSTG,45,2/b,2025-03-31,text,inForce,,,inForce
+MWSTG,45a,,2018-01-01,inserted,,,AS 2017 3575,
+MWSTG,45a,,2020-01-01,text,inForce,,,earlier
+MWSTG,45a,,2022-01-01,text,inForce,,,earlier
+MWSTG,45a,,2023-01-01,text,inForce,,,earlier
+MWSTG,45a,,2023-09-01,text,inForce,,,earlier
+MWSTG,45a,,2024-01-01,text,inForce,,,earlier
+MWSTG,45a,,2025-01-01,text,inForce,,,earlier
+MWSTG,45a,,2025-02-27,text,inForce,,,earlier
+MWSTG,45a,,2025-03-31,text,inForce,,,inForce
+MWSTV,65,a,2020-06-22,text,inForce,,,earlier
+MWSTV,65,a,2021-01-19,text,inForce,,,earlier
+MWSTV,65,a,2021-01-28,text,inForce,,,earlier
+MWSTV,65,a,2021-02-01,text,inForce,,,earlier
+MWSTV,65,a,2021-03-01,text,inForce,,,earlier
+MWSTV,65,a,2022-01-01,text,inForce,,,earlier
+MWSTV,65,a,2022-07-01,text,inForce,,,earlier
+MWSTV,65,a,2023-01-01,text,inForce,,,earlier
+MWSTV,65,a,2023-09-01,text,inForce,,,earlier
+MWSTV,65,a,2024-01-01,text,inForce,,,earlier
+MWSTV,65,a,2024-07-01,text,inForce,,,earlier
+MWSTV,65,a,2025-01-01,text,inForce,,,earlier
+MWSTV,65,a,2026-10-28,text,inForce,,,inForce
+MWSTV,65,a,2027-01-01,text,inForce,,,ahead
+MWSTV,65,b,2020-06-22,text,inForce,,,earlier
+MWSTV,65,b,2021-01-19,text,inForce,,,earlier
+MWSTV,65,b,2021-01-28,text,inForce,,,earlier
+MWSTV,65,b,2021-02-01,text,inForce,,,earlier
+MWSTV,65,b,2021-03-01,text,inForce,,,earlier
+MWSTV,65,b,2022-01-01,text,inForce,,,earlier
+MWSTV,65,b,2022-07-01,text,inForce,,,earlier
+MWSTV,65,b,2023-01-01,text,inForce,,,earlier
+MWSTV,65,b,2023-09-01,text,inForce,,,earlier
+MWSTV,65,b,2024-01-01,text,inForce,,,earlier
+MWSTV,65,b,2024-07-01,text,inForce,,,earlier
+MWSTV,65,b,2025-01-01,text,inForce,,,earlier
+MWSTV,65,b,2026-10-28,text,inForce,,,inForce
+MWSTV,65,b,2027-01-01,text,inForce,,,ahead
+MWSTV,65,c,2020-06-22,text,inForce,,,earlier
+MWSTV,65,c,2021-01-19,text,inForce,,,earlier
+MWSTV,65,c,2021-01-28,text,inForce,,,earlier
+MWSTV,65,c,2021-02-01,text,inForce,,,earlier
+MWSTV,65,c,2021-03-01,text,inForce,,,earlier
+MWSTV,65,c,2022-01-01,text,inForce,,,earlier
+MWSTV,65,c,2022-07-01,text,inForce,,,earlier
+MWSTV,65,c,2023-01-01,text,inForce,,,earlier
+MWSTV,65,c,2023-09-01,text,inForce,,,earlier
+MWSTV,65,c,2024-01-01,text,inForce,,,earlier
+MWSTV,65,c,2024-07-01,text,inForce,,,earlier
+MWSTV,65,c,2025-01-01,text,inForce,,,earlier
+MWSTV,65,c,2026-10-28,text,inForce,,,inForce
+MWSTV,65,c,2027-01-01,text,inForce,,,ahead
+MWSTV,66,a,2020-06-22,text,inForce,,,earlier
+MWSTV,66,a,2021-01-19,text,inForce,,,earlier
+MWSTV,66,a,2021-01-28,text,inForce,,,earlier
+MWSTV,66,a,2021-02-01,text,inForce,,,earlier
+MWSTV,66,a,2021-03-01,text,inForce,,,earlier
+MWSTV,66,a,2022-01-01,text,inForce,,,earlier
+MWSTV,66,a,2022-07-01,text,inForce,,,earlier
+MWSTV,66,a,2023-01-01,text,inForce,,,earlier
+MWSTV,66,a,2023-09-01,text,inForce,,,earlier
+MWSTV,66,a,2024-01-01,text,inForce,,,earlier
+MWSTV,66,a,2024-07-01,text,inForce,,,earlier
+MWSTV,66,a,2025-01-01,text,inForce,,,earlier
+MWSTV,66,a,2026-10-28,text,inForce,,,inForce
+MWSTV,66,a,2027-01-01,text,inForce,,,ahead
+MWSTV,66,d,2020-06-22,text,inForce,,,earlier
+MWSTV,66,d,2021-01-19,text,inForce,,,earlier
+MWSTV,66,d,2021-01-28,text,inForce,,,earlier
+MWSTV,66,d,2021-02-01,text,inForce,,,earlier
+MWSTV,66,d,2021-03-01,text,inForce,,,earlier
+MWSTV,66,d,2022-01-01,text,inForce,,,earlier
+MWSTV,66,d,2022-07-01,text,inForce,,,earlier
+MWSTV,66,d,2023-01-01,text,inForce,,,earlier
+MWSTV,66,d,2023-09-01,text,inForce,,,earlier
+MWSTV,66,d,2024-01-01,text,inForce,,,earlier
+MWSTV,66,d,2024-07-01,text,inForce,,,earlier
+MWSTV,66,d,2025-01-01,text,inForce,,,earlier
+MWSTV,66,d,2026-10-28,text,inForce,,,inForce
+MWSTV,66,d,2027-01-01,text,inForce,,,ahead
 MarV-FINMA,17,,2025-01-01,text,inForce,,,inForce
 MarV-FINMA,26,1,2025-01-01,text,inForce,,,inForce
 MarV-FINMA,27,2,2025-01-01,text,inForce,,,inForce

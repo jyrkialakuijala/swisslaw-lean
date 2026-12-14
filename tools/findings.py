@@ -56,7 +56,8 @@ def cite_path(path):
 
 # The fault codes of `Ref.check`, in words.
 FAULT_WORDS = {"repealed": "the provision cited is repealed", "noArticle": "no such article",
-               "noSubdivision": "the article has no such subdivision"}
+               "noSubdivision": "the article has no such subdivision",
+               "notYetInForce": "the provision cited is not yet in force"}
 TRANSITIONAL = re.compile(r"Übergangsbestimmung|Übergangsrecht|Übergangsfrist")
 DEADLINE = re.compile(r"(?:bis (?:zum|spätestens)?|spätestens (?:am|bis)?|innert[^.;]{0,40}?bis)\s*" + DATE.pattern)
 

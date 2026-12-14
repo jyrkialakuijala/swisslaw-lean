@@ -9,6 +9,8 @@ import SwissLaw.Gen.FINIV
 import SwissLaw.Gen.FinfraV_FINMA
 import SwissLaw.Gen.KKV
 import SwissLaw.Gen.KreV_FINMA
+import SwissLaw.Gen.MWSTG
+import SwissLaw.Gen.MWSTV
 import SwissLaw.Gen.OffV_FINMA
 import SwissLaw.Gen.StGB
 
@@ -54,7 +56,18 @@ def all : List Correction := [
   ⟨"StGB", "154", "2/a", "2023-11-22", "AS 2023 739", true, "all"⟩,
   ⟨"StGB", "305bis", "3", "", "", true, "all"⟩,
   ⟨"StGB", "326ter", "", "", "", true, "all"⟩,
-  ⟨"StGB", "363", "", "2007-10-05", "AS 2010 1881", true, "all"⟩
+  ⟨"StGB", "363", "", "2007-10-05", "AS 2010 1881", true, "all"⟩,
+  ⟨"MWSTG", "18", "3", "2025-02-19", "AS 2024 438", true, "it"⟩,
+  ⟨"MWSTG", "21", "2/14bis", "2023-06-16", "AS 2024 438", true, "it"⟩,
+  ⟨"MWSTG", "21", "2/15", "2025-03-19", "AS 2025 215", true, "it"⟩,
+  ⟨"MWSTG", "21", "2/28", "2017-08-31", "AS 2017 3575", false, "fr"⟩,
+  ⟨"MWSTG", "54", "1/g", "2016-04-28", "AS 2016 1357", true, "fr"⟩,
+  ⟨"MWSTG", "54", "3/b", "2016-04-28", "AS 2016 1357", true, "fr"⟩,
+  ⟨"MWSTG", "115a", "", "2017-08-30", "AS 2017 3575", true, "it"⟩,
+  ⟨"MWSTV", "26", "", "2017-12-12", "AS 2017 7263", false, "fr"⟩,
+  ⟨"MWSTV", "38", "3/a/1", "2026-10-28", "AS 2026 570", false, "fr"⟩,
+  ⟨"MWSTV", "47", "5", "2017-12-12", "AS 2017 7263", false, "fr"⟩,
+  ⟨"MWSTV", "63", "1", "2018-01-30", "AS 2018 521", false, "it"⟩
 ]
 
 /-- The act a correction belongs to. -/
@@ -68,6 +81,8 @@ def actOf : String → Option Act
   | "FinfraV-FINMA" => some SwissLaw.Gen.FinfraV_FINMA.act
   | "KKV" => some SwissLaw.Gen.KKV.act
   | "KreV-FINMA" => some SwissLaw.Gen.KreV_FINMA.act
+  | "MWSTG" => some SwissLaw.Gen.MWSTG.act
+  | "MWSTV" => some SwissLaw.Gen.MWSTV.act
   | "OffV-FINMA" => some SwissLaw.Gen.OffV_FINMA.act
   | "StGB" => some SwissLaw.Gen.StGB.act
   | _ => none
@@ -77,6 +92,6 @@ theorem sites_exist : all.all (fun c => match actOf c.act with
     | some x => (x.articles ++ x.annexes).any (fun a => a.id == c.art && a.has c.path)
     | none => false) = true := by decide +kernel
 
-theorem count : all.length = 21 ∧ (all.filter (·.languages == "all")).length = 15 := by decide +kernel
+theorem count : all.length = 32 ∧ (all.filter (·.languages == "all")).length = 15 := by decide +kernel
 
 end SwissLaw.Gen.Corrections

@@ -69,6 +69,12 @@ def subject_key(words):
 
 
 # A citation followed by an act's title: «… des Bundesgesetzes vom …», «… der Verordnung über …».
+# An act named by a name word right after the citation.
+# With its date and abbreviation, if given: «des Zollgesetzes vom 18. März 2005 (ZG)».
+NAMED_HERE = re.compile(r"^\s*,?\s*(?:des|der|dem)\s+((?:[A-ZÄÖÜ][a-zäöüß]*-\s+(?:und|oder)\s+)?[A-ZÄÖÜ][a-zäöüß-]*"
+                        r"(?:gesetz|gesetzes|gesetzbuch|gesetzbuches|gesetzbuchs|verordnung|reglement|reglements)\b)"
+                        r"(?:\s+vom\s+" + DATE.pattern + r")?(?:\s*\([^)]*\))?")
+GENERIC_KINDS = ("Verordnung", "Bundesgesetz", "Gesetz")
 UNKNOWN_ACT = re.compile(r"^\s*,?\s*(?:des|der)\s+((?:Bundesgesetz|Verordnung|Bundesbeschluss)(?:es|s)?)\s+(?:vom|über)\b")
 
 
@@ -79,11 +85,17 @@ class Names:
         self.index = index
         self.by_abbrev, self.by_name, self.by_date = {}, {}, defaultdict(list)
         self.by_subject = defaultdict(list)
+        self.by_name_all = defaultdict(list)     # several acts share a name: «Aufsichtsverordnung»
         for a in index:
             if a["abbrev"] and not a["abbrev"].startswith("0."):
                 self.by_abbrev.setdefault(a["abbrev"], a)
             names = {a["short"]} if a["short"] else set()
             m = re.search(r"\(([A-ZÄÖÜ][a-zäöüß]+(?:gesetz|verordnung|ordnung|recht|buch|vertrag))\b", a["title"])
+            if m:
+                names.add(m.group(1))
+            # A one-word name that opens the title: «Finanzmarktprüfverordnung vom 5. November 2014
+            # (FINMA-PV)», «Zollgesetz vom 18. März 2005 (ZG)».
+            m = re.match(r"([A-ZÄÖÜ][a-zäöüß]+(?:gesetz|verordnung|gesetzbuch)) vom ", a["title"])
             if m:
                 names.add(m.group(1))
             for n in names:
@@ -93,6 +105,7 @@ class Names:
                     continue
                 for form in (n, n + "es", n + "s"):
                     self.by_name.setdefault(form, a)
+                    self.by_name_all[form].append(a)
             kind = a["title"].split(" vom ")[0]
             d = DATE.search(a["title"])
             if d and " vom " in a["title"] and len(kind) < 40:
@@ -104,7 +117,9 @@ class Names:
                 self.by_subject[(t.group(1), subject_key(t.group(2)))].append(a)
         for n, ab in [("Bundesverfassung", "BV"), ("Obligationenrecht", "OR"), ("Obligationenrechts", "OR"),
                       ("Zivilgesetzbuch", "ZGB"), ("Zivilgesetzbuches", "ZGB"), ("Zivilgesetzbuchs", "ZGB"),
-                      ("Strafgesetzbuch", "StGB"), ("Strafgesetzbuches", "StGB"), ("Strafgesetzbuchs", "StGB")]:
+                      ("Strafgesetzbuch", "StGB"), ("Strafgesetzbuches", "StGB"), ("Strafgesetzbuchs", "StGB"),
+                      ("Mehrwertsteuergesetz", "MWSTG"), ("Mehrwertsteuergesetzes", "MWSTG"),
+                      ("Mehrwertsteuerverordnung", "MWSTV")]:
             if ab in self.by_abbrev:
                 self.by_name[n] = self.by_abbrev[ab]
         words = sorted(set(self.by_abbrev) | set(self.by_name), key=len, reverse=True)
@@ -117,7 +132,7 @@ class Names:
         hits = []
         for m in self.word_re.finditer(text):
             w = m.group(1)
-            hits.append((m.start(), self.by_abbrev.get(w) or self.by_name.get(w), 1))
+            hits.append((m.start(), self.by_abbrev.get(w) or self.by_name_dated(w, text[m.end():]), 1))
         for m in self.date_re.finditer(text):
             kind = m.group(1)
             cands = self.by_date.get((kind, f"{int(m.group(4)):04d}-{MONTHS[m.group(3)]:02d}-{int(m.group(2)):02d}"), [])
@@ -138,16 +153,30 @@ class Names:
         # specific than a word: it sorts first.
         return sorted(hits, key=lambda h: (h[0], h[2]))
 
+    def by_name_dated(self, word, after):
+        """The act of this name; where several share it, the one whose date follows the name:
+        «der Aufsichtsverordnung vom 9. November 2005» (FinfraV Art. 103 Abs. 5) is the AVO."""
+        cands = self.by_name_all.get(word, [])
+        d = re.match(r"\s+vom\s+" + DATE.pattern, after)
+        if d and len(cands) > 1:
+            same = [a for a in cands if (t := DATE.search(a["title"])) and iso(t) == iso(DATE.search(d.group(0)))]
+            if len(same) == 1:
+                return same[0]
+        return self.by_name.get(word)
+
     def dated_other(self, text):
         """«der Bankenverordnung vom 17. Mai 1972 (BankV)»: the act named is identified by
         abbreviation, but the date it gives is not that act's date: an earlier act of the
         same name, which is no longer in force. Returns (name and date as written, the act
         in force by that name), or None."""
         m = re.match(r"^\s*,?\s*(?:(?:des|der|dem|im|in der)\s+)?([A-ZÄÖÜ][\wäöüß-]*\s+vom\s+" + DATE.pattern
-                     + r")\s*\(([^)]+)\)", text)
+                     + r")(?:\s*\(([^)]+)\))?", text)
         if not m:
             return None
-        a = self.by_abbrev.get(m.group(5).strip()) or self.by_name.get(m.group(5).strip())
+        # Without an abbreviation in parentheses, the name itself: «des Mehrwertsteuergesetzes vom
+        # 2. September 1999» (MWSTV Art. 165 Bst. b), the act replaced by the one of 2009.
+        key = (m.group(5) or m.group(1).split()[0]).strip()
+        a = self.by_abbrev.get(key) or self.by_name_dated(key, m.group(1)[len(m.group(1).split()[0]):])
         d = DATE.search(a["title"]) if a else None
         if a and d and iso(d) != iso(re.search(DATE, m.group(1))):
             return g.norm_space(m.group(1)), a
@@ -269,6 +298,12 @@ def cross_citations(acts, parsed, roots, names):
                             and not names.after(rest):
                         # Named right after by an abbreviation that is not in force (BEHV): unknown,
                         # not the act named earlier in the sentence.
+                        named = None
+                    elif (mm := NAMED_HERE.match(rest)) and not mm.group(1).startswith(GENERIC_KINDS) \
+                            and not any(pos <= mm.end() and act for pos, act, _ in names._hits(rest)[:1]):
+                        # «… des Bundesstatistikgesetzes», «… des Regierungs- und
+                        # Verwaltungsorganisationsgesetzes» (MWSTV Art. 135, 157): an act named right
+                        # after that is not in the index; unknown, not the act of the basis line.
                         named = None
                     elif UNKNOWN_ACT.match(rest) and not names.after(rest):
                         # «… der Verordnung über die Anlagefonds»: named right after by a title

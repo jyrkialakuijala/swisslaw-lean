@@ -235,5 +235,17 @@
  "SwissLaw/Penal/Table.lean | table.length": "52",
  "SwissLaw/PfG/Pfandbrief.lean | coverValue .other 900000 200000 300000 0": "155000",
  "SwissLaw/Time.lean | (Date.mk 1970 1 1).weekday": "3",
- "SwissLaw/Time.lean | (Date.mk 2026 8 1).weekday": "5"
+ "SwissLaw/Time.lean | (Date.mk 2026 8 1).weekday": "5",
+ "SwissLaw/VAT/Basics.lean | (Undertaking.mk ⟨60000, 40000, 0⟩ true false false false).liable": "true",
+ "SwissLaw/VAT/Basics.lean | publicBodyExempt 99999 = true ∧ publicBodyExempt 100000": "false",
+ "SwissLaw/VAT/Basics.lean | reverseChargeLiable false 10000 = false ∧ reverseChargeLiable false 10001": "true",
+ "SwissLaw/VAT/Basics.lean | taxOn .normal 1000 = 81 ∧ taxOn .reduced 1000 = 26 ∧ taxOn .accommodation 1000": "38",
+ "SwissLaw/VAT/Basics.lean | accommodationRate ⟨2027, 12, 31⟩ = .accommodation ∧ accommodationRate ⟨2028, 1, 1⟩": ".normal",
+ "SwissLaw/VAT/Basics.lean | normalCeiling ⟨2030, 12, 31⟩ = 810 ∧ normalCeiling ⟨2031, 1, 1⟩": "800",
+ "SwissLaw/VAT/Basics.lean | levyAuthorized ⟨2035, 12, 31⟩ = true ∧ levyAuthorized ⟨2036, 1, 1⟩": "false",
+ "SwissLaw/VAT/Basics.lean | defaultPeriod false = .quarterly ∧ defaultPeriod true": ".halfYearly",
+ "SwissLaw/VAT/Basics.lean | flatRateTax 500000 530": "26500",
+ "SwissLaw/VAT/FinancialServices.lean | Service.custody.rate.map (taxOn · 1000) = some 81 ∧ Service.credit.rate": "none",
+ "SwissLaw/VAT/FinancialServices.lean | provisional 10000 70 100 = 10000 ∧ yearEndCorrection 10000 70 100": "3000",
+ "SwissLaw/VAT/FinancialServices.lean | (Undertaking.mk ⟨120000000, 0, 900000000⟩ true false false false).liable": "true"
 }

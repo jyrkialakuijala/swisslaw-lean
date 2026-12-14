@@ -34,6 +34,11 @@ inductive Status where
   | inForce
   /-- Repealed («Aufgehoben»), kept as a placeholder («…») or as a bare note. -/
   | repealed
+  /-- Enacted but not yet put into force: an article whose only text is a note that it
+  enters into force later (MWSTV Art. 76, left out of the commencement of 1 January 2010 by
+  Art. 167), or letters a note says enter into force after the version's date (MWSTV Art. 123
+  Abs. 2 Bst. a, c, d, f, from 1 January 2027). -/
+  | notYetInForce
   deriving DecidableEq, Repr, Inhabited
 
 /-- One article: its designation (`"1"`, `"139b"`, `"197"`), its status, and
@@ -121,7 +126,14 @@ inductive RefFault where
   | noSubdivision
   /-- The target exists but is repealed. -/
   | repealed
+  /-- The target exists but is not yet in force. -/
+  | notYetInForce
   deriving DecidableEq, Repr
+
+/-- The fault of citing a target that is not in force. -/
+def Status.fault : Status → RefFault
+  | .notYetInForce => .notYetInForce
+  | _ => .repealed
 
 /-- Check a reference at the position it carries. `none`: it resolves to a
 provision in force. -/
@@ -133,13 +145,14 @@ def Ref.check (x : Act) (r : Ref) : Option RefFault :=
     else match r.subIdx with
       | none =>
         if r.path != "" then some .noSubdivision
-        else if a.status == .inForce then none else some .repealed
+        else if a.status == .inForce then none else some a.status.fault
       | some i =>
         match nth a.subs i with
         | none => some .noSubdivision
         | some s =>
           if s.1 != r.path then some .noSubdivision
-          else if a.status == .inForce && s.2 == .inForce then none else some .repealed
+          else if a.status == .inForce && s.2 == .inForce then none
+          else some (if a.status == .inForce then s.2.fault else a.status.fault)
 
 /-- The references that fail, with the reason. -/
 def faults (x : Act) (rs : List Ref) : List (String × String × RefFault) :=

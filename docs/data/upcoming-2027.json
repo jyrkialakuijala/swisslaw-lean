@@ -91,6 +91,29 @@
    "internalFaults": []
   },
   {
+   "act": "MWSTV",
+   "sr": "641.201",
+   "now": "2026-10-28",
+   "then": "2027-01-01",
+   "new": false,
+   "articles": 196,
+   "built": null,
+   "internalFaults": [
+    {
+     "site": "167/1",
+     "text": "Artikel 76",
+     "fault": "notYetInForce",
+     "new": false
+    },
+    {
+     "site": "167/2",
+     "text": "Artikel 76",
+     "fault": "notYetInForce",
+     "new": false
+    }
+   ]
+  },
+  {
    "act": "RVV-FINMA",
    "sr": "952.034.1",
    "now": "",
@@ -625,6 +648,16 @@
     ],
     "before": "Die FINMA ordnet ihre Kosten so weit als möglich folgenden Aufsichtsbereichen direkt zu: dem Bereich der Grossbanken und der mit ihnen als Finanzgruppe verbundenen Gesellschaften (Art. 15 Abs. 2 Bst. a FINMAG); dem Bereich der übrigen Banken und Wertpapierhäuser (Art. 15 Abs. 2 Bst. a FINMAG); … dem Bereich der Handelsplätze und der Handelssysteme für Distributed Ledger Technology-Effekten (DLT-Handelssysteme) (Art. 15 Abs. 2 Bst. ater FINMAG); dem Bereich der zentralen Gegenparteien, Zentralverwahrer, Transaktionsregister und Zahlungssysteme (Art. 15 Abs. 2 Bst. ater FINMAG); dem Bereich der Personen nach Artikel 1b des Bankengesetzes vom 8. November 1934 (BankG); dem Bereich der kollektiven Kapitalanlagen (Art. 15 Abs. 2 Bst. abis und b FINMAG); dem Bereich der Versicherungsunternehmen (Art. 15 Abs. 2 Bst. c FINMAG); dem Bereich der ungebundenen Versicherungsvermittlerinnen und Versicherungsvermittler (Art. 15 Abs. 2 Bst. c FINMAG); dem Bereich der Selbstregulierungsorganisationen (Art. 15 Abs. 2 Bst. d FINMAG); und … … dem Bereich der Aufsichtsorganisationen nach dem 3. Titel des FINMAG (Art. 15 Abs. 2 Bst. e FINMAG). Sie teilt die Strukturkosten im Verhältnis der direkt zugeordneten Kosten auf die Aufsichtsbereiche auf.",
     "after": "Die FINMA ordnet ihre Kosten so weit als möglich folgenden Aufsichtsbereichen direkt zu: dem Bereich der Grossbanken und der mit ihnen als Finanzgruppe verbundenen Gesellschaften (Art. 15 Abs. 2 Bst. abis FINMAG); dem Bereich der übrigen Banken und Wertpapierhäuser (Art. 15 Abs. 2 Bst. abis FINMAG); … dem Bereich der Handelsplätze und der Handelssysteme für Distributed Ledger Technology-Effekten (DLT-Handelssysteme) (Art. 15 Abs. 2 Bst. ater FINMAG); dem Bereich der zentralen Gegenparteien, Zentralverwahrer, Transaktionsregister und Zahlungssysteme (Art. 15 Abs. 2 Bst. ater FINMAG); dem Bereich der Personen nach Artikel 1b des Bankengesetzes vom 8. November 1934 (BankG); dem Bereich der kollektiven Kapitalanlagen (Art. 15 Abs. 2 Bst. abis und b FINMAG); dem Bereich der Versicherungsunternehmen (Art. 15 Abs. 2 Bst. c FINMAG); dem Bereich der ungebundenen Versicherungsvermittlerinnen und Versicherungsvermittler (Art. 15 Abs. 2 Bst. c FINMAG); dem Bereich der Selbstregulierungsorganisationen (Art. 15 Abs. 2 Bst. d FINMAG); und … … dem Bereich der Aufsichtsorganisationen nach dem 3. Titel des FINMAG (Art. 15 Abs. 2 Bst. e FINMAG). Sie teilt die Strukturkosten im Verhältnis der direkt zugeordneten Kosten auf die Aufsichtsbereiche auf."
+   }
+  ],
+  "MWSTV": [
+   {
+    "art": "123",
+    "kind": "restructured",
+    "heading": "Elektronische Verfahren",
+    "models": [],
+    "before": "Wird das elektronische Verfahren vorgeschrieben, so müssen sämtliche Eingaben an die ESTV elektronisch über das hierfür vorgesehene Portal erfolgen. Das elektronische Verfahren wird vorgeschrieben für: … die jährliche Abrechnung (Art. 35a und 86a MWSTG); … … die Anmeldung als steuerpflichtige Person (Art. 66 Abs. 1 MWSTG); … die Einreichung der Abrechnung (Art. 71 MWSTG); die nachträglichen Korrekturen der Abrechnung (Art. 72 MWSTG).",
+    "after": "Wird das elektronische Verfahren vorgeschrieben, so müssen sämtliche Eingaben an die ESTV elektronisch über das hierfür vorgesehene Portal erfolgen. Das elektronische Verfahren wird vorgeschrieben für: die Gruppenbesteuerung (Art. 13 MWSTG); die jährliche Abrechnung (Art. 35a und 86a MWSTG); die Saldosteuersatzmethode (Art. 37 Abs. 1–4 MWSTG); die Pauschalsteuersatzmethode (Art. 37 Abs. 5 MWSTG); die Anmeldung als steuerpflichtige Person (Art. 66 Abs. 1 MWSTG); die Abmeldung als steuerpflichtige Person (Art. 66 Abs. 2 MWSTG); die Einreichung der Abrechnung (Art. 71 MWSTG); die nachträglichen Korrekturen der Abrechnung (Art. 72 MWSTG)."
    }
   ]
  },
@@ -2335,6 +2368,13 @@
    "date": "2023-09-30",
    "text": "bis zum 30. September 2023",
    "new": false
+  },
+  {
+   "act": "MWSTV",
+   "site": "166c/1",
+   "date": "2024-12-31",
+   "text": "bis zum 31. Dezember 2024",
+   "new": false
   }
  ],
  "languages": {
@@ -2409,6 +2449,16 @@
      "differences": 0
     }
    },
+   "MWSTV": {
+    "FRA": {
+     "articles": 196,
+     "differences": 1
+    },
+    "ITA": {
+     "articles": 196,
+     "differences": 4
+    }
+   },
    "RVV-FINMA": {
     "FRA": {
      "articles": 34,
@@ -2444,6 +2494,41 @@
     "art": "15b",
     "path": "1/a/5",
     "what": "subdivision missing in ITA"
+   },
+   {
+    "act": "MWSTV",
+    "lang": "FRA",
+    "art": "76",
+    "path": "",
+    "what": "status notYetInForce in DEU, repealed in FRA"
+   },
+   {
+    "act": "MWSTV",
+    "lang": "ITA",
+    "art": "76",
+    "path": "",
+    "what": "status notYetInForce in DEU, repealed in ITA"
+   },
+   {
+    "act": "MWSTV",
+    "lang": "ITA",
+    "art": "127",
+    "path": "1/e",
+    "what": "subdivision missing in ITA"
+   },
+   {
+    "act": "MWSTV",
+    "lang": "ITA",
+    "art": "127",
+    "path": "1/f",
+    "what": "subdivision missing in ITA"
+   },
+   {
+    "act": "MWSTV",
+    "lang": "ITA",
+    "art": "127",
+    "path": "1/ef",
+    "what": "subdivision only in ITA"
    }
   ]
  }

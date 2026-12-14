@@ -1783,5 +1783,90 @@
    ]
   ],
   "review": "not reviewed"
+ },
+ {
+  "module": "SwissLaw.VAT.Basics",
+  "declaration": "SwissLaw.VAT.accommodationRate",
+  "line": 160,
+  "provisions": [],
+  "reading": "Reading adopted [MWSTG Art. 25 Abs. 1; MWSTG Art. 25 Abs. 4]: after the special rate ends, the normal rate applies, since Abs. 1 reserves only Abs. 2 and 3 («vorbehalten bleiben die Absätze 2 und 3»).",
+  "tag": "MWSTG Art. 25 Abs. 1; MWSTG Art. 25 Abs. 4",
+  "sites": [
+   [
+    "MWSTG",
+    "25/1"
+   ],
+   [
+    "MWSTG",
+    "25/4"
+   ]
+  ],
+  "review": "not reviewed"
+ },
+ {
+  "module": "SwissLaw.VAT.Basics",
+  "declaration": "SwissLaw.VAT.normalCeiling",
+  "line": 181,
+  "provisions": [
+   "Art. 130 Abs. 1 BV",
+   "Abs. 3",
+   "Abs. 3bis",
+   "Abs. 3ter",
+   "Art. 196 Ziff. 14 Abs. 4"
+  ],
+  "reading": "Reading adopted [BV Art. 130 Abs. 3; BV Art. 130 Abs. 3bis; BV Art. 130 Abs. 3ter; BV Art. 196]: the increases add up, and the one of Art. 196 Ziff. 14 Abs. 4 is in addition to that of Art. 130 Abs. 3bis.",
+  "tag": "BV Art. 130 Abs. 3; BV Art. 130 Abs. 3bis; BV Art. 130 Abs. 3ter; BV Art. 196",
+  "sites": [
+   [
+    "BV",
+    "130/3"
+   ],
+   [
+    "BV",
+    "130/3bis"
+   ],
+   [
+    "BV",
+    "130/3ter"
+   ],
+   [
+    "BV",
+    "196"
+   ]
+  ],
+  "review": "not reviewed"
+ },
+ {
+  "module": "SwissLaw.VAT.Basics",
+  "declaration": "SwissLaw.VAT.assessmentExpiry",
+  "line": 279,
+  "provisions": [
+   "Abs. 1",
+   "Abs. 6"
+  ],
+  "reading": "Reading adopted [MWSTG Art. 42 Abs. 3]: read as written, an interruption with more than two years left shortens the period (`early_interruption_shortens`).",
+  "tag": "MWSTG Art. 42 Abs. 3",
+  "sites": [
+   [
+    "MWSTG",
+    "42/3"
+   ]
+  ],
+  "review": "not reviewed"
+ },
+ {
+  "module": "SwissLaw.VAT.FinancialServices",
+  "declaration": "SwissLaw.VAT.FinancialServices.creditAdministrationForLender",
+  "line": 31,
+  "provisions": [],
+  "reading": "Reading adopted [MWSTG Art. 21 Abs. 2]: Bst. a excludes it only «durch die Kreditgeber», so it is taxable.",
+  "tag": "MWSTG Art. 21 Abs. 2",
+  "sites": [
+   [
+    "MWSTG",
+    "21/2"
+   ]
+  ],
+  "review": "not reviewed"
  }
 ]

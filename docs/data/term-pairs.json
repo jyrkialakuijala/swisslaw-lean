@@ -4451,6 +4451,486 @@
    "itClass": "rischi di soglia"
   },
   {
+   "act": "MWSTG",
+   "site": "1/2/b",
+   "kind": "inline",
+   "de": "Bezugsteuer",
+   "fr": "impôt sur les acquisitions",
+   "it": "imposta sull’acquisto",
+   "frClass": "impôt sur les acquisitions",
+   "itClass": "imposta sull’acquisto"
+  },
+  {
+   "act": "MWSTG",
+   "site": "1/2/c",
+   "kind": "inline",
+   "de": "Einfuhrsteuer",
+   "fr": "impôt sur les importations",
+   "it": "imposta sull’importazione",
+   "frClass": "impôt sur les importations",
+   "itClass": "imposta sull’importazione"
+  },
+  {
+   "act": "MWSTG",
+   "site": "1/2/a",
+   "kind": "inline",
+   "de": "Inlandsteuer",
+   "fr": "",
+   "it": "imposta sulle prestazioni eseguite sul territorio svizzero",
+   "itClass": "imposta sulle prestazioni eseguite sul territorio svizzero"
+  },
+  {
+   "act": "MWSTG",
+   "site": "1/1",
+   "kind": "inline",
+   "de": "Mehrwertsteuer",
+   "fr": "taxe sur la valeur ajoutée, TVA",
+   "it": "imposta sul valore aggiunto, IVA",
+   "frClass": "taxe sur la valeur ajoutée, tva",
+   "itClass": "imposta sul valore aggiunto, iva"
+  },
+  {
+   "act": "MWSTG",
+   "site": "3/e",
+   "kind": "article",
+   "de": "Dienstleistung",
+   "fr": "prestation de services",
+   "it": "prestazione di servizi",
+   "frClass": "prestation de services",
+   "itClass": "prestazione di servizi"
+  },
+  {
+   "act": "MWSTG",
+   "site": "3/f",
+   "kind": "article",
+   "de": "Entgelt",
+   "fr": "contre-prestation",
+   "it": "controprestazione",
+   "frClass": "contre prestation",
+   "itClass": "controprestazione"
+  },
+  {
+   "act": "MWSTG",
+   "site": "3/b",
+   "kind": "article",
+   "de": "Gegenstände",
+   "fr": "biens",
+   "it": "beni",
+   "frClass": "biens",
+   "itClass": "beni"
+  },
+  {
+   "act": "MWSTG",
+   "site": "3/a",
+   "kind": "article",
+   "de": "Inland",
+   "fr": "territoire suisse",
+   "it": "territorio svizzero",
+   "frClass": "territoire suisse",
+   "itClass": "territorio svizzero"
+  },
+  {
+   "act": "MWSTG",
+   "site": "3/c",
+   "kind": "article",
+   "de": "Leistung",
+   "fr": "prestation",
+   "it": "prestazione",
+   "frClass": "prestation",
+   "itClass": "prestazione"
+  },
+  {
+   "act": "MWSTG",
+   "site": "3/k",
+   "kind": "article",
+   "de": "Rechnung",
+   "fr": "facture",
+   "it": "fattura",
+   "frClass": "facture",
+   "itClass": "fattura"
+  },
+  {
+   "act": "MWSTG",
+   "site": "3/i",
+   "kind": "article",
+   "de": "Spende",
+   "fr": "dons",
+   "it": "dono",
+   "frClass": "dons",
+   "itClass": "dono"
+  },
+  {
+   "act": "MWSTG",
+   "site": "7/3/a",
+   "kind": "inline",
+   "de": "ESTV",
+   "fr": "AFC",
+   "it": "AFC",
+   "frClass": "afc",
+   "itClass": "afc"
+  },
+  {
+   "act": "MWSTG",
+   "site": "7/3/a",
+   "kind": "inline",
+   "de": "Unterstellungserklärung",
+   "fr": "déclaration d’engagement",
+   "it": "dichiarazione d’adesione",
+   "frClass": "déclaration d’engagement",
+   "itClass": "dichiarazione d’adesione"
+  },
+  {
+   "act": "MWSTG",
+   "site": "13/1",
+   "kind": "inline",
+   "de": "Mehrwertsteuergruppe",
+   "fr": "groupe d’imposition",
+   "it": "gruppo d’imposizione",
+   "frClass": "groupe d’imposition",
+   "itClass": "gruppo d’imposizione"
+  },
+  {
+   "act": "MWSTG",
+   "site": "19/2",
+   "kind": "inline",
+   "de": "Kombination",
+   "fr": "combinaison",
+   "it": "combinazione",
+   "frClass": "combinaison",
+   "itClass": "combinazione"
+  },
+  {
+   "act": "MWSTG",
+   "site": "21/2/19/d",
+   "kind": "inline",
+   "de": "Banknoten und Münzen",
+   "fr": "",
+   "it": "banconote e monete",
+   "itClass": "banconote e monete"
+  },
+  {
+   "act": "MWSTG",
+   "site": "21/2/19/c",
+   "kind": "inline",
+   "de": "Inkassogeschäft",
+   "fr": "opérations d’encaissement",
+   "it": "operazioni d’incasso",
+   "frClass": "opérations d’encaissement",
+   "itClass": "operazioni d’incasso"
+  },
+  {
+   "act": "MWSTG",
+   "site": "21/2/19/e",
+   "kind": "inline",
+   "de": "Kassa- und Termingeschäfte",
+   "fr": "au comptant et à terme",
+   "it": "operazioni in contanti e operazioni a termine",
+   "frClass": "au comptant et à terme",
+   "itClass": "operazioni in contanti e operazioni a termine"
+  },
+  {
+   "act": "MWSTG",
+   "site": "21/2/4",
+   "kind": "inline",
+   "de": "Spitex",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "MWSTG",
+   "site": "22/1",
+   "kind": "inline",
+   "de": "Option",
+   "fr": "option",
+   "it": "opzione",
+   "frClass": "option",
+   "itClass": "opzione"
+  },
+  {
+   "act": "MWSTG",
+   "site": "23/2/3",
+   "kind": "inline",
+   "de": "BAZG",
+   "fr": "OFDF",
+   "it": "UDSC",
+   "frClass": "ofdf",
+   "itClass": "udsc"
+  },
+  {
+   "act": "MWSTG",
+   "site": "23/5",
+   "kind": "inline",
+   "de": "EFD",
+   "fr": "DFF",
+   "it": "DFF",
+   "frClass": "dff",
+   "itClass": "dff"
+  },
+  {
+   "act": "MWSTG",
+   "site": "24a/1",
+   "kind": "inline",
+   "de": "Margenbesteuerung",
+   "fr": "imposition de la marge",
+   "it": "imposizione dei margini",
+   "frClass": "imposition de la marge",
+   "itClass": "imposizione dei margini"
+  },
+  {
+   "act": "MWSTG",
+   "site": "25/1",
+   "kind": "inline",
+   "de": "Normalsatz",
+   "fr": "",
+   "it": "aliquota normale",
+   "itClass": "aliquota normale"
+  },
+  {
+   "act": "MWSTG",
+   "site": "25/4",
+   "kind": "inline",
+   "de": "Sondersatz",
+   "fr": "taux spécial",
+   "it": "aliquota speciale",
+   "frClass": "taux spécial",
+   "itClass": "aliquota speciale"
+  },
+  {
+   "act": "MWSTG",
+   "site": "26/3",
+   "kind": "inline",
+   "de": "Kassenzettel",
+   "fr": "ticket de caisse",
+   "it": "scontrini di cassa",
+   "frClass": "ticket de caisse",
+   "itClass": "scontrini di cassa"
+  },
+  {
+   "act": "MWSTG",
+   "site": "31/1",
+   "kind": "inline",
+   "de": "Eigenverbrauch",
+   "fr": "prestation à soi-même",
+   "it": "consumo proprio",
+   "frClass": "prestation à soi même",
+   "itClass": "consumo proprio"
+  },
+  {
+   "act": "MWSTG",
+   "site": "32/1",
+   "kind": "inline",
+   "de": "Einlageentsteuerung",
+   "fr": "dégrèvement ultérieur de l’impôt préalable",
+   "it": "sgravio fiscale successivo",
+   "frClass": "dégrèvement ultérieur de l’impôt préalable",
+   "itClass": "sgravio fiscale successivo"
+  },
+  {
+   "act": "MWSTG",
+   "site": "51/2/b",
+   "kind": "inline",
+   "de": "ZAZ",
+   "fr": "PCD",
+   "it": "PCD",
+   "frClass": "pcd",
+   "itClass": "pcd"
+  },
+  {
+   "act": "MWSTG",
+   "site": "53/1/j",
+   "kind": "inline",
+   "de": "Nichterhebungsverfahren",
+   "fr": "système de la suspension; art. 12 et 59 LD",
+   "it": "regime di non riscossione; art. 12 e 59 LD",
+   "frClass": "système de la suspension; art. 12 et 59 ld",
+   "itClass": "regime di non riscossione; art. 12 e 59 ld"
+  },
+  {
+   "act": "MWSTG",
+   "site": "54/5",
+   "kind": "inline",
+   "de": "Verkauf",
+   "fr": "vente",
+   "it": "vendita",
+   "frClass": "vente",
+   "itClass": "vendita"
+  },
+  {
+   "act": "MWSTG",
+   "site": "63/1",
+   "kind": "inline",
+   "de": "Verlagerungsverfahren",
+   "fr": "report du paiement de l’impôt",
+   "it": "procedura di riporto del pagamento",
+   "frClass": "report du paiement de l’impôt",
+   "itClass": "procedura di riporto del pagamento"
+  },
+  {
+   "act": "MWSTV",
+   "site": "2/3",
+   "kind": "inline",
+   "de": "Sale-and-lease-back-Geschäft",
+   "fr": "sale and lease back",
+   "it": "sale and lease back",
+   "frClass": "sale and lease back",
+   "itClass": "sale and lease back"
+  },
+  {
+   "act": "MWSTV",
+   "site": "4a/4",
+   "kind": "inline",
+   "de": "ESTV",
+   "fr": "AFC",
+   "it": "AFC",
+   "frClass": "afc",
+   "itClass": "afc"
+  },
+  {
+   "act": "MWSTV",
+   "site": "12/1",
+   "kind": "inline",
+   "de": "Finanzbuchhaltung",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "MWSTV",
+   "site": "18/1",
+   "kind": "inline",
+   "de": "Mehrwertsteuerregister",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "MWSTV",
+   "site": "54/1",
+   "kind": "inline",
+   "de": "Konsumvorrichtungen",
+   "fr": "installations pour la consommation",
+   "it": "impianti per il consumo",
+   "frClass": "installations pour la consommation",
+   "itClass": "impianti per il consumo"
+  },
+  {
+   "act": "MWSTV",
+   "site": "79/4/a/1",
+   "kind": "inline",
+   "de": "Debitorenposten",
+   "fr": "postes débiteurs",
+   "it": "posizioni debitori",
+   "frClass": "postes débiteurs",
+   "itClass": "posizioni debitori"
+  },
+  {
+   "act": "MWSTV",
+   "site": "79/4/a/2",
+   "kind": "inline",
+   "de": "Kreditorenposten",
+   "fr": "postes créanciers",
+   "it": "posizioni creditori",
+   "frClass": "postes créanciers",
+   "itClass": "posizioni creditori"
+  },
+  {
+   "act": "MWSTV",
+   "site": "112/4",
+   "kind": "inline",
+   "de": "BAZG",
+   "fr": "OFDF",
+   "it": "UDSC",
+   "frClass": "ofdf",
+   "itClass": "udsc"
+  },
+  {
+   "act": "MWSTV",
+   "site": "114",
+   "kind": "inline",
+   "de": "ZAZ",
+   "fr": "PCD",
+   "it": "PCD",
+   "frClass": "pcd",
+   "itClass": "pcd"
+  },
+  {
+   "act": "MWSTV",
+   "site": "116/2",
+   "kind": "inline",
+   "de": "Verkauf",
+   "fr": "vente",
+   "it": "vendita",
+   "frClass": "vente",
+   "itClass": "vendita"
+  },
+  {
+   "act": "MWSTV",
+   "site": "126/1/a/2",
+   "kind": "inline",
+   "de": "Option",
+   "fr": "option",
+   "it": "",
+   "frClass": "option"
+  },
+  {
+   "act": "MWSTV",
+   "site": "128/2/b",
+   "kind": "inline",
+   "de": "Aufwandminderungen",
+   "fr": "diminutions de charges",
+   "it": "diminuzioni delle spese",
+   "frClass": "diminutions de charges",
+   "itClass": "diminuzioni delle spese"
+  },
+  {
+   "act": "MWSTV",
+   "site": "128/1/a",
+   "kind": "inline",
+   "de": "Deklaration für die Steuerperiode",
+   "fr": "déclaration pour la période fiscale",
+   "it": "dichiarazione per il periodo fiscale",
+   "frClass": "déclaration pour la période fiscale",
+   "itClass": "dichiarazione per il periodo fiscale"
+  },
+  {
+   "act": "MWSTV",
+   "site": "135a",
+   "kind": "inline",
+   "de": "BFS",
+   "fr": "OFS",
+   "it": "UST",
+   "frClass": "ofs",
+   "itClass": "ust"
+  },
+  {
+   "act": "MWSTV",
+   "site": "138/1",
+   "kind": "inline",
+   "de": "Logfiles",
+   "fr": "log-files",
+   "it": "logfile",
+   "frClass": "log files",
+   "itClass": "logfile"
+  },
+  {
+   "act": "MWSTV",
+   "site": "143/2/a",
+   "kind": "inline",
+   "de": "EDA",
+   "fr": "DFAE",
+   "it": "DFAE",
+   "frClass": "dfae",
+   "itClass": "dfae"
+  },
+  {
+   "act": "MWSTV",
+   "site": "157",
+   "kind": "inline",
+   "de": "Konsultativgremium",
+   "fr": "organe consultatif",
+   "it": "organo consultivo",
+   "frClass": "organe consultatif",
+   "itClass": "organo consultivo"
+  },
+  {
    "act": "MarV-FINMA",
    "site": "9/2",
    "kind": "inline",

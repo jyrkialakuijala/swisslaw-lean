@@ -2901,3 +2901,302 @@ BEG,32,Ankündigung und Abrechnung,Avertissement et décompte,Avviso e conteggio
 BEG,34,Änderung bisherigen Rechts,Modification du droit en vigueur,Modifica del diritto vigente
 BEG,35,Übergangsbestimmungen,Dispositions transitoires,Disposizioni transitorie
 BEG,36,Referendum und Inkrafttreten,Référendum et entrée en vigueur,Referendum ed entrata in vigore
+MWSTG,1,Gegenstand und Grundsätze,Objet et principes,Oggetto e principi della legge
+MWSTG,2,Verhältnis zum kantonalen Recht,Relation avec le droit cantonal,Rapporto con il diritto cantonale
+MWSTG,3,Begriffe,Définitions,Definizioni
+MWSTG,4,Samnaun und Sampuoir,Samnaun et Sampuoir,Samnaun e Sampuoir
+MWSTG,5,Indexierung,Indexation,Indicizzazione
+MWSTG,6,Steuerüberwälzung,Transfert de l’impôt,Trasferimento dell’imposta
+MWSTG,7,Ort der Lieferung,Lieu de la livraison,Luogo della fornitura
+MWSTG,8,Ort der Dienstleistung,Lieu de la prestation de services,Luogo della prestazione di servizi
+MWSTG,9,Vermeidung von Wettbewerbsverzerrungen,Règles visant à éviter les distorsions de la concurrence,Distorsioni della concorrenza
+MWSTG,10,Grundsatz,Principe,Principio
+MWSTG,11,Verzicht auf die Befreiung von der Steuerpflicht,Renonciation à la libération de l’assujettissement,Rinuncia all’esenzione dall’assoggettamento
+MWSTG,12,Gemeinwesen,Collectivités publiques,Collettività pubbliche
+MWSTG,13,Gruppenbesteuerung,Imposition de groupe,Imposizione di gruppo
+MWSTG,14,Beginn und Ende der Steuerpflicht und der Befreiung von der Steuerpflicht,Début et fin de l’assujettissement et de la libération de l’assujettissement,Inizio e fine dell’assoggettamento e dell’esenzione dall’assoggettamento
+MWSTG,15,Mithaftung,Responsabilité solidaire,Responsabilità solidale
+MWSTG,16,Steuernachfolge,Succession fiscale,Successione fiscale
+MWSTG,17,Steuersubstitution,Substitution fiscale,Sostituzione fiscale
+MWSTG,18,Grundsatz,Principe,Principio
+MWSTG,19,Mehrheit von Leistungen,Pluralité de prestations,Pluralità di prestazioni
+MWSTG,20,Zuordnung von Leistungen,Attribution des prestations,Attribuzione delle prestazioni
+MWSTG,20a,Zuordnung von Leistungen bei Lieferungen über elektronische Plattformen,Attribution des prestations en cas de livraison au moyen d’une plateforme numérique,Attribuzione delle prestazioni in caso di forniture mediante piattaforme elettroniche
+MWSTG,21,Von der Steuer ausgenommene Leistungen,Prestations exclues du champ de l’impôt,Prestazioni escluse dall’imposta
+MWSTG,22,Option für die Versteuerung der von der Steuer ausgenommenen Leistungen,Option pour l’imposition des prestations exclues du champ de l’impôt,Opzione per l’imposizione delle prestazioni escluse dall’imposta
+MWSTG,23,Von der Steuer befreite Leistungen,Prestations exonérées de l’impôt,Prestazioni esenti dall’imposta
+MWSTG,24,Bemessungsgrundlage,Base de calcul,Base di calcolo
+MWSTG,24a,Margenbesteuerung,Imposition de la marge,Imposizione dei margini
+MWSTG,25,Steuersätze,Taux de l’impôt,Aliquote d’imposta
+MWSTG,26,Rechnung,Facture,Fattura
+MWSTG,27,Unrichtiger oder unberechtigter Steuerausweis,Mention inexacte ou indue de l’impôt,Dichiarazione fiscale inesatta o non rettificata
+MWSTG,28,Grundsatz,Principe,Principio
+MWSTG,28a,Abzug fiktiver Vorsteuer,Déduction de l’impôt préalable fictif,Deduzione dell’imposta precedente fittizia
+MWSTG,29,Ausschluss des Anspruchs auf Vorsteuerabzug,Exclusion du droit à la déduction de l’impôt préalable,Esclusione del diritto alla deduzione dell’imposta precedente
+MWSTG,30,Gemischte Verwendung,Double affectation,Doppia utilizzazione
+MWSTG,31,Eigenverbrauch,Prestation à soi-même,Consumo proprio
+MWSTG,32,Einlageentsteuerung,Dégrèvement ultérieur de l’impôt préalable,Sgravio fiscale successivo
+MWSTG,33,Kürzung des Vorsteuerabzugs,Réduction de la déduction de l’impôt préalable,Riduzione della deduzione dell’imposta precedente
+MWSTG,34,Steuerperiode,Période fiscale,Periodo fiscale
+MWSTG,35,Abrechnungsperiode,Période de décompte,Periodo di rendiconto
+MWSTG,35a,Jährliche Abrechnung,Décompte annuel,Rendiconto annuale
+MWSTG,36,Effektive Abrechnungsmethode,Méthode de décompte effective,Metodo di rendiconto effettivo
+MWSTG,37,Abrechnung nach Saldo- und nach Pauschalsteuersätzen,Décompte selon les méthodes des taux de la dette fiscale nette et des taux forfaitaires,Allestimento del rendiconto secondo i metodi delle aliquote saldo e delle aliquote forfetarie
+MWSTG,38,Meldeverfahren,Procédure de déclaration,Procedura di notifica
+MWSTG,39,Abrechnungsart,Modes de décompte,Sistema di rendiconto
+MWSTG,40,Entstehung der Steuerforderung,Naissance de la créance fiscale,Nascita del credito fiscale
+MWSTG,41,Nachträgliche Änderung der Umsatzsteuerschuld und des Vorsteuerabzugs,Modification ultérieure de la dette d’impôt et de la déduction de l’impôt préalable,Modifica successiva del debito fiscale e della deduzione dell’imposta precedente
+MWSTG,42,Festsetzungsverjährung,Prescription du droit de taxation,Prescrizione del diritto di tassazione
+MWSTG,43,Rechtskraft der Steuerforderung,Entrée en force de la créance fiscale,Passaggio in giudicato del credito fiscale
+MWSTG,44,Abtretung und Verpfändung der Steuerforderung,Cession et mise en gage de la créance fiscale,Cessione e costituzione in pegno del credito fiscale
+MWSTG,45,Bezugsteuerpflicht,Assujettissement,Assoggettamento
+MWSTG,45a,Nicht der Bezugsteuer unterliegende Leistungen,Prestations non soumises à l’impôt sur les acquisitions,Prestazioni che non soggiacciono all’imposta sull’acquisto
+MWSTG,46,Steuerbemessung und Steuersätze,Calcul de l’impôt et taux de l’impôt,Calcolo dell’imposta e aliquote d’imposta
+MWSTG,47,Steuer- und Abrechnungsperiode,Période fiscale et période de décompte,Periodo fiscale e periodo di rendiconto
+MWSTG,48,Entstehung und Festsetzungsverjährung der Bezugsteuerschuld,Naissance de la dette fiscale et prescription du droit de taxation,Nascita del debito fiscale e prescrizione del diritto di tassazione
+MWSTG,49,"Mithaftung, Steuernachfolge und Substitution","Responsabilité solidaire, succession et substitution fiscales","Responsabilità solidale, successione e sostituzione fiscali"
+MWSTG,50,Anwendbares Recht,Droit applicable,Diritto applicabile
+MWSTG,51,Steuerpflicht,Assujettissement,Assoggettamento
+MWSTG,52,Steuerobjekt,Objet de l’impôt,Oggetto dell’imposta
+MWSTG,53,Steuerbefreite Einfuhren,Importations franches d’impôt,Importazioni esenti da imposta
+MWSTG,54,Bemessungsgrundlage,Base de calcul,Base di calcolo
+MWSTG,55,Steuersätze,Taux de l’impôt,Aliquote d’imposta
+MWSTG,56,"Entstehung, Verjährung und Entrichtung der Einfuhrsteuerschuld","Naissance, prescription et acquittement de la dette fiscale","Nascita, prescrizione e pagamento del debito fiscale"
+MWSTG,57,Verzugszins,Intérêt moratoire,Interesse moratorio
+MWSTG,58,Ausnahmen von der Verzugszinspflicht,Exceptions à l’obligation de payer un intérêt moratoire,Eccezioni all’obbligo di pagare interessi moratori
+MWSTG,59,Anspruch auf Steuerrückerstattung und Verjährung,Droit au remboursement de l’impôt et prescription,Diritto alla restituzione dell’imposta e prescrizione
+MWSTG,60,Rückerstattung wegen Wiederausfuhr,Remboursement pour cause de réexportation,Restituzione per riesportazione
+MWSTG,61,Vergütungszins,Intérêt rémunératoire,Interesse rimuneratorio
+MWSTG,62,Zuständigkeit und Verfahren,Compétence et procédure,Competenza e procedura
+MWSTG,63,Verlagerung der Steuerentrichtung,Report du paiement de l’impôt,Riporto del pagamento dell’imposta
+MWSTG,64,Steuererlass,Remise de l’impôt,Condono dell’imposta
+MWSTG,65,Grundsätze,Principes,Principi
+MWSTG,65a,Elektronische Verfahren,Procédures électroniques,Procedure elettroniche
+MWSTG,66,An- und Abmeldung als steuerpflichtige Person,Déclaration d’assujettissement et retrait de la déclaration,Annuncio di inizio e di fine dell’assoggettamento
+MWSTG,67,Steuervertretung,Représentant fiscal,Rappresentanza fiscale
+MWSTG,68,Auskunftspflicht,Obligation de fournir des renseignements,Obbligo d’informazione
+MWSTG,69,Auskunftsrecht,Droit d’obtenir des renseignements,Diritto d’informazione
+MWSTG,70,Buchführung und Aufbewahrung,Comptabilité et conservation des pièces,Contabilità e conservazione
+MWSTG,71,Einreichung der Abrechnung,Remise du décompte,Presentazione del rendiconto
+MWSTG,72,Korrektur von Mängeln in der Abrechnung,Correction d’erreurs dans le décompte,Correzione di lacune nel rendiconto
+MWSTG,74,Geheimhaltung,Obligation de garder le secret,Segreto
+MWSTG,75,Amtshilfe,Entraide administrative,Assistenza amministrativa
+MWSTG,75a,Internationale Amtshilfe,Assistance administrative internationale,Assistenza amministrativa internazionale
+MWSTG,76,Datenbearbeitung,Traitement des données,Trattamento dei dati
+MWSTG,76a,Informationssystem,Système d’information,Sistema d’informazione
+MWSTG,76b,Datenbekanntgabe,Communication de données,Comunicazione dei dati
+MWSTG,76c,Aufbewahrung der Daten und Dokumente,Conservation des données et des documents,Conservazione dei dati e dei documenti
+MWSTG,76d,Ausführungsbestimmungen,Dispositions d’exécution,Disposizioni d’esecuzione
+MWSTG,77,Überprüfung,Vérifications,Verifica
+MWSTG,78,Kontrolle,Contrôle,Controllo
+MWSTG,79,Ermessenseinschätzung,Taxation par voie d’estimation,Tassazione d’ufficio
+MWSTG,79a,Administrative Massnahmen,Mesures administratives,Misure amministrative
+MWSTG,80,Vereinfachungen,Facilités,Semplificazioni
+MWSTG,81,Grundsätze,Principes,Principi
+MWSTG,82,Verfügungen der ESTV,Décisions de l’AFC,Decisioni dell’AFC
+MWSTG,83,Einsprache,Réclamation,Reclamo
+MWSTG,84,Kosten und Entschädigungen,Frais et indemnités,Spese procedurali e ripetibili
+MWSTG,85,"Revision, Erläuterung und Berichtigung","Révision, interprétation et rectification","Revisione, interpretazione e rettifica"
+MWSTG,86,Entrichtung der Steuer,Paiement de l’impôt,Pagamento dell’imposta
+MWSTG,86a,Provisorischer Steuerbezug bei jährlicher Abrechnung,Perception provisoire de l’impôt avec décompte annuel,Riscossione provvisoria dell’imposta in caso di rendiconto annuale
+MWSTG,87,Verzugszins,Intérêt moratoire,Interesse moratorio
+MWSTG,88,Vergütungen an die steuerpflichtige Person,Remboursement,Rimborso al contribuente
+MWSTG,89,Betreibung,Poursuite,Esecuzione
+MWSTG,90,Zahlungserleichterungen,Facilités de paiement,Agevolazioni di pagamento
+MWSTG,91,Bezugsverjährung,Prescription du droit d’exiger le paiement de l’impôt,Prescrizione del diritto di esigere il pagamento dell’imposta
+MWSTG,92,Steuererlass,Remise de l’impôt,Condono dell’imposta
+MWSTG,93,Sicherstellung,Sûretés,Garanzie
+MWSTG,93a,Sicherstellung bei der Ausfuhr im Reiseverkehr,Sûretés en cas d’exportation dans le trafic touristique,Garanzie in caso di esportazione nel traffico turistico
+MWSTG,94,Andere Sicherungsmassnahmen,Autres mesures relatives aux sûretés,Altri provvedimenti di garanzia
+MWSTG,95,Löschung im Handelsregister,Radiation du registre du commerce,Cancellazione dal registro di commercio
+MWSTG,96,Steuerhinterziehung,Soustraction de l’impôt,Sottrazione d’imposta
+MWSTG,97,Strafzumessung und qualifizierte Steuerhinterziehung,Fixation de la peine et soustraction d’impôt qualifiée,Commisurazione della pena e sottrazione d’imposta qualificata
+MWSTG,98,Verletzung von Verfahrenspflichten,Violation d’obligations de procédure,Violazione di obblighi procedurali
+MWSTG,99,Steuerhehlerei,Recel,Ricettazione fiscale
+MWSTG,100,Widerhandlung im Geschäftsbetrieb,Infractions commises dans une entreprise,Infrazioni commesse nell’azienda
+MWSTG,101,Konkurrenz,Concours d’infractions,Concorso di infrazioni
+MWSTG,102,Selbstanzeige,Dénonciation spontanée,Autodenuncia
+MWSTG,103,Strafverfolgung,Poursuite pénale,Azione penale
+MWSTG,104,Verfahrensgarantien,Garanties de procédure,Garanzie procedurali
+MWSTG,105,Verfolgungsverjährung,Prescription de l’action pénale,Prescrizione dell’azione penale
+MWSTG,106,Bezug und Verjährung der Bussen und Kosten,Recouvrement et prescription des frais et des amendes,Riscossione e prescrizione delle multe e delle spese
+MWSTG,107,Bundesrat,Conseil fédéral,Consiglio federale
+MWSTG,108,Eidgenössisches Finanzdepartement,Département fédéral des finances,Dipartimento federale delle finanze
+MWSTG,109,Konsultativgremium,Organe consultatif,Organo consultivo
+MWSTG,110,Aufhebung bisherigen Rechts,Abrogation du droit en vigueur,Diritto previgente: abrogazione
+MWSTG,111,Änderung bisherigen Rechts,Modification du droit en vigueur,Modifica del diritto vigente
+MWSTG,112,Anwendung bisherigen Rechts,Application de l’ancien droit,Applicazione del diritto anteriore
+MWSTG,113,Anwendung des neuen Rechts,Application du nouveau droit,Applicazione del nuovo diritto
+MWSTG,114,Wahlmöglichkeiten,Options,Possibilità di scelta
+MWSTG,115,Änderung der Steuersätze,Modification des taux de l’impôt,Modifica delle aliquote d’imposta
+MWSTG,115a,Übergangsbestimmung zur Änderung vom 30. September 2016,Disposition transitoire de la modification du 30 septembre 2016,Disposizione transitoria della modifica del 30 settembre 2016
+MWSTG,115b,Übergangsbestimmungen zur Änderung vom 16. Juni 2023,Dispositions transitoires relatives à la modification du 16 juin 2023,Disposizione transitoria della modifica del 16 giugno 2023
+MWSTV,1,Schweizerisches Staatsgebiet,Territoire de la Confédération,Territorio nazionale svizzero
+MWSTV,2,Verpfändung und besondere Verhältnisse beim Verkauf,Mise en gage et conditions de vente particulières,Costituzione in pegno e circostanze speciali della vendita
+MWSTV,3,Unterstellungserklärung bei Einfuhr eines Gegenstands,Déclaration d’engagement lors de l’importation d’un bien,Dichiarazione d’adesione nell’ambito dell’importazione di un bene
+MWSTV,4,Lieferung eines aus dem Ausland ins Inland verbrachten Gegenstands ab Lager im Inland,Livraison sur le territoire suisse à partir d’un dépôt sur le territoire suisse d’un bien provenant de l’étranger,Fornitura in territorio svizzero di un bene proveniente dall’estero a partire da un deposito in territorio svizzero
+MWSTV,4a,Zeitpunkt des Übergangs des Lieferungsortes beim Versandhandel,Moment du changement du lieu de la livraison dans le cadre de la vente par correspondance,Momento del passaggio del luogo della fornitura nella vendita per corrispondenza
+MWSTV,5,Betriebsstätte,Établissements stables,Stabilimento d’impresa
+MWSTV,5a,"Schiffsverkehr auf dem Bodensee, dem Untersee und dem Rhein bis zur Schweizer Grenze unterhalb Basel","Navigation sur le lac de Constance, le lac Inférieur de Constance et le Rhin jusqu’à la frontière suisse située en aval de Bâle","Navigazione sul lago di Costanza, sul lago Inferiore di Costanza e sul Reno fino alla frontiera svizzera sotto a Basilea"
+MWSTV,6,Beförderungsleistungen,Prestations de transport,Prestazioni di trasporto
+MWSTV,6a,"Ort der Leistung für gastgewerbliche, kulturelle und ähnliche Leistungen im Rahmen einer Personenbeförderung im Grenzgebiet","Lieu de la prestation pour les prestations de la restauration ou pour les prestations culturelles et analogues, fournies dans le cadre de prestations de transport de personnes dans les régions frontalières","Luogo della prestazione per le prestazioni della ristorazione, le prestazioni culturali e simili eseguite nell’ambito del trasporto di persone nella regione di frontiera"
+MWSTV,7,Betriebsstätten von ausländischen Unternehmen,Établissements stables d’entreprises étrangères,Stabilimenti d'impresa di imprese estere
+MWSTV,9,Befreiung und Ende der Befreiung von der Steuerpflicht bei inländischen Unternehmen,Libération et fin de la libération de l’assujettissement pour les entreprises sises sur le territoire suisse,Esenzione e fine dell’esenzione dall’assoggettamento per le imprese situate sul territorio svizzero
+MWSTV,9a,Befreiung und Ende der Befreiung von der Steuerpflicht bei ausländischen Unternehmen,Libération et fin de la libération de l’assujettissement pour les entreprises sises à l’étranger,Esenzione e fine dell’esenzione dall’assoggettamento per le imprese estere
+MWSTV,10,Telekommunikations- und elektronische Dienstleistungen,Prestations de services en matière d’informatique ou de télécommunications,Prestazioni di servizi in materia d’informatica o di telecomunicazioni
+MWSTV,12,Steuersubjekt,Sujet de l’impôt,Soggetto fiscale
+MWSTV,14,Unternehmerische Leistungen eines Gemeinwesens,Prestations entrepreneuriales d’une collectivité publique,Prestazioni imprenditoriali di una collettività pubblica
+MWSTV,15,Einheitliche Leitung,Direction unique,Direzione unica
+MWSTV,16,Gruppenmitglieder,Membres d’un groupe,Membri del gruppo
+MWSTV,17,Gruppenbildung,Constitution d’un groupe,Costituzione dei gruppi
+MWSTV,17a,Gruppenvertretung,Représentation du groupe,Rappresentanza del gruppo
+MWSTV,18,Antrag auf Gruppenbesteuerung,Demande pour appliquer l’imposition de groupe,Richiesta di applicazione dell’imposizione di gruppo
+MWSTV,19,Änderungen der Gruppenvertretung,Modification de la représentation du groupe,Modifiche nella rappresentanza del gruppo
+MWSTV,20,Änderung im Bestand der Gruppe,Modification de la composition du groupe,Modifiche nella composizione del gruppo
+MWSTV,21,Administrative und buchhalterische Erfordernisse,Exigences comptables et administratives,Requisiti amministrativi e contabili
+MWSTV,22,Mithaftung bei Gruppenbesteuerung,Responsabilité solidaire en cas d’imposition de groupe,Responsabilità solidale nell’imposizione di gruppo
+MWSTV,23,Umfang der Abtretung,Étendue de la cession,Entità della cessione
+MWSTV,24,Umfang der Haftung,Étendue de la responsabilité,Entità della responsabilità
+MWSTV,25,Befreiung von der Haftung,Libération de la responsabilité,Esonero dalla responsabilità
+MWSTV,26,Leistungen an eng verbundene Personen,Prestations fournies à des personnes étroitement liées,Prestazioni a persone strettamente vincolate
+MWSTV,27,Vorgezogene Entsorgungsgebühren,Taxes d’élimination anticipées,Tassa di smaltimento anticipata
+MWSTV,28,Grenzüberschreitende Entsendung von Mitarbeitenden im Konzern,Détachement transfrontalier de collaborateurs dans le cadre d’un groupe d’entreprises,Distaccamento transfrontaliero di collaboratori di un gruppo
+MWSTV,29,Subventionen und andere öffentlich-rechtliche Beiträge,Subventions et autres contributions de droit public,Sussidi e altri contributi di diritto pubblico
+MWSTV,30,"Weiterleiten von Mittelflüssen, die nicht als Entgelte gelten",Transmission de fonds ne faisant pas partie de la contre-prestation,Trasmissione di mezzi finanziari che non sono considerati controprestazioni
+MWSTV,31,Spezialwerkzeuge,Outillages spéciaux,Arnesi speciali
+MWSTV,32,Sachgesamtheiten und Leistungskombinationen,Assemblages et combinaisons de prestations,Insiemi e combinazioni di prestazioni
+MWSTV,33,Geltung der Einfuhrsteuerveranlagung für die Inlandsteuer,Validité de la taxation à l’importation pour l’impôt grevant les opérations réalisées sur le territoire suisse,Applicazione dell’imposizione dell’importazione alle prestazioni eseguite sul territorio svizzero
+MWSTV,34,Heilbehandlungen,Traitements médicaux,Cure mediche
+MWSTV,35,Voraussetzung für die Anerkennung als Erbringer oder Erbringerin einer Heilbehandlung,Condition pour qu’une personne soit reconnue comme dispensatrice de traitements médicaux,Condizione per il riconoscimento come prestatore di cure mediche
+MWSTV,36,Kulturelle Leistungen,Prestations culturelles,Prestazioni culturali
+MWSTV,38,Zusammenarbeit zwischen Gemeinwesen,Collaboration entre collectivités publiques,Collaborazione tra collettività pubbliche
+MWSTV,38a,Bildungs- und Forschungsinstitutionen,Institutions de formation et de recherche,Istituti di formazione e di ricerca
+MWSTV,39,Option für die Versteuerung der von der Steuer ausgenommenen Leistungen,Option pour l’imposition des prestations exclues du champ de l’impôt,Opzione per l’imposizione delle prestazioni escluse dall’imposta
+MWSTV,41,Steuerbefreiung des internationalen Luftverkehrs,Exonération de l’impôt pour le trafic aérien international,Esenzione dall’imposta per i trasporti aerei internazionali
+MWSTV,42,Steuerbefreiung des internationalen Eisenbahnverkehrs,Exonération de l’impôt pour le trafic ferroviaire international,Esenzione dall’imposta per i trasporti ferroviari internazionali
+MWSTV,43,Steuerbefreiung des internationalen Busverkehrs,Exonération de l’impôt pour le trafic international par car,Esenzione dall’imposta per i trasporti internazionali in autobus
+MWSTV,43a,Verzicht auf steuerfreie Lieferung an Plattformen,Renonciation à la livraison exonérée aux plateformes,Rinuncia alla fornitura esente dall’imposta a piattaforme
+MWSTV,45,Entgelte in ausländischer Währung,Contre-prestations en monnaie étrangère,Controprestazioni in valuta estera
+MWSTV,46,Kreditkartenkommissionen und Scheckgebühren,Commissions sur les cartes de crédit et taxes sur les chèques,Commissioni su carte di credito e tasse relative ad assegni
+MWSTV,47,Leistungen an das Personal,Prestations au personnel,Prestazioni al personale
+MWSTV,48,"Kantonale Abgaben an Wasser-, Abwasser- oder Abfallfonds","Taxes cantonales destinées à des fonds pour l’approvisionnement en eau, le traitement des eaux usées ou la gestion des déchets","Tasse cantonali a favore dei fondi di approvvigionamento idrico, di trattamento delle acque di scarico e di smaltimento dei rifiuti"
+MWSTV,48a,"Kunstgegenstände, Antiquitäten und andere Sammlerstücke","Objets d’art, antiquités et autres pièces de collection","Oggetti d’arte, antichità e altri pezzi da collezione"
+MWSTV,48b,Margenbesteuerung bei zu einem Gesamtpreis erworbenen Gegenständen,Imposition de la marge en cas d’acquisition de biens à un prix global,Imposizione dei margini per beni acquistati a un prezzo complessivo
+MWSTV,48c,Rechnungsstellung,Facturation,Fatturazione
+MWSTV,48d,Aufzeichnungen,Enregistrements,Registrazioni
+MWSTV,48e,Margenbesteuerung für elektronische Plattformen,Imposition de la marge pour les plateformes numériques,Imposizione dei margini per piattaforme elettroniche
+MWSTV,49,Medikamente,Médicaments,Medicinali
+MWSTV,50,Zeitungen und Zeitschriften ohne Reklamecharakter,Journaux et revues sans caractère publicitaire,Giornali e riviste senza carattere pubblicitario
+MWSTV,50a,Elektronische Zeitungen und Zeitschriften ohne Reklamecharakter,Journaux et revues électroniques sans caractère publicitaire,Giornali e riviste elettronici senza carattere pubblicitario
+MWSTV,51,Bücher und andere Druckerzeugnisse ohne Reklamecharakter,Livres et autres imprimés sans caractère publicitaire,Libri e altri stampati senza carattere pubblicitario
+MWSTV,51a,Elektronische Bücher ohne Reklamecharakter,Livres électroniques sans caractère publicitaire,Libri elettronici senza carattere pubblicitario
+MWSTV,52,Reklamecharakter,Caractère publicitaire,Carattere pubblicitario
+MWSTV,53,Zubereitung vor Ort und Servierleistung,Préparation et service chez le client,Preparazione sul posto e servizio presso il cliente
+MWSTV,54,Besondere Konsumvorrichtungen an Ort und Stelle,Installations particulières pour la consommation sur place,Impianti particolari per il consumo sul posto
+MWSTV,55,Zum Mitnehmen oder zur Auslieferung bestimmte Lebensmittel,Denrées alimentaires destinées à être emportées ou livrées,Derrate alimentari destinate ad essere asportate o consegnate
+MWSTV,56,Geeignete organisatorische Massnahme,Mesures appropriées d’ordre organisationnel,Provvedimenti organizzativi adeguati
+MWSTV,58,Vorsteuerabzug bei ausländischer Währung,Déduction de l’impôt préalable en cas de monnaie étrangère,Deduzione dell’imposta precedente in caso di valute estere
+MWSTV,59,Nachweis,Preuve,Prova
+MWSTV,62,Edelmetalle und Edelsteine,Métaux précieux et pierres précieuses,Metalli e pietre preziosi
+MWSTV,63,Berechtigung zum Abzug der fiktiven Vorsteuer,Droit à la déduction de l’impôt préalable fictif,Diritto alla deduzione dell’imposta precedente fittizia
+MWSTV,65,Methoden zur Berechnung der Korrektur,Méthodes de calcul de la correction,Metodi di calcolo della correzione
+MWSTV,66,Pauschalmethoden,Méthodes forfaitaires,Metodi forfetari
+MWSTV,67,Eigene Berechnungen,Calculs propres,Calcoli propri
+MWSTV,68,Wahl der Methode,Choix de la méthode,Scelta del metodo
+MWSTV,69,Grundsätze,Principes,Principi
+MWSTV,70,Ermittlung des Zeitwerts,Détermination de la valeur résiduelle,Determinazione del valore attuale
+MWSTV,71,Grossrenovationen von Liegenschaften,Rénovations importantes d’immeubles,Ristrutturazioni considerevoli di edifici
+MWSTV,72,Grundsätze,Principes,Principi
+MWSTV,73,Ermittlung des Zeitwerts,Détermination de la valeur résiduelle,Determinazione del valore attuale
+MWSTV,74,Grossrenovationen von Liegenschaften,Rénovations importantes d’immeubles,Ristrutturazioni considerevoli di edifici
+MWSTV,76a,Jährliche Abrechnung bei Beginn der Steuerpflicht,Décompte annuel au début de l’assujettissement,Rendiconto annuale all’inizio dell’assoggettamento
+MWSTV,76b,Wechsel zur jährlichen Abrechnung,Passage au décompte annuel,Passaggio al rendiconto annuale
+MWSTV,76c,Ende der jährlichen Abrechnung,Fin du décompte annuel,Fine del rendiconto annuale
+MWSTV,76d,Anpassung der Raten,Adaptation des acomptes,Adeguamento degli acconti
+MWSTV,77,Grundsätze,Principes,Principi
+MWSTV,78,Saldosteuersatzmethode bei Beginn der Steuerpflicht,Méthode des taux de la dette fiscale nette au début de l’assujettissement,Metodo delle aliquote saldo all’inizio dell’assoggettamento
+MWSTV,79,Wechsel von der effektiven Abrechnungsmethode zur Saldosteuersatzmethode,Passage de la méthode effective à la méthode des taux de la dette fiscale nette,Passaggio dal metodo di rendiconto effettivo al metodo delle aliquote saldo
+MWSTV,80,Entzug der Bewilligung,Retrait de l’autorisation,Revoca dell’autorizzazione
+MWSTV,81,Wechsel von der Saldosteuersatzmethode zur effektiven Abrechnungsmethode,Passage de la méthode des taux de la dette fiscale nette à la méthode effective,Passaggio dal metodo delle aliquote saldo al metodo di rendiconto effettivo
+MWSTV,82,Ende der Steuerpflicht,Fin de l’assujettissement,Fine dell’assoggettamento
+MWSTV,83,Übernahme von Vermögen im Meldeverfahren,Reprise de patrimoine selon la procédure de déclaration,Assunzione di un patrimonio nell’ambito della procedura di notifica
+MWSTV,84,Abrechnung nach Saldosteuersätzen,Décompte au moyen des taux de la dette fiscale nette,Rendiconto secondo il metodo delle aliquote saldo
+MWSTV,86,Bewilligung der Saldosteuersätze,Autorisation d’appliquer les taux de la dette fiscale nette,Autorizzazione all’applicazione delle aliquote saldo
+MWSTV,88,Versteuerung der einzelnen Tätigkeiten,Imposition des différentes activités,Imposizione delle singole attività
+MWSTV,90,Besondere Verfahren,Procédures particulières,Procedure speciali
+MWSTV,91,Abrechnung der Bezugsteuer,Décompte de l’impôt sur les acquisitions,Rendiconto dell’imposta sull’acquisto
+MWSTV,92,Eigenverbrauch,Prestation à soi-même,Consumo proprio
+MWSTV,94,Leistungen an eng verbundene Personen und das Personal,Prestations fournies à des personnes étroitement liées et au personnel,Prestazioni a persone strettamente vincolate e al personale
+MWSTV,95,"Verkäufe von Betriebsmitteln, Anlagegütern und aktivierbaren Dienstleistungen","Ventes de moyens d’exploitation, de biens d’investissement et de prestations de services pouvant être inscrites à l’actif","Vendita di mezzi d’esercizio, beni d’investimento e prestazioni di servizi attivabili"
+MWSTV,96,Rechnungsstellung zu einem zu hohen Steuersatz,Facturation à un taux d’impôt trop élevé,Fatturazione a un’aliquota troppo elevata
+MWSTV,97,Grundsätze,Principes,Principi
+MWSTV,98,Unterstellung unter die Pauschalsteuersatzmethode und Wechsel der Abrechnungsmethode,Adhésion à la méthode des taux forfaitaires et changement de méthode de décompte,Adesione al metodo delle aliquote forfetarie e cambiamento del metodo di rendiconto
+MWSTV,99,Pauschalsteuersätze,Taux forfaitaires,Aliquote forfetarie
+MWSTV,100,Anwendbarkeit der Regeln der Saldosteuersatzmethode,Applicabilité des règles de la méthode des taux de la dette fiscale nette,Applicabilità delle regole del metodo delle aliquote saldo
+MWSTV,101,Teilvermögen,Part de patrimoine,Parte di un patrimonio
+MWSTV,102,Steuerpflicht des Erwerbers oder der Erwerberin,Assujettissement de l’acquéreur,Assoggettamento dell’acquirente
+MWSTV,103,Rechnung,Facture,Fattura
+MWSTV,104,Freiwillige Anwendung des Meldeverfahrens,Application facultative de la procédure de déclaration,Applicazione facoltativa della procedura di notifica
+MWSTV,105,Verwendungsgrad,Coefficient d’affectation,Coefficiente di utilizzazione
+MWSTV,106,Wechsel der Abrechnungsart bei Abrechnung nach der effektiven Methode,Changement du mode de décompte en cas de décompte selon la méthode effective,Cambiamento del sistema di rendiconto in caso di rendiconto secondo il metodo effettivo
+MWSTV,107,Wechsel der Abrechnungsart bei Abrechnung nach der Saldosteuersatzmethode oder der Pauschalsteuersatzmethode,Changement du mode de décompte en cas de décompte selon la méthode des taux de la dette fiscale nette ou selon la méthode des taux forfaitaires,Modifica del sistema di rendiconto in caso di applicazione del metodo delle aliquote saldo o del metodo delle aliquote forfetarie
+MWSTV,108,Abtretung und Verpfändung der Steuerforderung,Cession et mise en gage de la créance fiscale,Cessione e costituzione in pegno del credito fiscale
+MWSTV,111,Datenträger ohne Marktwert,Support de données sans valeur marchande,Supporti di dati senza valore di mercato
+MWSTV,111a,Übertragung von Emissionsrechten und ähnlichen Rechten,Transfert de droits d’émission et de droits similaires,Trasferimento di diritti di emissione e di diritti analoghi
+MWSTV,112,Sachgesamtheiten und Leistungskombinationen,Assemblages et combinaisons de prestations,Insiemi e combinazioni di prestazioni
+MWSTV,113,Befreiung von der Mehrwertsteuer,Exonération de l’impôt sur les importations,Esenzione dall’imposta sull’importazione
+MWSTV,114,Sicherheit bei Bezahlung der Steuer über das zentralisierte Abrechnungsverfahren des BAZG,Sûreté en cas de paiement par la procédure centralisée de décompte de l’OFDF,Garanzia del pagamento dell’imposta mediante la procedura accentrata di conteggio dell’UDSC
+MWSTV,115,Höhe der Sicherheit bei bedingt entstandener Steuerforderung und bei Zahlungserleichterungen,Montant de la sûreté en cas de créance conditionnelle et de facilités de paiement,Importo della garanzia in caso di credito fiscale sorto condizionatamente e di agevolazioni di pagamento
+MWSTV,116,Nachträgliche Anpassung der Entgelte,Adaptation ultérieure des contre-prestations,Adeguamento successivo delle controprestazioni
+MWSTV,117,Verlagerung der Entrichtung der Einfuhrsteuer,Report du paiement de l’impôt sur les importations,Riporto del pagamento dell’imposta sull’importazione
+MWSTV,118,Bewilligungsvoraussetzungen,Conditions d’octroi de l’autorisation,Condizioni per l’autorizzazione
+MWSTV,119,Wegfall der Bewilligungsvoraussetzungen,Disparition des conditions d’octroi de l’autorisation,Cessazione delle condizioni per l’autorizzazione
+MWSTV,120,Entzug der Bewilligung,Retrait de l’autorisation,Revoca dell’autorizzazione
+MWSTV,121,Nichterhebung der Inlandsteuer,Non-perception de l’impôt grevant les opérations réalisées sur le territoire suisse,Non riscossione dell’imposta sulle prestazioni eseguite sul territorio svizzero
+MWSTV,122,Papierlose Belege,Pièces justificatives électroniques,Giustificativi in forma non cartacea
+MWSTV,123,Elektronische Verfahren,Procédures électroniques,Procedure elettroniche
+MWSTV,126,Effektive Abrechnungsmethode,Méthode de décompte effective,Metodo di rendiconto effettivo
+MWSTV,127,Abrechnung nach der Saldosteuersatz- oder der Pauschalsteuersatzmethode,Décompte selon la méthode des taux de la dette fiscale nette ou selon la méthode des taux forfaitaires,Rendiconto secondo il metodo delle aliquote saldo o delle aliquote forfetarie
+MWSTV,128,Zusätzliche Unterlagen,Documents supplémentaires,Documenti supplementari
+MWSTV,129,Korrektur,Correction,Correzione
+MWSTV,131,Datenschutzberatung,Conseil en matière de protection des données,Consulenza in materia di protezione dei dati
+MWSTV,132,Datenbearbeitung,Traitement des données,Trattamento dei dati
+MWSTV,133,Verantwortlichkeit für das Informationssystem,Responsabilité du système d’information,Responsabilità per il sistema d’informazione
+MWSTV,134,Datenkategorien,Catégories de données,Categorie di dati
+MWSTV,135,Statistiken,Statistiques,Statistiche
+MWSTV,135a,Bekanntgabe von Daten an das Bundesamt für Statistik,Communication de données à l’Office fédéral de la statistique,Comunicazione di dati all’Ufficio federale di statistica
+MWSTV,136,Bekanntgabe von Daten an das BAZG,Communication de données à l’OFDF,Comunicazione di dati all’UDSC
+MWSTV,137,"Aufbewahrungsdauer, Vernichtung und Archivierung der Daten","Durée de conservation, destruction et archivage des données","Durata di conservazione, distruzione e archiviazione dei dati"
+MWSTV,138,Auswertung des Internetangebots der ESTV,Exploitation du site Internet de l’AFC,Valutazione dell’offerta Internet dell’AFC
+MWSTV,140,Kontrolle,Contrôle,Controllo
+MWSTV,140a,Vernichtungskosten,Coûts liés à la destruction de biens,Spese per la distruzione
+MWSTV,141,Beschwerdeverfahren,Procédure de recours,Procedura di ricorso
+MWSTV,142,Betreibungskosten,Frais de poursuite,Spese d’esecuzione
+MWSTV,143,Anspruchsberechtigung für die Steuerentlastung,Droit au dégrèvement de l’impôt,Diritto allo sgravio dall’imposta
+MWSTV,144,Steuerbefreiung,Exonération de l’impôt,Esenzione fiscale
+MWSTV,145,Voraussetzungen für die Steuerbefreiung,Conditions de l’exonération de l’impôt,Condizioni per l’esenzione fiscale
+MWSTV,146,Steuerrückerstattung,Remboursement de l’impôt,Restituzione dell’imposta
+MWSTV,147,Aufbewahrungspflicht,Obligation de conserver les documents,Obbligo di conservare i documenti
+MWSTV,148,Vorsteuerabzug,Déduction de l’impôt préalable,Deduzione dell’imposta precedente
+MWSTV,149,Steuernachbezug und Widerhandlungen,Perception ultérieure de l’impôt et infractions,Riscossione successiva dell’imposta e infrazioni
+MWSTV,150,Freiwillige Versteuerung von ausgenommenen Leistungen,Imposition volontaire des prestations exclues du champ de l’impôt,Imposizione volontaria di prestazioni escluse dall’imposta
+MWSTV,151,Anspruchsberechtigte,Ayants droit,Aventi diritto
+MWSTV,152,Gegenrecht,Réciprocité,Reciprocità
+MWSTV,153,Umfang der Steuervergütung,Étendue du remboursement de l’impôt,Entità del rimborso dell’imposta
+MWSTV,154,Vergütungsperiode,Période sur laquelle porte le remboursement,Periodo di rimborso
+MWSTV,155,Verfahren,Procédure,Procedura
+MWSTV,156,Vergütungszins,Intérêt rémunératoire,Interesse rimuneratorio
+MWSTV,157,Stellung,Position,Statuto
+MWSTV,158,Zusammensetzung des Konsultativgremiums,Composition de l’organe consultatif,Composizione dell’organo consultivo
+MWSTV,159,Arbeitsweise und Sekretariat,Fonctionnement et secrétariat,Metodo di lavoro e segretariato
+MWSTV,160,Stellungnahmen und Empfehlungen,Avis et recommandations,Pareri e raccomandazioni
+MWSTV,161,Entscheidkompetenz,Compétence décisionnelle,Potere decisionale
+MWSTV,162,Information der Öffentlichkeit,Information du public,Informazione del pubblico
+MWSTV,164,Subsidiäre Haftung bei der Zession,Responsabilité subsidiaire en cas de cession,Responsabilità sussidiaria in caso di cessione
+MWSTV,165,Einlageentsteuerung,Dégrèvement ultérieur de l’impôt préalable,Sgravio fiscale successivo
+MWSTV,166,Wahlmöglichkeiten,Possibilités de choix,Possibilità di scelta
+MWSTV,166a,Übergangsbestimmung zur Änderung vom 18. Oktober 2017,Disposition transitoire relative à la modification du 18 octobre 2017,Disposizione transitoria della modifica del 18 ottobre 2017
+MWSTV,166b,Übergangsbestimmung zur Änderung vom 15. August 2018,Disposition transitoire relative à la modification du 15 août 2018,Disposizione transitoria della modifica del 15 agosto 2018
+MWSTV,166c,Übergangsbestimmungen zur Änderung vom 16. Juni 2023,Dispositions transitoires relatives à la modification du 16 juin 2023,Disposizioni transitorie della modifica del 16 giugno 2023
+MWSTV,166d,Übergangsbestimmung zur Änderung vom 21. August 2024,Disposition transitoire relative à la modification du 21 août 2024,Disposizione transitoria della modifica del 21 agosto 2024
+MWSTV,166e,Übergangsbestimmung zur Änderung vom 21. August 2024,Disposition transitoire relative à la modification du 21 août 2024,Disposizione transitoria della modifica del 21 agosto 2024

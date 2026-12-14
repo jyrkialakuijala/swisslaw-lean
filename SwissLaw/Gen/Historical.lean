@@ -6,6 +6,7 @@ import SwissLaw.Gen.Historical.KAG_20130601
 import SwissLaw.Gen.Historical.KAG_20140101
 import SwissLaw.Gen.Historical.KKV_FINMA_20150101
 import SwissLaw.Gen.Historical.KKV_FINMA_20210101
+import SwissLaw.Gen.Historical.MWSTG_1999_20080101
 
 /-!
 # Citations of earlier versions and of repealed acts
@@ -46,7 +47,8 @@ def cites : List (String × Act × String × String) := [
   ("ABV-FINMA 1/1/c", SwissLaw.Gen.Historical.BankV_1972_20130101.BankV_1972.act, "2a", ""),
   ("ABV-FINMA 14/c", SwissLaw.Gen.Historical.BankV_1972_20130101.BankV_1972.act, "5", "2"),
   ("AOV 14/3", SwissLaw.Gen.Historical.KAG_20130301.KAG.act, "3", "2/c"),
-  ("AOV 16", SwissLaw.Gen.Historical.KAG_20130301.KAG.act, "3", "2/c")
+  ("AOV 16", SwissLaw.Gen.Historical.KAG_20130301.KAG.act, "3", "2/c"),
+  ("MWSTV 165/b", SwissLaw.Gen.Historical.MWSTG_1999_20080101.MWSTG_1999.act, "9", "2")
 ]
 
 /-- The citations that do not name a provision in force in the text they name: exactly these. -/

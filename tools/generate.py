@@ -230,9 +230,32 @@ def walk(elem, art, path, intro=""):
             walk(c, art, path, intro)
 
 
+# «Abs. 2 Bst. a, c, d und f treten am 1. Jan. 2027 in Kraft» (MWSTV Art. 123): letters printed as
+# «…» until then, not yet in force rather than repealed.
+LATER_IN_FORCE = re.compile(r"Abs\.\s*(\d+[a-z]*)\s+Bst\.\s*([a-z](?:\s*,\s*[a-z])*(?:\s+und\s+[a-z])?)"
+                            r"\s+treten am (\d{1,2})\.\s*([A-Za-zä]+)\.?\s+(\d{4}) in Kraft")
+NOTE_MONTHS = {"Jan": 1, "Febr": 2, "Feb": 2, "März": 3, "April": 4, "Mai": 5, "Juni": 6, "Juli": 7, "Aug": 8,
+               "Sept": 9, "Okt": 10, "Nov": 11, "Dez": 12}
+
+
+def mark_later_in_force(e, art, version):
+    num = e.find(A + "num")
+    if num is None or not version:
+        return
+    notes = " ".join(norm_space("".join(n.itertext())) for n in num.iter(A + "authorialNote"))
+    for m in LATER_IN_FORCE.finditer(notes):
+        month = NOTE_MONTHS.get(m.group(4))
+        if month is None or f"{int(m.group(5)):04d}-{month:02d}-{int(m.group(3)):02d}" <= version:
+            continue
+        later = {f"{m.group(1)}/{x}" for x in re.findall(r"[a-z]", re.sub(r"\bund\b", ",", m.group(2)))}
+        art.subs = [(p, "notYetInForce" if p in later and st == "repealed" else st) for p, st in art.subs]
+
+
 def parse_act(path):
     root = ET.parse(path).getroot()
     body = root.find(f".//{A}body")
+    applies = root.find(f".//{A}FRBRdate[@name='jolux:dateApplicability']")
+    version = applies.get("date") if applies is not None else ""
     arts = []
     for e in body.iter(A + "article"):
         ids = article_ids(e)
@@ -250,8 +273,16 @@ def parse_act(path):
         sub = e.find(A + "subheading")
         if sub is not None:
             art.basis = norm_space("".join(text_without_notes(sub)))
+        mark_later_in_force(e, art, version)
         if body_text(e, skip_struct=False) in REPEALED or len(ids) > 1:
             art.status = "repealed"
+            # A bare note «Tritt zu einem späteren Zeitpunkt in Kraft» (MWSTV Art. 76): enacted, never
+            # put into force; no repeal.
+            num = e.find(A + "num")
+            note = "" if num is None else norm_space(" ".join(
+                "".join(n.itertext()) for n in num.iter(A + "authorialNote")))
+            if len(ids) == 1 and re.fullmatch(r"Tritt zu einem späteren Zeitpunkt in Kraft\.?", note):
+                art.status = "notYetInForce"
         arts.append(art)
         for extra in ids[1:]:    # the rest of a repealed range «Art. 3–6»
             more = Article(extra)
@@ -520,7 +551,17 @@ class Parser:
         join = (lambda z: f"{prefix}/{z}") if prefix else (lambda z: z)
 
         def one():
-            z = join(self.take()[1])
+            n = self.take()[1]
+            known = None if prefix else self.paths_of(art)
+            if known and n not in known and "Z" + n in known:
+                # The numbered points of BV Art. 196 and 197 are «Z14», with paragraphs «Z14/1»:
+                # «Artikel 196 Ziffer 14 Absatz 1 Bundesverfassung» (MWSTG Art. 25 Abs. 4).
+                z = "Z" + n
+                if self.peek()[0] == "abs" and self.peek(1)[0] == "num":
+                    self.take()
+                    z = f"{z}/{self.take()[1]}"
+            else:
+                z = join(n)
             if self.peek()[0] == "bst":      # «Ziffer 1bis Buchstabe b»
                 self.take()
                 self.letters(art, z)
@@ -533,7 +574,7 @@ class Parser:
                 # «Artikel 165 Ziffer 1, 166 und 167»: at article level a number the
                 # article has no Ziffer of is the next article, as for paragraphs.
                 known = self.paths_of(art)
-                if known is None or self.peek(1)[1] not in known:
+                if known is None or (self.peek(1)[1] not in known and "Z" + self.peek(1)[1] not in known):
                     break
             self.take()
             one()
@@ -554,27 +595,37 @@ class Parser:
 # An act named by its abbreviation (two capitals: OR, ZGB, SchKG, BankG, FINMAG,
 # GwV-FINMA) or by a name of the usual forms.
 ACT_NAME = (r"(?:[A-ZÄÖÜ][A-Za-zÄÖÜäöü]*[A-Z][A-Za-z]*(?:-[A-Z]+)?"
-            r"|[A-ZÄÖÜ][a-zäöüß]*(?:gesetz|gesetzes|gesetzbuch|gesetzbuches|gesetzbuchs|recht|rechts|rechtes"
-            r"|verordnung|ordnung|abkommen|übereinkommen|vertrag|vertrages|beschluss|beschlusses|reglement|reglements))\b")
+            # «Arzneimittel-Bewilligungsverordnung» (MWSTV Art. 49 Bst. d): a hyphenated compound.
+            r"|[A-ZÄÖÜ][a-zäöüß]*(?:-[A-ZÄÖÜ][a-zäöüß]*)*(?:gesetz|gesetzes|gesetzbuch|gesetzbuches|gesetzbuchs|recht|rechts|rechtes"
+            r"|verordnung|ordnung|abkommen|übereinkommen|vertrag|vertrages|beschluss|beschlusses|reglement|reglements"
+            r"|verfassung))\b")
 # Words that name an act on their own: «des Gesetzes», «der Richtlinie 2014/65/EU».
 ACT_WORD = (r"(?:Gesetz|Gesetzes|Rechts|Schlusstitels|Übergangsbestimmungen|Reglement|Reglements|Vertrag|Vertrages|Abkommen|Abkommens|Übereinkommens"
             r"|Beschluss|Beschlusses|Richtlinie|Verfassung|Bundesverfassung|Statuten|Konkordat|Konkordats"
             r"|[A-ZÄÖÜ][a-zäöüß]*(?:abkommens|übereinkommens|verfassung|richtlinie))\b")
-# After the citation, the act it belongs to: «des Bankengesetzes», «der FINMA-Verordnung», «BankG».
+# After the citation, the act it belongs to: «des Bankengesetzes», «der FINMA-Verordnung», «BankG»,
+# «Bundesverfassung» (MWSTG Art. 25 Abs. 4: «Artikel 196 Ziffer 14 Absatz 1 Bundesverfassung»; the
+# parser stops after «Ziffer 14», so a paragraph may stand before the act).
 # An article, paragraph or other word after «des/der» is no act: «Artikel 68 Absatz 1 der
 # Positionsklasse Banken».
-OTHER_ACT = re.compile(r"^\s*,?\s*(?:(?:des|der|vom|im|in der|in dem|gemäss dem|gemäss der)\s+(?!vorliegenden)"
+OTHER_ACT = re.compile(r"^\s*,?\s*(?:(?:Absatz|Abs\.)\s+\d+[a-z]*\s+)?(?:(?:des|der|vom|im|in der|in dem|gemäss dem|gemäss der)\s+(?!vorliegenden)"
                        r"(?:(?:[a-zäöü]+|Schweizerischen)\s+)?(?:[A-ZÄÖÜ][a-zäöüß]*-\s+(?:und|oder)\s+)?"
                        r"(?=" + ACT_NAME + "|" + ACT_WORD + r")"
+                       # «… mit Ausnahme der Artikel 63 … sowie 77 Absatz 4 das VStrR anwendbar» (MWSTG
+                       # Art. 103 Abs. 1): the act in the nominative; an authority is no act.
+                       r"|das\s+(?!(?:FINMA|SNB|MROS|EFD|EBK|UEK|ESTV|EFK|WEKO|SECO|EDA|EJPD|BJ|BAZG|OAK)\b)(?=" + ACT_NAME + r")"
                        r"|(?=" + ACT_NAME + r"))")
 # «… des neuen Rechts» in a transitional provision: the citing act as amended.
 SAME_ACT = re.compile(r"^\s*,?\s*(?:dieses|dieser|des vorliegenden|der vorliegenden|des neuen Rechts)\b")
 # «Im Sinne des Bankengesetzes gelten:»: the act stands at the end of the introduction. An act
 # cited in the middle («… und Artikel 4 der Verordnung vom 13. November 1985 … können im Rahmen
 # der Anrechenbarkeit nach Artikel 61 berücksichtigt werden, wenn:») does not name the items' act.
-INTRO_NAMES_ACT = re.compile(r"(?:des|der|im|nach dem|gemäss dem)\s+" + ACT_NAME + r"(?:(?!Artikel|Art\.)[^:])*:?\s*$")
 # Authorities written in capitals are no acts: «die Aufsichtstätigkeit der FINMA (Art. 7–23)».
-AUTHORITY = r"(?!(?:FINMA|SNB|MROS|EFD|EBK|UEK|ESTV|EFK|WEKO|SECO|EDA|EJPD|BJ|fedpol|OAK)\b(?!-))"
+AUTHORITY = r"(?!(?:FINMA|SNB|MROS|EFD|EBK|UEK|ESTV|BAZG|EFK|WEKO|SECO|EDA|EJPD|BJ|fedpol|OAK)\b(?!-))"
+# «… muss die steuerpflichtige Person für die Abrechnung mit der ESTV die folgenden Werte …
+# festhalten:» (MWSTV Art. 127 Abs. 1): an authority names no act.
+INTRO_NAMES_ACT = re.compile(r"(?:des|der|im|nach dem|gemäss dem)\s+" + AUTHORITY + ACT_NAME
+                             + r"(?:(?!Artikel|Art\.)[^:])*:?\s*$")
 # A finite verb in between ends the act's phrase: «Banken nach FINIG können … (Art. 14 Abs. 1)».
 FINITE = r"\b(?:kann|können|muss|müssen|ist|sind|wird|werden|hat|haben|gilt|gelten|darf|dürfen|soll|sollen)\b"
 PAREN_AFTER_ACT = re.compile(r"(?<![\wÄÖÜäöü-])" + AUTHORITY + ACT_NAME + r"(?:(?!" + FINITE + r")[^;]){0,160}\($")
@@ -671,6 +722,11 @@ def resolve(arts, target, sub):
     return i, (paths.index(sub) if sub in paths else len(paths))
 
 
+def fault_of(status):
+    """`Status.fault`: citing a provision not in force."""
+    return "notYetInForce" if status == "notYetInForce" else "repealed"
+
+
 def check(arts, ai, si, target, sub):
     """Python mirror of `Ref.check`, for the expected fault list."""
     if ai >= len(arts) or arts[ai].id != target:
@@ -679,10 +735,12 @@ def check(arts, ai, si, target, sub):
     if si is None:
         if sub:
             return "noSubdivision"
-        return None if a.status == "inForce" else "repealed"
+        return None if a.status == "inForce" else fault_of(a.status)
     if si >= len(a.subs) or a.subs[si][0] != sub:
         return "noSubdivision"
-    return None if (a.status == "inForce" and a.subs[si][1] == "inForce") else "repealed"
+    if a.status == "inForce" and a.subs[si][1] == "inForce":
+        return None
+    return fault_of(a.subs[si][1] if a.status == "inForce" else a.status)
 
 
 # ---------------------------------------------------------------------------

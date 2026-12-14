@@ -601,11 +601,11 @@ def BV : List ArticleNorms := [
       { path := "3/c", kind := .permission, quote := "den Vorschriften über den Vollzug gemäss Artikel 128 Absatz 4 erster Satz;", modelled := false, models := [] },
       { path := "3/d", kind := .permission, quote := "den Ausnahmen von der Steuerharmonisierung gemäss Artikel 129 Absatz 2 zweiter Satz.", modelled := false, models := [] }] },
   { art := "130", norms := [
-      { path := "1", kind := .permission, quote := "Der Bund kann auf Lieferungen von Gegenständen und auf Dienstleistungen einschliesslich Eigenverbrauch sowie auf Einfuhren eine Mehrwertsteuer mit einem Normalsatz von höchstens 6,5 Prozent und einem …", modelled := true, models := ["SwissLaw.BV.Competences"] },
-      { path := "2", kind := .power, quote := "Das Gesetz kann für die Besteuerung der Beherbergungsleistungen einen Satz zwischen dem reduzierten Satz und dem Normalsatz festlegen.", modelled := false, models := [] },
-      { path := "3", kind := .permission, quote := "Ist wegen der Entwicklung des Altersaufbaus die Finanzierung der Alters-, Hinterlassenen- und Invalidenversicherung nicht mehr gewährleistet, so kann in der Form eines Bundesgesetzes der Normalsatz …", modelled := false, models := [] },
-      { path := "3bis", kind := .effect, quote := "Zur Finanzierung der Eisenbahninfrastruktur werden die Sätze um 0,1 Prozentpunkte erhöht.", modelled := false, models := [] },
-      { path := "3ter", kind := .effect, quote := "Zur Sicherung der Finanzierung der Alters- und Hinterlassenenversicherung erhöht der Bundesrat den Normalsatz um 0,4 Prozentpunkte, den reduzierten Satz und den Sondersatz für Beherbergungsleistungen …", modelled := false, models := [] },
+      { path := "1", kind := .permission, quote := "Der Bund kann auf Lieferungen von Gegenständen und auf Dienstleistungen einschliesslich Eigenverbrauch sowie auf Einfuhren eine Mehrwertsteuer mit einem Normalsatz von höchstens 6,5 Prozent und einem …", modelled := true, models := ["SwissLaw.BV.Competences", "SwissLaw.VAT.Basics"] },
+      { path := "2", kind := .power, quote := "Das Gesetz kann für die Besteuerung der Beherbergungsleistungen einen Satz zwischen dem reduzierten Satz und dem Normalsatz festlegen.", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "3", kind := .permission, quote := "Ist wegen der Entwicklung des Altersaufbaus die Finanzierung der Alters-, Hinterlassenen- und Invalidenversicherung nicht mehr gewährleistet, so kann in der Form eines Bundesgesetzes der Normalsatz …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "3bis", kind := .effect, quote := "Zur Finanzierung der Eisenbahninfrastruktur werden die Sätze um 0,1 Prozentpunkte erhöht.", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "3ter", kind := .effect, quote := "Zur Sicherung der Finanzierung der Alters- und Hinterlassenenversicherung erhöht der Bundesrat den Normalsatz um 0,4 Prozentpunkte, den reduzierten Satz und den Sondersatz für Beherbergungsleistungen …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
       { path := "3quater", kind := .effect, quote := "Der Ertrag aus der Erhöhung nach Absatz 3ter wird vollumfänglich dem Ausgleichsfonds der Alters- und Hinterlassenenversicherung zugewiesen.", modelled := false, models := [] },
       { path := "4", kind := .effect, quote := "5 Prozent des nicht zweckgebundenen Ertrags werden für die Prämienverbilligung in der Krankenversicherung zu Gunsten unterer Einkommensschichten verwendet, sofern nicht durch Gesetz eine andere …", modelled := false, models := [] }] },
   { art := "131", norms := [
@@ -778,11 +778,11 @@ def BV : List ArticleNorms := [
       { path := "Z9/2", kind := .effect, quote := "Der Bundesfeiertag wird der Zahl der Feiertage nach Artikel 18 Absatz 2 des Arbeitsgesetzes vom 13. März 1964 nicht angerechnet.", modelled := false, models := [] },
       { path := "Z11", kind := .procedure, quote := "Versicherte, die zur Eintrittsgeneration gehören und deswegen nicht über die volle Beitragszeit verfügen, sollen je nach Höhe ihres Einkommens innert 10 bis 20 Jahren nach Inkrafttreten des Gesetzes …", modelled := false, models := [] },
       { path := "Z13", kind := .effect, quote := "Die Befugnis zur Erhebung der direkten Bundessteuer ist bis Ende 2035 befristet.", modelled := true, models := ["SwissLaw.BV.Transitional"] },
-      { path := "Z14", kind := .effect, quote := "", modelled := true, models := ["SwissLaw.BV.Transitional"] },
-      { path := "Z14/1", kind := .effect, quote := "Die Befugnis zur Erhebung der Mehrwertsteuer ist bis Ende 2035 befristet.", modelled := true, models := ["SwissLaw.BV.Transitional"] },
+      { path := "Z14", kind := .effect, quote := "", modelled := true, models := ["SwissLaw.BV.Transitional", "SwissLaw.VAT.Basics"] },
+      { path := "Z14/1", kind := .effect, quote := "Die Befugnis zur Erhebung der Mehrwertsteuer ist bis Ende 2035 befristet.", modelled := true, models := ["SwissLaw.BV.Transitional", "SwissLaw.VAT.Basics"] },
       { path := "Z14/2", kind := .effect, quote := "Zur Sicherung der Finanzierung der Invalidenversicherung hebt der Bundesrat die Mehrwertsteuersätze vom 1. Januar 2011 bis 31. Dezember 2017 wie folgt an: …", modelled := false, models := [] },
       { path := "Z14/3", kind := .effect, quote := "Der Ertrag aus der Anhebung nach Absatz 2 wird vollumfänglich dem Ausgleichsfonds der Invalidenversicherung zugewiesen.", modelled := false, models := [] },
-      { path := "Z14/4", kind := .procedure, quote := "Zur Sicherung der Finanzierung der Eisenbahninfrastruktur hebt der Bundesrat die Steuersätze nach Artikel 25 des Mehrwertsteuergesetzes vom 12. Juni 2009 ab 1. Januar 2018 um 0,1 Prozentpunkt an, im …", modelled := false, models := [] },
+      { path := "Z14/4", kind := .procedure, quote := "Zur Sicherung der Finanzierung der Eisenbahninfrastruktur hebt der Bundesrat die Steuersätze nach Artikel 25 des Mehrwertsteuergesetzes vom 12. Juni 2009 ab 1. Januar 2018 um 0,1 Prozentpunkt an, im …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
       { path := "Z14/5", kind := .effect, quote := "Der Ertrag aus der Anhebung nach Absatz 4 wird vollumfänglich dem Fonds nach Artikel 87a zugewiesen.", modelled := false, models := [] }] },
   { art := "197", norms := [
       { path := "Z1", kind := .effect, quote := "", modelled := false, models := [] },
@@ -848,8 +848,8 @@ def BV : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem BV_covers : covers BV.act BV = true := by decide +kernel
 
-/-- 291 of the 669 entries are read by a formal model. -/
-theorem BV_modelled : modelledCount BV = 291 ∧ normCount BV = 669 := by decide +kernel
+/-- 296 of the 669 entries are read by a formal model. -/
+theorem BV_modelled : modelledCount BV = 296 ∧ normCount BV = 669 := by decide +kernel
 
 /-- The rules of the FINMAG articles the meaning layer cites. -/
 def FINMAG : List ArticleNorms := [
@@ -4864,5 +4864,276 @@ def StGBOverrides : List Override := [
 
 /-- The overrides of the StGB whose target is not a provision in force: exactly these. -/
 theorem StGB_overrides : badOverrides StGB.act StGBOverrides = [] := by decide +kernel
+
+/-- The rules of the MWSTG articles the meaning layer cites. -/
+def MWSTG : List ArticleNorms := [
+  { art := "10", norms := [
+      { path := "1", kind := .effect, quote := "Steuerpflichtig ist, wer unabhängig von Rechtsform, Zweck und Gewinnabsicht ein Unternehmen betreibt und:", modelled := false, models := [] },
+      { path := "1/a", kind := .effect, quote := "mit diesem Unternehmen Leistungen im Inland erbringt; oder", modelled := false, models := [] },
+      { path := "1/b", kind := .effect, quote := "Sitz, Wohnsitz oder Betriebsstätte im Inland hat.", modelled := false, models := [] },
+      { path := "1bis", kind := .effect, quote := "Ein Unternehmen betreibt, wer:", modelled := false, models := [] },
+      { path := "1bis/a", kind := .effect, quote := "eine auf die nachhaltige Erzielung von Einnahmen aus Leistungen ausgerichtete berufliche oder gewerbliche Tätigkeit selbstständig ausübt, unabhängig von der Höhe des Zuflusses von Mitteln, die nach …", modelled := false, models := [] },
+      { path := "1bis/b", kind := .effect, quote := "unter eigenem Namen nach aussen auftritt.", modelled := false, models := [] },
+      { path := "1ter", kind := .effect, quote := "Das Erwerben, Halten und Veräussern von Beteiligungen nach Artikel 29 Absätze 2 und 3 stellt eine unternehmerische Tätigkeit dar.", modelled := false, models := [] },
+      { path := "2", kind := .exemption, quote := "Von der Steuerpflicht ist befreit, wer:", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/a", kind := .exemption, quote := "innerhalb eines Jahres im In- und Ausland weniger als 100 000 Franken Umsatz aus Leistungen erzielt, die nicht nach Artikel 21 Absatz 2 von der Steuer ausgenommen sind;", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/b", kind := .exemption, quote := "ein Unternehmen mit Sitz, Wohnsitz oder Betriebsstätte im Ausland betreibt, das im Inland, unabhängig vom Umsatz, ausschliesslich eine oder mehrere der folgenden Leistungsarten erbringt:", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/b/1", kind := .exemption, quote := "von der Steuer befreite Leistungen,", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/b/1bis", kind := .exemption, quote := "von der Steuer ausgenommene Leistungen,", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/b/2", kind := .exemption, quote := "Dienstleistungen, deren Ort sich nach Artikel 8 Absatz 1 im Inland befindet; nicht von der Steuerpflicht befreit ist jedoch, wer Telekommunikations- oder elektronische Dienstleistungen an nicht …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/b/3", kind := .exemption, quote := "Lieferung von Elektrizität in Leitungen, Gas über das Erdgasverteilnetz und Fernwärme an steuerpflichtige Personen im Inland;", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/c", kind := .exemption, quote := "als nicht gewinnstrebiger, ehrenamtlich geführter Sport- oder Kulturverein oder als gemeinnützige Organisation innerhalb eines Jahres im In- und Ausland weniger als 250 000 Franken Umsatz aus …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/d", kind := .exemption, quote := "ein Unternehmen mit Sitz, Wohnsitz oder Betriebsstätte im Inland betreibt, das im Inland ausschliesslich von der Steuer ausgenommene Leistungen erbringt.", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2bis", kind := .effect, quote := "Der Umsatz berechnet sich nach den vereinbarten Entgelten ohne die Steuer.", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "3", kind := .effect, quote := "Der Sitz im Inland sowie alle inländischen Betriebsstätten bilden zusammen ein Steuersubjekt.", modelled := false, models := [] }] },
+  { art := "11", norms := [
+      { path := "1", kind := .exemption, quote := "Wer ein Unternehmen betreibt und nach Artikel 10 Absatz 2 oder 12 Absatz 3 von der Steuerpflicht befreit ist, hat das Recht, auf die Befreiung von der Steuerpflicht zu verzichten.", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2", kind := .duty, quote := "Auf die Befreiung von der Steuerpflicht muss mindestens während einer Steuerperiode verzichtet werden.", modelled := false, models := [] }] },
+  { art := "12", norms := [
+      { path := "1", kind := .effect, quote := "Steuersubjekte der Gemeinwesen sind die autonomen Dienststellen von Bund, Kantonen und Gemeinden und die übrigen Einrichtungen des öffentlichen Rechts.", modelled := false, models := [] },
+      { path := "2", kind := .duty, quote := "Dienststellen können sich zu einem einzigen Steuersubjekt zusammenschliessen. Der Zusammenschluss kann auf den Beginn jeder Steuerperiode gewählt werden. Er muss während mindestens einer …", modelled := false, models := [] },
+      { path := "3", kind := .exemption, quote := "Ein Steuersubjekt eines Gemeinwesens ist von der Steuerpflicht befreit, solange weniger als 100 000 Franken Umsatz pro Jahr aus steuerbaren Leistungen an Nichtgemeinwesen stammen. Der Umsatz bemisst …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "4", kind := .power, quote := "Der Bundesrat bestimmt, welche Leistungen von Gemeinwesen als unternehmerisch und damit steuerbar gelten.", modelled := false, models := [] }] },
+  { art := "21", norms := [
+      { path := "1", kind := .exemption, quote := "Eine Leistung, die von der Steuer ausgenommen ist und für deren Versteuerung nicht nach Artikel 22 optiert wird, ist nicht steuerbar.", modelled := false, models := [] },
+      { path := "2", kind := .exemption, quote := "Von der Steuer ausgenommen sind:", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/1", kind := .exemption, quote := "die Beförderung von Briefen, die unter den reservierten Dienst nach Artikel 18 des Postgesetzes vom 17. Dezember 2010 fällt;", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/2", kind := .fiction, quote := "die Spitalbehandlung und die ärztliche Heilbehandlung in Spitälern im Bereich der Humanmedizin einschliesslich der damit eng verbundenen Leistungen, die von Spitälern, Zentren für ärztliche …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/3", kind := .fiction, quote := "die von Ärzten und Ärztinnen, Zahnärzten und Zahnärztinnen, Psychotherapeuten und Psychotherapeutinnen, Chiropraktoren und Chiropraktorinnen, Physiotherapeuten und Physiotherapeutinnen, Naturärzten …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/3bis", kind := .exemption, quote := "Leistungen der koordinierten Versorgung im Zusammenhang mit Heilbehandlungen;", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/4", kind := .exemption, quote := "die von Krankenpflegepersonen, Organisationen der Krankenpflege und der Hilfe zu Hause (Spitex) oder in Heimen erbrachten Pflegeleistungen, sofern sie ärztlich verordnet sind;", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/5", kind := .exemption, quote := "die Lieferung von menschlichen Organen durch medizinisch anerkannte Institutionen und Spitäler sowie von menschlichem Vollblut durch Inhaber und Inhaberinnen einer hiezu erforderlichen Bewilligung;", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/6", kind := .exemption, quote := "die Dienstleistungen von Gemeinschaften, deren Mitglieder Angehörige der in Ziffer 3 aufgeführten Berufe sind, soweit diese Dienstleistungen anteilsmässig zu Selbstkosten an die Mitglieder für die …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/7", kind := .exemption, quote := "die Beförderung von kranken oder verletzten Personen oder Personen mit Behinderungen in dafür besonders eingerichteten Transportmitteln;", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/8", kind := .exemption, quote := "Leistungen von Einrichtungen der Sozialhilfe und der sozialen Sicherheit, von Organisationen der Krankenpflege und der Hilfe zu Hause (Spitex) und von Alters-, Wohn- und Pflegeheimen;", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/9", kind := .exemption, quote := "die mit der Kinder- und Jugendbetreuung verbundenen Leistungen durch dafür eingerichtete Institutionen;", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/10", kind := .exemption, quote := "die mit der Kultur- und Bildungsförderung von Jugendlichen eng verbundenen Leistungen von gemeinnützigen Jugendaustauschorganisationen; Jugendliche im Sinne dieser Bestimmung sind Personen bis zum …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/11", kind := .exemption, quote := "die folgenden Leistungen im Bereich der Erziehung und Bildung:", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/11/a", kind := .exemption, quote := "die Leistungen im Bereich der Erziehung von Kindern und Jugendlichen, des Unterrichts, der Ausbildung, der Weiterbildung und der beruflichen Umschulung einschliesslich des von Privatlehrern und …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/11/b", kind := .exemption, quote := "Kurse, Vorträge und andere Veranstaltungen wissenschaftlicher oder bildender Art; die Referententätigkeit ist von der Steuer ausgenommen, unabhängig davon, ob das Honorar der unterrichtenden Person …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/11/c", kind := .exemption, quote := "im Bildungsbereich durchgeführte Prüfungen,", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/11/d", kind := .exemption, quote := "Organisationsdienstleistungen (mit Einschluss der damit zusammenhängenden Nebenleistungen) der Mitglieder einer Einrichtung, die von der Steuer ausgenommene Leistungen nach den Buchstaben a–c …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/11/e", kind := .exemption, quote := "Organisationsdienstleistungen (mit Einschluss der damit zusammenhängenden Nebenleistungen) an Dienststellen von Bund, Kantonen und Gemeinden, die von der Steuer ausgenommene Leistungen nach den …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/12", kind := .exemption, quote := "das Zurverfügungstellen von Personal durch nichtgewinnstrebige Einrichtungen für Zwecke der Krankenbehandlung, der Sozialhilfe und der sozialen Sicherheit, der Kinder- und Jugendbetreuung, der …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/13", kind := .exemption, quote := "die Leistungen, die nichtgewinnstrebige Einrichtungen mit politischer, gewerkschaftlicher, wirtschaftlicher, religiöser, patriotischer, weltanschaulicher, philanthropischer, ökologischer, …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/14", kind := .exemption, quote := "dem Publikum unmittelbar erbrachte oder, sofern nicht unmittelbar erbracht, von diesem unmittelbar wahrnehmbare kulturelle Dienstleistungen der nachstehend aufgeführten Arten:", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/14/a", kind := .exemption, quote := "Theater-, musikalische und choreographische Aufführungen sowie Filmvorführungen,", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/14/b", kind := .exemption, quote := "Darbietungen von Schauspielern und Schauspielerinnen, Musikern und Musikerinnen, Tänzern und Tänzerinnen und anderen ausübenden Künstlern und Künstlerinnen, Leistungen von Personen, die an solchen …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/14/c", kind := .exemption, quote := "Besuche von Museen, Galerien, Denkmälern, historischen Stätten sowie botanischen und zoologischen Gärten,", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/14/d", kind := .exemption, quote := "Dienstleistungen von Bibliotheken, Archiven und Dokumentationsstellen, namentlich die Einsichtgewährung in Text-, Ton- und Bildträger in ihren Räumlichkeiten; steuerbar ist jedoch die Lieferung von …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/14bis", kind := .exemption, quote := "für die Zulassung zur Teilnahme an kulturellen Anlässen verlangte Entgelte (z. B. Einschreibegebühren) samt den darin eingeschlossenen Nebenleistungen;", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/15", kind := .exemption, quote := "für sportliche Anlässe verlangte Entgelte einschliesslich derjenigen für die Zulassung zur Teilnahme an solchen Anlässen (z. B. Startgelder) samt den darin eingeschlossenen Nebenleistungen;", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/16", kind := .fiction, quote := "kulturelle Dienstleistungen, die Lieferung von Werken kultureller Natur durch deren Urheber und Urheberinnen wie Schriftsteller und Schriftstellerinnen, Komponisten und Komponistinnen, …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/17", kind := .exemption, quote := "die Leistungen bei Veranstaltungen wie Basaren, Flohmärkten und Tombolas von Einrichtungen, die von der Steuer ausgenommene Tätigkeiten auf dem Gebiet des nichtgewinnstrebigen Sports und …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/18", kind := .exemption, quote := "im Versicherungsbereich:", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/18/a", kind := .exemption, quote := "Versicherungs- und Rückversicherungsleistungen,", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/18/b", kind := .exemption, quote := "Sozialversicherungsleistungen,", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/18/c", kind := .exemption, quote := "Leistungen, die der beruflichen Aus- und Weiterbildung dienen,", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/18/d", kind := .exemption, quote := "Leistungen im Rahmen der Tätigkeit als Versicherungsvertreter oder Versicherungsvertreterin, als Versicherungsmakler oder Versicherungsmaklerin;", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/19", kind := .exemption, quote := "die folgenden Umsätze im Bereich des Geld- und Kapitalverkehrs:", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/19/a", kind := .exemption, quote := "die Gewährung und die Vermittlung von Krediten und die Verwaltung von Krediten durch die Kreditgeber und Kreditgeberinnen,", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/19/b", kind := .exemption, quote := "die Vermittlung und die Übernahme von Verbindlichkeiten, Bürgschaften und anderen Sicherheiten und Garantien sowie die Verwaltung von Kreditsicherheiten durch die Kreditgeber und Kreditgeberinnen,", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/19/c", kind := .exemption, quote := "die Umsätze, einschliesslich Vermittlung, im Einlagengeschäft und Kontokorrentverkehr, im Zahlungs- und Überweisungsverkehr, im Geschäft mit Geldforderungen, Checks und anderen Handelspapieren; …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/19/d", kind := .exemption, quote := "die Umsätze, einschliesslich Vermittlung, die sich auf gesetzliche Zahlungsmittel (in- und ausländische Valuten wie Devisen, Banknoten, Münzen) beziehen; steuerbar sind jedoch Sammlerstücke …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/19/e", kind := .exemption, quote := "die Umsätze (Kassa- und Termingeschäfte), einschliesslich Vermittlung, von Wertpapieren, Wertrechten und Derivaten sowie von Anteilen an Gesellschaften und anderen Vereinigungen; steuerbar sind …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/19/f", kind := .permission, quote := "dem Anbieten von Anteilen an kollektiven Kapitalanlagen gemäss Kollektivanlagengesetz vom 23. Juni 2006 (KAG) und die Verwaltung von kollektiven Kapitalanlagen nach dem KAG durch Personen, die diese …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/19/g", kind := .permission, quote := "das Anbieten von Anlagegruppen von Anlagestiftungen gemäss Bundesgesetz vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) und die Verwaltung von Anlagegruppen …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/20", kind := .exemption, quote := "die Übertragung und die Bestellung von dinglichen Rechten an Grundstücken sowie die Leistungen von Stockwerkeigentümergemeinschaften an die Stockwerkeigentümer und Stockwerkeigentümerinnen, soweit …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/21", kind := .exemption, quote := "die Überlassung von Grundstücken und Grundstücksteilen zum Gebrauch oder zur Nutzung; steuerbar sind jedoch:", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/21/a", kind := .exemption, quote := "die Vermietung von Wohn- und Schlafräumen zur Beherbergung von Gästen sowie die Vermietung von Sälen im Hotel- und Gastgewerbe,", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/21/b", kind := .exemption, quote := "die Vermietung von Campingplätzen,", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/21/c", kind := .exemption, quote := "die Vermietung von nicht im Gemeingebrauch stehenden Plätzen für das Abstellen von Fahrzeugen, ausser es handle sich um eine unselbstständige Nebenleistung zu einer von der Steuer ausgenommenen …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/21/d", kind := .exemption, quote := "die Vermietung und Verpachtung von fest eingebauten Vorrichtungen und Maschinen, die zu einer Betriebsanlage, nicht jedoch zu einer Sportanlage gehören,", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/21/e", kind := .exemption, quote := "die Vermietung von Schliessfächern,", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/21/f", kind := .exemption, quote := "die Vermietung von Messestandflächen und einzelner Räume in Messe- und Kongressgebäuden;", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/22", kind := .exemption, quote := "die Lieferung von im Inland gültigen Postwertzeichen und sonstigen amtlichen Wertzeichen höchstens zum aufgedruckten Wert;", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/23", kind := .exemption, quote := "die Umsätze bei Geldspielen, soweit die Bruttospielerträge der Spielbankenabgabe nach Artikel 119 des Geldspielgesetzes vom 29. September 2017 unterliegen oder der damit erzielte Reingewinn …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/24", kind := .exemption, quote := "die Lieferung gebrauchter beweglicher Gegenstände, die ausschliesslich zur Erbringung von nach diesem Artikel von der Steuer ausgenommenen Leistungen verwendet wurden;", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/26", kind := .exemption, quote := "die Veräusserung von im eigenen Betrieb gewonnenen Erzeugnissen der Landwirtschaft, der Forstwirtschaft sowie der Gärtnerei durch Landwirte und Landwirtinnen, Forstwirte und Forstwirtinnen oder …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/27", kind := .exemption, quote := "Bekanntmachungsleistungen, die gemeinnützige Organisationen zugunsten Dritter oder Dritte zugunsten gemeinnütziger Organisationen erbringen;", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/28", kind := .exemption, quote := "Leistungen:", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/28/a", kind := .exemption, quote := "zwischen den Organisationseinheiten des gleichen Gemeinwesens,", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/28/b", kind := .exemption, quote := "zwischen privat- oder öffentlich-rechtlichen Gesellschaften, an denen ausschliesslich Gemeinwesen beteiligt sind, und den an der Gesellschaft beteiligten Gemeinwesen und deren Organisationseinheiten,", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/28/c", kind := .exemption, quote := "zwischen Anstalten oder Stiftungen, deren Gründer oder Träger ausschliesslich Gemeinwesen sind, und diesen Gemeinwesen und deren Organisationseinheiten;", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/28bis", kind := .exemption, quote := "das Zurverfügungstellen von Personal durch Gemeinwesen an andere Gemeinwesen;", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/29", kind := .exemption, quote := "die Ausübung von Funktionen der Schiedsgerichtsbarkeit;", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/30", kind := .exemption, quote := "Leistungen zwischen Bildungs- und Forschungsinstitutionen, die an einer Bildungs- und Forschungskooperation beteiligt sind, sofern sie im Rahmen der Kooperation erfolgen, unabhängig davon, ob die …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/31", kind := .exemption, quote := "die durch Reisebüros weiterverkauften Reiseleistungen und die damit zusammenhängenden Dienstleistungen der Reisebüros.", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "3", kind := .exemption, quote := "Ob eine in Absatz 2 genannte Leistung von der Steuer ausgenommen ist, bestimmt sich unter Vorbehalt von Absatz 4 ausschliesslich nach deren Gehalt und unabhängig davon, wer die Leistung erbringt oder …", modelled := false, models := [] },
+      { path := "4", kind := .exemption, quote := "Ist eine Leistung in Absatz 2 entweder aufgrund von Eigenschaften des Leistungserbringers beziehungsweise der Leistungserbringerin oder des Leistungsempfängers beziehungsweise der …", modelled := false, models := [] },
+      { path := "5", kind := .power, quote := "Der Bundesrat bestimmt die von der Steuer ausgenommenen Leistungen näher; dabei beachtet er das Gebot der Wettbewerbsneutralität.", modelled := false, models := [] },
+      { path := "6", kind := .effect, quote := "Organisationseinheiten eines Gemeinwesens nach Absatz 2 Ziffer 28 sind dessen Dienststellen, dessen privat- und öffentlich-rechtliche Gesellschaften, sofern weder andere Gemeinwesen noch andere …", modelled := false, models := [] },
+      { path := "7", kind := .power, quote := "Der Bundesrat legt fest, welche Institutionen als Bildungs- und Forschungsinstitutionen nach Absatz 2 Ziffer 30 gelten.", modelled := false, models := [] }] },
+  { art := "23", norms := [
+      { path := "1", kind := .exemption, quote := "Ist eine Leistung nach diesem Artikel von der Steuer befreit, so ist auf dieser Leistung keine Inlandsteuer geschuldet.", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2", kind := .exemption, quote := "Von der Steuer sind befreit:", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/1", kind := .exemption, quote := "die Lieferung von Gegenständen mit Ausnahme der Überlassung zum Gebrauch oder zur Nutzung, die direkt ins Ausland befördert oder versendet werden;", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/2", kind := .exemption, quote := "die Überlassung zum Gebrauch oder zur Nutzung, namentlich die Vermietung und Vercharterung, von Gegenständen, sofern die Gegenstände vom Lieferungsempfänger oder von der Lieferungsempfängerin selbst …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/3", kind := .procedure, quote := "die Lieferung von Gegenständen, die im Rahmen eines Transitverfahrens (Art. 49 ZG), Zolllagerverfahrens (Art. 50–57 ZG), Zollverfahrens der vorübergehenden Verwendung (Art. 58 ZG) oder der aktiven …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/3bis", kind := .exemption, quote := "die Lieferung von Gegenständen, die wegen Einlagerung in einem Zollfreilager (Art. 62–66 ZG) nachweislich im Inland unter Zollüberwachung standen und diesen Zollstatus nicht rückwirkend verloren …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/4", kind := .exemption, quote := "das Verbringen oder Verbringenlassen von Gegenständen ins Ausland, das nicht im Zusammenhang mit einer Lieferung steht;", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/5", kind := .exemption, quote := "das mit der Einfuhr von Gegenständen im Zusammenhang stehende Befördern oder Versenden von Gegenständen und alle damit zusammenhängenden Leistungen bis zum Bestimmungsort, an den die Gegenstände im …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/6", kind := .exemption, quote := "das mit der Ausfuhr von Gegenständen des zollrechtlich freien Verkehrs im Zusammenhang stehende Befördern oder Versenden von Gegenständen und alle damit zusammenhängenden Leistungen;", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/7", kind := .exemption, quote := "Beförderungsleistungen und Nebentätigkeiten des Logistikgewerbes wie Beladen, Entladen, Umschlagen, Abfertigen oder Zwischenlagern:", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/7/a", kind := .exemption, quote := "bei denen der Ort der Dienstleistung nach Artikel 8 Absatz 1 im Inland liegt, die Dienstleistung selbst aber ausschliesslich im Ausland ausgeführt wird, oder", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/7/b", kind := .exemption, quote := "die im Zusammenhang mit Gegenständen unter Zollüberwachung erbracht werden;", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/8", kind := .exemption, quote := "die Lieferung von Luftfahrzeugen an Luftverkehrsunternehmen, die gewerbsmässige Luftfahrt im Beförderungs- oder Charterverkehr betreiben und deren Umsätze aus internationalen Flügen jene aus dem …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/9", kind := .exemption, quote := "die Dienstleistungen von ausdrücklich in fremdem Namen und für fremde Rechnung handelnden Vermittlern und Vermittlerinnen, wenn die vermittelte Leistung entweder nach diesem Artikel von der Steuer …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/10", kind := .exemption, quote := "in eigenem Namen erbrachte Dienstleistungen von Reisebüros und Organisatoren von Veranstaltungen, soweit sie Lieferungen und Dienstleistungen Dritter in Anspruch nehmen, die von diesen im Ausland …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/11", kind := .exemption, quote := "die Lieferung von Gegenständen nach Artikel 17 Absatz 1bis ZG an ins Ausland abfliegende oder aus dem Ausland ankommende Reisende;", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/12", kind := .exemption, quote := "die Umsätze, die mit Gold und Legierungen von Gold der folgenden Form erzielt werden:", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/12/a", kind := .exemption, quote := "staatlich geprägte Goldmünzen der Zolltarifnummern 7118.9010, 9705.3100 und 9705.3900,", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/12/b", kind := .exemption, quote := "gestanzten Plättchen, versehen mit der Angabe des Feingehalts und dem Stempelzeichen eines anerkannten Prüfer-Schmelzers oder einer in der Schweiz registrierten Verantwortlichkeitsmarke,", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/12/c", kind := .exemption, quote := "Gold in Form von Granalien mit einem Mindestfeingehalt von 995 Tausendsteln, die von einem anerkannten Prüfer-Schmelzer verpackt und versiegelt wurden,", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/12/d", kind := .exemption, quote := "Gold in Rohform oder in Form von Halbzeug, das zur Raffination oder Rückgewinnung bestimmt ist, sowie Gold in Form von Abfällen und Schrott,", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/12/e", kind := .exemption, quote := "Legierungen von Gold nach Buchstabe d, sofern sie zwei oder mehr Gewichtsprozent Gold oder, wenn Platin enthaltend, mehr Gold als Platin aufweisen;", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/13", kind := .exemption, quote := "die Lieferung von Gegenständen durch einen Verkäufer oder eine Verkäuferin, die mit Hilfe einer elektronischen Plattform ermöglicht wird, sofern die Person, die die Lieferung ermöglicht hat, nach …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "3", kind := .permission, quote := "Direkte Ausfuhr nach Absatz 2 Ziffer 1 liegt vor, wenn der Gegenstand der Lieferung ohne Ingebrauchnahme im Inland ins Ausland ausgeführt oder in ein offenes Zolllager oder Zollfreilager ausgeführt …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "4", kind := .power, quote := "Der Bundesrat kann zur Wahrung der Wettbewerbsneutralität Beförderungen im grenzüberschreitenden Luft-, Eisenbahn- und Busverkehr von der Steuer befreien.", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "5", kind := .exemption, quote := "Das Eidgenössische Finanzdepartement (EFD) regelt die Bedingungen, unter denen Inlandlieferungen zwecks Ausfuhr im Reiseverkehr von der Steuer befreit sind, und legt die hierfür erforderlichen …", modelled := true, models := ["SwissLaw.VAT.Basics"] }] },
+  { art := "25", norms := [
+      { path := "1", kind := .effect, quote := "Die Steuer beträgt 8,1 Prozent (Normalsatz); vorbehalten bleiben die Absätze 2 und 3.", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2", kind := .effect, quote := "Der reduzierte Steuersatz von 2,6 Prozent findet Anwendung:", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/a", kind := .effect, quote := "auf der Lieferung folgender Gegenstände:", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/a/1", kind := .effect, quote := "Wasser in Leitungen,", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/a/2", kind := .effect, quote := "Lebensmittel nach dem Lebensmittelgesetz vom 20. Juni 2014, mit Ausnahme alkoholischer Getränke,", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/a/3", kind := .effect, quote := "Vieh, Geflügel, Fische,", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/a/4", kind := .effect, quote := "Getreide,", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/a/5", kind := .effect, quote := "Sämereien, Setzknollen und -zwiebeln, lebende Pflanzen, Stecklinge, Pfropfreiser sowie Schnittblumen und Zweige, auch zu Arrangements, Sträussen, Kränzen und dergleichen veredelt; gesonderte …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/a/6", kind := .effect, quote := "Futtermittel, Silagesäuren, Streumittel für Tiere,", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/a/7", kind := .effect, quote := "Dünger, Pflanzenschutzmittel, Mulch und anderes pflanzliches Abdeckmaterial,", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/a/8", kind := .effect, quote := "Medikamente,", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/a/9", kind := .effect, quote := "Zeitungen, Zeitschriften, Bücher und andere Druckerzeugnisse ohne Reklamecharakter der vom Bundesrat zu bestimmenden Arten,", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/a/10", kind := .effect, quote := "Produkte für die Monatshygiene;", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/abis", kind := .effect, quote := "auf elektronische Zeitungen, Zeitschriften und Bücher ohne Reklamecharakter der vom Bundesrat zu bestimmenden Arten;", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/b", kind := .effect, quote := "auf den Dienstleistungen der Radio- und Fernsehgesellschaften, mit Ausnahme der Dienstleistungen mit gewerblichem Charakter;", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/c", kind := .effect, quote := "auf den Leistungen nach Artikel 21 Absatz 2 Ziffern 14–16;", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/d", kind := .effect, quote := "auf den Leistungen im Bereich der Landwirtschaft, die in einer mit der Urproduktion in unmittelbarem Zusammenhang stehenden Bearbeitung des Bodens oder Bearbeitung von mit dem Boden verbundenen …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "3", kind := .effect, quote := "Für Lebensmittel, die im Rahmen von gastgewerblichen Leistungen abgegeben werden, gilt der Normalsatz. Als gastgewerbliche Leistung gilt die Abgabe von Lebensmitteln, wenn die steuerpflichtige Person …", modelled := false, models := [] },
+      { path := "4", kind := .procedure, quote := "Die Steuer auf Beherbergungsleistungen beträgt 3,8 Prozent (Sondersatz). Der Sondersatz gilt bis zum 31. Dezember 2020 oder, sofern die Frist nach Artikel 196 Ziffer 14 Absatz 1 Bundesverfassung …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "5", kind := .power, quote := "Der Bundesrat bestimmt die in Absatz 2 bezeichneten Gegenstände und Dienstleistungen näher; dabei beachtet er das Gebot der Wettbewerbsneutralität.", modelled := false, models := [] }] },
+  { art := "34", norms := [
+      { path := "1", kind := .effect, quote := "Die Steuer wird je Steuerperiode erhoben.", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Als Steuerperiode gilt das Kalenderjahr.", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "3", kind := .procedure, quote := "Die ESTV gestattet der steuerpflichtigen Person auf Antrag, das Geschäftsjahr als Steuerperiode heranzuziehen.", modelled := false, models := [] }] },
+  { art := "35", norms := [
+      { path := "1", kind := .effect, quote := "Innerhalb der Steuerperiode erfolgt die Abrechnung der Steuer vierteljährlich. Bei der Abrechnung nach Saldosteuersätzen (Art. 37 Abs. 1 und 2) erfolgt die Abrechnung halbjährlich.", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "1bis", kind := .procedure, quote := "Auf Antrag der steuerpflichtigen Person erfolgt die Abrechnung:", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "1bis/a", kind := .procedure, quote := "bei regelmässigem Vorsteuerüberschuss: monatlich;", modelled := false, models := [] },
+      { path := "1bis/b", kind := .procedure, quote := "bei einem Umsatz von nicht mehr als 5 005 000 Franken pro Jahr aus steuerbaren Leistungen: jährlich.", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2", kind := .procedure, quote := "Auf Antrag gestattet die ESTV in begründeten Fällen andere Abrechnungsperioden und setzt die Bedingungen dafür fest.", modelled := false, models := [] }] },
+  { art := "37", norms := [
+      { path := "1", kind := .permission, quote := "Wer als steuerpflichtige Person jährlich nicht mehr als 5 024 000 Franken Umsatz aus steuerbaren Leistungen erzielt und im gleichen Zeitraum nicht mehr als 108 000 Franken Steuern, berechnet nach dem …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2", kind := .effect, quote := "Bei Anwendung der Saldosteuersatzmethode wird die Steuerforderung durch Multiplikation des Totals aller in einer Abrechnungsperiode erzielten steuerbaren Entgelte, einschliesslich Steuer, mit dem von …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "3", kind := .effect, quote := "Die Saldosteuersätze berücksichtigen die branchenübliche Vorsteuerquote. Sie werden von der ESTV nach Konsultation der betroffenen Branchenverbände festgelegt.", modelled := false, models := [] },
+      { path := "4", kind := .duty, quote := "Die Abrechnung nach der Saldosteuersatzmethode ist bei der ESTV zu beantragen und muss während mindestens einer Steuerperiode beibehalten werden. Entscheidet sich die steuerpflichtige Person für die …", modelled := false, models := [] },
+      { path := "5", kind := .power, quote := "Gemeinwesen und verwandte Einrichtungen, namentlich private Spitäler und Schulen oder konzessionierte Transportunternehmungen, sowie Vereine und Stiftungen können nach der Pauschalsteuersatzmethode …", modelled := false, models := [] }] },
+  { art := "42", norms := [
+      { path := "1", kind := .effect, quote := "Das Recht, eine Steuerforderung festzusetzen, verjährt fünf Jahre nach Ablauf der Steuerperiode, in der die Steuerforderung entstanden ist.", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2", kind := .duty, quote := "Die Verjährung wird durch eine auf Festsetzung oder Korrektur der Steuerforderung gerichtete empfangsbedürftige schriftliche Erklärung, eine Verfügung, einen Einspracheentscheid oder ein Urteil …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Wird die Verjährung durch die ESTV oder eine Rechtsmittelinstanz unterbrochen, so beginnt die Verjährungsfrist neu zu laufen. Sie beträgt neu zwei Jahre.", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "4", kind := .effect, quote := "Die Verjährung steht still, solange für die entsprechende Steuerperiode ein Steuerstrafverfahren nach diesem Gesetz durchgeführt wird und der zahlungspflichtigen Person dies mitgeteilt worden ist …", modelled := false, models := [] },
+      { path := "5", kind := .effect, quote := "Unterbrechung und Stillstand wirken gegenüber allen zahlungspflichtigen Personen.", modelled := false, models := [] },
+      { path := "6", kind := .effect, quote := "Das Recht, die Steuerforderung festzusetzen, verjährt in jedem Fall zehn Jahre nach Ablauf der Steuerperiode, in der die Steuerforderung entstanden ist.", modelled := true, models := ["SwissLaw.VAT.Basics"] }] },
+  { art := "45", norms := [
+      { path := "1", kind := .effect, quote := "Der Bezugsteuer unterliegen:", modelled := false, models := [] },
+      { path := "1/a", kind := .effect, quote := "Dienstleistungen, deren Ort sich nach Artikel 8 Absatz 1 im Inland befindet und die erbracht werden durch Unternehmen mit Sitz im Ausland, die nicht im Register der steuerpflichtigen Personen …", modelled := false, models := [] },
+      { path := "1/b", kind := .effect, quote := "die Einfuhr von Datenträgern ohne Marktwert mit den darin enthaltenen Dienstleistungen und Rechten (Art. 52 Abs. 2);", modelled := false, models := [] },
+      { path := "1/c", kind := .effect, quote := "die Lieferung von unbeweglichen Gegenständen im Inland, die nicht der Einfuhrsteuer unterliegt und die erbracht wird durch Unternehmen mit Sitz im Ausland, die nicht im Register der steuerpflichtigen …", modelled := false, models := [] },
+      { path := "1/d", kind := .effect, quote := "die Lieferung von Elektrizität in Leitungen, Gas über das Erdgasverteilnetz und Fernwärme durch Unternehmen mit Sitz im Ausland an steuerpflichtige Personen im Inland;", modelled := false, models := [] },
+      { path := "1/e", kind := .exemption, quote := "die Übertragung von Emissionsrechten, Zertifikaten und Bescheinigungen für Emissionsverminderungen, Herkunftsnachweisen für Elektrizität und ähnlichen Rechten, Bescheinigungen und Zertifikaten durch …", modelled := false, models := [] },
+      { path := "2", kind := .effect, quote := "Steuerpflichtig für Leistungen nach Absatz 1 ist deren Empfänger oder Empfängerin, sofern er oder sie:", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/a", kind := .effect, quote := "nach Artikel 10 steuerpflichtig ist; oder", modelled := true, models := ["SwissLaw.VAT.Basics"] },
+      { path := "2/b", kind := .effect, quote := "im Kalenderjahr solche Leistungen für mehr als 10 000 Franken bezieht.", modelled := true, models := ["SwissLaw.VAT.Basics"] }] },
+  { art := "45a", norms := [
+      { path := "", kind := .exemption, quote := "Nicht der Bezugsteuer unterliegen Leistungen, die nach Artikel 21 von der Inland-steuer ausgenommen oder nach Artikel 23 von der Inlandsteuer befreit sind.", modelled := true, models := ["SwissLaw.VAT.Basics"] }] }
+]
+
+/-- Every subdivision in force of these articles has exactly one entry. -/
+theorem MWSTG_covers : covers MWSTG.act MWSTG = true := by decide +kernel
+
+/-- 132 of the 168 entries are read by a formal model. -/
+theorem MWSTG_modelled : modelledCount MWSTG = 132 ∧ normCount MWSTG = 168 := by decide +kernel
+
+/-- Relations the MWSTG states between its provisions. -/
+def MWSTGOverrides : List Override := [
+  { site := "9", kind := .derogates, art := "3", path := "" },
+  { site := "9", kind := .derogates, art := "7", path := "" },
+  { site := "9", kind := .derogates, art := "8", path := "" },
+  { site := "10/2/a", kind := .excepts, art := "21", path := "2" },
+  { site := "10/2/c", kind := .excepts, art := "21", path := "2" },
+  { site := "21/1", kind := .excepts, art := "22", path := "" },
+  { site := "28/1", kind := .reserves, art := "29", path := "" },
+  { site := "28/1", kind := .reserves, art := "33", path := "" },
+  { site := "33/1", kind := .reserves, art := "18", path := "2" },
+  { site := "45/1/e", kind := .excepts, art := "21", path := "2/19/e" },
+  { site := "45a", kind := .excepts, art := "21", path := "" },
+  { site := "45a", kind := .excepts, art := "23", path := "" },
+  { site := "53/1/c", kind := .reserves, art := "54", path := "1/c" },
+  { site := "53/1/f", kind := .appliesByAnalogy, art := "59", path := "" },
+  { site := "53/1/i", kind := .reserves, art := "54", path := "1/d" },
+  { site := "53/1/k", kind := .reserves, art := "54", path := "1/e" },
+  { site := "53/1/l", kind := .reserves, art := "54", path := "1/f" },
+  { site := "54/2", kind := .reserves, art := "24", path := "" },
+  { site := "54/2", kind := .reserves, art := "18", path := "2/h" },
+  { site := "54/2", kind := .appliesByAnalogy, art := "41", path := "" },
+  { site := "62/2", kind := .appliesByAnalogy, art := "68", path := "" },
+  { site := "62/2", kind := .appliesByAnalogy, art := "70", path := "" },
+  { site := "62/2", kind := .appliesByAnalogy, art := "73", path := "" },
+  { site := "62/2", kind := .appliesByAnalogy, art := "75", path := "" },
+  { site := "62/2", kind := .appliesByAnalogy, art := "79", path := "" },
+  { site := "93/2", kind := .excepts, art := "22", path := "" },
+  { site := "112/1", kind := .reserves, art := "113", path := "" },
+  { site := "115/1", kind := .appliesByAnalogy, art := "112", path := "" },
+  { site := "115/1", kind := .appliesByAnalogy, art := "113", path := "" }
+]
+
+/-- The overrides of the MWSTG whose target is not a provision in force: exactly these. -/
+theorem MWSTG_overrides : badOverrides MWSTG.act MWSTGOverrides = [] := by decide +kernel
+
+/-- The rules of the MWSTV articles the meaning layer cites. -/
+def MWSTV : List ArticleNorms := [
+  { art := "65", norms := [
+      { path := "a", kind := .effect, quote := "nach dem effektiven Verwendungszweck;", modelled := true, models := ["SwissLaw.VAT.FinancialServices"] },
+      { path := "b", kind := .effect, quote := "anhand von Pauschalmethoden mit von der ESTV festgelegten Pauschalen;", modelled := true, models := ["SwissLaw.VAT.FinancialServices"] },
+      { path := "c", kind := .effect, quote := "gestützt auf eigene Berechnungen.", modelled := true, models := ["SwissLaw.VAT.FinancialServices"] }] },
+  { art := "66", norms := [
+      { path := "a", kind := .effect, quote := "Tätigkeiten von Banken;", modelled := true, models := ["SwissLaw.VAT.FinancialServices"] },
+      { path := "b", kind := .effect, quote := "die Tätigkeit von Versicherungsgesellschaften;", modelled := false, models := [] },
+      { path := "c", kind := .effect, quote := "Tätigkeiten von spezialfinanzierten Dienststellen von Gemeinwesen;", modelled := false, models := [] },
+      { path := "d", kind := .effect, quote := "die Gewährung von Krediten sowie für Zinseinnahmen und Einnahmen aus dem Handel mit Wertpapieren;", modelled := true, models := ["SwissLaw.VAT.FinancialServices"] },
+      { path := "e", kind := .effect, quote := "die Verwaltung von eigenen Immobilien, für deren Versteuerung nicht nach Artikel 22 MWSTG optiert wird;", modelled := false, models := [] },
+      { path := "f", kind := .effect, quote := "Transportunternehmen des öffentlichen Verkehrs.", modelled := false, models := [] }] }
+]
+
+/-- Every subdivision in force of these articles has exactly one entry. -/
+theorem MWSTV_covers : covers MWSTV.act MWSTV = true := by decide +kernel
+
+/-- 5 of the 9 entries are read by a formal model. -/
+theorem MWSTV_modelled : modelledCount MWSTV = 5 ∧ normCount MWSTV = 9 := by decide +kernel
+
+/-- Relations the MWSTV states between its provisions. -/
+def MWSTVOverrides : List Override := [
+  { site := "58", kind := .appliesByAnalogy, art := "45", path := "" },
+  { site := "79/3", kind := .appliesByAnalogy, art := "69", path := "1" },
+  { site := "79/3", kind := .appliesByAnalogy, art := "69", path := "3" },
+  { site := "79/3", kind := .appliesByAnalogy, art := "70", path := "" },
+  { site := "79/3", kind := .appliesByAnalogy, art := "71", path := "" },
+  { site := "81/4", kind := .appliesByAnalogy, art := "72", path := "1" },
+  { site := "81/4", kind := .appliesByAnalogy, art := "72", path := "3" },
+  { site := "81/4", kind := .appliesByAnalogy, art := "73", path := "" },
+  { site := "81/4", kind := .appliesByAnalogy, art := "74", path := "" },
+  { site := "95", kind := .excepts, art := "84", path := "" },
+  { site := "95", kind := .excepts, art := "86", path := "" },
+  { site := "95", kind := .excepts, art := "88", path := "" },
+  { site := "121", kind := .appliesByAnalogy, art := "118", path := "" },
+  { site := "121", kind := .appliesByAnalogy, art := "120", path := "" },
+  { site := "146/2", kind := .appliesByAnalogy, art := "145", path := "3" },
+  { site := "147", kind := .appliesByAnalogy, art := "122", path := "" },
+  { site := "167/1", kind := .excepts, art := "76", path := "" }
+]
+
+/-- The overrides of the MWSTV whose target is not a provision in force: exactly these. -/
+theorem MWSTV_overrides : badOverrides MWSTV.act MWSTVOverrides = ["167/1"] := by decide +kernel
 
 end SwissLaw.Gen.Norms

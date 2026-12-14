@@ -70,6 +70,16 @@
   "xmlSha256": "cb5b1f576e1d7bd29996c302d782784ffa824eb5628582839e38b02b425fc596"
  },
  {
+  "abbrev": "MWSTV",
+  "sr": "641.201",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/2009/828",
+  "version": "2027-01-01",
+  "language": "de",
+  "file": "SR-641.201-MWSTV-de-20270101.txt",
+  "sha256": "2a5146809176c528530894d11a997ff1521981cd05c13dd114408ee7758e9979",
+  "xmlSha256": "86ab9f5ec831b32e54261bc218182ff5a5acd3334ddd650d6f46ea6de1ff2010"
+ },
+ {
   "abbrev": "RVV-FINMA",
   "sr": "952.034.1",
   "eli": "https://fedlex.data.admin.ch/eli/cc/2026/247",

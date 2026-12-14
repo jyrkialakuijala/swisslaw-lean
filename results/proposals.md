@@ -30,7 +30,7 @@ To the Federal Chancellery, which publishes the XML on Fedlex: the official PDF 
 - **SR 958.11 FinfraV, Art. 98 Abs. 2** (version of 2025-01-01): FinfraV Art. 98 Abs. 2 (from 2027-01-01 and in force): «Portfolio-kompression» keeps a hyphen inside the word «Portfoliokompression»; the official PDF has the hyphen only at the end of a line, where it reads as the print's own hyphenation, so the XML probably took it over. [`FinfraV-98/2-DE-hyphen-Portfoliokompression`]
 - **SR 958.11 FinfraV, Anhang 2** (version of 2025-01-01): FinfraV Anhang 2 (from 2027-01-01 and in force): «Clearing-mitglieds» keeps a hyphen inside the word «Clearingmitglieds»; the official PDF writes the word whole, so the hyphen came in with the XML. [`FinfraV-Anhang2-DE-hyphen-Clearingmitglieds`]
 
-## Bundesversammlung (21)
+## Bundesversammlung (24)
 
 To the drafting committee of the Federal Assembly (acts of Parliament).
 
@@ -44,6 +44,9 @@ To the drafting committee of the Federal Assembly (acts of Parliament).
 - **SR 311.0 StGB, Art. 333 Abs. 3** (version of 2026-11-01): «Artikel 106 und 107»: the provision cited is repealed. [`StGB-333/3-ref`]
 - **SR 311.0 StGB, Art. 349g Abs. 1 Bst. a** (version of 2026-11-01): Art. 349g Abs. 1 Bst. a: the German version cites «Art. 19 und 20», «Art. 19 und 20», the Italian version «art. 18a e 18b», «art. 18a e 18b». [`StGB-349g/1/a-ITA-citation-19-20-18a-18b`]
 - **SR 311.0 StGB, Art. 349g Abs. 1 Bst. b** (version of 2026-11-01): Art. 349g Abs. 1 Bst. b: the German version cites «Art. 25 und 26», «Art. 25 und 26», the Italian version «art. 17 e 18», «art. 17 e 18». [`StGB-349g/1/b-ITA-citation-25-26-17-18`]
+- **SR 641.20 MWSTG, Art. 3 Bst. j** (version of 2025-03-31): MWSTG Art. 3 Bst. j (in force) writes «DBG» («… Voraussetzungen erfüllt, welche gemäss Artikel 56 Buchstabe g DBG für die direkte Bundessteuer gelten;»), which the act introduces only in Art. 29 Abs. 2. [`MWSTG-3/j-DE-abbreviation-DBG`]
+- **SR 641.20 MWSTG, Art. 45a** (version of 2025-03-31): MWSTG Art. 45a (in force): «Inland-steuer» keeps a hyphen inside the word «Inlandsteuer»; not compared with the PDF. [`MWSTG-45a-DE-hyphen-Inlandsteuer`]
+- **SR 641.20 MWSTG, Art. 105** (version of 2025-03-31): The Italian version of Art. 105 is structured differently from the German one: 1/d missing; 1/e missing; 1/de only. [`MWSTG-105-ITA-structure`]
 - **SR 951.31 KAG, Art. 118** (version of 2026-10-01): Art. 118: the German version cites «Art. 126», the French version «art. 125». [`KAG-118-FRA-citation-126-125`]
 - **SR 954.1 FINIG, Art. 32** (version of 2026-10-01): FINIG Art. 32 (in force) writes «SICAV» («… 23. Juni 2006 (KAG) verwaltet oder die Administration einer SICAV nach Artikel 13 Absatz 2 Buchstabe b KAG wahrnimmt.»), which the act introduces only in Art. 34 Bst. b; Art. 32 was amended in 2024 (AS 2024 53). [`FINIG-32-DE-abbreviation-SICAV`]
 - **SR 954.1 FINIG, Art. 75 Abs. 4 Bst. e** (version of 2026-10-01): «Artikel 4, 5 und 15 Absatz 2 Buchstabe a» cites Art. 15 Abs. 2 Bst. a FINMAG: the provision cited is repealed. [`FINIG-75/4/e-to-FINMAG-15-2/a`]
@@ -56,11 +59,14 @@ To the drafting committee of the Federal Assembly (acts of Parliament).
 - **SR 957.1 BEG, Art. 3 Abs. 1bis** (version of 2026-10-01): BEG Art. 3 Abs. 1bis (in force): «Finanzin-strument» keeps a hyphen inside the word «Finanzinstrument»; the official PDF prints it so. [`BEG-3/1bis-DE-hyphen-Finanzinstrument`]
 - **SR 958.1 FinfraG, Art. 154 Abs. 4** (version of 2024-02-01): Art. 154 Abs. 4 says only «Mit Busse», with no maximum amount; Art. 106 Abs. 1 StGB supplies 10 000 CHF. [`FinfraG-154-busse`]
 
-## Bundesrat (29)
+## Bundesrat (32)
 
 To the Federal Chancellery for the Federal Council (its ordinances).
 
 - **SR 211.423.41 PfV, Art. 11** (version of 2025-01-01): The Italian version of Art. 11 is structured differently from the German one: 1/a/10 missing. [`PfV-11-ITA-structure`]
+- **SR 641.201 MWSTV, Art. 127** (version of 2026-10-28): The Italian version of Art. 127 is structured differently from the German one: 1/e missing; 1/f missing; 1/ef only. [`MWSTV-127-ITA-structure`]
+- **SR 641.201 MWSTV, Art. 167 Abs. 1** (version of 2026-10-28): «Artikel 76»: the provision cited is not yet in force. [`MWSTV-167/1-ref`]
+- **SR 641.201 MWSTV, Art. 167 Abs. 2** (version of 2026-10-28): «Artikel 76»: the provision cited is not yet in force. [`MWSTV-167/2-ref`]
 - **SR 950.11 FIDLEV, Art. 76** (version of 2022-01-01): The Italian version of Art. 76 is structured differently from the German one: c missing. [`FIDLEV-76-ITA-structure`]
 - **SR 950.11 FIDLEV, Art. 86** (version of 2022-01-01): The Italian version of Art. 86 is structured differently from the German one: 2 missing. [`FIDLEV-86-ITA-structure`]
 - **SR 950.11 FIDLEV, Art. 105 Abs. 4** (version of 2022-01-01): Art. 105 Abs. 4 and 106 Abs. 4 cite KAG Art. 24 Abs. 2 in a version no longer in force; Abs. 3 keeps the old provisions applicable, so the citation is intended. [`FIDLEV-105-KAG24`]

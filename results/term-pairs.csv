@@ -450,6 +450,55 @@ LiqV,17i/3/b,inline,LEV,"leverage ratio, LEV",LEV
 LiqV,17m/2,inline,CRE,"calculation of RWA for credit risk, CRE",CRE
 LiqV,17q/1,inline,Finanzierungsnachweis,justificatif de financement,documentazione sul finanziamento
 LiqV,21/b,inline,Klippenrisiken,risques de seuil,rischi di soglia
+MWSTG,1/2/b,inline,Bezugsteuer,impôt sur les acquisitions,imposta sull’acquisto
+MWSTG,1/2/c,inline,Einfuhrsteuer,impôt sur les importations,imposta sull’importazione
+MWSTG,1/2/a,inline,Inlandsteuer,,imposta sulle prestazioni eseguite sul territorio svizzero
+MWSTG,1/1,inline,Mehrwertsteuer,"taxe sur la valeur ajoutée, TVA","imposta sul valore aggiunto, IVA"
+MWSTG,3/e,article,Dienstleistung,prestation de services,prestazione di servizi
+MWSTG,3/f,article,Entgelt,contre-prestation,controprestazione
+MWSTG,3/b,article,Gegenstände,biens,beni
+MWSTG,3/a,article,Inland,territoire suisse,territorio svizzero
+MWSTG,3/c,article,Leistung,prestation,prestazione
+MWSTG,3/k,article,Rechnung,facture,fattura
+MWSTG,3/i,article,Spende,dons,dono
+MWSTG,7/3/a,inline,ESTV,AFC,AFC
+MWSTG,7/3/a,inline,Unterstellungserklärung,déclaration d’engagement,dichiarazione d’adesione
+MWSTG,13/1,inline,Mehrwertsteuergruppe,groupe d’imposition,gruppo d’imposizione
+MWSTG,19/2,inline,Kombination,combinaison,combinazione
+MWSTG,21/2/19/d,inline,Banknoten und Münzen,,banconote e monete
+MWSTG,21/2/19/c,inline,Inkassogeschäft,opérations d’encaissement,operazioni d’incasso
+MWSTG,21/2/19/e,inline,Kassa- und Termingeschäfte,au comptant et à terme,operazioni in contanti e operazioni a termine
+MWSTG,21/2/4,inline,Spitex,,
+MWSTG,22/1,inline,Option,option,opzione
+MWSTG,23/2/3,inline,BAZG,OFDF,UDSC
+MWSTG,23/5,inline,EFD,DFF,DFF
+MWSTG,24a/1,inline,Margenbesteuerung,imposition de la marge,imposizione dei margini
+MWSTG,25/1,inline,Normalsatz,,aliquota normale
+MWSTG,25/4,inline,Sondersatz,taux spécial,aliquota speciale
+MWSTG,26/3,inline,Kassenzettel,ticket de caisse,scontrini di cassa
+MWSTG,31/1,inline,Eigenverbrauch,prestation à soi-même,consumo proprio
+MWSTG,32/1,inline,Einlageentsteuerung,dégrèvement ultérieur de l’impôt préalable,sgravio fiscale successivo
+MWSTG,51/2/b,inline,ZAZ,PCD,PCD
+MWSTG,53/1/j,inline,Nichterhebungsverfahren,système de la suspension; art. 12 et 59 LD,regime di non riscossione; art. 12 e 59 LD
+MWSTG,54/5,inline,Verkauf,vente,vendita
+MWSTG,63/1,inline,Verlagerungsverfahren,report du paiement de l’impôt,procedura di riporto del pagamento
+MWSTV,2/3,inline,Sale-and-lease-back-Geschäft,sale and lease back,sale and lease back
+MWSTV,4a/4,inline,ESTV,AFC,AFC
+MWSTV,12/1,inline,Finanzbuchhaltung,,
+MWSTV,18/1,inline,Mehrwertsteuerregister,,
+MWSTV,54/1,inline,Konsumvorrichtungen,installations pour la consommation,impianti per il consumo
+MWSTV,79/4/a/1,inline,Debitorenposten,postes débiteurs,posizioni debitori
+MWSTV,79/4/a/2,inline,Kreditorenposten,postes créanciers,posizioni creditori
+MWSTV,112/4,inline,BAZG,OFDF,UDSC
+MWSTV,114,inline,ZAZ,PCD,PCD
+MWSTV,116/2,inline,Verkauf,vente,vendita
+MWSTV,126/1/a/2,inline,Option,option,
+MWSTV,128/2/b,inline,Aufwandminderungen,diminutions de charges,diminuzioni delle spese
+MWSTV,128/1/a,inline,Deklaration für die Steuerperiode,déclaration pour la période fiscale,dichiarazione per il periodo fiscale
+MWSTV,135a,inline,BFS,OFS,UST
+MWSTV,138/1,inline,Logfiles,log-files,logfile
+MWSTV,143/2/a,inline,EDA,DFAE,DFAE
+MWSTV,157,inline,Konsultativgremium,organe consultatif,organo consultivo
 MarV-FINMA,9/2,inline,Cross-Currency-Devisentermingeschäfte,cross-currency,operazioni a termine «cross-currency»
 MarV-FINMA,21,inline,MAR,MAR,MAR
 MarV-FINMA,45/4,inline,Cross-Currency-Beziehungen,relations monétaires croisées,relazioni «cross-currency»

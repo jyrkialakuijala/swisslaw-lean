@@ -149,6 +149,11 @@ def cites : List Cite := [
   ⟨"LiqV", "Anhang 1", .standard, "Basler Mindeststandards", "", []⟩,
   ⟨"LiqV", "Anhang 1", .standard, "Basler Mindeststandards", "", []⟩,
   ⟨"LiqV", "Anhang 8", .euLaw, "Europäischen Union", "", []⟩,
+  ⟨"MWSTG", "53/1/h", .treaty, "völkerrechtlichen Verträgen", "", []⟩,
+  ⟨"MWSTG", "75a/1", .treaty, "völkerrechtlicher Vertrag", "", []⟩,
+  ⟨"MWSTV", "115/2", .treaty, "völkerrechtlichen Verträgen", "", []⟩,
+  ⟨"MWSTV", "143/2/b", .treaty, "völkerrechtliche Vereinbarungen", "", []⟩,
+  ⟨"MWSTV", "149/2", .treaty, "Wiener Übereinkommen vom 18. April 1961 über diplomatische Beziehungen und vom 24", "0.191.01", []⟩,
   ⟨"MarV-FINMA", "21", .standard, "Basler Mindeststandards", "", []⟩,
   ⟨"MarV-FINMA", "55/5", .foreign, "ausländische Rechtsordnungen", "", []⟩,
   ⟨"MarV-FINMA", "58", .standard, "Basler Mindeststandards", "", []⟩,
@@ -199,10 +204,10 @@ def cites : List Cite := [
 def count (c : Class) : Nat := (cites.filter (·.cls == c)).length
 
 /-- The citations per class. -/
-theorem counts : (count .euAct, count .euLaw, count .treaty, count .foreign, count .standard) = (5, 14, 21, 42, 84) := by decide +kernel
+theorem counts : (count .euAct, count .euLaw, count .treaty, count .foreign, count .standard) = (5, 14, 26, 42, 84) := by decide +kernel
 
 /-- The treaties resolved to an SR number of the international compilation. -/
-theorem treaties_resolved : (cites.filter (·.sr != "")).map (fun c => (c.act, c.site, c.sr)) = [("FINIG", "17/2", "0.221.371"), ("StGB", "3/3", "0.101"), ("StGB", "355a/2", "0.362.2"), ("StGB", "355b", "0.362.2"), ("StGB", "84/7", "0.191.02")] := by decide +kernel
+theorem treaties_resolved : (cites.filter (·.sr != "")).map (fun c => (c.act, c.site, c.sr)) = [("FINIG", "17/2", "0.221.371"), ("MWSTV", "149/2", "0.191.01"), ("StGB", "3/3", "0.101"), ("StGB", "355a/2", "0.362.2"), ("StGB", "355b", "0.362.2"), ("StGB", "84/7", "0.191.02")] := by decide +kernel
 
 /-- No foreign citation is taken for a domestic act: exactly these are. -/
 theorem domestic_misreadings : (cites.filter (·.domestic != [])).map (fun c => (c.act, c.site)) = [] := by decide +kernel

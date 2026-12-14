@@ -5,6 +5,39 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**VAT: the MWSTG (SR 641.20) and the MWSTV (SR 641.201) added.**
+- **Texts and structure:** both acts in force, their earlier versions since 2020, and the MWSTV of 1 January 2027. Every article matches Fedlex's HTML word for word.
+- **`SwissLaw.VAT.Basics`:**
+  - liability and its thresholds; excluded turnover does not count;
+  - an exempt undertaking still owes the tax on more than 10 000 francs of services bought from abroad;
+  - the three rates, checked against Art. 130 and 196 Ziff. 14 BV. The 8,1 % normal rate is exactly the constitutional ceiling, and only with the increase that ends on 31 December 2030; from 2031 the ceiling is 8,0 %;
+  - the accommodation rate ends on 31 December 2027;
+  - the flat-rate limit (5 024 000 francs) and the yearly-reporting limit (5 005 000 francs);
+  - the limitation of the right to assess.
+- **`SwissLaw.VAT.FinancialServices`:**
+  - the services of Art. 21 Abs. 2 Ziff. 19 and their taxable exceptions;
+  - no option;
+  - the tax on services from abroad, on taxable services only;
+  - the input-tax correction for mixed use (Art. 30 MWSTG; Art. 65, 66 MWSTV).
+- **11 findings, including:**
+  - MWSTV Art. 76 has never been put into force since 2010;
+  - MWSTV Art. 165 Bst. b cites the MWSTG of 1999;
+  - MWSTV Art. 166c Abs. 1 has a deadline already past;
+  - two Italian structure differences.
+- **Kernel:** a third status, `notYetInForce`. It covers an article only announced, and letters a note says enter into force later (MWSTV Art. 123 Abs. 2 Bst. a, c, d, f, on 1 January 2027).
+- **Generator and act recognition, fixed on the way:**
+  - «Bundesverfassung» without «der»;
+  - an act in the nominative («das VStrR»);
+  - hyphenated names («Arzneimittel-Bewilligungsverordnung»);
+  - BV Art. 196 Ziffern;
+  - an authority in a list introduction («mit der ESTV», «der FINMA») is no act. This recovers 10 internal BankG and KAG citations;
+  - acts named after a citation but unknown to the index stay unattributed instead of taking the act of the basis line;
+  - a name and date choose among acts that share a name;
+  - one-word names that open a title.
+
+  Four other citations in FIDLEV, HBEV-FINMA, FinfraV and FINMA-GebV were attributed to the wrong act and now are not. Seven more in FINMAG, InsV-FINMA, KKV and StGB are now identified.
+- **The doubled-word check:** it accepts «einer einer» («auf einer einer unabhängigen Drittperson … in Rechnung gestellten Miete»).
+
 **An independent review of the modules of 2027 and 2029** (ROADMAP 190).
 - Four agents, each given only the modules and the statute texts, read 18 modules. Their records are in `data/verify/modules/`: every provision compared, each issue with severity, defence and status. No figure was found wrong. Four modules are confirmed. The other 14 have 30 issues: 2 of severity 3, 13 of severity 2, 15 of severity 1.
 - Fixed:

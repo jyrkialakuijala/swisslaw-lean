@@ -1,17 +1,17 @@
 {
-  "acts": 41,
-  "articles": 3847,
-  "subdivisions": 14734,
-  "internalCitations": 2383,
-  "externalCitations": 2096,
-  "externalCitationsActIdentified": 1992,
-  "citationsIntoFormalizedActs": 1485,
-  "delegations": 1388,
-  "definedTerms": 67,
-  "amendmentEvents": 2321,
+  "acts": 43,
+  "articles": 4175,
+  "subdivisions": 16162,
+  "internalCitations": 2649,
+  "externalCitations": 2439,
+  "externalCitationsActIdentified": 2346,
+  "citationsIntoFormalizedActs": 1667,
+  "delegations": 1610,
+  "definedTerms": 74,
+  "amendmentEvents": 2626,
   "coverage": {
     "BV": {
-      "modelled": 291,
+      "modelled": 296,
       "inForce": 883
     },
     "FINMAG": {
@@ -173,13 +173,21 @@
     "StGB": {
       "modelled": 14,
       "inForce": 1424
+    },
+    "MWSTG": {
+      "modelled": 132,
+      "inForce": 811
+    },
+    "MWSTV": {
+      "modelled": 5,
+      "inForce": 695
     }
   },
   "scrutiny": {
     "BV": {
-      "formalized": 291,
+      "formalized": 296,
       "readForFinding": 0,
-      "mechanicalOnly": 592
+      "mechanicalOnly": 587
     },
     "FINMAG": {
       "formalized": 47,
@@ -380,6 +388,16 @@
       "formalized": 14,
       "readForFinding": 0,
       "mechanicalOnly": 1410
+    },
+    "MWSTG": {
+      "formalized": 132,
+      "readForFinding": 0,
+      "mechanicalOnly": 679
+    },
+    "MWSTV": {
+      "formalized": 5,
+      "readForFinding": 0,
+      "mechanicalOnly": 690
     }
   },
   "circulars": {
@@ -396,7 +414,7 @@
   },
   "upcoming2027": {
     "date": "2027-01-01",
-    "acts": 9,
+    "acts": 10,
     "built": [],
     "crossNew": 0,
     "circularsNew": 0,
@@ -433,7 +451,7 @@
   },
   "findings": {
     "proved": {
-      "reference": 22,
+      "reference": 24,
       "numbering": 0,
       "wording": 3,
       "logic": 48,
@@ -441,10 +459,10 @@
     },
     "mechanical": {
       "reference": 9,
-      "numbering": 19,
-      "wording": 140,
+      "numbering": 21,
+      "wording": 146,
       "logic": 0,
-      "outdated": 20
+      "outdated": 22
     },
     "reading": {
       "reference": 2,

@@ -144,6 +144,8 @@ import SwissLaw.LiqV.AnnexCheck
 import SwissLaw.OffV.Disclosure
 import SwissLaw.Penal.MoneyLaundering
 import SwissLaw.Penal.Table
+import SwissLaw.VAT.Basics
+import SwissLaw.VAT.FinancialServices
 import SwissLaw.Params
 import SwissLaw.DelegationBounds
 import SwissLaw.Bank

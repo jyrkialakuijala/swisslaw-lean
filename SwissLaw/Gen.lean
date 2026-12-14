@@ -40,3 +40,5 @@ import SwissLaw.Gen.PfG
 import SwissLaw.Gen.PfV
 import SwissLaw.Gen.BEG
 import SwissLaw.Gen.StGB
+import SwissLaw.Gen.MWSTG
+import SwissLaw.Gen.MWSTV

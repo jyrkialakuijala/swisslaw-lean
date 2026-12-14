@@ -11,7 +11,8 @@ all three languages, whether formalized or not:
 
 * doubled words («die Gemeinden Gemeinden»). Words that can repeat in correct
   text are exempt: German articles and pronouns («mit dem dem Belehnungsgrad
-  … zugewiesenen Risikogewicht»), French clitics («en en appliquant»);
+  … zugewiesenen Risikogewicht», «auf einer einer unabhängigen Drittperson …
+  in Rechnung gestellten Miete»), French clitics («en en appliquant»);
 * dates that do not exist («31. Juni», «31 juin», «31 giugno»);
 * cited article numbers compared between the versions, subdivision by
   subdivision. Where each version cites a number the other lacks
@@ -59,7 +60,10 @@ NAMES = {"DE": "German", "FRA": "French", "ITA": "Italian"}
 
 # Words that repeat in correct text.
 REPEATABLE = {
-    "DE": {"die", "der", "das", "dem", "den", "des", "sie", "es", "er", "ihr", "ihre", "ihrer", "ihren", "ihrem"},
+    # Indefinite articles too: «auf einer einer unabhängigen Drittperson … in Rechnung gestellten
+    # Miete» (MWSTG Art. 31 Abs. 4, 32 Abs. 3).
+    "DE": {"die", "der", "das", "dem", "den", "des", "sie", "es", "er", "ihr", "ihre", "ihrer", "ihren", "ihrem",
+           "einer", "einem", "eines"},
     "FRA": {"en", "nous", "vous", "le", "les"},
     "ITA": set(),
 }

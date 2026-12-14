@@ -42,3 +42,8 @@ quotation,SwissLaw/GwG/FinmaChanges2027.lean,98,"muss er je nach Umständen auch
 quotation,SwissLaw/LiqV/Nsfr.lean,297,a. die einzelnen … klar identifizierbar sind; b. die Laufzeit und der Grundbetrag … identisch sind; c. die … Verbindlichkeit mit der entsprechenden abhängigen Forderung übereinstimmt; und d. die Gegen,LiqV,,,,changed
 language,LiqV,ITA,subdivision missing in ITA,LiqV,15b,1/a/4,,differs
 language,LiqV,ITA,subdivision missing in ITA,LiqV,15b,1/a/5,,differs
+language,MWSTV,FRA,"status notYetInForce in DEU, repealed in FRA",MWSTV,76,,,differs
+language,MWSTV,ITA,"status notYetInForce in DEU, repealed in ITA",MWSTV,76,,,differs
+language,MWSTV,ITA,subdivision missing in ITA,MWSTV,127,1/e,,differs
+language,MWSTV,ITA,subdivision missing in ITA,MWSTV,127,1/f,,differs
+language,MWSTV,ITA,subdivision only in ITA,MWSTV,127,1/ef,,differs

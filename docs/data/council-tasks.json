@@ -1046,5 +1046,205 @@
 "namedBy": "",
 "wholeAct": "",
 "sentence": "Der Bundesrat erlässt die für die Bildung der Eidgenössischen Fachkommission zur Beurteilung der Behandelbarkeit lebenslänglich verwahrter Straftäter (Art. 64c Abs. 1) notwendigen Bestimmungen über die Wahl der Kommissionsmitglieder und deren Entschädigung, über das Verfahren und die Organisation der Kommission."
+},
+{
+"act": "MWSTG",
+"site": "4/3",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat regelt die Einzelheiten im Einvernehmen mit den Gemeinden Samnaun und Valsot."
+},
+{
+"act": "MWSTG",
+"site": "8/2",
+"kind": "power",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "der Bundesrat kann bestimmen, dass bei grenzüberschreitenden Beförderungen kurze inländische Strecken als ausländische und kurze ausländische Strecken als inländische Strecken gelten;"
+},
+{
+"act": "MWSTG",
+"site": "9",
+"kind": "power",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Um Wettbewerbsverzerrungen durch Doppelbesteuerungen oder Nichtbesteuerungen bei grenzüberschreitenden Leistungen zu vermeiden, kann der Bundesrat die Abgrenzung zwischen Lieferungen und Dienstleistungen abweichend von Artikel 3 regeln sowie den Ort der Leistungserbringung abweichend von den Artikeln 7 und 8 bestimmen."
+},
+{
+"act": "MWSTG",
+"site": "12/4",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat bestimmt, welche Leistungen von Gemeinwesen als unternehmerisch und damit steuerbar gelten."
+},
+{
+"act": "MWSTG",
+"site": "21/2",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "der Bundesrat bestimmt die Einzelheiten."
+},
+{
+"act": "MWSTG",
+"site": "21/5",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat bestimmt die von der Steuer ausgenommenen Leistungen näher;"
+},
+{
+"act": "MWSTG",
+"site": "21/7",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat legt fest, welche Institutionen als Bildungs- und Forschungsinstitutionen nach Absatz 2 Ziffer 30 gelten."
+},
+{
+"act": "MWSTG",
+"site": "23/4",
+"kind": "power",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat kann zur Wahrung der Wettbewerbsneutralität Beförderungen im grenzüberschreitenden Luft-, Eisenbahn- und Busverkehr von der Steuer befreien."
+},
+{
+"act": "MWSTG",
+"site": "24a/4",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat legt fest, was als Sammlerstück gilt."
+},
+{
+"act": "MWSTG",
+"site": "24a/5",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat regelt die Voraussetzungen."
+},
+{
+"act": "MWSTG",
+"site": "25/5",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat bestimmt die in Absatz 2 bezeichneten Gegenstände und Dienstleistungen näher;"
+},
+{
+"act": "MWSTG",
+"site": "37/5",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat regelt die Einzelheiten."
+},
+{
+"act": "MWSTG",
+"site": "38/2",
+"kind": "power",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat kann bestimmen, in welchen anderen Fällen das Meldeverfahren anzuwenden ist oder angewendet werden kann."
+},
+{
+"act": "MWSTG",
+"site": "53/2",
+"kind": "power",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat kann Gegenstände, die er nach Artikel 8 Absatz 2 Buchstabe a ZG für zollfrei erklärt, von der Einfuhrsteuer befreien."
+},
+{
+"act": "MWSTG",
+"site": "63/3",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat regelt die Einzelheiten des Verlagerungsverfahrens."
+},
+{
+"act": "MWSTG",
+"site": "65a/1",
+"kind": "power",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat kann die elektronische Durchführung von Verfahren nach diesem Gesetz vorschreiben."
+},
+{
+"act": "MWSTG",
+"site": "70/4",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat regelt die Voraussetzungen, unter welchen Belege, die nach diesem Gesetz für die Durchführung der Steuer nötig sind, papierlos übermittelt und aufbewahrt werden können."
+},
+{
+"act": "MWSTG",
+"site": "76d",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt Ausführungsbestimmungen über:"
+},
+{
+"act": "MWSTG",
+"site": "76d/a",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt Ausführungsbestimmungen über: das Informationssystem;"
+},
+{
+"act": "MWSTG",
+"site": "76d/b",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt Ausführungsbestimmungen über: die Kategorien der bearbeiteten Personendaten;"
+},
+{
+"act": "MWSTG",
+"site": "76d/c",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt Ausführungsbestimmungen über: den Katalog der besonders schützenswerten Daten über administrative und strafrechtliche Verfolgungen und Sanktionen;"
+},
+{
+"act": "MWSTG",
+"site": "76d/d",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt Ausführungsbestimmungen über: die Zugriffs- und Bearbeitungsberechtigung;"
+},
+{
+"act": "MWSTG",
+"site": "76d/e",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt Ausführungsbestimmungen über: die Aufbewahrungsdauer der Daten;"
+},
+{
+"act": "MWSTG",
+"site": "76d/f",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt Ausführungsbestimmungen über: die Archivierung und Vernichtung der Daten."
+},
+{
+"act": "MWSTG",
+"site": "107/3",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt die Vollzugsvorschriften."
 }
 ]

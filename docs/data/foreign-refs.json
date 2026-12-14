@@ -1,7 +1,7 @@
 {
  "classes": {
   "foreign": 42,
-  "treaty": 21,
+  "treaty": 26,
   "standard": 84,
   "euLaw": 14,
   "euAct": 5
@@ -28,6 +28,8 @@
   "KreV-FINMA": 9,
   "LROV-FINMA": 3,
   "LiqV": 9,
+  "MWSTG": 2,
+  "MWSTV": 3,
   "MarV-FINMA": 3,
   "OffV-FINMA": 34,
   "RelV-FINMA": 1,
@@ -1000,6 +1002,46 @@
    "class": "euLaw",
    "text": "Europäischen Union",
    "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "MWSTG",
+   "site": "53/1/h",
+   "class": "treaty",
+   "text": "völkerrechtlichen Verträgen",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "MWSTG",
+   "site": "75a/1",
+   "class": "treaty",
+   "text": "völkerrechtlicher Vertrag",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "MWSTV",
+   "site": "115/2",
+   "class": "treaty",
+   "text": "völkerrechtlichen Verträgen",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "MWSTV",
+   "site": "143/2/b",
+   "class": "treaty",
+   "text": "völkerrechtliche Vereinbarungen",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "MWSTV",
+   "site": "149/2",
+   "class": "treaty",
+   "text": "Wiener Übereinkommen vom 18. April 1961 über diplomatische Beziehungen und vom 24",
+   "sr": "0.191.01",
    "domestic": ""
   },
   {

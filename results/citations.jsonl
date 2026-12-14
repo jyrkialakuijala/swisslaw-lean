@@ -93,9 +93,15 @@
 {"act": "BankG", "site": "10/2", "text": "Artikel 9 Absatz 2 Buchstabe d", "art": "9", "path": "2/d", "fault": null}
 {"act": "BankG", "site": "10/3", "text": "Artikel 9 Absatz 2 Buchstabe a", "art": "9", "path": "2/a", "fault": null}
 {"act": "BankG", "site": "10/3", "text": "Artikel 9 Absatz 2 Buchstabe d", "art": "9", "path": "2/d", "fault": null}
+{"act": "BankG", "site": "10/4/a", "text": "Artikel 9 Absatz 2", "art": "9", "path": "2", "fault": null}
 {"act": "BankG", "site": "14/1", "text": "Art. 11 Abs. 2bis", "art": "11", "path": "2bis", "fault": null}
 {"act": "BankG", "site": "23ter", "text": "Artikel 3 Absätze 2 Buchstabe cbis und 5", "art": "3", "path": "2/cbis", "fault": null}
 {"act": "BankG", "site": "23ter", "text": "Artikel 3 Absätze 2 Buchstabe cbis und 5", "art": "3", "path": "5", "fault": null}
+{"act": "BankG", "site": "25/1/a", "text": "Artikel 26", "art": "26", "path": "", "fault": null}
+{"act": "BankG", "site": "25/1/b", "text": "Artikeln 28–32", "art": "28", "path": "", "fault": null}
+{"act": "BankG", "site": "25/1/b", "text": "Artikeln 28–32", "art": "32", "path": "", "fault": null}
+{"act": "BankG", "site": "25/1/c", "text": "Artikeln 33–37g", "art": "33", "path": "", "fault": null}
+{"act": "BankG", "site": "25/1/c", "text": "Artikeln 33–37g", "art": "37g", "path": "", "fault": null}
 {"act": "BankG", "site": "27/2", "text": "Artikel 30a", "art": "30a", "path": "", "fault": null}
 {"act": "BankG", "site": "30b/3/d", "text": "Artikel 26 Absatz 1 Buchstaben e–h", "art": "26", "path": "1/e", "fault": null}
 {"act": "BankG", "site": "30b/3/d", "text": "Artikel 26 Absatz 1 Buchstaben e–h", "art": "26", "path": "1/h", "fault": null}
@@ -900,6 +906,8 @@
 {"act": "KAG", "site": "90/1", "text": "Artikel 89", "art": "89", "path": "", "fault": null}
 {"act": "KAG", "site": "90/4", "text": "Artikel 89", "art": "89", "path": "", "fault": null}
 {"act": "KAG", "site": "95/2", "text": "Artikel 15", "art": "15", "path": "", "fault": null}
+{"act": "KAG", "site": "96/1/c/3", "text": "Artikel 133 ff.", "art": "133", "path": "", "fault": null}
+{"act": "KAG", "site": "96/2/c/3", "text": "Artikel 133 ff.", "art": "133", "path": "", "fault": null}
 {"act": "KAG", "site": "98/2bis", "text": "Artikel 14", "art": "14", "path": "", "fault": null}
 {"act": "KAG", "site": "98/3", "text": "Artikel 10 Absatz 3 oder 3ter", "art": "10", "path": "3", "fault": null}
 {"act": "KAG", "site": "98/3", "text": "Artikel 10 Absatz 3 oder 3ter", "art": "10", "path": "3ter", "fault": null}
@@ -923,6 +931,8 @@
 {"act": "KAG", "site": "117", "text": "Artikel 89 Absatz 1 Buchstaben a und c–i, Absätze 2–4 sowie Artikel 90", "art": "90", "path": "", "fault": null}
 {"act": "KAG", "site": "118a/1/c", "text": "Artikel 118g und 118h", "art": "118g", "path": "", "fault": null}
 {"act": "KAG", "site": "118a/1/c", "text": "Artikel 118g und 118h", "art": "118h", "path": "", "fault": null}
+{"act": "KAG", "site": "118b/1/a", "text": "Artikel 118a Absatz 1 Buchstaben a−c", "art": "118a", "path": "1/a", "fault": null}
+{"act": "KAG", "site": "118b/1/a", "text": "Artikel 118a Absatz 1 Buchstaben a−c", "art": "118a", "path": "1/c", "fault": null}
 {"act": "KAG", "site": "118d/a", "text": "Artikeln 53–71 und 103", "art": "53", "path": "", "fault": null}
 {"act": "KAG", "site": "118d/a", "text": "Artikeln 53–71 und 103", "art": "71", "path": "", "fault": null}
 {"act": "KAG", "site": "118d/a", "text": "Artikeln 53–71 und 103", "art": "103", "path": "", "fault": null}
@@ -2381,3 +2391,259 @@
 {"act": "StGB", "site": "387/4/b", "text": "Art. 74–85, 91 und 92", "art": "85", "path": "", "fault": null}
 {"act": "StGB", "site": "387/4/b", "text": "Art. 74–85, 91 und 92", "art": "91", "path": "", "fault": null}
 {"act": "StGB", "site": "387/4/b", "text": "Art. 74–85, 91 und 92", "art": "92", "path": "", "fault": null}
+{"act": "MWSTG", "site": "5", "text": "Artikeln 31 Absatz 2 Buchstabe c, 35 Absatz 1bis Buchstabe b, 37 Absatz 1, 38 Absatz 1 und 45 Absatz 2 Buchstabe b", "art": "31", "path": "2/c", "fault": null}
+{"act": "MWSTG", "site": "5", "text": "Artikeln 31 Absatz 2 Buchstabe c, 35 Absatz 1bis Buchstabe b, 37 Absatz 1, 38 Absatz 1 und 45 Absatz 2 Buchstabe b", "art": "35", "path": "1bis/b", "fault": null}
+{"act": "MWSTG", "site": "5", "text": "Artikeln 31 Absatz 2 Buchstabe c, 35 Absatz 1bis Buchstabe b, 37 Absatz 1, 38 Absatz 1 und 45 Absatz 2 Buchstabe b", "art": "37", "path": "1", "fault": null}
+{"act": "MWSTG", "site": "5", "text": "Artikeln 31 Absatz 2 Buchstabe c, 35 Absatz 1bis Buchstabe b, 37 Absatz 1, 38 Absatz 1 und 45 Absatz 2 Buchstabe b", "art": "38", "path": "1", "fault": null}
+{"act": "MWSTG", "site": "5", "text": "Artikeln 31 Absatz 2 Buchstabe c, 35 Absatz 1bis Buchstabe b, 37 Absatz 1, 38 Absatz 1 und 45 Absatz 2 Buchstabe b", "art": "45", "path": "2/b", "fault": null}
+{"act": "MWSTG", "site": "7/3/b", "text": "Artikel 53 Absatz 1 Buchstabe a", "art": "53", "path": "1/a", "fault": null}
+{"act": "MWSTG", "site": "9", "text": "Artikel 3", "art": "3", "path": "", "fault": null}
+{"act": "MWSTG", "site": "9", "text": "Artikeln 7 und 8", "art": "7", "path": "", "fault": null}
+{"act": "MWSTG", "site": "9", "text": "Artikeln 7 und 8", "art": "8", "path": "", "fault": null}
+{"act": "MWSTG", "site": "10/1bis/a", "text": "Artikel 18 Absatz 2", "art": "18", "path": "2", "fault": null}
+{"act": "MWSTG", "site": "10/1ter", "text": "Artikel 29 Absätze 2 und 3", "art": "29", "path": "2", "fault": null}
+{"act": "MWSTG", "site": "10/1ter", "text": "Artikel 29 Absätze 2 und 3", "art": "29", "path": "3", "fault": null}
+{"act": "MWSTG", "site": "10/2/a", "text": "Artikel 21 Absatz 2", "art": "21", "path": "2", "fault": null}
+{"act": "MWSTG", "site": "10/2/b/2", "text": "Artikel 8 Absatz 1", "art": "8", "path": "1", "fault": null}
+{"act": "MWSTG", "site": "10/2/c", "text": "Artikel 21 Absatz 2", "art": "21", "path": "2", "fault": null}
+{"act": "MWSTG", "site": "11/1", "text": "Artikel 10 Absatz 2 oder 12 Absatz 3", "art": "10", "path": "2", "fault": null}
+{"act": "MWSTG", "site": "11/1", "text": "Artikel 10 Absatz 2 oder 12 Absatz 3", "art": "12", "path": "3", "fault": null}
+{"act": "MWSTG", "site": "14/3", "text": "Artikel 10 Absatz 2 Buchstabe a oder c oder 12 Absatz 3", "art": "10", "path": "2/a", "fault": null}
+{"act": "MWSTG", "site": "14/3", "text": "Artikel 10 Absatz 2 Buchstabe a oder c oder 12 Absatz 3", "art": "10", "path": "2/c", "fault": null}
+{"act": "MWSTG", "site": "14/3", "text": "Artikel 10 Absatz 2 Buchstabe a oder c oder 12 Absatz 3", "art": "12", "path": "3", "fault": null}
+{"act": "MWSTG", "site": "14/5", "text": "Artikel 10 Absatz 2 Buchstabe a oder c oder 12 Absatz 3", "art": "10", "path": "2/a", "fault": null}
+{"act": "MWSTG", "site": "14/5", "text": "Artikel 10 Absatz 2 Buchstabe a oder c oder 12 Absatz 3", "art": "10", "path": "2/c", "fault": null}
+{"act": "MWSTG", "site": "14/5", "text": "Artikel 10 Absatz 2 Buchstabe a oder c oder 12 Absatz 3", "art": "12", "path": "3", "fault": null}
+{"act": "MWSTG", "site": "14/5", "text": "Artikel 11", "art": "11", "path": "", "fault": null}
+{"act": "MWSTG", "site": "15/1/c", "text": "Art. 13", "art": "13", "path": "", "fault": null}
+{"act": "MWSTG", "site": "15/1/g", "text": "Artikel 93 Absatz 1bis", "art": "93", "path": "1bis", "fault": null}
+{"act": "MWSTG", "site": "15/4bis", "text": "Artikel 20a", "art": "20a", "path": "", "fault": null}
+{"act": "MWSTG", "site": "18/2/k", "text": "Artikel 23 Absatz 2 Ziffer 1", "art": "23", "path": "2/1", "fault": null}
+{"act": "MWSTG", "site": "20a/1", "text": "Artikel 3 Buchstabe d Ziffer 1", "art": "3", "path": "d/1", "fault": null}
+{"act": "MWSTG", "site": "21/1", "text": "Artikel 22", "art": "22", "path": "", "fault": null}
+{"act": "MWSTG", "site": "22/2/a", "text": "Artikel 21 Absatz 2 Ziffern 18, 19 und 23", "art": "21", "path": "2/18", "fault": null}
+{"act": "MWSTG", "site": "22/2/a", "text": "Artikel 21 Absatz 2 Ziffern 18, 19 und 23", "art": "21", "path": "2/19", "fault": null}
+{"act": "MWSTG", "site": "22/2/a", "text": "Artikel 21 Absatz 2 Ziffern 18, 19 und 23", "art": "21", "path": "2/23", "fault": null}
+{"act": "MWSTG", "site": "22/2/b", "text": "Artikel 21 Absatz 2 Ziffern 20 und 21", "art": "21", "path": "2/20", "fault": null}
+{"act": "MWSTG", "site": "22/2/b", "text": "Artikel 21 Absatz 2 Ziffern 20 und 21", "art": "21", "path": "2/21", "fault": null}
+{"act": "MWSTG", "site": "23/2/5", "text": "Artikel 56", "art": "56", "path": "", "fault": null}
+{"act": "MWSTG", "site": "23/2/7/a", "text": "Artikel 8 Absatz 1", "art": "8", "path": "1", "fault": null}
+{"act": "MWSTG", "site": "23/2/13", "text": "Artikel 20a", "art": "20a", "path": "", "fault": null}
+{"act": "MWSTG", "site": "24/2", "text": "Art. 3 Bst. h", "art": "3", "path": "h", "fault": null}
+{"act": "MWSTG", "site": "24/5bis", "text": "Artikel 20a", "art": "20a", "path": "", "fault": null}
+{"act": "MWSTG", "site": "25/2/c", "text": "Artikel 21 Absatz 2 Ziffern 14–16", "art": "21", "path": "2/14", "fault": null}
+{"act": "MWSTG", "site": "25/2/c", "text": "Artikel 21 Absatz 2 Ziffern 14–16", "art": "21", "path": "2/16", "fault": null}
+{"act": "MWSTG", "site": "27/1", "text": "Artikel 38", "art": "38", "path": "", "fault": null}
+{"act": "MWSTG", "site": "28/1", "text": "Artikel 29 und 33", "art": "29", "path": "", "fault": null}
+{"act": "MWSTG", "site": "28/1", "text": "Artikel 29 und 33", "art": "33", "path": "", "fault": null}
+{"act": "MWSTG", "site": "28/1/b", "text": "Art. 45–49", "art": "45", "path": "", "fault": null}
+{"act": "MWSTG", "site": "28/1/b", "text": "Art. 45–49", "art": "49", "path": "", "fault": null}
+{"act": "MWSTG", "site": "28/1/c", "text": "Art. 52 und 63", "art": "52", "path": "", "fault": null}
+{"act": "MWSTG", "site": "28/1/c", "text": "Art. 52 und 63", "art": "63", "path": "", "fault": null}
+{"act": "MWSTG", "site": "28a/3", "text": "Artikel 24a", "art": "24a", "path": "", "fault": null}
+{"act": "MWSTG", "site": "29/1bis", "text": "Artikel 22", "art": "22", "path": "", "fault": null}
+{"act": "MWSTG", "site": "30/2", "text": "Art. 31", "art": "31", "path": "", "fault": null}
+{"act": "MWSTG", "site": "31/2", "text": "Artikel 38", "art": "38", "path": "", "fault": null}
+{"act": "MWSTG", "site": "31/2/b", "text": "Artikel 29 Absatz 1", "art": "29", "path": "1", "fault": null}
+{"act": "MWSTG", "site": "33/1", "text": "Art. 18 Abs. 2", "art": "18", "path": "2", "fault": null}
+{"act": "MWSTG", "site": "33/2", "text": "Artikel 18 Absatz 2 Buchstaben a–c", "art": "18", "path": "2/a", "fault": null}
+{"act": "MWSTG", "site": "33/2", "text": "Artikel 18 Absatz 2 Buchstaben a–c", "art": "18", "path": "2/c", "fault": null}
+{"act": "MWSTG", "site": "35/1", "text": "Art. 37 Abs. 1 und 2", "art": "37", "path": "1", "fault": null}
+{"act": "MWSTG", "site": "35/1", "text": "Art. 37 Abs. 1 und 2", "art": "37", "path": "2", "fault": null}
+{"act": "MWSTG", "site": "36/2", "text": "Art. 45", "art": "45", "path": "", "fault": null}
+{"act": "MWSTG", "site": "36/2", "text": "Art. 63", "art": "63", "path": "", "fault": null}
+{"act": "MWSTG", "site": "40/3", "text": "Art. 48", "art": "48", "path": "", "fault": null}
+{"act": "MWSTG", "site": "42/2", "text": "Artikel 78 Absatz 3", "art": "78", "path": "3", "fault": null}
+{"act": "MWSTG", "site": "42/4", "text": "Art. 104 Abs. 4", "art": "104", "path": "4", "fault": null}
+{"act": "MWSTG", "site": "45/1/a", "text": "Artikel 8 Absatz 1", "art": "8", "path": "1", "fault": null}
+{"act": "MWSTG", "site": "45/1/b", "text": "Art. 52 Abs. 2", "art": "52", "path": "2", "fault": null}
+{"act": "MWSTG", "site": "45/1/e", "text": "Artikel 21 Absatz 2 Ziffer 19 Buchstabe e", "art": "21", "path": "2/19/e", "fault": null}
+{"act": "MWSTG", "site": "45/2/a", "text": "Artikel 10", "art": "10", "path": "", "fault": null}
+{"act": "MWSTG", "site": "45a", "text": "Artikel 21", "art": "21", "path": "", "fault": null}
+{"act": "MWSTG", "site": "45a", "text": "Artikel 23", "art": "23", "path": "", "fault": null}
+{"act": "MWSTG", "site": "46", "text": "Artikel 24 und 25", "art": "24", "path": "", "fault": null}
+{"act": "MWSTG", "site": "46", "text": "Artikel 24 und 25", "art": "25", "path": "", "fault": null}
+{"act": "MWSTG", "site": "47/1", "text": "Artikel 45 Absatz 2 Buchstabe a", "art": "45", "path": "2/a", "fault": null}
+{"act": "MWSTG", "site": "47/1", "text": "Art. 34 und 35", "art": "34", "path": "", "fault": null}
+{"act": "MWSTG", "site": "47/1", "text": "Art. 34 und 35", "art": "35", "path": "", "fault": null}
+{"act": "MWSTG", "site": "47/2", "text": "Artikel 45 Absatz 2 Buchstabe b", "art": "45", "path": "2/b", "fault": null}
+{"act": "MWSTG", "site": "48/1/b", "text": "Artikel 45 Absatz 2 Buchstabe a", "art": "45", "path": "2/a", "fault": null}
+{"act": "MWSTG", "site": "48/1/b", "text": "Art. 40 Abs. 1", "art": "40", "path": "1", "fault": null}
+{"act": "MWSTG", "site": "48/2", "text": "Artikeln 42 und 43", "art": "42", "path": "", "fault": null}
+{"act": "MWSTG", "site": "48/2", "text": "Artikeln 42 und 43", "art": "43", "path": "", "fault": null}
+{"act": "MWSTG", "site": "49", "text": "Artikel 15–17", "art": "15", "path": "", "fault": null}
+{"act": "MWSTG", "site": "49", "text": "Artikel 15–17", "art": "17", "path": "", "fault": null}
+{"act": "MWSTG", "site": "51/2/a", "text": "Art. 28", "art": "28", "path": "", "fault": null}
+{"act": "MWSTG", "site": "52/2", "text": "Artikel 53", "art": "53", "path": "", "fault": null}
+{"act": "MWSTG", "site": "52/2", "text": "Art. 45–49", "art": "45", "path": "", "fault": null}
+{"act": "MWSTG", "site": "52/2", "text": "Art. 45–49", "art": "49", "path": "", "fault": null}
+{"act": "MWSTG", "site": "52/3", "text": "Artikel 19", "art": "19", "path": "", "fault": null}
+{"act": "MWSTG", "site": "53/1/c", "text": "Artikel 54 Absatz 1 Buchstabe c", "art": "54", "path": "1/c", "fault": null}
+{"act": "MWSTG", "site": "53/1/e", "text": "Artikel 23 Absatz 2 Ziffer 8", "art": "23", "path": "2/8", "fault": null}
+{"act": "MWSTG", "site": "53/1/e", "text": "Artikel 23 Absatz 2 Ziffer 8", "art": "23", "path": "2/8", "fault": null}
+{"act": "MWSTG", "site": "53/1/e", "text": "Art. 28", "art": "28", "path": "", "fault": null}
+{"act": "MWSTG", "site": "53/1/f", "text": "Artikel 59", "art": "59", "path": "", "fault": null}
+{"act": "MWSTG", "site": "53/1/i", "text": "Artikel 54 Absatz 1 Buchstabe d", "art": "54", "path": "1/d", "fault": null}
+{"act": "MWSTG", "site": "53/1/k", "text": "Artikel 54 Absatz 1 Buchstabe e", "art": "54", "path": "1/e", "fault": null}
+{"act": "MWSTG", "site": "53/1/l", "text": "Artikel 54 Absatz 1 Buchstabe f", "art": "54", "path": "1/f", "fault": null}
+{"act": "MWSTG", "site": "53/1/m", "text": "Artikel 23 Absatz 2 Ziffer 12", "art": "23", "path": "2/12", "fault": null}
+{"act": "MWSTG", "site": "54/1/b", "text": "Artikel 3 Buchstabe d Ziffer 2", "art": "3", "path": "d/2", "fault": null}
+{"act": "MWSTG", "site": "54/1/c", "text": "Art. 3 Bst. d Ziff. 2", "art": "3", "path": "d/2", "fault": null}
+{"act": "MWSTG", "site": "54/1/e", "text": "Art. 3 Bst. d Ziff. 2", "art": "3", "path": "d/2", "fault": null}
+{"act": "MWSTG", "site": "54/1/f", "text": "Art. 3 Bst. d Ziff. 2", "art": "3", "path": "d/2", "fault": null}
+{"act": "MWSTG", "site": "54/1/g", "text": "Artikel 56", "art": "56", "path": "", "fault": null}
+{"act": "MWSTG", "site": "54/2", "text": "Artikel 24", "art": "24", "path": "", "fault": null}
+{"act": "MWSTG", "site": "54/2", "text": "Artikel 18 Absatz 2 Buchstabe h", "art": "18", "path": "2/h", "fault": null}
+{"act": "MWSTG", "site": "54/2", "text": "Artikel 41", "art": "41", "path": "", "fault": null}
+{"act": "MWSTG", "site": "54/3/b", "text": "Artikel 56", "art": "56", "path": "", "fault": null}
+{"act": "MWSTG", "site": "54/5", "text": "Artikel 56", "art": "56", "path": "", "fault": null}
+{"act": "MWSTG", "site": "55/2", "text": "Artikel 25 Absatz 2 Buchstaben a und abis", "art": "25", "path": "2/a", "fault": null}
+{"act": "MWSTG", "site": "55/2", "text": "Artikel 25 Absatz 2 Buchstaben a und abis", "art": "25", "path": "2/abis", "fault": null}
+{"act": "MWSTG", "site": "56/2", "text": "Artikel 51", "art": "51", "path": "", "fault": null}
+{"act": "MWSTG", "site": "56/4", "text": "Art. 104 Abs. 4", "art": "104", "path": "4", "fault": null}
+{"act": "MWSTG", "site": "56/5", "text": "Artikel 28", "art": "28", "path": "", "fault": null}
+{"act": "MWSTG", "site": "57/2/b", "text": "Artikel 54 Absatz 1 Buchstabe d", "art": "54", "path": "1/d", "fault": null}
+{"act": "MWSTG", "site": "57/2/d", "text": "Artikel 56", "art": "56", "path": "", "fault": null}
+{"act": "MWSTG", "site": "59/2", "text": "Artikel 28", "art": "28", "path": "", "fault": null}
+{"act": "MWSTG", "site": "60/1", "text": "Artikel 28", "art": "28", "path": "", "fault": null}
+{"act": "MWSTG", "site": "61/1/a", "text": "Artikel 59", "art": "59", "path": "", "fault": null}
+{"act": "MWSTG", "site": "61/1/b", "text": "Artikel 60", "art": "60", "path": "", "fault": null}
+{"act": "MWSTG", "site": "61/2/c", "text": "Artikel 54 Absatz 1 Buchstabe d", "art": "54", "path": "1/d", "fault": null}
+{"act": "MWSTG", "site": "61/3", "text": "Artikel 64", "art": "64", "path": "", "fault": null}
+{"act": "MWSTG", "site": "62/2", "text": "Artikel 68–70, 73–75 und 79", "art": "68", "path": "", "fault": null}
+{"act": "MWSTG", "site": "62/2", "text": "Artikel 68–70, 73–75 und 79", "art": "70", "path": "", "fault": null}
+{"act": "MWSTG", "site": "62/2", "text": "Artikel 68–70, 73–75 und 79", "art": "73", "path": "", "fault": null}
+{"act": "MWSTG", "site": "62/2", "text": "Artikel 68–70, 73–75 und 79", "art": "75", "path": "", "fault": null}
+{"act": "MWSTG", "site": "62/2", "text": "Artikel 68–70, 73–75 und 79", "art": "79", "path": "", "fault": null}
+{"act": "MWSTG", "site": "63/1/b", "text": "Artikel 20a", "art": "20a", "path": "", "fault": null}
+{"act": "MWSTG", "site": "63/1/b", "text": "Artikel 79a", "art": "79a", "path": "", "fault": null}
+{"act": "MWSTG", "site": "64/1/c", "text": "Artikel 51", "art": "51", "path": "", "fault": null}
+{"act": "MWSTG", "site": "66/1", "text": "Artikel 10", "art": "10", "path": "", "fault": null}
+{"act": "MWSTG", "site": "66/2", "text": "Artikel 14 Absatz 2", "art": "14", "path": "2", "fault": null}
+{"act": "MWSTG", "site": "66/3", "text": "Art. 45 Abs. 2", "art": "45", "path": "2", "fault": null}
+{"act": "MWSTG", "site": "67/2", "text": "Art. 13", "art": "13", "path": "", "fault": null}
+{"act": "MWSTG", "site": "70/2", "text": "Art. 42 Abs. 6", "art": "42", "path": "6", "fault": null}
+{"act": "MWSTG", "site": "70/3", "text": "Art. 31 Abs. 3 und 32 Abs. 2", "art": "31", "path": "3", "fault": null}
+{"act": "MWSTG", "site": "70/3", "text": "Art. 31 Abs. 3 und 32 Abs. 2", "art": "32", "path": "2", "fault": null}
+{"act": "MWSTG", "site": "72/4", "text": "Artikel 80", "art": "80", "path": "", "fault": null}
+{"act": "MWSTG", "site": "74/2/a", "text": "Artikel 75", "art": "75", "path": "", "fault": null}
+{"act": "MWSTG", "site": "74/2/e", "text": "Artikel 79a", "art": "79a", "path": "", "fault": null}
+{"act": "MWSTG", "site": "76b/2", "text": "Artikel 76 Absatz 3", "art": "76", "path": "3", "fault": null}
+{"act": "MWSTG", "site": "76b/2", "text": "Artikel 76a Absatz 3", "art": "76a", "path": "3", "fault": null}
+{"act": "MWSTG", "site": "78/1", "text": "Artikel 73 Absatz 2", "art": "73", "path": "2", "fault": null}
+{"act": "MWSTG", "site": "79a/1", "text": "Artikel 7 Absatz 3 Buchstabe b", "art": "7", "path": "3/b", "fault": null}
+{"act": "MWSTG", "site": "79a/3", "text": "Artikel 53 Absatz 1 Buchstabe a", "art": "53", "path": "1/a", "fault": null}
+{"act": "MWSTG", "site": "86/7", "text": "Artikeln 72, 78 und 82", "art": "72", "path": "", "fault": null}
+{"act": "MWSTG", "site": "86/7", "text": "Artikeln 72, 78 und 82", "art": "78", "path": "", "fault": null}
+{"act": "MWSTG", "site": "86/7", "text": "Artikeln 72, 78 und 82", "art": "82", "path": "", "fault": null}
+{"act": "MWSTG", "site": "86/7", "text": "Artikel 72", "art": "72", "path": "", "fault": null}
+{"act": "MWSTG", "site": "86/7", "text": "Artikel 82", "art": "82", "path": "", "fault": null}
+{"act": "MWSTG", "site": "86/8", "text": "Artikel 93 Absatz 7", "art": "93", "path": "7", "fault": null}
+{"act": "MWSTG", "site": "86a/1", "text": "Art. 35a", "art": "35a", "path": "", "fault": null}
+{"act": "MWSTG", "site": "86a/3", "text": "Art. 36", "art": "36", "path": "", "fault": null}
+{"act": "MWSTG", "site": "86a/3", "text": "Art. 37 Abs. 5", "art": "37", "path": "5", "fault": null}
+{"act": "MWSTG", "site": "86a/3", "text": "Art. 37 Abs. 1–4", "art": "37", "path": "1", "fault": null}
+{"act": "MWSTG", "site": "86a/3", "text": "Art. 37 Abs. 1–4", "art": "37", "path": "4", "fault": null}
+{"act": "MWSTG", "site": "88/2/b", "text": "Artikel 94 Absatz 1", "art": "94", "path": "1", "fault": null}
+{"act": "MWSTG", "site": "93/2", "text": "Art. 11", "art": "11", "path": "", "fault": null}
+{"act": "MWSTG", "site": "93/2", "text": "Art. 22", "art": "22", "path": "", "fault": null}
+{"act": "MWSTG", "site": "94/2", "text": "Artikel 93 Absatz 7", "art": "93", "path": "7", "fault": null}
+{"act": "MWSTG", "site": "96/6", "text": "Art. 72 Abs. 1", "art": "72", "path": "1", "fault": null}
+{"act": "MWSTG", "site": "101/2", "text": "Artikel 98 Buchstabe a", "art": "98", "path": "a", "fault": null}
+{"act": "MWSTG", "site": "101/2", "text": "Artikeln 96 und 97", "art": "96", "path": "", "fault": null}
+{"act": "MWSTG", "site": "101/2", "text": "Artikeln 96 und 97", "art": "97", "path": "", "fault": null}
+{"act": "MWSTG", "site": "101/3", "text": "Artikeln 96 und 97", "art": "96", "path": "", "fault": null}
+{"act": "MWSTG", "site": "101/3", "text": "Artikeln 96 und 97", "art": "97", "path": "", "fault": null}
+{"act": "MWSTG", "site": "102/4", "text": "Artikel 72 Absatz 2", "art": "72", "path": "2", "fault": null}
+{"act": "MWSTG", "site": "104/3", "text": "Art. 68 und 73", "art": "68", "path": "", "fault": null}
+{"act": "MWSTG", "site": "104/3", "text": "Art. 68 und 73", "art": "73", "path": "", "fault": null}
+{"act": "MWSTG", "site": "104/3", "text": "Artikel 78", "art": "78", "path": "", "fault": null}
+{"act": "MWSTG", "site": "105/1/b/1", "text": "Artikel 96 Absätze 1–3", "art": "96", "path": "1", "fault": null}
+{"act": "MWSTG", "site": "105/1/b/1", "text": "Artikel 96 Absätze 1–3", "art": "96", "path": "3", "fault": null}
+{"act": "MWSTG", "site": "105/1/b/2", "text": "Artikel 96 Absatz 4", "art": "96", "path": "4", "fault": null}
+{"act": "MWSTG", "site": "105/3/a", "text": "Artikel 42", "art": "42", "path": "", "fault": null}
+{"act": "MWSTG", "site": "106/1", "text": "Artikeln 86–90", "art": "86", "path": "", "fault": null}
+{"act": "MWSTG", "site": "106/1", "text": "Artikeln 86–90", "art": "90", "path": "", "fault": null}
+{"act": "MWSTG", "site": "106/2", "text": "Artikel 91", "art": "91", "path": "", "fault": null}
+{"act": "MWSTG", "site": "107/1/c", "text": "Artikel 24 Absatz 2", "art": "24", "path": "2", "fault": null}
+{"act": "MWSTG", "site": "112/1", "text": "Artikel 113", "art": "113", "path": "", "fault": null}
+{"act": "MWSTG", "site": "113/1", "text": "Artikel 10 Absatz 2", "art": "10", "path": "2", "fault": null}
+{"act": "MWSTG", "site": "113/2", "text": "Artikel 32", "art": "32", "path": "", "fault": null}
+{"act": "MWSTG", "site": "113/3", "text": "Artikel 91", "art": "91", "path": "", "fault": null}
+{"act": "MWSTG", "site": "115/1", "text": "Artikel 112 und 113", "art": "112", "path": "", "fault": null}
+{"act": "MWSTG", "site": "115/1", "text": "Artikel 112 und 113", "art": "113", "path": "", "fault": null}
+{"act": "MWSTG", "site": "115/1", "text": "Artikel 37 Absatz 1", "art": "37", "path": "1", "fault": null}
+{"act": "MWSTG", "site": "115b/1", "text": "Artikel 35a", "art": "35a", "path": "", "fault": null}
+{"act": "MWSTG", "site": "115b/2", "text": "Artikel 53 Absatz 1 Buchstabe a", "art": "53", "path": "1/a", "fault": null}
+{"act": "MWSTG", "site": "115b/2/a", "text": "Artikel 20a", "art": "20a", "path": "", "fault": null}
+{"act": "MWSTG", "site": "116/2", "text": "Artikel 34 Absatz 3 und 78 Absatz 4", "art": "34", "path": "3", "fault": null}
+{"act": "MWSTG", "site": "116/2", "text": "Artikel 34 Absatz 3 und 78 Absatz 4", "art": "78", "path": "4", "fault": null}
+{"act": "MWSTV", "site": "33", "text": "Artikel 112", "art": "112", "path": "", "fault": null}
+{"act": "MWSTV", "site": "50a/1/c", "text": "Artikel 50", "art": "50", "path": "", "fault": null}
+{"act": "MWSTV", "site": "51a/1/c", "text": "Artikel 51", "art": "51", "path": "", "fault": null}
+{"act": "MWSTV", "site": "58", "text": "Artikel 45", "art": "45", "path": "", "fault": null}
+{"act": "MWSTV", "site": "63/2", "text": "Art. 48a", "art": "48a", "path": "", "fault": null}
+{"act": "MWSTV", "site": "76c/2/b/3", "text": "Artikel 86 Absatz 2 erster Satz", "art": "86", "path": "2", "fault": null}
+{"act": "MWSTV", "site": "79/3", "text": "Artikel 69 Absätze 1–3, 70 und 71", "art": "69", "path": "1", "fault": null}
+{"act": "MWSTV", "site": "79/3", "text": "Artikel 69 Absätze 1–3, 70 und 71", "art": "69", "path": "3", "fault": null}
+{"act": "MWSTV", "site": "79/3", "text": "Artikel 69 Absätze 1–3, 70 und 71", "art": "70", "path": "", "fault": null}
+{"act": "MWSTV", "site": "79/3", "text": "Artikel 69 Absätze 1–3, 70 und 71", "art": "71", "path": "", "fault": null}
+{"act": "MWSTV", "site": "81/4", "text": "Artikel 72 Absätze 1–3, 73 und 74", "art": "72", "path": "1", "fault": null}
+{"act": "MWSTV", "site": "81/4", "text": "Artikel 72 Absätze 1–3, 73 und 74", "art": "72", "path": "3", "fault": null}
+{"act": "MWSTV", "site": "81/4", "text": "Artikel 72 Absätze 1–3, 73 und 74", "art": "73", "path": "", "fault": null}
+{"act": "MWSTV", "site": "81/4", "text": "Artikel 72 Absätze 1–3, 73 und 74", "art": "74", "path": "", "fault": null}
+{"act": "MWSTV", "site": "83/1", "text": "Artikel 79 Absatz 3", "art": "79", "path": "3", "fault": null}
+{"act": "MWSTV", "site": "88/3", "text": "Artikeln 84 und 86", "art": "84", "path": "", "fault": null}
+{"act": "MWSTV", "site": "88/3", "text": "Artikeln 84 und 86", "art": "86", "path": "", "fault": null}
+{"act": "MWSTV", "site": "90", "text": "Artikel 55 Absatz 3", "art": "55", "path": "3", "fault": null}
+{"act": "MWSTV", "site": "90", "text": "Artikel 55 Absatz 2", "art": "55", "path": "2", "fault": null}
+{"act": "MWSTV", "site": "94/1", "text": "Artikeln 84, 86 und 88", "art": "84", "path": "", "fault": null}
+{"act": "MWSTV", "site": "94/1", "text": "Artikeln 84, 86 und 88", "art": "86", "path": "", "fault": null}
+{"act": "MWSTV", "site": "94/1", "text": "Artikeln 84, 86 und 88", "art": "88", "path": "", "fault": null}
+{"act": "MWSTV", "site": "95", "text": "Artikeln 84, 86 und 88", "art": "84", "path": "", "fault": null}
+{"act": "MWSTV", "site": "95", "text": "Artikeln 84, 86 und 88", "art": "86", "path": "", "fault": null}
+{"act": "MWSTV", "site": "95", "text": "Artikeln 84, 86 und 88", "art": "88", "path": "", "fault": null}
+{"act": "MWSTV", "site": "98/1", "text": "Artikel 97 Absatz 1", "art": "97", "path": "1", "fault": null}
+{"act": "MWSTV", "site": "100", "text": "Artikel 77–96", "art": "77", "path": "", "fault": null}
+{"act": "MWSTV", "site": "100", "text": "Artikel 77–96", "art": "96", "path": "", "fault": null}
+{"act": "MWSTV", "site": "106/3", "text": "Artikel 79 Absatz 4 beziehungsweise Artikel 81 Absatz 5", "art": "79", "path": "4", "fault": null}
+{"act": "MWSTV", "site": "106/3", "text": "Artikel 79 Absatz 4 beziehungsweise Artikel 81 Absatz 5", "art": "81", "path": "5", "fault": null}
+{"act": "MWSTV", "site": "107/1", "text": "Artikeln 84, 86 und 88", "art": "84", "path": "", "fault": null}
+{"act": "MWSTV", "site": "107/1", "text": "Artikeln 84, 86 und 88", "art": "86", "path": "", "fault": null}
+{"act": "MWSTV", "site": "107/1", "text": "Artikeln 84, 86 und 88", "art": "88", "path": "", "fault": null}
+{"act": "MWSTV", "site": "107/3", "text": "Artikel 79 Absatz 4 beziehungsweise Artikel 81 Absatz 5", "art": "79", "path": "4", "fault": null}
+{"act": "MWSTV", "site": "107/3", "text": "Artikel 79 Absatz 4 beziehungsweise Artikel 81 Absatz 5", "art": "81", "path": "5", "fault": null}
+{"act": "MWSTV", "site": "119", "text": "Artikel 118 Absatz 1 Buchstaben a–d", "art": "118", "path": "1/a", "fault": null}
+{"act": "MWSTV", "site": "119", "text": "Artikel 118 Absatz 1 Buchstaben a–d", "art": "118", "path": "1/d", "fault": null}
+{"act": "MWSTV", "site": "121", "text": "Artikel 118–120", "art": "118", "path": "", "fault": null}
+{"act": "MWSTV", "site": "121", "text": "Artikel 118–120", "art": "120", "path": "", "fault": null}
+{"act": "MWSTV", "site": "126/1/a/4", "text": "Artikel 143", "art": "143", "path": "", "fault": null}
+{"act": "MWSTV", "site": "127/1/a/3", "text": "Artikel 143", "art": "143", "path": "", "fault": null}
+{"act": "MWSTV", "site": "127/1/g", "text": "Artikeln 79 Absätze 3 und 4, 81 Absätze 4 und 5 sowie 83 Absatz 1", "art": "79", "path": "3", "fault": null}
+{"act": "MWSTV", "site": "127/1/g", "text": "Artikeln 79 Absätze 3 und 4, 81 Absätze 4 und 5 sowie 83 Absatz 1", "art": "79", "path": "4", "fault": null}
+{"act": "MWSTV", "site": "127/1/g", "text": "Artikeln 79 Absätze 3 und 4, 81 Absätze 4 und 5 sowie 83 Absatz 1", "art": "81", "path": "4", "fault": null}
+{"act": "MWSTV", "site": "127/1/g", "text": "Artikeln 79 Absätze 3 und 4, 81 Absätze 4 und 5 sowie 83 Absatz 1", "art": "81", "path": "5", "fault": null}
+{"act": "MWSTV", "site": "127/1/g", "text": "Artikeln 79 Absätze 3 und 4, 81 Absätze 4 und 5 sowie 83 Absatz 1", "art": "83", "path": "1", "fault": null}
+{"act": "MWSTV", "site": "128/1/a", "text": "Artikel 126 beziehungsweise 127", "art": "126", "path": "", "fault": null}
+{"act": "MWSTV", "site": "128/1/a", "text": "Artikel 126 beziehungsweise 127", "art": "127", "path": "", "fault": null}
+{"act": "MWSTV", "site": "136", "text": "Artikel 134", "art": "134", "path": "", "fault": null}
+{"act": "MWSTV", "site": "143/5", "text": "Artikeln 144 und 145", "art": "144", "path": "", "fault": null}
+{"act": "MWSTV", "site": "143/5", "text": "Artikeln 144 und 145", "art": "145", "path": "", "fault": null}
+{"act": "MWSTV", "site": "143/5", "text": "Artikel 146", "art": "146", "path": "", "fault": null}
+{"act": "MWSTV", "site": "145/2", "text": "Artikel 143 Absatz 3", "art": "143", "path": "3", "fault": null}
+{"act": "MWSTV", "site": "145/3", "text": "Artikel 144 Absatz 1 Buchstabe a", "art": "144", "path": "1/a", "fault": null}
+{"act": "MWSTV", "site": "145/3", "text": "Artikel 10", "art": "10", "path": "", "fault": null}
+{"act": "MWSTV", "site": "146/2", "text": "Artikel 145 Absatz 3", "art": "145", "path": "3", "fault": null}
+{"act": "MWSTV", "site": "147", "text": "Artikel 122", "art": "122", "path": "", "fault": null}
+{"act": "MWSTV", "site": "149/1", "text": "Artikeln 144 und 145", "art": "144", "path": "", "fault": null}
+{"act": "MWSTV", "site": "149/1", "text": "Artikeln 144 und 145", "art": "145", "path": "", "fault": null}
+{"act": "MWSTV", "site": "149/1", "text": "Artikel 144 Absatz 1 Buchstabe a", "art": "144", "path": "1/a", "fault": null}
+{"act": "MWSTV", "site": "150", "text": "Artikel 143 Absatz 2 Buchstabe a", "art": "143", "path": "2/a", "fault": null}
+{"act": "MWSTV", "site": "166/2", "text": "Artikel 98 Absatz 2", "art": "98", "path": "2", "fault": null}
+{"act": "MWSTV", "site": "166/3", "text": "Artikeln 79, 81 und 98", "art": "79", "path": "", "fault": null}
+{"act": "MWSTV", "site": "166/3", "text": "Artikeln 79, 81 und 98", "art": "81", "path": "", "fault": null}
+{"act": "MWSTV", "site": "166/3", "text": "Artikeln 79, 81 und 98", "art": "98", "path": "", "fault": null}
+{"act": "MWSTV", "site": "166a", "text": "Artikel 9a", "art": "9a", "path": "", "fault": null}
+{"act": "MWSTV", "site": "166e/2", "text": "Artikel 98 Absatz 2", "art": "98", "path": "2", "fault": null}
+{"act": "MWSTV", "site": "167/1", "text": "Artikel 76", "art": "76", "path": "", "fault": "notYetInForce"}
+{"act": "MWSTV", "site": "167/2", "text": "Artikel 76", "art": "76", "path": "", "fault": "notYetInForce"}

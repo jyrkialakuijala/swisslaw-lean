@@ -408,5 +408,25 @@
   "file": "SR-311.0-StGB-de-20261101.txt",
   "sha256": "34000e9e21c997e0693a66006e2fea9d737c449cd3283fb801c0ab1d5a72b29a",
   "xmlSha256": "1bcc8bd6d5654c53d3392e922a9f8f657ecd12e44d17a3d14d686f17cd90010b"
+ },
+ {
+  "abbrev": "MWSTG",
+  "sr": "641.20",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/2009/615",
+  "version": "2025-03-31",
+  "language": "de",
+  "file": "SR-641.20-MWSTG-de-20250331.txt",
+  "sha256": "006d8ed2c0cf183d7782290e65fc4eb5043d45c136d716ca050b16db5ec123cd",
+  "xmlSha256": "3eb05b4d9b2860839cd442c22c61940049fe5c6c6507c77bdaba4b9c366d038d"
+ },
+ {
+  "abbrev": "MWSTV",
+  "sr": "641.201",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/2009/828",
+  "version": "2026-10-28",
+  "language": "de",
+  "file": "SR-641.201-MWSTV-de-20261028.txt",
+  "sha256": "353b45cb857c300c84e116919fbdb2421e1b02d2075cfd3981477fc7f3a75c37",
+  "xmlSha256": "a5dbebac10c0370cf9b1419be3e44f3c554ac18d4c4627308506460025d0ad20"
  }
 ]

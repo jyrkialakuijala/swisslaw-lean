@@ -32,9 +32,9 @@
     "articlesRepealed": 28,
     "subdivisions": 433,
     "subdivisionsRepealed": 11,
-    "internalCitations": 59,
+    "internalCitations": 65,
     "internalCitationFaults": 0,
-    "externalCitations": 66,
+    "externalCitations": 60,
     "duplicateArticles": 0,
     "duplicateSubdivisions": 0
   },
@@ -162,9 +162,9 @@
     "articlesRepealed": 44,
     "subdivisions": 565,
     "subdivisionsRepealed": 35,
-    "internalCitations": 130,
+    "internalCitations": 134,
     "internalCitationFaults": 0,
-    "externalCitations": 68,
+    "externalCitations": 64,
     "duplicateArticles": 0,
     "duplicateSubdivisions": 0
   },
@@ -529,6 +529,32 @@
     "internalCitations": 512,
     "internalCitationFaults": 3,
     "externalCitations": 115,
+    "duplicateArticles": 0,
+    "duplicateSubdivisions": 0
+  },
+  "MWSTG": {
+    "sr": "641.20",
+    "version": "2025-03-31",
+    "articles": 132,
+    "articlesRepealed": 0,
+    "subdivisions": 794,
+    "subdivisionsRepealed": 9,
+    "internalCitations": 187,
+    "internalCitationFaults": 0,
+    "externalCitations": 130,
+    "duplicateArticles": 0,
+    "duplicateSubdivisions": 0
+  },
+  "MWSTV": {
+    "sr": "641.201",
+    "version": "2026-10-28",
+    "articles": 196,
+    "articlesRepealed": 19,
+    "subdivisions": 634,
+    "subdivisionsRepealed": 11,
+    "internalCitations": 69,
+    "internalCitationFaults": 2,
+    "externalCitations": 223,
     "duplicateArticles": 0,
     "duplicateSubdivisions": 0
   }
