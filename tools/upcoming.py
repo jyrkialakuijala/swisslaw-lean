@@ -21,8 +21,8 @@ the project is run on the law of each step and compared with the law of the step
 
 For each step, writes SwissLaw/Gen/<ns>/<Act>.lean (the structure of the later versions)
 and SwissLaw/Gen/<ns>.lean (the citations into them, checked by the kernel), where <ns>
-is `Upcoming` for the first step and `Upcoming<year>` for the later ones; and
-docs/data/upcoming[-<year>].json and results/upcoming[-<year>].csv. The texts of all
+is `Upcoming<year>` (tools/steps.py); and docs/data/upcoming-<year>.json (with the list of
+the steps in docs/data/upcoming.json) and results/upcoming-<year>.csv. The texts of all
 steps go to sources/upcoming/, with one manifest.
 """
 import csv, hashlib, json, pathlib, re, sys
@@ -36,11 +36,12 @@ import totext as tt  # noqa: E402
 import check_quotes as cq  # noqa: E402
 import finma_tasks as ft  # noqa: E402
 import compare as cmp  # noqa: E402
+import steps  # noqa: E402
 
 ROOT = g.ROOT
 GEN = ROOT / "SwissLaw" / "Gen"
 SRC = ROOT / "sources" / "upcoming"
-# `Gen.ERV.act.allInForce [...]`, `Gen.Upcoming.ERV.act…`, `Gen.Upcoming2029.ERV.act…`
+# `Gen.ERV.act.allInForce [...]`, `Gen.Upcoming2027.ERV.act…`, `Gen.Upcoming2029.ERV.act…`
 LIST = re.compile(r"Gen\.(?:(Upcoming\d*)\.)?(\w+)\.act\.allInForce\s*\[([^\]]*)\]\s*=\s*true", re.S)
 # The pattern of tools/findings.py for a transitional deadline.
 DEADLINE = re.compile(r"(?:bis (?:zum|spätestens)?|spätestens (?:am|bis)?|innert[^.;]{0,40}?bis)\s*" + en.DATE.pattern)
@@ -54,11 +55,11 @@ def load():
 
 
 def step_ns(k, step):
-    return "Upcoming" if k == 0 else f"Upcoming{step['date'][:4]}"
+    return steps.namespace(step)
 
 
 def step_suffix(k, step):
-    return "" if k == 0 else f"-{step['date'][:4]}"
+    return steps.suffix(step)
 
 
 class World:
@@ -505,6 +506,7 @@ def built_explained(ab, spec, info):
 
 def main():
     acts, up = load()
+    steps.check(up["steps"])
     ws = worlds(acts, up)
     for step, ns, base, then, moved in ws:
         for ab in moved:
@@ -519,6 +521,11 @@ def main():
     manifest = []
     for k, (step, ns, base, then, moved) in enumerate(ws):
         run_step(k, step, ns, base, then, moved, up["steps"], src_texts, manifest, built_info)
+    # The list of the steps, for the website and tools/results.py: each step has a file of its own.
+    (ROOT / "docs" / "data" / "upcoming.json").write_text(json.dumps(
+        {"steps": [{"date": s["date"], "file": "upcoming" + steps.suffix(s)} for s in up["steps"]]}, indent=1) + "\n")
+    for stale in [ROOT / "results" / "upcoming.csv"]:      # the name of the first step before the steps were named by year
+        stale.unlink(missing_ok=True)
     (SRC / "manifest.json").write_text(json.dumps(manifest, indent=1, ensure_ascii=False) + "\n")
 
 

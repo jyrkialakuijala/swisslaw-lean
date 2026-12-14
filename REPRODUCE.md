@@ -68,6 +68,40 @@ SELECT ?d WHERE {
 } ORDER BY DESC(?d)
 ```
 
+## When a step enters into force
+
+`tools/upcoming.json` lists the dates ahead as steps; `tools/steps.py` names each by its year
+(`Gen.Upcoming2027`, `docs/data/upcoming-2027.json`) and is the one place a tool asks for a
+step's date, namespace or file. On the date of the first step its versions are the law in
+force, and `tools/rollover.py` makes the project say so.
+
+```sh
+# Before the date: what the day will bring, in a copy of the tree (this tree is not touched).
+python3 -I tools/rollover.py                  # what it would do
+tools/rehearse.sh /path/to/an/empty/place     # applies it there, runs the pipeline and the build, lists what fails
+git worktree remove --force /path/to/an/empty/place
+
+# On or after the date.
+git tag law-before-2027-01-01                 # the last state of the law before the step
+python3 -I tools/rollover.py --apply          # acts.json, the cache, the circulars, upcoming.json, the modules' names
+python3 -I tools/fetch.py --force FINMAG BankV ERV LiqV GwV-FINMA FinfraV FINMA-GebV RVV-FINMA LiqV-FINMA
+python3 -I tools/fetch.py --force --lang FRA FINMAG BankV ERV LiqV GwV-FINMA FinfraV FINMA-GebV RVV-FINMA LiqV-FINMA
+python3 -I tools/fetch.py --force --lang ITA FINMAG BankV ERV LiqV GwV-FINMA FinfraV FINMA-GebV RVV-FINMA LiqV-FINMA
+python3 -I tools/srindex.py                   # the SR index with the acts the step brought
+tools/pipeline.sh                             # sources/manifest.json: an xmlSha256 that differs from the one
+                                              # rollover.py printed is a text Fedlex changed since
+lake build
+tools/audit.sh
+python3 -I tools/check_golden.py              # read the list, then --update
+```
+
+`rollover.py` prints the same list for the step at hand. What stays by hand is what the
+rehearsal lists: an in-force theorem that fails names a provision the step changed (the module
+follows the new text, or its «before» side moves to `Gen.Dated.<Act>_<date>`); a quotation
+`tools/check_quotes.py` no longer finds is of the outgoing wording; the example of
+`tools/check_document.py --selftest` and the two modules of `tools/check_steps.py --selftest`
+are of the step that left; and prose that says «from 2027» is read again.
+
 Toolchain: Lean as pinned in `lean-toolchain`; Python 3 (standard library
 only, except `python3-dateutil` for `check_dates.py`); Node.js for
 `check_vectors.mjs`.

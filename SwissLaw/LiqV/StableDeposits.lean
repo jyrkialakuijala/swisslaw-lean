@@ -1,7 +1,7 @@
 import SwissLaw.Money
 import SwissLaw.BankG.DepositProtection
-import SwissLaw.Gen.Upcoming.LiqV
-import SwissLaw.Gen.Upcoming.LiqV_FINMA
+import SwissLaw.Gen.Upcoming2027.LiqV
+import SwissLaw.Gen.Upcoming2027.LiqV_FINMA
 
 /-!
 # Stabile Einlagen ab 1. Januar 2027 — Art. 16 LiqV, Art. 46, 47 und 50 LiqV-FINMA
@@ -231,8 +231,8 @@ def clientK : Deposit :=
 /-- Every provision formalized here is in force in the generated structures of
 the LiqV and the LiqV-FINMA of 1 January 2027. -/
 theorem stableDeposits_provisions_in_force :
-    Gen.Upcoming.LiqV.act.allInForce [("16", "3bis"), ("16", "3ter")] = true ∧
-    Gen.Upcoming.LiqV_FINMA.act.allInForce
+    Gen.Upcoming2027.LiqV.act.allInForce [("16", "3bis"), ("16", "3ter")] = true ∧
+    Gen.Upcoming2027.LiqV_FINMA.act.allInForce
       [("46", "1/a"), ("46", "1/b"), ("46", "1/c"), ("46", "2"), ("46", "3/a/1"), ("46", "3/a/2"),
        ("46", "3/b"), ("47", "1/a"), ("47", "1/b"), ("47", "2/a"), ("47", "2/b"), ("50", "a"),
        ("50", "b"), ("50", "c")] = true := by

@@ -1,8 +1,8 @@
 import SwissLaw.Money
 import SwissLaw.LiqV.Ratios
 import SwissLaw.LiqV.StableDeposits
-import SwissLaw.Gen.Upcoming.LiqV
-import SwissLaw.Gen.Upcoming.LiqV_FINMA
+import SwissLaw.Gen.Upcoming2027.LiqV
+import SwissLaw.Gen.Upcoming2027.LiqV_FINMA
 
 /-!
 # Die LCR als Rechner ab 1. Januar 2027 — Anhang 2 und 3 LiqV, Art. 54–80 LiqV-FINMA
@@ -792,9 +792,9 @@ def exampleBank : Report where
 /-- Every provision formalized here is in force in the generated structures of
 the LiqV and the LiqV-FINMA of 1 January 2027. -/
 theorem lcr_provisions_in_force :
-    Gen.Upcoming.LiqV.act.allInForce
+    Gen.Upcoming2027.LiqV.act.allInForce
       [("16", "1"), ("16", "2"), ("16", "3"), ("16", "4"), ("16", "5"), ("16", "6")] = true ∧
-    Gen.Upcoming.LiqV_FINMA.act.allInForce
+    Gen.Upcoming2027.LiqV_FINMA.act.allInForce
       [("54", "1/a"), ("54", "1/b"), ("56", "6/a"), ("56", "6/b"), ("56", "6/c"),
        ("60", "1"), ("60", "2/a"), ("60", "2/b"), ("60", "2/c/1"), ("60", "2/c/2"),
        ("60", "2/c/3"), ("68", "1"), ("68", "2/a"), ("68", "2/b"), ("69", "2"), ("71", "2"),
@@ -804,7 +804,7 @@ theorem lcr_provisions_in_force :
 
 /-- The points of Anhänge 2 and 3 LiqV cited in this module are in the text of 2027. -/
 theorem lcr_annex_points :
-    Gen.Upcoming.LiqV.act.allInForce
+    Gen.Upcoming2027.LiqV.act.allInForce
       [("Anhang 2", "2.5"), ("Anhang 2", "5.6"), ("Anhang 2", "8.1"), ("Anhang 2", "14.1"),
        ("Anhang 2", "15"), ("Anhang 3", "5.1")] = true := by
   decide +kernel

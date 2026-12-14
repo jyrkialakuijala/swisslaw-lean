@@ -1,6 +1,6 @@
 import SwissLaw.Money
 import SwissLaw.LiqV.Outflows
-import SwissLaw.Gen.Upcoming.LiqV_FINMA
+import SwissLaw.Gen.Upcoming2027.LiqV_FINMA
 
 /-!
 # Collateral on a rating downgrade — LiqV-FINMA Art. 65
@@ -53,7 +53,7 @@ example : line 4 [⟨5, 100⟩, ⟨7, 200⟩, ⟨8, 400⟩] = (.ratingTrigger, 3
 
 /-- Every provision cited in this module is in force from 2027. -/
 theorem triggers_provisions_in_force :
-    SwissLaw.Gen.Upcoming.LiqV_FINMA.act.allInForce [("65", "1"), ("65", "2")] = true := by
+    SwissLaw.Gen.Upcoming2027.LiqV_FINMA.act.allInForce [("65", "1"), ("65", "2")] = true := by
   decide +kernel
 
 end SwissLaw.LiqV.RatingTriggers

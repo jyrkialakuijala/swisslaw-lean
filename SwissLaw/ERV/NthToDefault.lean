@@ -1,5 +1,5 @@
 import SwissLaw.ERV.LargeExposurePositions
-import SwissLaw.Gen.Upcoming.RVV_FINMA
+import SwissLaw.Gen.Upcoming2027.RVV_FINMA
 
 /-!
 # Nth-to-default baskets — RVV-FINMA Art. 14
@@ -100,7 +100,7 @@ example : (counted 3 1 (basket.filter (·.issuer != "E"))).map (·.issuer) = ["B
 
 /-- Every provision cited in this module is in force from 2027. -/
 theorem nth_provisions_in_force :
-    SwissLaw.Gen.Upcoming.RVV_FINMA.act.allInForce [("14", "a"), ("14", "b")] = true := by
+    SwissLaw.Gen.Upcoming2027.RVV_FINMA.act.allInForce [("14", "a"), ("14", "b")] = true := by
   decide +kernel
 
 end SwissLaw.ERV.Positions.NthToDefault

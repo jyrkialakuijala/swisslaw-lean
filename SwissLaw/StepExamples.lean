@@ -86,7 +86,7 @@ def examples : List Example := [
     fun s => b (if s.from2027 then ERV.Systemic.Table.coveredBy2027 (1341 * ERV.Systemic.Table.bn)
                 else ERV.Systemic.Table.coveredBy2025 (1341 * ERV.Systemic.Table.bn))⟩,
   ⟨"Supervisory areas of the GebV pointing to a FINMAG letter not in force", "FINMA-GebV Art. 3 Abs. 1",
-    fun s => (if s.from2027 then FINMAG.Levy.unresolved Gen.Upcoming.FINMAG.act true
+    fun s => (if s.from2027 then FINMAG.Levy.unresolved Gen.Upcoming2027.FINMAG.act true
               else FINMAG.Levy.unresolved Gen.FINMAG.act false).length⟩,
   ⟨"Foreign venue trading Swiss shares, not grandfathered: recognitions needed", "FinfraG Art. 41–41c",
     fun s => (FinfraG.ForeignVenues.recognitionsNeeded s.date ⟨false, true, false, false, false, true⟩).length⟩,

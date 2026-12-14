@@ -1,6 +1,6 @@
 import SwissLaw.ERV.Systemic
 import SwissLaw.Gen.ERV
-import SwissLaw.Gen.Upcoming.ERV
+import SwissLaw.Gen.Upcoming2027.ERV
 
 /-!
 # Anhang 9 ERV — the surcharges of systemically important banks
@@ -153,7 +153,7 @@ theorem no_gap_2027 (x : Nat) : coveredBy2027 x = true := by
 /-- Every provision cited in this module is in force, in both versions. -/
 theorem table_provisions_in_force :
     SwissLaw.Gen.ERV.act.allInForce [("129", "2"), ("129", "3"), ("129", "4")] = true ∧
-    SwissLaw.Gen.Upcoming.ERV.act.allInForce [("129", "2"), ("129", "3"), ("129", "4")] = true := by
+    SwissLaw.Gen.Upcoming2027.ERV.act.allInForce [("129", "2"), ("129", "3"), ("129", "4")] = true := by
   constructor <;> decide +kernel
 
 end SwissLaw.ERV.Systemic.Table

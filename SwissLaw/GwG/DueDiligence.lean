@@ -1,7 +1,7 @@
 import SwissLaw.Money
 import SwissLaw.Gen.GwG
 import SwissLaw.Gen.GwV_FINMA
-import SwissLaw.Gen.Upcoming.GwV_FINMA
+import SwissLaw.Gen.Upcoming2027.GwV_FINMA
 
 /-!
 # Sorgfaltspflichten — Art. 3, 4, 6, 7 und 7a GwG mit der GwV-FINMA
@@ -602,7 +602,7 @@ theorem controllingPersons2027_nonempty (st : List Stake) (d : Bool) (o : List S
 /-- The provisions of 2027 formalized here are in force in the generated
 structure of the GwV-FINMA of 1 January 2027. -/
 theorem dueDiligence_provisions_2027 :
-    Gen.Upcoming.GwV_FINMA.act.allInForce [("56", "1"), ("56", "2"), ("56", "3")] = true := by
+    Gen.Upcoming2027.GwV_FINMA.act.allInForce [("56", "1"), ("56", "2"), ("56", "3")] = true := by
   decide +kernel
 
 end SwissLaw.GwG

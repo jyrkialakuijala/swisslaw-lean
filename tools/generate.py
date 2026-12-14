@@ -253,7 +253,7 @@ def parse_act(path):
     return arts
 
 
-ZIFF = re.compile(r"^(?!\d{1,2}\.\d{1,2}\.\d{4})(\d{1,3}(?:\.\d{1,3})*)\.?(?:\s|$)")
+ZIFF = re.compile(r"^(?!\d{1,2}\.\d{1,2}\.\d{4})(\d{1,3}(?:\.\d{1,3})*[a-z]?)\.?(?:\s|$)")
 ANNEX_NUM = re.compile(r"^Anhang(?:\s+(\d+[a-z]*|[IVX]+))?\b")
 
 

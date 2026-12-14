@@ -927,10 +927,10 @@ the LiqV-FINMA on liquidity. They replace FINMA circulars 2013/7, 2019/1 and
 2015/2, repealed the same day ([tools/upcoming.json](tools/upcoming.json) names
 FINMA's announcements). `tools/upcoming.py` runs the project's checks on the law
 as it will stand and compares the results with the law in force
-([views](docs/views.html#upcoming), [data](docs/data/upcoming.json)). The
-structure of the nine acts is generated in `SwissLaw/Gen/Upcoming/`, their
+([views](docs/views.html#upcoming), [data](docs/data/upcoming-2027.json)). The
+structure of the nine acts is generated in `SwissLaw/Gen/Upcoming2027/`, their
 text is in `sources/upcoming/`, and the kernel checks the citations into them
-in `SwissLaw/Gen/Upcoming.lean`. The view shows every changed article of an act
+in `SwissLaw/Gen/Upcoming2027.lean`. The view shows every changed article of an act
 in force side by side, before and after, with the changed words marked (35 in
 2027, 7 in 2029); the articles the Lean modules formalize are flagged.
 
@@ -963,7 +963,7 @@ circulars' text.
   into force. The changed acts keep nine transitional deadlines that passed
   before 2027 (BankV Art. 69 Abs. 2 and 3, ERV Art. 148b, FinfraV Art. 129 and
   133, the last extended three times to 30 September 2023), unchanged from
-  today's text (`deadlinesPassed` in `docs/data/upcoming.json`).
+  today's text (`deadlinesPassed` in `docs/data/upcoming-2027.json`).
 - No citation between the acts that resolves today fails in 2027, and none in
   the circulars that stay in force. The two failing citations in the FINMAG of
   2027 fail today too.

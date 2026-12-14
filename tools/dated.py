@@ -19,6 +19,7 @@ import json, pathlib, re, sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import generate as g  # noqa: E402
+import steps  # noqa: E402
 
 ROOT = g.ROOT
 OUT = ROOT / "SwissLaw" / "Gen" / "Dated"
@@ -99,12 +100,12 @@ def main():
         vs.append((a["version"], f"SwissLaw.Gen.{ident}.act"))
         for k, s in enumerate(up["steps"]):
             if ab in s["versions"]:
-                ns = "Upcoming" if k == 0 else f"Upcoming{s['date'][:4]}"
+                ns = steps.namespace(s)
                 imports.append(f"SwissLaw.Gen.{ns}.{ident}")
                 vs.append((s["date"], f"SwissLaw.Gen.{ns}.{ident}.act"))
         values.append((ab, ident, vs))
     for k, s in enumerate(up["steps"]):          # acts a step brings
-        ns = "Upcoming" if k == 0 else f"Upcoming{s['date'][:4]}"
+        ns = steps.namespace(s)
         for n in s["new"]:
             ident = g.lean_ident(n["abbrev"])
             imports.append(f"SwissLaw.Gen.{ns}.{ident}")

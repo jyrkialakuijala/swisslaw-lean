@@ -67,7 +67,12 @@ def circulars_counts():
             "faults": sum(len(c["faults"]) for c in cs), "imprecise": sum(len(c["imprecise"]) for c in cs)}
 
 
-def upcoming_counts(name="upcoming.json"):
+def upcoming_steps():
+    p = DOCS / "upcoming.json"
+    return json.loads(p.read_text())["steps"] if p.exists() else []
+
+
+def upcoming_counts(name):
     p = DOCS / name
     if not p.exists():
         return {}
@@ -148,8 +153,7 @@ def main():
         "scrutiny": scrutiny(),
         "circulars": circulars_counts(),
         "finmaTasks": finma_counts(),
-        "upcoming": upcoming_counts(),
-        "upcoming2029": upcoming_counts("upcoming-2029.json"),
+        **{"upcoming" + s["date"][:4]: upcoming_counts(s["file"] + ".json") for s in upcoming_steps()},
         # Kept apart on purpose: never add these into one number.
         "findings": {b: {f: fam[(f, b)] for f in ["reference", "numbering", "wording", "logic", "outdated"]}
                      for b in ["proved", "mechanical", "reading"]},

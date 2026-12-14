@@ -161,7 +161,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 132 | Margin numbers of the repealed circulars that no ordinance takes over — **done** (`tools/concordance.py`: 9 of 2015/2's untabled margin numbers are carried all the same, 41 dropped) | L |
 | 133 | Ordinance rules without a delegation that covers them — **done** (`results/finma-bases.csv`; 3 of 101 ingress bases give no rule-making power; finding RelV-FINMA-Ingress-BankV-35-4) | M |
 | 134 | Abbreviations used before they are introduced — **done** (`tools/textchecks.py`; 3, all from later amendments) | S |
-| 135 | Deadlines in the 2027 texts that have already passed — **done** (none new: 9 transitional deadlines carried over; `deadlinesPassed` in `docs/data/upcoming.json`) | S |
+| 135 | Deadlines in the 2027 texts that have already passed — **done** (none new: 9 transitional deadlines carried over; `deadlinesPassed` in `docs/data/upcoming-2027.json`) | S |
 | 136 | Second readings of the new findings (`data/verify/`) — **done** (63 of 63 curated findings; enforced by `tools/findings.py`) | S |
 | 137 | Findings in a form suited to the publishers' correction channels — **done** (`tools/proposals.py` → `results/proposals.md`) | S |
 | 138 | The findings explorer filtered by version and date — **done** (`textSince`; «True on» in `docs/findings.html`) | S |
@@ -447,7 +447,7 @@ is right and still to do is here.
 
 | # | Item | Size |
 |---|---|---|
-| 326 | The roll-over on 1 January 2027, written down and done: the versions of the first step of `tools/upcoming.json` become the versions of `tools/acts.json`, `Gen.Upcoming` becomes `Gen` in the 26 hand-written modules that name it, and the date `2027-01-01` leaves `annex_tables.py`, `concordance.py`, `readings.py`, `explore.py` and `textchecks.py` | L |
+| 326 | The roll-over on 1 January 2027 — **prepared** (`tools/steps.py` names the steps by year and is where a tool asks for a step's date, namespace or file; `tools/rollover.py` does the switch and `tools/rehearse.sh` tries it in a copy of the tree; [REPRODUCE.md](REPRODUCE.md)). Left for the day, as the rehearsal of 14 December 2026 lists it: the «before» side of two theorems (`ERV/Changes2027.lean`, `GwG/FinmaChanges2027.lean`) moves to `Gen.Dated`; 22 quotations of the outgoing wording in 8 modules; the example of `check_document.py --selftest` and the modules of `check_steps.py --selftest`; 56 golden numbers; the prose that says «from 2027»; the texts fetched again and compared | M |
 | 327 | The snapshot packed again and published, its `url` set, so that CI runs the pipeline: 29 cache files are not pinned (`historical.json`, a KKV-FINMA version, 27 PDFs), and `historical.py`, `moves.py` and `textchecks.py --pdf` read them | M |
 | 328 | `generate.py --selftest` on an inline Akoma Ntoso fixture (bis and ter articles, a repealed range, letters and Ziffern, one failing citation), and the same fixture mutated: with 177 | M |
 | 329 | Provisions formalized only against `Gen.Upcoming*` (175, most of RVV-FINMA and LiqV-FINMA) in the timeline; one shared reader of the in-force lists for `proposed.py`, `timeline.py`, `upcoming.py` and `check_steps.py` | M |
@@ -466,3 +466,5 @@ is right and still to do is here.
 | 342 | The website's calculators and Act Explorer with SR number, version date and paragraph on each source line, and the models and findings of an article beside it: with 217–219, 236, 244, 319 | M |
 | 343 | Footnote wordings of Fedlex that the amendment reader now gets past, as candidate findings: «des BG 14. Dez. 2018» without «vom» (StGB Art. 261bis), «Eingefügt duch» (GwG Art. 2 Abs. 4 Bst. e), «Fassung gemäss des zweiten Satzes gemäss» (KAG Art. 36 Abs. 3), the note printed twice at StGB Art. 216; and in the Italian FinfraV Art. 13 Abs. 1 Bst. a «1 milioni di franchi» | S |
 | 344 | The amendment notes still not read (`tools/amendments.py` prints them): instruments cited without a date («Ziff. 3 des Anhangs zum VStrR») and «in der Fassung des BG vom …» (PfG Art. 45) | S |
+| 345 | The annex citations of the acts a step brings, checked before the step (`tools/upcoming.py` checks their articles only): LiqV-FINMA Anhang 1 cites «Anhang 3, Ziff. 3.6 LiqV» and «Ziff. 3.7 LiqV», points Anhang 3 LiqV does not have; found by the rehearsal, a finding from 1 January 2027 | S |
+| 346 | The source texts of dated versions kept (`sources/dated/`), so that a module of an earlier regime can quote it and `tools/check_quotes.py` finds the words: with 326, where 22 quotations lose their text | M |

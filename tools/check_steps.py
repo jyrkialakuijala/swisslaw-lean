@@ -5,12 +5,12 @@
   python3 -I tools/check_steps.py --selftest   # a module naming the wrong step is reported
 
 A hand-written module proves the provisions it formalizes in force with
-`Gen.<Act>.act.allInForce [...] = true` (the law in force), `Gen.Upcoming.<Act>…`
-(the law of the first step of tools/upcoming.json) or `Gen.Upcoming<year>.<Act>…`. Its
+`Gen.<Act>.act.allInForce [...] = true` (the law in force) or `Gen.Upcoming<year>.<Act>…`
+(the law of the step of tools/upcoming.json of that year). Its
 quotations («…») show which text it formalizes. For each act a module quotes and proves
 provisions of, each quotation must be found in the text of a step its theorems name for
 that act: a module that quotes the wording of 2027 but proves only `Gen.ERV.act…` names
-the wrong step, and so does one that proves only `Gen.Upcoming.ERV.act…` but quotes a
+the wrong step, and so does one that proves only `Gen.Upcoming2027.ERV.act…` but quotes a
 wording that 2027 no longer has. A step that leaves an act unchanged has the text of the
 step before.
 
@@ -27,6 +27,7 @@ import json, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import check_quotes as cq  # noqa: E402
 import generate as g  # noqa: E402
+import steps as sp  # noqa: E402
 
 ROOT = cq.ROOT
 LIST = re.compile(r"Gen\.(?:(Upcoming\d*)\.)?(\w+)\.act\.allInForce\s*\[([^\]]*)\]\s*=\s*true", re.S)
@@ -41,7 +42,7 @@ def step_texts(src, acts, up):
             continue
         cur, seq = src[ab], [(None, src[ab])]
         for k, s in enumerate(up["steps"]):
-            ns = "Upcoming" if k == 0 else f"Upcoming{s['date'][:4]}"
+            ns = sp.namespace(s)
             key = f"{ab}@{s['versions'][ab]}" if ab in s["versions"] else None
             if key and key in src:
                 cur = src[key]
@@ -107,23 +108,27 @@ def check(verbose=False, override=None):
     return bad + stale, checked, modules
 
 
-SELFTEST = ("SwissLaw/BankG/DepositProtection.lean", r"Gen\.Upcoming\.(\w+)\.act\.allInForce", r"Gen.\1.act.allInForce")
+# The two modules of the self-test formalize the first step of tools/upcoming.json; when that
+# step enters into force (tools/rollover.py) the self-test needs modules of the next one.
+SELFTEST = ("SwissLaw/BankG/DepositProtection.lean", "SwissLaw/LiqV/Nsfr.lean", "LiqV")
 
 
 def main():
     if "--selftest" in sys.argv:
-        path, pat, rep = SELFTEST
+        path, second, act = SELFTEST
+        ns = sp.namespace(sp.load()[0])
         p = ROOT / path
-        bad, _, _ = check(override={p: re.sub(pat, rep, p.read_text(encoding="utf-8"))})
+        bad, _, _ = check(override={p: re.sub(rf"Gen\.{ns}\.(\w+)\.act\.allInForce", r"Gen.\1.act.allInForce",
+                                              p.read_text(encoding="utf-8"))})
         ok1 = bool(bad)
-        print(f"{'ok  ' if ok1 else 'FAIL'} a module proving the law in force but quoting the 2027 text is reported")
+        print(f"{'ok  ' if ok1 else 'FAIL'} a module proving the law in force but quoting the text of {ns} is reported")
         # A module quoting a wording that changes in 2027, without its 2027 theorem.
-        p = ROOT / "SwissLaw/LiqV/Nsfr.lean"
+        p = ROOT / second
         t = p.read_text(encoding="utf-8")
-        t = re.sub(r"SwissLaw\.Gen\.Upcoming\.LiqV\.act\.allInForce\s*\[[^\]]*\]\s*=\s*true", "True", t)
+        t = re.sub(rf"SwissLaw\.Gen\.{ns}\.{act}\.act\.allInForce\s*\[[^\]]*\]\s*=\s*true", "True", t)
         bad, _, _ = check(override={p: t})
-        ok2 = any("does not formalize Upcoming" in x for x in bad)
-        print(f"{'ok  ' if ok2 else 'FAIL'} a module quoting a wording that changes in 2027 without formalizing 2027 is reported")
+        ok2 = any(f"does not formalize {ns}" in x for x in bad)
+        print(f"{'ok  ' if ok2 else 'FAIL'} a module quoting a wording that changes in {ns} without formalizing it is reported")
         sys.exit(0 if ok1 and ok2 else 1)
     bad, checked, modules = check("--verbose" in sys.argv)
     for b in bad:

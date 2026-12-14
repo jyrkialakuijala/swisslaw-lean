@@ -1,5 +1,5 @@
 import SwissLaw.Money
-import SwissLaw.Gen.Upcoming.ERV
+import SwissLaw.Gen.Upcoming2027.ERV
 
 /-!
 # Grundpfandgesicherte Positionen — ERV Art. 72a–72e, Anhang 3 Ziff. 3 (2027)
@@ -213,7 +213,7 @@ example : constructionWeight .otherResidential .naturalPerson 7001 true = pct 15
 
 /-- Every provision cited in this module is in force on 1 January 2027. -/
 theorem mortgages_provisions_in_force :
-    Gen.Upcoming.ERV.act.allInForce
+    Gen.Upcoming2027.ERV.act.allInForce
       [("72a", "1"), ("72a", "4"), ("72c", "1"), ("72c", "5"), ("72c", "6"), ("72e", "2"),
        ("72e", "3"), ("72e", "4")] = true := by
   decide +kernel

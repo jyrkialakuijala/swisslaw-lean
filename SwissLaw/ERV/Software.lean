@@ -1,5 +1,5 @@
 import SwissLaw.Money
-import SwissLaw.Gen.Upcoming.ERV
+import SwissLaw.Gen.Upcoming2027.ERV
 import SwissLaw.Gen.Upcoming2029.ERV
 
 /-!
@@ -208,8 +208,8 @@ def example1 : Asset := { cost := 3600000, accounting := 720000, months := 12 }
 paragraphs it adds are not yet in force in the ERV of 1 January 2027. -/
 theorem software_provisions_in_force :
     Gen.Upcoming2029.ERV.act.allInForce [("32", "1/c"), ("32", "2bis"), ("66", "6")] = true ∧
-    Gen.Upcoming.ERV.act.inForce "32" "2bis" = false ∧
-    Gen.Upcoming.ERV.act.inForce "66" "6" = false := by
+    Gen.Upcoming2027.ERV.act.inForce "32" "2bis" = false ∧
+    Gen.Upcoming2027.ERV.act.inForce "66" "6" = false := by
   refine ⟨?_, ?_, ?_⟩ <;> decide +kernel
 
 end SwissLaw.ERV.Software

@@ -14,7 +14,7 @@ import SwissLaw.Gen.Dated.FINMAG_20230901
 import SwissLaw.Gen.Dated.FINMAG_20240101
 import SwissLaw.Gen.Dated.FINMAG_20240301
 import SwissLaw.Gen.FINMAG
-import SwissLaw.Gen.Upcoming.FINMAG
+import SwissLaw.Gen.Upcoming2027.FINMAG
 import SwissLaw.Gen.Dated.BankG_20200101
 import SwissLaw.Gen.Dated.BankG_20210801
 import SwissLaw.Gen.Dated.BankG_20230101
@@ -25,7 +25,7 @@ import SwissLaw.Gen.Dated.BankV_20210801
 import SwissLaw.Gen.Dated.BankV_20230101
 import SwissLaw.Gen.Dated.BankV_20230123
 import SwissLaw.Gen.BankV
-import SwissLaw.Gen.Upcoming.BankV
+import SwissLaw.Gen.Upcoming2027.BankV
 import SwissLaw.Gen.Dated.ERV_20200328
 import SwissLaw.Gen.Dated.ERV_20210801
 import SwissLaw.Gen.Dated.ERV_20220930
@@ -33,7 +33,7 @@ import SwissLaw.Gen.Dated.ERV_20230101
 import SwissLaw.Gen.Dated.ERV_20240101
 import SwissLaw.Gen.Dated.ERV_20250101
 import SwissLaw.Gen.ERV
-import SwissLaw.Gen.Upcoming.ERV
+import SwissLaw.Gen.Upcoming2027.ERV
 import SwissLaw.Gen.Upcoming2029.ERV
 import SwissLaw.Gen.Dated.LiqV_20200101
 import SwissLaw.Gen.Dated.LiqV_20210701
@@ -41,7 +41,7 @@ import SwissLaw.Gen.Dated.LiqV_20220621
 import SwissLaw.Gen.Dated.LiqV_20220701
 import SwissLaw.Gen.Dated.LiqV_20230101
 import SwissLaw.Gen.LiqV
-import SwissLaw.Gen.Upcoming.LiqV
+import SwissLaw.Gen.Upcoming2027.LiqV
 import SwissLaw.Gen.Dated.GwG_20200218
 import SwissLaw.Gen.Dated.GwG_20210701
 import SwissLaw.Gen.Dated.GwG_20210801
@@ -57,7 +57,7 @@ import SwissLaw.Gen.Dated.GwV_20230101
 import SwissLaw.Gen.GwV
 import SwissLaw.Gen.Dated.GwV_FINMA_20210101
 import SwissLaw.Gen.GwV_FINMA
-import SwissLaw.Gen.Upcoming.GwV_FINMA
+import SwissLaw.Gen.Upcoming2027.GwV_FINMA
 import SwissLaw.Gen.Dated.FINIG_20200218
 import SwissLaw.Gen.Dated.FINIG_20210201
 import SwissLaw.Gen.Dated.FINIG_20210801
@@ -87,7 +87,7 @@ import SwissLaw.Gen.Dated.FinfraV_20211001
 import SwissLaw.Gen.Dated.FinfraV_20221001
 import SwissLaw.Gen.Dated.FinfraV_20230101
 import SwissLaw.Gen.FinfraV
-import SwissLaw.Gen.Upcoming.FinfraV
+import SwissLaw.Gen.Upcoming2027.FinfraV
 import SwissLaw.Gen.Dated.KKV_20200101
 import SwissLaw.Gen.Dated.KKV_20220101
 import SwissLaw.Gen.Dated.KKV_20240301
@@ -111,7 +111,7 @@ import SwissLaw.Gen.Dated.FINMA_GebV_20210801
 import SwissLaw.Gen.Dated.FINMA_GebV_20230101
 import SwissLaw.Gen.Dated.FINMA_GebV_20240101
 import SwissLaw.Gen.FINMA_GebV
-import SwissLaw.Gen.Upcoming.FINMA_GebV
+import SwissLaw.Gen.Upcoming2027.FINMA_GebV
 import SwissLaw.Gen.FINMA_PV
 import SwissLaw.Gen.AOV
 import SwissLaw.Gen.FINMA_PersV
@@ -160,8 +160,8 @@ import SwissLaw.Gen.Dated.StGB_20260101
 import SwissLaw.Gen.Dated.StGB_20260612
 import SwissLaw.Gen.Dated.StGB_20261001
 import SwissLaw.Gen.StGB
-import SwissLaw.Gen.Upcoming.RVV_FINMA
-import SwissLaw.Gen.Upcoming.LiqV_FINMA
+import SwissLaw.Gen.Upcoming2027.RVV_FINMA
+import SwissLaw.Gen.Upcoming2027.LiqV_FINMA
 
 /-!
 # Act structures indexed by date
@@ -194,19 +194,19 @@ end Dated
 def BV : Dated := ⟨"BV", [(⟨2021, 1, 1⟩, SwissLaw.Gen.Dated.BV_20210101.act), (⟨2021, 3, 7⟩, SwissLaw.Gen.Dated.BV_20210307.act), (⟨2021, 11, 28⟩, SwissLaw.Gen.Dated.BV_20211128.act), (⟨2022, 2, 13⟩, SwissLaw.Gen.Dated.BV_20220213.act), (⟨2024, 1, 1⟩, SwissLaw.Gen.Dated.BV_20240101.act), (⟨2024, 3, 3⟩, SwissLaw.Gen.Dated.BV_20240303.act), (⟨2026, 3, 8⟩, SwissLaw.Gen.BV.act), (⟨2029, 1, 1⟩, SwissLaw.Gen.Upcoming2029.BV.act)]⟩
 
 /-- The FINMAG by date. -/
-def FINMAG : Dated := ⟨"FINMAG", [(⟨2020, 1, 1⟩, SwissLaw.Gen.Dated.FINMAG_20200101.act), (⟨2022, 1, 1⟩, SwissLaw.Gen.Dated.FINMAG_20220101.act), (⟨2023, 9, 1⟩, SwissLaw.Gen.Dated.FINMAG_20230901.act), (⟨2024, 1, 1⟩, SwissLaw.Gen.Dated.FINMAG_20240101.act), (⟨2024, 3, 1⟩, SwissLaw.Gen.Dated.FINMAG_20240301.act), (⟨2025, 4, 1⟩, SwissLaw.Gen.FINMAG.act), (⟨2027, 1, 1⟩, SwissLaw.Gen.Upcoming.FINMAG.act)]⟩
+def FINMAG : Dated := ⟨"FINMAG", [(⟨2020, 1, 1⟩, SwissLaw.Gen.Dated.FINMAG_20200101.act), (⟨2022, 1, 1⟩, SwissLaw.Gen.Dated.FINMAG_20220101.act), (⟨2023, 9, 1⟩, SwissLaw.Gen.Dated.FINMAG_20230901.act), (⟨2024, 1, 1⟩, SwissLaw.Gen.Dated.FINMAG_20240101.act), (⟨2024, 3, 1⟩, SwissLaw.Gen.Dated.FINMAG_20240301.act), (⟨2025, 4, 1⟩, SwissLaw.Gen.FINMAG.act), (⟨2027, 1, 1⟩, SwissLaw.Gen.Upcoming2027.FINMAG.act)]⟩
 
 /-- The BankG by date. -/
 def BankG : Dated := ⟨"BankG", [(⟨2020, 1, 1⟩, SwissLaw.Gen.Dated.BankG_20200101.act), (⟨2021, 8, 1⟩, SwissLaw.Gen.Dated.BankG_20210801.act), (⟨2023, 1, 1⟩, SwissLaw.Gen.Dated.BankG_20230101.act), (⟨2024, 1, 1⟩, SwissLaw.Gen.Dated.BankG_20240101.act), (⟨2026, 10, 1⟩, SwissLaw.Gen.BankG.act)]⟩
 
 /-- The BankV by date. -/
-def BankV : Dated := ⟨"BankV", [(⟨2020, 1, 1⟩, SwissLaw.Gen.Dated.BankV_20200101.act), (⟨2021, 8, 1⟩, SwissLaw.Gen.Dated.BankV_20210801.act), (⟨2023, 1, 1⟩, SwissLaw.Gen.Dated.BankV_20230101.act), (⟨2023, 1, 23⟩, SwissLaw.Gen.Dated.BankV_20230123.act), (⟨2025, 1, 1⟩, SwissLaw.Gen.BankV.act), (⟨2027, 1, 1⟩, SwissLaw.Gen.Upcoming.BankV.act)]⟩
+def BankV : Dated := ⟨"BankV", [(⟨2020, 1, 1⟩, SwissLaw.Gen.Dated.BankV_20200101.act), (⟨2021, 8, 1⟩, SwissLaw.Gen.Dated.BankV_20210801.act), (⟨2023, 1, 1⟩, SwissLaw.Gen.Dated.BankV_20230101.act), (⟨2023, 1, 23⟩, SwissLaw.Gen.Dated.BankV_20230123.act), (⟨2025, 1, 1⟩, SwissLaw.Gen.BankV.act), (⟨2027, 1, 1⟩, SwissLaw.Gen.Upcoming2027.BankV.act)]⟩
 
 /-- The ERV by date. -/
-def ERV : Dated := ⟨"ERV", [(⟨2020, 3, 28⟩, SwissLaw.Gen.Dated.ERV_20200328.act), (⟨2021, 8, 1⟩, SwissLaw.Gen.Dated.ERV_20210801.act), (⟨2022, 9, 30⟩, SwissLaw.Gen.Dated.ERV_20220930.act), (⟨2023, 1, 1⟩, SwissLaw.Gen.Dated.ERV_20230101.act), (⟨2024, 1, 1⟩, SwissLaw.Gen.Dated.ERV_20240101.act), (⟨2025, 1, 1⟩, SwissLaw.Gen.Dated.ERV_20250101.act), (⟨2025, 1, 24⟩, SwissLaw.Gen.ERV.act), (⟨2027, 1, 1⟩, SwissLaw.Gen.Upcoming.ERV.act), (⟨2029, 1, 1⟩, SwissLaw.Gen.Upcoming2029.ERV.act)]⟩
+def ERV : Dated := ⟨"ERV", [(⟨2020, 3, 28⟩, SwissLaw.Gen.Dated.ERV_20200328.act), (⟨2021, 8, 1⟩, SwissLaw.Gen.Dated.ERV_20210801.act), (⟨2022, 9, 30⟩, SwissLaw.Gen.Dated.ERV_20220930.act), (⟨2023, 1, 1⟩, SwissLaw.Gen.Dated.ERV_20230101.act), (⟨2024, 1, 1⟩, SwissLaw.Gen.Dated.ERV_20240101.act), (⟨2025, 1, 1⟩, SwissLaw.Gen.Dated.ERV_20250101.act), (⟨2025, 1, 24⟩, SwissLaw.Gen.ERV.act), (⟨2027, 1, 1⟩, SwissLaw.Gen.Upcoming2027.ERV.act), (⟨2029, 1, 1⟩, SwissLaw.Gen.Upcoming2029.ERV.act)]⟩
 
 /-- The LiqV by date. -/
-def LiqV : Dated := ⟨"LiqV", [(⟨2020, 1, 1⟩, SwissLaw.Gen.Dated.LiqV_20200101.act), (⟨2021, 7, 1⟩, SwissLaw.Gen.Dated.LiqV_20210701.act), (⟨2022, 6, 21⟩, SwissLaw.Gen.Dated.LiqV_20220621.act), (⟨2022, 7, 1⟩, SwissLaw.Gen.Dated.LiqV_20220701.act), (⟨2023, 1, 1⟩, SwissLaw.Gen.Dated.LiqV_20230101.act), (⟨2025, 1, 1⟩, SwissLaw.Gen.LiqV.act), (⟨2027, 1, 1⟩, SwissLaw.Gen.Upcoming.LiqV.act)]⟩
+def LiqV : Dated := ⟨"LiqV", [(⟨2020, 1, 1⟩, SwissLaw.Gen.Dated.LiqV_20200101.act), (⟨2021, 7, 1⟩, SwissLaw.Gen.Dated.LiqV_20210701.act), (⟨2022, 6, 21⟩, SwissLaw.Gen.Dated.LiqV_20220621.act), (⟨2022, 7, 1⟩, SwissLaw.Gen.Dated.LiqV_20220701.act), (⟨2023, 1, 1⟩, SwissLaw.Gen.Dated.LiqV_20230101.act), (⟨2025, 1, 1⟩, SwissLaw.Gen.LiqV.act), (⟨2027, 1, 1⟩, SwissLaw.Gen.Upcoming2027.LiqV.act)]⟩
 
 /-- The GwG by date. -/
 def GwG : Dated := ⟨"GwG", [(⟨2020, 2, 18⟩, SwissLaw.Gen.Dated.GwG_20200218.act), (⟨2021, 7, 1⟩, SwissLaw.Gen.Dated.GwG_20210701.act), (⟨2021, 8, 1⟩, SwissLaw.Gen.Dated.GwG_20210801.act), (⟨2022, 1, 1⟩, SwissLaw.Gen.Dated.GwG_20220101.act), (⟨2023, 1, 1⟩, SwissLaw.Gen.Dated.GwG_20230101.act), (⟨2023, 1, 23⟩, SwissLaw.Gen.Dated.GwG_20230123.act), (⟨2023, 9, 1⟩, SwissLaw.Gen.Dated.GwG_20230901.act), (⟨2024, 3, 1⟩, SwissLaw.Gen.Dated.GwG_20240301.act), (⟨2026, 10, 1⟩, SwissLaw.Gen.GwG.act)]⟩
@@ -215,7 +215,7 @@ def GwG : Dated := ⟨"GwG", [(⟨2020, 2, 18⟩, SwissLaw.Gen.Dated.GwG_2020021
 def GwV : Dated := ⟨"GwV", [(⟨2020, 1, 1⟩, SwissLaw.Gen.Dated.GwV_20200101.act), (⟨2021, 8, 1⟩, SwissLaw.Gen.Dated.GwV_20210801.act), (⟨2023, 1, 1⟩, SwissLaw.Gen.Dated.GwV_20230101.act), (⟨2026, 10, 1⟩, SwissLaw.Gen.GwV.act)]⟩
 
 /-- The GwV-FINMA by date. -/
-def GwV_FINMA : Dated := ⟨"GwV-FINMA", [(⟨2021, 1, 1⟩, SwissLaw.Gen.Dated.GwV_FINMA_20210101.act), (⟨2023, 1, 1⟩, SwissLaw.Gen.GwV_FINMA.act), (⟨2027, 1, 1⟩, SwissLaw.Gen.Upcoming.GwV_FINMA.act)]⟩
+def GwV_FINMA : Dated := ⟨"GwV-FINMA", [(⟨2021, 1, 1⟩, SwissLaw.Gen.Dated.GwV_FINMA_20210101.act), (⟨2023, 1, 1⟩, SwissLaw.Gen.GwV_FINMA.act), (⟨2027, 1, 1⟩, SwissLaw.Gen.Upcoming2027.GwV_FINMA.act)]⟩
 
 /-- The FINIG by date. -/
 def FINIG : Dated := ⟨"FINIG", [(⟨2020, 2, 18⟩, SwissLaw.Gen.Dated.FINIG_20200218.act), (⟨2021, 2, 1⟩, SwissLaw.Gen.Dated.FINIG_20210201.act), (⟨2021, 8, 1⟩, SwissLaw.Gen.Dated.FINIG_20210801.act), (⟨2024, 3, 1⟩, SwissLaw.Gen.Dated.FINIG_20240301.act), (⟨2026, 10, 1⟩, SwissLaw.Gen.FINIG.act)]⟩
@@ -233,7 +233,7 @@ def KAG : Dated := ⟨"KAG", [(⟨2020, 1, 1⟩, SwissLaw.Gen.Dated.KAG_20200101
 def FinfraG : Dated := ⟨"FinfraG", [(⟨2020, 1, 1⟩, SwissLaw.Gen.Dated.FinfraG_20200101.act), (⟨2021, 8, 1⟩, SwissLaw.Gen.Dated.FinfraG_20210801.act), (⟨2023, 1, 1⟩, SwissLaw.Gen.Dated.FinfraG_20230101.act), (⟨2024, 1, 1⟩, SwissLaw.Gen.Dated.FinfraG_20240101.act), (⟨2024, 2, 1⟩, SwissLaw.Gen.FinfraG.act), (⟨2029, 1, 1⟩, SwissLaw.Gen.Upcoming2029.FinfraG.act)]⟩
 
 /-- The FinfraV by date. -/
-def FinfraV : Dated := ⟨"FinfraV", [(⟨2020, 10, 1⟩, SwissLaw.Gen.Dated.FinfraV_20201001.act), (⟨2021, 8, 1⟩, SwissLaw.Gen.Dated.FinfraV_20210801.act), (⟨2021, 10, 1⟩, SwissLaw.Gen.Dated.FinfraV_20211001.act), (⟨2022, 10, 1⟩, SwissLaw.Gen.Dated.FinfraV_20221001.act), (⟨2023, 1, 1⟩, SwissLaw.Gen.Dated.FinfraV_20230101.act), (⟨2025, 1, 1⟩, SwissLaw.Gen.FinfraV.act), (⟨2027, 1, 1⟩, SwissLaw.Gen.Upcoming.FinfraV.act)]⟩
+def FinfraV : Dated := ⟨"FinfraV", [(⟨2020, 10, 1⟩, SwissLaw.Gen.Dated.FinfraV_20201001.act), (⟨2021, 8, 1⟩, SwissLaw.Gen.Dated.FinfraV_20210801.act), (⟨2021, 10, 1⟩, SwissLaw.Gen.Dated.FinfraV_20211001.act), (⟨2022, 10, 1⟩, SwissLaw.Gen.Dated.FinfraV_20221001.act), (⟨2023, 1, 1⟩, SwissLaw.Gen.Dated.FinfraV_20230101.act), (⟨2025, 1, 1⟩, SwissLaw.Gen.FinfraV.act), (⟨2027, 1, 1⟩, SwissLaw.Gen.Upcoming2027.FinfraV.act)]⟩
 
 /-- The KKV by date. -/
 def KKV : Dated := ⟨"KKV", [(⟨2020, 1, 1⟩, SwissLaw.Gen.Dated.KKV_20200101.act), (⟨2022, 1, 1⟩, SwissLaw.Gen.Dated.KKV_20220101.act), (⟨2024, 3, 1⟩, SwissLaw.Gen.Dated.KKV_20240301.act), (⟨2025, 11, 25⟩, SwissLaw.Gen.KKV.act)]⟩
@@ -260,7 +260,7 @@ def FinfraV_FINMA : Dated := ⟨"FinfraV-FINMA", [(⟨2021, 1, 1⟩, SwissLaw.Ge
 def FINMAG_V : Dated := ⟨"FINMAG-V", [(⟨2020, 2, 1⟩, SwissLaw.Gen.FINMAG_V.act)]⟩
 
 /-- The FINMA-GebV by date. -/
-def FINMA_GebV : Dated := ⟨"FINMA-GebV", [(⟨2020, 1, 1⟩, SwissLaw.Gen.Dated.FINMA_GebV_20200101.act), (⟨2021, 8, 1⟩, SwissLaw.Gen.Dated.FINMA_GebV_20210801.act), (⟨2023, 1, 1⟩, SwissLaw.Gen.Dated.FINMA_GebV_20230101.act), (⟨2024, 1, 1⟩, SwissLaw.Gen.Dated.FINMA_GebV_20240101.act), (⟨2024, 3, 1⟩, SwissLaw.Gen.FINMA_GebV.act), (⟨2027, 1, 1⟩, SwissLaw.Gen.Upcoming.FINMA_GebV.act)]⟩
+def FINMA_GebV : Dated := ⟨"FINMA-GebV", [(⟨2020, 1, 1⟩, SwissLaw.Gen.Dated.FINMA_GebV_20200101.act), (⟨2021, 8, 1⟩, SwissLaw.Gen.Dated.FINMA_GebV_20210801.act), (⟨2023, 1, 1⟩, SwissLaw.Gen.Dated.FINMA_GebV_20230101.act), (⟨2024, 1, 1⟩, SwissLaw.Gen.Dated.FINMA_GebV_20240101.act), (⟨2024, 3, 1⟩, SwissLaw.Gen.FINMA_GebV.act), (⟨2027, 1, 1⟩, SwissLaw.Gen.Upcoming2027.FINMA_GebV.act)]⟩
 
 /-- The FINMA-PV by date. -/
 def FINMA_PV : Dated := ⟨"FINMA-PV", [(⟨2015, 1, 1⟩, SwissLaw.Gen.FINMA_PV.act)]⟩
@@ -314,10 +314,10 @@ def BEG : Dated := ⟨"BEG", [(⟨2020, 1, 1⟩, SwissLaw.Gen.Dated.BEG_20200101
 def StGB : Dated := ⟨"StGB", [(⟨2020, 2, 1⟩, SwissLaw.Gen.Dated.StGB_20200201.act), (⟨2020, 7, 1⟩, SwissLaw.Gen.Dated.StGB_20200701.act), (⟨2021, 7, 1⟩, SwissLaw.Gen.Dated.StGB_20210701.act), (⟨2022, 1, 1⟩, SwissLaw.Gen.Dated.StGB_20220101.act), (⟨2022, 6, 1⟩, SwissLaw.Gen.Dated.StGB_20220601.act), (⟨2022, 11, 22⟩, SwissLaw.Gen.Dated.StGB_20221122.act), (⟨2023, 1, 1⟩, SwissLaw.Gen.Dated.StGB_20230101.act), (⟨2023, 1, 23⟩, SwissLaw.Gen.Dated.StGB_20230123.act), (⟨2023, 7, 1⟩, SwissLaw.Gen.Dated.StGB_20230701.act), (⟨2023, 8, 1⟩, SwissLaw.Gen.Dated.StGB_20230801.act), (⟨2023, 9, 1⟩, SwissLaw.Gen.Dated.StGB_20230901.act), (⟨2023, 12, 6⟩, SwissLaw.Gen.Dated.StGB_20231206.act), (⟨2024, 1, 1⟩, SwissLaw.Gen.Dated.StGB_20240101.act), (⟨2024, 7, 1⟩, SwissLaw.Gen.Dated.StGB_20240701.act), (⟨2025, 1, 1⟩, SwissLaw.Gen.Dated.StGB_20250101.act), (⟨2025, 8, 1⟩, SwissLaw.Gen.Dated.StGB_20250801.act), (⟨2026, 1, 1⟩, SwissLaw.Gen.Dated.StGB_20260101.act), (⟨2026, 6, 12⟩, SwissLaw.Gen.Dated.StGB_20260612.act), (⟨2026, 10, 1⟩, SwissLaw.Gen.Dated.StGB_20261001.act), (⟨2026, 11, 1⟩, SwissLaw.Gen.StGB.act)]⟩
 
 /-- The RVV-FINMA by date. -/
-def RVV_FINMA : Dated := ⟨"RVV-FINMA", [(⟨2027, 1, 1⟩, SwissLaw.Gen.Upcoming.RVV_FINMA.act)]⟩
+def RVV_FINMA : Dated := ⟨"RVV-FINMA", [(⟨2027, 1, 1⟩, SwissLaw.Gen.Upcoming2027.RVV_FINMA.act)]⟩
 
 /-- The LiqV-FINMA by date. -/
-def LiqV_FINMA : Dated := ⟨"LiqV-FINMA", [(⟨2027, 1, 1⟩, SwissLaw.Gen.Upcoming.LiqV_FINMA.act)]⟩
+def LiqV_FINMA : Dated := ⟨"LiqV-FINMA", [(⟨2027, 1, 1⟩, SwissLaw.Gen.Upcoming2027.LiqV_FINMA.act)]⟩
 
 /-- Every act, by its abbreviation. -/
 def byAct : String → Option Dated

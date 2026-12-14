@@ -1,12 +1,12 @@
 import SwissLaw.ERV.LargeExposurePositions
-import SwissLaw.Gen.Upcoming.RVV_FINMA
+import SwissLaw.Gen.Upcoming2027.RVV_FINMA
 import SwissLaw.Gen.ERV
 
 /-!
 # Groups of connected counterparties — ERV Art. 109, RVV-FINMA Art. 1–2
 
 Sources: ERV, SR 952.03, version of 24 January 2025; Verordnung der FINMA über die
-Risikoverteilung (RVV-FINMA), SR 952.034.1, in force from 1 January 2027 (`Gen.Upcoming`).
+Risikoverteilung (RVV-FINMA), SR 952.034.1, in force from 1 January 2027 (`Gen.Upcoming2027`).
 
 ROADMAP 25. Art. 109 Abs. 1 Bst. a ERV joins counterparties that are linked by
 control (RVV-FINMA Art. 1, `Positions.controls`) or by economic dependence
@@ -131,7 +131,7 @@ example : groups [(0, 1)] [0, 1, 2] = [[0, 1], [2]] := by decide
 
 /-- Every provision cited in this module is in force. -/
 theorem groups_provisions_in_force :
-    SwissLaw.Gen.Upcoming.RVV_FINMA.act.allInForce [("1", "1"), ("1", "3"), ("2", "1"), ("2", "2")]
+    SwissLaw.Gen.Upcoming2027.RVV_FINMA.act.allInForce [("1", "1"), ("1", "3"), ("2", "1"), ("2", "2")]
       = true ∧
     SwissLaw.Gen.ERV.act.allInForce [("96", "5"), ("109", "1/a")] = true := by
   constructor <;> decide +kernel

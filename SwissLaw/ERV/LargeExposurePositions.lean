@@ -1,6 +1,6 @@
 import SwissLaw.Basic
 import SwissLaw.ERV.Concentration
-import SwissLaw.Gen.Upcoming.RVV_FINMA
+import SwissLaw.Gen.Upcoming2027.RVV_FINMA
 
 /-!
 # Die Positionen der Risikoverteilung ab 1. Januar 2027 — RVV-FINMA
@@ -679,7 +679,7 @@ def groupX : Parts :=
 /-- Every provision formalized here is in force in the generated structure of
 the RVV-FINMA of 1 January 2027. -/
 theorem positions_provisions_in_force :
-    Gen.Upcoming.RVV_FINMA.act.allInForce
+    Gen.Upcoming2027.RVV_FINMA.act.allInForce
       [("1", "1/a"), ("1", "1/b"), ("2", "2/a"), ("4", "2"), ("5", "1/a"), ("5", "1/b"),
        ("5", "2"), ("6", "1/a"), ("6", "1/b"), ("6", "2"), ("8", "3"), ("11", "1"), ("11", "2"),
        ("12", "1"), ("12", "2"), ("13", "1/a"), ("13", "1/b"), ("13", "2"), ("13", "3"),

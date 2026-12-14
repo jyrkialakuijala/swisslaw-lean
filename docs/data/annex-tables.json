@@ -1000,6 +1000,13 @@
      "stated": []
     },
     {
+     "ziff": "5.1a",
+     "label": "85 % der lastenfreien Hypothekarforderungen für Wohnliegenschaften mit einem Belehnungsgrad von über 60 % sowie mit einer Restlaufzeit von einem Jahr oder mehr und einem Risikogewicht von maximal 35 % nach Anhang 3 Ziffer 3.1 ERV in Verbindung mit den Artikeln 66a und 72c Absatz 6 ERV",
+     "rate": 6500,
+     "rateText": "65",
+     "stated": []
+    },
+    {
      "ziff": "5.2",
      "label": "Alle übrigen lastenfreien Einlagen sowie Ausleihungen:",
      "rate": 6500,
@@ -1016,6 +1023,20 @@
     {
      "ziff": "6.1",
      "label": "In bar, in Wertpapieren oder anderen Aktiva einbezahlte Ersteinschussmargen für Derivatgeschäfte und in bar oder in anderen Aktiva einbezahlte Beträge an den Ausfallfonds einer zentralen Gegenpartei, es sei denn, die in Wertpapieren oder anderen Aktiva einbezahlten Ersteinschussmargen für Derivatgeschäfte erhalten einen höheren RSF-Faktor. In diesem Fall gilt der höhere RSF-Faktor",
+     "rate": 8500,
+     "rateText": "85",
+     "stated": []
+    },
+    {
+     "ziff": "6.1a",
+     "label": "Lastenfreie Hypothekarforderungen für Wohnliegenschaften mit einer Restlaufzeit von einem Jahr oder mehr und einem Risikogewicht von mehr als 35 % nach Anhang 3 Ziffern 3.1 und 3.2 ERV in Verbindung mit den Artikeln 66a und 72c Absatz 6 ERV",
+     "rate": 8500,
+     "rateText": "85",
+     "stated": []
+    },
+    {
+     "ziff": "6.1b",
+     "label": "15 % der lastenfreien Hypothekarforderungen für Wohnliegenschaften mit einem Belehnungsgrad von über 60 % sowie mit einer Restlaufzeit von einem Jahr oder mehr und einem Risikogewicht von maximal 35 % nach Anhang 3 Ziffer 3.1 ERV in Verbindung mit den Artikeln 66a und 72c Absatz 6 ERV",
      "rate": 8500,
      "rateText": "85",
      "stated": []
@@ -2119,6 +2140,13 @@
      "stated": []
     },
     {
+     "ziff": "5.1a",
+     "label": "85 % der lastenfreien Hypothekarforderungen für Wohnliegenschaften mit einem Belehnungsgrad von über 60 % sowie mit einer Restlaufzeit von einem Jahr oder mehr und einem Risikogewicht von maximal 35 % nach Anhang 3 Ziffer 3.1 ERV in Verbindung mit den Artikeln 66a und 72c Absatz 6 ERV",
+     "rate": 6500,
+     "rateText": "65",
+     "stated": []
+    },
+    {
      "ziff": "5.2",
      "label": "Alle übrigen lastenfreien Einlagen sowie Ausleihungen:",
      "rate": 6500,
@@ -2135,6 +2163,20 @@
     {
      "ziff": "6.1",
      "label": "In bar, in Wertpapieren oder anderen Aktiva einbezahlte Ersteinschussmargen für Derivatgeschäfte und in bar oder in anderen Aktiva einbezahlte Beträge an den Ausfallfonds einer zentralen Gegenpartei, es sei denn, die in Wertpapieren oder anderen Aktiva einbezahlten Ersteinschussmargen für Derivatgeschäfte erhalten einen höheren RSF-Faktor. In diesem Fall gilt der höhere RSF-Faktor",
+     "rate": 8500,
+     "rateText": "85",
+     "stated": []
+    },
+    {
+     "ziff": "6.1a",
+     "label": "Lastenfreie Hypothekarforderungen für Wohnliegenschaften mit einer Restlaufzeit von einem Jahr oder mehr und einem Risikogewicht von mehr als 35 % nach Anhang 3 Ziffern 3.1 und 3.2 ERV in Verbindung mit den Artikeln 66a und 72c Absatz 6 ERV",
+     "rate": 8500,
+     "rateText": "85",
+     "stated": []
+    },
+    {
+     "ziff": "6.1b",
+     "label": "15 % der lastenfreien Hypothekarforderungen für Wohnliegenschaften mit einem Belehnungsgrad von über 60 % sowie mit einer Restlaufzeit von einem Jahr oder mehr und einem Risikogewicht von maximal 35 % nach Anhang 3 Ziffer 3.1 ERV in Verbindung mit den Artikeln 66a und 72c Absatz 6 ERV",
      "rate": 8500,
      "rateText": "85",
      "stated": []

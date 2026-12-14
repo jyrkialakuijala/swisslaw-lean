@@ -1,8 +1,8 @@
 import SwissLaw.Money
 import SwissLaw.Gen.FINMA_GebV
 import SwissLaw.Gen.FINMAG
-import SwissLaw.Gen.Upcoming.FINMA_GebV
-import SwissLaw.Gen.Upcoming.FINMAG
+import SwissLaw.Gen.Upcoming2027.FINMA_GebV
+import SwissLaw.Gen.Upcoming2027.FINMAG
 
 /-!
 # Gebühren und Aufsichtsabgabe der FINMA — FINMA-GebV
@@ -112,7 +112,7 @@ def unresolved (finmag : SwissLaw.Fedlex.Act) (year2027 : Bool) : List (String �
 every area points to a letter in force. -/
 theorem criteria_resolve :
     unresolved SwissLaw.Gen.FINMAG.act false = [("1/a", "a"), ("1/abis", "a")] ∧
-    unresolved SwissLaw.Gen.Upcoming.FINMAG.act true = [] := by
+    unresolved SwissLaw.Gen.Upcoming2027.FINMAG.act true = [] := by
   constructor <;> decide +kernel
 
 /-- The areas Art. 3 Abs. 1 lists are in force in both versions of the GebV. -/
@@ -120,7 +120,7 @@ theorem areas_in_force :
     SwissLaw.Gen.FINMA_GebV.act.allInForce
       [("3", "1/a"), ("3", "1/abis"), ("3", "1/aquater"), ("3", "1/aquinquies"), ("3", "1/b"),
        ("3", "1/c"), ("3", "1/d"), ("3", "1/e")] = true ∧
-    SwissLaw.Gen.Upcoming.FINMA_GebV.act.allInForce
+    SwissLaw.Gen.Upcoming2027.FINMA_GebV.act.allInForce
       [("3", "1/a"), ("3", "1/abis"), ("3", "1/aquater"), ("3", "1/aquinquies"), ("3", "1/b"),
        ("3", "1/c"), ("3", "1/d"), ("3", "1/e")] = true ∧
     (areaCriteria false).map (·.1) = (areaCriteria true).map (·.1) := by

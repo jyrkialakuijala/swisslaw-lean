@@ -1,6 +1,6 @@
 import SwissLaw.Basic
 import SwissLaw.Gen.GwV_FINMA
-import SwissLaw.Gen.Upcoming.GwV_FINMA
+import SwissLaw.Gen.Upcoming2027.GwV_FINMA
 
 /-!
 # The GwV-FINMA of 1 January 2027 beyond Art. 56
@@ -126,7 +126,7 @@ def embargoApplies : List (String × String) :=
    ("25", "2"), ("25", "3"), ("26", "1"), ("27", ""), ("28", ""), ("29", "")]
 
 /-- Every provision Art. 30 applies is in force in the GwV-FINMA of 2027. -/
-theorem embargo_targets : Gen.Upcoming.GwV_FINMA.act.allInForce embargoApplies = true := by decide +kernel
+theorem embargo_targets : Gen.Upcoming2027.GwV_FINMA.act.allInForce embargoApplies = true := by decide +kernel
 
 /-! ## Art. 35, 40, 41, 42: the self-regulation incorporated -/
 
@@ -148,12 +148,12 @@ theorem vsb_consistent (y : Bool) :
 
 theorem provisions :
     Gen.GwV_FINMA.act.allInForce [("10", "3"), ("37", "3"), ("65", "2/c"), ("35", ""), ("42", "1")] = true ∧
-    Gen.Upcoming.GwV_FINMA.act.allInForce
+    Gen.Upcoming2027.GwV_FINMA.act.allInForce
       [("9b", ""), ("30", ""), ("37", "3"), ("37", "5"), ("65", "2/c"), ("65", "2/d"), ("35", ""),
        ("40", "4"), ("41", "3"), ("42", "1")] = true ∧
     Gen.GwV_FINMA.act.allInForce [("9b", "")] = false ∧
     Gen.GwV_FINMA.act.allInForce [("65", "2/d")] = false ∧
-    Gen.Upcoming.GwV_FINMA.act.allInForce [("10", "3")] = false := by
+    Gen.Upcoming2027.GwV_FINMA.act.allInForce [("10", "3")] = false := by
   refine ⟨?_, ?_, ?_, ?_, ?_⟩ <;> decide +kernel
 
 end SwissLaw.GwG.FinmaChanges2027

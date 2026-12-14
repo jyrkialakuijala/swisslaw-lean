@@ -1,7 +1,7 @@
 import SwissLaw.Money
 import SwissLaw.LiqV.Ratios
 import SwissLaw.Gen.LiqV
-import SwissLaw.Gen.Upcoming.LiqV
+import SwissLaw.Gen.Upcoming2027.LiqV
 
 /-!
 # The NSFR as a calculator — LiqV Art. 17g–17p, Anhänge 4 and 5
@@ -330,7 +330,7 @@ of 2027. -/
 theorem nsfr_annex_points :
     SwissLaw.Gen.LiqV.act.allInForce
       [("Anhang 4", "6.3"), ("Anhang 5", "5.1"), ("Anhang 5", "7.2"), ("Anhang 5", "7.3")] = true ∧
-    SwissLaw.Gen.Upcoming.LiqV.act.allInForce
+    SwissLaw.Gen.Upcoming2027.LiqV.act.allInForce
       [("Anhang 4", "6.3"), ("Anhang 5", "5.1"), ("Anhang 5", "7.2"), ("Anhang 5", "7.3")] = true := by
   constructor <;> decide +kernel
 
@@ -390,7 +390,7 @@ theorem zeroFactor_unchanged (i : Interdependent) : zeroFactorAllowed2027 i = ze
 
 /-- The provisions of 2027 formalized here. -/
 theorem nsfr_provisions_2027 :
-    SwissLaw.Gen.Upcoming.LiqV.act.allInForce
+    SwissLaw.Gen.Upcoming2027.LiqV.act.allInForce
       [("17l", "1"), ("17p", "1"), ("17p", "2/a"), ("17p", "2/b"), ("17p", "2/c"), ("17p", "2/d")] = true := by
   decide +kernel
 

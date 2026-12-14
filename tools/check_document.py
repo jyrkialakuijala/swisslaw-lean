@@ -505,6 +505,9 @@ def check(documents, on_date=None):
     eli_names = {a["eli"]: a["abbrev"] for a in last.acts if a.get("eli")}
     circs = {c["id"]: c for c in json.loads((ROOT / "data" / "circulars.json").read_text())}
     repealed = {c["id"]: {**c, "date": st["date"]} for st, *_ in steps for c in st.get("repealedCirculars", [])}
+    # The circulars a step that has entered into force repealed (tools/rollover.py records them).
+    past_path = ROOT / "data" / "repealed-circulars.json"
+    past = {c["id"]: c for c in json.loads(past_path.read_text())} if past_path.exists() else {}
 
     def last_resolved(ab, target, sub):
         if history[ab] is None:
@@ -710,6 +713,11 @@ def check(documents, on_date=None):
                 elif cid in repealed:
                     finding, detail = "circularRepealedThen", \
                         f"repealed on {repealed[cid]['date']} by the {repealed[cid]['by']}"
+                    rz = margin(words, m)
+                    if rz:
+                        detail += "; " + replacement(cid, rz)
+                elif cid in past and cid not in circs:
+                    finding, detail = "circularNotInForce", f"repealed on {past[cid]['date']} by the {past[cid]['by']}"
                     rz = margin(words, m)
                     if rz:
                         detail += "; " + replacement(cid, rz)

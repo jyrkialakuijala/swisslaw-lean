@@ -1,6 +1,6 @@
 import SwissLaw.Money
 import SwissLaw.LiqV.Outflows
-import SwissLaw.Gen.Upcoming.LiqV_FINMA
+import SwissLaw.Gen.Upcoming2027.LiqV_FINMA
 
 /-!
 # Special retail funding as classifiers — LiqV-FINMA Art. 44, 45, 48, 49, 51
@@ -113,7 +113,7 @@ theorem note_not_stable (d : Nat) (r e l : Bool) (o : Outflow) (h : note d r e l
 
 /-- Every provision cited in this module is in force from 2027. -/
 theorem classifiers_provisions_in_force :
-    SwissLaw.Gen.Upcoming.LiqV_FINMA.act.allInForce
+    SwissLaw.Gen.Upcoming2027.LiqV_FINMA.act.allInForce
       [("44", "1"), ("44", "2"), ("45", ""), ("48", "1"), ("48", "2"), ("49", ""), ("51", "")]
       = true := by
   decide +kernel

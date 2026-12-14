@@ -4,7 +4,7 @@ import SwissLaw.Kernel.Structure
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0
 
-namespace SwissLaw.Gen.Upcoming.FinfraV
+namespace SwissLaw.Gen.Upcoming2027.FinfraV
 open SwissLaw.Fedlex
 
 /-- Finanzmarktinfrastrukturverordnung (FinfraV, SR 958.11), consolidated version of 2027-01-01. -/
@@ -265,4 +265,4 @@ theorem ids_nodup : act.ids.Nodup := Act.idsDistinct_nodup ids_distinct
 /-- No subdivision designation is used twice within an article. -/
 theorem subs_distinct : act.subsDistinct = true := by decide +kernel
 
-end SwissLaw.Gen.Upcoming.FinfraV
+end SwissLaw.Gen.Upcoming2027.FinfraV

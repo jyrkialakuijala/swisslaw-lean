@@ -1,7 +1,7 @@
 import SwissLaw.Money
 import SwissLaw.LiqV.StableDeposits
 import SwissLaw.LiqV.Outflows
-import SwissLaw.Gen.Upcoming.LiqV_FINMA
+import SwissLaw.Gen.Upcoming2027.LiqV_FINMA
 
 /-!
 # The deposit-insurance cap allocated across clients — LiqV-FINMA Art. 46, 50
@@ -142,7 +142,7 @@ example : lines 150000 [⟨100000, true, false, false⟩, ⟨100000, true, false
 
 /-- Every provision cited in this module is in force from 2027. -/
 theorem allocation_provisions_in_force :
-    SwissLaw.Gen.Upcoming.LiqV_FINMA.act.allInForce [("46", "2"), ("46", "3"), ("50", "")]
+    SwissLaw.Gen.Upcoming2027.LiqV_FINMA.act.allInForce [("46", "2"), ("46", "3"), ("50", "")]
       = true := by
   decide +kernel
 
