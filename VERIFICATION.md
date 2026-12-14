@@ -139,6 +139,8 @@ Its first run found one generator error. In GwV-FINMA Art. 5 Abs. 1, the generat
 
 `data/golden.json` records the headline counts of `results/counts.json`: articles, subdivisions, citations, delegations, and findings by family and basis. `tools/check_golden.py` fails when any of them moves, until the change is understood, recorded with `--update` and explained in `CHANGELOG.md`.
 
+`data/golden-examples.json` records the figure of every one-line worked example of the hand-written modules: 236 of them, in 61 modules, the 2027 and 2029 modules included (`tools/golden_examples.py`, in the audit). The kernel already checks each example against its rule. This adds a second lock: a change to a rule and to its example's figure together also changes this file, which says what moved.
+
 ## Second readings of findings
 
 Every curated finding (`data/findings.json`) has a recorded second reading in `data/verify/<id>.json`. That reading was made independently of the first:

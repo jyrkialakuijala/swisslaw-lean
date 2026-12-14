@@ -5,6 +5,9 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Golden figures of the worked examples** (ROADMAP 187).
+- `data/golden-examples.json` records the result of each of the 236 one-line worked examples in 61 hand-written modules. `tools/golden_examples.py` (in the audit) fails when a figure changes, an example disappears or a new one is not recorded.
+
 **A lint for unused hypotheses and unused definitions** (ROADMAP 184).
 - `tools/Lint.lean`, run by `tools/lint.py` in the audit, reports a theorem's hypothesis that the proof term never mentions (none) and the definitions nothing refers to. The 98 such definitions are listed in `data/unused-definitions.txt`, which may only shrink.
 

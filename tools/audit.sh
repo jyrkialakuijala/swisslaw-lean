@@ -88,6 +88,7 @@ python3 -I tools/thresholds.py --selftest > /dev/null || { echo "audit: tools/th
 python3 -I tools/rng.py --selftest > /dev/null || { echo "audit: tools/rng.py --selftest failed" >&2; status=1; }
 python3 -I tools/worked_examples.py > /dev/null || { echo "audit: tools/worked_examples.py failed (a definition without a worked example, or the list to shrink)" >&2; status=1; }
 python3 -I tools/lint.py > /dev/null || { echo "audit: tools/lint.py failed (an unused hypothesis, or an unused definition not on the list)" >&2; status=1; }
+python3 -I tools/golden_examples.py > /dev/null || { echo "audit: tools/golden_examples.py failed (a worked example's figure changed, or is new: --update and say why in CHANGELOG.md)" >&2; status=1; }
 python3 -I tools/proposals.py --selftest > /dev/null || { echo "audit: tools/proposals.py --selftest failed" >&2; status=1; }
 python3 -I tools/readings.py --selftest > /dev/null || { echo "audit: tools/readings.py --selftest failed" >&2; status=1; }
 python3 -I tools/doc_score.py --selftest > /dev/null || { echo "audit: tools/doc_score.py --selftest failed" >&2; status=1; }
