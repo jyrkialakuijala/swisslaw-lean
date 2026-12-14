@@ -102,7 +102,7 @@ on the same inputs. CI fails if the vectors are stale or if a single case
 disagrees.
 
 The JavaScript transcribes the Lean, so the two can share a misreading.
-[`tools/check_independent.py`](tools/check_independent.py) recomputes four
+[`tools/check_independent.py`](tools/check_independent.py) recomputes seven
 sections of the vectors by other methods:
 - 400 random nettings by rank (RVV-FINMA Art. 11–12) against the min-cut
   formula (the least of the longs of the senior ranks plus the shorts of the
@@ -113,6 +113,15 @@ sections of the vectors by other methods:
   `data/liqv-anhang2-2027.json`, which an agent transcribed from the statute
   without seeing the Lean. All 65 agree; 9.1 and 9.2 share one class, and
   14.1 is a formula.
+- 400 popular votes (Art. 142 BV): the cantons and the half cantons are read from
+  the text of Art. 1 and Art. 142 Abs. 4 BV, and the majorities are counted in
+  exact fractions of a Standesstimme.
+- 1 200 capital positions (ERV Art. 42, 42c, 44, Anhang 8): the minimum and the
+  buffer of each category, layer by layer, in exact fractions; the buffer
+  figures are checked against the annex's text. 600 of the positions sit 1 basis
+  point below, at or above a threshold (`capitalEdges`). On these, every
+  misreading tried (a minimum of 8,5 %, category 3 read as 4, a T2 buffer
+  0,1 point off) changes at least two verdicts.
 - 600 random LCR cases against a separate implementation: the Basel standard's formula of two
 adjustments (LCR30.46) in exact fractions, where Lean caps category 2a first
 and fits 2b into the room left, in whole francs. Lean's HQLA is within 1.94

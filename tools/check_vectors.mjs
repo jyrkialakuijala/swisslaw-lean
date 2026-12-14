@@ -42,6 +42,8 @@ v.duties.forEach((c, i) => {
 
 v.capital.forEach((c, i) => expect("capital", i,
   calc.capitalStatus(c.category, c, c, c.ccyb), c.status));
+v.capitalEdges.forEach((c, i) => expect("capitalEdges", i,
+  calc.capitalStatus(c.category, c, c, c.ccyb), c.status));
 
 v.liquidity.forEach((c, i) => expect("liquidity", i,
   [calc.eligibleHqla(c), calc.netOutflow(c), calc.meetsLcr(c, c)],

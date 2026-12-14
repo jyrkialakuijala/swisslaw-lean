@@ -271,6 +271,44 @@ def outflowRates : Array Json :=
     one "10" "" .dealerDebtBuyback, one "11" "" .clientShortsNonHqla, one "12" "" .bankShortsSecured,
     one "13" "" .otherContractual, one "14.2" "" .rolloverFinancial, one "15" "" .intragroup]
 
+open FIDLEG in
+/-- Capital positions at the edges of the layers: each of CET1, Tier 1 and total capital
+1 basis point below, at or above one of the thresholds a category can have (the minimum, or
+the minimum and the buffer of some category, plus a countercyclical buffer). The inputs only
+aim at the edges; the status is Lean's. -/
+def capitalEdges : StateM StdGen (Array Json) := do
+  let pick (xs : List Nat) : StateM StdGen Nat := do return xs.getD (← draw 0 (xs.length - 1)) 0
+  let mut out := #[]
+  for _ in [0:600] do
+    let cat := [ERV.Category.c1, .c2, .c3, .c4, .c5].getD (← draw 0 4) .c1
+    let ccyb ← pick [0, 100, 250]
+    let rwa := 10000000000
+    -- The columns of the lists: the minimum, then minimum and buffer of categories 5, 1–2, 3, 4,
+    -- then a comfortable figure. Half the positions take one column for all three layers.
+    let same ← draw 0 1
+    let col ← draw 0 5
+    let edge (base : List Nat) : StateM StdGen Nat := do
+      let t ← if same == 1 then pure (base.getD col 0) else pick base
+      let c ← pick [0, ccyb]
+      let d ← pick [0, 1, 2]
+      return t + c + d - 1
+    let cet1Bp ← edge [450, 700, 820, 780, 740, 1000]
+    let t1Bp ← edge [600, 850, 1020, 960, 900, 1100]
+    let totBp ← edge [800, 1050, 1280, 1200, 1120, 1300]
+    let t1Bp := max t1Bp cet1Bp
+    let totBp := max totBp t1Bp
+    let cet1 := rwa * cet1Bp / 10000
+    let at1 := rwa * (t1Bp - cet1Bp) / 10000
+    let t2 := rwa * (totBp - t1Bp) / 10000
+    let lev := (cet1 + at1) * 10000 / (← pick [299, 300, 301, 500])
+    let c : ERV.Capital := ⟨cet1, at1, t2⟩
+    let e : ERV.Exposure := ⟨rwa, lev⟩
+    out := out.push <| Json.mkObj [
+      ("category", jstr (catName cat)), ("cet1", jnat cet1), ("at1", jnat at1), ("t2", jnat t2),
+      ("rwa", jnat rwa), ("leverageExposure", jnat lev), ("ccyb", jnat ccyb),
+      ("status", jstr (statusName (ERV.status cat c e ccyb)))]
+  return out
+
 def all : StateM StdGen Json := do
   let m ← majorities
   let c ← capital
@@ -278,11 +316,13 @@ def all : StateM StdGen Json := do
   let d ← dates
   let nt ← netting
   let sw ← software
+  let ce ← capitalEdges
   return Json.mkObj [
     ("generator", jstr "lake exe vectors (tools/Vectors.lean), StdGen seed 2026"),
     ("majorities", toJson m), ("segments", toJson segments), ("duties", toJson duties),
     ("capital", toJson c), ("liquidity", toJson l), ("dates", toJson d),
-    ("netting", toJson nt), ("software", toJson sw), ("outflowRates", toJson outflowRates)]
+    ("netting", toJson nt), ("software", toJson sw), ("outflowRates", toJson outflowRates),
+    ("capitalEdges", toJson ce)]
 
 end Vectors
 

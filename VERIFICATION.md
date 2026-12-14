@@ -19,9 +19,9 @@ recount, which needs the downloaded XML.
 
 | Check | What is compared | Cases |
 |---|---|---|
-| `tools/check_vectors.mjs` | web calculators (`docs/calc.js`) against Lean, on random inputs from `lake exe vectors` (StdGen, seed 2026) | 2 152 |
+| `tools/check_vectors.mjs` | web calculators (`docs/calc.js`) against Lean, on random inputs from `lake exe vectors` (StdGen, seed 2026) | 2 752 |
 | `tools/check_dates.py` | `Date`, `easter`, `periodEnd`, `periodEndSuspended` against Python `datetime`, `dateutil.easter` and a day-by-day reimplementation of Art. 44–46 BGG | 4 200 values |
-| `tools/check_independent.py` | LCR (Basel formula, exact fractions), netting by rank (min cut), software deduction (exact fractions) and every outflow rate of Anhang 2 LiqV (an agent's transcription of the statute) against the Lean vectors | 1 465 |
+| `tools/check_independent.py` | LCR (Basel formula, exact fractions), netting by rank (min cut), software deduction (exact fractions), every outflow rate of Anhang 2 LiqV (an agent's transcription of the statute), the majorities of Art. 142 BV (cantons read from Art. 1 and 142 BV) and the capital status of ERV Art. 42–44 and Anhang 8 (positions at the thresholds included) against the Lean vectors | 3 065 |
 | `SwissLaw/Time.lean` | `ofDays ∘ toDays` is the identity on every day 1950–2099; Easter lies in 22 March – 25 April for 1583–2299 (kernel) | 54 787 days, 717 years |
 
 ## Slow theorems and the pinned toolchain
