@@ -1144,6 +1144,23 @@ most 321 days; 19 were consolidated only after they had entered into force. One
 is pending: the ERV of 1 January 2029 (AS 2026/207), which the project builds
 from the AS itself.
 
+The dates of the amendment footnotes against the AS publications
+(`tools/as_dates.py`; Fedlex asked 2026-12-14). Each footnote names the
+amending act's adoption and its entry into force, and cites its AS publication.
+Fedlex records the same publication with its own adoption day and entry into
+force. Of the 2420 footnotes with an AS reference:
+- 2149 agree;
+- in 270 the footnote's entry into force is later. These are acts that enter into
+  force in stages: Fedlex keeps the first date, the footnote the provision's own;
+- 1 differs. For the initiative for a 13th AHV pension (AS 2024 197), Fedlex
+  dates the federal decree 3 March 2023. The footnote has 17 March 2023, and the
+  vote was on 3 March 2024: Fedlex's metadata has the vote's day with the
+  decree's year.
+
+For a constitutional amendment the footnote dates the popular vote and names
+the decree. The decree is what Fedlex dates, so the check accepts it when it
+stands anywhere in the footnote.
+
 The dates ahead as a calendar file, [docs/data/law-ahead.ics](docs/data/law-ahead.ics)
 (`tools/calendar_ics.py`): the steps of the law (with the acts they change and the
 circulars they repeal), the open consultation, and the stages of FINMA's planned

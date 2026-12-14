@@ -37,6 +37,7 @@ python3 -I tools/annex_tables.py    # the rate tables of LiqV Anhänge 2–5 as 
 python3 -I tools/calendar_ics.py    # the dated steps as a calendar → docs/data/law-ahead.ics
 python3 -I tools/valid_on.py        # the version of every act that applies on a day → SwissLaw/Gen/ValidOn.lean
 python3 -I tools/as_lag.py          # the lag between the AS and the Fedlex consolidation → results/as-lag.csv
+python3 -I tools/as_dates.py        # footnote dates against the AS publications → results/as-dates.csv
 python3 -I tools/dated.py           # act structures indexed by date → SwissLaw/Gen/Dated.lean, Gen/Dated/
 python3 -I tools/step_params.py     # the parameter register under the text of each step → results/step-params.json
 python3 -I tools/check_document.py --selftest   # the document checker on its invented example

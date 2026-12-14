@@ -5,6 +5,10 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**The dates of the amendment footnotes checked against the AS publications** (ROADMAP 188).
+- `tools/as_dates.py --fetch` asks Fedlex for the adoption day and entry into force of every AS publication the footnotes cite (`data/as-dates.json`), matched on the typed identifier «AS 2003 1949». The check compares them offline (`results/as-dates.csv`, in the pipeline).
+- Of 2420 footnotes, 2149 agree, and 270 give a later entry into force (an act entering into force in stages; Fedlex keeps the first). One differs: Fedlex dates the federal decree on the initiative for a 13th AHV pension (AS 2024 197) 3 March 2023, where the footnote has 17 March 2023. It is recorded in `data/as-dates-reviewed.json`.
+
 **Golden figures of the worked examples** (ROADMAP 187).
 - `data/golden-examples.json` records the result of each of the 236 one-line worked examples in 61 hand-written modules. `tools/golden_examples.py` (in the audit) fails when a figure changes, an example disappears or a new one is not recorded.
 

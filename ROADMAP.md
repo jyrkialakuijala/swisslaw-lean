@@ -224,7 +224,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 185 | Slow theorems reported with their kernel time — **done** (`tools/slow_theorems.py`; on demand) | S |
 | 186 | The toolchain pinned by hash in CI — **done** (actions, elan installer and toolchain binaries by hash) | S |
 | 187 | Golden numbers for the examples of the new modules — **done** (`tools/golden_examples.py`; 236 figures, all hand-written modules) | S |
-| 188 | Dates of entry into force checked against the AS publications | M |
+| 188 | Dates of entry into force checked against the AS publications — **done** (`tools/as_dates.py`; 2149 agree, 270 staged, 1 error in Fedlex's metadata) | M |
 | 189 | Generated texts compared with a second rendering of Fedlex | M |
 | 190 | An independent review of the 2027 modules recorded in `data/verify/` | S |
 | 191 | Tests of the normalization of the quote checker | S |
