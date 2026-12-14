@@ -5,6 +5,9 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**A lint for unused hypotheses and unused definitions** (ROADMAP 184).
+- `tools/Lint.lean`, run by `tools/lint.py` in the audit, reports a theorem's hypothesis that the proof term never mentions (none) and the definitions nothing refers to. The 98 such definitions are listed in `data/unused-definitions.txt`, which may only shrink.
+
 **A second implementation of the majorities and capital calculators** (ROADMAP 183).
 - `tools/check_independent.py` now also counts the 400 popular votes of the vectors under Art. 142 BV. The cantons and the half cantons are read from the text of Art. 1 and Art. 142 Abs. 4 BV. It also classifies the capital positions under ERV Art. 42, 42c, 44 and Anhang 8, layer by layer in exact fractions, with the buffer figures checked against the annex's text. All agree.
 - A new vector section, `capitalEdges` (600 positions 1 basis point below, at or above a threshold), checked by `docs/calc.js` and by the second implementation. On it, every misreading tried changes at least two verdicts; on the random positions some changed none. The older sections are unchanged.

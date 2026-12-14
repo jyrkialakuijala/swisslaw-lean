@@ -60,6 +60,13 @@ new definition without an example fails the audit, and so does one that gains an
 still listed. Matching is by the short name, so two definitions of the same name in different
 modules count as one, which can overstate the reach slightly.
 
+## Unused hypotheses and definitions
+
+`tools/lint.py` (in `tools/audit.sh`) runs `tools/Lint.lean` on the built library.
+
+- **Hypotheses.** A hypothesis of a theorem that the proof term never mentions fails the audit: the theorem would hold without it. None does. Lean's own linter is syntactic and passes a hypothesis named `_h`, or one that `omega` or `simp` had at hand but did not need. This check sees those. It does not see a hypothesis that `omega` or `simp_all` put into the proof without needing it, because those tactics mention every hypothesis in context.
+- **Definitions.** A definition that no declaration refers to and that no code names (examples, `#guard`, other modules, the command-line tools; comments do not count) is listed in `data/unused-definitions.txt`: 98 at present, among them the SA-CCR correlation and the margined EAD. The list may only shrink. A definition counts as used if any code names a definition with the same last name component, so the list may miss a few.
+
 ## Mutation test
 
 `tools/mutate.py` changes one statutory constant or comparison at a time. Examples:

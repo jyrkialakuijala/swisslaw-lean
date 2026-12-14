@@ -220,7 +220,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 181 | The rounding direction of each rule proved to be the cautious one where the docstring says so — **done** (`*_cautious` theorems in Money, Systemic, OutputFloor, ThresholdDeductions, Software) | S |
 | 182 | Quotations in French and Italian checked like the German ones — **done** (`tools/check_quotes.py`; 3 of 3, only three such quotations so far; needs the cache) | S |
 | 183 | A second implementation of selected calculators for differential tests — **done** (majorities and capital in `tools/check_independent.py`; `capitalEdges` vectors) | M |
-| 184 | A lint for unused hypotheses and unused definitions | S |
+| 184 | A lint for unused hypotheses and unused definitions — **done** (`tools/lint.py`, `tools/Lint.lean`; no unused hypotheses, 98 unused definitions on a shrinking list) | S |
 | 185 | Slow theorems reported with their kernel time — **done** (`tools/slow_theorems.py`; on demand) | S |
 | 186 | The toolchain pinned by hash in CI — **done** (actions, elan installer and toolchain binaries by hash) | S |
 | 187 | Golden numbers for the examples of the new modules | S |
