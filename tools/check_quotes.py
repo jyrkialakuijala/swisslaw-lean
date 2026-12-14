@@ -15,9 +15,16 @@ quotation in eight of those with a name before them is found only elsewhere.)
 
 Quotation marks inside quotations are German ‹…› and are kept. Short phrases
 of one or two words are not checked (they are terms, not quotations).
+
+French and Italian wording is quoted in straight double quotes ("égal ou
+inférieur"). Each such quotation of three words or more in a comment, that is
+not German and reads as French or Italian (a function word of those languages),
+is looked for in the French and Italian texts of every act, in force and ahead,
+annexes included (the XML of the Fedlex cache read as text). Without the cache
+(CI) that part is skipped and says so.
 Exit status 1 if any quotation is not found.
 """
-import json, pathlib, re, sys, unicodedata
+import html, json, pathlib, re, sys, unicodedata
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ELLIPSIS = re.compile(r"\s*(?:…|\.\.\.)\s*")
@@ -42,6 +49,31 @@ def sources():
         for e in json.loads(up.read_text()):
             out[f"{e['abbrev']}@{e['version']}"] = norm((up.parent / e["file"]).read_text(encoding="utf-8"))
     return out
+
+
+CACHE = ROOT / ".cache" / "fedlex"
+COMMENT = re.compile(r"/-.*?-/|--[^\n]*", re.S)
+STRAIGHT = re.compile(r'"([^"\n]{3,}?)"|“([^”]{3,}?)”')
+FR_IT = re.compile(r"(?<![\wÀ-ÿ])(?:le|la|les|des|du|de|à|au|aux|est|sont|et|ou|une|un|il|lo|gli|della|delle|"
+                   r"del|dei|che|è|sono|nel|nella|una|o|e)(?![\wÀ-ÿ])", re.I)
+
+
+def fr_it_sources():
+    """{file stem: text} of the French and Italian XML of the cache, tags dropped; None without it."""
+    if not CACHE.is_dir():
+        return None
+    out = {}
+    for p in sorted(CACHE.glob("*.FRA*.xml")) + sorted(CACHE.glob("*.ITA*.xml")):
+        out[p.stem] = norm(html.unescape(re.sub(r"<[^>]+>", " ", p.read_text(encoding="utf-8"))))
+    return out
+
+
+def straight_quotes(text):
+    """(offset, quotation) of the straight-quoted phrases in the comments of a Lean file."""
+    for c in COMMENT.finditer(text):
+        body = c.group(0).replace("\n--", " ")
+        for m in STRAIGHT.finditer(body):
+            yield c.start() + m.start(), m.group(1) or m.group(2)
 
 
 def quotes(text):
@@ -112,6 +144,26 @@ def main():
     for m in missing:
         print(m)
     print(f"check_quotes: {checked - len(missing)} of {checked} quotations found in the source texts")
+    other = fr_it_sources()
+    if other is None:
+        print("check_quotes: French and Italian quotations not checked (no Fedlex cache)")
+    else:
+        german = list(src.values())
+        n, lost = 0, []
+        for p in files:
+            text = p.read_text(encoding="utf-8")
+            for off, raw in straight_quotes(text):
+                q = norm(re.sub(r"\s*\n\s*", " ", raw))
+                if len(q.split()) <= 2 or not FR_IT.search(q) or any(found_in(q, s) for s in german):
+                    continue
+                n += 1
+                if not any(found_in(q, s) for s in other.values()):
+                    lost.append(f"{p.relative_to(ROOT)}:{text[:off].count(chr(10)) + 1}: \"{q[:120]}\": "
+                                "in no French or Italian text")
+        for m in lost:
+            print(m)
+        print(f"check_quotes: {n - len(lost)} of {n} French and Italian quotations found in those texts")
+        missing += lost
     sys.exit(1 if missing else 0)
 
 

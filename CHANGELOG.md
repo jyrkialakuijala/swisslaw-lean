@@ -5,6 +5,9 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**French and Italian quotations checked** (ROADMAP 182).
+- `tools/check_quotes.py` now also looks up each straight-quoted French or Italian phrase of three words or more in the hand-written modules in the French and Italian XML of the cache, annexes and versions ahead included: 3 of 3 found. Without the cache (CI) that part is skipped and says so.
+
 **Mutation tests for the Python tools** (ROADMAP 177).
 - `tools/mutate_tools.py` (in the pipeline) mutates the document checker, the matcher of moved provisions, the threshold checker, the random number generator, the consolidation builder, the step checker, the scorer and the recall benchmark, one change at a time in a scratch copy, and requires the tool's test to fail: 27 of 27 caught.
 - The first run left 12 uncaught; each now has a test. `doc_score.py` and `check_benchmark.py` gained self-tests, `check_document.py` the function `in_force_on`.

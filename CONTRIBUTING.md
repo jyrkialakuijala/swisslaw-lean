@@ -14,7 +14,7 @@ Never edit a file under `SwissLaw/Gen/` by hand.
 ## A new formal model
 
 - **One module per topic**, imported from `SwissLaw.lean` (the audit fails otherwise).
-- **Quote the German text** in the docstring of the definition that formalizes it, in «…», word for word from `sources/` (`tools/check_quotes.py`). Paraphrase without guillemets.
+- **Quote the German text** in the docstring of the definition that formalizes it, in «…», word for word from `sources/` (`tools/check_quotes.py`). Paraphrase without guillemets. French or Italian wording goes in straight double quotes ("pari o inferiore"); it is checked against the French and Italian texts.
 - **Adopted readings.** State every reading adopted where it is made, tagged with the provision it reads: "Reading adopted [FIDLEG Art. 5 Abs. 2]: …" (several provisions separated by ";"), with the counter-reading if one is obvious. `tools/readings.py` stops on a note without a valid tag.
 - **Legal assessments are inputs.** Suspicion, materiality, unity of subject matter and the like are fields the caller sets.
 - **The in-force theorem.** End the module with a theorem that every provision it formalizes is in force:

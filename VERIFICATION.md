@@ -10,7 +10,8 @@ recount, which needs the downloaded XML.
 
 - **Forbidden constructs.** No `sorry`, `admit`, `native_decide` or `axiom` appears in the sources.
 - **Axioms.** Every theorem under `SwissLaw` depends only on `propext`, `Quot.sound` and `Classical.choice` (`tools/AuditAxioms.lean`, which walks the environment).
-- **Quotations.** Every «…» quotation in a hand-written module is found verbatim in `sources/`: 643 of 643 (`tools/check_quotes.py`). This proves only that the words exist. Whether they belong to the cited provision is checked by reading.
+- **Quotations.** Every «…» quotation in a hand-written module is found verbatim in `sources/`: 1382 of 1382 (`tools/check_quotes.py`). This proves only that the words exist. Whether they belong to the cited provision is checked by reading.
+- **French and Italian quotations.** These are written in straight double quotes ("égal ou inférieur"). Each one of three words or more is looked for in the French and Italian XML of the Fedlex cache, annexes and versions ahead included: 3 of 3. There are only three so far. Without the cache (in CI) this part is skipped and the output says so.
 - **Source texts.** These match `sources/manifest.json` (SHA-256 of each text and of the XML it came from) and stay under 10 MB.
 - **Module imports.** Every module is imported by a root, so nothing goes unbuilt.
 

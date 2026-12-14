@@ -218,7 +218,7 @@ changed or dropped, it is marked as in the 100-item plan, with the reason.
 | 179 | A register of every «reading adopted», each with its alternative — **changed**: the register is done (`tools/readings.py`, 58 readings, in CI); the alternatives are 180 | M |
 | 180 | Each alternative reading executable, with the cases where the results differ | M |
 | 181 | The rounding direction of each rule proved to be the cautious one where the docstring says so — **done** (`*_cautious` theorems in Money, Systemic, OutputFloor, ThresholdDeductions, Software) | S |
-| 182 | Quotations in French and Italian checked like the German ones | S |
+| 182 | Quotations in French and Italian checked like the German ones — **done** (`tools/check_quotes.py`; 3 of 3, only three such quotations so far; needs the cache) | S |
 | 183 | A second implementation of selected calculators for differential tests | M |
 | 184 | A lint for unused hypotheses and unused definitions | S |
 | 185 | Slow theorems reported with their kernel time — **done** (`tools/slow_theorems.py`; on demand) | S |
