@@ -17,8 +17,12 @@ cp -r "$here/.cache" "$copy/.cache"
 cd "$copy" || exit 1
 python3 -I tools/rollover.py --apply --rehearse || exit 1
 start=$(date +%s); failed=0; n=0
-total=$(grep -cE '^(python3|node) ' tools/pipeline.sh)
-grep -E '^(python3|node) ' tools/pipeline.sh | sed 's/ *#.*//' > .rehearsal-steps
+# One line per step of the pipeline; its loop over the acts (the source texts) is joined into one.
+sed 's/  *#.*//' tools/pipeline.sh | awk '
+  /^for /  { loop = $0; next }
+  loop != "" { loop = loop " " $0 (/^done/ ? "" : ";"); if (/^done/) { print loop; loop = "" } next }
+  /^(python3|node) / { print }' > .rehearsal-steps
+total=$(wc -l < .rehearsal-steps)
 while read -r cmd; do
   n=$((n + 1))
   if out=$(sh -c "$cmd" 2>&1); then
@@ -32,4 +36,7 @@ done < .rehearsal-steps
 rm -f .rehearsal-steps
 echo "rehearse: lake build (the first error lines of each module that fails)"
 lake build 2>&1 | grep -E '^(error|✖)' | cut -c1-300 | sort | uniq -c | sort -rn | head -80
+echo "rehearse: the checks of tools/audit.sh that read the modules"
+python3 -I tools/check_quotes.py 2>&1 | tail -12 | cut -c1-300
+python3 -I tools/check_steps.py 2>&1 | tail -12 | cut -c1-300
 echo "rehearse: $failed of $total pipeline steps fail; the copy is $copy"

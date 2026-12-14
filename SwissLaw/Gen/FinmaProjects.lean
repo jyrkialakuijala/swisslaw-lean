@@ -89,7 +89,7 @@ theorem stages_in_order : projects.all (fun p =>
     (match p.consultation, p.adoption with | some a, some b => a.le b | _, _ => true) &&
     (match p.adoption, p.entry with | some a, some b => a.le b | _, _ => true)) = true := by decide
 
-/-- The circulars a step of tools/upcoming.json repeals: circular, day, ordinance. -/
+/-- The circulars a step of tools/upcoming.json repeals or has repealed: circular, day, ordinance. -/
 def repealedByStep : List (String × Date × String) := [
   ("2013/07", ⟨2027, 1, 1⟩, "RVV-FINMA"),
   ("2019/01", ⟨2027, 1, 1⟩, "RVV-FINMA"),
@@ -97,7 +97,7 @@ def repealedByStep : List (String × Date × String) := [
 ]
 
 /-- Each project that replaces circulars by an ordinance is planned to enter on the
-day the law ahead repeals them, by that ordinance. -/
+day the law repeals them, by that ordinance. -/
 theorem replacements_agree_with_law_ahead :
     (projects.filter (fun p => p.instrument == .ordinance && !p.circulars.isEmpty)).all (fun p =>
       p.circulars.all (fun c => match p.entry with

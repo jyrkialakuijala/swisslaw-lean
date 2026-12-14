@@ -60,6 +60,10 @@ def main():
     up = json.loads((ROOT / "tools" / "upcoming.json").read_text())
     circs = {c["id"]: c for c in json.loads((ROOT / "docs" / "data" / "circulars.json").read_text())["circulars"]}
     repealed = [(c["id"], s["date"], c["by"]) for s in up["steps"] for c in s.get("repealedCirculars", [])]
+    # And by the steps that have entered into force (tools/rollover.py records them).
+    past = ROOT / "data" / "repealed-circulars.json"
+    if past.exists():
+        repealed = [(c["id"], c["date"], c["by"]) for c in json.loads(past.read_text())] + repealed
     # Worlds per act: the version in force, then each step that changes it.
     deleg_acts = sorted({d[0] for p in spec["projects"] for d in p["delegations"]})
     worlds = {}
@@ -107,12 +111,12 @@ def main():
           "theorem stages_in_order : projects.all (fun p =>",
           "    (match p.consultation, p.adoption with | some a, some b => a.le b | _, _ => true) &&",
           "    (match p.adoption, p.entry with | some a, some b => a.le b | _, _ => true)) = true := by decide", "",
-          "/-- The circulars a step of tools/upcoming.json repeals: circular, day, ordinance. -/",
+          "/-- The circulars a step of tools/upcoming.json repeals or has repealed: circular, day, ordinance. -/",
           "def repealedByStep : List (String × Date × String) := ["]
     L.append(",\n".join(f"  ({lstr(c)}, {ldate(d)}, {lstr(b)})" for c, d, b in repealed))
     L += ["]", "",
           "/-- Each project that replaces circulars by an ordinance is planned to enter on the",
-          "day the law ahead repeals them, by that ordinance. -/",
+          "day the law repeals them, by that ordinance. -/",
           "theorem replacements_agree_with_law_ahead :",
           "    (projects.filter (fun p => p.instrument == .ordinance && !p.circulars.isEmpty)).all (fun p =>",
           "      p.circulars.all (fun c => match p.entry with",

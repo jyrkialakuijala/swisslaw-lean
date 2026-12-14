@@ -23,7 +23,8 @@ On the date of the first step its versions are the law in force. This makes the 
 5. The hand-written modules and documents: `Gen.Upcoming<year>.<Act>` becomes `Gen.<Act>`,
    `Gen.AnnexTables.<table><year>` becomes `Gen.AnnexTables.<table>`; an import of a step module
    becomes the import of the module in force.
-6. The generated files of the step are deleted (SwissLaw/Gen/Upcoming<year>*, its data and results).
+6. The generated files of the step are deleted (SwissLaw/Gen/Upcoming<year>*, its data and results),
+   and the source texts of the outgoing versions (sources/SR-…-<date>.txt; the pipeline writes the new).
 
 What it cannot do is printed at the end as the list of work by hand: run the pipeline and the
 build; every in-force theorem that fails names a provision the step changed or repealed, and the
@@ -140,6 +141,7 @@ def main():
     stale = [ROOT / "SwissLaw" / "Gen" / ns, ROOT / "SwissLaw" / "Gen" / f"{ns}.lean",
              ROOT / "docs" / "data" / f"upcoming{steps.suffix(step)}.json",
              ROOT / "results" / f"upcoming{steps.suffix(step)}.csv"]
+    stale += [ROOT / "sources" / f"SR-{by[ab]['sr']}-{ab}-de-{old.replace('-', '')}.txt" for ab, old, _ in changed]
     stale = [p for p in stale if p.exists()]
     print("  deleted: " + ", ".join(str(p.relative_to(ROOT)) for p in stale))
 
