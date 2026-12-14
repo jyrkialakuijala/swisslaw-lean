@@ -831,10 +831,10 @@ async function main() {
     },
     // ------------------------------------------------------------ 9. the law ahead
     async upcoming(which) {
-      const first = await load("upcoming");
-      const steps = first.steps || [first.date];
+      const index = (await load("upcoming")).steps;
+      const steps = index.map((s) => s.date);
       const date = which || (steps.includes(pending.upcoming) ? pending.upcoming : steps[0]);
-      const u = date === steps[0] ? first : await load("upcoming-" + date.slice(0, 4));
+      const u = await load(index.find((s) => s.date === date).file);
       const row = (cells, th) => el("tr", {}, ...cells.map((v) => el(th ? "th" : "td", {}, v instanceof Node ? v : String(v))));
       const long = (iso) => new Date(iso + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
       $("u-date").textContent = long(u.date);

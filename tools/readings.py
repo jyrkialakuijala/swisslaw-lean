@@ -87,7 +87,8 @@ def entries():
 
 def tagged(rows):
     """Each reading with the provisions of its tag: `tag` (the text) and `sites` [(act, site)]."""
-    acts = {a["abbrev"] for a in json.loads((ROOT / "tools" / "acts.json").read_text())} | {"LiqV-FINMA", "RVV-FINMA"}
+    acts = {a["abbrev"] for a in json.loads((ROOT / "tools" / "acts.json").read_text())} | \
+        {n["abbrev"] for s in json.loads((ROOT / "tools" / "upcoming.json").read_text())["steps"] for n in s["new"]}
     bad = []
     for r in rows:
         m = TAG.match(r["reading"])
@@ -106,6 +107,7 @@ def findings():
     import sys
     sys.path.insert(0, str(ROOT / "tools"))
     import generate as g
+    import steps
     subs = {}
 
     def known(act, site, version=""):
@@ -121,8 +123,10 @@ def findings():
     for r in tagged(entries()):
         act, site = r["sites"][0]
         when = ""
-        if not known(act, site) and known(act, site, "@2027-01-01"):
-            when = " (from 2027-01-01)"                                   # a provision of the text of 2027
+        if not known(act, site):                                          # a provision of a text ahead
+            day = next((s["date"] for s, p in steps.ahead(act) if known(act, site, "@" + p.stem.partition("@")[2])), "")
+            when = f" (from {day})" if day else ""
+        if when:
             if (g.CACHE / f"{act}.xml").exists():
                 site = site.split("/")[0]      # new in an act in force: the article, which exists today
         key = f"{act}-{site.replace(' ', '')}-adopted-{r['module'].removeprefix('SwissLaw.')}"

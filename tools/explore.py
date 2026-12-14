@@ -218,9 +218,10 @@ def entry_into_force(ab, _cache={}):
 def text_since(f, notes):
     """The day the cited provision got its present wording, as far as the amendment notes tell:
     the latest amendment of the subdivision or of one containing it, else the act's entry into
-    force; the first day of 2027 for a finding only of the text of 2027."""
-    if re.search(r"\(from 2027-01-01\)", f["summary"]):
-        return "2027-01-01"
+    force; the day of the step for a finding only of a text ahead (tools/readings.py marks it)."""
+    ahead = re.search(r"\(from (\d{4}-\d\d-\d\d)\)", f["summary"])
+    if ahead:
+        return ahead.group(1)
     art, _, path = f["site"].partition("/")
     parts = path.split("/") if path else []
     days = [notes.get((f["act"], art, "/".join(parts[:i]))) for i in range(len(parts) + 1)]

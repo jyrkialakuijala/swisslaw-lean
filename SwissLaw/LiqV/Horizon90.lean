@@ -1,7 +1,7 @@
 import SwissLaw.Money
 import SwissLaw.LiqV.Outflows
 import SwissLaw.Gen.LiqV
-import SwissLaw.Gen.Upcoming.LiqV
+import SwissLaw.Gen.Upcoming2027.LiqV
 
 /-!
 # The 90-day horizon of systemically important banks — LiqV Art. 23–24, Anhänge 6–8
@@ -217,7 +217,7 @@ example : securitiesCredit [⟨.equity, true, 500, true⟩] 250 = 75 := by decid
 /-- Every provision cited in this module is in force, now and from 2027. -/
 theorem horizon_provisions_in_force :
     SwissLaw.Gen.LiqV.act.allInForce [("23", "1"), ("23", "2"), ("23", "3"), ("24", "")] = true ∧
-    SwissLaw.Gen.Upcoming.LiqV.act.allInForce
+    SwissLaw.Gen.Upcoming2027.LiqV.act.allInForce
       [("23", "1"), ("23", "2"), ("23", "3"), ("24", "")] = true := by
   constructor <;> decide +kernel
 

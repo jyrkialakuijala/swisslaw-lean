@@ -1,5 +1,5 @@
 import SwissLaw.ERV.LargeExposurePositions
-import SwissLaw.Gen.Upcoming.RVV_FINMA
+import SwissLaw.Gen.Upcoming2027.RVV_FINMA
 
 /-!
 # Trading-book positions for risk diversification — RVV-FINMA Art. 7–10
@@ -136,7 +136,7 @@ example : towards (effectiveApproach true .model) book "A" = 18 := by decide
 
 /-- Every provision cited in this module is in force from 2027. -/
 theorem trading_provisions_in_force :
-    SwissLaw.Gen.Upcoming.RVV_FINMA.act.allInForce
+    SwissLaw.Gen.Upcoming2027.RVV_FINMA.act.allInForce
       [("7", "a"), ("7", "b"), ("7", "c"), ("7", "d"), ("7", "e"), ("8", "2"), ("8", "3"),
        ("8", "4"), ("8", "5"), ("8", "6/a"), ("8", "6/b"), ("9", ""), ("10", "1"), ("10", "2")]
       = true := by

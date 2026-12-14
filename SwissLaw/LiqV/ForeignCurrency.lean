@@ -1,8 +1,8 @@
 import SwissLaw.Money
 import SwissLaw.LiqV.Ratios
 import SwissLaw.Gen.LiqV
-import SwissLaw.Gen.Upcoming.LiqV
-import SwissLaw.Gen.Upcoming.LiqV_FINMA
+import SwissLaw.Gen.Upcoming2027.LiqV
+import SwissLaw.Gen.Upcoming2027.LiqV_FINMA
 
 /-!
 # The LCR in foreign currencies — LiqV Art. 17, 17a; LiqV-FINMA Art. 32, 34
@@ -156,9 +156,9 @@ LiqV-FINMA from 2027). -/
 theorem fx_provisions_in_force :
     SwissLaw.Gen.LiqV.act.allInForce [("17", "1"), ("17a", "1"), ("17a", "2"), ("17a", "6")]
       = true ∧
-    SwissLaw.Gen.Upcoming.LiqV.act.allInForce [("17", "1"), ("17a", "1"), ("17a", "2"), ("17a", "6")]
+    SwissLaw.Gen.Upcoming2027.LiqV.act.allInForce [("17", "1"), ("17a", "1"), ("17a", "2"), ("17a", "6")]
       = true ∧
-    SwissLaw.Gen.Upcoming.LiqV_FINMA.act.allInForce
+    SwissLaw.Gen.Upcoming2027.LiqV_FINMA.act.allInForce
       [("32", "1"), ("32", "3"), ("32", "4"), ("34", "3")] = true := by
   refine ⟨?_, ?_, ?_⟩ <;> decide +kernel
 

@@ -1,6 +1,6 @@
 import SwissLaw.Money
 import SwissLaw.Gen.ERV
-import SwissLaw.Gen.Upcoming.ERV
+import SwissLaw.Gen.Upcoming2027.ERV
 import SwissLaw.ERV.Mortgages
 import SwissLaw.ERV.Concentration
 import SwissLaw.ERV.LargeExposurePositions
@@ -169,7 +169,7 @@ example : defaultedWeight 100000 1000000 = pct 150 ∧
 (Art. 71b Abs. 2, Art. 100 Abs. 5bis–5quater, Art. 109 Abs. 6) only in 2027. -/
 theorem provisions :
     Gen.ERV.act.allInForce [("72a", "1"), ("100", "5"), ("100", "6"), ("115", "3")] = true ∧
-    Gen.Upcoming.ERV.act.allInForce
+    Gen.Upcoming2027.ERV.act.allInForce
       [("71b", "1"), ("71b", "2"), ("72a", "1"), ("100", "5"), ("100", "5bis"), ("100", "5ter"),
        ("100", "5quater"), ("100", "6"), ("109", "6"), ("115", "3")] = true ∧
     Gen.ERV.act.allInForce [("71b", "2")] = false ∧

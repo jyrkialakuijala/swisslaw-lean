@@ -25,6 +25,7 @@ import json, pathlib, re, sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import generate as g  # noqa: E402
+import steps  # noqa: E402
 
 ROOT = g.ROOT
 
@@ -66,7 +67,7 @@ def main():
         w = [(acts[ab]["version"], f"SwissLaw.Gen.{g.lean_ident(ab)}.act", f"SwissLaw.Gen.{g.lean_ident(ab)}")]
         for k, s in enumerate(up["steps"]):
             if ab in s["versions"]:
-                ns = "Upcoming" if k == 0 else f"Upcoming{s['date'][:4]}"
+                ns = steps.namespace(s)
                 w.append((s["date"], f"SwissLaw.Gen.{ns}.{g.lean_ident(ab)}.act", f"SwissLaw.Gen.{ns}.{g.lean_ident(ab)}"))
         worlds[ab] = w
     projects = spec["projects"]

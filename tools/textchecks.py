@@ -21,7 +21,7 @@ all three languages, whether formalized or not:
 * percentages and franc amounts compared in the same way;
 * hyphens left from a line break inside a German word («Risi-kokontrolle»,
   «Wertpapierfinanzierungs-vehikeln»), in articles and annexes, in force and
-  from 2027: the joined word is written elsewhere in the texts, or the hyphen
+  of the next step ahead: the joined word is written elsewhere in the texts, or the hyphen
   stands before a lowercase tail that ends other compounds («Spar-gelder»).
   English loans («Bail-in», «Risk-based») and «nicht-» compounds are exempt.
   Participles split by a space («fällig werden den Beträge») are found by a
@@ -51,6 +51,7 @@ import collections, csv, decimal, json, re, sys
 
 sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
 import generate as g  # noqa: E402
+import steps  # noqa: E402
 
 ROOT = g.ROOT
 LANGS = ["DE", "FRA", "ITA"]
@@ -93,6 +94,18 @@ FRANCS = {"DE": AMOUNT + r"\s*(?P<unit>Million(?:en)? |Milliarden? )?Franken",
 
 def acts():
     return json.loads((ROOT / "tools" / "acts.json").read_text())
+
+
+def next_version(ab):
+    """The act's version of the next step of tools/upcoming.json, if that step changes it."""
+    ahead = steps_ahead()
+    return [p for s, p in steps.ahead(ab, ahead) if s is ahead[0]]
+
+
+def steps_ahead(_cache=[]):
+    if not _cache:
+        _cache.append(steps.load())
+    return _cache[0]
 
 
 def texts(ab, lang):
@@ -256,7 +269,7 @@ def compare(ab, de, other, lang):
 # ---------------------------------------------------------------------------
 # Typography (German): hyphens left over from line breaks, and split words.
 # These read the annexes as well as the articles, of the version in force and
-# of the versions of 2027.
+# of the versions of the next step of tools/upcoming.json.
 
 # Hyphenated forms that are correct: English loans, «nicht-» compounds and
 # «öffentlich-rechtlich».
@@ -270,12 +283,12 @@ PDF_VERDICTS = ROOT / "data" / "typography-pdf.json"
 
 def german_docs():
     """(act, version, site, words) of every in-force subdivision and annex, German,
-    in force («now») and in the versions of 2027."""
+    in force («now») and in the versions of the next step ahead."""
     import annex_refs
     out = []
     for a in acts():
         ab = a["abbrev"]
-        for p in [g.CACHE / f"{ab}.xml"] + sorted(g.CACHE.glob(f"{ab}@2027-*.xml")):
+        for p in [g.CACHE / f"{ab}.xml"] + next_version(ab):
             if not p.exists():
                 continue
             ver = p.stem.split("@")[1] if "@" in p.stem else "now"
@@ -465,7 +478,7 @@ def abbreviations():
     found = {}
     for a in acts():
         ab = a["abbrev"]
-        for p in [g.CACHE / f"{ab}.xml"] + sorted(g.CACHE.glob(f"{ab}@2027-*.xml")):
+        for p in [g.CACHE / f"{ab}.xml"] + next_version(ab):
             if not p.exists():
                 continue
             ver = p.stem.split("@")[1] if "@" in p.stem else "now"

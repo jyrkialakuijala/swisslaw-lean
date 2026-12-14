@@ -4,7 +4,7 @@ import SwissLaw.Kernel.Structure
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0
 
-namespace SwissLaw.Gen.Upcoming.LiqV_FINMA
+namespace SwissLaw.Gen.Upcoming2027.LiqV_FINMA
 open SwissLaw.Fedlex
 
 /-- Liquiditätsverordnung-FINMA (LiqV-FINMA, SR 952.061), consolidated version of 2027-01-01. -/
@@ -200,4 +200,4 @@ theorem ids_nodup : act.ids.Nodup := Act.idsDistinct_nodup ids_distinct
 /-- No subdivision designation is used twice within an article. -/
 theorem subs_distinct : act.subsDistinct = true := by decide +kernel
 
-end SwissLaw.Gen.Upcoming.LiqV_FINMA
+end SwissLaw.Gen.Upcoming2027.LiqV_FINMA

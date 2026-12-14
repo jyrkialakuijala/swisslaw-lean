@@ -1,6 +1,6 @@
 import SwissLaw.Basic
 import SwissLaw.Gen.FinfraV
-import SwissLaw.Gen.Upcoming.FinfraV
+import SwissLaw.Gen.Upcoming2027.FinfraV
 
 /-!
 # Access of authorities to a trade repository — FinfraV Art. 62–63, in force and 2027
@@ -92,7 +92,7 @@ theorem finma_snb_all (y : Bool) (r : Request) (h : r.aimsAtCentralBanks = false
 theorem provisions :
     Gen.FinfraV.act.allInForce [("62", "1/a"), ("62", "1/b"), ("62", "1/c"), ("62", "1/d"), ("62", "1/e"),
       ("62", "1/f"), ("62", "2"), ("63", "1"), ("63", "2")] = true ∧
-    Gen.Upcoming.FinfraV.act.allInForce [("62", "1/f"), ("62", "2"), ("63", "1"), ("63", "2")] = true := by
+    Gen.Upcoming2027.FinfraV.act.allInForce [("62", "1/f"), ("62", "2"), ("63", "1"), ("63", "2")] = true := by
   constructor <;> decide +kernel
 
 end SwissLaw.FinfraG.RepositoryAccess

@@ -1,6 +1,6 @@
 import SwissLaw.Money
 import SwissLaw.Gen.LiqV
-import SwissLaw.Gen.Upcoming.LiqV
+import SwissLaw.Gen.Upcoming2027.LiqV
 
 /-!
 # HQLA categories as predicates — LiqV Art. 15a–15b
@@ -241,7 +241,7 @@ theorem hqla_provisions_in_force :
     SwissLaw.Gen.LiqV.act.allInForce
       [("15a", "1"), ("15a", "2"), ("15b", "1"), ("15b", "2"), ("15b", "3"), ("15b", "4"),
        ("15b", "5"), ("15b", "6")] = true ∧
-    SwissLaw.Gen.Upcoming.LiqV.act.allInForce [("15a", "1"), ("15a", "2"), ("15a", "2bis")]
+    SwissLaw.Gen.Upcoming2027.LiqV.act.allInForce [("15a", "1"), ("15a", "2"), ("15a", "2bis")]
       = true := by
   constructor <;> decide +kernel
 

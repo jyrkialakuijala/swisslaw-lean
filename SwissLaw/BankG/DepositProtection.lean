@@ -1,7 +1,7 @@
 import SwissLaw.Money
 import SwissLaw.Gen.BankG
 import SwissLaw.Gen.BankV
-import SwissLaw.Gen.Upcoming.BankV
+import SwissLaw.Gen.Upcoming2027.BankV
 
 /-!
 # Einlagenschutz — Art. 37a–37jbis BankG, Art. 42a–44 BankV
@@ -524,7 +524,7 @@ theorem privilegedSwiss2027_mono (h : Holder) (k : DepositorKind) (bs more : Lis
 /-- The provisions of 2027 formalized here are in force in the generated
 structure of the BankV of 1 January 2027. -/
 theorem depositProtection_provisions_2027 :
-    Gen.Upcoming.BankV.act.allInForce [("42b", "1"), ("42b", "2")] = true := by
+    Gen.Upcoming2027.BankV.act.allInForce [("42b", "1"), ("42b", "2")] = true := by
   decide +kernel
 
 end SwissLaw.BankG

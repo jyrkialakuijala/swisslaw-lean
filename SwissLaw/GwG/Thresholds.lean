@@ -1,7 +1,7 @@
 import SwissLaw.Money
 import SwissLaw.GwG.DueDiligence
 import SwissLaw.Gen.GwV_FINMA
-import SwissLaw.Gen.Upcoming.GwV_FINMA
+import SwissLaw.Gen.Upcoming2027.GwV_FINMA
 
 /-!
 # Every franc threshold of the GwV-FINMA — one table with its source
@@ -135,7 +135,7 @@ theorem thresholds_provisions_in_force :
       [("11", "1"), ("11", "2"), ("11", "3"), ("11", "4bis"), ("12", "2"), ("12", "4"),
        ("14", "3"), ("21", ""), ("40", "1"), ("41", "1"), ("51", "1"), ("51a", "1"), ("52", "2"),
        ("56", "5"), ("61", "1"), ("73", "2")] = true ∧
-    SwissLaw.Gen.Upcoming.GwV_FINMA.act.allInForce
+    SwissLaw.Gen.Upcoming2027.GwV_FINMA.act.allInForce
       [("11", "1"), ("11", "2"), ("11", "3"), ("11", "4bis"), ("12", "2"), ("12", "4"),
        ("14", "3"), ("21", ""), ("40", "1"), ("41", "1"), ("51", "1"), ("51a", "1"), ("52", "2"),
        ("56", "5"), ("61", "1"), ("73", "2")] = true := by

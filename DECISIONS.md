@@ -43,7 +43,7 @@ dropped (ROADMAP 301, and the docstring of `tools/textchecks.py`).
 
 - **A module that quotes a wording a later step changes formalizes that step too**, in a section
   of its own with its own in-force theorem against `Gen.Upcoming*` (README, "Building" and "The law on 1 January 2027"). So
-  a module of the law in force may import `SwissLaw.Gen.Upcoming.<Act>`, and a rule of 2027 may
+  a module of the law in force may import `SwissLaw.Gen.Upcoming2027.<Act>`, and a rule of 2027 may
   stand without a date parameter under a heading that says 2027, with the wording before it as
   a second definition (`Mortgages.ltv` and `Changes2027.ltv2026`). A single date-indexed selector
   for every rule is not planned [T5f78ffdf, T628348e2]; `StepExamples.lean` runs the rules per

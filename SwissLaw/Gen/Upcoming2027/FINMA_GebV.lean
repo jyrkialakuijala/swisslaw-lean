@@ -4,7 +4,7 @@ import SwissLaw.Kernel.Structure
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0
 
-namespace SwissLaw.Gen.Upcoming.FINMA_GebV
+namespace SwissLaw.Gen.Upcoming2027.FINMA_GebV
 open SwissLaw.Fedlex
 
 /-- FINMA-Gebühren- und Abgabeverordnung (FINMA-GebV, SR 956.122), consolidated version of 2027-01-01. -/
@@ -90,4 +90,4 @@ theorem ids_nodup : act.ids.Nodup := Act.idsDistinct_nodup ids_distinct
 /-- No subdivision designation is used twice within an article. -/
 theorem subs_distinct : act.subsDistinct = true := by decide +kernel
 
-end SwissLaw.Gen.Upcoming.FINMA_GebV
+end SwissLaw.Gen.Upcoming2027.FINMA_GebV

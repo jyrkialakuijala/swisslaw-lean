@@ -1,5 +1,5 @@
 import SwissLaw.ERV.Capital
-import SwissLaw.Gen.Upcoming.ERV
+import SwissLaw.Gen.Upcoming2027.ERV
 
 /-!
 # Risikoverteilung — Klumpenrisiken (Art. 95–103, 109, 111a, 113, 136 ERV)
@@ -616,7 +616,7 @@ private def bankG : Bank := { category := .c3, systemic := false, tier1 := 20000
 /-- The provisions of 2027 formalized here are in force in the generated
 structure of the ERV of 1 January 2027. -/
 theorem concentration_provisions_2027 :
-    Gen.Upcoming.ERV.act.allInForce
+    Gen.Upcoming2027.ERV.act.allInForce
       [("100", "5bis"), ("100", "5bis/1"), ("100", "5bis/2"), ("100", "5quater")] = true := by
   decide +kernel
 
