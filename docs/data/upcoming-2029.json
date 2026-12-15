@@ -196,6 +196,41 @@
     }
    },
    "internalFaults": []
+  },
+  {
+   "act": "VStrR",
+   "sr": "313.0",
+   "now": "2023-09-01",
+   "then": "2029-01-01",
+   "new": false,
+   "articles": 114,
+   "built": {
+    "why": "AS 2026/663 Anhang Ziff. 6 (the act on deliveries on weekends and public holidays): Art. 31 Abs. 1, «Betrifft nur den französischen Text». Its annex is a table without mods.",
+    "method": "amended",
+    "how": "the version of 2023-09-01 with the amendment instructions of AS 2026/663 that take effect on this date",
+    "from": [
+     "VStrR.xml"
+    ],
+    "amending": [
+     {
+      "as": "2026/663",
+      "url": "https://www.fedlex.admin.ch/eli/oc/2026/663/de"
+     }
+    ],
+    "articles": [],
+    "builderTests": {
+     "provisions": 86,
+     "agree": 84
+    }
+   },
+   "internalFaults": [
+    {
+     "site": "23/1",
+     "text": "Artikel 73–83",
+     "fault": "repealed",
+     "new": false
+    }
+   ]
   }
  ],
  "crossNew": [],
@@ -344,7 +379,8 @@
    }
   ],
   "OR": [],
-  "SchKG": []
+  "SchKG": [],
+  "VStrR": []
  },
  "formalizedAhead": {
   "BV": [
@@ -524,6 +560,16 @@
      "articles": 407,
      "differences": 4
     }
+   },
+   "VStrR": {
+    "FRA": {
+     "articles": 114,
+     "differences": 0
+    },
+    "ITA": {
+     "articles": 114,
+     "differences": 1
+    }
    }
   },
   "differences": [
@@ -658,6 +704,13 @@
     "lang": "ITA",
     "art": "219",
     "path": "4/K2/e",
+    "what": "subdivision missing in ITA"
+   },
+   {
+    "act": "VStrR",
+    "lang": "ITA",
+    "art": "31a",
+    "path": "1",
     "what": "subdivision missing in ITA"
    }
   ]

@@ -596,5 +596,18 @@
     "externalCitations": 99,
     "duplicateArticles": 0,
     "duplicateSubdivisions": 0
+  },
+  "VStrR": {
+    "sr": "313.0",
+    "version": "2023-09-01",
+    "articles": 114,
+    "articlesRepealed": 1,
+    "subdivisions": 314,
+    "subdivisionsRepealed": 2,
+    "internalCitations": 73,
+    "internalCitationFaults": 1,
+    "externalCitations": 43,
+    "duplicateArticles": 0,
+    "duplicateSubdivisions": 0
   }
 }

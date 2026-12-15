@@ -1,5 +1,9 @@
 {
  "about": "Subdivisions the statute has but the Fedlex Akoma Ntoso markup does not mark up. tools/generate.py adds them to the parsed structure, so that citations of them are checked rather than reported as faults. Each entry was checked against the text (sources/).",
+ "VStrR": [
+  {"art": "29", "after": "1/b", "add": "1/bbis",
+   "reason": "Abs. 1 Bst. bbis («mit dem Beschuldigten in gerader Linie oder bis zum dritten Grade in der Seitenlinie verwandt oder verschwägert sind») is in the German and Italian text but marked up as an unlabelled «[tab]» item; the French markup has it."}
+ ],
  "StGB": [
   {"art": "305bis", "after": "1", "add": "1bis",
    "reason": "Ziff. 1bis («Als qualifiziertes Steuervergehen gelten …») is in the text but inside the markup of Ziff. 1; cited by Art. 305ter Abs. 2."},

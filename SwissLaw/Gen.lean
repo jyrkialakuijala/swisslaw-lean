@@ -45,3 +45,4 @@ import SwissLaw.Gen.MWSTV
 import SwissLaw.Gen.SaldoV_ESTV
 import SwissLaw.Gen.OR
 import SwissLaw.Gen.SchKG
+import SwissLaw.Gen.VStrR

@@ -44,5 +44,6 @@
   {"abbrev": "MWSTV",         "sr": "641.201",    "eli": "2009/828",         "version": "2026-10-28", "title": "Mehrwertsteuerverordnung"},
   {"abbrev": "SaldoV-ESTV",   "sr": "641.202.62", "eli": "2024/500",         "version": "2025-01-01", "title": "Saldosteuersatzverordnung-ESTV"},
   {"abbrev": "OR",            "sr": "220",        "eli": "27/317_321_377",   "version": "2026-10-01", "title": "Obligationenrecht"},
-  {"abbrev": "SchKG",         "sr": "281.1",      "eli": "11/529_488_529",   "version": "2026-01-01", "title": "Bundesgesetz über Schuldbetreibung und Konkurs"}
+  {"abbrev": "SchKG",         "sr": "281.1",      "eli": "11/529_488_529",   "version": "2026-01-01", "title": "Bundesgesetz über Schuldbetreibung und Konkurs"},
+  {"abbrev": "VStrR",         "sr": "313.0",      "eli": "1974/1857_1857_1857", "version": "2023-09-01", "title": "Bundesgesetz über das Verwaltungsstrafrecht"}
 ]

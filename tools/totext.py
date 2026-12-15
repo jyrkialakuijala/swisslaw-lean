@@ -13,7 +13,7 @@ import xml.etree.ElementTree as ET
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from generate import A, CACHE, ROOT, norm_space, stranded_suffix, text_without_notes  # noqa: E402
 
-BLOCK = {"title", "chapter", "section", "subsection", "part", "level", "article", "paragraph",
+BLOCK = {"title", "chapter", "subchapter", "section", "subsection", "part", "level", "article", "paragraph",
          "item", "subdivision", "listIntroduction", "p", "heading", "num", "subheading", "tr"}
 
 
@@ -25,7 +25,9 @@ def render(elem, out, prefix=""):
     # («Schlussbestimmungen der Änderung vom 11. März 1971»); «unknown»: a title Fedlex inserted
     # later («4a. Titel», KKV-FINMA). Without their headings their paragraphs ran on from the
     # article before (found by tools/second_rendering.py against Fedlex's HTML).
-    if tag in ("title", "chapter", "section", "subsection", "part", "level", "book",
+    # «subchapter»: «Erster Unterabschnitt: Allgemeine Bestimmungen» (VStrR, between Abschnitt and the
+    # marginal levels).
+    if tag in ("title", "chapter", "subchapter", "section", "subsection", "part", "level", "book",
                "proviso", "transitional", "unknown"):
         num = elem.find(A + "num")
         head = elem.find(A + "heading")

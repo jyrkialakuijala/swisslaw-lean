@@ -759,12 +759,13 @@ TITLE_FOLLOWS = re.compile(r"^\s*,?\s*(?:des|der|dem)\s+(?:Verordnung|Bundesgese
 ART_START = re.compile(r"\bArtikel[ns]?\b|\bArt\.")  # «des Artikels 1042» (OR Art. 1051)
 
 
-def citations(abbrev, arts_by_id, words, intro="", external=None):
+def citations(abbrev, arts_by_id, words, intro="", external=None, chained=None):
     """Citations of this act in `words`: ([(text, article, path)], external count).
 
     If `external` is a list, each citation of another act is appended to it as
     (text, [(article, path)], words after, words before, list introduction), so
-    that tools/enrich.py can identify the act it names."""
+    that tools/enrich.py can identify the act it names. If `chained` is a set, the text of each
+    citation of another act that takes its act from the citation it is chained to is added."""
     def paths_of(aid):
         a = arts_by_id.get(aid)
         return None if a is None else {p.split("/")[0] for p, _ in a.subs}
@@ -816,7 +817,8 @@ def citations(abbrev, arts_by_id, words, intro="", external=None):
     resolved = "same"
     out, ext = [], 0
     for text, targets, cls, rest, before in reversed(groups):
-        if cls == "chain":
+        was_chain = cls == "chain"
+        if was_chain:
             cls = resolved
         resolved = cls
         if cls == "earlier":
@@ -825,6 +827,8 @@ def citations(abbrev, arts_by_id, words, intro="", external=None):
             ext += len(targets)
             if external is not None:
                 external.insert(0, (text, list(dict.fromkeys(targets)), rest, before, intro))
+            if was_chain and chained is not None:
+                chained.add(text)
         else:
             out[:0] = [(text, t, sub) for t, sub in dict.fromkeys(targets)]
     return out, ext

@@ -271,8 +271,8 @@ def cross_citations(acts, parsed, roots, names):
                         earlier_abbrevs[m.group(4).strip()] = d
         for a in arts:
             for path, words, intro in a.texts:
-                external = []
-                g.citations(ab, by_id, words, intro, external)
+                external, chained = [], set()
+                g.citations(ab, by_id, words, intro, external, chained)
                 # The implicit ones: the article is absent here and the basis line names the act.
                 found, _ = g.citations(ab, by_id, words, intro)
                 for text, target, sub in found:
@@ -322,6 +322,17 @@ def cross_citations(acts, parsed, roots, names):
                     tgt = ours.get(named["sr"]) if named else None
                     if named:
                         stats[ab]["resolved"] += len(targets)
+                    if tgt and not implicit and not historical and text in chained and all(
+                            t in by_id and (not sub or sub in {q for q, _ in by_id[t].subs}) for t, sub in targets) \
+                            and any(check_into(parsed[tgt], t, sub)[2] for t, sub in parse_targets(text, parsed[tgt]) or targets):
+                        # «falls ein Tatbestand der Artikel 96 Absatz 4, 97 Absatz 2 oder 99 oder nach den
+                        # Artikeln 14–17 VStrR erfüllt ist» (MWSTG Art. 105 Abs. 3 Bst. b): the act named
+                        # after the chain is not this citation's if the provisions are this act's and not
+                        # that one's. Read as this act's own.
+                        stats[ab]["external"] -= len(targets)
+                        if named:
+                            stats[ab]["resolved"] -= len(targets)
+                        continue
                     if tgt and not implicit:
                         # Only the one missing target of an implicit citation is the other act's.
                         targets = parse_targets(text, parsed[tgt]) or targets
@@ -517,7 +528,7 @@ def main():
         out = []
         for c in elem:
             tag = c.tag.replace(A, "")
-            if tag in ("part", "title", "chapter", "section", "level", "subtitle", "book", "subsection"):
+            if tag in ("part", "title", "chapter", "subchapter", "section", "level", "subtitle", "book", "subsection"):
                 num = c.find(A + "num")
                 head = c.find(A + "heading")
                 label = g.norm_space(" ".join(filter(None, [

@@ -29,7 +29,7 @@ import finma_tasks as ft  # noqa: E402
 
 ROOT = g.ROOT
 OUT = ROOT / "SwissLaw" / "Gen" / "CouncilTasks.lean"
-STATUTES = ["FINMAG", "BankG", "GwG", "FINIG", "FIDLEG", "KAG", "FinfraG", "PfG", "BEG", "StGB", "MWSTG", "OR", "SchKG"]
+STATUTES = ["FINMAG", "BankG", "GwG", "FINIG", "FIDLEG", "KAG", "FinfraG", "PfG", "BEG", "StGB", "MWSTG", "OR", "SchKG", "VStrR"]
 VERB = (r"(?:regelt|erlässt|bestimmt|legt\b[^.;:]{0,160}?\bfest|konkretisiert|präzisiert|umschreibt|bezeichnet"
         r"|(?<=kann\s)[^.;:]{0,160}?\b(?:vorsehen|festlegen|regeln|näher regeln|erlassen|bestimmen|vorschreiben|"
         r"präzisieren|konkretisieren|bezeichnen|ausnehmen|befreien|unterstellen|erhöhen|senken|anpassen))\b")

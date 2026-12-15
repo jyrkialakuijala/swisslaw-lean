@@ -5268,4 +5268,30 @@ def SchKGOverrides : List Override := [
 /-- The overrides of the SchKG whose target is not a provision in force: exactly these. -/
 theorem SchKG_overrides : badOverrides SchKG.act SchKGOverrides = [] := by decide +kernel
 
+/-- Relations the VStrR states between its provisions. -/
+def VStrROverrides : List Override := [
+  { site := "23/1", kind := .appliesByAnalogy, art := "73", path := "" },
+  { site := "23/1", kind := .appliesByAnalogy, art := "83", path := "" },
+  { site := "55/2", kind := .appliesByAnalogy, art := "51", path := "6" },
+  { site := "59/3", kind := .appliesByAnalogy, art := "51", path := "5" },
+  { site := "59/3", kind := .appliesByAnalogy, art := "51", path := "6" },
+  { site := "66/3", kind := .appliesByAnalogy, art := "64", path := "" },
+  { site := "77/4", kind := .appliesByAnalogy, art := "63", path := "3" },
+  { site := "84/4", kind := .appliesByAnalogy, art := "84", path := "" },
+  { site := "84/4", kind := .appliesByAnalogy, art := "88", path := "" },
+  { site := "88/4", kind := .appliesByAnalogy, art := "28", path := "2" },
+  { site := "88/4", kind := .appliesByAnalogy, art := "28", path := "5" },
+  { site := "96/1", kind := .appliesByAnalogy, art := "28", path := "2" },
+  { site := "96/1", kind := .appliesByAnalogy, art := "28", path := "5" },
+  { site := "97/1", kind := .reserves, art := "78", path := "4" },
+  { site := "100/4", kind := .appliesByAnalogy, art := "28", path := "2" },
+  { site := "100/4", kind := .appliesByAnalogy, art := "28", path := "5" },
+  { site := "101/1", kind := .appliesByAnalogy, art := "99", path := "" },
+  { site := "102/3", kind := .appliesByAnalogy, art := "28", path := "2" },
+  { site := "102/3", kind := .appliesByAnalogy, art := "28", path := "5" }
+]
+
+/-- The overrides of the VStrR whose target is not a provision in force: exactly these. -/
+theorem VStrR_overrides : badOverrides VStrR.act VStrROverrides = ["23/1"] := by decide +kernel
+
 end SwissLaw.Gen.Norms

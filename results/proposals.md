@@ -30,7 +30,7 @@ To the Federal Chancellery, which publishes the XML on Fedlex: the official PDF 
 - **SR 958.11 FinfraV, Art. 98 Abs. 2** (version of 2025-01-01): FinfraV Art. 98 Abs. 2 (from 2027-01-01 and in force): «Portfolio-kompression» keeps a hyphen inside the word «Portfoliokompression»; the official PDF has the hyphen only at the end of a line, where it reads as the print's own hyphenation, so the XML probably took it over. [`FinfraV-98/2-DE-hyphen-Portfoliokompression`]
 - **SR 958.11 FinfraV, Anhang 2** (version of 2025-01-01): FinfraV Anhang 2 (from 2027-01-01 and in force): «Clearing-mitglieds» keeps a hyphen inside the word «Clearingmitglieds»; the official PDF writes the word whole, so the hyphen came in with the XML. [`FinfraV-Anhang2-DE-hyphen-Clearingmitglieds`]
 
-## Bundesversammlung (30)
+## Bundesversammlung (33)
 
 To the drafting committee of the Federal Assembly (acts of Parliament).
 
@@ -47,6 +47,8 @@ To the drafting committee of the Federal Assembly (acts of Parliament).
 - **SR 311.0 StGB, Art. 333 Abs. 3** (version of 2026-11-01): «Artikel 106 und 107»: the provision cited is repealed. [`StGB-333/3-ref`]
 - **SR 311.0 StGB, Art. 349g Abs. 1 Bst. a** (version of 2026-11-01): Art. 349g Abs. 1 Bst. a: the German version cites «Art. 19 und 20», «Art. 19 und 20», the Italian version «art. 18a e 18b», «art. 18a e 18b». [`StGB-349g/1/a-ITA-citation-19-20-18a-18b`]
 - **SR 311.0 StGB, Art. 349g Abs. 1 Bst. b** (version of 2026-11-01): Art. 349g Abs. 1 Bst. b: the German version cites «Art. 25 und 26», «Art. 25 und 26», the Italian version «art. 17 e 18», «art. 17 e 18». [`StGB-349g/1/b-ITA-citation-25-26-17-18`]
+- **SR 313.0 VStrR, Art. 23 Abs. 1** (version of 2023-09-01): «Artikel 73–83»: the provision cited is repealed. [`VStrR-23/1-ref`]
+- **SR 313.0 VStrR, Art. 31a** (version of 2023-09-01): The Italian version of Art. 31a is structured differently from the German one: 1 missing. [`VStrR-31a-ITA-structure`]
 - **SR 641.20 MWSTG, Art. 3 Bst. j** (version of 2025-03-31): MWSTG Art. 3 Bst. j (in force) writes «DBG» («… Voraussetzungen erfüllt, welche gemäss Artikel 56 Buchstabe g DBG für die direkte Bundessteuer gelten;»), which the act introduces only in Art. 29 Abs. 2. [`MWSTG-3/j-DE-abbreviation-DBG`]
 - **SR 641.20 MWSTG, Art. 45a** (version of 2025-03-31): MWSTG Art. 45a (in force): «Inland-steuer» keeps a hyphen inside the word «Inlandsteuer»; not compared with the PDF. [`MWSTG-45a-DE-hyphen-Inlandsteuer`]
 - **SR 641.20 MWSTG, Art. 105** (version of 2025-03-31): The Italian version of Art. 105 is structured differently from the German one: 1/d missing; 1/e missing; 1/de only. [`MWSTG-105-ITA-structure`]
@@ -59,6 +61,7 @@ To the drafting committee of the Federal Assembly (acts of Parliament).
 - **SR 955.0 GwG, Art. 12** (version of 2026-10-01): The Italian version of Art. 12 is structured differently from the German one: bbis missing. [`GwG-12-ITA-structure`]
 - **SR 956.1 FINMAG, Art. 20 Abs. 1** (version of 2025-04-01): Art. 20 Abs. 1, German version: the word «Gemeinden» is doubled: «… Besteuerung durch den Bund, die Kantone und die Gemeinden Gemeinden befreit.». [`FINMAG-20/1-DE-doubled-gemeinden`]
 - **SR 956.1 FINMAG, Art. 37 Abs. 1** (version of 2025-04-01): Art. 37 Abs. 1 is worded as a duty: every serious breach compels the withdrawal of the licence. [`FINMAG-37-duty`]
+- **SR 956.1 FINMAG, Art. 50 Abs. 2** (version of 2025-04-01): «Artikel 73–83» cites Art. 83 VStrR: the provision cited is repealed. [`FINMAG-50/2-to-VStrR-83-`]
 - **SR 956.1 FINMAG, Art. 59 Abs. 1** (version of 2025-04-01): «Artikel 58 Absatz 1»: the article has no such subdivision. [`FINMAG-59/1-ref`]
 - **SR 956.1 FINMAG, Art. 61 Abs. 2** (version of 2025-04-01): «Artikel 4, 7, 8, 9 Absatz 1 Buchstaben a–e und g–j sowie Absätze 2–5, Art. 10–14, 17–20, 21 Absätze 3 und 4, 53–55, 58 Absatz 2 zweiter Satz, 59 Absätze 2–4»: the article has no such subdivision. [`FINMAG-61/2-ref`]
 - **SR 957.1 BEG, Art. 3 Abs. 1bis** (version of 2026-10-01): BEG Art. 3 Abs. 1bis (in force): «Finanzin-strument» keeps a hyphen inside the word «Finanzinstrument»; the official PDF prints it so. [`BEG-3/1bis-DE-hyphen-Finanzinstrument`]

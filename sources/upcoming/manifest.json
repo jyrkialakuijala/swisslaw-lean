@@ -195,5 +195,21 @@
     "sha256": "cc7ef0971b4a63f66cffb656fb98b785a6a72fbc37ab6ac4dcfea178f68aaeb2"
    }
   ]
+ },
+ {
+  "abbrev": "VStrR",
+  "sr": "313.0",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857",
+  "version": "2029-01-01",
+  "language": "de",
+  "file": "SR-313.0-VStrR-de-20290101.txt",
+  "sha256": "48dd19c5bea3b9e7c2c429ab6aecbfc30a689a8a9071bc6686e2c38519638a41",
+  "xmlSha256": "6fa57ef838862355b649972918e00a3afbbe9935500b2bdd25b64d73e428f58b",
+  "builtFrom": [
+   {
+    "file": "VStrR.xml",
+    "sha256": "a8d831fb069fdb6dafc8605598800d2f6cbd47bdc5a15137f45663a2114fef86"
+   }
+  ]
  }
 ]

@@ -3458,4 +3458,10 @@ def SchKG : List (String × String × String) := [
 
 theorem SchKG_agree : agree SwissLaw.Gen.SchKG.act SchKG = true := by decide +kernel
 
+def VStrR : List (String × String × String) := [
+
+]
+
+theorem VStrR_agree : agree SwissLaw.Gen.VStrR.act VStrR = true := by decide +kernel
+
 end SwissLaw.Gen.Headings

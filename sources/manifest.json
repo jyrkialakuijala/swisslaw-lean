@@ -458,5 +458,15 @@
   "file": "SR-281.1-SchKG-de-20260101.txt",
   "sha256": "f57b0faef2b3852c78a53c323dd77fed3b5f7045d4e7a6460786a36d46c4b226",
   "xmlSha256": "cc7ef0971b4a63f66cffb656fb98b785a6a72fbc37ab6ac4dcfea178f68aaeb2"
+ },
+ {
+  "abbrev": "VStrR",
+  "sr": "313.0",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857",
+  "version": "2023-09-01",
+  "language": "de",
+  "file": "SR-313.0-VStrR-de-20230901.txt",
+  "sha256": "f7dbfd3357d90971d0987b39d5c4e2b784971348afed3fb1749721517e1b4180",
+  "xmlSha256": "a8d831fb069fdb6dafc8605598800d2f6cbd47bdc5a15137f45663a2114fef86"
  }
 ]

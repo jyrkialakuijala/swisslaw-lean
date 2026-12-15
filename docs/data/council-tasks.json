@@ -1502,5 +1502,13 @@
 "namedBy": "",
 "wholeAct": "",
 "sentence": "Der Bundesrat regelt: die zu verwendende Signatur;"
+},
+{
+"act": "VStrR",
+"site": "107/1",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt die erforderlichen Ausführungsbestimmungen."
 }
 ]

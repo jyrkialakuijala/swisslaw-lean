@@ -63,7 +63,8 @@
     "ERV": "2029-01-01",
     "FinfraG": "2029-01-01",
     "OR": "2029-01-01",
-    "SchKG": "2029-01-01"
+    "SchKG": "2029-01-01",
+    "VStrR": "2029-01-01"
    },
    "new": [],
    "repealedCirculars": [],
@@ -117,6 +118,24 @@
       }
      ],
      "why": "AS 2026/663 Anhang Ziff. 5 (the act on deliveries on weekends and public holidays): Art. 35 Abs. 1, «Betrifft nur den französischen Text». Its annex is a table without mods."
+    },
+    "VStrR": {
+     "base": "2023-09-01",
+     "amendments": [
+      {
+       "as": "2026/663",
+       "languages": [
+        "FRA"
+       ],
+       "table": {
+        "level": "lvl_I/lvl_6",
+        "paragraphs": {
+         "Art. 31, al. 1": "art_31/para_1"
+        }
+       }
+      }
+     ],
+     "why": "AS 2026/663 Anhang Ziff. 6 (the act on deliveries on weekends and public holidays): Art. 31 Abs. 1, «Betrifft nur den französischen Text». Its annex is a table without mods."
     }
    }
   }

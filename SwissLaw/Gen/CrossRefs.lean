@@ -41,7 +41,8 @@ def intoBV : List Ref := [
   { site := "StGB:Ingress", text := "Artikel 123 Absätze 1 und 3", art := "123", path := "1", artIdx := 147, subIdx := some 0 },
   { site := "StGB:Ingress", text := "Artikel 123 Absätze 1 und 3", art := "123", path := "3", artIdx := 147, subIdx := some 2 },
   { site := "MWSTG:Ingress", text := "Artikel 130", art := "130", path := "", artIdx := 158, subIdx := none },
-  { site := "SchKG:Ingress", text := "Artikel 64", art := "64", path := "", artIdx := 70, subIdx := none }
+  { site := "SchKG:Ingress", text := "Artikel 64", art := "64", path := "", artIdx := 70, subIdx := none },
+  { site := "VStrR:Ingress", text := "Artikel 123 Absatz 1", art := "123", path := "1", artIdx := 147, subIdx := some 0 }
 ]
 
 /-- The citations of the BV from other acts that do not resolve: exactly these. -/
@@ -2921,7 +2922,14 @@ def intoStGB : List Ref := [
   { site := "SchKG:229/1", text := "Art. 323 Ziff. 5", art := "323", path := "5", artIdx := 418, subIdx := some 4 },
   { site := "SchKG:232/2/3", text := "Art. 324 Ziff. 2", art := "324", path := "2", artIdx := 419, subIdx := some 1 },
   { site := "SchKG:232/2/4", text := "Art. 324 Ziff. 3", art := "324", path := "3", artIdx := 419, subIdx := some 2 },
-  { site := "SchKG:324/2", text := "Art. 324 Ziff. 4", art := "324", path := "4", artIdx := 419, subIdx := some 3 }
+  { site := "SchKG:324/2", text := "Art. 324 Ziff. 4", art := "324", path := "4", artIdx := 419, subIdx := some 3 },
+  { site := "VStrR:9", text := "Artikel 68", art := "68", path := "", artIdx := 91, subIdx := none },
+  { site := "VStrR:21/1", text := "Artikel 66a oder 66abis", art := "66a", path := "", artIdx := 79, subIdx := none },
+  { site := "VStrR:21/1", text := "Artikel 66a oder 66abis", art := "66abis", path := "", artIdx := 80, subIdx := none },
+  { site := "VStrR:41/2", text := "Artikel 292", art := "292", path := "", artIdx := 373, subIdx := none },
+  { site := "VStrR:73/1", text := "Artikel 66a oder 66abis", art := "66a", path := "", artIdx := 79, subIdx := none },
+  { site := "VStrR:73/1", text := "Artikel 66a oder 66abis", art := "66abis", path := "", artIdx := 80, subIdx := none },
+  { site := "VStrR:93/2", text := "Artikel 59 Ziffer 1", art := "59", path := "1", artIdx := 62, subIdx := some 0 }
 ]
 
 /-- The citations of the StGB from other acts that do not resolve: exactly these. -/
@@ -3605,5 +3613,44 @@ def intoSchKG : List Ref := [
 
 /-- The citations of the SchKG from other acts that do not resolve: exactly these. -/
 theorem intoSchKG_faults : faults SchKG.act intoSchKG = [] := by decide +kernel
+
+/-- Citations of the VStrR in the other acts. -/
+def intoVStrR : List Ref := [
+  { site := "FINMAG:49/a", text := "Artikel 6", art := "6", path := "", artIdx := 5, subIdx := none },
+  { site := "FINMAG:50/2", text := "Artikel 73–83", art := "73", path := "", artIdx := 79, subIdx := none },
+  { site := "FINMAG:50/2", text := "Artikel 73–83", art := "83", path := "", artIdx := 89, subIdx := none },
+  { site := "StGB:333/3", text := "Artikel 8", art := "8", path := "", artIdx := 7, subIdx := none },
+  { site := "StGB:333/5", text := "Artikel 8", art := "8", path := "", artIdx := 7, subIdx := none },
+  { site := "MWSTG:15/3", text := "Artikel 12 Absatz 3", art := "12", path := "3", artIdx := 11, subIdx := some 4 },
+  { site := "MWSTG:100", text := "Artikel 6", art := "6", path := "", artIdx := 5, subIdx := none },
+  { site := "MWSTG:100", text := "Art. 7", art := "7", path := "", artIdx := 6, subIdx := none },
+  { site := "MWSTG:101/1", text := "Artikel 7, 9, 11 und 12 Absatz 4 und 13", art := "7", path := "", artIdx := 6, subIdx := none },
+  { site := "MWSTG:101/1", text := "Artikel 7, 9, 11 und 12 Absatz 4 und 13", art := "9", path := "", artIdx := 8, subIdx := none },
+  { site := "MWSTG:101/1", text := "Artikel 7, 9, 11 und 12 Absatz 4 und 13", art := "11", path := "", artIdx := 10, subIdx := none },
+  { site := "MWSTG:101/1", text := "Artikel 7, 9, 11 und 12 Absatz 4 und 13", art := "12", path := "4", artIdx := 11, subIdx := some 5 },
+  { site := "MWSTG:101/1", text := "Artikel 7, 9, 11 und 12 Absatz 4 und 13", art := "13", path := "", artIdx := 12, subIdx := none },
+  { site := "MWSTG:101/3", text := "Artikel 14", art := "14", path := "", artIdx := 13, subIdx := none },
+  { site := "MWSTG:102/3", text := "Artikel 12 Absatz 3", art := "12", path := "3", artIdx := 11, subIdx := some 4 },
+  { site := "MWSTG:103/1", text := "Artikel 63 Absätze 1 und 2, 69 Absatz 2, 73 Absatz 1 letzter Satz sowie 77 Absatz 4", art := "63", path := "1", artIdx := 69, subIdx := some 0 },
+  { site := "MWSTG:103/1", text := "Artikel 63 Absätze 1 und 2, 69 Absatz 2, 73 Absatz 1 letzter Satz sowie 77 Absatz 4", art := "63", path := "2", artIdx := 69, subIdx := some 1 },
+  { site := "MWSTG:103/1", text := "Artikel 63 Absätze 1 und 2, 69 Absatz 2, 73 Absatz 1 letzter Satz sowie 77 Absatz 4", art := "69", path := "2", artIdx := 75, subIdx := some 1 },
+  { site := "MWSTG:103/1", text := "Artikel 63 Absätze 1 und 2, 69 Absatz 2, 73 Absatz 1 letzter Satz sowie 77 Absatz 4", art := "73", path := "1", artIdx := 79, subIdx := some 0 },
+  { site := "MWSTG:103/1", text := "Artikel 63 Absätze 1 und 2, 69 Absatz 2, 73 Absatz 1 letzter Satz sowie 77 Absatz 4", art := "77", path := "4", artIdx := 83, subIdx := some 3 },
+  { site := "MWSTG:105/1/b/3", text := "Artikel 97 Absatz 2", art := "97", path := "2", artIdx := 103, subIdx := some 1 },
+  { site := "MWSTG:105/1/b/3", text := "Artikeln 14–17", art := "14", path := "", artIdx := 13, subIdx := none },
+  { site := "MWSTG:105/1/b/3", text := "Artikeln 14–17", art := "17", path := "", artIdx := 16, subIdx := none },
+  { site := "MWSTG:105/1/c", text := "Artikeln 96, 97 Absatz 2 und 99", art := "96", path := "", artIdx := 102, subIdx := none },
+  { site := "MWSTG:105/1/c", text := "Artikeln 96, 97 Absatz 2 und 99", art := "97", path := "2", artIdx := 103, subIdx := some 1 },
+  { site := "MWSTG:105/1/c", text := "Artikeln 96, 97 Absatz 2 und 99", art := "99", path := "", artIdx := 105, subIdx := none },
+  { site := "MWSTG:105/1/c", text := "Artikeln 14–17", art := "14", path := "", artIdx := 13, subIdx := none },
+  { site := "MWSTG:105/1/c", text := "Artikeln 14–17", art := "17", path := "", artIdx := 16, subIdx := none },
+  { site := "MWSTG:105/3", text := "Artikel 12", art := "12", path := "", artIdx := 11, subIdx := none },
+  { site := "MWSTG:105/3/b", text := "Artikeln 14–17", art := "14", path := "", artIdx := 13, subIdx := none },
+  { site := "MWSTG:105/3/b", text := "Artikeln 14–17", art := "17", path := "", artIdx := 16, subIdx := none },
+  { site := "MWSTV:134/h", text := "Artikel 12", art := "12", path := "", artIdx := 11, subIdx := none }
+]
+
+/-- The citations of the VStrR from other acts that do not resolve: exactly these. -/
+theorem intoVStrR_faults : faults VStrR.act intoVStrR = [("FINMAG:50/2", "Artikel 73–83", .repealed)] := by decide +kernel
 
 end SwissLaw.Gen.CrossRefs

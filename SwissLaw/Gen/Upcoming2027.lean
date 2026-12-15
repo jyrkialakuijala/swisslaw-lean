@@ -2304,6 +2304,17 @@ def intoOR : List Ref := [
 /-- The ones that will not resolve: exactly these. -/
 theorem intoOR_faults : faults SwissLaw.Gen.OR.act intoOR = [] := by decide +kernel
 
+/-- Citations of the VStrR of 2027-01-01 in the acts (only those from an act that changes). -/
+def intoVStrR : List Ref := [
+  { site := "FINMAG:49/a", text := "Artikel 6", art := "6", path := "", artIdx := 5, subIdx := none },
+  { site := "FINMAG:50/2", text := "Artikel 73–83", art := "73", path := "", artIdx := 79, subIdx := none },
+  { site := "FINMAG:50/2", text := "Artikel 73–83", art := "83", path := "", artIdx := 89, subIdx := none },
+  { site := "MWSTV:134/h", text := "Artikel 12", art := "12", path := "", artIdx := 11, subIdx := none }
+]
+
+/-- The ones that will not resolve: exactly these. -/
+theorem intoVStrR_faults : faults SwissLaw.Gen.VStrR.act intoVStrR = [("FINMAG:50/2", "Artikel 73–83", .repealed)] := by decide +kernel
+
 /-- The provisions of the BankV the hand-written modules formalize, in force before 2027-01-01. -/
 def formalizedBankV : List (String × String) := [("2", "2"), ("2", "3"), ("2", "4"), ("42a", "1/a"), ("42a", "1/b"), ("42a", "3"), ("42b", "1"), ("42b", "2"), ("42c", "2/a"), ("42c", "2/b"), ("42c", "2/c"), ("42c", "2/d"), ("42c", "2/e"), ("42c", "2/f"), ("42c", "3"), ("42c", "4"), ("42d", "2"), ("42f", ""), ("42h", "2"), ("42i", "2"), ("44", "2"), ("3", ""), ("4", "1/a"), ("4", "1/b"), ("4", "1/c"), ("5", "1"), ("5", "2/a"), ("5", "2/b"), ("5", "2/c"), ("5", "2/d"), ("5", "2/e"), ("5", "2/f/1"), ("5", "2/f/2"), ("5", "2/f/3"), ("5", "3/a"), ("5", "3/b"), ("5", "3/c/1"), ("5", "3/c/2"), ("5", "3/d"), ("5", "3/e"), ("5", "3/f"), ("6", "1/a"), ("6", "1/b"), ("6", "2/a"), ("6", "2/b"), ("6", "2/c"), ("6", "4"), ("10", ""), ("11", "1"), ("11", "2"), ("12", "1"), ("12", "4"), ("13", "1"), ("15", "1"), ("16", "1"), ("17", ""), ("42h", "1"), ("6", "2")]
 

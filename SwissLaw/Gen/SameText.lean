@@ -104,13 +104,15 @@ def groups : List Group := [
   ⟨"8ad015320a", ["KreV-FINMA", "LROV-FINMA"], ["KreV-FINMA 2/c", "LROV-FINMA 2/c"]⟩,
   ⟨"84c187807e", ["KreV-FINMA", "LROV-FINMA"], ["KreV-FINMA 2/d", "LROV-FINMA 2/e"]⟩,
   ⟨"ca60dded8f", ["OR", "PfG"], ["OR 3 SchlB XIII", "OR 4 SchlB 23.3.1962", "OR 8 SchlB X", "PfG 52/1"]⟩,
-  ⟨"829a65a249", ["OffV-FINMA", "RelV-FINMA"], ["OffV-FINMA 2/1/c", "RelV-FINMA 1/1/c"]⟩
+  ⟨"829a65a249", ["OffV-FINMA", "RelV-FINMA"], ["OffV-FINMA 2/1/c", "RelV-FINMA 1/1/c"]⟩,
+  ⟨"7317a92166", ["StGB", "VStrR"], ["StGB 305/2", "VStrR 17/4"]⟩,
+  ⟨"a6f162ded6", ["StGB", "VStrR"], ["StGB 349f/4/b", "VStrR 18b/b"]⟩
 ]
 
-theorem groups_count : groups.length = 86 := by decide +kernel
+theorem groups_count : groups.length = 88 := by decide +kernel
 
 /-- Every group spans two or more acts, and no site stands in two groups. -/
 theorem well_formed : groups.all (fun gr => gr.acts.length ≥ 2) = true ∧
-    ((groups.map (·.sites)).flatten.eraseDups).length = 216 := by decide +kernel
+    ((groups.map (·.sites)).flatten.eraseDups).length = 220 := by decide +kernel
 
 end SwissLaw.Gen.SameText

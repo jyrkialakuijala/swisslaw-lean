@@ -5,6 +5,14 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**The Federal Act on Administrative Criminal Law (VStrR, SR 313.0) added**
+- **The act:** 116 articles; its text is 72 kB.
+- **2029 version, built:** AS 2026/663 Anhang Ziff. 6 changes Art. 31 Abs. 1 in French only, applied from the annex table as for the SchKG.
+- **Rendering:** its «Unterabschnitt» level (`subchapter`, an element no earlier act used) is now rendered and part of the hierarchy. All 1,237 headings match Fedlex's HTML.
+- **Markup supplement:** Art. 29 Abs. 1 Bst. bbis is marked up as an unlabelled item in German and Italian, so it is added from data/markup-supplements.json.
+- **Chained citations:** a citation chained to a later one that names another act («falls ein Tatbestand der Artikel 96 Absatz 4, 97 Absatz 2 oder 99 oder nach den Artikeln 14–17 VStrR erfüllt ist», MWSTG Art. 105 Abs. 3 Bst. b) is read as the citing act's own if the provisions are its own and not the other act's. Without this rule, adding the VStrR would have given a false finding.
+- **New findings:** VStrR Art. 23 Abs. 1 and FINMAG Art. 50 Abs. 2 cite «Artikel 73–83 VStrR», though Art. 83 is repealed. The Italian XML has Art. 31a Abs. 1 unnumbered.
+
 **The Debt Enforcement and Bankruptcy Act (SchKG, SR 281.1) added**
 - **The act:** 407 articles; its text is 0.44 MB.
 - **2029 version, built:** AS 2026/663 Anhang Ziff. 5 changes Art. 35 Abs. 1 in French only («supputation» becomes «computation»). Its annex is a layout table without `mod` elements. `tools/consolidate.py` now takes a paragraph's new text from such a table, for the languages an amendment names (`"languages"`, `"table"`). It has a selftest case for this, and the language comparison exempts those provisions.

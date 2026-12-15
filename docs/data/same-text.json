@@ -1102,6 +1102,30 @@
 "OffV-FINMA",
 "RelV-FINMA"
 ]
+},
+{
+"id": "7317a92166",
+"text": "Begünstigt der Täter seine Angehörigen oder jemand anderen, zu dem er in so nahen persönlichen Beziehungen steht, dass sein Verhalten entschuldbar ist, so bleibt er straflos",
+"sites": [
+"StGB 305/2",
+"VStrR 17/4"
+],
+"acts": [
+"StGB",
+"VStrR"
+]
+},
+{
+"id": "a6f162ded6",
+"text": "zwischen auf Tatsachen und auf persönlichen Einschätzungen beruhenden Personendaten",
+"sites": [
+"StGB 349f/4/b",
+"VStrR 18b/b"
+],
+"acts": [
+"StGB",
+"VStrR"
+]
 }
 ],
 "near": [
@@ -3458,6 +3482,40 @@
 "numbers": [],
 "a_text": "die Vorschriften zur Dokumentation und Aufbewahrung der Unterlagen nach Artikel 730c des Obligationenrechts (OR) unabhängig von ihrer Rechtsform einhält",
 "b_text": "die Vorschriften zur Dokumentation und Aufbewahrung der Unterlagen nach Artikel 730c OR unabhängig von ihrer Rechtsform einhält"
+},
+{
+"a": "StGB 349f/2",
+"b": "VStrR 18e/2",
+"ratio": 0.91,
+"diff": [
+[
+"",
+" Per"
+],
+[
+"",
+"on"
+],
+[
+" D",
+"nd"
+],
+[
+"zur V",
+"b"
+],
+[
+"fügung ",
+"eit"
+],
+[
+"t ha",
+""
+]
+],
+"numbers": [],
+"a_text": "Sie benachrichtigt die Behörde, die ihr diese Daten übermittelt oder zur Verfügung gestellt hat oder der sie diese bekannt gegeben hat, unverzüglich über die Berichtigung",
+"b_text": "Sie benachrichtigt die Behörde, die ihr die Personendaten übermittelt oder bereitgestellt oder der sie diese bekannt gegeben hat, unverzüglich über die Berichtigung"
 },
 {
 "a": "BankG 4/1",

@@ -3315,3 +3315,76 @@
 {"act": "SchKG", "site": "351/2", "text": "Artikel 333", "art": "333", "path": "", "fault": null}
 {"act": "SchKG", "site": "2 SchlB 16.12.1994", "text": "Art. 146 und 219", "art": "146", "path": "", "fault": null}
 {"act": "SchKG", "site": "2 SchlB 16.12.1994", "text": "Art. 146 und 219", "art": "219", "path": "", "fault": null}
+{"act": "VStrR", "site": "7/1", "text": "Artikel 6", "art": "6", "path": "", "fault": null}
+{"act": "VStrR", "site": "18", "text": "Artikeln 14–17", "art": "14", "path": "", "fault": null}
+{"act": "VStrR", "site": "18", "text": "Artikeln 14–17", "art": "17", "path": "", "fault": null}
+{"act": "VStrR", "site": "23/1", "text": "Artikel 73–83", "art": "73", "path": "", "fault": null}
+{"act": "VStrR", "site": "23/1", "text": "Artikel 73–83", "art": "83", "path": "", "fault": "repealed"}
+{"act": "VStrR", "site": "23/2", "text": "Artikel 22", "art": "22", "path": "", "fault": null}
+{"act": "VStrR", "site": "26/1", "text": "Art. 45 ff.", "art": "45", "path": "", "fault": null}
+{"act": "VStrR", "site": "27/1", "text": "Artikel 26", "art": "26", "path": "", "fault": null}
+{"act": "VStrR", "site": "28/1", "text": "Art. 27 Abs. 2", "art": "27", "path": "2", "fault": null}
+{"act": "VStrR", "site": "28/1", "text": "Art. 51 Abs. 5, 59 Abs. 3", "art": "51", "path": "5", "fault": null}
+{"act": "VStrR", "site": "28/1", "text": "Art. 51 Abs. 5, 59 Abs. 3", "art": "59", "path": "3", "fault": null}
+{"act": "VStrR", "site": "28/2", "text": "Artikel 27 Absatz 3", "art": "27", "path": "3", "fault": null}
+{"act": "VStrR", "site": "29/2", "text": "Art. 27 Abs. 3", "art": "27", "path": "3", "fault": null}
+{"act": "VStrR", "site": "33/1", "text": "Artikel 32 Absatz 2 Buchstabe a", "art": "32", "path": "2/a", "fault": null}
+{"act": "VStrR", "site": "33/3", "text": "Art. 25 Abs. 1", "art": "25", "path": "1", "fault": null}
+{"act": "VStrR", "site": "37/3", "text": "Artikel 61", "art": "61", "path": "", "fault": null}
+{"act": "VStrR", "site": "37/4", "text": "Artikel 65", "art": "65", "path": "", "fault": null}
+{"act": "VStrR", "site": "50/3", "text": "Art. 25 Abs. 1", "art": "25", "path": "1", "fault": null}
+{"act": "VStrR", "site": "51/1", "text": "Artikel 52", "art": "52", "path": "", "fault": null}
+{"act": "VStrR", "site": "51/2", "text": "Artikel 19 Absatz 4", "art": "19", "path": "4", "fault": null}
+{"act": "VStrR", "site": "51/5", "text": "Art. 26", "art": "26", "path": "", "fault": null}
+{"act": "VStrR", "site": "53/2/b", "text": "Artikel 22", "art": "22", "path": "", "fault": null}
+{"act": "VStrR", "site": "55/1", "text": "Art. 51 Abs. 4", "art": "51", "path": "4", "fault": null}
+{"act": "VStrR", "site": "55/2", "text": "Artikel 51 Absatz 6", "art": "51", "path": "6", "fault": null}
+{"act": "VStrR", "site": "57/2", "text": "Artikel 52 Absatz 1 Buchstabe b", "art": "52", "path": "1/b", "fault": null}
+{"act": "VStrR", "site": "59/3", "text": "Artikel 51 Absätze 5 und 6", "art": "51", "path": "5", "fault": null}
+{"act": "VStrR", "site": "59/3", "text": "Artikel 51 Absätze 5 und 6", "art": "51", "path": "6", "fault": null}
+{"act": "VStrR", "site": "60/1", "text": "Artikel 52 Absatz 1 Buchstabe a", "art": "52", "path": "1/a", "fault": null}
+{"act": "VStrR", "site": "62/1", "text": "Art. 21 Abs. 1 und 3", "art": "21", "path": "1", "fault": null}
+{"act": "VStrR", "site": "62/1", "text": "Art. 21 Abs. 1 und 3", "art": "21", "path": "3", "fault": null}
+{"act": "VStrR", "site": "63/3", "text": "Artikel 62", "art": "62", "path": "", "fault": null}
+{"act": "VStrR", "site": "64/1", "text": "Artikel 12 Absatz 3", "art": "12", "path": "3", "fault": null}
+{"act": "VStrR", "site": "66/3", "text": "Artikel 64", "art": "64", "path": "", "fault": null}
+{"act": "VStrR", "site": "70/1", "text": "Artikel 63 Absatz 2", "art": "63", "path": "2", "fault": null}
+{"act": "VStrR", "site": "70/2", "text": "Artikel 64", "art": "64", "path": "", "fault": null}
+{"act": "VStrR", "site": "73/3", "text": "Artikel 75 Absatz 2", "art": "75", "path": "2", "fault": null}
+{"act": "VStrR", "site": "77/4", "text": "Artikel 63 Absatz 3", "art": "63", "path": "3", "fault": null}
+{"act": "VStrR", "site": "79/1", "text": "Artikel 12 Absatz 3", "art": "12", "path": "3", "fault": null}
+{"act": "VStrR", "site": "79/1", "text": "Art. 99 und 101", "art": "99", "path": "", "fault": null}
+{"act": "VStrR", "site": "79/1", "text": "Art. 99 und 101", "art": "101", "path": "", "fault": null}
+{"act": "VStrR", "site": "82", "text": "Artikel 73–81", "art": "73", "path": "", "fault": null}
+{"act": "VStrR", "site": "82", "text": "Artikel 73–81", "art": "81", "path": "", "fault": null}
+{"act": "VStrR", "site": "84/4", "text": "Artikel 84–88", "art": "84", "path": "", "fault": null}
+{"act": "VStrR", "site": "84/4", "text": "Artikel 84–88", "art": "88", "path": "", "fault": null}
+{"act": "VStrR", "site": "87/1", "text": "Art. 21 Abs. 1 und 3", "art": "21", "path": "1", "fault": null}
+{"act": "VStrR", "site": "87/1", "text": "Art. 21 Abs. 1 und 3", "art": "21", "path": "3", "fault": null}
+{"act": "VStrR", "site": "87/2", "text": "Artikel 64", "art": "64", "path": "", "fault": null}
+{"act": "VStrR", "site": "87/3", "text": "Artikel 72", "art": "72", "path": "", "fault": null}
+{"act": "VStrR", "site": "87/4", "text": "Artikel 84", "art": "84", "path": "", "fault": null}
+{"act": "VStrR", "site": "88/4", "text": "Art. 25 Abs. 1", "art": "25", "path": "1", "fault": null}
+{"act": "VStrR", "site": "88/4", "text": "Artikel 28 Absätze 2–5", "art": "28", "path": "2", "fault": null}
+{"act": "VStrR", "site": "88/4", "text": "Artikel 28 Absätze 2–5", "art": "28", "path": "5", "fault": null}
+{"act": "VStrR", "site": "91/1", "text": "Artikel 10", "art": "10", "path": "", "fault": null}
+{"act": "VStrR", "site": "91/2", "text": "Art. 22 und 23 Abs. 2", "art": "22", "path": "", "fault": null}
+{"act": "VStrR", "site": "91/2", "text": "Art. 22 und 23 Abs. 2", "art": "23", "path": "2", "fault": null}
+{"act": "VStrR", "site": "93/1", "text": "Artikel 92", "art": "92", "path": "", "fault": null}
+{"act": "VStrR", "site": "96/1", "text": "Art. 25 Abs. 1", "art": "25", "path": "1", "fault": null}
+{"act": "VStrR", "site": "96/1", "text": "Artikel 28 Absätze 2–5", "art": "28", "path": "2", "fault": null}
+{"act": "VStrR", "site": "96/1", "text": "Artikel 28 Absätze 2–5", "art": "28", "path": "5", "fault": null}
+{"act": "VStrR", "site": "97/1", "text": "Artikel 78 Absatz 4", "art": "78", "path": "4", "fault": null}
+{"act": "VStrR", "site": "98/1bis", "text": "Artikel 20 Absatz 3", "art": "20", "path": "3", "fault": null}
+{"act": "VStrR", "site": "98/2", "text": "Art. 25 Abs. 1", "art": "25", "path": "1", "fault": null}
+{"act": "VStrR", "site": "100/2", "text": "Artikel 99 Absatz 2", "art": "99", "path": "2", "fault": null}
+{"act": "VStrR", "site": "100/4", "text": "Art. 25 Abs. 1", "art": "25", "path": "1", "fault": null}
+{"act": "VStrR", "site": "100/4", "text": "Artikel 28 Absätze 2–5", "art": "28", "path": "2", "fault": null}
+{"act": "VStrR", "site": "100/4", "text": "Artikel 28 Absätze 2–5", "art": "28", "path": "5", "fault": null}
+{"act": "VStrR", "site": "101/1", "text": "Artikel 99", "art": "99", "path": "", "fault": null}
+{"act": "VStrR", "site": "102/1", "text": "Artikel 99 oder 101", "art": "99", "path": "", "fault": null}
+{"act": "VStrR", "site": "102/1", "text": "Artikel 99 oder 101", "art": "101", "path": "", "fault": null}
+{"act": "VStrR", "site": "102/3", "text": "Art. 25 Abs. 1", "art": "25", "path": "1", "fault": null}
+{"act": "VStrR", "site": "102/3", "text": "Artikel 28 Absätze 2–5", "art": "28", "path": "2", "fault": null}
+{"act": "VStrR", "site": "102/3", "text": "Artikel 28 Absätze 2–5", "art": "28", "path": "5", "fault": null}
+{"act": "VStrR", "site": "103/1", "text": "Artikel 34 Absatz 2", "art": "34", "path": "2", "fault": null}
