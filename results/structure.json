@@ -58,9 +58,9 @@
     "articlesRepealed": 37,
     "subdivisions": 1078,
     "subdivisionsRepealed": 4,
-    "internalCitations": 320,
+    "internalCitations": 322,
     "internalCitationFaults": 0,
-    "externalCitations": 44,
+    "externalCitations": 42,
     "duplicateArticles": 0,
     "duplicateSubdivisions": 0
   },
@@ -396,9 +396,9 @@
     "articlesRepealed": 0,
     "subdivisions": 649,
     "subdivisionsRepealed": 0,
-    "internalCitations": 106,
+    "internalCitations": 109,
     "internalCitationFaults": 0,
-    "externalCitations": 58,
+    "externalCitations": 55,
     "duplicateArticles": 0,
     "duplicateSubdivisions": 0
   },
@@ -474,9 +474,9 @@
     "articlesRepealed": 0,
     "subdivisions": 437,
     "subdivisionsRepealed": 0,
-    "internalCitations": 31,
+    "internalCitations": 34,
     "internalCitationFaults": 0,
-    "externalCitations": 75,
+    "externalCitations": 72,
     "duplicateArticles": 0,
     "duplicateSubdivisions": 0
   },
@@ -607,6 +607,32 @@
     "internalCitations": 73,
     "internalCitationFaults": 1,
     "externalCitations": 43,
+    "duplicateArticles": 0,
+    "duplicateSubdivisions": 0
+  },
+  "VAG": {
+    "sr": "961.01",
+    "version": "2024-09-01",
+    "articles": 151,
+    "articlesRepealed": 7,
+    "subdivisions": 596,
+    "subdivisionsRepealed": 5,
+    "internalCitations": 178,
+    "internalCitationFaults": 0,
+    "externalCitations": 57,
+    "duplicateArticles": 0,
+    "duplicateSubdivisions": 0
+  },
+  "AVO": {
+    "sr": "961.011",
+    "version": "2026-02-26",
+    "articles": 326,
+    "articlesRepealed": 49,
+    "subdivisions": 1112,
+    "subdivisionsRepealed": 20,
+    "internalCitations": 129,
+    "internalCitationFaults": 2,
+    "externalCitations": 96,
     "duplicateArticles": 0,
     "duplicateSubdivisions": 0
   }

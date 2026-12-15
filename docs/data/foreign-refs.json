@@ -1,14 +1,15 @@
 {
  "classes": {
-  "foreign": 45,
-  "treaty": 31,
+  "foreign": 48,
+  "treaty": 33,
   "standard": 84,
-  "euLaw": 14,
+  "euLaw": 15,
   "euAct": 5
  },
  "acts": {
   "ABV-FINMA": 2,
   "APV-FINMA": 1,
+  "AVO": 3,
   "BEG": 5,
   "BV": 6,
   "BankG": 3,
@@ -35,7 +36,8 @@
   "OffV-FINMA": 34,
   "RelV-FINMA": 1,
   "SchKG": 5,
-  "StGB": 7
+  "StGB": 7,
+  "VAG": 3
  },
  "rows": [
   {
@@ -59,6 +61,30 @@
    "site": "20/3",
    "class": "foreign",
    "text": "ausländischem Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "AVO",
+   "site": "129l/1",
+   "class": "foreign",
+   "text": "ausländischem Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "AVO",
+   "site": "216c/6",
+   "class": "treaty",
+   "text": "Staatsvertrags",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "AVO",
+   "site": "69/2",
+   "class": "treaty",
+   "text": "zum Abkommen vom 10. Oktober 1989 zwischen der Schweizerischen Eidgenossenschaft und der EWG betreffend die Direktversicherung mit Ausnahme der Lebensversicherung gebildet",
    "sr": "",
    "domestic": ""
   },
@@ -1468,6 +1494,30 @@
    "class": "treaty",
    "text": "Wiener Übereinkommens vom 24. April 1963 über konsularische Beziehungen sowie andere für die Schweiz verbindliche völkerrechtliche Regeln über den Besuchs- und Briefverkehr",
    "sr": "0.191.02",
+   "domestic": ""
+  },
+  {
+   "act": "VAG",
+   "site": "34",
+   "class": "euLaw",
+   "text": "Europäischen Wirtschaftsraums",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "VAG",
+   "site": "39b/2",
+   "class": "foreign",
+   "text": "ausländischem Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "VAG",
+   "site": "39c/3",
+   "class": "foreign",
+   "text": "ausländischem Recht",
+   "sr": "",
    "domestic": ""
   }
  ]

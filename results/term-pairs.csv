@@ -12,6 +12,41 @@ APV-FINMA,36/1,inline,RAB,ASR,ASR
 APV-FINMA,38/d,inline,KmGK,SCPC,SAcCol
 APV-FINMA,38/e,inline,SICAF,SICAF,SICAF
 APV-FINMA,38/c,inline,SICAV,SICAV,SICAV
+AVO,1b/1,inline,FINMA,FINMA,FINMA
+AVO,1c/a,inline,SST,SST,SST
+AVO,1c/a,inline,SST-Quotient,quotient SST,quoziente SST
+AVO,21,inline,Schutzniveau,niveau de protection,livello di protezione
+AVO,21,inline,Solvabilität,solvabilité,solvibilità
+AVO,22/1,inline,Expected Shortfall nach Artikel 36,,expected shortfall secondo l’art. 36
+AVO,24/2,inline,Bewertungsmodell,modèle d’évaluation,modello di valutazione
+AVO,32/3,inline,SST-Bilanz,bilan SST,bilancio SST
+AVO,50/1,inline,SST-Berichterstattung,rapport SST,rapporto SST
+AVO,51/1,inline,Interventionsschwellen,seuils d’intervention,soglie di intervento
+AVO,62/1,inline,Teilbestand,portefeuille partiel,parte di portafoglio
+AVO,69a/1/g,inline,Leerverkäufe,ventes à découvert,vendite allo scoperto
+AVO,75,inline,Securities Lending,securities lending,securities lending
+AVO,86/1,inline,Eigenverwahrung,,custodia in proprio
+AVO,89/1,inline,Verfallsrendite,rendement à l’échéance,rendimento alla scadenza
+AVO,91/3,inline,Netting,netting,netting
+AVO,96a/1/a,inline,Gesamtrisikoprofil,profil de risque global,profilo di rischio complessivo
+AVO,111a/5,inline,Rückversicherung durch Captives,réassurance exercée par les captives,riassicurazione mediante captive
+AVO,111n/1,inline,Teilvermögen,compartiments,segmenti patrimoniali
+AVO,123/1,inline,Erfahrungstarifierung,tarification empirique,tariffazione empirica
+AVO,124,inline,Durchschnittsprämienmethoden,Méthode de calcul d’une prime moyenne,metodi per il calcolo di premi medi
+AVO,126/1,inline,Nachversicherungsgarantie,garantie d’assurabilité,garanzia di assicurazione supplementare
+AVO,129/1,inline,Policendarlehen,prêts sur police,prestito su polizza
+AVO,133,inline,Einzelverträge,,contratti individuali
+AVO,143/2/a,inline,Nettokapitalertrag,produit net du capital,reddito netto del capitale
+AVO,143/2,inline,Sparkomponente,composante épargne,componente di risparmio
+AVO,144/2,inline,Risikokomponente,composante risque,componente rischio
+AVO,145/2,inline,Kostenkomponente,composante frais,componente dei costi
+AVO,147/1,inline,Ausschüt- tungsquote,quote-part de distribution,quota di distribuzione
+AVO,147/1,inline,Mindestquote,quote-part minimum,quota minima
+AVO,163,inline,Kompositversicherungsunternehmen,entreprise d’assurance multibranche,imprese di assicurazioni multirami
+AVO,171/1,inline,Fahrhabe und Gebäude,meubles et immeubles,beni mobili e fabbricati
+AVO,173/3/e,inline,Erdbeben,tremblements de terre,terremoti
+AVO,198/1,inline,Gruppen-SST,SST de groupe,SST di gruppo
+AVO,198b/4,inline,Cluster,cluster,cluster
 AVO-FINMA,1/1,inline,SST-Ermittlung,calcul du SST,determinazione del SST
 AVO-FINMA,2/1,inline,Einjahresperiode,période d’un an,periodo di un anno
 AVO-FINMA,4/1,inline,SST-Währung,monnaie SST,valuta SST
@@ -653,3 +688,10 @@ StGB,355a/1,inline,Europol,Europol,Europol
 StGB,355e/1,inline,SIRENE-Büro,bureau SIRENE,ufficio SIRENE
 StGB,357/2/d,inline,Grossveranstaltungen,manifestations majeures,eventi di rilievo
 StGB,357/2/d,inline,Verhinderung terroristischer Straftaten,prévention des infractions terroristes,prevenzione di reati di terrorismo
+VAG,2a/1,inline,FINMA,FINMA,FINMA
+VAG,3/1,inline,Versicherungsunternehmen,entreprise d’assurance,impresa di assicurazione
+VAG,30d/1,inline,Direkt- oder Rückversicherungscaptive,captive d’assurance directe ou de réassurance,imprese «captive»
+VAG,30e/3/b,inline,Compliance,compliance,conformità alle norme
+VAG,32/1/a,inline,Schadenregelungsunternehmen,entreprise gestionnaire des sinistres,impresa di gestione dei sinistri
+VAG,42/1,inline,Register,registre,registro
+VAG,52a/3,inline,Sanierungsbeauftragte oder Sanierungsbeauftragter,délégué à l’assainissement,incaricato del risanamento

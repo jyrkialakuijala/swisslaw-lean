@@ -306,7 +306,17 @@
      "text": "Art. 3, 62",
      "inForce": true,
      "sr": "961.01",
-     "ours": false
+     "ours": true,
+     "targets": [
+      [
+       "3",
+       ""
+      ],
+      [
+       "62",
+       ""
+      ]
+     ]
     },
     {
      "act": "FusG",
@@ -424,14 +434,30 @@
      "text": "Art. 37",
      "inForce": true,
      "sr": "961.01",
-     "ours": false
+     "ours": true,
+     "targets": [
+      [
+       "37",
+       ""
+      ]
+     ]
     },
     {
      "act": "AVO",
      "text": "Art. 139–153",
      "inForce": true,
      "sr": "961.011",
-     "ours": false
+     "ours": true,
+     "targets": [
+      [
+       "139",
+       ""
+      ],
+      [
+       "153",
+       ""
+      ]
+     ]
     },
     {
      "act": "BVG",
@@ -485,14 +511,74 @@
      "text": "Art. 4 Abs. 2 Bst. d und r, 5 Abs. 1, 11 Abs. 1, 16, 38, 46",
      "inForce": true,
      "sr": "961.01",
-     "ours": false
+     "ours": true,
+     "targets": [
+      [
+       "4",
+       "2/d"
+      ],
+      [
+       "4",
+       "2/r"
+      ],
+      [
+       "5",
+       "1"
+      ],
+      [
+       "11",
+       "1"
+      ],
+      [
+       "16",
+       ""
+      ],
+      [
+       "38",
+       ""
+      ],
+      [
+       "46",
+       ""
+      ]
+     ]
     },
     {
      "act": "AVO",
      "text": "Art. 3 Abs. 1, 54, 69, 117, 123, 155, 157",
      "inForce": true,
      "sr": "961.011",
-     "ours": false
+     "ours": true,
+     "targets": [
+      [
+       "3",
+       "1"
+      ],
+      [
+       "54",
+       ""
+      ],
+      [
+       "69",
+       ""
+      ],
+      [
+       "117",
+       ""
+      ],
+      [
+       "123",
+       ""
+      ],
+      [
+       "155",
+       ""
+      ],
+      [
+       "157",
+       ""
+      ]
+     ]
     },
     {
      "act": "AVO-FINMA",
@@ -1064,14 +1150,58 @@
      "text": "Art. 14, 22, 30, 67, 75",
      "inForce": true,
      "sr": "961.01",
-     "ours": false
+     "ours": true,
+     "targets": [
+      [
+       "14",
+       ""
+      ],
+      [
+       "22",
+       ""
+      ],
+      [
+       "30",
+       ""
+      ],
+      [
+       "67",
+       ""
+      ],
+      [
+       "75",
+       ""
+      ]
+     ]
     },
     {
      "act": "AVO",
      "text": "Art. 78, 96, 97, 105, 106",
      "inForce": true,
      "sr": "961.011",
-     "ours": false
+     "ours": true,
+     "targets": [
+      [
+       "78",
+       ""
+      ],
+      [
+       "96",
+       ""
+      ],
+      [
+       "97",
+       ""
+      ],
+      [
+       "105",
+       ""
+      ],
+      [
+       "106",
+       ""
+      ]
+     ]
     },
     {
      "act": "GwG",
@@ -1087,7 +1217,28 @@
      ]
     }
    ],
-   "faults": [],
+   "faults": [
+    {
+     "at": "Rechtliche Grundlagen",
+     "text": "Art. 78, 96, 97, 105, 106",
+     "act": "AVO",
+     "art": "105",
+     "path": "",
+     "fault": "repealed",
+     "lastResolved": "2023-01-23",
+     "note": ""
+    },
+    {
+     "at": "Rechtliche Grundlagen",
+     "text": "Art. 78, 96, 97, 105, 106",
+     "act": "AVO",
+     "art": "106",
+     "path": "",
+     "fault": "repealed",
+     "lastResolved": "2023-01-23",
+     "note": ""
+    }
+   ],
    "imprecise": [],
    "citedActs": {
     "FinfraG": 19,
@@ -1324,14 +1475,34 @@
      "text": "Art. 25, 26",
      "inForce": true,
      "sr": "961.01",
-     "ours": false
+     "ours": true,
+     "targets": [
+      [
+       "25",
+       ""
+      ],
+      [
+       "26",
+       ""
+      ]
+     ]
     },
     {
      "act": "AVO",
      "text": "Art. 111a, 203a",
      "inForce": true,
      "sr": "961.011",
-     "ours": false
+     "ours": true,
+     "targets": [
+      [
+       "111a",
+       ""
+      ],
+      [
+       "203a",
+       ""
+      ]
+     ]
     },
     {
      "act": "FINMA-PV",
@@ -1389,14 +1560,30 @@
      "text": "Art. 22",
      "inForce": true,
      "sr": "961.01",
-     "ours": false
+     "ours": true,
+     "targets": [
+      [
+       "22",
+       ""
+      ]
+     ]
     },
     {
      "act": "AVO",
      "text": "Art. 96a, 195",
      "inForce": true,
      "sr": "961.011",
-     "ours": false
+     "ours": true,
+     "targets": [
+      [
+       "96a",
+       ""
+      ],
+      [
+       "195",
+       ""
+      ]
+     ]
     }
    ],
    "faults": [],
@@ -1439,14 +1626,70 @@
      "text": "Art. 25, 64, 65, 68, 71, 72 73, 76, 79",
      "inForce": true,
      "sr": "961.01",
-     "ours": false
+     "ours": true,
+     "targets": [
+      [
+       "25",
+       ""
+      ],
+      [
+       "64",
+       ""
+      ],
+      [
+       "65",
+       ""
+      ],
+      [
+       "68",
+       ""
+      ],
+      [
+       "71",
+       ""
+      ],
+      [
+       "72",
+       ""
+      ]
+     ]
     },
     {
      "act": "AVO",
      "text": "Art. 111a, 191,192, 193, 194, 204, 205",
      "inForce": true,
      "sr": "961.011",
-     "ours": false
+     "ours": true,
+     "targets": [
+      [
+       "111a",
+       ""
+      ],
+      [
+       "191",
+       ""
+      ],
+      [
+       "192",
+       ""
+      ],
+      [
+       "193",
+       ""
+      ],
+      [
+       "194",
+       ""
+      ],
+      [
+       "204",
+       ""
+      ],
+      [
+       "205",
+       ""
+      ]
+     ]
     }
    ],
    "faults": [],
@@ -1629,14 +1872,82 @@
      "text": "Art. 14, 22, 27, 67, 68, 75, 76",
      "inForce": true,
      "sr": "961.01",
-     "ours": false
+     "ours": true,
+     "targets": [
+      [
+       "14",
+       ""
+      ],
+      [
+       "22",
+       ""
+      ],
+      [
+       "27",
+       ""
+      ],
+      [
+       "67",
+       ""
+      ],
+      [
+       "68",
+       ""
+      ],
+      [
+       "75",
+       ""
+      ],
+      [
+       "76",
+       ""
+      ]
+     ]
     },
     {
      "act": "AVO",
      "text": "Art. 12–14, 16, 96–98a, 191, 195–196, 204",
      "inForce": true,
      "sr": "961.011",
-     "ours": false
+     "ours": true,
+     "targets": [
+      [
+       "12",
+       ""
+      ],
+      [
+       "14",
+       ""
+      ],
+      [
+       "16",
+       ""
+      ],
+      [
+       "96",
+       ""
+      ],
+      [
+       "98a",
+       ""
+      ],
+      [
+       "191",
+       ""
+      ],
+      [
+       "195",
+       ""
+      ],
+      [
+       "196",
+       ""
+      ],
+      [
+       "204",
+       ""
+      ]
+     ]
     }
    ],
    "faults": [],
@@ -1674,14 +1985,30 @@
      "text": "Art. 23, 24",
      "inForce": true,
      "sr": "961.01",
-     "ours": false
+     "ours": true,
+     "targets": [
+      [
+       "23",
+       ""
+      ],
+      [
+       "24",
+       ""
+      ]
+     ]
     },
     {
      "act": "AVO",
      "text": "Art. 99",
      "inForce": true,
      "sr": "961.011",
-     "ours": false
+     "ours": true,
+     "targets": [
+      [
+       "99",
+       ""
+      ]
+     ]
     },
     {
      "act": "AVO-FINMA",
@@ -1742,14 +2069,30 @@
      "text": "Art. 4–6",
      "inForce": true,
      "sr": "961.01",
-     "ours": false
+     "ours": true,
+     "targets": [
+      [
+       "4",
+       ""
+      ],
+      [
+       "6",
+       ""
+      ]
+     ]
     },
     {
      "act": "AVO",
      "text": "Art. 5",
      "inForce": true,
      "sr": "961.011",
-     "ours": false
+     "ours": true,
+     "targets": [
+      [
+       "5",
+       ""
+      ]
+     ]
     }
    ],
    "faults": [
@@ -1762,6 +2105,16 @@
      "fault": "noArticle",
      "lastResolved": "",
      "note": "The circular was last amended on 26 June 2024, the day FINMA adopted the new AVO-FINMA (in force 1 September 2024). Art. 5a and 5b are articles of the AVO-FINMA of 9 November 2005, which the new ordinance replaced; it has no Art. 5a or 5b."
+    },
+    {
+     "at": "Rz 50",
+     "text": "Art. 4 Abs. 2 Bst. i",
+     "act": "VAG",
+     "art": "4",
+     "path": "2/i",
+     "fault": "repealed",
+     "lastResolved": "",
+     "note": ""
     },
     {
      "at": "Rz 65",
@@ -2224,7 +2577,25 @@
      "text": "Art. 4 Abs. 2 Bst. j, 5 Abs. 2, 14 Abs. 3, 47 Abs. 2",
      "inForce": true,
      "sr": "961.01",
-     "ours": false
+     "ours": true,
+     "targets": [
+      [
+       "4",
+       "2/j"
+      ],
+      [
+       "5",
+       "2"
+      ],
+      [
+       "14",
+       "3"
+      ],
+      [
+       "47",
+       "2"
+      ]
+     ]
     }
    ],
    "faults": [],
@@ -2275,14 +2646,98 @@
      "text": "Art. 4 Abs. 2 Bst. d und r, 36, 37, 38, 39, 46, 84",
      "inForce": true,
      "sr": "961.01",
-     "ours": false
+     "ours": true,
+     "targets": [
+      [
+       "4",
+       "2/d"
+      ],
+      [
+       "4",
+       "2/r"
+      ],
+      [
+       "36",
+       ""
+      ],
+      [
+       "37",
+       ""
+      ],
+      [
+       "38",
+       ""
+      ],
+      [
+       "39",
+       ""
+      ],
+      [
+       "46",
+       ""
+      ],
+      [
+       "84",
+       ""
+      ]
+     ]
     },
     {
      "act": "AVO",
      "text": "Art. 1, 63, 117, 119, 120, 122, 123, 127, 128, 130, 132, 146",
      "inForce": true,
      "sr": "961.011",
-     "ours": false
+     "ours": true,
+     "targets": [
+      [
+       "1",
+       ""
+      ],
+      [
+       "63",
+       ""
+      ],
+      [
+       "117",
+       ""
+      ],
+      [
+       "119",
+       ""
+      ],
+      [
+       "120",
+       ""
+      ],
+      [
+       "122",
+       ""
+      ],
+      [
+       "123",
+       ""
+      ],
+      [
+       "127",
+       ""
+      ],
+      [
+       "128",
+       ""
+      ],
+      [
+       "130",
+       ""
+      ],
+      [
+       "132",
+       ""
+      ],
+      [
+       "146",
+       ""
+      ]
+     ]
     },
     {
      "act": "AVO-FINMA",
@@ -2964,14 +3419,58 @@
      "text": "Art. 22 Abs. 1, 27, 46 Abs. 1 Bst. d, 67 Abs. 3, 75 Abs. 3",
      "inForce": true,
      "sr": "961.01",
-     "ours": false
+     "ours": true,
+     "targets": [
+      [
+       "22",
+       "1"
+      ],
+      [
+       "27",
+       ""
+      ],
+      [
+       "46",
+       "1/d"
+      ],
+      [
+       "67",
+       "3"
+      ],
+      [
+       "75",
+       "3"
+      ]
+     ]
     },
     {
      "act": "AVO",
      "text": "Art. 14a, 96–98a, 195 Abs. 1, 204",
      "inForce": true,
      "sr": "961.011",
-     "ours": false
+     "ours": true,
+     "targets": [
+      [
+       "14a",
+       ""
+      ],
+      [
+       "96",
+       ""
+      ],
+      [
+       "98a",
+       ""
+      ],
+      [
+       "195",
+       "1"
+      ],
+      [
+       "204",
+       ""
+      ]
+     ]
     }
    ],
    "faults": [],
@@ -3383,14 +3882,58 @@
      "text": "Art. 22 Abs. 1, 27, 67 Abs. 3, 75 Abs. 3",
      "inForce": true,
      "sr": "961.01",
-     "ours": false
+     "ours": true,
+     "targets": [
+      [
+       "22",
+       "1"
+      ],
+      [
+       "27",
+       ""
+      ],
+      [
+       "67",
+       "3"
+      ],
+      [
+       "75",
+       "3"
+      ]
+     ]
     },
     {
      "act": "AVO",
      "text": "Art. 96–98a, 191 Abs. 1, 195 Abs. 1, 196, 204",
      "inForce": true,
      "sr": "961.011",
-     "ours": false
+     "ours": true,
+     "targets": [
+      [
+       "96",
+       ""
+      ],
+      [
+       "98a",
+       ""
+      ],
+      [
+       "191",
+       "1"
+      ],
+      [
+       "195",
+       "1"
+      ],
+      [
+       "196",
+       ""
+      ],
+      [
+       "204",
+       ""
+      ]
+     ]
     }
    ],
    "faults": [],

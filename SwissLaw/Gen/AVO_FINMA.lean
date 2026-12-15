@@ -120,6 +120,7 @@ def act : Act :=
 /-- Citations of provisions of this act, as found in its words. -/
 def refs : List Ref := [
   { site := "2/2/b/1", text := "Artikel 3", art := "3", path := "", artIdx := 2, subIdx := none },
+  { site := "7/1/a/1", text := "Art. 9", art := "9", path := "", artIdx := 8, subIdx := none },
   { site := "12/5", text := "Artikel 24 Absatz 1", art := "24", path := "1", artIdx := 23, subIdx := some 0 },
   { site := "15/2/i", text := "Artikel 13", art := "13", path := "", artIdx := 12, subIdx := none },
   { site := "15/3/a", text := "Artikel 13 Absatz 2", art := "13", path := "2", artIdx := 12, subIdx := some 1 },
@@ -135,6 +136,8 @@ def refs : List Ref := [
   { site := "21", text := "Artikel 13–16 sowie Artikel 17 Absätze 1 und 2", art := "16", path := "", artIdx := 15, subIdx := none },
   { site := "21", text := "Artikel 13–16 sowie Artikel 17 Absätze 1 und 2", art := "17", path := "1", artIdx := 16, subIdx := some 0 },
   { site := "21", text := "Artikel 13–16 sowie Artikel 17 Absätze 1 und 2", art := "17", path := "2", artIdx := 16, subIdx := some 1 },
+  { site := "24/2/b", text := "Artikel 7", art := "7", path := "", artIdx := 6, subIdx := none },
+  { site := "24/3/e", text := "Artikel 13 Absatz 7", art := "13", path := "7", artIdx := 12, subIdx := some 8 },
   { site := "38", text := "Artikeln 42–54", art := "42", path := "", artIdx := 41, subIdx := none },
   { site := "38", text := "Artikeln 42–54", art := "54", path := "", artIdx := 53, subIdx := none },
   { site := "46/1", text := "Artikel 43", art := "43", path := "", artIdx := 42, subIdx := none },

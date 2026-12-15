@@ -697,7 +697,11 @@ class Parser:
 
 # An act named by its abbreviation (two capitals: OR, ZGB, SchKG, BankG, FINMAG,
 # GwV-FINMA) or by a name of the usual forms.
-ACT_NAME = (r"(?:[A-ZÄÖÜ][A-Za-zÄÖÜäöü]*[A-Z][A-Za-z]*(?:-[A-Z]+)?"
+# An abbreviation joined to a word names no act: «im Rahmen der SST-Berichterstattung» (AVO-FINMA
+# Art. 24 Abs. 3).
+ACT_NAME = (r"(?:[A-ZÄÖÜ][A-Za-zÄÖÜäöü]*[A-Z][A-Za-z]*(?:-[A-Z]+)?(?!-[A-Za-zÄÖÜäöü])"
+            # «des DNA-Profil-Gesetzes» (StGB Art. 354 Abs. 4 Bst. a): a compound whose last part is the kind.
+            r"|(?:[A-ZÄÖÜ][A-Za-zÄÖÜäöüß]*-)+(?:Gesetz|Gesetzes|Verordnung|Abkommens?|Reglements?)"
             # «Arzneimittel-Bewilligungsverordnung» (MWSTV Art. 49 Bst. d): a hyphenated compound.
             r"|[A-ZÄÖÜ][a-zäöüß]*(?:-[A-ZÄÖÜ][a-zäöüß]*)*(?:gesetz|gesetzes|gesetzbuch|gesetzbuches|gesetzbuchs|recht|rechts|rechtes"
             r"|verordnung|ordnung|abkommen|übereinkommen|vertrag|vertrages|beschluss|beschlusses|reglement|reglements"

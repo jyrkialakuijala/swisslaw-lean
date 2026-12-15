@@ -135,6 +135,18 @@ def intoFINMAG : List Ref := [
   { site := "PfG:39", text := "Artikel 33–35 und 37", art := "35", path := "", artIdx := 39, subIdx := none },
   { site := "PfG:39", text := "Artikel 33–35 und 37", art := "37", path := "", artIdx := 41, subIdx := none },
   { site := "SchKG:173b/1", text := "Artikel 1", art := "1", path := "", artIdx := 0, subIdx := none },
+  { site := "VAG:28/1", text := "Artikel 24", art := "24", path := "", artIdx := 25, subIdx := none },
+  { site := "VAG:41/3/b", text := "Artikel 33a", art := "33a", path := "", artIdx := 37, subIdx := none },
+  { site := "VAG:41/3/b", text := "Artikel 33", art := "33", path := "", artIdx := 36, subIdx := none },
+  { site := "VAG:47/2", text := "Artikel 29", art := "29", path := "", artIdx := 32, subIdx := none },
+  { site := "VAG:61/2", text := "Artikel 37", art := "37", path := "", artIdx := 41, subIdx := none },
+  { site := "VAG:70", text := "Artikel 24", art := "24", path := "", artIdx := 25, subIdx := none },
+  { site := "VAG:71", text := "Artikel 29", art := "29", path := "", artIdx := 32, subIdx := none },
+  { site := "VAG:78", text := "Artikel 24", art := "24", path := "", artIdx := 25, subIdx := none },
+  { site := "AVO:1c/h", text := "Artikel 30", art := "30", path := "", artIdx := 33, subIdx := none },
+  { site := "AVO:1d/b", text := "Artikel 30", art := "30", path := "", artIdx := 33, subIdx := none },
+  { site := "AVO:50a/2", text := "Artikel 22", art := "22", path := "", artIdx := 22, subIdx := none },
+  { site := "AVO:52/4", text := "Artikel 37", art := "37", path := "", artIdx := 41, subIdx := none },
   { site := "LiqV-FINMA:39/2", text := "Artikel 24", art := "24", path := "", artIdx := 25, subIdx := none },
   { site := "FINMAG-V:Ingress", text := "Artikel 55", art := "55", path := "", artIdx := 77, subIdx := none },
   { site := "FINMA-GebV:Ingress", text := "Artikel 15 und 55", art := "15", path := "", artIdx := 15, subIdx := none },
@@ -2314,6 +2326,26 @@ def intoVStrR : List Ref := [
 
 /-- The ones that will not resolve: exactly these. -/
 theorem intoVStrR_faults : faults SwissLaw.Gen.VStrR.act intoVStrR = [("FINMAG:50/2", "Artikel 73–83", .repealed)] := by decide +kernel
+
+/-- Citations of the VAG of 2027-01-01 in the acts (only those from an act that changes). -/
+def intoVAG : List Ref := [
+  { site := "FINMAG:15/2/c", text := "Artikel 41 Absatz 1", art := "41", path := "1", artIdx := 67, subIdx := some 0 },
+  { site := "FINMA-GebV:26", text := "Artikel 43 Absatz 2", art := "43", path := "2", artIdx := 69, subIdx := some 1 }
+]
+
+/-- The ones that will not resolve: exactly these. -/
+theorem intoVAG_faults : faults SwissLaw.Gen.VAG.act intoVAG = [] := by decide +kernel
+
+/-- Citations of the AVO of 2027-01-01 in the acts (only those from an act that changes). -/
+def intoAVO : List Ref := [
+  { site := "FinfraV:103/5", text := "Artikeln 50a–50d", art := "50a", path := "", artIdx := 67, subIdx := none },
+  { site := "FinfraV:103/5", text := "Artikeln 50a–50d", art := "50d", path := "", artIdx := 70, subIdx := none },
+  { site := "FINMA-GebV:24/3", text := "Artikel 191 Absatz 3", art := "191", path := "3", artIdx := 282, subIdx := some 2 },
+  { site := "FINMA-GebV:25/5", text := "Artikel 191 Absatz 3", art := "191", path := "3", artIdx := 282, subIdx := some 2 }
+]
+
+/-- The ones that will not resolve: exactly these. -/
+theorem intoAVO_faults : faults SwissLaw.Gen.AVO.act intoAVO = [("FinfraV:103/5", "Artikeln 50a–50d", .repealed)] := by decide +kernel
 
 /-- The provisions of the BankV the hand-written modules formalize, in force before 2027-01-01. -/
 def formalizedBankV : List (String × String) := [("2", "2"), ("2", "3"), ("2", "4"), ("42a", "1/a"), ("42a", "1/b"), ("42a", "3"), ("42b", "1"), ("42b", "2"), ("42c", "2/a"), ("42c", "2/b"), ("42c", "2/c"), ("42c", "2/d"), ("42c", "2/e"), ("42c", "2/f"), ("42c", "3"), ("42c", "4"), ("42d", "2"), ("42f", ""), ("42h", "2"), ("42i", "2"), ("44", "2"), ("3", ""), ("4", "1/a"), ("4", "1/b"), ("4", "1/c"), ("5", "1"), ("5", "2/a"), ("5", "2/b"), ("5", "2/c"), ("5", "2/d"), ("5", "2/e"), ("5", "2/f/1"), ("5", "2/f/2"), ("5", "2/f/3"), ("5", "3/a"), ("5", "3/b"), ("5", "3/c/1"), ("5", "3/c/2"), ("5", "3/d"), ("5", "3/e"), ("5", "3/f"), ("6", "1/a"), ("6", "1/b"), ("6", "2/a"), ("6", "2/b"), ("6", "2/c"), ("6", "4"), ("10", ""), ("11", "1"), ("11", "2"), ("12", "1"), ("12", "4"), ("13", "1"), ("15", "1"), ("16", "1"), ("17", ""), ("42h", "1"), ("6", "2")]

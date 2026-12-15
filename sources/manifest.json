@@ -468,5 +468,25 @@
   "file": "SR-313.0-VStrR-de-20230901.txt",
   "sha256": "f7dbfd3357d90971d0987b39d5c4e2b784971348afed3fb1749721517e1b4180",
   "xmlSha256": "a8d831fb069fdb6dafc8605598800d2f6cbd47bdc5a15137f45663a2114fef86"
+ },
+ {
+  "abbrev": "VAG",
+  "sr": "961.01",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/2005/734",
+  "version": "2024-09-01",
+  "language": "de",
+  "file": "SR-961.01-VAG-de-20240901.txt",
+  "sha256": "b13a7d99eeb13a4f56913c4a250e1131ce46919d6162840c5688a401dfcd6ecb",
+  "xmlSha256": "6c7238fb44d0e8a2fd6a2b15700d842859b2edb6bcfa8526cd7573a42f50e29f"
+ },
+ {
+  "abbrev": "AVO",
+  "sr": "961.011",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/2005/735",
+  "version": "2026-02-26",
+  "language": "de",
+  "file": "SR-961.011-AVO-de-20260226.txt",
+  "sha256": "8f4f1aa07de913a399a52d1e6edb64ab58e1bf54ddd9eac6f8191486c734fa5f",
+  "xmlSha256": "1dbfc7e7775366565af57dcdee9dd3513f1a4f6de4ff7165e2c22804492a2a83"
  }
 ]

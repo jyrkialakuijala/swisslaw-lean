@@ -176,16 +176,62 @@ def clauses : List Clause := [
   { act := "FINMA-PV", site := "5/5", kind := .rules, namedBy := ["FINIV-FINMA", "FINIV-FINMA", "FINIV-FINMA", "FINIV-FINMA", "FINIV-FINMA", "APV-FINMA"], circulars := [] },
   { act := "FINMA-PV", site := "10/1", kind := .rules, namedBy := ["APV-FINMA"], circulars := [] },
   { act := "FINMA-PV", site := "12", kind := .rules, namedBy := ["APV-FINMA"], circulars := [] },
-  { act := "PfV", site := "14b/2", kind := .rules, namedBy := [], circulars := [] }
+  { act := "PfV", site := "14b/2", kind := .rules, namedBy := [], circulars := [] },
+  { act := "VAG", site := "15/2", kind := .rules, namedBy := [], circulars := [] },
+  { act := "VAG", site := "18", kind := .rules, namedBy := ["AVO-FINMA"], circulars := [] },
+  { act := "VAG", site := "22/3", kind := .rules, namedBy := [], circulars := ["2013/08", "2016/03", "2017/02", "2025/03", "2026/01"] },
+  { act := "VAG", site := "24/4", kind := .rules, namedBy := ["AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA"], circulars := ["2017/04"] },
+  { act := "VAG", site := "25/2", kind := .rules, namedBy := [], circulars := ["2016/02", "2016/04"] },
+  { act := "VAG", site := "52a/4", kind := .rules, namedBy := ["InsV-FINMA"], circulars := [] },
+  { act := "VAG", site := "52c/3", kind := .rules, namedBy := [], circulars := [] },
+  { act := "VAG", site := "54/3", kind := .rules, namedBy := ["InsV-FINMA"], circulars := [] },
+  { act := "VAG", site := "62/2", kind := .rules, namedBy := [], circulars := ["2008/15"] },
+  { act := "VAG", site := "68", kind := .rules, namedBy := [], circulars := ["2016/04", "2017/02"] },
+  { act := "VAG", site := "76", kind := .rules, namedBy := [], circulars := ["2017/02"] },
+  { act := "AVO", site := "33", kind := .rules, namedBy := ["AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA"], circulars := [] },
+  { act := "AVO", site := "37/8", kind := .rules, namedBy := [], circulars := [] },
+  { act := "AVO", site := "43/7", kind := .rules, namedBy := [], circulars := [] },
+  { act := "AVO", site := "46/2", kind := .rules, namedBy := ["AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA"], circulars := [] },
+  { act := "AVO", site := "50/3", kind := .rules, namedBy := ["AVO-FINMA", "AVO-FINMA", "AVO-FINMA"], circulars := [] },
+  { act := "AVO", site := "50/5", kind := .rules, namedBy := ["AVO-FINMA", "AVO-FINMA", "AVO-FINMA"], circulars := [] },
+  { act := "AVO", site := "54/4", kind := .rules, namedBy := ["AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA"], circulars := ["2010/03"] },
+  { act := "AVO", site := "65/2", kind := .rules, namedBy := ["AVO-FINMA"], circulars := [] },
+  { act := "AVO", site := "75", kind := .rules, namedBy := ["AVO-FINMA", "AVO-FINMA", "AVO-FINMA"], circulars := [] },
+  { act := "AVO", site := "75/a", kind := .rules, namedBy := ["AVO-FINMA", "AVO-FINMA", "AVO-FINMA"], circulars := [] },
+  { act := "AVO", site := "75/b", kind := .rules, namedBy := ["AVO-FINMA", "AVO-FINMA", "AVO-FINMA"], circulars := [] },
+  { act := "AVO", site := "75/c", kind := .rules, namedBy := ["AVO-FINMA", "AVO-FINMA", "AVO-FINMA"], circulars := [] },
+  { act := "AVO", site := "76a/3", kind := .rules, namedBy := [], circulars := [] },
+  { act := "AVO", site := "79/4", kind := .rules, namedBy := ["AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA"], circulars := [] },
+  { act := "AVO", site := "83/1", kind := .rules, namedBy := ["AVO-FINMA", "AVO-FINMA", "AVO-FINMA"], circulars := [] },
+  { act := "AVO", site := "83/3", kind := .rules, namedBy := ["AVO-FINMA", "AVO-FINMA", "AVO-FINMA"], circulars := [] },
+  { act := "AVO", site := "88/3", kind := .rules, namedBy := ["AVO-FINMA"], circulars := [] },
+  { act := "AVO", site := "90/1", kind := .rules, namedBy := ["AVO-FINMA", "AVO-FINMA"], circulars := [] },
+  { act := "AVO", site := "98a/4", kind := .rules, namedBy := [], circulars := ["2017/02", "2025/03", "2026/01"] },
+  { act := "AVO", site := "100/3", kind := .rules, namedBy := ["AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA", "AVO-FINMA"], circulars := [] },
+  { act := "AVO", site := "109/2", kind := .rules, namedBy := ["AVO-FINMA"], circulars := [] },
+  { act := "AVO", site := "111b/1", kind := .rules, namedBy := ["AVO-FINMA", "AVO-FINMA"], circulars := [] },
+  { act := "AVO", site := "111b/2", kind := .rules, namedBy := ["AVO-FINMA", "AVO-FINMA"], circulars := [] },
+  { act := "AVO", site := "121a", kind := .rules, namedBy := [], circulars := [] },
+  { act := "AVO", site := "129a/7", kind := .rules, namedBy := ["AVO-FINMA", "AVO-FINMA"], circulars := [] },
+  { act := "AVO", site := "129b/6", kind := .rules, namedBy := ["AVO-FINMA", "AVO-FINMA"], circulars := [] },
+  { act := "AVO", site := "129e/3", kind := .rules, namedBy := [], circulars := [] },
+  { act := "AVO", site := "154a/1", kind := .rules, namedBy := ["AVO-FINMA"], circulars := [] },
+  { act := "AVO", site := "182d/2", kind := .rules, namedBy := ["AVO-FINMA"], circulars := [] },
+  { act := "AVO", site := "184/3", kind := .rules, namedBy := ["AVO-FINMA", "AVO-FINMA"], circulars := [] },
+  { act := "AVO", site := "190a/4", kind := .rules, namedBy := ["AVO-FINMA"], circulars := [] },
+  { act := "AVO", site := "190b/5", kind := .rules, namedBy := ["AVO-FINMA"], circulars := [] },
+  { act := "AVO", site := "194/3", kind := .rules, namedBy := ["AVO-FINMA", "AVO-FINMA"], circulars := ["2016/04"] },
+  { act := "AVO", site := "198d/4", kind := .rules, namedBy := [], circulars := [] },
+  { act := "AVO", site := "216b/3", kind := .rules, namedBy := [], circulars := [] }
 ]
 
-theorem clauses_count : clauses.length = 153 := by decide +kernel
-theorem rules_count : (clauses.filter (·.kind = .rules)).length = 145 := by decide +kernel
-theorem named_count : (clauses.filter (·.namedBy ≠ [])).length = 91 := by decide +kernel
+theorem clauses_count : clauses.length = 199 := by decide +kernel
+theorem rules_count : (clauses.filter (·.kind = .rules)).length = 191 := by decide +kernel
+theorem named_count : (clauses.filter (·.namedBy ≠ [])).length = 122 := by decide +kernel
 /-- Named by a circular but by no FINMA ordinance. -/
-theorem circular_only_count : (clauses.filter (fun c => c.namedBy = [] ∧ c.circulars ≠ [])).length = 27 := by decide +kernel
+theorem circular_only_count : (clauses.filter (fun c => c.namedBy = [] ∧ c.circulars ≠ [])).length = 33 := by decide +kernel
 /-- Named by neither. -/
-theorem unnamed_count : (clauses.filter (fun c => c.namedBy = [] ∧ c.circulars = [])).length = 35 := by decide +kernel
+theorem unnamed_count : (clauses.filter (fun c => c.namedBy = [] ∧ c.circulars = [])).length = 44 := by decide +kernel
 
 /-- Each provision a FINMA ordinance's ingress names as its basis: ordinance, act, article,
 paragraph, and its class (tools/finma_tasks.py, part 3). -/
@@ -276,8 +322,8 @@ def ingress : List (String × String × String × String × String) := [
   ("InsV-FINMA", "BankG", "28", "4", "delegation"),
   ("InsV-FINMA", "BankG", "34", "3", "delegation"),
   ("InsV-FINMA", "BankV", "12", "2bis", "delegation"),
-  ("InsV-FINMA", "VAG", "52a", "4", "outside"),
-  ("InsV-FINMA", "VAG", "54", "3", "outside"),
+  ("InsV-FINMA", "VAG", "52a", "4", "delegation"),
+  ("InsV-FINMA", "VAG", "54", "3", "delegation"),
   ("InsV-FINMA", "KAG", "138", "3", "caseByCase"),
   ("InsV-FINMA", "PfG", "42", "", "byReference"),
   ("InsV-FINMA", "FINIG", "67", "", "byReference"),
@@ -288,8 +334,8 @@ def ingress : List (String × String × String × String × String) := [
   ("APV-FINMA", "FINMA-PV", "12", "", "delegation"),
   ("DatV-FINMA", "FINMAG", "23", "4", "delegation"),
   ("PDV-FINMA", "FINMAG", "13a", "3", "delegation"),
-  ("AVO-FINMA", "VAG", "", "", "outside"),
-  ("AVO-FINMA", "AVO", "", "", "outside")
+  ("AVO-FINMA", "VAG", "", "", "wholeAct"),
+  ("AVO-FINMA", "AVO", "", "", "wholeAct")
 ]
 
 theorem ingress_count : ingress.length = 100 := by decide +kernel

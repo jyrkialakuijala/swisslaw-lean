@@ -283,6 +283,8 @@
 {"act": "ERV", "site": "44a/6", "text": "Artikel 43 Absätze 2 und 3", "art": "43", "path": "3", "fault": null}
 {"act": "ERV", "site": "45", "text": "Artikel 42", "art": "42", "path": "", "fault": null}
 {"act": "ERV", "site": "45", "text": "Artikel 43", "art": "43", "path": "", "fault": null}
+{"act": "ERV", "site": "45a/1/a", "text": "Art. 59 und 62 Abs. 1 Bst. c", "art": "59", "path": "", "fault": null}
+{"act": "ERV", "site": "45a/1/a", "text": "Art. 59 und 62 Abs. 1 Bst. c", "art": "62", "path": "1/c", "fault": null}
 {"act": "ERV", "site": "45a/1/d", "text": "Art. 62 Abs. 3 Bst. b", "art": "62", "path": "3/b", "fault": null}
 {"act": "ERV", "site": "45a/1/f", "text": "Art. 88", "art": "88", "path": "", "fault": null}
 {"act": "ERV", "site": "45a/2/b", "text": "Artikel 59b Absatz 3", "art": "59b", "path": "3", "fault": null}
@@ -1695,6 +1697,7 @@
 {"act": "KreV-FINMA", "site": "70", "text": "Artikel 68 Absatz 1 Buchstaben a–e", "art": "68", "path": "1/a", "fault": null}
 {"act": "KreV-FINMA", "site": "70", "text": "Artikel 68 Absatz 1 Buchstaben a–e", "art": "68", "path": "1/e", "fault": null}
 {"act": "KreV-FINMA", "site": "78", "text": "Artikel 85", "art": "85", "path": "", "fault": null}
+{"act": "KreV-FINMA", "site": "84/1", "text": "Art. 41", "art": "41", "path": "", "fault": null}
 {"act": "KreV-FINMA", "site": "84/4", "text": "Artikeln 102 und 103", "art": "102", "path": "", "fault": null}
 {"act": "KreV-FINMA", "site": "84/4", "text": "Artikeln 102 und 103", "art": "103", "path": "", "fault": null}
 {"act": "KreV-FINMA", "site": "85/1/a", "text": "Artikel 78", "art": "78", "path": "", "fault": null}
@@ -1747,6 +1750,8 @@
 {"act": "KreV-FINMA", "site": "153/1", "text": "Artikel 144", "art": "144", "path": "", "fault": null}
 {"act": "KreV-FINMA", "site": "153/4/a", "text": "Artikel 150 Absatz 1", "art": "150", "path": "1", "fault": null}
 {"act": "KreV-FINMA", "site": "153/4/b", "text": "Artikel 150 Absatz 3", "art": "150", "path": "3", "fault": null}
+{"act": "KreV-FINMA", "site": "155/1/b", "text": "Artikel 150 Absätze 1–3", "art": "150", "path": "1", "fault": null}
+{"act": "KreV-FINMA", "site": "155/1/b", "text": "Artikel 150 Absätze 1–3", "art": "150", "path": "3", "fault": null}
 {"act": "KreV-FINMA", "site": "155/3", "text": "Artikel 156", "art": "156", "path": "", "fault": null}
 {"act": "MarV-FINMA", "site": "6/1/a", "text": "Artikeln 16 Absatz 3 und 18 Absatz 5", "art": "16", "path": "3", "fault": null}
 {"act": "MarV-FINMA", "site": "6/1/a", "text": "Artikeln 16 Absatz 3 und 18 Absatz 5", "art": "18", "path": "5", "fault": null}
@@ -1821,6 +1826,7 @@
 {"act": "APV-FINMA", "site": "32/4/a", "text": "Artikel 30", "art": "30", "path": "", "fault": null}
 {"act": "APV-FINMA", "site": "42/4/a", "text": "Artikel 40", "art": "40", "path": "", "fault": null}
 {"act": "AVO-FINMA", "site": "2/2/b/1", "text": "Artikel 3", "art": "3", "path": "", "fault": null}
+{"act": "AVO-FINMA", "site": "7/1/a/1", "text": "Art. 9", "art": "9", "path": "", "fault": null}
 {"act": "AVO-FINMA", "site": "12/5", "text": "Artikel 24 Absatz 1", "art": "24", "path": "1", "fault": null}
 {"act": "AVO-FINMA", "site": "15/2/i", "text": "Artikel 13", "art": "13", "path": "", "fault": null}
 {"act": "AVO-FINMA", "site": "15/3/a", "text": "Artikel 13 Absatz 2", "art": "13", "path": "2", "fault": null}
@@ -1836,6 +1842,8 @@
 {"act": "AVO-FINMA", "site": "21", "text": "Artikel 13–16 sowie Artikel 17 Absätze 1 und 2", "art": "16", "path": "", "fault": null}
 {"act": "AVO-FINMA", "site": "21", "text": "Artikel 13–16 sowie Artikel 17 Absätze 1 und 2", "art": "17", "path": "1", "fault": null}
 {"act": "AVO-FINMA", "site": "21", "text": "Artikel 13–16 sowie Artikel 17 Absätze 1 und 2", "art": "17", "path": "2", "fault": null}
+{"act": "AVO-FINMA", "site": "24/2/b", "text": "Artikel 7", "art": "7", "path": "", "fault": null}
+{"act": "AVO-FINMA", "site": "24/3/e", "text": "Artikel 13 Absatz 7", "art": "13", "path": "7", "fault": null}
 {"act": "AVO-FINMA", "site": "38", "text": "Artikeln 42–54", "art": "42", "path": "", "fault": null}
 {"act": "AVO-FINMA", "site": "38", "text": "Artikeln 42–54", "art": "54", "path": "", "fault": null}
 {"act": "AVO-FINMA", "site": "46/1", "text": "Artikel 43", "art": "43", "path": "", "fault": null}
@@ -3388,3 +3396,310 @@
 {"act": "VStrR", "site": "102/3", "text": "Artikel 28 Absätze 2–5", "art": "28", "path": "2", "fault": null}
 {"act": "VStrR", "site": "102/3", "text": "Artikel 28 Absätze 2–5", "art": "28", "path": "5", "fault": null}
 {"act": "VStrR", "site": "103/1", "text": "Artikel 34 Absatz 2", "art": "34", "path": "2", "fault": null}
+{"act": "VAG", "site": "2a/1", "text": "Artikeln 51–54j", "art": "51", "path": "", "fault": null}
+{"act": "VAG", "site": "2a/1", "text": "Artikeln 51–54j", "art": "54j", "path": "", "fault": null}
+{"act": "VAG", "site": "2c/1", "text": "Artikel 2 Absätze 2 Buchstabe d und 5", "art": "2", "path": "2/d", "fault": null}
+{"act": "VAG", "site": "2c/1", "text": "Artikel 2 Absätze 2 Buchstabe d und 5", "art": "2", "path": "5", "fault": null}
+{"act": "VAG", "site": "2c/2", "text": "Artikel 2 Absatz 2 Buchstabe e", "art": "2", "path": "2/e", "fault": null}
+{"act": "VAG", "site": "3/1", "text": "Artikel 2 Absatz 1 Buchstaben a und b", "art": "2", "path": "1/a", "fault": null}
+{"act": "VAG", "site": "3/1", "text": "Artikel 2 Absatz 1 Buchstaben a und b", "art": "2", "path": "1/b", "fault": null}
+{"act": "VAG", "site": "4/1", "text": "Artikel 2 Absatz 1 Buchstaben a und b", "art": "2", "path": "1/a", "fault": null}
+{"act": "VAG", "site": "4/1", "text": "Artikel 2 Absatz 1 Buchstaben a und b", "art": "2", "path": "1/b", "fault": null}
+{"act": "VAG", "site": "4/2/k/1", "text": "Artikel 30a Absatz 2", "art": "30a", "path": "2", "fault": null}
+{"act": "VAG", "site": "4/2/k/2", "text": "Artikel 30d Absatz 2", "art": "30d", "path": "2", "fault": null}
+{"act": "VAG", "site": "5/1", "text": "Artikel 4 Absatz 2 Buchstaben a, h, k und r", "art": "4", "path": "2/a", "fault": null}
+{"act": "VAG", "site": "5/1", "text": "Artikel 4 Absatz 2 Buchstaben a, h, k und r", "art": "4", "path": "2/h", "fault": null}
+{"act": "VAG", "site": "5/1", "text": "Artikel 4 Absatz 2 Buchstaben a, h, k und r", "art": "4", "path": "2/k", "fault": null}
+{"act": "VAG", "site": "5/1", "text": "Artikel 4 Absatz 2 Buchstaben a, h, k und r", "art": "4", "path": "2/r", "fault": null}
+{"act": "VAG", "site": "5/2", "text": "Artikel 4 Absatz 2 Buchstaben b, c, d, f, g, j, l, m, n und q", "art": "4", "path": "2/b", "fault": null}
+{"act": "VAG", "site": "5/2", "text": "Artikel 4 Absatz 2 Buchstaben b, c, d, f, g, j, l, m, n und q", "art": "4", "path": "2/c", "fault": null}
+{"act": "VAG", "site": "5/2", "text": "Artikel 4 Absatz 2 Buchstaben b, c, d, f, g, j, l, m, n und q", "art": "4", "path": "2/d", "fault": null}
+{"act": "VAG", "site": "5/2", "text": "Artikel 4 Absatz 2 Buchstaben b, c, d, f, g, j, l, m, n und q", "art": "4", "path": "2/f", "fault": null}
+{"act": "VAG", "site": "5/2", "text": "Artikel 4 Absatz 2 Buchstaben b, c, d, f, g, j, l, m, n und q", "art": "4", "path": "2/g", "fault": null}
+{"act": "VAG", "site": "5/2", "text": "Artikel 4 Absatz 2 Buchstaben b, c, d, f, g, j, l, m, n und q", "art": "4", "path": "2/j", "fault": null}
+{"act": "VAG", "site": "5/2", "text": "Artikel 4 Absatz 2 Buchstaben b, c, d, f, g, j, l, m, n und q", "art": "4", "path": "2/l", "fault": null}
+{"act": "VAG", "site": "5/2", "text": "Artikel 4 Absatz 2 Buchstaben b, c, d, f, g, j, l, m, n und q", "art": "4", "path": "2/m", "fault": null}
+{"act": "VAG", "site": "5/2", "text": "Artikel 4 Absatz 2 Buchstaben b, c, d, f, g, j, l, m, n und q", "art": "4", "path": "2/n", "fault": null}
+{"act": "VAG", "site": "5/2", "text": "Artikel 4 Absatz 2 Buchstaben b, c, d, f, g, j, l, m, n und q", "art": "4", "path": "2/q", "fault": null}
+{"act": "VAG", "site": "7", "text": "Artikel 15a", "art": "15a", "path": "", "fault": null}
+{"act": "VAG", "site": "9b/1/c", "text": "Artikel 51", "art": "51", "path": "", "fault": null}
+{"act": "VAG", "site": "9b/2", "text": "Artikel 9a Absatz 3", "art": "9a", "path": "3", "fault": null}
+{"act": "VAG", "site": "9c", "text": "Artikeln 9–9b", "art": "9", "path": "", "fault": null}
+{"act": "VAG", "site": "9c", "text": "Artikeln 9–9b", "art": "9b", "path": "", "fault": null}
+{"act": "VAG", "site": "10/1", "text": "Artikel 8", "art": "8", "path": "", "fault": null}
+{"act": "VAG", "site": "14/3", "text": "Artikel 4 Absatz 2 Buchstabe f", "art": "4", "path": "2/f", "fault": null}
+{"act": "VAG", "site": "15/1", "text": "Artikeln 7–14a", "art": "7", "path": "", "fault": null}
+{"act": "VAG", "site": "15/1", "text": "Artikeln 7–14a", "art": "14a", "path": "", "fault": null}
+{"act": "VAG", "site": "15/1/c", "text": "Artikel 8", "art": "8", "path": "", "fault": null}
+{"act": "VAG", "site": "15/1/c", "text": "Artikel 9–9c", "art": "9", "path": "", "fault": null}
+{"act": "VAG", "site": "15/1/c", "text": "Artikel 9–9c", "art": "9c", "path": "", "fault": null}
+{"act": "VAG", "site": "15/1/d", "text": "Artikel 10", "art": "10", "path": "", "fault": null}
+{"act": "VAG", "site": "18", "text": "Artikel 16", "art": "16", "path": "", "fault": null}
+{"act": "VAG", "site": "22a/1", "text": "Artikel 2 Absatz 1 Buchstabe a", "art": "2", "path": "1/a", "fault": null}
+{"act": "VAG", "site": "24/1/a/2", "text": "Artikeln 9–9c", "art": "9", "path": "", "fault": null}
+{"act": "VAG", "site": "24/1/a/2", "text": "Artikeln 9–9c", "art": "9c", "path": "", "fault": null}
+{"act": "VAG", "site": "24/1/a/3", "text": "Artikel 16", "art": "16", "path": "", "fault": null}
+{"act": "VAG", "site": "30a/1", "text": "Artikel 10, 17–20, 52e Absatz 2 und 54abis", "art": "10", "path": "", "fault": null}
+{"act": "VAG", "site": "30a/1", "text": "Artikel 10, 17–20, 52e Absatz 2 und 54abis", "art": "17", "path": "", "fault": null}
+{"act": "VAG", "site": "30a/1", "text": "Artikel 10, 17–20, 52e Absatz 2 und 54abis", "art": "20", "path": "", "fault": null}
+{"act": "VAG", "site": "30a/1", "text": "Artikel 10, 17–20, 52e Absatz 2 und 54abis", "art": "52e", "path": "2", "fault": null}
+{"act": "VAG", "site": "30a/1", "text": "Artikel 10, 17–20, 52e Absatz 2 und 54abis", "art": "54abis", "path": "", "fault": null}
+{"act": "VAG", "site": "30b", "text": "Artikel 30a", "art": "30a", "path": "", "fault": null}
+{"act": "VAG", "site": "30d/1", "text": "Artikel 10, 13, 15 Absatz 1 Buchstabe d, 17–20, 32–34, 36–39, 52e Absatz 2, 54abis, 57–59 und 62", "art": "10", "path": "", "fault": null}
+{"act": "VAG", "site": "30d/1", "text": "Artikel 10, 13, 15 Absatz 1 Buchstabe d, 17–20, 32–34, 36–39, 52e Absatz 2, 54abis, 57–59 und 62", "art": "13", "path": "", "fault": null}
+{"act": "VAG", "site": "30d/1", "text": "Artikel 10, 13, 15 Absatz 1 Buchstabe d, 17–20, 32–34, 36–39, 52e Absatz 2, 54abis, 57–59 und 62", "art": "15", "path": "1/d", "fault": null}
+{"act": "VAG", "site": "30d/1", "text": "Artikel 10, 13, 15 Absatz 1 Buchstabe d, 17–20, 32–34, 36–39, 52e Absatz 2, 54abis, 57–59 und 62", "art": "17", "path": "", "fault": null}
+{"act": "VAG", "site": "30d/1", "text": "Artikel 10, 13, 15 Absatz 1 Buchstabe d, 17–20, 32–34, 36–39, 52e Absatz 2, 54abis, 57–59 und 62", "art": "20", "path": "", "fault": null}
+{"act": "VAG", "site": "30d/1", "text": "Artikel 10, 13, 15 Absatz 1 Buchstabe d, 17–20, 32–34, 36–39, 52e Absatz 2, 54abis, 57–59 und 62", "art": "32", "path": "", "fault": null}
+{"act": "VAG", "site": "30d/1", "text": "Artikel 10, 13, 15 Absatz 1 Buchstabe d, 17–20, 32–34, 36–39, 52e Absatz 2, 54abis, 57–59 und 62", "art": "34", "path": "", "fault": null}
+{"act": "VAG", "site": "30d/1", "text": "Artikel 10, 13, 15 Absatz 1 Buchstabe d, 17–20, 32–34, 36–39, 52e Absatz 2, 54abis, 57–59 und 62", "art": "36", "path": "", "fault": null}
+{"act": "VAG", "site": "30d/1", "text": "Artikel 10, 13, 15 Absatz 1 Buchstabe d, 17–20, 32–34, 36–39, 52e Absatz 2, 54abis, 57–59 und 62", "art": "39", "path": "", "fault": null}
+{"act": "VAG", "site": "30d/1", "text": "Artikel 10, 13, 15 Absatz 1 Buchstabe d, 17–20, 32–34, 36–39, 52e Absatz 2, 54abis, 57–59 und 62", "art": "52e", "path": "2", "fault": null}
+{"act": "VAG", "site": "30d/1", "text": "Artikel 10, 13, 15 Absatz 1 Buchstabe d, 17–20, 32–34, 36–39, 52e Absatz 2, 54abis, 57–59 und 62", "art": "54abis", "path": "", "fault": null}
+{"act": "VAG", "site": "30d/1", "text": "Artikel 10, 13, 15 Absatz 1 Buchstabe d, 17–20, 32–34, 36–39, 52e Absatz 2, 54abis, 57–59 und 62", "art": "57", "path": "", "fault": null}
+{"act": "VAG", "site": "30d/1", "text": "Artikel 10, 13, 15 Absatz 1 Buchstabe d, 17–20, 32–34, 36–39, 52e Absatz 2, 54abis, 57–59 und 62", "art": "59", "path": "", "fault": null}
+{"act": "VAG", "site": "30d/1", "text": "Artikel 10, 13, 15 Absatz 1 Buchstabe d, 17–20, 32–34, 36–39, 52e Absatz 2, 54abis, 57–59 und 62", "art": "62", "path": "", "fault": null}
+{"act": "VAG", "site": "30f/4", "text": "Artikel 30e Absatz 1 Buchstabe c", "art": "30e", "path": "1/c", "fault": null}
+{"act": "VAG", "site": "31/2", "text": "Artikel 31a", "art": "31a", "path": "", "fault": null}
+{"act": "VAG", "site": "35/1", "text": "Artikel 10, 13, 15, 17–20, 32–34, 36–39, 52e Absatz 2, 54abis, 57–59 und 62", "art": "10", "path": "", "fault": null}
+{"act": "VAG", "site": "35/1", "text": "Artikel 10, 13, 15, 17–20, 32–34, 36–39, 52e Absatz 2, 54abis, 57–59 und 62", "art": "13", "path": "", "fault": null}
+{"act": "VAG", "site": "35/1", "text": "Artikel 10, 13, 15, 17–20, 32–34, 36–39, 52e Absatz 2, 54abis, 57–59 und 62", "art": "15", "path": "", "fault": null}
+{"act": "VAG", "site": "35/1", "text": "Artikel 10, 13, 15, 17–20, 32–34, 36–39, 52e Absatz 2, 54abis, 57–59 und 62", "art": "17", "path": "", "fault": null}
+{"act": "VAG", "site": "35/1", "text": "Artikel 10, 13, 15, 17–20, 32–34, 36–39, 52e Absatz 2, 54abis, 57–59 und 62", "art": "20", "path": "", "fault": null}
+{"act": "VAG", "site": "35/1", "text": "Artikel 10, 13, 15, 17–20, 32–34, 36–39, 52e Absatz 2, 54abis, 57–59 und 62", "art": "32", "path": "", "fault": null}
+{"act": "VAG", "site": "35/1", "text": "Artikel 10, 13, 15, 17–20, 32–34, 36–39, 52e Absatz 2, 54abis, 57–59 und 62", "art": "34", "path": "", "fault": null}
+{"act": "VAG", "site": "35/1", "text": "Artikel 10, 13, 15, 17–20, 32–34, 36–39, 52e Absatz 2, 54abis, 57–59 und 62", "art": "36", "path": "", "fault": null}
+{"act": "VAG", "site": "35/1", "text": "Artikel 10, 13, 15, 17–20, 32–34, 36–39, 52e Absatz 2, 54abis, 57–59 und 62", "art": "39", "path": "", "fault": null}
+{"act": "VAG", "site": "35/1", "text": "Artikel 10, 13, 15, 17–20, 32–34, 36–39, 52e Absatz 2, 54abis, 57–59 und 62", "art": "52e", "path": "2", "fault": null}
+{"act": "VAG", "site": "35/1", "text": "Artikel 10, 13, 15, 17–20, 32–34, 36–39, 52e Absatz 2, 54abis, 57–59 und 62", "art": "54abis", "path": "", "fault": null}
+{"act": "VAG", "site": "35/1", "text": "Artikel 10, 13, 15, 17–20, 32–34, 36–39, 52e Absatz 2, 54abis, 57–59 und 62", "art": "57", "path": "", "fault": null}
+{"act": "VAG", "site": "35/1", "text": "Artikel 10, 13, 15, 17–20, 32–34, 36–39, 52e Absatz 2, 54abis, 57–59 und 62", "art": "59", "path": "", "fault": null}
+{"act": "VAG", "site": "35/1", "text": "Artikel 10, 13, 15, 17–20, 32–34, 36–39, 52e Absatz 2, 54abis, 57–59 und 62", "art": "62", "path": "", "fault": null}
+{"act": "VAG", "site": "38/1", "text": "Artikel 33 Absatz 3", "art": "33", "path": "3", "fault": null}
+{"act": "VAG", "site": "38/2", "text": "Artikel 31a Absatz 2", "art": "31a", "path": "2", "fault": null}
+{"act": "VAG", "site": "38/2", "text": "Artikel 51", "art": "51", "path": "", "fault": null}
+{"act": "VAG", "site": "39k/1/b", "text": "Artikel 39j Absatz 1", "art": "39j", "path": "1", "fault": null}
+{"act": "VAG", "site": "39k/1/c", "text": "Artikel 39j Absatz 3 oder 4", "art": "39j", "path": "3", "fault": null}
+{"act": "VAG", "site": "39k/1/c", "text": "Artikel 39j Absatz 3 oder 4", "art": "39j", "path": "4", "fault": null}
+{"act": "VAG", "site": "41/1", "text": "Artikel 42", "art": "42", "path": "", "fault": null}
+{"act": "VAG", "site": "41/2/c", "text": "Artikel 43", "art": "43", "path": "", "fault": null}
+{"act": "VAG", "site": "41/3/a", "text": "Artikeln 86 und 87", "art": "86", "path": "", "fault": null}
+{"act": "VAG", "site": "41/3/a", "text": "Artikeln 86 und 87", "art": "87", "path": "", "fault": null}
+{"act": "VAG", "site": "51/2/g", "text": "Artikel 42", "art": "42", "path": "", "fault": null}
+{"act": "VAG", "site": "51/2/h", "text": "Artikel 18", "art": "18", "path": "", "fault": null}
+{"act": "VAG", "site": "51a/1/a", "text": "Artikel 51", "art": "51", "path": "", "fault": null}
+{"act": "VAG", "site": "51a/2", "text": "Artikel 18", "art": "18", "path": "", "fault": null}
+{"act": "VAG", "site": "51a/4", "text": "Artikel 9a", "art": "9a", "path": "", "fault": null}
+{"act": "VAG", "site": "51a/4", "text": "Artikel 9a", "art": "9a", "path": "", "fault": null}
+{"act": "VAG", "site": "51a/4/a", "text": "Artikel 9a", "art": "9a", "path": "", "fault": null}
+{"act": "VAG", "site": "51a/4/a", "text": "Artikel 9a", "art": "9a", "path": "", "fault": null}
+{"act": "VAG", "site": "51b/2", "text": "Artikel 52g", "art": "52g", "path": "", "fault": null}
+{"act": "VAG", "site": "52c/1", "text": "Artikel 52b Absatz 1 Buchstabe a", "art": "52b", "path": "1/a", "fault": null}
+{"act": "VAG", "site": "52c/4", "text": "Artikel 52b Absatz 1 Buchstabe a", "art": "52b", "path": "1/a", "fault": null}
+{"act": "VAG", "site": "52d/2/b", "text": "Artikel 51 Absatz 2 Buchstaben a, b, d, e und i", "art": "51", "path": "2/a", "fault": null}
+{"act": "VAG", "site": "52d/2/b", "text": "Artikel 51 Absatz 2 Buchstaben a, b, d, e und i", "art": "51", "path": "2/b", "fault": null}
+{"act": "VAG", "site": "52d/2/b", "text": "Artikel 51 Absatz 2 Buchstaben a, b, d, e und i", "art": "51", "path": "2/d", "fault": null}
+{"act": "VAG", "site": "52d/2/b", "text": "Artikel 51 Absatz 2 Buchstaben a, b, d, e und i", "art": "51", "path": "2/e", "fault": null}
+{"act": "VAG", "site": "52d/2/b", "text": "Artikel 51 Absatz 2 Buchstaben a, b, d, e und i", "art": "51", "path": "2/i", "fault": null}
+{"act": "VAG", "site": "52d/2/c", "text": "Artikel 17", "art": "17", "path": "", "fault": null}
+{"act": "VAG", "site": "52d/4/a", "text": "Artikel 9a", "art": "9a", "path": "", "fault": null}
+{"act": "VAG", "site": "52d/4/a", "text": "Artikel 9a", "art": "9a", "path": "", "fault": null}
+{"act": "VAG", "site": "52d/4/d", "text": "Artikel 17", "art": "17", "path": "", "fault": null}
+{"act": "VAG", "site": "52d/4/e", "text": "Artikel 17", "art": "17", "path": "", "fault": null}
+{"act": "VAG", "site": "52d/5", "text": "Artikel 21 Absatz 2", "art": "21", "path": "2", "fault": null}
+{"act": "VAG", "site": "52e/1", "text": "Art. 52d", "art": "52d", "path": "", "fault": null}
+{"act": "VAG", "site": "52f/3", "text": "Artikel 52b Absatz 1 Buchstabe a", "art": "52b", "path": "1/a", "fault": null}
+{"act": "VAG", "site": "52g/1", "text": "Artikeln 51a–52m", "art": "51a", "path": "", "fault": null}
+{"act": "VAG", "site": "52g/1", "text": "Artikeln 51a–52m", "art": "52m", "path": "", "fault": null}
+{"act": "VAG", "site": "52g/1/b", "text": "Artikel 51b", "art": "51b", "path": "", "fault": null}
+{"act": "VAG", "site": "52h/1", "text": "Artikeln 52a–52m", "art": "52a", "path": "", "fault": null}
+{"act": "VAG", "site": "52h/1", "text": "Artikeln 52a–52m", "art": "52m", "path": "", "fault": null}
+{"act": "VAG", "site": "52h/3", "text": "Artikel 52b", "art": "52b", "path": "", "fault": null}
+{"act": "VAG", "site": "52i/1", "text": "Artikeln 52d und 52e", "art": "52d", "path": "", "fault": null}
+{"act": "VAG", "site": "52i/1", "text": "Artikeln 52d und 52e", "art": "52e", "path": "", "fault": null}
+{"act": "VAG", "site": "52j/1/a", "text": "Artikel 52b", "art": "52b", "path": "", "fault": null}
+{"act": "VAG", "site": "52l/1", "text": "Artikel 52k Absatz 1", "art": "52k", "path": "1", "fault": null}
+{"act": "VAG", "site": "52m/4", "text": "Artikel 51 Absatz 2 Buchstaben a, b, d, e oder i", "art": "51", "path": "2/a", "fault": null}
+{"act": "VAG", "site": "52m/4", "text": "Artikel 51 Absatz 2 Buchstaben a, b, d, e oder i", "art": "51", "path": "2/b", "fault": null}
+{"act": "VAG", "site": "52m/4", "text": "Artikel 51 Absatz 2 Buchstaben a, b, d, e oder i", "art": "51", "path": "2/d", "fault": null}
+{"act": "VAG", "site": "52m/4", "text": "Artikel 51 Absatz 2 Buchstaben a, b, d, e oder i", "art": "51", "path": "2/e", "fault": null}
+{"act": "VAG", "site": "52m/4", "text": "Artikel 51 Absatz 2 Buchstaben a, b, d, e oder i", "art": "51", "path": "2/i", "fault": null}
+{"act": "VAG", "site": "53/1", "text": "Artikel 51a Absatz 1", "art": "51a", "path": "1", "fault": null}
+{"act": "VAG", "site": "54a/1", "text": "Artikel 17", "art": "17", "path": "", "fault": null}
+{"act": "VAG", "site": "54abis/1", "text": "Artikel 17", "art": "17", "path": "", "fault": null}
+{"act": "VAG", "site": "54ater", "text": "Artikel 9a", "art": "9a", "path": "", "fault": null}
+{"act": "VAG", "site": "54ater", "text": "Artikel 9a", "art": "9a", "path": "", "fault": null}
+{"act": "VAG", "site": "54ater", "text": "Artikel 9a", "art": "9a", "path": "", "fault": null}
+{"act": "VAG", "site": "54ater", "text": "Artikel 9a", "art": "9a", "path": "", "fault": null}
+{"act": "VAG", "site": "54bbis", "text": "Artikel 51 Absatz 2 Buchstaben a, b, d, e und i", "art": "51", "path": "2/a", "fault": null}
+{"act": "VAG", "site": "54bbis", "text": "Artikel 51 Absatz 2 Buchstaben a, b, d, e und i", "art": "51", "path": "2/b", "fault": null}
+{"act": "VAG", "site": "54bbis", "text": "Artikel 51 Absatz 2 Buchstaben a, b, d, e und i", "art": "51", "path": "2/d", "fault": null}
+{"act": "VAG", "site": "54bbis", "text": "Artikel 51 Absatz 2 Buchstaben a, b, d, e und i", "art": "51", "path": "2/e", "fault": null}
+{"act": "VAG", "site": "54bbis", "text": "Artikel 51 Absatz 2 Buchstaben a, b, d, e und i", "art": "51", "path": "2/i", "fault": null}
+{"act": "VAG", "site": "54e/1", "text": "Artikel 51a Absatz 1", "art": "51a", "path": "1", "fault": null}
+{"act": "VAG", "site": "54g", "text": "Artikel 51a Absatz 1", "art": "51a", "path": "1", "fault": null}
+{"act": "VAG", "site": "54h", "text": "Artikel 51a Absatz 1", "art": "51a", "path": "1", "fault": null}
+{"act": "VAG", "site": "54i/2/a", "text": "Artikel 17", "art": "17", "path": "", "fault": null}
+{"act": "VAG", "site": "60/3", "text": "Artikel 61 Absatz 2", "art": "61", "path": "2", "fault": null}
+{"act": "VAG", "site": "61/2", "text": "Artikel 51", "art": "51", "path": "", "fault": null}
+{"act": "VAG", "site": "67/4", "text": "Artikel 22a", "art": "22a", "path": "", "fault": null}
+{"act": "VAG", "site": "69/2", "text": "Artikel 9–9c", "art": "9", "path": "", "fault": null}
+{"act": "VAG", "site": "69/2", "text": "Artikel 9–9c", "art": "9c", "path": "", "fault": null}
+{"act": "VAG", "site": "70", "text": "Artikel 28", "art": "28", "path": "", "fault": null}
+{"act": "VAG", "site": "71bis/1", "text": "Artikel 4 Absatz 2 Buchstabe g", "art": "4", "path": "2/g", "fault": null}
+{"act": "VAG", "site": "71bis/2", "text": "Artikel 2a", "art": "2a", "path": "", "fault": null}
+{"act": "VAG", "site": "75/4", "text": "Artikel 22a", "art": "22a", "path": "", "fault": null}
+{"act": "VAG", "site": "77/2", "text": "Artikel 9–9c", "art": "9", "path": "", "fault": null}
+{"act": "VAG", "site": "77/2", "text": "Artikel 9–9c", "art": "9c", "path": "", "fault": null}
+{"act": "VAG", "site": "78", "text": "Artikel 28", "art": "28", "path": "", "fault": null}
+{"act": "VAG", "site": "79", "text": "Artikel 47", "art": "47", "path": "", "fault": null}
+{"act": "VAG", "site": "79bis/1", "text": "Artikel 4 Absatz 2 Buchstabe g", "art": "4", "path": "2/g", "fault": null}
+{"act": "VAG", "site": "79bis/2", "text": "Artikel 2a", "art": "2a", "path": "", "fault": null}
+{"act": "VAG", "site": "86/1/a", "text": "Artikel 2c Absätze 1 und 2", "art": "2c", "path": "1", "fault": null}
+{"act": "VAG", "site": "86/1/a", "text": "Artikel 2c Absätze 1 und 2", "art": "2c", "path": "2", "fault": null}
+{"act": "VAG", "site": "86/1/b", "text": "Artikel 21", "art": "21", "path": "", "fault": null}
+{"act": "VAG", "site": "86/1/c", "text": "Artikeln 14a Absatz 2, 45, 45a Absatz 2 und 45b", "art": "14a", "path": "2", "fault": null}
+{"act": "VAG", "site": "86/1/c", "text": "Artikeln 14a Absatz 2, 45, 45a Absatz 2 und 45b", "art": "45", "path": "", "fault": null}
+{"act": "VAG", "site": "86/1/c", "text": "Artikeln 14a Absatz 2, 45, 45a Absatz 2 und 45b", "art": "45a", "path": "2", "fault": null}
+{"act": "VAG", "site": "86/1/c", "text": "Artikeln 14a Absatz 2, 45, 45a Absatz 2 und 45b", "art": "45b", "path": "", "fault": null}
+{"act": "VAG", "site": "86/1bis", "text": "Artikel 31a Absatz 3", "art": "31a", "path": "3", "fault": null}
+{"act": "VAG", "site": "90/2", "text": "Artikel 25", "art": "25", "path": "", "fault": null}
+{"act": "VAG", "site": "90/3", "text": "Artikel 43 Absatz 1", "art": "43", "path": "1", "fault": null}
+{"act": "VAG", "site": "90/4", "text": "Artikeln 23, 28 und 44", "art": "23", "path": "", "fault": null}
+{"act": "VAG", "site": "90/4", "text": "Artikeln 23, 28 und 44", "art": "28", "path": "", "fault": null}
+{"act": "VAG", "site": "90/4", "text": "Artikeln 23, 28 und 44", "art": "44", "path": "", "fault": null}
+{"act": "VAG", "site": "90/5", "text": "Artikel 8", "art": "8", "path": "", "fault": null}
+{"act": "VAG", "site": "90a/1", "text": "Artikel 4 Absatz 2 Buchstabe k", "art": "4", "path": "2/k", "fault": null}
+{"act": "VAG", "site": "90a/2", "text": "Artikel 17 Absatz 2", "art": "17", "path": "2", "fault": null}
+{"act": "VAG", "site": "90a/3", "text": "Art. 39a–39k", "art": "39a", "path": "", "fault": null}
+{"act": "VAG", "site": "90a/3", "text": "Art. 39a–39k", "art": "39k", "path": "", "fault": null}
+{"act": "VAG", "site": "90a/4", "text": "Artikel 43", "art": "43", "path": "", "fault": null}
+{"act": "AVO", "site": "1c/a", "text": "Artikel 39", "art": "39", "path": "", "fault": null}
+{"act": "AVO", "site": "1c/b", "text": "Artikel 79 Absatz 2", "art": "79", "path": "2", "fault": null}
+{"act": "AVO", "site": "1g/1", "text": "Artikel 1f", "art": "1f", "path": "", "fault": null}
+{"act": "AVO", "site": "1g/1", "text": "Artikel 1f Buchstabe e", "art": "1f", "path": "e", "fault": null}
+{"act": "AVO", "site": "5b/2/a", "text": "Artikeln 96–98a", "art": "96", "path": "", "fault": null}
+{"act": "AVO", "site": "5b/2/a", "text": "Artikeln 96–98a", "art": "98a", "path": "", "fault": null}
+{"act": "AVO", "site": "5b/4", "text": "Artikel 5c", "art": "5c", "path": "", "fault": null}
+{"act": "AVO", "site": "10", "text": "Artikeln 7–9", "art": "7", "path": "", "fault": null}
+{"act": "AVO", "site": "10", "text": "Artikeln 7–9", "art": "9", "path": "", "fault": null}
+{"act": "AVO", "site": "17/1/b", "text": "Art. 19", "art": "19", "path": "", "fault": null}
+{"act": "AVO", "site": "18/1", "text": "Artikel 17", "art": "17", "path": "", "fault": null}
+{"act": "AVO", "site": "22/1", "text": "Artikel 36", "art": "36", "path": "", "fault": null}
+{"act": "AVO", "site": "23", "text": "Artikel 21", "art": "21", "path": "", "fault": null}
+{"act": "AVO", "site": "24/1", "text": "Artikel 26 Absatz 1", "art": "26", "path": "1", "fault": null}
+{"act": "AVO", "site": "30/1", "text": "Artikel 22", "art": "22", "path": "", "fault": null}
+{"act": "AVO", "site": "31/4", "text": "Artikel 28", "art": "28", "path": "", "fault": null}
+{"act": "AVO", "site": "32/2/b", "text": "Artikel 34 Absatz 5", "art": "34", "path": "5", "fault": null}
+{"act": "AVO", "site": "32/3", "text": "Artikel 37", "art": "37", "path": "", "fault": null}
+{"act": "AVO", "site": "32/5", "text": "Artikel 37", "art": "37", "path": "", "fault": null}
+{"act": "AVO", "site": "34/3/b", "text": "Artikel 37 Absatz 1 Buchstaben d und e", "art": "37", "path": "1/d", "fault": null}
+{"act": "AVO", "site": "34/3/b", "text": "Artikel 37 Absatz 1 Buchstaben d und e", "art": "37", "path": "1/e", "fault": null}
+{"act": "AVO", "site": "34/4", "text": "Artikel 48 Absatz 3", "art": "48", "path": "3", "fault": null}
+{"act": "AVO", "site": "35/1", "text": "Art. 36", "art": "36", "path": "", "fault": null}
+{"act": "AVO", "site": "38/1", "text": "Artikel 37", "art": "37", "path": "", "fault": null}
+{"act": "AVO", "site": "38/2", "text": "Artikel 37", "art": "37", "path": "", "fault": null}
+{"act": "AVO", "site": "40/3", "text": "Artikel 37 und 38", "art": "37", "path": "", "fault": null}
+{"act": "AVO", "site": "40/3", "text": "Artikel 37 und 38", "art": "38", "path": "", "fault": null}
+{"act": "AVO", "site": "40/5", "text": "Artikel 37 und 38", "art": "37", "path": "", "fault": null}
+{"act": "AVO", "site": "40/5", "text": "Artikel 37 und 38", "art": "38", "path": "", "fault": null}
+{"act": "AVO", "site": "48/3", "text": "Art. 51", "art": "51", "path": "", "fault": null}
+{"act": "AVO", "site": "56/1/a", "text": "Artikel 55 Buchstaben a und b", "art": "55", "path": "a", "fault": null}
+{"act": "AVO", "site": "56/1/a", "text": "Artikel 55 Buchstaben a und b", "art": "55", "path": "b", "fault": null}
+{"act": "AVO", "site": "58/1", "text": "Artikel 55 Buchstabe a", "art": "55", "path": "a", "fault": null}
+{"act": "AVO", "site": "58/2", "text": "Artikel 55 Buchstaben b und c", "art": "55", "path": "b", "fault": null}
+{"act": "AVO", "site": "58/2", "text": "Artikel 55 Buchstaben b und c", "art": "55", "path": "c", "fault": null}
+{"act": "AVO", "site": "68/1/a", "text": "Artikel 69", "art": "69", "path": "", "fault": null}
+{"act": "AVO", "site": "74/1", "text": "Art. 79", "art": "79", "path": "", "fault": null}
+{"act": "AVO", "site": "76/1", "text": "Artikel 69a", "art": "69a", "path": "", "fault": null}
+{"act": "AVO", "site": "78/1/b", "text": "Artikel 76", "art": "76", "path": "", "fault": null}
+{"act": "AVO", "site": "81", "text": "Artikel 69a Absatz 2 Buchstaben a und b", "art": "69a", "path": "2/a", "fault": null}
+{"act": "AVO", "site": "81", "text": "Artikel 69a Absatz 2 Buchstaben a und b", "art": "69a", "path": "2/b", "fault": null}
+{"act": "AVO", "site": "83/1", "text": "Artikel 79 Absatz 2", "art": "79", "path": "2", "fault": null}
+{"act": "AVO", "site": "83/2", "text": "Artikel 69a Absatz 1 Buchstaben c und e–g", "art": "69a", "path": "1/c", "fault": null}
+{"act": "AVO", "site": "83/2", "text": "Artikel 69a Absatz 1 Buchstaben c und e–g", "art": "69a", "path": "1/e", "fault": null}
+{"act": "AVO", "site": "83/2", "text": "Artikel 69a Absatz 1 Buchstaben c und e–g", "art": "69a", "path": "1/g", "fault": null}
+{"act": "AVO", "site": "83/3", "text": "Artikel 79 Absatz 1", "art": "79", "path": "1", "fault": null}
+{"act": "AVO", "site": "83/3", "text": "Artikel 79 Absatz 2", "art": "79", "path": "2", "fault": null}
+{"act": "AVO", "site": "83/4", "text": "Artikel 69a Absatz 2", "art": "69a", "path": "2", "fault": null}
+{"act": "AVO", "site": "84/2", "text": "Artikel 91 Absatz 3", "art": "91", "path": "3", "fault": null}
+{"act": "AVO", "site": "87/2", "text": "Artikel 69a", "art": "69a", "path": "", "fault": null}
+{"act": "AVO", "site": "91a", "text": "Artikel 93", "art": "93", "path": "", "fault": null}
+{"act": "AVO", "site": "93/4", "text": "Artikel 88", "art": "88", "path": "", "fault": null}
+{"act": "AVO", "site": "93/4", "text": "Artikel 88", "art": "88", "path": "", "fault": null}
+{"act": "AVO", "site": "110/1", "text": "Artikel 89", "art": "89", "path": "", "fault": null}
+{"act": "AVO", "site": "110/2", "text": "Artikel 111b Absatz 1", "art": "111b", "path": "1", "fault": null}
+{"act": "AVO", "site": "111/3", "text": "Artikel 110 Absatz 6", "art": "110", "path": "6", "fault": null}
+{"act": "AVO", "site": "119a/1", "text": "Artikel 14c Absatz 4", "art": "14c", "path": "4", "fault": null}
+{"act": "AVO", "site": "121a", "text": "Artikel 121", "art": "121", "path": "", "fault": null}
+{"act": "AVO", "site": "121b/1", "text": "Artikeln 121 und 121a", "art": "121", "path": "", "fault": null}
+{"act": "AVO", "site": "121b/1", "text": "Artikeln 121 und 121a", "art": "121a", "path": "", "fault": null}
+{"act": "AVO", "site": "129d/1", "text": "Artikel 14c Absatz 4", "art": "14c", "path": "4", "fault": null}
+{"act": "AVO", "site": "129l/2", "text": "Artikel 129d", "art": "129d", "path": "", "fault": null}
+{"act": "AVO", "site": "129o", "text": "Artikel 14c Absatz 4", "art": "14c", "path": "4", "fault": null}
+{"act": "AVO", "site": "134/2/c", "text": "Artikel 135", "art": "135", "path": "", "fault": null}
+{"act": "AVO", "site": "141/2", "text": "Artikel 152 Absatz 3", "art": "152", "path": "3", "fault": null}
+{"act": "AVO", "site": "146/1", "text": "Artikeln 143–145", "art": "143", "path": "", "fault": null}
+{"act": "AVO", "site": "146/1", "text": "Artikeln 143–145", "art": "145", "path": "", "fault": null}
+{"act": "AVO", "site": "146/2", "text": "Artikel 143", "art": "143", "path": "", "fault": null}
+{"act": "AVO", "site": "146/3", "text": "Artikeln 144 und 145", "art": "144", "path": "", "fault": null}
+{"act": "AVO", "site": "146/3", "text": "Artikeln 144 und 145", "art": "145", "path": "", "fault": null}
+{"act": "AVO", "site": "146/5", "text": "Artikel 152 Absatz 3 und 153 Absatz 1", "art": "152", "path": "3", "fault": null}
+{"act": "AVO", "site": "146/5", "text": "Artikel 152 Absatz 3 und 153 Absatz 1", "art": "153", "path": "1", "fault": null}
+{"act": "AVO", "site": "147/1", "text": "Artikeln 143–145", "art": "143", "path": "", "fault": null}
+{"act": "AVO", "site": "147/1", "text": "Artikeln 143–145", "art": "145", "path": "", "fault": null}
+{"act": "AVO", "site": "151/2", "text": "Artikel 150 Buchstabe c", "art": "150", "path": "c", "fault": null}
+{"act": "AVO", "site": "154a/3", "text": "Artikel 155 Absatz 1", "art": "155", "path": "1", "fault": null}
+{"act": "AVO", "site": "157", "text": "Artikel 123", "art": "123", "path": "", "fault": null}
+{"act": "AVO", "site": "159", "text": "Artikel 131", "art": "131", "path": "", "fault": null}
+{"act": "AVO", "site": "162", "text": "Artikel 163–170", "art": "163", "path": "", "fault": null}
+{"act": "AVO", "site": "162", "text": "Artikel 163–170", "art": "170", "path": "", "fault": null}
+{"act": "AVO", "site": "179/2", "text": "Artikel 176", "art": "176", "path": "", "fault": null}
+{"act": "AVO", "site": "180/1", "text": "Artikel 172", "art": "172", "path": "", "fault": null}
+{"act": "AVO", "site": "180/3", "text": "Artikel 181", "art": "181", "path": "", "fault": null}
+{"act": "AVO", "site": "182c/2", "text": "Artikel 14c", "art": "14c", "path": "", "fault": null}
+{"act": "AVO", "site": "185/3", "text": "Artikel 189 Absatz 1", "art": "189", "path": "1", "fault": null}
+{"act": "AVO", "site": "185/4", "text": "Artikel 189 Absatz 7", "art": "189", "path": "7", "fault": null}
+{"act": "AVO", "site": "186/2", "text": "Artikel 183 Buchstabe c", "art": "183", "path": "c", "fault": null}
+{"act": "AVO", "site": "190b/2", "text": "Artikel 183 Buchstabe c", "art": "183", "path": "c", "fault": null}
+{"act": "AVO", "site": "190f", "text": "Artikel 190e", "art": "190e", "path": "", "fault": null}
+{"act": "AVO", "site": "193/1/c", "text": "Artikel 37 Absatz 2 Buchstabe d", "art": "37", "path": "2/d", "fault": "noSubdivision"}
+{"act": "AVO", "site": "195/1", "text": "Artikel 96, 96a, 98 und 98a", "art": "96", "path": "", "fault": null}
+{"act": "AVO", "site": "195/1", "text": "Artikel 96, 96a, 98 und 98a", "art": "96a", "path": "", "fault": null}
+{"act": "AVO", "site": "195/1", "text": "Artikel 96, 96a, 98 und 98a", "art": "98", "path": "", "fault": null}
+{"act": "AVO", "site": "195/1", "text": "Artikel 96, 96a, 98 und 98a", "art": "98a", "path": "", "fault": null}
+{"act": "AVO", "site": "196/2", "text": "Artikel 97", "art": "97", "path": "", "fault": null}
+{"act": "AVO", "site": "198/1", "text": "Artikeln 21–53b", "art": "21", "path": "", "fault": null}
+{"act": "AVO", "site": "198/1", "text": "Artikeln 21–53b", "art": "53b", "path": "", "fault": null}
+{"act": "AVO", "site": "198d/1/a", "text": "Artikel 37", "art": "37", "path": "", "fault": null}
+{"act": "AVO", "site": "198d/1/c", "text": "Artikel 37 Absatz 1 Buchstabe c", "art": "37", "path": "1/c", "fault": null}
+{"act": "AVO", "site": "198d/3", "text": "Artikel 37 Absatz 4", "art": "37", "path": "4", "fault": null}
+{"act": "AVO", "site": "203a", "text": "Artikel 111a", "art": "111a", "path": "", "fault": null}
+{"act": "AVO", "site": "204", "text": "Artikel 191–203a", "art": "191", "path": "", "fault": null}
+{"act": "AVO", "site": "204", "text": "Artikel 191–203a", "art": "203a", "path": "", "fault": null}
+{"act": "AVO", "site": "216/3", "text": "Artikel 37 Absatz 2 Buchstabe c", "art": "37", "path": "2/c", "fault": "noSubdivision"}
+{"act": "AVO", "site": "216/4", "text": "Art. 41–46", "art": "41", "path": "", "fault": null}
+{"act": "AVO", "site": "216/4", "text": "Art. 41–46", "art": "46", "path": "", "fault": null}
+{"act": "AVO", "site": "216/4", "text": "Art. 47–50", "art": "47", "path": "", "fault": null}
+{"act": "AVO", "site": "216/4", "text": "Art. 47–50", "art": "50", "path": "", "fault": null}
+{"act": "AVO", "site": "216/6", "text": "Artikel 130 Buchstabe e", "art": "130", "path": "e", "fault": null}
+{"act": "AVO", "site": "216/6", "text": "Artikel 130", "art": "130", "path": "", "fault": null}
+{"act": "AVO", "site": "216/16", "text": "Artikel 175 und 176 Absatz 2", "art": "175", "path": "", "fault": null}
+{"act": "AVO", "site": "216/16", "text": "Artikel 175 und 176 Absatz 2", "art": "176", "path": "2", "fault": null}
+{"act": "AVO", "site": "216b/1", "text": "Artikel 13 Absatz 1", "art": "13", "path": "1", "fault": null}
+{"act": "AVO", "site": "216b/1", "text": "Artikel 13 Absatz 3", "art": "13", "path": "3", "fault": null}
+{"act": "AVO", "site": "216b/3", "text": "Artikel 111a", "art": "111a", "path": "", "fault": null}
+{"act": "AVO", "site": "216b/3", "text": "Artikel 111b", "art": "111b", "path": "", "fault": null}
+{"act": "AVO", "site": "216c/1", "text": "Artikel 37", "art": "37", "path": "", "fault": null}
+{"act": "AVO", "site": "216c/2", "text": "Artikel 31 Absatz 5", "art": "31", "path": "5", "fault": null}
+{"act": "AVO", "site": "216c/3", "text": "Artikel 79 Absatz 2", "art": "79", "path": "2", "fault": null}
+{"act": "AVO", "site": "216c/3/a", "text": "Artikel 76", "art": "76", "path": "", "fault": null}
+{"act": "AVO", "site": "216c/3/c", "text": "Artikel 79 Absatz 1", "art": "79", "path": "1", "fault": null}
+{"act": "AVO", "site": "216c/5", "text": "Artikel 184", "art": "184", "path": "", "fault": null}
+{"act": "AVO", "site": "216c/6", "text": "Artikel 186 Absätze 1 und 2", "art": "186", "path": "1", "fault": null}
+{"act": "AVO", "site": "216c/6", "text": "Artikel 186 Absätze 1 und 2", "art": "186", "path": "2", "fault": null}
+{"act": "AVO", "site": "216c/6", "text": "Artikel 186 Absätze 1 und 2", "art": "186", "path": "1", "fault": null}
+{"act": "AVO", "site": "216c/6", "text": "Artikel 186 Absätze 1 und 2", "art": "186", "path": "2", "fault": null}
+{"act": "AVO", "site": "216c/7", "text": "Artikel 190", "art": "190", "path": "", "fault": null}
+{"act": "AVO", "site": "216c/8", "text": "Art. 129a", "art": "129a", "path": "", "fault": null}
+{"act": "AVO", "site": "216c/8", "text": "Art. 129b", "art": "129b", "path": "", "fault": null}

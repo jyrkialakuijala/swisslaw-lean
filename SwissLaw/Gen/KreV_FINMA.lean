@@ -234,6 +234,7 @@ def refs : List Ref := [
   { site := "70", text := "Artikel 68 Absatz 1 Buchstaben a–e", art := "68", path := "1/a", artIdx := 67, subIdx := some 1 },
   { site := "70", text := "Artikel 68 Absatz 1 Buchstaben a–e", art := "68", path := "1/e", artIdx := 67, subIdx := some 5 },
   { site := "78", text := "Artikel 85", art := "85", path := "", artIdx := 84, subIdx := none },
+  { site := "84/1", text := "Art. 41", art := "41", path := "", artIdx := 40, subIdx := none },
   { site := "84/4", text := "Artikeln 102 und 103", art := "102", path := "", artIdx := 101, subIdx := none },
   { site := "84/4", text := "Artikeln 102 und 103", art := "103", path := "", artIdx := 102, subIdx := none },
   { site := "85/1/a", text := "Artikel 78", art := "78", path := "", artIdx := 77, subIdx := none },
@@ -286,6 +287,8 @@ def refs : List Ref := [
   { site := "153/1", text := "Artikel 144", art := "144", path := "", artIdx := 143, subIdx := none },
   { site := "153/4/a", text := "Artikel 150 Absatz 1", art := "150", path := "1", artIdx := 149, subIdx := some 0 },
   { site := "153/4/b", text := "Artikel 150 Absatz 3", art := "150", path := "3", artIdx := 149, subIdx := some 14 },
+  { site := "155/1/b", text := "Artikel 150 Absätze 1–3", art := "150", path := "1", artIdx := 149, subIdx := some 0 },
+  { site := "155/1/b", text := "Artikel 150 Absätze 1–3", art := "150", path := "3", artIdx := 149, subIdx := some 14 },
   { site := "155/3", text := "Artikel 156", art := "156", path := "", artIdx := 155, subIdx := none }
 ]
 

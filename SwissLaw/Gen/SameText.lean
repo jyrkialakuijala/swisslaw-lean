@@ -19,10 +19,11 @@ structure Group where
   deriving Repr, DecidableEq
 
 def groups : List Group := [
+  ⟨"dc4be7255e", ["BankG", "FINIG", "FINMAG", "FinfraG", "KAG", "VAG"], ["BankG 46/2", "BankG 47/2", "FINIG 69/3", "FINMAG 44/2", "FINMAG 45/2", "FINMAG 46/2", "FINMAG 47/2", "FinfraG 147/3", "KAG 148/2", "VAG 87/2"]⟩,
   ⟨"0db1866471", ["AOV", "BankV", "FIDLEV", "FINIV", "FinfraV"], ["AOV 2/2/d", "BankV 8/1/a/2", "FIDLEV 34/2/b", "FINIV 13/1/a/2", "FinfraV 10/1/a/2"]⟩,
   ⟨"d395c3f50d", ["BankG", "FIDLEG", "FINIG", "FinfraG", "KAG"], ["BankG 49/1", "FIDLEG 90/1", "FIDLEG 91", "FINIG 70", "FINIG 71", "FinfraG 148", "FinfraG 149", "FinfraG 153/1", "KAG 149/1"]⟩,
-  ⟨"dc4be7255e", ["BankG", "FINIG", "FINMAG", "FinfraG", "KAG"], ["BankG 46/2", "BankG 47/2", "FINIG 69/3", "FINMAG 44/2", "FINMAG 45/2", "FINMAG 46/2", "FINMAG 47/2", "FinfraG 147/3", "KAG 148/2"]⟩,
-  ⟨"6017292d70", ["BankG", "FINIG", "FINMAG", "FinfraG"], ["BankG 46/1", "BankG 47/1", "FINIG 69/1", "FINMAG 47/1", "FinfraG 147/1"]⟩,
+  ⟨"6017292d70", ["BankG", "FINIG", "FINMAG", "FinfraG", "VAG"], ["BankG 46/1", "BankG 47/1", "FINIG 69/1", "FINMAG 47/1", "FinfraG 147/1", "VAG 87/1"]⟩,
+  ⟨"4b520a8841", ["FIDLEG", "FinfraG", "StGB", "VAG"], ["FIDLEG 89", "FinfraG 150", "StGB 325ter/1", "VAG 86/1"]⟩,
   ⟨"e4d4c650ce", ["BankG", "FINIG", "FinfraG"], ["BankG 2bis/1/b", "FINIG 4/1/b", "FinfraG 3/1/b"]⟩,
   ⟨"2b2e85628c", ["BankG", "FINIG", "FinfraG"], ["BankG 2bis/2", "FINIG 4/2", "FinfraG 3/2"]⟩,
   ⟨"001459e4be", ["BankG", "FINIG", "FinfraG"], ["BankG 2bis/3", "FINIG 4/3", "FinfraG 3/3"]⟩,
@@ -30,6 +31,8 @@ def groups : List Group := [
   ⟨"cadcea2d2a", ["BankG", "FINIG", "FinfraG"], ["BankG 47/1bis", "FINIG 69/2", "FinfraG 147/2"]⟩,
   ⟨"a4225f687b", ["BankG", "FINIG", "FinfraG"], ["BankG 47/4", "FINIG 69/4", "FinfraG 147/4"]⟩,
   ⟨"5ad5a79ccf", ["BankG", "FINIG", "FinfraG"], ["BankG 47/5", "FINIG 69/5", "FinfraG 147/5"]⟩,
+  ⟨"5c9368754a", ["BankG", "KAG", "VAG"], ["BankG 35/1/b", "KAG 138a/1/b", "VAG 54b/1/b"]⟩,
+  ⟨"84ee5ae91e", ["BankG", "KAG", "VAG"], ["BankG 37e/3", "KAG 138b/3", "VAG 54c/3"]⟩,
   ⟨"b243f10e11", ["BankV", "FIDLEV", "FinfraV"], ["BankV 8/1/a/1", "FIDLEV 34/2/a", "FinfraV 10/1/a/1"]⟩,
   ⟨"a3fbef8cd7", ["BankV", "FINIV", "FinfraV"], ["BankV 20/1/a", "FINIV 18/1/a", "FinfraV 16/1/a"]⟩,
   ⟨"615fd1d3e3", ["BankV", "FINIV", "FinfraV"], ["BankV 20/1/c", "FINIV 18/1/c", "FinfraV 16/1/c"]⟩,
@@ -37,7 +40,6 @@ def groups : List Group := [
   ⟨"35d5906a6b", ["BankV", "FINIV", "FinfraV"], ["BankV 8/1/b/3", "FINIV 13/1/b/3", "FinfraV 10/1/b/3"]⟩,
   ⟨"a44bf9b504", ["BankV", "FINIV", "FinfraV"], ["BankV 8/1/b/4", "FINIV 13/1/b/4", "FinfraV 10/1/b/4"]⟩,
   ⟨"fa2067c7bb", ["ERV", "FINIV", "KKV"], ["ERV 32/1/a", "FINIV 30/a", "FINIV 46/a", "FINIV 61/a", "FINIV 70a/4/a", "KKV 23/a"]⟩,
-  ⟨"4b520a8841", ["FIDLEG", "FinfraG", "StGB"], ["FIDLEG 89", "FinfraG 150", "StGB 325ter/1"]⟩,
   ⟨"d36fb741e7", ["FINIV", "FinfraG", "FinfraV"], ["FINIV 75/5", "FinfraG 104/5", "FinfraV 37/5"]⟩,
   ⟨"dbc7921467", ["ABV-FINMA", "FINIG"], ["ABV-FINMA 14/b", "FINIG 59/1/b"]⟩,
   ⟨"22acd10c1d", ["AOV", "GwV"], ["AOV 13/2/a", "GwV 22a/2/a"]⟩,
@@ -45,12 +47,31 @@ def groups : List Group := [
   ⟨"1ac2bc5ad5", ["AOV", "GwV"], ["AOV 15/1/b", "GwV 22d/1/b"]⟩,
   ⟨"843eb4b78d", ["AOV", "GwV"], ["AOV 15/1/c", "GwV 22d/1/c"]⟩,
   ⟨"79f01dc24d", ["AOV", "GwV"], ["AOV 15/2", "GwV 22d/2"]⟩,
+  ⟨"3c5a9c9ac1", ["AVO", "FIDLEV"], ["AVO 129e/2", "FIDLEV 58/2", "FIDLEV 88/2"]⟩,
+  ⟨"2f5f10f11e", ["AVO", "FIDLEV"], ["AVO 129g/1", "FIDLEV 84/1"]⟩,
+  ⟨"8bd6c9055d", ["AVO", "KKV"], ["AVO 111n/3/c", "KKV 115/2/b"]⟩,
+  ⟨"839f96470d", ["AVO", "VAG"], ["AVO 5c/2", "VAG 15/3"]⟩,
   ⟨"31586bbb5a", ["BankG", "FINIG"], ["BankG 23bis/2", "FINIG 64/2"]⟩,
   ⟨"0d83e6f869", ["BankG", "FinfraG"], ["BankG 49/2", "FinfraG 152a/2", "FinfraG 153/2"]⟩,
-  ⟨"5c9368754a", ["BankG", "KAG"], ["BankG 35/1/b", "KAG 138a/1/b"]⟩,
-  ⟨"84ee5ae91e", ["BankG", "KAG"], ["BankG 37e/3", "KAG 138b/3"]⟩,
   ⟨"dbe887fc38", ["BankG", "KAG"], ["BankG 46/1/b", "KAG 148/1/e"]⟩,
   ⟨"bfc13a1eb3", ["BankG", "OR"], ["BankG 13/2/b", "OR 653b/2/2"]⟩,
+  ⟨"1bcfcbf780", ["BankG", "VAG"], ["BankG 1b/3/a", "VAG 30e/3/a"]⟩,
+  ⟨"bce9064f84", ["BankG", "VAG"], ["BankG 1b/3/b", "VAG 30e/3/b"]⟩,
+  ⟨"b4a1457e7b", ["BankG", "VAG"], ["BankG 1b/3/d", "VAG 30e/3/d"]⟩,
+  ⟨"37b29e4768", ["BankG", "VAG"], ["BankG 27/1/a", "VAG 51b/1/a"]⟩,
+  ⟨"15c5e607ac", ["BankG", "VAG"], ["BankG 28/2", "VAG 52a/2"]⟩,
+  ⟨"76be5f986e", ["BankG", "VAG"], ["BankG 30a/1/a", "VAG 52g/1/a"]⟩,
+  ⟨"968ce0fb4d", ["BankG", "VAG"], ["BankG 30a/4", "VAG 52g/5"]⟩,
+  ⟨"0df152447b", ["BankG", "VAG"], ["BankG 30a/5", "VAG 52g/6"]⟩,
+  ⟨"0ed55cb74c", ["BankG", "VAG"], ["BankG 30b/7", "VAG 52d/4"]⟩,
+  ⟨"69e126df19", ["BankG", "VAG"], ["BankG 32/3bis", "VAG 52m/5"]⟩,
+  ⟨"c8ba019dd1", ["BankG", "VAG"], ["BankG 35/1/a", "VAG 54b/1/a"]⟩,
+  ⟨"42c1e5bc1b", ["BankG", "VAG"], ["BankG 37e/2", "VAG 54c/2"]⟩,
+  ⟨"99384c08e5", ["BankG", "VAG"], ["BankG 37gbis/1", "VAG 54d/1"]⟩,
+  ⟨"6570058945", ["BankG", "VAG"], ["BankG 37gbis/2", "VAG 54d/2"]⟩,
+  ⟨"cd38e428b9", ["BankG", "VAG"], ["BankG 37gquater/1", "VAG 54f/1"]⟩,
+  ⟨"2b2cf319b8", ["BankG", "VAG"], ["BankG 37gter/1/c", "VAG 54e/1/c"]⟩,
+  ⟨"b51fd85a85", ["BankG", "VAG"], ["BankG 37gter/3", "VAG 54e/3"]⟩,
   ⟨"7eb0e4032f", ["BankV", "FIDLEG"], ["BankV 14g/2", "FIDLEG 25/2"]⟩,
   ⟨"ba3a03f800", ["BankV", "FINIG"], ["BankV 8a/2", "FINIG 8/2"]⟩,
   ⟨"977a9072ce", ["BankV", "FINIV"], ["BankV 7b/b", "FINIV 82/1/b"]⟩,
@@ -71,12 +92,17 @@ def groups : List Group := [
   ⟨"ebdb0a1f00", ["ERV", "LiqV"], ["ERV 151/1", "LiqV 33/1"]⟩,
   ⟨"a2d6a58f8b", ["FIDLEG", "FINIG"], ["FIDLEG 2/2/e", "FINIG 2/2/i"]⟩,
   ⟨"852e5d6a92", ["FIDLEG", "FinfraG"], ["FIDLEG 3/b", "FinfraG 2/b"]⟩,
+  ⟨"b07c6c7c11", ["FIDLEG", "VAG"], ["FIDLEG 29/1/b", "VAG 41/2/d"]⟩,
+  ⟨"560495d666", ["FIDLEG", "VAG"], ["FIDLEG 59/2", "VAG 39b/2"]⟩,
+  ⟨"c98998d5cb", ["FIDLEG", "VAG"], ["FIDLEG 61/2", "VAG 39d/2"]⟩,
+  ⟨"07da304ce6", ["FIDLEG", "VAG"], ["FIDLEG 63", "VAG 39f"]⟩,
   ⟨"2ffb508626", ["FINIG", "FINIV"], ["FINIG 73", "FINIV 91"]⟩,
   ⟨"d86d42b7f3", ["FINIG", "FinfraG"], ["FINIG 15/a", "FinfraG 17/a"]⟩,
   ⟨"8045a2abd4", ["FINIG", "FinfraG"], ["FINIG 15/b", "FinfraG 17/b"]⟩,
   ⟨"bf3b7793be", ["FINIG", "FinfraG"], ["FINIG 49/1/c", "FinfraG 15/2/c"]⟩,
   ⟨"0d4e58a2ac", ["FINIG", "FinfraG"], ["FINIG 69/1/c", "FinfraG 147/1/c"]⟩,
   ⟨"534823343d", ["FINIG", "FinfraG"], ["FINIG 74/4", "FinfraG 159/3"]⟩,
+  ⟨"dde08191d2", ["FINIG", "VAG"], ["FINIG 38/1/c", "VAG 30f/3/c"]⟩,
   ⟨"6cf5c758e5", ["FINIV", "FinfraV"], ["FINIV 75/1/a", "FinfraV 37/1/a"]⟩,
   ⟨"8a6091b793", ["FINIV", "FinfraV"], ["FINIV 75/4", "FinfraV 37/4"]⟩,
   ⟨"0e93eb51bf", ["FINIV", "FinfraV"], ["FINIV 75/4/a/1", "FinfraV 37/4/a/1"]⟩,
@@ -98,6 +124,10 @@ def groups : List Group := [
   ⟨"67b4236d02", ["HBEV-FINMA", "MarV-FINMA"], ["HBEV-FINMA 7/3/b", "MarV-FINMA 3/2/b"]⟩,
   ⟨"22882739fd", ["HBEV-FINMA", "MarV-FINMA"], ["HBEV-FINMA 7/3/c", "MarV-FINMA 3/2/c"]⟩,
   ⟨"06542c511a", ["KAG", "OR"], ["KAG 147/2", "OR 760/2", "OR 919/2"]⟩,
+  ⟨"9274c807dc", ["KAG", "VAG"], ["KAG 138/1", "VAG 54/1"]⟩,
+  ⟨"e5c90378de", ["KAG", "VAG"], ["KAG 138a/1", "VAG 54b/1"]⟩,
+  ⟨"f1e70469cd", ["KAG", "VAG"], ["KAG 138a/3", "VAG 54b/2"]⟩,
+  ⟨"4a1b474f21", ["KAG", "VAG"], ["KAG 153", "VAG 89"]⟩,
   ⟨"6c9c5d8ae9", ["KKV", "KKV-FINMA"], ["KKV 137/1", "KKV-FINMA 111/1"]⟩,
   ⟨"a192f99eaa", ["KreV-FINMA", "LROV-FINMA"], ["KreV-FINMA 2/a", "LROV-FINMA 2/a"]⟩,
   ⟨"0bc36476ef", ["KreV-FINMA", "LROV-FINMA"], ["KreV-FINMA 2/b", "LROV-FINMA 2/b"]⟩,
@@ -109,10 +139,10 @@ def groups : List Group := [
   ⟨"a6f162ded6", ["StGB", "VStrR"], ["StGB 349f/4/b", "VStrR 18b/b"]⟩
 ]
 
-theorem groups_count : groups.length = 88 := by decide +kernel
+theorem groups_count : groups.length = 118 := by decide +kernel
 
 /-- Every group spans two or more acts, and no site stands in two groups. -/
 theorem well_formed : groups.all (fun gr => gr.acts.length ≥ 2) = true ∧
-    ((groups.map (·.sites)).flatten.eraseDups).length = 220 := by decide +kernel
+    ((groups.map (·.sites)).flatten.eraseDups).length = 286 := by decide +kernel
 
 end SwissLaw.Gen.SameText

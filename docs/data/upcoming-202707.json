@@ -127,17 +127,17 @@
  "quotesChanged": [],
  "tasks": {
   "now": {
-   "clauses": 156,
-   "namedByOrdinance": 97,
-   "circularOnly": 9,
-   "wholeActOnly": 23,
+   "clauses": 202,
+   "namedByOrdinance": 128,
+   "circularOnly": 15,
+   "wholeActOnly": 32,
    "neither": 27
   },
   "then": {
-   "clauses": 156,
-   "namedByOrdinance": 97,
-   "circularOnly": 9,
-   "wholeActOnly": 23,
+   "clauses": 202,
+   "namedByOrdinance": 128,
+   "circularOnly": 15,
+   "wholeActOnly": 32,
    "neither": 27
   },
   "moves": []

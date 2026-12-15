@@ -46,3 +46,5 @@ import SwissLaw.Gen.SaldoV_ESTV
 import SwissLaw.Gen.OR
 import SwissLaw.Gen.SchKG
 import SwissLaw.Gen.VStrR
+import SwissLaw.Gen.VAG
+import SwissLaw.Gen.AVO

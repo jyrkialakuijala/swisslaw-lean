@@ -3716,93 +3716,1330 @@
 "by": [],
 "circulars": [],
 "wholeAct": []
+},
+{
+"act": "VAG",
+"site": "15/2",
+"kind": "rules",
+"heading": "Allgemein",
+"sentence": "Die FINMA legt den Bruchteil am inländischen Geschäftsvolumen nach Absatz 1 Buchstabe e fest und bestimmt die Berechnung der Kaution, deren Verwahrungsort und die anrechenbaren Vermögenswerte.",
+"text": "Die FINMA legt den Bruchteil am inländischen Geschäftsvolumen nach Absatz 1 Buchstabe e fest und bestimmt die Berechnung der Kaution, deren Verwahrungsort und die anrechenbaren Vermögenswerte.",
+"by": [],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "VAG",
+"site": "18",
+"kind": "rules",
+"heading": "Sollbetrag des gebundenen Vermögens",
+"sentence": "Die FINMA legt diesen Zuschlag fest.",
+"text": "Der Sollbetrag des gebundenen Vermögens entspricht den versicherungstechnischen Rückstellungen nach Artikel 16 und einem angemessenen Zuschlag. Die FINMA legt diesen Zuschlag fest.",
+"by": [
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 59",
+"path": "",
+"exact": true
+}
+],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "VAG",
+"site": "22/3",
+"kind": "rules",
+"heading": "",
+"sentence": "Die FINMA regelt die Überwachung der Risiken durch das Versicherungsunternehmen.",
+"text": "Die FINMA regelt die Überwachung der Risiken durch das Versicherungsunternehmen.",
+"by": [],
+"circulars": [
+"2013/08",
+"2016/03",
+"2017/02",
+"2025/03",
+"2026/01"
+],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "VAG",
+"site": "24/4",
+"kind": "rules",
+"heading": "Aufgaben",
+"sentence": "Die FINMA erlässt nähere Vorschriften über die Aufgaben des verantwortlichen Aktuars oder der verantwortlichen Aktuarin und über den Inhalt des Berichts nach Absatz 3.",
+"text": "Die FINMA erlässt nähere Vorschriften über die Aufgaben des verantwortlichen Aktuars oder der verantwortlichen Aktuarin und über den Inhalt des Berichts nach Absatz 3.",
+"by": [
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 81",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 82",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 83",
+"path": "4",
+"exact": true
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 96",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 97",
+"path": "",
+"exact": false
+}
+],
+"circulars": [
+"2017/04"
+],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "VAG",
+"site": "25/2",
+"kind": "rules",
+"heading": "Geschäftsbericht und Aufsichtsbericht",
+"sentence": "Die FINMA legt fest, welche Anforderungen dieser Bericht erfüllen muss, und bezeichnet die beizulegenden Informationen und Unterlagen.",
+"text": "Sie erstellen zudem jährlich einen Aufsichtsbericht. Die FINMA legt fest, welche Anforderungen dieser Bericht erfüllen muss, und bezeichnet die beizulegenden Informationen und Unterlagen.",
+"by": [],
+"circulars": [
+"2016/02",
+"2016/04"
+],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "VAG",
+"site": "52a/4",
+"kind": "rules",
+"heading": "Verfahren",
+"sentence": "Die FINMA kann das Verfahren näher regeln.",
+"text": "Die FINMA kann das Verfahren näher regeln.",
+"by": [
+{
+"ordinance": "InsV-FINMA",
+"where": "Ingress",
+"path": "4",
+"exact": true
+}
+],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "VAG",
+"site": "52c/3",
+"kind": "rules",
+"heading": "Übertragung des Versicherungsbestandes oder von Teilen davon sowie weiterer Teile des Versicherungsunternehmens",
+"sentence": "Werden Aktiven, Passiven und Verträge nur teilweise auf einen anderen Rechtsträger übertragen, so regelt die FINMA den Ausgleich unter den betroffenen Rechtsträgern.",
+"text": "Werden Aktiven, Passiven und Verträge nur teilweise auf einen anderen Rechtsträger übertragen, so regelt die FINMA den Ausgleich unter den betroffenen Rechtsträgern.",
+"by": [],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "VAG",
+"site": "54/3",
+"kind": "rules",
+"heading": "Durchführung des Konkurses",
+"sentence": "Die FINMA kann das Verfahren näher regeln.",
+"text": "Die FINMA kann das Verfahren näher regeln.",
+"by": [
+{
+"ordinance": "InsV-FINMA",
+"where": "Ingress",
+"path": "3",
+"exact": true
+}
+],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "VAG",
+"site": "62/2",
+"kind": "rules",
+"heading": "Übertragung des Versicherungsbestandes",
+"sentence": "Verfügt die FINMA eine Bestandesübertragung, so legt sie die Bedingungen fest.",
+"text": "Verfügt die FINMA eine Bestandesübertragung, so legt sie die Bedingungen fest.",
+"by": [],
+"circulars": [
+"2008/15"
+],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "VAG",
+"site": "68",
+"kind": "rules",
+"heading": "Überwachung der Risiken",
+"sentence": "Die FINMA kann Vorschriften zur Überwachung gruppeninterner Vorgänge und gruppenweiter Risikokonzentration erlassen.",
+"text": "Die FINMA kann Vorschriften zur Überwachung gruppeninterner Vorgänge und gruppenweiter Risikokonzentration erlassen.",
+"by": [],
+"circulars": [
+"2016/04",
+"2017/02"
+],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "VAG",
+"site": "76",
+"kind": "rules",
+"heading": "Überwachung der Risiken",
+"sentence": "Die FINMA kann Vorschriften zur Überwachung konglomeratsinterner Vorgänge und konglomeratsweiter Risikokonzentration erlassen.",
+"text": "Die FINMA kann Vorschriften zur Überwachung konglomeratsinterner Vorgänge und konglomeratsweiter Risikokonzentration erlassen.",
+"by": [],
+"circulars": [
+"2017/02"
+],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "33",
+"kind": "rules",
+"heading": "Erstellung der SST-Bilanz",
+"sentence": "Die FINMA erlässt Vorschriften über die Erstellung der SST-Bilanz.",
+"text": "Die FINMA erlässt Vorschriften über die Erstellung der SST-Bilanz.",
+"by": [
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 1",
+"path": "",
+"exact": true
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 2",
+"path": "",
+"exact": true
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 3",
+"path": "",
+"exact": true
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 4",
+"path": "",
+"exact": true
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 5",
+"path": "",
+"exact": true
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 6",
+"path": "",
+"exact": true
+}
+],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "37/8",
+"kind": "rules",
+"heading": "Anrechnung, Berücksichtigung und Feststellung der Überschuldung",
+"sentence": "Die FINMA kann die Kriterien für die Anrechnung oder Berücksichtigung von risikoabsorbierenden Kapitalinstrumenten regeln, namentlich zur Beurteilung der Qualität der Instrumente, zu deren rechtlicher Durchsetzbarkeit, zur Fungibilität des Kapitals sowie zum Ausfallrisiko des Leistungserbringers.",
+"text": "Die FINMA kann die Kriterien für die Anrechnung oder Berücksichtigung von risikoabsorbierenden Kapitalinstrumenten regeln, namentlich zur Beurteilung der Qualität der Instrumente, zu deren rechtlicher Durchsetzbarkeit, zur Fungibilität des Kapitals sowie zum Ausfallrisiko des Leistungserbringers. Sie kann im Einzelfall zusätzliche Anforderungen stellen.",
+"by": [],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "43/7",
+"kind": "rules",
+"heading": "Szenarien",
+"sentence": "Die FINMA legt fest, wie Szenarien gegebenenfalls im Zielkapital berücksichtigt werden müssen, namentlich durch Aggregation, Anpassung des Modells oder Aufschläge auf dem Zielkapital.",
+"text": "Die FINMA legt fest, wie Szenarien gegebenenfalls im Zielkapital berücksichtigt werden müssen, namentlich durch Aggregation, Anpassung des Modells oder Aufschläge auf dem Zielkapital.",
+"by": [],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "46/2",
+"kind": "rules",
+"heading": "Internes Modell oder Anpassung eines Standardmodells",
+"sentence": "Die FINMA regelt die quantitativen, qualitativen und organisatorischen Anforderungen.",
+"text": "Die FINMA regelt die quantitativen, qualitativen und organisatorischen Anforderungen.",
+"by": [
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 7",
+"path": "2",
+"exact": true
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 8",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 11",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 12",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 13",
+"path": "2",
+"exact": true
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 14",
+"path": "2",
+"exact": true
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 15",
+"path": "2",
+"exact": true
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 16",
+"path": "2",
+"exact": true
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 17",
+"path": "2",
+"exact": true
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 18",
+"path": "2",
+"exact": true
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 19",
+"path": "2",
+"exact": true
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 21",
+"path": "2",
+"exact": true
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 25",
+"path": "2",
+"exact": true
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 26",
+"path": "2",
+"exact": true
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 27",
+"path": "2",
+"exact": true
+}
+],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "50/3",
+"kind": "rules",
+"heading": "SST-Berichterstattung",
+"sentence": "Die FINMA legt den Termin für die Einreichung unter Ansetzung einer angemessenen Frist fest.",
+"text": "Die FINMA legt den Termin für die Einreichung unter Ansetzung einer angemessenen Frist fest.",
+"by": [
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 22",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 23",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 24",
+"path": "5",
+"exact": false
+}
+],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "50/5",
+"kind": "rules",
+"heading": "SST-Berichterstattung",
+"sentence": "Die FINMA kann Ausführungsbestimmungen über den Inhalt der SST-Berichterstattung erlassen.",
+"text": "Die FINMA kann Ausführungsbestimmungen über den Inhalt der SST-Berichterstattung erlassen.",
+"by": [
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 22",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 23",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 24",
+"path": "5",
+"exact": true
+}
+],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "54/4",
+"kind": "rules",
+"heading": "",
+"sentence": "Die FINMA regelt die Einzelheiten bezüglich Art und Umfang der versicherungstechnischen Rückstellungen.",
+"text": "Die FINMA regelt die Einzelheiten bezüglich Art und Umfang der versicherungstechnischen Rückstellungen.",
+"by": [
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 30",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 31",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 32",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 33",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 34",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 35",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 36",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 37",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 38",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 41",
+"path": "4",
+"exact": true
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 42",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 43",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 44",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 45",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 46",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 47",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 48",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 49",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 50",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 51",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 52",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 53",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 55",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 56",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 58",
+"path": "4",
+"exact": true
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 60",
+"path": "4",
+"exact": true
+}
+],
+"circulars": [
+"2010/03"
+],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "65/2",
+"kind": "rules",
+"heading": "Zillmerung versicherungstechnischer Rückstellungen und Aktivierung nicht getilgter Abschlusskosten",
+"sentence": "Die FINMA erlässt Richtlinien betreffend den Umfang und die Modalitäten der Aktivierung.",
+"text": "Die Aktivierung noch nicht getilgter Abschlusskosten ist grundsätzlich zulässig. Die FINMA erlässt Richtlinien betreffend den Umfang und die Modalitäten der Aktivierung. Sie kann in begründeten Fällen die Aktivierung verbieten.",
+"by": [
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 36",
+"path": "1",
+"exact": false
+}
+],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "75",
+"kind": "rules",
+"heading": "Effektenleihe und Pensionsgeschäft",
+"sentence": "Die FINMA erlässt Vorschriften über die Effektenleihe (Securities Lending) und das Pensionsgeschäft (Repo, Reverse Repo) durch Versicherungsunternehmen, insbesondere über:",
+"text": "Die FINMA erlässt Vorschriften über die Effektenleihe (Securities Lending) und das Pensionsgeschäft (Repo, Reverse Repo) durch Versicherungsunternehmen, insbesondere über:",
+"by": [
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 73",
+"path": "",
+"exact": true
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 74",
+"path": "",
+"exact": true
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 75",
+"path": "",
+"exact": true
+}
+],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "75/a",
+"kind": "rules",
+"heading": "Effektenleihe und Pensionsgeschäft",
+"sentence": "Die FINMA erlässt Vorschriften über die Effektenleihe (Securities Lending) und das Pensionsgeschäft (Repo, Reverse Repo) durch Versicherungsunternehmen, insbesondere über: die Modalitäten der Sicherstellung;",
+"text": "Die FINMA erlässt Vorschriften über die Effektenleihe (Securities Lending) und das Pensionsgeschäft (Repo, Reverse Repo) durch Versicherungsunternehmen, insbesondere über: die Modalitäten der Sicherstellung;",
+"by": [
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 73",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 74",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 75",
+"path": "",
+"exact": false
+}
+],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "75/b",
+"kind": "rules",
+"heading": "Effektenleihe und Pensionsgeschäft",
+"sentence": "Die FINMA erlässt Vorschriften über die Effektenleihe (Securities Lending) und das Pensionsgeschäft (Repo, Reverse Repo) durch Versicherungsunternehmen, insbesondere über: die Ausgestaltung der Verträge;",
+"text": "Die FINMA erlässt Vorschriften über die Effektenleihe (Securities Lending) und das Pensionsgeschäft (Repo, Reverse Repo) durch Versicherungsunternehmen, insbesondere über: die Ausgestaltung der Verträge;",
+"by": [
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 73",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 74",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 75",
+"path": "",
+"exact": false
+}
+],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "75/c",
+"kind": "rules",
+"heading": "Effektenleihe und Pensionsgeschäft",
+"sentence": "Die FINMA erlässt Vorschriften über die Effektenleihe (Securities Lending) und das Pensionsgeschäft (Repo, Reverse Repo) durch Versicherungsunternehmen, insbesondere über: deren Umfang.",
+"text": "Die FINMA erlässt Vorschriften über die Effektenleihe (Securities Lending) und das Pensionsgeschäft (Repo, Reverse Repo) durch Versicherungsunternehmen, insbesondere über: deren Umfang.",
+"by": [
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 73",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 74",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 75",
+"path": "",
+"exact": false
+}
+],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "76a/3",
+"kind": "rules",
+"heading": "Besicherte Vermögenswerte",
+"sentence": "Die FINMA kann Ausführungsbestimmungen erlassen.",
+"text": "Die FINMA kann Ausführungsbestimmungen erlassen.",
+"by": [],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "79/4",
+"kind": "rules",
+"heading": "Zulässige Vermögenswerte",
+"sentence": "Die FINMA kann Ausführungsbestimmungen zu den zulässigen Werten erlassen.",
+"text": "Die FINMA kann Ausführungsbestimmungen zu den zulässigen Werten erlassen.",
+"by": [
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 61",
+"path": "4",
+"exact": true
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 62",
+"path": "4",
+"exact": true
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 63",
+"path": "4",
+"exact": true
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 64",
+"path": "2/c",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 65",
+"path": "2",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 76",
+"path": "1",
+"exact": false
+}
+],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "83/1",
+"kind": "rules",
+"heading": "Begrenzungen",
+"sentence": "Die FINMA regelt Begrenzungen für Anlagen, die von den Versicherungsunternehmen nach Artikel 79 Absatz 2 AVO dem gebundenen Vermögen zugewiesen werden.",
+"text": "Die FINMA regelt Begrenzungen für Anlagen, die von den Versicherungsunternehmen nach Artikel 79 Absatz 2 AVO dem gebundenen Vermögen zugewiesen werden.",
+"by": [
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 64",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 65",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 76",
+"path": "",
+"exact": false
+}
+],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "83/3",
+"kind": "rules",
+"heading": "Begrenzungen",
+"sentence": "die FINMA kann Ausnahmen vorsehen.",
+"text": "Die Anrechnungswerte der zugewiesenen Werte unterliegen je gebundenes Vermögen folgenden Begrenzungen, unabhängig davon, ob das Versicherungsunternehmen über eine genehmigte Liste im Sinne von Artikel 79 Absatz 1 verfügt oder seine Anlagen nach Artikel 79 Absatz 2 zuweist: Der Anrechnungswert aller Werte, die einem Gegenparteirisiko gegenüber einer bestimmten Gegenpartei unterliegen, ist insgesamt auf 5 Prozent des Sollbetrags begrenzt; in die Ermittlung der Gegenparteilimite müssen auch indirekte Anlagen einbezogen werden; Konzerngesellschaften zählen als eine Gegenpartei; die FINMA kann Ausnahmen vorsehen. Nicht der Begrenzung gemäss Buchstabe a unterliegen als Gegenparteien die Eidgenossenschaft, Kantone, Kantonalbanken mit vollumfänglicher Staatsgarantie, Schweizerischen Pfandbriefinstitute sowie Staaten höchster Bonität; ebenso sind Gegenparteien ausgenommen, deren Verbindlichkei…",
+"by": [
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 64",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 65",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 76",
+"path": "",
+"exact": false
+}
+],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "88/3",
+"kind": "rules",
+"heading": "Festverzinsliche Wertpapiere",
+"sentence": "Die FINMA regelt Umfang und Rahmenbedingungen für die Anrechnung.",
+"text": "Mit festverzinslichen Wertpapieren vergleichbare strukturierte Produkte oder Kombinationen von Finanzinstrumenten können höchstens zum Wert nach der wissenschaftlichen oder linearen Kostenamortisationsmethode angerechnet werden. Die FINMA regelt Umfang und Rahmenbedingungen für die Anrechnung.",
+"by": [
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 76",
+"path": "3",
+"exact": true
+}
+],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "90/1",
+"kind": "rules",
+"heading": "Wohn- und Geschäftshäuser",
+"sentence": "Die FINMA legt das Verfahren für die Bestimmung des Marktwerts fest.",
+"text": "Das Versicherungsunternehmen rechnet Wohn- und Geschäftshäuser, die ihr Eigentum sind, höchstens zum Marktwert an. Die FINMA legt das Verfahren für die Bestimmung des Marktwerts fest.",
+"by": [
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 77",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 78",
+"path": "",
+"exact": false
+}
+],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "98a/4",
+"kind": "rules",
+"heading": "Liquiditätsanforderungen",
+"sentence": "Die FINMA regelt die Anforderungen an die Berichterstattung nach Grösse und Komplexität des Versicherungsunternehmens.",
+"text": "Es muss der FINMA jährlich Bericht zur Liquiditätsplanung erstatten. Die FINMA regelt die Anforderungen an die Berichterstattung nach Grösse und Komplexität des Versicherungsunternehmens. Im Einzelfall kann sie ein Versicherungsunternehmen von der Berichterstattungspflicht befreien.",
+"by": [],
+"circulars": [
+"2017/02",
+"2025/03",
+"2026/01"
+],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "100/3",
+"kind": "rules",
+"heading": "Grundsatz",
+"sentence": "Die FINMA erlässt Ausführungsbestimmungen zum Einsatz von Derivaten.",
+"text": "Die FINMA erlässt Ausführungsbestimmungen zum Einsatz von Derivaten.",
+"by": [
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 66",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 67",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 68",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 69",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 70",
+"path": "",
+"exact": false
+}
+],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "109/2",
+"kind": "rules",
+"heading": "Aufsicht",
+"sentence": "Die FINMA erlässt Ausführungsbestimmungen insbesondere zur Berichterstattung.",
+"text": "Die FINMA erlässt Ausführungsbestimmungen insbesondere zur Berichterstattung.",
+"by": [
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 71",
+"path": "",
+"exact": false
+}
+],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "111b/1",
+"kind": "rules",
+"heading": "Mindestgliederung der Jahresrechnung",
+"sentence": "Die FINMA erlässt Ausführungsbestimmungen zur Mindestgliederung der Jahresrechnung.",
+"text": "Die FINMA erlässt Ausführungsbestimmungen zur Mindestgliederung der Jahresrechnung.",
+"by": [
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 72",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 85",
+"path": "",
+"exact": false
+}
+],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "111b/2",
+"kind": "rules",
+"heading": "Mindestgliederung der Jahresrechnung",
+"sentence": "Die FINMA kann Abweichungen von den Artikeln 959a Absätze 1 und 2, 959b Absätze 2 und 3 sowie 959c Absätze 1 und 2 des Obligationenrechts vorsehen, soweit sich dies aus den Besonderheiten des Versicherungsgeschäfts ergibt.",
+"text": "Die FINMA kann Abweichungen von den Artikeln 959a Absätze 1 und 2, 959b Absätze 2 und 3 sowie 959c Absätze 1 und 2 des Obligationenrechts vorsehen, soweit sich dies aus den Besonderheiten des Versicherungsgeschäfts ergibt. Die Mindestgliederung muss insbesondere: eine standardisierte Darstellung von Bilanz und Erfolgsrechnung aufweisen; einen Vergleich der Kapitalanlagen mit den entsprechenden versicherungstechnischen Rückstellungen ermöglichen.",
+"by": [
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 72",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 85",
+"path": "",
+"exact": false
+}
+],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "121a",
+"kind": "rules",
+"heading": "Tarifierung ausserhalb der beruflichen Vorsorge: Technischer Zinssatz für Lebensversicherungen, die nicht auf Schweizerfranken lauten",
+"sentence": "Bei nicht auf Schweizer Franken lautenden Lebensversicherungsverträgen legt die FINMA den maximalen technischen Zinssatz analog zu den Vorgaben nach Artikel 121 fest.",
+"text": "Bei nicht auf Schweizer Franken lautenden Lebensversicherungsverträgen legt die FINMA den maximalen technischen Zinssatz analog zu den Vorgaben nach Artikel 121 fest.",
+"by": [],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "129a/7",
+"kind": "rules",
+"heading": "Information in der nicht-qualifizierten Lebensversicherung: individuelle Offerte",
+"sentence": "Die FINMA kann Ausführungsbestimmungen zu den Absätzen 2–6 erlassen.",
+"text": "Die FINMA kann Ausführungsbestimmungen zu den Absätzen 2–6 erlassen.",
+"by": [
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 86",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 87",
+"path": "",
+"exact": false
+}
+],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "129b/6",
+"kind": "rules",
+"heading": "Information in der qualifizierten Lebensversicherung: individuelle Offerte",
+"sentence": "Die FINMA kann Ausführungsbestimmungen zu den Absätzen 2–5 erlassen.",
+"text": "Die FINMA kann Ausführungsbestimmungen zu den Absätzen 2–5 erlassen.",
+"by": [
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 88",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 89",
+"path": "",
+"exact": false
+}
+],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "129e/3",
+"kind": "rules",
+"heading": "Basisinformationsblatt in der qualifizierten Lebensversicherung: Inhalt",
+"sentence": "Die FINMA kann Ausführungsbestimmungen erlassen, namentlich zur Verständlichkeit des Basisinformationsblatts.",
+"text": "Die FINMA kann Ausführungsbestimmungen erlassen, namentlich zur Verständlichkeit des Basisinformationsblatts.",
+"by": [],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "154a/1",
+"kind": "rules",
+"heading": "Verwendung von nicht mehr benötigten versicherungstechnischen Rückstellungen",
+"sentence": "Die FINMA kann in der Zusatzversicherung zur sozialen Krankenversicherung Ausführungsbestimmungen zur Verwendung der freigewordenen Mittel erlassen, die durch die Auflösung von nicht mehr benötigten versicherungstechnischen Rückstellungen entstehen.",
+"text": "Die FINMA kann in der Zusatzversicherung zur sozialen Krankenversicherung Ausführungsbestimmungen zur Verwendung der freigewordenen Mittel erlassen, die durch die Auflösung von nicht mehr benötigten versicherungstechnischen Rückstellungen entstehen.",
+"by": [
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 54",
+"path": "",
+"exact": false
+}
+],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "182d/2",
+"kind": "rules",
+"heading": "Inhalt",
+"sentence": "Die FINMA kann zusätzliche Angaben zur Erfassung und Veröffentlichung im Register vorsehen.",
+"text": "Die FINMA kann zusätzliche Angaben zur Erfassung und Veröffentlichung im Register vorsehen.",
+"by": [
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 90",
+"path": "",
+"exact": false
+}
+],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "184/3",
+"kind": "rules",
+"heading": "Gesuch um Registrierung",
+"sentence": "Die FINMA kann Ausführungsbestimmungen zur Registrierung erlassen.",
+"text": "Die FINMA kann Ausführungsbestimmungen zur Registrierung erlassen.",
+"by": [
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 90",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 91",
+"path": "3",
+"exact": true
+}
+],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "190a/4",
+"kind": "rules",
+"heading": "Einhaltung der Mindeststandards",
+"sentence": "Die FINMA erlässt Ausführungsbestimmungen zu dieser Meldung.",
+"text": "Die FINMA erlässt Ausführungsbestimmungen zu dieser Meldung.",
+"by": [
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 92",
+"path": "",
+"exact": false
+}
+],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "190b/5",
+"kind": "rules",
+"heading": "Berichterstattung",
+"sentence": "Die FINMA kann technische Ausführungsbestimmungen zur Berichterstattung erlassen.",
+"text": "Die FINMA kann technische Ausführungsbestimmungen zur Berichterstattung erlassen.",
+"by": [
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 93",
+"path": "",
+"exact": false
+}
+],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "194/3",
+"kind": "rules",
+"heading": "Überwachung gruppeninterner Vorgänge",
+"sentence": "Die FINMA regelt Art und Inhalt der Berichte und legt die Mindestwerte unter Berücksichtigung der Grösse und der Komplexität der Versicherungsgruppe fest.",
+"text": "Die FINMA regelt Art und Inhalt der Berichte und legt die Mindestwerte unter Berücksichtigung der Grösse und der Komplexität der Versicherungsgruppe fest.",
+"by": [
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 94",
+"path": "",
+"exact": false
+},
+{
+"ordinance": "AVO-FINMA",
+"where": "Art. 95",
+"path": "",
+"exact": false
+}
+],
+"circulars": [
+"2016/04"
+],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "198d/4",
+"kind": "rules",
+"heading": "Risikoabsorbierende Kapitalinstrumente",
+"sentence": "Die FINMA kann die Kriterien für die Anrechnung oder Berücksichtigung von risikoabsorbierenden Kapitalinstrumenten regeln, namentlich zur Beurteilung der Qualität der Instrumente, zu deren rechtlicher Durchsetzbarkeit, zur Fungibilität des Kapitals sowie zum Ausfallrisiko des Leistungserbringers.",
+"text": "Die FINMA kann die Kriterien für die Anrechnung oder Berücksichtigung von risikoabsorbierenden Kapitalinstrumenten regeln, namentlich zur Beurteilung der Qualität der Instrumente, zu deren rechtlicher Durchsetzbarkeit, zur Fungibilität des Kapitals sowie zum Ausfallrisiko des Leistungserbringers. Sie kann im Einzelfall zusätzliche Anforderungen stellen.",
+"by": [],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
+},
+{
+"act": "AVO",
+"site": "216b/3",
+"kind": "rules",
+"heading": "Übergangsbestimmungen zur Änderung vom 25. März 2015",
+"sentence": "Die FINMA bestimmt, wann der Bericht über die Finanzlage gemäss Artikel 111a erstmals zu veröffentlichen ist und die Mindestgliederung nach Artikel 111b erstmals anzuwenden ist.",
+"text": "Die FINMA bestimmt, wann der Bericht über die Finanzlage gemäss Artikel 111a erstmals zu veröffentlichen ist und die Mindestgliederung nach Artikel 111b erstmals anzuwenden ist.",
+"by": [],
+"circulars": [],
+"wholeAct": [
+"AVO-FINMA"
+]
 }
 ],
 "otherBases": [
-{
-"act": "AVO",
-"art": "100",
-"ordinance": "AVO-FINMA",
-"where": "Art. 66",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "100",
-"ordinance": "AVO-FINMA",
-"where": "Art. 67",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "100",
-"ordinance": "AVO-FINMA",
-"where": "Art. 68",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "100",
-"ordinance": "AVO-FINMA",
-"where": "Art. 69",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "100",
-"ordinance": "AVO-FINMA",
-"where": "Art. 70",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "109",
-"ordinance": "AVO-FINMA",
-"where": "Art. 71",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "111b",
-"ordinance": "AVO-FINMA",
-"where": "Art. 72",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "111b",
-"ordinance": "AVO-FINMA",
-"where": "Art. 85",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "129a",
-"ordinance": "AVO-FINMA",
-"where": "Art. 86",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "129a",
-"ordinance": "AVO-FINMA",
-"where": "Art. 87",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "129b",
-"ordinance": "AVO-FINMA",
-"where": "Art. 88",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "129b",
-"ordinance": "AVO-FINMA",
-"where": "Art. 89",
-"path": ""
-},
 {
 "act": "AVO",
 "art": "14",
@@ -3819,51 +5056,9 @@
 },
 {
 "act": "AVO",
-"art": "154a",
-"ordinance": "AVO-FINMA",
-"where": "Art. 54",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "182d",
-"ordinance": "AVO-FINMA",
-"where": "Art. 90",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "184",
-"ordinance": "AVO-FINMA",
-"where": "Art. 90",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "184",
-"ordinance": "AVO-FINMA",
-"where": "Art. 91",
-"path": "3"
-},
-{
-"act": "AVO",
 "art": "185",
 "ordinance": "AVO-FINMA",
 "where": "Art. 91",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "190a",
-"ordinance": "AVO-FINMA",
-"where": "Art. 92",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "190b",
-"ordinance": "AVO-FINMA",
-"where": "Art. 93",
 "path": ""
 },
 {
@@ -3872,20 +5067,6 @@
 "ordinance": "AVO-FINMA",
 "where": "Art. 95",
 "path": "2"
-},
-{
-"act": "AVO",
-"art": "194",
-"ordinance": "AVO-FINMA",
-"where": "Art. 94",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "194",
-"ordinance": "AVO-FINMA",
-"where": "Art. 95",
-"path": ""
 },
 {
 "act": "AVO",
@@ -3945,48 +5126,6 @@
 },
 {
 "act": "AVO",
-"art": "33",
-"ordinance": "AVO-FINMA",
-"where": "Art. 1",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "33",
-"ordinance": "AVO-FINMA",
-"where": "Art. 2",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "33",
-"ordinance": "AVO-FINMA",
-"where": "Art. 3",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "33",
-"ordinance": "AVO-FINMA",
-"where": "Art. 4",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "33",
-"ordinance": "AVO-FINMA",
-"where": "Art. 5",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "33",
-"ordinance": "AVO-FINMA",
-"where": "Art. 6",
-"path": ""
-},
-{
-"act": "AVO",
 "art": "40",
 "ordinance": "AVO-FINMA",
 "where": "Art. 2",
@@ -4019,111 +5158,6 @@
 "ordinance": "AVO-FINMA",
 "where": "Art. 10",
 "path": ""
-},
-{
-"act": "AVO",
-"art": "46",
-"ordinance": "AVO-FINMA",
-"where": "Art. 7",
-"path": "2"
-},
-{
-"act": "AVO",
-"art": "46",
-"ordinance": "AVO-FINMA",
-"where": "Art. 8",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "46",
-"ordinance": "AVO-FINMA",
-"where": "Art. 11",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "46",
-"ordinance": "AVO-FINMA",
-"where": "Art. 12",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "46",
-"ordinance": "AVO-FINMA",
-"where": "Art. 13",
-"path": "2"
-},
-{
-"act": "AVO",
-"art": "46",
-"ordinance": "AVO-FINMA",
-"where": "Art. 14",
-"path": "2"
-},
-{
-"act": "AVO",
-"art": "46",
-"ordinance": "AVO-FINMA",
-"where": "Art. 15",
-"path": "2"
-},
-{
-"act": "AVO",
-"art": "46",
-"ordinance": "AVO-FINMA",
-"where": "Art. 16",
-"path": "2"
-},
-{
-"act": "AVO",
-"art": "46",
-"ordinance": "AVO-FINMA",
-"where": "Art. 17",
-"path": "2"
-},
-{
-"act": "AVO",
-"art": "46",
-"ordinance": "AVO-FINMA",
-"where": "Art. 18",
-"path": "2"
-},
-{
-"act": "AVO",
-"art": "46",
-"ordinance": "AVO-FINMA",
-"where": "Art. 19",
-"path": "2"
-},
-{
-"act": "AVO",
-"art": "46",
-"ordinance": "AVO-FINMA",
-"where": "Art. 21",
-"path": "2"
-},
-{
-"act": "AVO",
-"art": "46",
-"ordinance": "AVO-FINMA",
-"where": "Art. 25",
-"path": "2"
-},
-{
-"act": "AVO",
-"art": "46",
-"ordinance": "AVO-FINMA",
-"where": "Art. 26",
-"path": "2"
-},
-{
-"act": "AVO",
-"art": "46",
-"ordinance": "AVO-FINMA",
-"where": "Art. 27",
-"path": "2"
 },
 {
 "act": "AVO",
@@ -4169,209 +5203,6 @@
 },
 {
 "act": "AVO",
-"art": "50",
-"ordinance": "AVO-FINMA",
-"where": "Art. 22",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "50",
-"ordinance": "AVO-FINMA",
-"where": "Art. 23",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "50",
-"ordinance": "AVO-FINMA",
-"where": "Art. 24",
-"path": "5"
-},
-{
-"act": "AVO",
-"art": "54",
-"ordinance": "AVO-FINMA",
-"where": "Art. 30",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "54",
-"ordinance": "AVO-FINMA",
-"where": "Art. 31",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "54",
-"ordinance": "AVO-FINMA",
-"where": "Art. 32",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "54",
-"ordinance": "AVO-FINMA",
-"where": "Art. 33",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "54",
-"ordinance": "AVO-FINMA",
-"where": "Art. 34",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "54",
-"ordinance": "AVO-FINMA",
-"where": "Art. 35",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "54",
-"ordinance": "AVO-FINMA",
-"where": "Art. 36",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "54",
-"ordinance": "AVO-FINMA",
-"where": "Art. 37",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "54",
-"ordinance": "AVO-FINMA",
-"where": "Art. 38",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "54",
-"ordinance": "AVO-FINMA",
-"where": "Art. 41",
-"path": "4"
-},
-{
-"act": "AVO",
-"art": "54",
-"ordinance": "AVO-FINMA",
-"where": "Art. 42",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "54",
-"ordinance": "AVO-FINMA",
-"where": "Art. 43",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "54",
-"ordinance": "AVO-FINMA",
-"where": "Art. 44",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "54",
-"ordinance": "AVO-FINMA",
-"where": "Art. 45",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "54",
-"ordinance": "AVO-FINMA",
-"where": "Art. 46",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "54",
-"ordinance": "AVO-FINMA",
-"where": "Art. 47",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "54",
-"ordinance": "AVO-FINMA",
-"where": "Art. 48",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "54",
-"ordinance": "AVO-FINMA",
-"where": "Art. 49",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "54",
-"ordinance": "AVO-FINMA",
-"where": "Art. 50",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "54",
-"ordinance": "AVO-FINMA",
-"where": "Art. 51",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "54",
-"ordinance": "AVO-FINMA",
-"where": "Art. 52",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "54",
-"ordinance": "AVO-FINMA",
-"where": "Art. 53",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "54",
-"ordinance": "AVO-FINMA",
-"where": "Art. 55",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "54",
-"ordinance": "AVO-FINMA",
-"where": "Art. 56",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "54",
-"ordinance": "AVO-FINMA",
-"where": "Art. 58",
-"path": "4"
-},
-{
-"act": "AVO",
-"art": "54",
-"ordinance": "AVO-FINMA",
-"where": "Art. 60",
-"path": "4"
-},
-{
-"act": "AVO",
 "art": "55",
 "ordinance": "AVO-FINMA",
 "where": "Art. 41",
@@ -4383,13 +5214,6 @@
 "ordinance": "AVO-FINMA",
 "where": "Art. 58",
 "path": "1/a"
-},
-{
-"act": "AVO",
-"art": "65",
-"ordinance": "AVO-FINMA",
-"where": "Art. 36",
-"path": "1"
 },
 {
 "act": "AVO",
@@ -4480,111 +5304,6 @@
 "art": "71",
 "ordinance": "AVO-FINMA",
 "where": "Art. 60",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "75",
-"ordinance": "AVO-FINMA",
-"where": "Art. 73",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "75",
-"ordinance": "AVO-FINMA",
-"where": "Art. 74",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "75",
-"ordinance": "AVO-FINMA",
-"where": "Art. 75",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "79",
-"ordinance": "AVO-FINMA",
-"where": "Art. 61",
-"path": "4"
-},
-{
-"act": "AVO",
-"art": "79",
-"ordinance": "AVO-FINMA",
-"where": "Art. 62",
-"path": "4"
-},
-{
-"act": "AVO",
-"art": "79",
-"ordinance": "AVO-FINMA",
-"where": "Art. 63",
-"path": "4"
-},
-{
-"act": "AVO",
-"art": "79",
-"ordinance": "AVO-FINMA",
-"where": "Art. 64",
-"path": "2/c"
-},
-{
-"act": "AVO",
-"art": "79",
-"ordinance": "AVO-FINMA",
-"where": "Art. 65",
-"path": "2"
-},
-{
-"act": "AVO",
-"art": "79",
-"ordinance": "AVO-FINMA",
-"where": "Art. 76",
-"path": "1"
-},
-{
-"act": "AVO",
-"art": "83",
-"ordinance": "AVO-FINMA",
-"where": "Art. 64",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "83",
-"ordinance": "AVO-FINMA",
-"where": "Art. 65",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "83",
-"ordinance": "AVO-FINMA",
-"where": "Art. 76",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "88",
-"ordinance": "AVO-FINMA",
-"where": "Art. 76",
-"path": "3"
-},
-{
-"act": "AVO",
-"art": "90",
-"ordinance": "AVO-FINMA",
-"where": "Art. 77",
-"path": ""
-},
-{
-"act": "AVO",
-"art": "90",
-"ordinance": "AVO-FINMA",
-"where": "Art. 78",
 "path": ""
 },
 {
@@ -5415,52 +6134,10 @@
 },
 {
 "act": "VAG",
-"art": "18",
-"ordinance": "AVO-FINMA",
-"where": "Art. 59",
-"path": ""
-},
-{
-"act": "VAG",
 "art": "23",
 "ordinance": "AVO-FINMA",
 "where": "Art. 83",
 "path": "3"
-},
-{
-"act": "VAG",
-"art": "24",
-"ordinance": "AVO-FINMA",
-"where": "Art. 81",
-"path": ""
-},
-{
-"act": "VAG",
-"art": "24",
-"ordinance": "AVO-FINMA",
-"where": "Art. 82",
-"path": ""
-},
-{
-"act": "VAG",
-"art": "24",
-"ordinance": "AVO-FINMA",
-"where": "Art. 83",
-"path": "4"
-},
-{
-"act": "VAG",
-"art": "24",
-"ordinance": "AVO-FINMA",
-"where": "Art. 96",
-"path": ""
-},
-{
-"act": "VAG",
-"art": "24",
-"ordinance": "AVO-FINMA",
-"where": "Art. 97",
-"path": ""
 },
 {
 "act": "VAG",
@@ -5475,20 +6152,6 @@
 "ordinance": "AVO-FINMA",
 "where": "Art. 40",
 "path": ""
-},
-{
-"act": "VAG",
-"art": "52a",
-"ordinance": "InsV-FINMA",
-"where": "Ingress",
-"path": "4"
-},
-{
-"act": "VAG",
-"art": "54",
-"ordinance": "InsV-FINMA",
-"where": "Ingress",
-"path": "3"
 }
 ],
 "perAct": {
@@ -5575,6 +6238,18 @@
 "authorisable": 0,
 "named": 0,
 "circularOnly": 0
+},
+"VAG": {
+"rules": 11,
+"authorisable": 0,
+"named": 4,
+"circularOnly": 5
+},
+"AVO": {
+"rules": 35,
+"authorisable": 0,
+"named": 27,
+"circularOnly": 1
 }
 },
 "ingress": [
@@ -6271,7 +6946,7 @@
 "act": "VAG",
 "article": "52a",
 "path": "4",
-"class": "outside",
+"class": "delegation",
 "text": ""
 },
 {
@@ -6279,7 +6954,7 @@
 "act": "VAG",
 "article": "54",
 "path": "3",
-"class": "outside",
+"class": "delegation",
 "text": ""
 },
 {
@@ -6367,7 +7042,7 @@
 "act": "VAG",
 "article": "",
 "path": "",
-"class": "outside",
+"class": "wholeAct",
 "text": ""
 },
 {
@@ -6375,7 +7050,7 @@
 "act": "AVO",
 "article": "",
 "path": "",
-"class": "outside",
+"class": "wholeAct",
 "text": ""
 }
 ]

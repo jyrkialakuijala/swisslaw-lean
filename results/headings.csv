@@ -3203,3 +3203,417 @@ MWSTV,166e,Übergangsbestimmung zur Änderung vom 21. August 2024,Disposition tr
 SaldoV-ESTV,1,Saldosteuersätze nach Branchen und Tätigkeiten,Taux de la dette fiscale nette par branche et activité,Aliquote saldo per settore e attività
 SaldoV-ESTV,2,Aufhebung bisherigen Rechts,Abrogation d’un autre acte,Abrogazione di un altro atto normativo
 SaldoV-ESTV,3,Inkrafttreten,Entrée en vigueur,Entrata in vigore
+VAG,1,Gegenstand und Zweck,Objet et but,Oggetto e scopo
+VAG,2,Geltungsbereich,Champ d’application,Campo d’applicazione
+VAG,2a,Konzernobergesellschaften und wesentliche Gruppen- und Konglomeratsgesellschaften,Sociétés mères d’un groupe ou d’un conglomérat et sociétés significatives d’un groupe ou d’un conglomérat,Società madri e società importanti del gruppo e del conglomerato
+VAG,2b,Sektorübergreifende Risiken,Risques transversaux,Rischi trasversali
+VAG,3,Bewilligungspflicht,Autorisation obligatoire,Obbligo d’autorizzazione
+VAG,4,Bewilligungsgesuch und Geschäftsplan,Demande d’autorisation et plan d’exploitation,Domanda d’autorizzazione e piano d’esercizio
+VAG,5,Änderung des Geschäftsplans,Modification du plan d’exploitation,Modifiche del piano d’esercizio
+VAG,6,Erteilung der Bewilligung,Octroi de l’autorisation,Rilascio dell’autorizzazione
+VAG,7,Rechtsform,Forme juridique,Forma giuridica
+VAG,8,Mindestkapital,Capital minimum,Capitale minimo
+VAG,9,Solvabilität,Solvabilité,Solvibilità
+VAG,9a,Risikotragendes Kapital und Zielkapital,Capital porteur de risque et capital cible,Capitale sopportante i rischi e capitale previsto
+VAG,9b,Weitere Vorschriften zur Solvabilität,Autres prescriptions relatives à la solvabilité,Altre prescrizioni concernenti la solvibilità
+VAG,9c,Ergänzende internationale Versicherungskapitalstandards,Normes internationales complémentaires en matière de capital assuré,Norme internazionali complementari sul capitale assicurativo
+VAG,10,Organisationsfonds,Fonds d’organisation,Fondo d’organizzazione
+VAG,11,Geschäfte neben dem Versicherungsgeschäft,Activités exercées en sus des activités d’assurance,Attività accessorie all’attività assicurativa
+VAG,12,Gleichzeitiges Betreiben von Lebensversicherung und anderen Versicherungszweigen,Exploitation conjointe de l’assurance sur la vie et d’autres branches d’assurance,Cumulo dell’esercizio dell’assicurazione sulla vita e di altri rami assicurativi
+VAG,13,Beitritt zum Nationalen Versicherungsbüro und zum Nationalen Garantiefonds,Adhésion au Bureau national d’assurance et au Fonds national de garantie,Adesione all’Ufficio nazionale di assicurazione e al Fondo nazionale di garanzia
+VAG,14,Gewähr für eine einwandfreie Geschäftstätigkeit,Garantie d’une activité irréprochable,Garanzia di un’attività irreprensibile
+VAG,14a,Vermeidung von Interessenkonflikten,Prévention des conflits d’intérêts,Prevenzione di conflitti di interessi
+VAG,15,Allgemein,Généralités,In generale
+VAG,15a,Als Lloyd’s bezeichnete Vereinigung von Versicherern,Groupement d’assureurs dénommé Lloyd’s,Corporazione di assicuratori denominata Lloyd’s
+VAG,16,Versicherungstechnische Rückstellungen,Provisions techniques,Riserve tecniche
+VAG,17,Gebundenes Vermögen,Fortune liée,Patrimonio vincolato
+VAG,18,Sollbetrag des gebundenen Vermögens,Débit de la fortune liée,Importo legale del patrimonio vincolato
+VAG,19,Haftung des gebundenen Vermögens,Destination de la fortune liée,Destinazione del patrimonio vincolato
+VAG,20,Vorschriften zum gebundenen Vermögen,Prescriptions relatives à la fortune liée,Prescrizioni concernenti il patrimonio vincolato
+VAG,21,Beteiligungen,Participations,Partecipazioni
+VAG,22a,Stabilisierungspläne,Plans de stabilisation,Piani di stabilizzazione
+VAG,23,Bestellung und Funktion,Désignation et fonction,Nomina e funzione
+VAG,24,Aufgaben,Tâches,Compiti
+VAG,25,Geschäftsbericht und Aufsichtsbericht,Rapport de gestion et rapport d’activité,Rapporto di gestione e rapporto di sorveglianza
+VAG,26,Besondere Bestimmungen betreffend die Rechnungslegung,Dispositions spéciales concernant la présentation des comptes,Disposizioni particolari concernenti la presentazione dei conti
+VAG,27,Interne Überwachung der Geschäftstätigkeit,Contrôle interne de l’activité,Vigilanza interna sulle attività
+VAG,28,Prüfgesellschaft,Société d’audit,Società di audit
+VAG,30,Meldepflicht der Prüfgesellschaft,Obligation d’annoncer de la société d’audit,Obbligo di notificazione della società di audit
+VAG,30a,"Versicherungsunternehmen, die professionelle Versicherungsnehmer versichern: Erleichterungen",Entreprises d’assurance assurant des preneurs d’assurance professionnels: allégements,Imprese di assicurazione che assicurano stipulanti professionisti: agevolazioni
+VAG,30b,"Versicherungsunternehmen, die professionelle Versicherungsnehmer versichern: Abklärungs- und Dokumentationspflicht",Entreprises d’assurance assurant des preneurs d’assurance professionnels: obligations de clarification et de documentation,Imprese di assicurazione che assicurano stipulanti professionisti: obbligo di chiarimento e di documentazione
+VAG,30c,"Versicherungsunternehmen, die professionelle Versicherungsnehmer versichern: Informationspflicht",Entreprises d’assurance assurant des preneurs d’assurance professionnels: obligation d’information,Imprese di assicurazione che assicurano stipulanti professionisti: obbligo d’informare
+VAG,30d,Konzerninterne Direkt- und Rückversicherung,Assurance directe et réassurance internes au groupe,Assicurazione diretta e riassicurazione all’interno del gruppo
+VAG,30e,Begriff,Définition,Definizione
+VAG,30f,Risikogruppen,Groupes de risques,Gruppi di rischio
+VAG,31,Einschränkende Vorschriften,Restrictions,Disposizioni restrittive
+VAG,31a,Regulierung der Vermittlertätigkeit im Bereich der Zusatzversicherung zur sozialen Krankenversicherung,Réglementation de l’activité des intermédiaires d’assurance dans le domaine de l’assurance-maladie complémentaire à l’assurance-maladie sociale,Disciplinamento dell’attività degli intermediari assicurativi nel settore dell’assicurazione complementare a quella sociale contro le malattie
+VAG,32,Rechtsschutzversicherung,Assurance de la protection juridique,Assicurazione della protezione giuridica
+VAG,33,Elementarschadenversicherung,Assurance contre les dommages dus à des événements naturels,Assicurazione contro i danni causati dagli elementi naturali
+VAG,34,Motorfahrzeug-Haftpflichtversicherung,Assurance-responsabilité civile pour véhicules automobiles,Assicurazione di responsabilità civile per i veicoli a motore
+VAG,35,Rückversicherung,Réassurance,Riassicurazione
+VAG,36,Lebensversicherung,Assurance sur la vie,Assicurazione sulla vita
+VAG,37,Besondere Regelung für das Geschäft der beruflichen Vorsorge,Réglementation spéciale en matière de prévoyance professionnelle,Disciplinamento particolare per la previdenza professionale
+VAG,38,Prüfung der genehmigungspflichtigen Tarife,Examen des tarifs soumis à approbation,Esame delle tariffe soggette ad approvazione
+VAG,39,Mindestleistungen,Prestations minimales,Prestazioni minime
+VAG,39a,Begriff,Définition,Definizione
+VAG,39b,Basisinformationsblatt für qualifizierte Lebensversicherungen,Feuille d’information de base pour assurances sur la vie qualifiées,Foglio informativo di base per assicurazioni sulla vita qualificate
+VAG,39c,Inhalt des Basisinformationsblatts,Contenu de la feuille d’information de base,Contenuto del foglio informativo di base
+VAG,39d,Anforderungen,Exigences,Requisiti
+VAG,39e,Anpassungen,Modifications,Adeguamenti
+VAG,39f,Ergänzende Bestimmungen,Dispositions complémentaires,Disposizioni completive
+VAG,39g,Haftung,Responsabilité,Responsabilità
+VAG,39h,Informationspflichten bei der Empfehlung von qualifizierten Lebensversicherungen,Obligations d’information lors de la recommandation d’assurances sur la vie qualifiées,Obblighi d’informare in caso di raccomandazione di assicurazioni sulla vita qualificate
+VAG,39i,Werbung,Publicité,Pubblicità
+VAG,39j,Angemessenheitsprüfung für qualifizierte Lebensversicherungen,Vérification du caractère approprié d’une assurance sur la vie qualifiée,Verifica dell’appropriatezza per assicurazioni sulla vita qualificate
+VAG,39k,Dokumentation und Rechenschaft für qualifizierte Lebensversicherungen,Documentation et comptes rendus en relation avec une assurance sur la vie qualifiée,Documentazione e rendiconto per le assicurazioni sulla vita qualificate
+VAG,40,Definition,Définition,Definizione
+VAG,41,Registrierungspflicht und Registrierungsvoraussetzungen,Obligation et conditions d’enregistrement,Obbligo e condizioni di registrazione
+VAG,42,Register,Registre,Registro
+VAG,43,Aus- und Weiterbildung,Formation initiale et formation continue,Formazione e formazione continua
+VAG,44,Unzulässige Tätigkeiten,Activités prohibées,Attività illecite
+VAG,45,Informationspflicht,Obligation d’information,Obbligo d’informare
+VAG,45a,Vermeidung von Interessenkonflikten,Prévention des conflits d’intérêts,Prevenzione di conflitti di interessi
+VAG,45b,Offenlegung der Entschädigung,Publicité des rémunérations,Pubblicazione delle indennità
+VAG,46,Aufgaben,Tâches,Compiti
+VAG,47,Prüfungsbefugnisse und Auskunftspflicht bei Ausgliederung von Funktionen,Droit de contrôle et obligation de renseigner en cas de délégation de fonctions,Diritto di controllo e obbligo di informare in caso di delega di funzioni
+VAG,49,Veröffentlichung von Entscheiden,Publication de décisions,Pubblicazione di decisioni
+VAG,51,Schutzmassnahmen,Mesures protectrices,Misure di protezione
+VAG,51a,Massnahmen bei Insolvenzgefahr,Mesures en cas de risque d’insolvabilité,Misure in caso di pericolo d’insolvenza
+VAG,51b,"Vorrang von Aufrechnungs-, Verwertungs- und Übertragungsvereinbarungen","Primauté des accords de compensation, de réalisation et de transfert","Prevalenza degli accordi di compensazione, di valorizzazione e di trasferimento"
+VAG,52,Liquidation,Liquidation,Liquidazione
+VAG,52a,Verfahren,Procédure,Procedura
+VAG,52b,Sanierungsplan,Plan d’assainissement,Piano di risanamento
+VAG,52c,Übertragung des Versicherungsbestandes oder von Teilen davon sowie weiterer Teile des Versicherungsunternehmens,Transfert de tout ou partie du portefeuille d’assurance ou d’autres parties de l’entreprise d’assurance,Trasferimento del portafoglio o di parti di esso nonché di altre parti dell’impresa di assicurazione
+VAG,52d,Herabsetzung des bisherigen und Schaffung von neuem Eigenkapital sowie Wandlung von Fremd- in Eigenkapital und Forderungsreduktion,"Réduction du capital propre, création d’un nouveau capital propre, conversion des capitaux de tiers en capital propre et réduction des créances",Riduzione del capitale proprio esistente e costituzione di nuovo capitale proprio nonché conversione di capitale di terzi in capitale proprio e riduzione dei crediti
+VAG,52e,Anpassung von Versicherungsverträgen,Modification des contrats d’assurance,Adeguamento dei contratti d’assicurazione
+VAG,52f,"Rechte der Versicherten bei der Wandlung von Fremd- in Eigenkapital, bei der Forderungsreduktion sowie bei der Anpassung von Versicherungsverträgen","Droits des assurés en cas de conversion des capitaux de tiers en capital propre, de réduction des créances ou de modification des contrats","Diritti degli assicurati in caso di conversione di capitale di terzi in capitale proprio, di riduzione dei crediti e di adeguamento dei contratti d’assicurazione"
+VAG,52g,Aufschub der Beendigung von Verträgen,Ajournement de la résiliation de contrats,Differimento della disdetta di contratti
+VAG,52h,Aufschub der Beendigung von Rückversicherungsverträgen,Ajournement de la résiliation de contrats de réassurance,Differimento della disdetta di contratti di riassicurazione
+VAG,52i,Auswirkung der Sanierung eines Direktversicherungsunternehmens auf den Rückversicherungsvertrag,Effet de l’assainissement d’une entreprise d’assurance directe sur les contrats de réassurance,Effetto del risanamento di un’impresa di assicurazione diretta sul contratto di riassicurazione
+VAG,52j,Genehmigung des Sanierungsplans,Homologation du plan d’assainissement,Omologazione del piano di risanamento
+VAG,52k,Ablehnung des Sanierungsplans,Refus du plan d’assainissement,Rifiuto del piano di risanamento
+VAG,52l,Rechtswirkung des Sanierungsplans,Effets juridiques du plan d’assainissement,Effetto giuridico del piano di risanamento
+VAG,52m,Geltendmachung von Ansprüchen,Prétentions,Esercizio di pretese
+VAG,53,Konkurseröffnung,Ouverture de la faillite,Dichiarazione di fallimento
+VAG,54,Durchführung des Konkurses,Effets et procédure,Effetti e svolgimento
+VAG,54a,Forderungen Versicherter aus Versicherungsverträgen,Créances d’assurés nées de contrats d’assurance,Crediti degli assicurati derivanti da contratti d’assicurazione
+VAG,54abis,Gebundenes Vermögen,Fortune liée,Patrimonio vincolato
+VAG,54ater,Fremdkapitalinstrumente mit Eigenkapitalcharakter,Instruments d’emprunt assimilables à du capital propre,Strumenti di capitale di terzi assimilabili a capitale proprio
+VAG,54b,Gläubigerversammlung und Gläubigerausschuss,Assemblée des créanciers et commission de surveillance,Assemblea dei creditori e comitato dei creditori
+VAG,54bbis,Bei Schutzmassnahmen oder im Sanierungsverfahren eingegangene Verbindlichkeiten,Engagements contractés lors de mesures protectrices ou pendant la procédure d’assainissement,Impegni assunti con le misure di protezione o nella procedura di risanamento
+VAG,54c,Verteilung und Schluss des Verfahrens,Distribution et clôture de la procédure,Ripartizione e chiusura della procedura
+VAG,54d,Beschwerden gegen die Genehmigung des Sanierungsplans,Recours contre l’homologation du plan d’assainissement,Ricorsi contro l’omologazione del piano di risanamento
+VAG,54e,Beschwerden der Gläubigerinnen und Gläubiger und der Eignerinnen und Eigner bei Insolvenzmassnahmen,Recours des créanciers et des propriétaires lors de mesures en cas d’insolvabilité,Ricorsi di creditori e proprietari in caso di misure di insolvenza
+VAG,54f,Fristen,Délais de recours,Termini
+VAG,54g,Aufschiebende Wirkung,Effet suspensif,Effetto sospensivo
+VAG,54h,Nationaler Garantiefonds,Fonds national de garantie,Fondo nazionale di garanzia
+VAG,54i,Anerkennung ausländischer Konkursdekrete und Massnahmen,Reconnaissance des décisions de faillite et des mesures prononcées à l’étranger,Riconoscimento di decreti di fallimento e di misure esteri
+VAG,54j,Koordination mit ausländischen Verfahren,Coordination avec des procédures ouvertes à l’étranger,Coordinamento con le procedure estere
+VAG,57,Ausschluss der Forderungen Dritter,Exclusion des créances de tiers,Esclusione dei crediti di terzi
+VAG,58,Betreibungsort und Zwangsverwertung,For de la poursuite et réalisation forcée,Foro dell’esecuzione e realizzazione forzata
+VAG,59,Verfügungsbeschränkungen,Restrictions du droit de libre disposition,Restrizioni della facoltà di disporre
+VAG,60,Verzicht,Renonciation,Rinuncia
+VAG,61,Entzug der Bewilligung,Retrait de l’autorisation,Revoca dell’autorizzazione
+VAG,62,Übertragung des Versicherungsbestandes,Transfert du portefeuille d’assurance,Trasferimento del portafoglio
+VAG,63,Veröffentlichung,Publication,Pubblicazione
+VAG,64,Versicherungsgruppe,Groupe d’assurance,Gruppo assicurativo
+VAG,65,Unterstellung unter die Gruppenaufsicht,Assujettissement à la surveillance des groupes,Assoggettamento alla sorveglianza di gruppi
+VAG,66,Verhältnis zur Einzelaufsicht,Relations avec la surveillance individuelle,Relazione con la sorveglianza individuale
+VAG,67,Instrumente der Gruppenaufsicht,Instruments de la surveillance des groupes,Strumenti della sorveglianza dei gruppi
+VAG,68,Überwachung der Risiken,Surveillance des risques,Vigilanza sui rischi
+VAG,69,Solvabilität,Solvabilité,Solvibilità
+VAG,70,Prüfgesellschaft,Société d’audit,Società di audit
+VAG,71,Auskunfts- und Meldepflicht,Obligation de renseigner et d’annoncer,Obbligo d’informazione e di notifica
+VAG,71bis,Geschäftsplan,Plan d’exploitation,Piano d’esercizio
+VAG,72,Versicherungskonglomerat,Conglomérat d’assurance,Conglomerato assicurativo
+VAG,73,Unterstellung unter die Konglomeratsaufsicht,Assujettissement à la surveillance des conglomérats,Assoggettamento alla sorveglianza di conglomerati
+VAG,74,Verhältnis zur Einzel- und Gruppenaufsicht,Relations avec la surveillance individuelle et la surveillance des groupes,Relazione con la sorveglianza individuale e di gruppi
+VAG,75,Instrumente der Konglomeratsaufsicht,Instruments de la surveillance des conglomérats,Strumenti della sorveglianza di conglomerati assicurativi
+VAG,76,Überwachung der Risiken,Surveillance des risques,Vigilanza sui rischi
+VAG,77,Solvabilität,Solvabilité,Solvibilità
+VAG,78,Prüfgesellschaft,Société d’audit,Società di audit
+VAG,79,Auskunftspflicht,Obligation de renseigner,Obbligo d’informare
+VAG,79bis,Geschäftsplan,Plan d’exploitation,Piano d’esercizio
+VAG,80,Anspruch,Droits,Diritto
+VAG,81,Verfahren,Procédure,Procedura
+VAG,84,Tarifverfügungen,Décisions sur les tarifs,Decisioni tariffali
+VAG,85,Gerichte,Tribunaux,Contenzioso giudiziario
+VAG,86,Übertretungen,Contraventions,Contravvenzioni
+VAG,87,Vergehen,Délits,Delitti
+VAG,88,Vollzug,Exécution,Esecuzione
+VAG,89,Aufhebung und Änderung bisherigen Rechts,Abrogation et modification du droit en vigueur,Abrogazione e modifica del diritto vigente
+VAG,90,Übergangsbestimmungen,Dispositions transitoires,Disposizioni transitorie
+VAG,90a,Übergangsbestimmungen zur Änderung vom 18. März 2022,Dispositions transitoires de la modification du 18 mars 2022,Disposizioni transitorie della modifica del 18 marzo 2022
+VAG,91,Referendum und Inkrafttreten,Référendum et entrée en vigueur,Referendum ed entrata in vigore
+AVO,1,Versicherungstätigkeit in der Schweiz,Activité d’assurance en Suisse,Attività assicurativa in Svizzera
+AVO,1a,Wesentlichkeit der Funktionen von Gruppen- und Konglomeratsgesellschaften,Caractère significatif des fonctions des sociétés d’un groupe ou d’un conglomérat,Importanza delle funzioni di società del gruppo e del conglomerato
+AVO,1b,Grundsätze der Aufsicht,Principes de la surveillance,Principi della sorveglianza
+AVO,1c,Erleichterungen für kleine Versicherungsunternehmen,Allégements pour les petites entreprises d’assurance,Agevolazioni per le piccole imprese di assicurazione
+AVO,1d,Erleichterungen für Rückversicherungsunternehmen,Allégements pour les entreprises de réassurance,Agevolazioni per le imprese di riassicurazione
+AVO,1e,Erleichterungen bei Neubewilligungen,Allégements en cas de nouvel agrément,Agevolazioni per le nuove autorizzazioni
+AVO,1f,Befreiung von der Aufsicht,Libération de la surveillance,Esonero dalla sorveglianza
+AVO,1g,"Auflagen für Versicherungsunternehmen, die von der Aufsicht befreit sind",Conditions imposées aux entreprises d’assurance libérées de la surveillance,Condizioni per le imprese di assicurazione esonerate dalla sorveglianza
+AVO,1h,Der Aufsicht nicht unterstehende Versicherungsvermittlungstätigkeit,Activité des intermédiaires d’assurance non soumise à la surveillance,Attività di intermediazione assicurativa non sottoposta a sorveglianza
+AVO,3,Umfang der Bewilligung,Portée de l’agrément,Estensione dell’autorizzazione
+AVO,4,"Bewilligung von Fusionen, Spaltungen und Umwandlungen","Agrément de fusions, scissions et transformations","Autorizzazione in caso di fusioni, scissioni e trasformazioni"
+AVO,5,Mitteilungspflicht bei Änderungen des Geschäftsplans,Devoir d’information lors de modifications du plan d’exploitation,Obbligo di comunicazione in caso di modifiche del piano d’esercizio
+AVO,5a,Zusatzversicherungen von Krankenkassen,Assurances complémentaires pratiquées par les caisses-maladie,Assicurazioni complementari delle casse malati
+AVO,5b,Geschäfte im Zusammenhang mit dem Versicherungsgeschäft,Activités en rapport avec l’activité d’assurance,Attività connesse con l’attività assicurativa
+AVO,5c,Geschäfte ohne Zusammenhang mit dem Versicherungsgeschäft,Activités sans rapport avec l’activité d’assurance,Attività non connesse con l’attività assicurativa
+AVO,6,Grundsatz,Principe,Principio
+AVO,7,Lebensversicherung,Assurance sur la vie,Assicurazione sulla vita
+AVO,8,Schadenversicherung,Assurance dommages,Assicurazione contro i danni
+AVO,9,Rückversicherung,Réassurance,Riassicurazione
+AVO,10,Abweichung vom Mindestkapital,Dérogation au capital minimum,Deroga al capitale minimo
+AVO,12,Verwaltungsrat,Conseil d’administration,Consiglio di amministrazione
+AVO,13,Doppelfunktionen,Doubles fonctions,Doppia funzione
+AVO,14,Geschäftsführung,Direction,Gestione
+AVO,14a,Organisation,Organisation,Organizzazione
+AVO,14b,Begriff,Définition,Definizione
+AVO,14c,Offenlegung,Communication,Comunicazione
+AVO,16,Anforderungen,Exigences,Esigenze
+AVO,17,Pflichten und Befugnisse,Obligations et attributions,Obblighi e attribuzioni
+AVO,18,Vollmacht,Procuration,Procura
+AVO,19,Aufbewahrung der Akten,Conservation des documents,Conservazione degli atti
+AVO,20,Auslandgeschäft,Activités à l’étranger,Attività all’estero
+AVO,21,Ziel des Schweizer Solvenztests,But du test suisse de solvabilité,Obiettivo del test svizzero di solvibilità
+AVO,22,Schutzniveau des SST,Niveau de protection du SST,Livello di protezione del SST
+AVO,23,Berücksichtigung von Neugeschäft bei der Solvabilitätsbestimmung,Prise en compte des nouvelles affaires pour déterminer la solvabilité,Considerazione di nuovi contratti nella determinazione della solvibilità
+AVO,24,Marktkonformer Wert,Valeur conforme au marché,Valore conforme al mercato
+AVO,25,Grundsatz,Principe,Principio
+AVO,26,Bewertung von Aktiven,Évaluation des actifs,Valutazione degli attivi
+AVO,27,Bewertung von Verbindlichkeiten,Évaluation des engagements,Valutazione degli impegni
+AVO,28,Modelle zur Bewertung von Aktiven,Modèles d’évaluation des actifs,Modelli di valutazione degli attivi
+AVO,29,Berücksichtigung des Ausfallrisikos,Prise en compte du risque de défaillance,Considerazione del rischio di perdita
+AVO,30,Bewertung von Versicherungsverpflichtungen,Évaluation des engagements d’assurance,Valutazione degli impegni assicurativi
+AVO,31,Zinskurven,Courbes de taux,Curve di rendimento
+AVO,32,Begriffe,Définitions,Definizioni
+AVO,33,Erstellung der SST-Bilanz,Établissement du bilan SST,Allestimento del bilancio SST
+AVO,34,Anrechenbarkeit von risikoabsorbierenden Kapitalinstrumenten,Prise en compte des instruments de capital amortisseurs de risque,Computabilità di strumenti di capitale assorbenti il rischio
+AVO,35,Begriff und Berechnung,Définition et calcul,Definizione e calcolo
+AVO,36,Expected Shortfall,Expected shortfall,Expected shortfall
+AVO,37,"Anrechnung, Berücksichtigung und Feststellung der Überschuldung","Imputation, prise en compte et constatation du surendettement","Computo, considerazione e determinazione dell’eccedenza di debiti"
+AVO,38,Laufzeit,Échéance,Durata
+AVO,39,SST-Quotient,Quotient SST,Quoziente SST
+AVO,40,Ermittlung des SST,Détermination du SST,Determinazione del SST
+AVO,41,Annahmen bei der Ermittlung,Hypothèses retenues pour la détermination,Ipotesi alla base della determinazione
+AVO,42,Wesentlichkeit und Vereinfachungen,Caractère significatif et simplifications,Materialità e semplificazioni
+AVO,43,Szenarien,Scénarios,Scenari
+AVO,44,Grundsatz,Principe,Principio
+AVO,45,Standardmodelle,Modèles standard,Modelli standard
+AVO,46,Internes Modell oder Anpassung eines Standardmodells,Modèle interne ou adaptation d’un modèle standard,Modello interno o adeguamento di un modello standard
+AVO,47,"Wahl, Wechsel und Änderung des Modells","Choix, changement et modification du modèle","Scelta, cambiamento e modifica del modello"
+AVO,48,Häufigkeit der Ermittlung,Fréquence du calcul,Periodicità della determinazione
+AVO,49,Datenerhebung,Collecte des données,Rilevazione dei dati
+AVO,50,SST-Berichterstattung,Rapport SST,Rapporto SST
+AVO,50a,Stresstests,Tests de résistance,Stress test
+AVO,51,Interventionsschwellen,Seuils d’intervention,Soglie di intervento
+AVO,52,Allgemeine Massnahmen,Mesures générales,Misure generali
+AVO,53,Massnahmenplan,Plan de mesures,Piano di misure
+AVO,53a,Vereinfachungen,Simplifications,Semplificazioni
+AVO,53b,Aufschläge und Abschläge,Suppléments et réductions,Maggiorazioni e riduzioni
+AVO,55,Arten versicherungstechnischer Rückstellungen,Genres de provisions techniques,Generi di riserve tecniche
+AVO,56,Sollbetrag des gebundenen Vermögens,Débit de la fortune liée,Importo legale del patrimonio vincolato
+AVO,57,Sollbetrag für die Kranken- und Unfallversicherung,Débit pour l’assurance-maladie et l’assurance-accidents,Importo legale dell’assicurazione malattie e contro gli infortuni
+AVO,58,Grundsatz der Einzelberechnung,Principe du calcul individuel,Principio del calcolo individuale
+AVO,59,Bruttoprinzip,Système brut,Principio degli importi lordi
+AVO,62,Verstärkung versicherungstechnischer Rückstellungen,Renforcement des provisions techniques,Potenziamento delle riserve tecniche
+AVO,63,Deckung der Abfindungswerte,Couverture des valeurs de règlement,Copertura dei valori di liquidazione
+AVO,65,Zillmerung versicherungstechnischer Rückstellungen und Aktivierung nicht getilgter Abschlusskosten,Zillmérisation de provisions techniques et activation de frais d’acquisition non encore amortis,Zillmerizzazione delle riserve tecniche e attivazione di valori di riscatto non estinti
+AVO,68,Sollbetrag des gebundenen Vermögens,Débit de la fortune liée,Importo legale del patrimonio vincolato
+AVO,69,Arten versicherungstechnischer Rückstellungen,Genres de provisions techniques,Generi di riserve tecniche
+AVO,70,Mindestbetrag,Montant minimum,Importo minimo
+AVO,71,Ermittlung des Sollbetrags des gebundenen Vermögens,Calcul du débit de la fortune liée,Determinazione dell’importo legale del patrimonio vincolato
+AVO,72,Berichterstattung,Rapport,Rapporto
+AVO,73,Ausländischer Versicherungsbestand,Portefeuille d’assurance étranger,Portafoglio assicurativo straniero
+AVO,74,Deckung,Couverture,Copertura
+AVO,75,Effektenleihe und Pensionsgeschäft,Prêt de valeurs mobilières et opérations de mise ou de prise en pension,Prestito di valori mobiliari e operazioni pensionistiche
+AVO,76,Bestellung,Constitution,Costituzione
+AVO,76a,Besicherte Vermögenswerte,Biens garantis,Elementi patrimoniali garantiti
+AVO,77,Separate gebundene Vermögen,Fortunes liées distinctes,Patrimoni vincolati separati
+AVO,78,Verwaltung der Kapitalanlagen,Gestion des placements de capitaux,Amministrazione degli investimenti
+AVO,79,Zulässige Vermögenswerte,Biens admis,Elementi patrimoniali ammessi
+AVO,81,Zulässige Werte für anteilgebundene Lebensversicherungen,Biens admis pour les assurances sur la vie liées à des participations,Elementi ammessi per assicurazioni sulla vita vincolate a partecipazioni
+AVO,83,Begrenzungen,Limites,Limitazioni
+AVO,84,Eignung von Werten,Caractère approprié des biens,Idoneità dei valori
+AVO,85,Prüfungen durch die FINMA,Vérifications par la FINMA,Verifiche della FINMA
+AVO,86,Verwahrung der Werte,Conservation des biens,Custodia degli elementi
+AVO,87,Meldung und Haftung der Verwahrstelle,Communication et responsabilité du dépositaire,Comunicazione e responsabilità dell’ente di custodia
+AVO,88,Festverzinsliche Wertpapiere,Papiers-valeurs à intérêt fixe,Titoli a interesse fisso
+AVO,88a,Marchzinsen,Intérêts courus,Interessi maturati
+AVO,89,Kostenamortisationsmethode,Méthode d’amortissement des coûts,Metodo di ammortamento dei costi
+AVO,90,Wohn- und Geschäftshäuser,Immeubles d’habitation et commerciaux,Case d’abitazione ed edifici a uso commerciale
+AVO,91,Derivative Finanzinstrumente,Instruments financiers dérivés,Strumenti finanziari derivati
+AVO,91a,Anrechnungswert bei besicherten Werten,Valeur d’affectation des biens garantis,Valore computabile degli elementi garantiti
+AVO,91b,Bestellung von Sicherheiten bei derivativen Finanzinstrumenten,Constitution de sûretés pour les instruments financiers dérivés,Costituzione di garanzie per gli strumenti finanziari derivati
+AVO,92,Kollektive Kapitalanlagen,Placements collectifs,Investimenti collettivi di capitale
+AVO,93,Übrige Werte,Autres biens,Altri elementi
+AVO,93a,Anlagen zur Sicherstellung anteilgebundener Verträge,Placements servant à garantir les contrats liés à des participations,Investimenti a garanzia di contratti vincolati a partecipazioni
+AVO,94,Auf fremde Währung lautende Werte,Valeurs libellées en monnaies étrangères,Elementi in valuta estera
+AVO,95,Entscheid über die Bewertung,Décision d’évaluation,Decisione concernente la valutazione
+AVO,96,Ziel und Inhalt,But et contenu,Scopo e contenuto
+AVO,96a,Selbstbeurteilung der Risikosituation und des Kapitalbedarfs,Évaluation interne des risques et des besoins en capital,Autovalutazione della situazione di rischio e del fabbisogno in capitale
+AVO,97,Dokumentation,Documentation,Documentazione
+AVO,98,Operationelle Risiken,Risques opérationnels,Rischi operativi
+AVO,98a,Liquiditätsanforderungen,Exigences en matière de liquidités,Requisiti in materia di liquidità
+AVO,98b,Wirtschaftliche Bedeutung,Importance économique,Importanza economica
+AVO,98c,Kriterien für die Anwendung von Stabilisierungsplänen,Critères justifiant l’établissement d’un plan de stabilisation,Criteri per l’applicazione dei piani di stabilizzazione
+AVO,98d,"Inhalt, Erstellung und Genehmigung","Contenu, établissement et approbation","Contenuto, elaborazione e approvazione"
+AVO,98e,Berichterstattung,Rapport,Rapporto
+AVO,100,Grundsatz,Principe,Principio
+AVO,109,Aufsicht,Surveillance,Sorveglianza
+AVO,110,Wertpapiere und derivative Finanzinstrumente,Papiers-valeurs et instruments financiers dérivés,Titoli e strumenti finanziari derivati
+AVO,111,Risiken bei der Bewertung von Wertpapieren,Risques lors de l’évaluation des papiers-valeurs,Rischi nella valutazione di titoli
+AVO,111a,Bericht über die Finanzlage,Rapport sur la situation financière,Rapporto sulla situazione finanziaria
+AVO,111b,Mindestgliederung der Jahresrechnung,Structure minimale des comptes annuels,Articolazione minima del conto annuale
+AVO,111c,Professionelle Versicherungsnehmer,Preneurs d’assurance professionnels,Stipulanti professionisti
+AVO,111d,Anwendbarkeit der Bestimmungen über Versicherungsunternehmen,Applicabilité des dispositions relatives aux entreprises d’assurance,Applicabilità delle disposizioni concernenti le imprese di assicurazione
+AVO,111e,Begriffe,Définitions,Definizioni
+AVO,111f,Bewilligung,Agrément,Autorizzazione
+AVO,111g,Bewilligungsgesuch,Demande d’agrément,Domanda di autorizzazione
+AVO,111h,Änderungen in den Angaben und Unterlagen zum Bewilligungsgesuch,Modifications apportées aux informations et documents relatifs à la demande d’agrément,Mutamento delle indicazioni e dei documenti concernenti la domanda di autorizzazione
+AVO,111i,Konsolidierung,Consolidation,Consolidamento
+AVO,111j,Rechtsform,Forme juridique,Forma giuridica
+AVO,111k,Mindestkapital,Capital minimum,Capitale minimo
+AVO,111l,Gewährsvorschriften,Règles de garantie,Disposizioni sulla garanzia
+AVO,111m,Errichtung,Constitution,Costituzione
+AVO,111n,Teilvermögen,Compartiments,Segmenti patrimoniali
+AVO,111o,Finanzinstrumente,Instruments financiers,Strumenti finanziari
+AVO,111p,Anlegerversammlung,Assemblée des investisseurs,Assemblea degli investitori
+AVO,111q,Anlage des Vermögens,Placement de la fortune des groupes de risques,Investimento del patrimonio
+AVO,111r,Kostenbeteiligung,Participation aux frais,Partecipazione ai costi
+AVO,111s,Auskunft,Renseignement,Richiesta di informazioni
+AVO,111t,Buchführung und Rechnungslegung,Comptabilité et présentation des comptes,Contabilità e presentazione dei conti
+AVO,111u,Aufhebung,Suppression,Dissoluzione
+AVO,117,Missbrauch,Comportement abusif,Abuso
+AVO,118,Versicherungsleistungen mit Wartefrist,Prestations d’assurance avec délai d’attente,Prestazioni assicurative con termine di attesa
+AVO,119,Einlagen in Prämiendepots,Versements dans des dépôts de primes,Versamenti in depositi di premi
+AVO,119a,Herausgabe von Dokumenten an die Versicherungsnehmerinnen und -nehmer,Remise de documents au preneur d’assurance,Consegna di documenti agli stipulanti
+AVO,120,Grundsätze,Principes,Principi
+AVO,121,"Tarifierung ausserhalb der beruflichen Vorsorge: Technischer Zinssatz für Lebensversicherungen, die auf Schweizerfranken lauten",Tarification en dehors de la prévoyance professionnelle: taux d’intérêt technique pour les assurances sur la vie libellées en francs suisses,Tariffazione al di fuori della previdenza professionale: tasso d’interesse tecnico per le assicurazioni sulla vita denominate in franchi svizzeri
+AVO,121a,"Tarifierung ausserhalb der beruflichen Vorsorge: Technischer Zinssatz für Lebensversicherungen, die nicht auf Schweizerfranken lauten",Tarification en dehors de la prévoyance professionnelle: taux d’intérêt technique pour les assurances sur la vie non libellées en francs suisses,Tariffazione al di fuori della previdenza professionale: tasso d’interesse tecnico per le assicurazioni sulla vita non denominate in franchi svizzeri
+AVO,121b,Tarifierung ausserhalb der beruflichen Vorsorge: Gemeinsame Bestimmungen zum technischen Zinssatz für Lebensversicherungen,Tarification en dehors de la prévoyance professionnelle: dispositions communes relatives au taux d’intérêt technique applicable aux assurances sur la vie,Tariffazione al di fuori della previdenza professionale: disposizioni comuni concernenti il tasso d’interesse tecnico per le assicurazioni sulla vita
+AVO,121c,Tarifierung ausserhalb der beruflichen Vorsorge: Lebensversicherung mit nicht auf technische Zinssätze gestützter Tarifierung,Tarification en dehors de la prévoyance professionnelle: assurance sur la vie avec tarification non fondée sur des taux d’intérêt techniques,Tariffazione al di fuori della previdenza professionale: assicurazione sulla vita con tariffazione non basata su tassi d’interesse tecnici
+AVO,122,Sterbetafeln und weitere statistische Grundlagen,Tables de mortalité et autres bases statistiques,Tavole di mortalità e altre basi statistiche
+AVO,123,Tarifklassen und Erfahrungstarifierung,Classes tarifaires et tarification empirique,Classi tariffarie e tariffazione empirica
+AVO,124,Tarifierung in der Restschuldversicherung,Assurance de solde de dette,Tariffazione del debito residuo
+AVO,125,Invaliditätsversicherung,Assurance-invalidité,Assicurazione invalidità
+AVO,125a,Anteilgebundene Lebensversicherung,Assurance vie liée à des participations,Assicurazione sulla vita vincolata a partecipazioni
+AVO,126,Nachversicherungsgarantie,Garantie d’assurabilité,Garanzia di assicurazione supplementare
+AVO,127,Abfindungswerte,Valeurs de règlement,Valori di liquidazione
+AVO,128,Kapitaloption,Choix du capital,Opzione di capitale
+AVO,129,Beschränkung von Policendarlehen,Limitation des prêts sur police,Limitazioni di prestiti su polizza
+AVO,129a,Information in der nicht-qualifizierten Lebensversicherung: individuelle Offerte,Information dans l’assurance sur la vie non qualifiée: offre individuelle,Informazioni nell’assicurazione sulla vita non qualificata: offerta individuale
+AVO,129b,Information in der qualifizierten Lebensversicherung: individuelle Offerte,Information dans l’assurance sur la vie qualifiée: offre individuelle,Informazioni nell’assicurazione sulla vita qualificata: offerta individuale
+AVO,129c,Information in der qualifizierten Lebensversicherung: Entschädigungen Dritter,Information dans l’assurance sur la vie qualifiée: indemnisation de tiers,Informazioni nell’assicurazione sulla vita qualificata: indennità di terzi
+AVO,129d,Basisinformationsblatt in der qualifizierten Lebensversicherung: Bereitstellung,Feuille d’information de base dans l’assurance sur la vie qualifiée: préparation,Foglio informativo di base nell’assicurazione sulla vita qualificata: messa a disposizione
+AVO,129e,Basisinformationsblatt in der qualifizierten Lebensversicherung: Inhalt,Feuille d’information de base dans l’assurance sur la vie qualifiée: contenu,Foglio informativo di base nell’assicurazione sulla vita qualificata: contenuto
+AVO,129f,"Basisinformationsblatt in der qualifizierten Lebensversicherung: Umfang, Sprache und Gestaltung","Feuille d’information de base dans l’assurance sur la vie qualifiée: ampleur, langue et conception","Foglio informativo di base nell’assicurazione sulla vita qualificata: dimensioni, lingua e presentazione grafica"
+AVO,129g,Basisinformationsblatt in der qualifizierten Lebensversicherung: Für die Erstellung qualifizierte Dritte,Feuille d’information de base dans l’assurance sur la vie qualifiée: tiers qualifiés pour son établissement,Foglio informativo di base nell’assicurazione sulla vita qualificata: terzi qualificati alla redazione
+AVO,129h,Basisinformationsblatt in der qualifizierten Lebensversicherung: Vorläufige Fassung,Feuille d’information de base dans l’assurance sur la vie qualifiée: version provisoire,Foglio informativo di base nell’assicurazione sulla vita qualificata: versione provvisoria
+AVO,129i,Basisinformationsblatt in der qualifizierten Lebensversicherung: Angaben zu Art und Merkmalen,Feuille d’information de base dans l’assurance sur la vie qualifiée: informations sur le type et les caractéristiques,Foglio informativo di base nell’assicurazione sulla vita qualificata: indicazioni su genere e caratteristiche
+AVO,129j,Basisinformationsblatt in der qualifizierten Lebensversicherung: Angaben zu den Kosten,Feuille d’information de base dans l’assurance sur la vie qualifiée: informations relatives aux coûts,Foglio informativo di base nell’assicurazione sulla vita qualificata: indicazioni sui costi
+AVO,129k,Basisinformationsblatt in der qualifizierten Lebensversicherung: Überprüfung und Anpassung,Feuille d’information de base dans l’assurance sur la vie qualifiée: vérification et modification,Foglio informativo di base nell’assicurazione sulla vita qualificata: verifica e adeguamento
+AVO,129l,Basisinformationsblatt in der qualifizierten Lebensversicherung: Ausländische Dokumente,Feuille d’information de base dans l’assurance sur la vie qualifiée: documents étrangers,Foglio informativo di base nell’assicurazione sulla vita qualificata: documenti esteri
+AVO,129m,Angemessenheitsprüfung in der qualifizierten Lebensversicherung,Vérification du caractère approprié dans l’assurance sur la vie qualifiée,Verifica dell’appropriatezza nell’assicurazione sulla vita qualificata
+AVO,129n,Dokumentation in der qualifizierten Lebensversicherung,Documentation dans l’assurance sur la vie qualifiée,Documentazione nell’assicurazione sulla vita qualificata
+AVO,129o,Rechenschaftsablage in der qualifizierten Lebensversicherung,Reddition de compte dans l’assurance sur la vie qualifiée,Rendiconto nell’assicurazione sulla vita qualificata
+AVO,129p,Werbung in der qualifizierten Lebensversicherung,Publicité dans l’assurance sur la vie qualifiée,Pubblicità relativa all’assicurazione sulla vita qualificata
+AVO,130,Überschussbeteiligung,Participation aux excédents,Partecipazione alle eccedenze
+AVO,131,Versicherung von Kindern,Assurance d’enfants,Assicurazione di bambini
+AVO,132,Prämienanpassungsklauseln,Clauses d’adaptation des primes,Clausola di adeguamento dei premi
+AVO,133,Begriff,Définition,Definizione
+AVO,134,Vertragsinhalt,Contenu du contrat,Contenuto del contratto
+AVO,135,Rückerstattung nicht verbrauchter Prämienanteile,Restitution de parts de prime non utilisées,Rimborso di parti di premi non utilizzate
+AVO,136,Überschussfonds,Fonds d’excédents,Fondo delle eccedenze
+AVO,137,Zuteilung der Überschussanteile,Distribution des parts d’excédents,Assegnazione delle quote di eccedenze
+AVO,138,Schlussüberschuss,Excédent final,Eccedenza finale
+AVO,139,Jährliche Betriebsrechnung,Comptabilité annuelle,Conto d’esercizio annuo
+AVO,140,Informationspflichten,Devoirs d’information,Obbligo d’informare
+AVO,141,Anspruch auf Überschussanteile,Droit aux parts d’excédents,Diritto di partecipazione a quote di eccedenze
+AVO,142,Grundsätze zur Ermittlung,Principes généraux de calcul,Principi per il calcolo
+AVO,143,Sparprozess und Sparkomponente,Processus d’épargne et composante épargne,Processo e componente di risparmio
+AVO,144,Risikoprozess und Risikokomponente,Processus et composante de risque,Processo e componente di rischio
+AVO,145,Kostenprozess und Kostenkomponente,Processus et composante de frais,Processo e componente dei costi
+AVO,146,Besondere Fälle,Cas particuliers,Casi particolari
+AVO,147,Mindestquote und Ausschüttungsquote,Quote-part minimum et quote-part de distribution,Quota minima e quota di distribuzione
+AVO,148,Verwendung der Ausschüttungsquote,Utilisation de la quote-part de distribution,Utilizzazione della quota di distribuzione
+AVO,149,Verfahren bei positivem Gesamtsaldo,Procédure en cas de solde global positif,Procedura in caso di saldo totale positivo
+AVO,150,Verfahren bei negativem Gesamtsaldo,Procédure en cas de solde global négatif,Procedura in caso di saldo totale negativo
+AVO,151,Überschussfonds,Fonds d’excédents,Fondo delle eccedenze
+AVO,152,Bedingungen für die Zuteilung der Überschussanteile,Conditions de distribution des parts d’excédents,Condizioni per l’assegnazione di quote di eccedenze
+AVO,153,Grundsätze für die Zuteilung der Überschussanteile,Principes de distribution des parts d’excédents,Principi per l’assegnazione delle quote di eccedenze
+AVO,154a,Verwendung von nicht mehr benötigten versicherungstechnischen Rückstellungen,Utilisation de provisions techniques qui ne sont plus nécessaires,Impiego delle riserve tecniche non più necessarie
+AVO,155,Mitgabe von Alterungsrückstellungen,Restitution de provisions de vieillissement,Restituzione di riserve di senescenza
+AVO,156,Geschlossene Bestände,Portefeuilles fermés,Portafogli chiusi
+AVO,157,Tarifklassen und Erfahrungstarifierung in der Kollektivkrankentaggeldversicherung,Classes de tarif et tarification empirique dans l’assurance-maladie collective d’indemnités journalières,Classi tariffarie e tariffazione empirica nell’assicurazione collettiva d’indennità giornaliera in caso di malattia
+AVO,158,Gerichtsstand in der Kollektivkrankentaggeldversicherung,For dans l’assurance-maladie collective d’indemnités journalières,Foro competente per l’assicurazione collettiva d’indennità giornaliera in caso di malattia
+AVO,159,Versicherung von Kindern,Assurance d’enfants,Assicurazione di bambini
+AVO,160,Invaliditätsversicherung,Assurance-invalidité,Assicurazione per l’invalidità
+AVO,160a,Koordination zwischen den Aufsichtsbehörden,Coordination entre autorités de surveillance,Coordinamento tra le autorità di sorveglianza
+AVO,161,Gegenstand,Objet,Oggetto
+AVO,162,Ausnahmen vom Geltungsbereich,Exceptions au champ d’application,Eccezioni al campo d’applicazione
+AVO,163,Informationspflicht,Devoir d’information,Obbligo d’informare
+AVO,164,Organisation,Organisation,Organizzazione
+AVO,165,Verhältnis zwischen Kompositversicherungsunternehmen und Schadenregelungsunternehmen,Relation entre entreprise d’assurance multibranche et entreprise gestionnaire des sinistres,Rapporto tra impresa di assicurazione multirami e impresa di gestione dei sinistri
+AVO,166,Allgemeine Bestimmungen,Dispositions générales,Disposizioni generali
+AVO,167,Wahl eines Rechtsvertreters oder einer Rechtsvertreterin,Choix d’un mandataire,Scelta del rappresentante legale
+AVO,168,Entbindung vom Berufsgeheimnis,Déliement du secret professionnel,Scioglimento dal segreto d’ufficio
+AVO,169,Verfahren bei Meinungsverschiedenheiten,Procédure en cas de divergences d’opinion,Procedura in caso di divergenza d’opinioni
+AVO,170,Erfolgshonorar,Pacte sur une quote-part du litige,Patto su una quota della lite
+AVO,171,Kombinierte Feuer- und Elementarschadenversicherung,Assurance combinée incendie et dommages dus à des événements naturels,Assicurazione combinata contro l’incendio e i danni causati dagli elementi naturali
+AVO,172,Ausnahmen von der Versicherungspflicht,Exceptions à l’obligation d’assurance,Deroga all’obbligo di assicurazione
+AVO,173,Versicherte Elementarschäden,Dommages dus à des événements naturels assurés,Danni causati dagli elementi naturali assicurati
+AVO,174,Deckungsausschlüsse,Exclusions de la couverture,Esclusioni dalla copertura
+AVO,175,Selbstbehalt,Franchise,Franchigia
+AVO,176,Leistungsbegrenzungen,Limitation des prestations,Limitazioni della prestazione
+AVO,177,Berechnungsgrundlagen,Bases de calcul,Basi per il calcolo
+AVO,178,Genehmigung der Einheitsprämie und Bekanntgabe in der Police,Approbation de la prime uniforme et indication dans la police,Approvazione dei premi unici e comunicazione nella polizza
+AVO,179,Statistiken,Statistiques,Statistiche
+AVO,180,Ausnahmen,Exceptions,Deroghe
+AVO,181,Kosten,Frais,Spese
+AVO,182,Tätigkeit im Ausland,Activité à l’étranger,Attività all’estero
+AVO,182a,Versicherungsvermittlerinnen und -vermittler,Intermédiaires d’assurance,Intermediari assicurativi
+AVO,182b,Anschein der Ungebundenheit,Statut apparent d’intermédiaires en assurance non liés,Apparenza di attività di intermediazione non vincolata
+AVO,182c,Unzulässige Verhaltensweisen und Interessenkonflikte,Comportements prohibés et conflits d’intérêts,Comportamenti inammissibili e conflitti di interessi
+AVO,182d,Inhalt,Contenu,Contenuto
+AVO,183,Registrierungspflicht,Obligation d’enregistrement,Obbligo di registrazione
+AVO,184,Gesuch um Registrierung,Demande d’enregistrement,Domanda di registrazione
+AVO,185,Änderung von Tatsachen,Modification de faits,Mutamento di fatti
+AVO,186,"Sitz, Wohnsitz oder Niederlassung","Siège, domicile ou succursale","Sede, domicilio o succursale"
+AVO,187,Persönliche Voraussetzungen und guter Ruf,Conditions à remplir sur le plan personnel et bonne réputation,Requisiti personali e buona reputazione
+AVO,188,Anforderungen an die Unternehmensführung,Exigences relatives à la gouvernance d’entreprise,Requisiti posti al governo d’impresa
+AVO,189,Finanzielle Sicherheiten,Garanties financières,Garanzie finanziarie
+AVO,190,Mindeststandards,Normes minimales,Standard minimi
+AVO,190a,Einhaltung der Mindeststandards,Respect des normes minimales,Rispetto degli standard minimi
+AVO,190b,Berichterstattung,Rapports,Rapporto
+AVO,190c,Informationspflicht,Obligation d’information,Obbligo d’informare
+AVO,190d,Vereinbarung zwischen Versicherungsunternehmen,Accord entre entreprises d’assurance,Accordo tra imprese di assicurazione
+AVO,190e,Allgemeinverbindlichkeit von Regelungen der Vereinbarung zwischen Versicherungsunternehmen,Force obligatoire générale de dispositions de l’accord entre entreprises d’assurance,Carattere obbligatorio generale delle disposizioni dell’accordo tra imprese di assicurazione
+AVO,190f,Verstösse gegen allgemeinverbindliche Regelungen,Infractions à des dispositions qui ont force obligatoire générale,Infrazioni alle disposizioni aventi carattere obbligatorio generale
+AVO,191,Organisation,Organisation,Organizzazione
+AVO,192,Gruppenstruktur,Structure du groupe,Struttura del gruppo
+AVO,193,Gruppeninterne Vorgänge,Transactions internes,Processi interni al gruppo
+AVO,194,Überwachung gruppeninterner Vorgänge,Surveillance des transactions internes,Sorveglianza sui processi interni al gruppo
+AVO,195,Ziel und Inhalt,But et contenu,Scopo e contenuto
+AVO,196,Dokumentation,Documentation,Documentazione
+AVO,197a,Erstellung des Auflösungsplans,Établissement du plan de liquidation,Elaborazione del piano di liquidazione
+AVO,197b,Überprüfung des Auflösungsplanes,Contrôle du plan de liquidation,Verifica del piano di liquidazione
+AVO,197c,Berichterstattung,Rapports,Rapporto
+AVO,197d,Gruppenweites Informationssystem,Système d’information à l’échelle du groupe,Sistema d’informazione a livello di gruppo
+AVO,197e,International tätige Versicherungsgruppen,Groupes d’assurance actifs à l’international,Gruppi assicurativi attivi a livello internazionale
+AVO,198,Ermittlung und Berichterstattung,Calcul et rapport,Determinazione e rapporto
+AVO,198a,Konsolidierter Gruppen-SST,SST de groupe consolidé,SST di gruppo consolidato
+AVO,198b,Granularer Gruppen-SST,SST de groupe granulaire,SST di gruppo granulare
+AVO,198c,Erfüllung,Respect des exigences,Adempimento
+AVO,198d,Risikoabsorbierende Kapitalinstrumente,Instruments de capital amortisseurs de risque,Strumenti di capitale assorbenti il rischio
+AVO,203,Externe Überprüfung,Vérification externe,Controllo esterno
+AVO,203a,Bericht über die Finanzlage,Rapport sur la situation financière,Rapporto sulla situazione finanziaria
+AVO,204,Anwendbare Vorschriften,Dispositions applicables,Disposizioni applicabili
+AVO,205,Zuteilung der Unternehmen zum Versicherungs- und Finanzbereich,Répartition des entreprises entre les secteurs assurance et financier,Assegnazione delle imprese al settore assicurativo e finanziario
+AVO,216,Übergangsbestimmungen,Dispositions transitoires,Disposizioni transitorie
+AVO,216b,Übergangsbestimmungen zur Änderung vom 25. März 2015,Dispositions transitoires concernant la modification du 25 mars 2015,Disposizioni transitorie della modifica del 25 marzo 2015
+AVO,216c,Übergangsbestimmung zur Änderung vom 2. Juni 2023,Disposition transitoire relative à la modification du 2 juin 2023,Disposizione transitoria della modifica del 2 giugno 2023
+AVO,216d,Übergangsbestimmung zur Änderung vom 14. August 2024,Disposition transitoire relative à la modification du 14 août 2024,Disposizione transitoria della modifica del 14 agosto 2024
+AVO,217,Aufhebung bisherigen Rechts,Abrogation du droit en vigueur,Diritto previgente: abrogazione
+AVO,218,Inkrafttreten,Entrée en vigueur,Entrata in vigore

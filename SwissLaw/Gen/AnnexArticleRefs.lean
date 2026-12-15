@@ -21,6 +21,28 @@ def APV_FINMA : List Ref := [
 
 theorem APV_FINMA_faults : faults SwissLaw.Gen.APV_FINMA.act APV_FINMA = [] := by decide +kernel
 
+def AVO : List Ref := [
+  { site := "AVO Anhang 1", text := "Art. 3 Abs. 1", art := "3", path := "1", artIdx := 10, subIdx := some 0 },
+  { site := "AVO Anhang 2", text := "Art. 1b Abs. 2", art := "1b", path := "2", artIdx := 2, subIdx := some 4 },
+  { site := "AVO Anhang 3", text := "Art. 36", art := "36", path := "", artIdx := 52, subIdx := none },
+  { site := "AVO Anhang 4", text := "Art. 129f", art := "129f", path := "", artIdx := 197, subIdx := none },
+  { site := "AVO Anhang 4", text := "Artikel 129l", art := "129l", path := "", artIdx := 203, subIdx := none },
+  { site := "AVO Anhang 5", text := "Art. 129l", art := "129l", path := "", artIdx := 203, subIdx := none },
+  { site := "AVO Anhang 6", text := "Artikel 182c", art := "182c", path := "", artIdx := 266, subIdx := none },
+  { site := "AVO Anhang 6", text := "Art. 184", art := "184", path := "", artIdx := 269, subIdx := none },
+  { site := "AVO Anhang 6", text := "Artikel 188", art := "188", path := "", artIdx := 273, subIdx := none },
+  { site := "AVO Anhang 7", text := "Art. 190e", art := "190e", path := "", artIdx := 280, subIdx := none },
+  { site := "FINMA-GebV Anhang", text := "Art. 11 Abs. 1, 13 Abs. 2, 19 Abs. 2 und 99 Abs. 2", art := "11", path := "1", artIdx := 21, subIdx := some 0 },
+  { site := "FINMA-GebV Anhang", text := "Art. 127", art := "127", path := "", artIdx := 189, subIdx := none },
+  { site := "FINMA-GebV Anhang", text := "Art. 11 Abs. 1, 13 Abs. 2, 19 Abs. 2 und 99 Abs. 2", art := "13", path := "2", artIdx := 23, subIdx := some 1 },
+  { site := "FINMA-GebV Anhang", text := "Art. 11 Abs. 1, 13 Abs. 2, 19 Abs. 2 und 99 Abs. 2", art := "19", path := "2", artIdx := 32, subIdx := some 1 },
+  { site := "FINMA-GebV Anhang", text := "Art. 70–95", art := "70", path := "", artIdx := 95, subIdx := none },
+  { site := "FINMA-GebV Anhang", text := "Art. 70–95", art := "95", path := "", artIdx := 125, subIdx := none },
+  { site := "FINMA-GebV Anhang", text := "Art. 11 Abs. 1, 13 Abs. 2, 19 Abs. 2 und 99 Abs. 2", art := "99", path := "2", artIdx := 135, subIdx := some 1 }
+]
+
+theorem AVO_faults : faults SwissLaw.Gen.AVO.act AVO = [] := by decide +kernel
+
 def AVO_FINMA : List Ref := [
   { site := "AVO-FINMA Anhang 1", text := "Art. 40 Abs. 1", art := "40", path := "1", artIdx := 39, subIdx := some 0 },
   { site := "AVO-FINMA Anhang 2", text := "Art. 85 Abs. 1", art := "85", path := "1", artIdx := 84, subIdx := some 0 }
@@ -177,6 +199,7 @@ def ERV : List Ref := [
 theorem ERV_faults : faults SwissLaw.Gen.ERV.act ERV = [] := by decide +kernel
 
 def FIDLEG : List Ref := [
+  { site := "AVO Anhang 4", text := "Artikel 3 Buchstabe a", art := "3", path := "a", artIdx := 2, subIdx := some 0 },
   { site := "FIDLEG Anhang", text := "Art. 94", art := "94", path := "", artIdx := 93, subIdx := none },
   { site := "FIDLEV Anhang 1", text := "Artikel 47 Absatz 1", art := "47", path := "1", artIdx := 46, subIdx := some 0 },
   { site := "FIDLEV Anhang 1", text := "Artikel 47 Absatz 2 Buchstabe c", art := "47", path := "2/c", artIdx := 46, subIdx := some 7 },
@@ -639,5 +662,35 @@ def SaldoV_ESTV : List Ref := [
 ]
 
 theorem SaldoV_ESTV_faults : faults SwissLaw.Gen.SaldoV_ESTV.act SaldoV_ESTV = [] := by decide +kernel
+
+def VAG : List Ref := [
+  { site := "AVO Anhang 6", text := "Artikel 43", art := "43", path := "", artIdx := 69, subIdx := none },
+  { site := "AVO Anhang 7", text := "Art. 31a Abs. 1 Bst. c", art := "31a", path := "1/c", artIdx := 46, subIdx := some 3 },
+  { site := "AVO Anhang 7", text := "Art. 31a Abs. 1 Bst. e", art := "31a", path := "1/e", artIdx := 46, subIdx := some 5 },
+  { site := "AVO Anhang 7", text := "Art. 31a Abs. 1 Bst. f", art := "31a", path := "1/f", artIdx := 46, subIdx := some 6 },
+  { site := "AVO Anhang 7", text := "Art. 45", art := "45", path := "", artIdx := 71, subIdx := none },
+  { site := "FINMA-GebV Anhang", text := "Art. 1", art := "1", path := "", artIdx := 0, subIdx := none },
+  { site := "FINMA-GebV Anhang", text := "Art. 4 Abs. 2, 11 Abs. 2 und 27 Abs. 2", art := "11", path := "2", artIdx := 16, subIdx := some 3 },
+  { site := "FINMA-GebV Anhang", text := "Art. 3 Abs. 2, 4 Abs. 2, 21 und 62", art := "21", path := "", artIdx := 28, subIdx := none },
+  { site := "FINMA-GebV Anhang", text := "Art. 25", art := "25", path := "", artIdx := 33, subIdx := none },
+  { site := "FINMA-GebV Anhang", text := "Art. 4 Abs. 2, 11 Abs. 2 und 27 Abs. 2", art := "27", path := "2", artIdx := 35, subIdx := some 0 },
+  { site := "FINMA-GebV Anhang", text := "Art. 3 Abs. 1 und Art. 4", art := "3", path := "1", artIdx := 5, subIdx := some 0 },
+  { site := "FINMA-GebV Anhang", text := "Art. 3 Abs. 2, 4 Abs. 2, 21 und 62", art := "3", path := "2", artIdx := 5, subIdx := some 1 },
+  { site := "FINMA-GebV Anhang", text := "Art. 3 Abs. 1 und Art. 4", art := "4", path := "", artIdx := 6, subIdx := none },
+  { site := "FINMA-GebV Anhang", text := "Art. 3 Abs. 2, 4 Abs. 2, 21 und 62", art := "4", path := "2", artIdx := 6, subIdx := some 1 },
+  { site := "FINMA-GebV Anhang", text := "Art. 4 Abs. 2, 11 Abs. 2 und 27 Abs. 2", art := "4", path := "2", artIdx := 6, subIdx := some 1 },
+  { site := "FINMA-GebV Anhang", text := "Art. 4 Abs. 2 Bst. r", art := "4", path := "2/r", artIdx := 6, subIdx := some 22 },
+  { site := "FINMA-GebV Anhang", text := "Art. 41 und Art. 51 Abs. 2 Bst. g", art := "41", path := "", artIdx := 67, subIdx := none },
+  { site := "FINMA-GebV Anhang", text := "Art. 43 Abs. 1", art := "43", path := "1", artIdx := 69, subIdx := some 0 },
+  { site := "FINMA-GebV Anhang", text := "Art. 47 Abs. 1", art := "47", path := "1", artIdx := 75, subIdx := some 0 },
+  { site := "FINMA-GebV Anhang", text := "Art. 51 ff.", art := "51", path := "", artIdx := 79, subIdx := none },
+  { site := "FINMA-GebV Anhang", text := "Art. 41 und Art. 51 Abs. 2 Bst. g", art := "51", path := "2/g", artIdx := 79, subIdx := some 8 },
+  { site := "FINMA-GebV Anhang", text := "Art. 60", art := "60", path := "", artIdx := 116, subIdx := none },
+  { site := "FINMA-GebV Anhang", text := "Art. 3 Abs. 2, 4 Abs. 2, 21 und 62", art := "62", path := "", artIdx := 118, subIdx := none },
+  { site := "FinfraV Anhang 2", text := "Artikel 2 Absatz 1 Buchstabe a", art := "2", path := "1/a", artIdx := 1, subIdx := some 1 },
+  { site := "VAG Anhang", text := "Art. 89", art := "89", path := "", artIdx := 147, subIdx := none }
+]
+
+theorem VAG_faults : faults SwissLaw.Gen.VAG.act VAG = [("FINMA-GebV Anhang", "Art. 4 Abs. 2, 11 Abs. 2 und 27 Abs. 2", .noSubdivision)] := by decide +kernel
 
 end SwissLaw.Gen.AnnexArticleRefs

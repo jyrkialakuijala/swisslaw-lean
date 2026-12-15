@@ -84,7 +84,8 @@ NUM = r"\d+" + SUF
 SEP = r"(?:\s*(?:,|–|‒|-|und|oder|bis|sowie|et|ou|à|e|o|ed|od|a|nonché)\s*)"
 KEYWORD = {"DE": r"\b(?:Art\.|Artikel[ns]?)", "FRA": r"\b(?:art\.|articles?)",
            "ITA": r"\b(?:art\.|articol[oi])"}
-PERCENT = {"DE": r"(?<![\d,])(\d+(?:,\d+)?)\s*(?:Prozent(?!punkt)|%)", "FRA": r"(\d+(?:,\d+)?)\s*(?:%|pour cent)",
+# «1.5 Prozent» (AVO Art. 121 Abs. 4 Bst. c): a decimal point, read as the decimal comma, not as «5».
+PERCENT = {"DE": r"(?<![\d,.])(\d+(?:[,.]\d+)?)\s*(?:Prozent(?!punkt)|%)", "FRA": r"(\d+(?:,\d+)?)\s*(?:%|pour cent)",
            "ITA": r"(\d+(?:,\d+)?)\s*(?:%|per cento)"}
 # A whole amount: digits with optional thousands groups, not the tail of a
 # longer number (lookbehinds), so that «7500» and «7 500» compare equal.

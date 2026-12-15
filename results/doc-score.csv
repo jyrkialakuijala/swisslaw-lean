@@ -31,8 +31,8 @@ handout.txt,11,Art. 6 Abs. 1 FINMAG,6,ok,,ok,,yes
 handout.txt,12,Art. 13 Abs. 4 Bst. a FINMAG,13,ok,,ok,,yes
 handout.txt,13,Art. 13 Abs. 4 Bst. c FINMAG,13,failsNow,,failsNow,,yes
 handout.txt,14,Art. 15 Abs. 2 Bst. a FINMAG,15,failsNow,,failsNow,,yes
-handout.txt,15,Art. 3 Abs. 1 Bst. a FINMA-GebV,3,rewordedAhead,2027-01-01,rewordedAhead,2027-01-01,yes
-handout.txt,16,Art. 3 Abs. 1 Bst. b FINMA-GebV,3,ok,,ok,,yes
+handout.txt,15,Art. 3 Abs. 1 Bst. a FINMA-GebV,3,rewordedAhead,2027-01-01,(missed),,no
+handout.txt,16,Art. 3 Abs. 1 Bst. b FINMA-GebV,3,ok,,(missed),,no
 handout.txt,17,Art. 42a Abs. 3 FINMAG,42a,rewordedAhead,2027-01-01,rewordedAhead,2027-01-01,yes
 handout.txt,18,Art. 42a Abs. 5 FINMAG,42a,ok,,ok,,yes
 handout.txt,19,Art. 43 Abs. 1 FINMAG,43,rewordedAhead,2027-01-01,rewordedAhead,2027-01-01,yes

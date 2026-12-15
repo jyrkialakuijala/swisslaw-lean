@@ -188,3 +188,41 @@ SchKG,33a/2,power,,,Für das Massenverfahren kann der Bundesrat Ausnahmen vorseh
 SchKG,33a/4,task,,,Der Bundesrat regelt: das Format der Eingabe und ihrer Beilagen;
 SchKG,34/2,task,,,Der Bundesrat regelt: die zu verwendende Signatur;
 VStrR,107/1,task,,,Der Bundesrat erlässt die erforderlichen Ausführungsbestimmungen.
+VAG,2/4,task,,,Der Bundesrat regelt: was unter Ausübung einer Versicherungstätigkeit in der Schweiz zu verstehen ist;
+VAG,2a/2,task,,,Der Bundesrat legt die Kriterien zur Beurteilung der Wesentlichkeit fest.
+VAG,6/3,task,,,Der Bundesrat bezeichnet die Versicherungszweige.
+VAG,8/2,task,,,Der Bundesrat erlässt Bestimmungen über das Mindestkapital für die einzelnen Versicherungszweige.
+VAG,9b/1,task,,,Der Bundesrat erlässt Vorschriften zur Solvabilität.
+VAG,10/2,task,,,"Der Bundesrat regelt die Höhe, die Bestellung, die Dauer der Aufrechterhaltung und die Wiederherstellung des Organisationsfonds."
+VAG,11/2,task,,,Der Bundesrat bestimmt die Einzelheiten und berücksichtigt dabei namentlich die mit dem Geschäft verbundenen Risiken für das Versicherungsunternehmen und die Versicherungsnehmerinnen und -nehmer.
+VAG,14/4,task,,,"Der Bundesrat legt fest, welche beruflichen Fähigkeiten die Personen nach Absatz 1 haben müssen."
+VAG,14a/3,power,,,Der Bundesrat kann die Einzelheiten regeln;
+VAG,16/2,task,,,Der Bundesrat legt die Grundsätze zur Bestimmung der versicherungstechnischen Rückstellungen fest.
+VAG,20,task,,,"Der Bundesrat erlässt Vorschriften insbesondere über die Bestellung, die Belegenheit, die Deckung, die Veränderungen und die Kontrolle des gebundenen Vermögens."
+VAG,22/2,task,,,"Der Bundesrat erlässt Vorschriften über Ziel, Inhalt und Dokumentation des Risikomanagements."
+VAG,22a/2,task,,,"Der Bundesrat legt die Kriterien fest, nach denen ein Versicherungsunternehmen nach Absatz 1 als wirtschaftlich bedeutend gilt, sowie jene, nach denen die FINMA entscheidet, ob sie von einem Versicherungsunternehmen einen Stabilisierungsplan verlangen kann."
+VAG,23/2,task,,,"Der Bundesrat bestimmt, welche beruflichen Fähigkeiten der verantwortliche Aktuar oder die verantwortliche Aktuarin haben muss."
+VAG,30f/5,task,,,"Der Bundesrat erlässt Bestimmungen über: die Errichtung, Organisation und Aufhebung von Risikogruppen;"
+VAG,31/1,power,,,Der Bundesrat kann zum Schutz der Versicherten einschränkende Vorschriften für die verschiedenen Versicherungszweige erlassen.
+VAG,31a/2,task,,,"Auf Gesuch von Versicherungsunternehmen, die zusammen mindestens 66 Prozent der Prämien der Versicherten vertreten, kann der Bundesrat die Regelungen der Punkte nach Absatz 1 Buchstaben c–f auf dem Verordnungsweg allgemeinverbindlich erklären."
+VAG,31a/3,task,,,Der Bundesrat legt in der Verordnung nach Absatz 2 die Verstösse gegen die verbindlich erklärten Regelungen fest.
+VAG,32/2,task,,,Der Bundesrat regelt das Verhältnis zwischen Versicherungsunternehmen und Schadenregelungsunternehmen.
+VAG,33/4,task,,,Der Bundesrat erlässt nähere Vorschriften über: die Grundlagen für die Berechnung der Prämien;
+VAG,35/3,task,,,Der Bundesrat regelt die Einzelheiten.
+VAG,35/4,task,,,Der Bundesrat regelt die Einzelheiten.
+VAG,36/1,task,,,"Für Versicherungsunternehmen, welche die direkte Einzel- oder Kollektivlebensversicherung betreiben und Lebensversicherungsverträge mit Zinsgarantie erfüllen müssen, erlässt der Bundesrat Vorschriften zur Bestimmung des maximalen technischen Zinssatzes."
+VAG,36/3,power,,,"Der Bundesrat kann für die Versicherungsunternehmen nach Absatz 2 Vorschriften erlassen über: die Art und Weise, wie die Informationen, die aus der Abrechnung hervorgehen müssen, auszuweisen sind;"
+VAG,37/3,task,,,"Der Bundesrat erlässt Vorschriften über: die Art und Weise, wie die Informationen, die aus der getrennten Betriebsrechnung hervorgehen müssen, auszuweisen sind;"
+VAG,39b/3,power,,,"Der Bundesrat kann vorsehen, dass die Erstellung des Basisinformationsblatts qualifizierten Dritten übertragen werden kann."
+VAG,39f,task,,,Der Bundesrat erlässt ergänzende Bestimmungen zum Basisinformationsblatt.
+VAG,39f/a,task,,,Der Bundesrat erlässt ergänzende Bestimmungen zum Basisinformationsblatt.
+VAG,39f/b,task,,,Der Bundesrat erlässt ergänzende Bestimmungen zum Basisinformationsblatt.
+VAG,39f/c,task,,,Der Bundesrat erlässt ergänzende Bestimmungen zum Basisinformationsblatt.
+VAG,39f/d,task,,,Der Bundesrat erlässt ergänzende Bestimmungen zum Basisinformationsblatt.
+VAG,41/4,task,,,Der Bundesrat legt die Anforderungen an die Berufshaftpflichtversicherung sowie die Mindesthöhe der finanziellen Sicherheiten fest.
+VAG,43/3,task,,,"Der Bundesrat legt die Anforderungen an die Aus- und Weiterbildung für die Versicherungsvermittlerinnen und -vermittler fest, für die keine angemessenen Mindeststandards bestehen."
+VAG,45a/3,power,,,Der Bundesrat kann die Einzelheiten regeln;
+VAG,46/3,task,,,Der Bundesrat erlässt Ausführungsbestimmungen über die einzelnen Aufgaben.
+VAG,67/6,power,,,Der Bundesrat kann Bestimmungen zur Umsetzung international anerkannter Grundsätze für die Aufsicht über international tätige Versicherungsgruppen erlassen.
+VAG,75/6,power,,,Der Bundesrat kann Bestimmungen zur Umsetzung international anerkannter Grundsätze für die Aufsicht über international tätige Versicherungskonglomerate erlassen.
+VAG,90/4,power,,,"Der Bundesrat kann zum Erwerb der beruflichen Qualifikationen für die Personen nach den Artikeln 23, 28 und 44 eine Übergangsfrist vorsehen."

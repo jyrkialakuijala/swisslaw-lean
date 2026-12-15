@@ -131,6 +131,353 @@
    "itClass": "sicav"
   },
   {
+   "act": "AVO",
+   "site": "1b/1",
+   "kind": "inline",
+   "de": "FINMA",
+   "fr": "FINMA",
+   "it": "FINMA",
+   "frClass": "finma",
+   "itClass": "finma"
+  },
+  {
+   "act": "AVO",
+   "site": "1c/a",
+   "kind": "inline",
+   "de": "SST",
+   "fr": "SST",
+   "it": "SST",
+   "frClass": "sst",
+   "itClass": "sst"
+  },
+  {
+   "act": "AVO",
+   "site": "1c/a",
+   "kind": "inline",
+   "de": "SST-Quotient",
+   "fr": "quotient SST",
+   "it": "quoziente SST",
+   "frClass": "quotient sst",
+   "itClass": "quoziente sst"
+  },
+  {
+   "act": "AVO",
+   "site": "21",
+   "kind": "inline",
+   "de": "Schutzniveau",
+   "fr": "niveau de protection",
+   "it": "livello di protezione",
+   "frClass": "niveau de protection",
+   "itClass": "livello di protezione"
+  },
+  {
+   "act": "AVO",
+   "site": "21",
+   "kind": "inline",
+   "de": "Solvabilität",
+   "fr": "solvabilité",
+   "it": "solvibilità",
+   "frClass": "solvabilité",
+   "itClass": "solvibilità"
+  },
+  {
+   "act": "AVO",
+   "site": "22/1",
+   "kind": "inline",
+   "de": "Expected Shortfall nach Artikel 36",
+   "fr": "",
+   "it": "expected shortfall secondo l’art. 36",
+   "itClass": "expected shortfall secondo l’art. 36"
+  },
+  {
+   "act": "AVO",
+   "site": "24/2",
+   "kind": "inline",
+   "de": "Bewertungsmodell",
+   "fr": "modèle d’évaluation",
+   "it": "modello di valutazione",
+   "frClass": "modèle d’évaluation",
+   "itClass": "modello di valutazione"
+  },
+  {
+   "act": "AVO",
+   "site": "32/3",
+   "kind": "inline",
+   "de": "SST-Bilanz",
+   "fr": "bilan SST",
+   "it": "bilancio SST",
+   "frClass": "bilan sst",
+   "itClass": "bilancio sst"
+  },
+  {
+   "act": "AVO",
+   "site": "50/1",
+   "kind": "inline",
+   "de": "SST-Berichterstattung",
+   "fr": "rapport SST",
+   "it": "rapporto SST",
+   "frClass": "rapport sst",
+   "itClass": "rapporto sst"
+  },
+  {
+   "act": "AVO",
+   "site": "51/1",
+   "kind": "inline",
+   "de": "Interventionsschwellen",
+   "fr": "seuils d’intervention",
+   "it": "soglie di intervento",
+   "frClass": "seuils d’intervention",
+   "itClass": "soglie di intervento"
+  },
+  {
+   "act": "AVO",
+   "site": "62/1",
+   "kind": "inline",
+   "de": "Teilbestand",
+   "fr": "portefeuille partiel",
+   "it": "parte di portafoglio",
+   "frClass": "portefeuille partiel",
+   "itClass": "parte di portafoglio"
+  },
+  {
+   "act": "AVO",
+   "site": "69a/1/g",
+   "kind": "inline",
+   "de": "Leerverkäufe",
+   "fr": "ventes à découvert",
+   "it": "vendite allo scoperto",
+   "frClass": "ventes à découvert",
+   "itClass": "vendite allo scoperto"
+  },
+  {
+   "act": "AVO",
+   "site": "75",
+   "kind": "inline",
+   "de": "Securities Lending",
+   "fr": "securities lending",
+   "it": "securities lending",
+   "frClass": "securities lending",
+   "itClass": "securities lending"
+  },
+  {
+   "act": "AVO",
+   "site": "86/1",
+   "kind": "inline",
+   "de": "Eigenverwahrung",
+   "fr": "",
+   "it": "custodia in proprio",
+   "itClass": "custodia in proprio"
+  },
+  {
+   "act": "AVO",
+   "site": "89/1",
+   "kind": "inline",
+   "de": "Verfallsrendite",
+   "fr": "rendement à l’échéance",
+   "it": "rendimento alla scadenza",
+   "frClass": "rendement à l’échéance",
+   "itClass": "rendimento alla scadenza"
+  },
+  {
+   "act": "AVO",
+   "site": "91/3",
+   "kind": "inline",
+   "de": "Netting",
+   "fr": "netting",
+   "it": "netting",
+   "frClass": "netting",
+   "itClass": "netting"
+  },
+  {
+   "act": "AVO",
+   "site": "96a/1/a",
+   "kind": "inline",
+   "de": "Gesamtrisikoprofil",
+   "fr": "profil de risque global",
+   "it": "profilo di rischio complessivo",
+   "frClass": "profil de risque global",
+   "itClass": "profilo di rischio complessivo"
+  },
+  {
+   "act": "AVO",
+   "site": "111a/5",
+   "kind": "inline",
+   "de": "Rückversicherung durch Captives",
+   "fr": "réassurance exercée par les captives",
+   "it": "riassicurazione mediante captive",
+   "frClass": "réassurance exercée par les captives",
+   "itClass": "riassicurazione mediante captive"
+  },
+  {
+   "act": "AVO",
+   "site": "111n/1",
+   "kind": "inline",
+   "de": "Teilvermögen",
+   "fr": "compartiments",
+   "it": "segmenti patrimoniali",
+   "frClass": "compartiments",
+   "itClass": "segmenti patrimoniali"
+  },
+  {
+   "act": "AVO",
+   "site": "123/1",
+   "kind": "inline",
+   "de": "Erfahrungstarifierung",
+   "fr": "tarification empirique",
+   "it": "tariffazione empirica",
+   "frClass": "tarification empirique",
+   "itClass": "tariffazione empirica"
+  },
+  {
+   "act": "AVO",
+   "site": "124",
+   "kind": "inline",
+   "de": "Durchschnittsprämienmethoden",
+   "fr": "Méthode de calcul d’une prime moyenne",
+   "it": "metodi per il calcolo di premi medi",
+   "frClass": "méthode de calcul d’une prime moyenne",
+   "itClass": "metodi per il calcolo di premi medi"
+  },
+  {
+   "act": "AVO",
+   "site": "126/1",
+   "kind": "inline",
+   "de": "Nachversicherungsgarantie",
+   "fr": "garantie d’assurabilité",
+   "it": "garanzia di assicurazione supplementare",
+   "frClass": "garantie d’assurabilité",
+   "itClass": "garanzia di assicurazione supplementare"
+  },
+  {
+   "act": "AVO",
+   "site": "129/1",
+   "kind": "inline",
+   "de": "Policendarlehen",
+   "fr": "prêts sur police",
+   "it": "prestito su polizza",
+   "frClass": "prêts sur police",
+   "itClass": "prestito su polizza"
+  },
+  {
+   "act": "AVO",
+   "site": "133",
+   "kind": "inline",
+   "de": "Einzelverträge",
+   "fr": "",
+   "it": "contratti individuali",
+   "itClass": "contratti individuali"
+  },
+  {
+   "act": "AVO",
+   "site": "143/2/a",
+   "kind": "inline",
+   "de": "Nettokapitalertrag",
+   "fr": "produit net du capital",
+   "it": "reddito netto del capitale",
+   "frClass": "produit net du capital",
+   "itClass": "reddito netto del capitale"
+  },
+  {
+   "act": "AVO",
+   "site": "143/2",
+   "kind": "inline",
+   "de": "Sparkomponente",
+   "fr": "composante épargne",
+   "it": "componente di risparmio",
+   "frClass": "composante épargne",
+   "itClass": "componente di risparmio"
+  },
+  {
+   "act": "AVO",
+   "site": "144/2",
+   "kind": "inline",
+   "de": "Risikokomponente",
+   "fr": "composante risque",
+   "it": "componente rischio",
+   "frClass": "composante risque",
+   "itClass": "componente rischio"
+  },
+  {
+   "act": "AVO",
+   "site": "145/2",
+   "kind": "inline",
+   "de": "Kostenkomponente",
+   "fr": "composante frais",
+   "it": "componente dei costi",
+   "frClass": "composante frais",
+   "itClass": "componente dei costi"
+  },
+  {
+   "act": "AVO",
+   "site": "147/1",
+   "kind": "inline",
+   "de": "Ausschüt- tungsquote",
+   "fr": "quote-part de distribution",
+   "it": "quota di distribuzione",
+   "frClass": "quote part de distribution",
+   "itClass": "quota di distribuzione"
+  },
+  {
+   "act": "AVO",
+   "site": "147/1",
+   "kind": "inline",
+   "de": "Mindestquote",
+   "fr": "quote-part minimum",
+   "it": "quota minima",
+   "frClass": "quote part minimum",
+   "itClass": "quota minima"
+  },
+  {
+   "act": "AVO",
+   "site": "163",
+   "kind": "inline",
+   "de": "Kompositversicherungsunternehmen",
+   "fr": "entreprise d’assurance multibranche",
+   "it": "imprese di assicurazioni multirami",
+   "frClass": "entreprise d’assurance multibranche",
+   "itClass": "imprese di assicurazioni multirami"
+  },
+  {
+   "act": "AVO",
+   "site": "171/1",
+   "kind": "inline",
+   "de": "Fahrhabe und Gebäude",
+   "fr": "meubles et immeubles",
+   "it": "beni mobili e fabbricati",
+   "frClass": "meubles et immeubles",
+   "itClass": "beni mobili e fabbricati"
+  },
+  {
+   "act": "AVO",
+   "site": "173/3/e",
+   "kind": "inline",
+   "de": "Erdbeben",
+   "fr": "tremblements de terre",
+   "it": "terremoti",
+   "frClass": "tremblements de terre",
+   "itClass": "terremoti"
+  },
+  {
+   "act": "AVO",
+   "site": "198/1",
+   "kind": "inline",
+   "de": "Gruppen-SST",
+   "fr": "SST de groupe",
+   "it": "SST di gruppo",
+   "frClass": "sst de groupe",
+   "itClass": "sst di gruppo"
+  },
+  {
+   "act": "AVO",
+   "site": "198b/4",
+   "kind": "inline",
+   "de": "Cluster",
+   "fr": "cluster",
+   "it": "cluster",
+   "frClass": "cluster",
+   "itClass": "cluster"
+  },
+  {
    "act": "AVO-FINMA",
    "site": "1/1",
    "kind": "inline",
@@ -2276,7 +2623,7 @@
    "de": "SST",
    "fr": "Swiss Solvency Test, SST",
    "it": "SST",
-   "frClass": "swiss solvency test, sst",
+   "frClass": "sst",
    "itClass": "sst"
   },
   {
@@ -6340,6 +6687,76 @@
    "it": "prevenzione di reati di terrorismo",
    "frClass": "prévention des infractions terroristes",
    "itClass": "prevenzione di reati di terrorismo"
+  },
+  {
+   "act": "VAG",
+   "site": "2a/1",
+   "kind": "inline",
+   "de": "FINMA",
+   "fr": "FINMA",
+   "it": "FINMA",
+   "frClass": "finma",
+   "itClass": "finma"
+  },
+  {
+   "act": "VAG",
+   "site": "3/1",
+   "kind": "inline",
+   "de": "Versicherungsunternehmen",
+   "fr": "entreprise d’assurance",
+   "it": "impresa di assicurazione",
+   "frClass": "entreprise d’assurance",
+   "itClass": "impresa di assicurazione"
+  },
+  {
+   "act": "VAG",
+   "site": "30d/1",
+   "kind": "inline",
+   "de": "Direkt- oder Rückversicherungscaptive",
+   "fr": "captive d’assurance directe ou de réassurance",
+   "it": "imprese «captive»",
+   "frClass": "captive d’assurance directe ou de réassurance",
+   "itClass": "imprese captive"
+  },
+  {
+   "act": "VAG",
+   "site": "30e/3/b",
+   "kind": "inline",
+   "de": "Compliance",
+   "fr": "compliance",
+   "it": "conformità alle norme",
+   "frClass": "compliance",
+   "itClass": "conformità alle norme"
+  },
+  {
+   "act": "VAG",
+   "site": "32/1/a",
+   "kind": "inline",
+   "de": "Schadenregelungsunternehmen",
+   "fr": "entreprise gestionnaire des sinistres",
+   "it": "impresa di gestione dei sinistri",
+   "frClass": "entreprise gestionnaire des sinistres",
+   "itClass": "impresa di gestione dei sinistri"
+  },
+  {
+   "act": "VAG",
+   "site": "42/1",
+   "kind": "inline",
+   "de": "Register",
+   "fr": "registre",
+   "it": "registro",
+   "frClass": "registre",
+   "itClass": "registro"
+  },
+  {
+   "act": "VAG",
+   "site": "52a/3",
+   "kind": "inline",
+   "de": "Sanierungsbeauftragte oder Sanierungsbeauftragter",
+   "fr": "délégué à l’assainissement",
+   "it": "incaricato del risanamento",
+   "frClass": "délégué à l’assainissement",
+   "itClass": "incaricato del risanamento"
   }
  ],
  "variants": [
@@ -6426,7 +6843,8 @@
     "BankV",
     "FINIG",
     "FINIV",
-    "FinfraV"
+    "FinfraV",
+    "VAG"
    ]
   },
   {
@@ -6492,6 +6910,7 @@
     "Nettingvertrag"
    ],
    "acts": [
+    "AVO",
     "ERV",
     "FinfraG",
     "KKV-FINMA",

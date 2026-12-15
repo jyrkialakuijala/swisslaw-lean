@@ -5294,4 +5294,49 @@ def VStrROverrides : List Override := [
 /-- The overrides of the VStrR whose target is not a provision in force: exactly these. -/
 theorem VStrR_overrides : badOverrides VStrR.act VStrROverrides = ["23/1"] := by decide +kernel
 
+/-- Relations the VAG states between its provisions. -/
+def VAGOverrides : List Override := [
+  { site := "7", kind := .reserves, art := "15a", path := "" },
+  { site := "38/1", kind := .reserves, art := "33", path := "3" },
+  { site := "60/3", kind := .appliesByAnalogy, art := "61", path := "2" },
+  { site := "69/2", kind := .appliesByAnalogy, art := "9", path := "" },
+  { site := "69/2", kind := .appliesByAnalogy, art := "9c", path := "" },
+  { site := "70", kind := .appliesByAnalogy, art := "28", path := "" },
+  { site := "77/2", kind := .appliesByAnalogy, art := "9", path := "" },
+  { site := "77/2", kind := .appliesByAnalogy, art := "9c", path := "" },
+  { site := "78", kind := .appliesByAnalogy, art := "28", path := "" }
+]
+
+/-- The overrides of the VAG whose target is not a provision in force: exactly these. -/
+theorem VAG_overrides : badOverrides VAG.act VAGOverrides = [] := by decide +kernel
+
+/-- Relations the AVO states between its provisions. -/
+def AVOOverrides : List Override := [
+  { site := "5b/4", kind := .reserves, art := "5c", path := "" },
+  { site := "31/4", kind := .appliesByAnalogy, art := "28", path := "" },
+  { site := "40/5", kind := .appliesByAnalogy, art := "37", path := "" },
+  { site := "40/5", kind := .appliesByAnalogy, art := "38", path := "" },
+  { site := "83/4", kind := .excepts, art := "69a", path := "2" },
+  { site := "110/2", kind := .appliesByAnalogy, art := "111b", path := "1" },
+  { site := "141/2", kind := .reserves, art := "152", path := "3" },
+  { site := "151/2", kind := .reserves, art := "150", path := "c" },
+  { site := "154a/3", kind := .reserves, art := "155", path := "1" },
+  { site := "159", kind := .appliesByAnalogy, art := "131", path := "" },
+  { site := "182c/2", kind := .appliesByAnalogy, art := "14c", path := "" },
+  { site := "195/1", kind := .appliesByAnalogy, art := "96", path := "" },
+  { site := "195/1", kind := .appliesByAnalogy, art := "96a", path := "" },
+  { site := "195/1", kind := .appliesByAnalogy, art := "98", path := "" },
+  { site := "195/1", kind := .appliesByAnalogy, art := "98a", path := "" },
+  { site := "196/2", kind := .appliesByAnalogy, art := "97", path := "" },
+  { site := "198/1", kind := .appliesByAnalogy, art := "21", path := "" },
+  { site := "198/1", kind := .appliesByAnalogy, art := "53b", path := "" },
+  { site := "198d/3", kind := .appliesByAnalogy, art := "37", path := "4" },
+  { site := "203a", kind := .appliesByAnalogy, art := "111a", path := "" },
+  { site := "216c/6", kind := .derogates, art := "186", path := "1" },
+  { site := "216c/6", kind := .derogates, art := "186", path := "2" }
+]
+
+/-- The overrides of the AVO whose target is not a provision in force: exactly these. -/
+theorem AVO_overrides : badOverrides AVO.act AVOOverrides = [] := by decide +kernel
+
 end SwissLaw.Gen.Norms

@@ -1,14 +1,14 @@
 {
-  "acts": 47,
-  "articles": 6428,
-  "subdivisions": 21693,
-  "internalCitations": 3390,
-  "externalCitations": 2668,
-  "externalCitationsActIdentified": 2527,
-  "citationsIntoFormalizedActs": 1996,
-  "delegations": 1613,
+  "acts": 49,
+  "articles": 6905,
+  "subdivisions": 23401,
+  "internalCitations": 3705,
+  "externalCitations": 2812,
+  "externalCitationsActIdentified": 2676,
+  "citationsIntoFormalizedActs": 2205,
+  "delegations": 1825,
   "definedTerms": 74,
-  "amendmentEvents": 3901,
+  "amendmentEvents": 4217,
   "coverage": {
     "BV": {
       "modelled": 296,
@@ -197,6 +197,14 @@
     "VStrR": {
       "modelled": 0,
       "inForce": 335
+    },
+    "VAG": {
+      "modelled": 0,
+      "inForce": 624
+    },
+    "AVO": {
+      "modelled": 0,
+      "inForce": 1166
     }
   },
   "scrutiny": {
@@ -434,19 +442,29 @@
       "formalized": 0,
       "readForFinding": 0,
       "mechanicalOnly": 335
+    },
+    "VAG": {
+      "formalized": 0,
+      "readForFinding": 0,
+      "mechanicalOnly": 624
+    },
+    "AVO": {
+      "formalized": 0,
+      "readForFinding": 0,
+      "mechanicalOnly": 1166
     }
   },
   "circulars": {
     "circulars": 32,
     "bases": 148,
-    "faults": 16,
+    "faults": 19,
     "imprecise": 3
   },
   "finmaTasks": {
-    "clauses": 153,
-    "namedByOrdinance": 91,
-    "circularOnly": 27,
-    "neither": 35
+    "clauses": 199,
+    "namedByOrdinance": 122,
+    "circularOnly": 33,
+    "neither": 44
   },
   "upcoming2027": {
     "date": "2027-01-01",
@@ -458,10 +476,10 @@
     "formalizedChanged": 18,
     "formalizedChangedAhead": 17,
     "tasks": {
-      "clauses": 156,
-      "namedByOrdinance": 97,
-      "circularOnly": 9,
-      "wholeActOnly": 23,
+      "clauses": 202,
+      "namedByOrdinance": 128,
+      "circularOnly": 15,
+      "wholeActOnly": 32,
       "neither": 27
     }
   },
@@ -475,10 +493,10 @@
     "formalizedChanged": 0,
     "formalizedChangedAhead": 0,
     "tasks": {
-      "clauses": 156,
-      "namedByOrdinance": 97,
-      "circularOnly": 9,
-      "wholeActOnly": 23,
+      "clauses": 202,
+      "namedByOrdinance": 128,
+      "circularOnly": 15,
+      "wholeActOnly": 32,
       "neither": 27
     }
   },
@@ -498,16 +516,16 @@
     "formalizedChanged": 5,
     "formalizedChangedAhead": 0,
     "tasks": {
-      "clauses": 157,
-      "namedByOrdinance": 98,
-      "circularOnly": 9,
-      "wholeActOnly": 23,
+      "clauses": 203,
+      "namedByOrdinance": 129,
+      "circularOnly": 15,
+      "wholeActOnly": 32,
       "neither": 27
     }
   },
   "findings": {
     "proved": {
-      "reference": 31,
+      "reference": 36,
       "numbering": 0,
       "wording": 3,
       "logic": 48,
@@ -515,10 +533,10 @@
     },
     "mechanical": {
       "reference": 9,
-      "numbering": 26,
-      "wording": 150,
+      "numbering": 27,
+      "wording": 152,
       "logic": 0,
-      "outdated": 22
+      "outdated": 24
     },
     "reading": {
       "reference": 2,

@@ -217,13 +217,31 @@ def intoOR : List Ref := [
   { site := "SchKG:313/1", text := "Art. 20, 28, 29", art := "20", path := "", artIdx := 20, subIdx := none },
   { site := "SchKG:313/1", text := "Art. 20, 28, 29", art := "28", path := "", artIdx := 28, subIdx := none },
   { site := "SchKG:313/1", text := "Art. 20, 28, 29", art := "29", path := "", artIdx := 29, subIdx := none },
+  { site := "VAG:51a/6", text := "Art. 716a Abs. 1 Ziff. 7, 725a Abs. 3, 725b Abs. 3 und 728c Abs. 3", art := "716a", path := "1/7", artIdx := 1057, subIdx := some 7 },
+  { site := "VAG:51a/6", text := "Art. 716a Abs. 1 Ziff. 7, 725a Abs. 3, 725b Abs. 3 und 728c Abs. 3", art := "725a", path := "3", artIdx := 1071, subIdx := some 2 },
+  { site := "VAG:51a/6", text := "Art. 716a Abs. 1 Ziff. 7, 725a Abs. 3, 725b Abs. 3 und 728c Abs. 3", art := "725b", path := "3", artIdx := 1072, subIdx := some 2 },
+  { site := "VAG:51a/6", text := "Art. 716a Abs. 1 Ziff. 7, 725a Abs. 3, 725b Abs. 3 und 728c Abs. 3", art := "728c", path := "3", artIdx := 1082, subIdx := some 4 },
+  { site := "VAG:52m/6", text := "Artikeln 752–760", art := "752", path := "", artIdx := 1125, subIdx := none },
+  { site := "VAG:52m/6", text := "Artikeln 752–760", art := "760", path := "", artIdx := 1133, subIdx := none },
+  { site := "AVO:1f/c", text := "Artikel 727", art := "727", path := "", artIdx := 1075, subIdx := none },
+  { site := "AVO:111b/2", text := "Artikeln 959a Absätze 1 und 2, 959b Absätze 2 und 3 sowie 959c Absätze 1 und 2", art := "959a", path := "1", artIdx := 1379, subIdx := some 0 },
+  { site := "AVO:111b/2", text := "Artikeln 959a Absätze 1 und 2, 959b Absätze 2 und 3 sowie 959c Absätze 1 und 2", art := "959a", path := "2", artIdx := 1379, subIdx := some 13 },
+  { site := "AVO:111b/2", text := "Artikeln 959a Absätze 1 und 2, 959b Absätze 2 und 3 sowie 959c Absätze 1 und 2", art := "959b", path := "2", artIdx := 1380, subIdx := some 1 },
+  { site := "AVO:111b/2", text := "Artikeln 959a Absätze 1 und 2, 959b Absätze 2 und 3 sowie 959c Absätze 1 und 2", art := "959b", path := "3", artIdx := 1380, subIdx := some 13 },
+  { site := "AVO:111b/2", text := "Artikeln 959a Absätze 1 und 2, 959b Absätze 2 und 3 sowie 959c Absätze 1 und 2", art := "959c", path := "1", artIdx := 1381, subIdx := some 0 },
+  { site := "AVO:111b/2", text := "Artikeln 959a Absätze 1 und 2, 959b Absätze 2 und 3 sowie 959c Absätze 1 und 2", art := "959c", path := "2", artIdx := 1381, subIdx := some 5 },
+  { site := "AVO:111p/1", text := "Artikel 699–700 und 701a–703", art := "699", path := "", artIdx := 1025, subIdx := none },
+  { site := "AVO:111p/1", text := "Artikel 699–700 und 701a–703", art := "700", path := "", artIdx := 1028, subIdx := none },
+  { site := "AVO:111p/1", text := "Artikel 699–700 und 701a–703", art := "701a", path := "", artIdx := 1030, subIdx := none },
+  { site := "AVO:111p/1", text := "Artikel 699–700 und 701a–703", art := "703", path := "", artIdx := 1038, subIdx := none },
+  { site := "AVO:216d", text := "Artikel 319", art := "319", path := "", artIdx := 429, subIdx := none },
   { site := "LiqV-FINMA:55", text := "Artikeln 530, 552 und 594", art := "530", path := "", artIdx := 767, subIdx := none },
   { site := "LiqV-FINMA:55", text := "Artikeln 530, 552 und 594", art := "552", path := "", artIdx := 789, subIdx := none },
   { site := "LiqV-FINMA:55", text := "Artikeln 530, 552 und 594", art := "594", path := "", artIdx := 832, subIdx := none }
 ]
 
 /-- The ones that will not resolve: exactly these. -/
-theorem intoOR_faults : faults SwissLaw.Gen.Upcoming202707.OR.act intoOR = [("BankG:12/3/a", "Artikel 651 Absätze 1 und 2", .repealed), ("BankG:39", "Art. 752–760", .repealed), ("BEG:8a", "Artikel 697j Absatz 5", .repealed)] := by decide +kernel
+theorem intoOR_faults : faults SwissLaw.Gen.Upcoming202707.OR.act intoOR = [("BankG:12/3/a", "Artikel 651 Absätze 1 und 2", .repealed), ("BankG:39", "Art. 752–760", .repealed), ("BEG:8a", "Artikel 697j Absatz 5", .repealed), ("VAG:52m/6", "Artikeln 752–760", .repealed)] := by decide +kernel
 
 /-- Citations of the OR of 2027-07-01 in the FINMA circulars that stay in force. -/
 def circularsIntoOR : List Ref := [

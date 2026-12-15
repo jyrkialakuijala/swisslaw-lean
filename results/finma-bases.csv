@@ -85,8 +85,8 @@ MarV-FINMA,ERV,88,2,delegation,
 InsV-FINMA,BankG,28,4,delegation,
 InsV-FINMA,BankG,34,3,delegation,
 InsV-FINMA,BankV,12,2bis,delegation,
-InsV-FINMA,VAG,52a,4,outside,
-InsV-FINMA,VAG,54,3,outside,
+InsV-FINMA,VAG,52a,4,delegation,
+InsV-FINMA,VAG,54,3,delegation,
 InsV-FINMA,KAG,138,3,caseByCase,Die FINMA kann abweichende Verfügungen und Anordnungen treffen.
 InsV-FINMA,PfG,42,,byReference,Die Artikel 25–37g des Bankengesetzes vom 8. November 1934 gelten sinngemäss.
 InsV-FINMA,FINIG,67,,byReference,Die Bestimmungen des BankG über die Massnahmen bei Insolvenzgefahr und den Bankenkonkurs gelten für Fondsleitungen und Wertpapierhäuser sinngemäss. Die Bestimmungen des BankG über die Einlagensicherung und die nachrichtenlosen Vermögenswerte gelten für Wertpapierhäuser nach Artikel 41 Buchstabe a…
@@ -97,5 +97,5 @@ APV-FINMA,FINMA-PV,10,1,delegation,
 APV-FINMA,FINMA-PV,12,,delegation,
 DatV-FINMA,FINMAG,23,4,delegation,
 PDV-FINMA,FINMAG,13a,3,delegation,
-AVO-FINMA,VAG,,,outside,
-AVO-FINMA,AVO,,,outside,
+AVO-FINMA,VAG,,,wholeAct,
+AVO-FINMA,AVO,,,wholeAct,

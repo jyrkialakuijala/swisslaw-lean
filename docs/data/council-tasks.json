@@ -1510,5 +1510,309 @@
 "namedBy": "",
 "wholeAct": "",
 "sentence": "Der Bundesrat erlässt die erforderlichen Ausführungsbestimmungen."
+},
+{
+"act": "VAG",
+"site": "2/4",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat regelt: was unter Ausübung einer Versicherungstätigkeit in der Schweiz zu verstehen ist;"
+},
+{
+"act": "VAG",
+"site": "2a/2",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat legt die Kriterien zur Beurteilung der Wesentlichkeit fest."
+},
+{
+"act": "VAG",
+"site": "6/3",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat bezeichnet die Versicherungszweige."
+},
+{
+"act": "VAG",
+"site": "8/2",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt Bestimmungen über das Mindestkapital für die einzelnen Versicherungszweige."
+},
+{
+"act": "VAG",
+"site": "9b/1",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt Vorschriften zur Solvabilität."
+},
+{
+"act": "VAG",
+"site": "10/2",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat regelt die Höhe, die Bestellung, die Dauer der Aufrechterhaltung und die Wiederherstellung des Organisationsfonds."
+},
+{
+"act": "VAG",
+"site": "11/2",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat bestimmt die Einzelheiten und berücksichtigt dabei namentlich die mit dem Geschäft verbundenen Risiken für das Versicherungsunternehmen und die Versicherungsnehmerinnen und -nehmer."
+},
+{
+"act": "VAG",
+"site": "14/4",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat legt fest, welche beruflichen Fähigkeiten die Personen nach Absatz 1 haben müssen."
+},
+{
+"act": "VAG",
+"site": "14a/3",
+"kind": "power",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat kann die Einzelheiten regeln;"
+},
+{
+"act": "VAG",
+"site": "16/2",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat legt die Grundsätze zur Bestimmung der versicherungstechnischen Rückstellungen fest."
+},
+{
+"act": "VAG",
+"site": "20",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt Vorschriften insbesondere über die Bestellung, die Belegenheit, die Deckung, die Veränderungen und die Kontrolle des gebundenen Vermögens."
+},
+{
+"act": "VAG",
+"site": "22/2",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt Vorschriften über Ziel, Inhalt und Dokumentation des Risikomanagements."
+},
+{
+"act": "VAG",
+"site": "22a/2",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat legt die Kriterien fest, nach denen ein Versicherungsunternehmen nach Absatz 1 als wirtschaftlich bedeutend gilt, sowie jene, nach denen die FINMA entscheidet, ob sie von einem Versicherungsunternehmen einen Stabilisierungsplan verlangen kann."
+},
+{
+"act": "VAG",
+"site": "23/2",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat bestimmt, welche beruflichen Fähigkeiten der verantwortliche Aktuar oder die verantwortliche Aktuarin haben muss."
+},
+{
+"act": "VAG",
+"site": "30f/5",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt Bestimmungen über: die Errichtung, Organisation und Aufhebung von Risikogruppen;"
+},
+{
+"act": "VAG",
+"site": "31/1",
+"kind": "power",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat kann zum Schutz der Versicherten einschränkende Vorschriften für die verschiedenen Versicherungszweige erlassen."
+},
+{
+"act": "VAG",
+"site": "31a/2",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Auf Gesuch von Versicherungsunternehmen, die zusammen mindestens 66 Prozent der Prämien der Versicherten vertreten, kann der Bundesrat die Regelungen der Punkte nach Absatz 1 Buchstaben c–f auf dem Verordnungsweg allgemeinverbindlich erklären."
+},
+{
+"act": "VAG",
+"site": "31a/3",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat legt in der Verordnung nach Absatz 2 die Verstösse gegen die verbindlich erklärten Regelungen fest."
+},
+{
+"act": "VAG",
+"site": "32/2",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat regelt das Verhältnis zwischen Versicherungsunternehmen und Schadenregelungsunternehmen."
+},
+{
+"act": "VAG",
+"site": "33/4",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt nähere Vorschriften über: die Grundlagen für die Berechnung der Prämien;"
+},
+{
+"act": "VAG",
+"site": "35/3",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat regelt die Einzelheiten."
+},
+{
+"act": "VAG",
+"site": "35/4",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat regelt die Einzelheiten."
+},
+{
+"act": "VAG",
+"site": "36/1",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Für Versicherungsunternehmen, welche die direkte Einzel- oder Kollektivlebensversicherung betreiben und Lebensversicherungsverträge mit Zinsgarantie erfüllen müssen, erlässt der Bundesrat Vorschriften zur Bestimmung des maximalen technischen Zinssatzes."
+},
+{
+"act": "VAG",
+"site": "36/3",
+"kind": "power",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat kann für die Versicherungsunternehmen nach Absatz 2 Vorschriften erlassen über: die Art und Weise, wie die Informationen, die aus der Abrechnung hervorgehen müssen, auszuweisen sind;"
+},
+{
+"act": "VAG",
+"site": "37/3",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt Vorschriften über: die Art und Weise, wie die Informationen, die aus der getrennten Betriebsrechnung hervorgehen müssen, auszuweisen sind;"
+},
+{
+"act": "VAG",
+"site": "39b/3",
+"kind": "power",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat kann vorsehen, dass die Erstellung des Basisinformationsblatts qualifizierten Dritten übertragen werden kann."
+},
+{
+"act": "VAG",
+"site": "39f",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt ergänzende Bestimmungen zum Basisinformationsblatt."
+},
+{
+"act": "VAG",
+"site": "39f/a",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt ergänzende Bestimmungen zum Basisinformationsblatt."
+},
+{
+"act": "VAG",
+"site": "39f/b",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt ergänzende Bestimmungen zum Basisinformationsblatt."
+},
+{
+"act": "VAG",
+"site": "39f/c",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt ergänzende Bestimmungen zum Basisinformationsblatt."
+},
+{
+"act": "VAG",
+"site": "39f/d",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt ergänzende Bestimmungen zum Basisinformationsblatt."
+},
+{
+"act": "VAG",
+"site": "41/4",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat legt die Anforderungen an die Berufshaftpflichtversicherung sowie die Mindesthöhe der finanziellen Sicherheiten fest."
+},
+{
+"act": "VAG",
+"site": "43/3",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat legt die Anforderungen an die Aus- und Weiterbildung für die Versicherungsvermittlerinnen und -vermittler fest, für die keine angemessenen Mindeststandards bestehen."
+},
+{
+"act": "VAG",
+"site": "45a/3",
+"kind": "power",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat kann die Einzelheiten regeln;"
+},
+{
+"act": "VAG",
+"site": "46/3",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt Ausführungsbestimmungen über die einzelnen Aufgaben."
+},
+{
+"act": "VAG",
+"site": "67/6",
+"kind": "power",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat kann Bestimmungen zur Umsetzung international anerkannter Grundsätze für die Aufsicht über international tätige Versicherungsgruppen erlassen."
+},
+{
+"act": "VAG",
+"site": "75/6",
+"kind": "power",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat kann Bestimmungen zur Umsetzung international anerkannter Grundsätze für die Aufsicht über international tätige Versicherungskonglomerate erlassen."
+},
+{
+"act": "VAG",
+"site": "90/4",
+"kind": "power",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat kann zum Erwerb der beruflichen Qualifikationen für die Personen nach den Artikeln 23, 28 und 44 eine Übergangsfrist vorsehen."
 }
 ]

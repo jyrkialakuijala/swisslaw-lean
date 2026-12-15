@@ -356,6 +356,8 @@ def refs : List Ref := [
   { site := "44a/6", text := "Artikel 43 Absätze 2 und 3", art := "43", path := "3", artIdx := 52, subIdx := some 2 },
   { site := "45", text := "Artikel 42", art := "42", path := "", artIdx := 48, subIdx := none },
   { site := "45", text := "Artikel 43", art := "43", path := "", artIdx := 52, subIdx := none },
+  { site := "45a/1/a", text := "Art. 59 und 62 Abs. 1 Bst. c", art := "59", path := "", artIdx := 76, subIdx := none },
+  { site := "45a/1/a", text := "Art. 59 und 62 Abs. 1 Bst. c", art := "62", path := "1/c", artIdx := 81, subIdx := some 3 },
   { site := "45a/1/d", text := "Art. 62 Abs. 3 Bst. b", art := "62", path := "3/b", artIdx := 81, subIdx := some 7 },
   { site := "45a/1/f", text := "Art. 88", art := "88", path := "", artIdx := 140, subIdx := none },
   { site := "45a/2/b", text := "Artikel 59b Absatz 3", art := "59b", path := "3", artIdx := 78, subIdx := some 9 },

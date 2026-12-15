@@ -1,4 +1,14 @@
 group,site,text
+dc4be7255e,BankG 46/2,"Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft"
+dc4be7255e,BankG 47/2,"Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft"
+dc4be7255e,FINIG 69/3,"Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft"
+dc4be7255e,FINMAG 44/2,"Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft"
+dc4be7255e,FINMAG 45/2,"Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft"
+dc4be7255e,FINMAG 46/2,"Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft"
+dc4be7255e,FINMAG 47/2,"Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft"
+dc4be7255e,FinfraG 147/3,"Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft"
+dc4be7255e,KAG 148/2,"Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft"
+dc4be7255e,VAG 87/2,"Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft"
 0db1866471,AOV 2/2/d,einen von der betreffenden Person unterzeichneten Lebenslauf
 0db1866471,BankV 8/1/a/2,einen von der betreffenden Person unterzeichneten Lebenslauf
 0db1866471,FIDLEV 34/2/b,einen von der betreffenden Person unterzeichneten Lebenslauf
@@ -13,20 +23,16 @@ d395c3f50d,FinfraG 148,"Mit Busse bis zu 500 000 Franken wird bestraft, wer vors
 d395c3f50d,FinfraG 149,"Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich"
 d395c3f50d,FinfraG 153/1,"Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich"
 d395c3f50d,KAG 149/1,"Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich"
-dc4be7255e,BankG 46/2,"Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft"
-dc4be7255e,BankG 47/2,"Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft"
-dc4be7255e,FINIG 69/3,"Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft"
-dc4be7255e,FINMAG 44/2,"Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft"
-dc4be7255e,FINMAG 45/2,"Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft"
-dc4be7255e,FINMAG 46/2,"Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft"
-dc4be7255e,FINMAG 47/2,"Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft"
-dc4be7255e,FinfraG 147/3,"Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft"
-dc4be7255e,KAG 148/2,"Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft"
 6017292d70,BankG 46/1,"Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich"
 6017292d70,BankG 47/1,"Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich"
 6017292d70,FINIG 69/1,"Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich"
 6017292d70,FINMAG 47/1,"Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich"
 6017292d70,FinfraG 147/1,"Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich"
+6017292d70,VAG 87/1,"Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich"
+4b520a8841,FIDLEG 89,"Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich"
+4b520a8841,FinfraG 150,"Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich"
+4b520a8841,StGB 325ter/1,"Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich"
+4b520a8841,VAG 86/1,"Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich"
 e4d4c650ce,BankG 2bis/1/b,"diejenigen Gruppengesellschaften mit Sitz in der Schweiz, die für die bewilligungspflichtigen Tätigkeiten wesentliche Funktionen erfüllen (wesentliche Gruppengesellschaften)"
 e4d4c650ce,FINIG 4/1/b,"diejenigen Gruppengesellschaften mit Sitz in der Schweiz, die für die bewilligungspflichtigen Tätigkeiten wesentliche Funktionen erfüllen (wesentliche Gruppengesellschaften)"
 e4d4c650ce,FinfraG 3/1/b,"diejenigen Gruppengesellschaften mit Sitz in der Schweiz, die für die bewilligungspflichtigen Tätigkeiten wesentliche Funktionen erfüllen (wesentliche Gruppengesellschaften)"
@@ -48,6 +54,12 @@ a4225f687b,FinfraG 147/4,Die Verletzung des Berufsgeheimnisses ist auch nach Bee
 5ad5a79ccf,BankG 47/5,Vorbehalten bleiben die eidgenössischen und kantonalen Bestimmungen über die Zeugnispflicht und über die Auskunftspflicht gegenüber einer Behörde
 5ad5a79ccf,FINIG 69/5,Vorbehalten bleiben die eidgenössischen und kantonalen Bestimmungen über die Zeugnispflicht und über die Auskunftspflicht gegenüber einer Behörde
 5ad5a79ccf,FinfraG 147/5,Vorbehalten bleiben die eidgenössischen und kantonalen Bestimmungen über die Zeugnispflicht und über die Auskunftspflicht gegenüber einer Behörde
+5c9368754a,BankG 35/1/b,einen Gläubigerausschuss einzurichten sowie dessen Zusammensetzung und Kompetenzen festzulegen
+5c9368754a,KAG 138a/1/b,einen Gläubigerausschuss einzurichten sowie dessen Zusammensetzung und Kompetenzen festzulegen
+5c9368754a,VAG 54b/1/b,einen Gläubigerausschuss einzurichten sowie dessen Zusammensetzung und Kompetenzen festzulegen
+84ee5ae91e,BankG 37e/3,Die FINMA trifft die nötigen Anordnungen zur Schliessung des Verfahrens. Sie macht die Schliessung öffentlich bekannt
+84ee5ae91e,KAG 138b/3,Die FINMA trifft die nötigen Anordnungen zur Schliessung des Verfahrens. Sie macht die Schliessung öffentlich bekannt
+84ee5ae91e,VAG 54c/3,Die FINMA trifft die nötigen Anordnungen zur Schliessung des Verfahrens. Sie macht die Schliessung öffentlich bekannt
 b243f10e11,BankV 8/1/a/1,"Angaben über Nationalität, Wohnsitz, qualifizierte Beteiligungen an anderen Gesellschaften und hängige Gerichts- und Verwaltungsverfahren"
 b243f10e11,FIDLEV 34/2/a,"Angaben über Nationalität, Wohnsitz, qualifizierte Beteiligungen an anderen Gesellschaften und hängige Gerichts- und Verwaltungsverfahren"
 b243f10e11,FinfraV 10/1/a/1,"Angaben über Nationalität, Wohnsitz, qualifizierte Beteiligungen an anderen Gesellschaften und hängige Gerichts- und Verwaltungsverfahren"
@@ -72,9 +84,6 @@ fa2067c7bb,FINIV 46/a,der Verlustvortrag und der Verlust des laufenden Geschäft
 fa2067c7bb,FINIV 61/a,der Verlustvortrag und der Verlust des laufenden Geschäftsjahres
 fa2067c7bb,FINIV 70a/4/a,der Verlustvortrag und der Verlust des laufenden Geschäftsjahres
 fa2067c7bb,KKV 23/a,der Verlustvortrag und der Verlust des laufenden Geschäftsjahres
-4b520a8841,FIDLEG 89,"Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich"
-4b520a8841,FinfraG 150,"Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich"
-4b520a8841,StGB 325ter/1,"Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich"
 d36fb741e7,FINIV 75/5,Für die Erstattung der Meldung können Dritte beigezogen werden
 d36fb741e7,FinfraG 104/5,Für die Erstattung der Meldung können Dritte beigezogen werden
 d36fb741e7,FinfraV 37/5,Für die Erstattung der Meldung können Dritte beigezogen werden
@@ -90,19 +99,58 @@ f021c9ba8c,GwV 22a/2/b,"natürliche Personen, die direkt oder indirekt mit minde
 843eb4b78d,GwV 22d/1/c,An internen Weiterbildungsveranstaltungen nehmen mindestens drei Personen teil
 79f01dc24d,AOV 15/2,Es wird die effektive Dauer der Weiterbildungsveranstaltung angerechnet. Fachreferate und Fachunterricht werden mit der doppelten Referats- oder Unterrichtsdauer angerechnet
 79f01dc24d,GwV 22d/2,Es wird die effektive Dauer der Weiterbildungsveranstaltung angerechnet. Fachreferate und Fachunterricht werden mit der doppelten Referats- oder Unterrichtsdauer angerechnet
+3c5a9c9ac1,AVO 129e/2,Spezialrechtliche produktspezifische Anforderungen bleiben vorbehalten
+3c5a9c9ac1,FIDLEV 58/2,Spezialrechtliche produktspezifische Anforderungen bleiben vorbehalten
+3c5a9c9ac1,FIDLEV 88/2,Spezialrechtliche produktspezifische Anforderungen bleiben vorbehalten
+2f5f10f11e,AVO 129g/1,"Als qualifizierte Dritte gelten Personen, die eine fachgerechte Erstellung des Basisinformationsblatts gewährleisten können"
+2f5f10f11e,FIDLEV 84/1,"Als qualifizierte Dritte gelten Personen, die eine fachgerechte Erstellung des Basisinformationsblatts gewährleisten können"
+8bd6c9055d,AVO 111n/3/c,die Prüfungspflichten der Prüfgesellschaft bei der Vereinigung
+8bd6c9055d,KKV 115/2/b,die Prüfungspflichten der Prüfgesellschaft bei der Vereinigung
+839f96470d,AVO 5c/2,Vorbehalten bleiben abweichende staatsvertragliche Bestimmungen
+839f96470d,VAG 15/3,Vorbehalten bleiben abweichende staatsvertragliche Bestimmungen
 31586bbb5a,BankG 23bis/2,Die FINMA kann bei diesen Personen jederzeit Prüfungen vornehmen
 31586bbb5a,FINIG 64/2,Die FINMA kann bei diesen Personen jederzeit Prüfungen vornehmen
 0d83e6f869,BankG 49/2,"Wer fahrlässig handelt, wird mit Busse bis zu 150 000 Franken bestraft"
 0d83e6f869,FinfraG 152a/2,"Wer fahrlässig handelt, wird mit Busse bis zu 150 000 Franken bestraft"
 0d83e6f869,FinfraG 153/2,"Wer fahrlässig handelt, wird mit Busse bis zu 150 000 Franken bestraft"
-5c9368754a,BankG 35/1/b,einen Gläubigerausschuss einzurichten sowie dessen Zusammensetzung und Kompetenzen festzulegen
-5c9368754a,KAG 138a/1/b,einen Gläubigerausschuss einzurichten sowie dessen Zusammensetzung und Kompetenzen festzulegen
-84ee5ae91e,BankG 37e/3,Die FINMA trifft die nötigen Anordnungen zur Schliessung des Verfahrens. Sie macht die Schliessung öffentlich bekannt
-84ee5ae91e,KAG 138b/3,Die FINMA trifft die nötigen Anordnungen zur Schliessung des Verfahrens. Sie macht die Schliessung öffentlich bekannt
 dbe887fc38,BankG 46/1/b,"die Geschäftsbücher nicht ordnungsgemäss führt oder Geschäftsbücher, Belege und Unterlagen nicht vorschriftsgemäss aufbewahrt"
 dbe887fc38,KAG 148/1/e,"die Geschäftsbücher nicht ordnungsgemäss führt oder Geschäftsbücher, Belege und Unterlagen nicht vorschriftsgemäss aufbewahrt"
 bfc13a1eb3,BankG 13/2/b,"die Grundlagen, nach denen der Ausgabebetrag zu berechnen ist"
 bfc13a1eb3,OR 653b/2/2,"die Grundlagen, nach denen der Ausgabebetrag zu berechnen ist"
+1bcfcbf780,BankG 1b/3/a,ihren Geschäftskreis genau umschreiben und eine ihrer Geschäftstätigkeit entsprechende Verwaltungsorganisation vorsehen
+1bcfcbf780,VAG 30e/3/a,ihren Geschäftskreis genau umschreiben und eine ihrer Geschäftstätigkeit entsprechende Verwaltungsorganisation vorsehen
+bce9064f84,BankG 1b/3/b,"über ein angemessen ausgestattetes Risikomanagement und eine wirksame interne Kontrolle verfügen, die unter anderem die Einhaltung der rechtlichen und unternehmensinternen Vorschriften gewährleistet (Compliance)"
+bce9064f84,VAG 30e/3/b,"über ein angemessen ausgestattetes Risikomanagement und eine wirksame interne Kontrolle verfügen, die unter anderem die Einhaltung der rechtlichen und unternehmensinternen Vorschriften gewährleistet (Compliance)"
+b4a1457e7b,BankG 1b/3/d,"sicherstellen, dass die mit der Verwaltung und Geschäftsführung betrauten Personen einen guten Ruf geniessen und Gewähr für eine einwandfreie Geschäftstätigkeit bieten"
+b4a1457e7b,VAG 30e/3/d,"sicherstellen, dass die mit der Verwaltung und Geschäftsführung betrauten Personen einen guten Ruf geniessen und Gewähr für eine einwandfreie Geschäftstätigkeit bieten"
+37b29e4768,BankG 27/1/a,"Aufrechnung von Forderungen, einschliesslich der vereinbarten Methode und der Wertbestimmung"
+37b29e4768,VAG 51b/1/a,"Aufrechnung von Forderungen, einschliesslich der vereinbarten Methode und der Wertbestimmung"
+15c5e607ac,BankG 28/2,Sie erlässt die für die Durchführung des Sanierungsverfahrens notwendigen Verfügungen
+15c5e607ac,VAG 52a/2,Sie erlässt die für die Durchführung des Sanierungsverfahrens notwendigen Verfügungen
+76be5f986e,BankG 30a/1/a,die Beendigung von Verträgen und die Ausübung von Rechten zu deren Beendigung
+76be5f986e,VAG 52g/1/a,die Beendigung von Verträgen und die Ausübung von Rechten zu deren Beendigung
+968ce0fb4d,BankG 30a/4,"Der Aufschub ist ausgeschlossen oder wird hinfällig, wenn die Beendigung oder die Ausübung eines Rechts nach Absatz 1"
+968ce0fb4d,VAG 52g/5,"Der Aufschub ist ausgeschlossen oder wird hinfällig, wenn die Beendigung oder die Ausübung eines Rechts nach Absatz 1"
+0df152447b,BankG 30a/5,"Werden nach Ablauf des Aufschubs die Bewilligungsvoraussetzungen und die übrigen gesetzlichen Vorschriften eingehalten, so besteht der Vertrag fort und die mit den Massnahmen zusammenhängenden Rechte nach Absatz 1 können nicht mehr ausgeübt werden"
+0df152447b,VAG 52g/6,"Werden nach Ablauf des Aufschubs die Bewilligungsvoraussetzungen und die übrigen gesetzlichen Vorschriften eingehalten, so besteht der Vertrag fort und die mit den Massnahmen zusammenhängenden Rechte nach Absatz 1 können nicht mehr ausgeübt werden"
+0ed55cb74c,BankG 30b/7,Die Wandlung von Fremd- in Eigenkapital und die Reduktion von Forderungen sind in folgender Reihenfolge vorzunehmen
+0ed55cb74c,VAG 52d/4,Die Wandlung von Fremd- in Eigenkapital und die Reduktion von Forderungen sind in folgender Reihenfolge vorzunehmen
+69e126df19,BankG 32/3bis,Das Anfechtungsrecht verjährt drei Jahre nach der Genehmigung des Sanierungsplans
+69e126df19,VAG 52m/5,Das Anfechtungsrecht verjährt drei Jahre nach der Genehmigung des Sanierungsplans
+c8ba019dd1,BankG 35/1/a,eine Gläubigerversammlung einzusetzen und deren Kompetenzen sowie die für die Beschlussfassung notwendigen Präsenz- und Stimmenquoren festzulegen
+c8ba019dd1,VAG 54b/1/a,eine Gläubigerversammlung einzusetzen und deren Kompetenzen sowie die für die Beschlussfassung notwendigen Präsenz- und Stimmenquoren festzulegen
+42c1e5bc1b,BankG 37e/2,Vor der Genehmigung werden die Verteilungsliste und die Schlussrechnung während zehn Tagen zur Einsicht aufgelegt. Die Auflegung und die Genehmigung werden im Schweizerischen Handelsamtsblatt und auf der Internetseite der FINMA publiziert
+42c1e5bc1b,VAG 54c/2,Vor der Genehmigung werden die Verteilungsliste und die Schlussrechnung während zehn Tagen zur Einsicht aufgelegt. Die Auflegung und die Genehmigung werden im Schweizerischen Handelsamtsblatt und auf der Internetseite der FINMA publiziert
+99384c08e5,BankG 37gbis/1,"Wird die Beschwerde gegen die Genehmigung des Sanierungsplans gutgeheissen, so kann das Gericht nur eine Entschädigung zusprechen"
+99384c08e5,VAG 54d/1,"Wird die Beschwerde gegen die Genehmigung des Sanierungsplans gutgeheissen, so kann das Gericht nur eine Entschädigung zusprechen"
+6570058945,BankG 37gbis/2,"Die Entschädigung erfolgt in der Regel durch Zuteilung von Aktien, anderen Beteiligungsrechten, Optionen oder Besserungsscheinen"
+6570058945,VAG 54d/2,"Die Entschädigung erfolgt in der Regel durch Zuteilung von Aktien, anderen Beteiligungsrechten, Optionen oder Besserungsscheinen"
+cd38e428b9,BankG 37gquater/1,Die Frist für eine Beschwerde gegen die Genehmigung des Sanierungsplans und gegen Verwertungshandlungen beträgt zehn Tage. Artikel 22a VwVG findet keine Anwendung
+cd38e428b9,VAG 54f/1,Die Frist für eine Beschwerde gegen die Genehmigung des Sanierungsplans und gegen Verwertungshandlungen beträgt zehn Tage. Artikel 22a VwVG findet keine Anwendung
+2b2cf319b8,BankG 37gter/1/c,die Genehmigung der Verteilungsliste und der Schlussrechnung
+2b2cf319b8,VAG 54e/1/c,die Genehmigung der Verteilungsliste und der Schlussrechnung
+b51fd85a85,BankG 37gter/3,Die Beschwerde nach Artikel 17 SchKG ist in diesen Verfahren ausgeschlossen
+b51fd85a85,VAG 54e/3,Die Beschwerde nach Artikel 17 SchKG ist in diesen Verfahren ausgeschlossen
 7eb0e4032f,BankV 14g/2,"Kann eine Benachteiligung der Kundinnen und Kunden nicht ausgeschlossen werden, so ist ihnen dies offenzulegen"
 7eb0e4032f,FIDLEG 25/2,"Kann eine Benachteiligung der Kundinnen und Kunden nicht ausgeschlossen werden, so ist ihnen dies offenzulegen"
 ba3a03f800,BankV 8a/2,"Sind die Änderungen von wesentlicher Bedeutung, so ist für die Weiterführung der Tätigkeit vorgängig die Bewilligung der FINMA einzuholen"
@@ -143,6 +191,14 @@ a2d6a58f8b,FIDLEG 2/2/e,"öffentlich-rechtliche Versicherungseinrichtungen nach 
 a2d6a58f8b,FINIG 2/2/i,"öffentlich-rechtliche Versicherungseinrichtungen nach Artikel 67 Absatz 1 des Bundesgesetzes vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge"
 852e5d6a92,FIDLEG 3/b,"Effekten: vereinheitlichte und zum massenweisen Handel geeignete Wertpapiere, Wertrechte, insbesondere einfache Wertrechte nach Artikel 973c des Obligationenrechts (OR) und Registerwertrechte nach Artikel 973d OR, sowie Derivate und Bucheffekten"
 852e5d6a92,FinfraG 2/b,"Effekten: vereinheitlichte und zum massenweisen Handel geeignete Wertpapiere, Wertrechte, insbesondere einfache Wertrechte nach Artikel 973c des Obligationenrechts (OR) und Registerwertrechte nach Artikel 973d OR, sowie Derivate und Bucheffekten"
+b07c6c7c11,FIDLEG 29/1/b,eine Berufshaftpflichtversicherung abgeschlossen haben oder dass gleichwertige finanzielle Sicherheiten bestehen
+b07c6c7c11,VAG 41/2/d,eine Berufshaftpflichtversicherung abgeschlossen haben oder dass gleichwertige finanzielle Sicherheiten bestehen
+560495d666,FIDLEG 59/2,"Dokumente nach ausländischem Recht, die dem Basisinformationsblatt gleichwertig sind, können anstelle eines Basisinformationsblatts verwendet werden"
+560495d666,VAG 39b/2,"Dokumente nach ausländischem Recht, die dem Basisinformationsblatt gleichwertig sind, können anstelle eines Basisinformationsblatts verwendet werden"
+c98998d5cb,FIDLEG 61/2,"Es ist ein eigenständiges Dokument, das sich von Werbematerialien deutlich unterscheiden muss"
+c98998d5cb,VAG 39d/2,"Es ist ein eigenständiges Dokument, das sich von Werbematerialien deutlich unterscheiden muss"
+07da304ce6,FIDLEG 63,Der Bundesrat erlässt ergänzende Bestimmungen zum Basisinformationsblatt. Er regelt namentlich
+07da304ce6,VAG 39f,Der Bundesrat erlässt ergänzende Bestimmungen zum Basisinformationsblatt. Er regelt namentlich
 2ffb508626,FINIG 73,Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt
 2ffb508626,FINIV 91,Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt
 d86d42b7f3,FINIG 15/a,"im Ausland eine Tochtergesellschaft, eine Zweigniederlassung oder eine Vertretung errichtet, erwirbt oder aufgibt"
@@ -155,6 +211,8 @@ bf3b7793be,FinfraG 15/2/c,"die eine wirtschaftliche Einheit bilden oder von dene
 0d4e58a2ac,FinfraG 147/1/c,ein ihr oder ihm unter Verletzung von Buchstabe a offenbartes Geheimnis weiteren Personen offenbart oder für sich oder einen anderen ausnützt
 534823343d,FINIG 74/4,In besonderen Fällen kann die FINMA die Fristen nach den Absätzen 1 und 2 erstrecken
 534823343d,FinfraG 159/3,In besonderen Fällen kann die FINMA die Fristen nach den Absätzen 1 und 2 erstrecken
+dde08191d2,FINIG 38/1/c,"Ersatz der Aufwendungen, die sie zur Erfüllung dieser Verbindlichkeiten gemacht hat"
+dde08191d2,VAG 30f/3/c,"Ersatz der Aufwendungen, die sie zur Erfüllung dieser Verbindlichkeiten gemacht hat"
 6cf5c758e5,FINIV 75/1/a,die Bezeichnung und die Zahl der erworbenen oder veräusserten Effekten
 6cf5c758e5,FinfraV 37/1/a,die Bezeichnung und die Zahl der erworbenen oder veräusserten Effekten
 8a6091b793,FINIV 75/4,Nicht zu melden sind folgende im Ausland getätigte Geschäfte
@@ -199,6 +257,14 @@ b8ecbc7848,GwV-FINMA 2/a/1,"die Wahrung der Interessen ihrer Mitglieder oder ihr
 06542c511a,KAG 147/2,"Hat die ersatzpflichtige Person durch ihr schädigendes Verhalten eine strafbare Handlung begangen, so verjährt der Anspruch auf Schadenersatz frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils"
 06542c511a,OR 760/2,"Hat die ersatzpflichtige Person durch ihr schädigendes Verhalten eine strafbare Handlung begangen, so verjährt der Anspruch auf Schadenersatz frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils"
 06542c511a,OR 919/2,"Hat die ersatzpflichtige Person durch ihr schädigendes Verhalten eine strafbare Handlung begangen, so verjährt der Anspruch auf Schadenersatz frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils"
+9274c807dc,KAG 138/1,Die Anordnung des Konkurses hat die Wirkungen einer Konkurseröffnung nach den Artikeln 197-220 SchKG
+9274c807dc,VAG 54/1,Die Anordnung des Konkurses hat die Wirkungen einer Konkurseröffnung nach den Artikeln 197-220 SchKG
+e5c90378de,KAG 138a/1,Die Konkursliquidatorin oder der Konkursliquidator kann der FINMA beantragen
+e5c90378de,VAG 54b/1,Die Konkursliquidatorin oder der Konkursliquidator kann der FINMA beantragen
+f1e70469cd,KAG 138a/3,Die FINMA ist nicht an die Anträge der Konkursliquidatorin oder des Konkursliquidators gebunden
+f1e70469cd,VAG 54b/2,Die FINMA ist nicht an die Anträge der Konkursliquidatorin oder des Konkursliquidators gebunden
+4a1b474f21,KAG 153,Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt
+4a1b474f21,VAG 89,Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt
 6c9c5d8ae9,KKV 137/1,Bei der Rechnungsprüfung kollektiver Kapitalanlagen werden die Angaben nach den Artikeln 89 Absatz 1 Buchstaben a-h und 90 KAG geprüft
 6c9c5d8ae9,KKV-FINMA 111/1,Bei der Rechnungsprüfung kollektiver Kapitalanlagen werden die Angaben nach den Artikeln 89 Absatz 1 Buchstaben a-h und 90 KAG geprüft
 a192f99eaa,KreV-FINMA 2/a,"Wertpapierfinanzierungsgeschäfte (Securities Financing Transactions): Darlehens-, Repo- und repoähnliche Geschäfte mit Effekten"

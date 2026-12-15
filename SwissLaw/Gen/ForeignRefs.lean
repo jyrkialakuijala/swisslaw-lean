@@ -31,6 +31,9 @@ def cites : List Cite := [
   ⟨"ABV-FINMA", "1/1", .foreign, "ausländischem Recht", "", []⟩,
   ⟨"ABV-FINMA", "3/2", .treaty, "Staatsvertrag", "", []⟩,
   ⟨"APV-FINMA", "20/3", .foreign, "ausländischem Recht", "", []⟩,
+  ⟨"AVO", "129l/1", .foreign, "ausländischem Recht", "", []⟩,
+  ⟨"AVO", "216c/6", .treaty, "Staatsvertrags", "", []⟩,
+  ⟨"AVO", "69/2", .treaty, "zum Abkommen vom 10. Oktober 1989 zwischen der Schweizerischen Eidgenossenschaft und der EWG betreffend die Direktversicherung mit Ausnahme der Lebensversicherung gebildet", "", []⟩,
   ⟨"BEG", "11a/6/b", .foreign, "ausländischem Recht", "", []⟩,
   ⟨"BEG", "11b/2", .foreign, "ausländischem Recht", "", []⟩,
   ⟨"BEG", "2/1bis", .foreign, "ausländischem Recht", "", []⟩,
@@ -206,13 +209,16 @@ def cites : List Cite := [
   ⟨"StGB", "349c/2/b", .treaty, "völkerrechtlichen Vertrag", "", []⟩,
   ⟨"StGB", "355a/2", .treaty, "des Abkommens vom 24. September 2004 zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt", "0.362.2", []⟩,
   ⟨"StGB", "355b", .treaty, "des Abkommens vom 24. September 2004 zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt Änderungen des Mandatsbereichs zu vereinbaren", "0.362.2", []⟩,
-  ⟨"StGB", "84/7", .treaty, "Wiener Übereinkommens vom 24. April 1963 über konsularische Beziehungen sowie andere für die Schweiz verbindliche völkerrechtliche Regeln über den Besuchs- und Briefverkehr", "0.191.02", []⟩
+  ⟨"StGB", "84/7", .treaty, "Wiener Übereinkommens vom 24. April 1963 über konsularische Beziehungen sowie andere für die Schweiz verbindliche völkerrechtliche Regeln über den Besuchs- und Briefverkehr", "0.191.02", []⟩,
+  ⟨"VAG", "34", .euLaw, "Europäischen Wirtschaftsraums", "", []⟩,
+  ⟨"VAG", "39b/2", .foreign, "ausländischem Recht", "", []⟩,
+  ⟨"VAG", "39c/3", .foreign, "ausländischem Recht", "", []⟩
 ]
 
 def count (c : Class) : Nat := (cites.filter (·.cls == c)).length
 
 /-- The citations per class. -/
-theorem counts : (count .euAct, count .euLaw, count .treaty, count .foreign, count .standard) = (5, 14, 31, 45, 84) := by decide +kernel
+theorem counts : (count .euAct, count .euLaw, count .treaty, count .foreign, count .standard) = (5, 15, 33, 48, 84) := by decide +kernel
 
 /-- The treaties resolved to an SR number of the international compilation. -/
 theorem treaties_resolved : (cites.filter (·.sr != "")).map (fun c => (c.act, c.site, c.sr)) = [("FINIG", "17/2", "0.221.371"), ("MWSTV", "149/2", "0.191.01"), ("SchKG", "271/3", "0.275.12"), ("SchKG", "279/5/2", "0.275.12"), ("StGB", "3/3", "0.101"), ("StGB", "355a/2", "0.362.2"), ("StGB", "355b", "0.362.2"), ("StGB", "84/7", "0.191.02")] := by decide +kernel

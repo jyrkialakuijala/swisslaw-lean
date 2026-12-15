@@ -30,7 +30,7 @@ To the Federal Chancellery, which publishes the XML on Fedlex: the official PDF 
 - **SR 958.11 FinfraV, Art. 98 Abs. 2** (version of 2025-01-01): FinfraV Art. 98 Abs. 2 (from 2027-01-01 and in force): «Portfolio-kompression» keeps a hyphen inside the word «Portfoliokompression»; the official PDF has the hyphen only at the end of a line, where it reads as the print's own hyphenation, so the XML probably took it over. [`FinfraV-98/2-DE-hyphen-Portfoliokompression`]
 - **SR 958.11 FinfraV, Anhang 2** (version of 2025-01-01): FinfraV Anhang 2 (from 2027-01-01 and in force): «Clearing-mitglieds» keeps a hyphen inside the word «Clearingmitglieds»; the official PDF writes the word whole, so the hyphen came in with the XML. [`FinfraV-Anhang2-DE-hyphen-Clearingmitglieds`]
 
-## Bundesversammlung (33)
+## Bundesversammlung (34)
 
 To the drafting committee of the Federal Assembly (acts of Parliament).
 
@@ -67,8 +67,9 @@ To the drafting committee of the Federal Assembly (acts of Parliament).
 - **SR 957.1 BEG, Art. 3 Abs. 1bis** (version of 2026-10-01): BEG Art. 3 Abs. 1bis (in force): «Finanzin-strument» keeps a hyphen inside the word «Finanzinstrument»; the official PDF prints it so. [`BEG-3/1bis-DE-hyphen-Finanzinstrument`]
 - **SR 957.1 BEG, Art. 8a** (version of 2026-10-01): «Artikel 697j Absatz 5» cites Art. 697j Abs. 5 OR: the provision cited is repealed. [`BEG-8a-to-OR-697j-5`]
 - **SR 958.1 FinfraG, Art. 154 Abs. 4** (version of 2024-02-01): Art. 154 Abs. 4 says only «Mit Busse», with no maximum amount; Art. 106 Abs. 1 StGB supplies 10 000 CHF. [`FinfraG-154-busse`]
+- **SR 961.01 VAG, Art. 52m Abs. 6** (version of 2024-09-01): «Artikeln 752–760» cites Art. 752 OR: the provision cited is repealed. [`VAG-52m/6-to-OR-752-`]
 
-## Bundesrat (38)
+## Bundesrat (45)
 
 To the Federal Chancellery for the Federal Council (its ordinances).
 
@@ -103,6 +104,7 @@ To the Federal Chancellery for the Federal Council (its ordinances).
 - **SR 952.06 LiqV, Art. 9 Abs. 1bis** (version of 2025-01-01): LiqV Art. 9 Abs. 1bis (in force and from 2027-01-01) writes «BankV» («Banken der Kategorien 4 und 5 nach Anhang 3 BankV müssen ausschliesslich das Stressszenario nach Artikel 12 Absatz …»), which the act introduces only in Art. 14 Abs. 3 Bst. c; Art. 9 Abs. 1bis was inserted in 2020 (AS 2019 4623). [`LiqV-9/1bis-DE-abbreviation-BankV`]
 - **SR 952.06 LiqV, Anhang 2** (version of 2025-01-01): LiqV Anhang 2 (from 2027-01-01 and in force): «Wertpapierfinanzierungs-vehikeln» keeps a hyphen inside the word «Wertpapierfinanzierungsvehikeln»; the official PDF prints it so. [`LiqV-Anhang2-DE-hyphen-Wertpapierfinanzierungsvehikeln`]
 - **SR 952.06 LiqV, Anhang 2** (version of 2025-01-01): LiqV Anhang 2 (from 2027-01-01 and in force): «fällig werden den» splits the participle «fällig werdenden»; the official PDF prints it so. [`LiqV-Anhang2-DE-split-fälligwerdenden`]
+- **SR 954.11 FINIV, Art. 6 Bst. n** (version of 2025-01-01): «Artikel 53 Absatz 3» cites Art. 53 Abs. 3 VAG: the article has no such subdivision. [`FINIV-6/n-to-VAG-53-3`]
 - **SR 954.11 FINIV, Art. 34 Abs. 1 Bst. d** (version of 2025-01-01): Art. 34 Abs. 1 Bst. d: the German version cites «Artikel 24», the French version «art. 20». [`FINIV-34/1/d-FRA-citation-24-20`]
 - **SR 954.11 FINIV, Art. 70a Abs. 5** (version of 2025-01-01): FINIV Art. 70a Abs. 5 lets subordinated bonds of securities firms count above 1.5 million of core own funds. The French caps them at «40 % du montant excédentaire»; the German «für den darüber liegenden Betrag … zu 40 Prozent» and the Italian «in ragione del 40 per cento» also read as a 40 % weight on the bonds. With 2.5 million of core funds and 3 million of bonds the readings give 2.9 and 3.5 million. [`FINIV-70a-5-forty`]
 - **SR 954.11 FINIV, Art. 90** (version of 2025-01-01): «Artikel 24» cites Art. 24 BankG: the provision cited is repealed. [`FINIV-90-to-BankG-24-`]
@@ -110,6 +112,12 @@ To the Federal Chancellery for the Federal Council (its ordinances).
 - **SR 956.122 FINMA-GebV, Art. 3 Abs. 1 Bst. a** (version of 2024-03-01): «Art. 15 Abs. 2 Bst. a» cites Art. 15 Abs. 2 Bst. a FINMAG: the provision cited is repealed. [`FINMA-GebV-3/1/a-to-FINMAG-15-2/a`]
 - **SR 956.122 FINMA-GebV, Art. 3 Abs. 1 Bst. abis** (version of 2024-03-01): «Art. 15 Abs. 2 Bst. a» cites Art. 15 Abs. 2 Bst. a FINMAG: the provision cited is repealed. [`FINMA-GebV-3/1/abis-to-FINMAG-15-2/a`]
 - **SR 958.11 FinfraV, Art. 58g Abs. 1** (version of 2025-01-01): FinfraV Art. 58g Abs. 1 (in force and from 2027-01-01) writes «OR» («… Register mindestens die Anforderungen nach Artikel 973d Absatz 2 OR erfüllt.»), which the act introduces only in Art. 114 Abs. 3. [`FinfraV-58g/1-DE-abbreviation-OR`]
+- **SR 958.11 FinfraV, Art. 103 Abs. 5** (version of 2025-01-01): «Artikeln 50a–50d» cites Art. 50d AVO: the provision cited is repealed. [`FinfraV-103/5-to-AVO-50d-`]
+- **SR 961.011 AVO, Art. 96 Abs. 4** (version of 2026-02-26): AVO Art. 96 Abs. 4 (in force): «Organisationskomple-xität» keeps a hyphen inside the word «Organisationskomplexität»; not compared with the PDF. [`AVO-96/4-DE-hyphen-Organisationskomplexität`]
+- **SR 961.011 AVO, Art. 193 Abs. 1 Bst. c** (version of 2026-02-26): «Artikel 37 Absatz 2 Buchstabe d»: the article has no such subdivision. [`AVO-193/1/c-ref`]
+- **SR 961.011 AVO, Art. 216** (version of 2026-02-26): Art. 216: 4 Bst. d is the first letter. [`AVO-216-numbering-4_Bst._d_is_the_first_letter`]
+- **SR 961.011 AVO, Art. 216 Abs. 3** (version of 2026-02-26): «Artikel 37 Absatz 2 Buchstabe c»: the article has no such subdivision. [`AVO-216/3-ref`]
+- **SR 961.011 AVO, Anhang 6** (version of 2026-02-26): AVO Anhang 6 (in force): «Arbeitsverhält-nisse» keeps a hyphen inside the word «Arbeitsverhältnisse»; not compared with the PDF. [`AVO-Anhang6-DE-hyphen-Arbeitsverhältnisse`]
 
 ## FINMA (15)
 

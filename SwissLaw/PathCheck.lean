@@ -19,7 +19,8 @@ Art. 15b (2020–2023) Abs. 2 is tagged as a closing «[tab]» item of Abs. 1, s
 a and b carry the designations of Abs. 1's. In FINMA-GebV Art. 3 (2020–2024) the letter
 printed «a^ter^ter» carries a doubled suffix. In OR Art. 361 and 362 (2023) the lists of
 provisions that may not be departed from are tagged as items numbered «Artikel 323:»; from
-2024 they are text. -/
+2024 they are text. In AVO Art. 216 (2016–2024) the repealed range «7–9» is followed by
+paragraphs 8 and 9 again, so they occur twice. -/
 theorem path_faults :
     (SwissLaw.Gen.Dated.all.map (fun x => x.versions.filterMap (fun v =>
       if v.2.pathFaults.isEmpty then none else some (x.short, v.2.version, v.2.pathFaults)))).flatten =
@@ -28,7 +29,8 @@ theorem path_faults :
      ("FINMA-GebV", "2020-01-01", ["3"]), ("FINMA-GebV", "2021-08-01", ["3"]),
      ("FINMA-GebV", "2023-01-01", ["3"]), ("FINMA-GebV", "2024-01-01", ["3"]),
      ("OR", "2023-01-01", ["361", "362"]), ("OR", "2023-02-09", ["361", "362"]),
-     ("OR", "2023-09-01", ["361", "362"])] := by
+     ("OR", "2023-09-01", ["361", "362"]),
+     ("AVO", "2016-01-01", ["216"]), ("AVO", "2023-01-23", ["216"]), ("AVO", "2024-01-01", ["216"])] := by
   decide +kernel
 
 /-- In particular every act in force, and every act of the law ahead, is well formed. -/

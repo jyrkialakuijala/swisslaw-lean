@@ -5,6 +5,24 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Insurance supervision: the VAG (SR 961.01) and the AVO (SR 961.011) added**
+- **The acts:** together 0.5 MB of text.
+- **Two citation readings that adding them made visible:**
+  - An abbreviation joined to a word by a hyphen names no act: «im Rahmen der SST-Berichterstattung», «EPE-Modellansatz (Art. 41)», «CVA-Risikos». Eight citations in AVO-FINMA, ERV and KreV-FINMA were read as citations of another act; they are now the acts' own, and one false finding against the AVO is gone.
+  - A compound ending in the kind of act («des DNA-Profil-Gesetzes») still names one.
+- **Language comparison:** «1.5 Prozent» (AVO Art. 121 Abs. 4 Bst. c, a decimal point in a Swiss text) is read as 1,5, not 5.
+- **Records:**
+  - the XML of AVO Art. 216 (2016–2024) lists paragraphs 8 and 9 twice, recorded in PathCheck;
+  - the HTML prints «7–9…» without a space, recorded as reviewed.
+- **New findings:**
+  - AVO Art. 193 and 216 cite letters of Art. 37 Abs. 2, which the revision moved to Abs. 1;
+  - FINIV Art. 6 Bst. n cites VAG Art. 53 Abs. 3, which does not exist;
+  - FinfraV Art. 103 Abs. 5 cites AVO Art. 50a–50d, and Art. 50d is repealed;
+  - VAG Art. 52m Abs. 6 cites OR Art. 752–760, and Art. 752 is repealed;
+  - FINMA circulars 2013/08 and 2017/05 cite repealed AVO Art. 105, 106 and VAG Art. 4 Abs. 2 Bst. i.
+- **FINMA tasks:** they now include the VAG's (199 clauses).
+- **sources/:** 8.75 MB of the 10 MB soft limit.
+
 **The Federal Act on Administrative Criminal Law (VStrR, SR 313.0) added**
 - **The act:** 116 articles; its text is 72 kB.
 - **2029 version, built:** AS 2026/663 Anhang Ziff. 6 changes Art. 31 Abs. 1 in French only, applied from the annex table as for the SchKG.

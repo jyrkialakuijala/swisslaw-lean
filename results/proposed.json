@@ -1901,9 +1901,9 @@
    "paths": [
     "3"
    ],
-   "ours": false,
+   "ours": true,
    "kind": "repealed",
-   "inForceNow": null
+   "inForceNow": true
   },
   {
    "step": "VE-2026-08-12",

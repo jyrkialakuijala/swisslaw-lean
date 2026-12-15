@@ -1728,17 +1728,17 @@
  ],
  "tasks": {
   "now": {
-   "clauses": 153,
-   "namedByOrdinance": 91,
-   "circularOnly": 27,
-   "wholeActOnly": 0,
+   "clauses": 199,
+   "namedByOrdinance": 122,
+   "circularOnly": 33,
+   "wholeActOnly": 9,
    "neither": 35
   },
   "then": {
-   "clauses": 156,
-   "namedByOrdinance": 97,
-   "circularOnly": 9,
-   "wholeActOnly": 23,
+   "clauses": 202,
+   "namedByOrdinance": 128,
+   "circularOnly": 15,
+   "wholeActOnly": 32,
    "neither": 27
   },
   "moves": [
