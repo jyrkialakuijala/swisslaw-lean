@@ -542,6 +542,7 @@ RelV-FINMA,26/1/c,inline,Teil-Kapitalrückzahlung,remboursement partiel du capit
 RelV-FINMA,32/1/b,inline,Domizilprinzip,principe du domicile,principio della localizzazione
 RelV-FINMA,32/1/c,inline,Risikodomizil,domicile du risque,localizzazione del rischio
 RelV-FINMA,33,inline,Periodenerfolg,résultat de la période,risultato del periodo
+SaldoV-ESTV,1/1,inline,SSS,TDFN,
 StGB,64/1bis,inline,Zwölfter Titelter,titre 12ter,titolo dodicesimoter
 StGB,317bis/1,inline,NDB,,SIC
 StGB,349b/1,inline,Schengen-Staaten,États Schengen,Stati Schengen

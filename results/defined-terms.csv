@@ -652,6 +652,7 @@ RelV-FINMA,26/1/c,inline,Teil-Kapitalrückzahlung,0,0,0,
 RelV-FINMA,32/1/b,inline,Domizilprinzip,3,0,1,
 RelV-FINMA,32/1/c,inline,Risikodomizil,0,0,0,
 RelV-FINMA,33,inline,Periodenerfolg,1,0,0,30
+SaldoV-ESTV,1/1,inline,SSS,4,0,0,
 StGB,64/1bis,inline,Zwölfter Titelter,0,0,0,
 StGB,77a/2,als,Arbeiten ausserhalb der Anstalt,0,0,0,
 StGB,102/4,als,Unternehmen im Sinne dieses Titels,0,0,0,

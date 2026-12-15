@@ -1345,6 +1345,7 @@ def entries : List Entry := [
   ⟨"MWSTG", "35", "1bis/b", ⟨2025, 3, 31⟩, ⟨2025, 1, 1⟩, false, none, [⟨2025, 1, 1⟩]⟩,
   ⟨"MWSTG", "37", "1", ⟨2025, 3, 31⟩, ⟨2024, 1, 1⟩, false, none, [⟨2024, 1, 1⟩]⟩,
   ⟨"MWSTG", "37", "2", ⟨2025, 3, 31⟩, ⟨2018, 1, 1⟩, true, none, []⟩,
+  ⟨"MWSTG", "37", "3", ⟨2025, 3, 31⟩, ⟨2018, 1, 1⟩, true, none, [⟨2018, 1, 1⟩]⟩,
   ⟨"MWSTG", "42", "1", ⟨2025, 3, 31⟩, ⟨2020, 1, 1⟩, true, none, []⟩,
   ⟨"MWSTG", "42", "3", ⟨2025, 3, 31⟩, ⟨2020, 1, 1⟩, true, none, []⟩,
   ⟨"MWSTG", "42", "6", ⟨2025, 3, 31⟩, ⟨2020, 1, 1⟩, true, none, []⟩,
@@ -1356,6 +1357,14 @@ def entries : List Entry := [
   ⟨"MWSTV", "65", "c", ⟨2026, 10, 28⟩, ⟨2020, 6, 22⟩, true, none, []⟩,
   ⟨"MWSTV", "66", "a", ⟨2026, 10, 28⟩, ⟨2020, 6, 22⟩, true, none, []⟩,
   ⟨"MWSTV", "66", "d", ⟨2026, 10, 28⟩, ⟨2020, 6, 22⟩, true, none, []⟩,
+  ⟨"MWSTV", "86", "1", ⟨2026, 10, 28⟩, ⟨2025, 1, 1⟩, false, none, [⟨2025, 1, 1⟩]⟩,
+  ⟨"MWSTV", "86", "2/b", ⟨2026, 10, 28⟩, ⟨2025, 1, 1⟩, false, none, [⟨2025, 1, 1⟩]⟩,
+  ⟨"MWSTV", "86", "3", ⟨2026, 10, 28⟩, ⟨2020, 6, 22⟩, true, none, [⟨2025, 1, 1⟩]⟩,
+  ⟨"MWSTV", "86", "4", ⟨2026, 10, 28⟩, ⟨2025, 1, 1⟩, false, none, [⟨2025, 1, 1⟩]⟩,
+  ⟨"MWSTV", "88", "1", ⟨2026, 10, 28⟩, ⟨2025, 1, 1⟩, false, none, [⟨2025, 1, 1⟩]⟩,
+  ⟨"MWSTV", "88", "2/a", ⟨2026, 10, 28⟩, ⟨2025, 1, 1⟩, false, none, [⟨2025, 1, 1⟩]⟩,
+  ⟨"MWSTV", "88", "2/b", ⟨2026, 10, 28⟩, ⟨2025, 1, 1⟩, false, none, [⟨2025, 1, 1⟩]⟩,
+  ⟨"MWSTV", "88", "6", ⟨2026, 10, 28⟩, ⟨2025, 1, 1⟩, false, none, [⟨2025, 1, 1⟩]⟩,
   ⟨"MarV-FINMA", "17", "", ⟨2025, 1, 1⟩, ⟨2025, 1, 1⟩, true, none, []⟩,
   ⟨"MarV-FINMA", "26", "1", ⟨2025, 1, 1⟩, ⟨2025, 1, 1⟩, true, none, []⟩,
   ⟨"MarV-FINMA", "27", "2", ⟨2025, 1, 1⟩, ⟨2025, 1, 1⟩, true, none, []⟩,
@@ -1382,6 +1391,8 @@ def entries : List Entry := [
   ⟨"PfV", "15", "1", ⟨2025, 1, 1⟩, ⟨1968, 2, 15⟩, true, none, [⟨1968, 2, 15⟩]⟩,
   ⟨"PfV", "15", "2", ⟨2025, 1, 1⟩, ⟨1968, 2, 15⟩, true, none, [⟨1968, 2, 15⟩]⟩,
   ⟨"PfV", "18", "2", ⟨2025, 1, 1⟩, ⟨1989, 1, 1⟩, true, none, [⟨1989, 1, 1⟩, ⟨2023, 1, 1⟩]⟩,
+  ⟨"SaldoV-ESTV", "1", "1", ⟨2025, 1, 1⟩, ⟨2025, 1, 1⟩, true, none, []⟩,
+  ⟨"SaldoV-ESTV", "Anhang", "", ⟨2025, 1, 1⟩, ⟨2025, 1, 1⟩, true, none, []⟩,
   ⟨"StGB", "10", "2", ⟨2026, 11, 1⟩, ⟨2020, 2, 1⟩, true, none, []⟩,
   ⟨"StGB", "10", "3", ⟨2026, 11, 1⟩, ⟨2020, 2, 1⟩, true, none, []⟩,
   ⟨"StGB", "102", "1", ⟨2026, 11, 1⟩, ⟨2016, 7, 1⟩, true, none, []⟩,
@@ -1400,8 +1411,8 @@ version in force, and the next change comes after it. -/
 theorem well_dated : entries.all (fun e => sorted e.changes && decide (e.since ≤ e.version) &&
     (match e.next with | some n => decide (e.version < n) | none => true)) = true := by decide +kernel
 
-/-- 1359 formalized provisions. -/
-theorem count : entries.length = 1359 := by decide +kernel
+/-- 1370 formalized provisions. -/
+theorem count : entries.length = 1370 := by decide +kernel
 
 /-- The entries whose wording changes on a day. -/
 def changingOn (d : Date) : List Entry := entries.filter (fun e => e.next == some d)

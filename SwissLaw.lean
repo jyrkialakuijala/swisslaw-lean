@@ -28,6 +28,7 @@ import SwissLaw.Gen.FinmaProjects
 import SwissLaw.Gen.Timeline
 import SwissLaw.Gen.Concordance
 import SwissLaw.Gen.AnnexTables
+import SwissLaw.Gen.FlatRates
 import SwissLaw.Gen.AnnexRefs
 import SwissLaw.Gen.BaselRefs
 import SwissLaw.Gen.ForeignRefs
@@ -146,6 +147,7 @@ import SwissLaw.Penal.MoneyLaundering
 import SwissLaw.Penal.Table
 import SwissLaw.VAT.Basics
 import SwissLaw.VAT.FinancialServices
+import SwissLaw.VAT.FlatRates
 import SwissLaw.Params
 import SwissLaw.DelegationBounds
 import SwissLaw.Bank

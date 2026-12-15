@@ -5,6 +5,16 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**VAT: the ESTV's flat tax rates by industry (SR 641.202.62) added.**
+- **The act:** Fedlex gives the ordinance no abbreviation; the project cites it as SaldoV-ESTV.
+- **The table:** `tools/flat_rates.py` reads its 440-row annex into `SwissLaw.Gen.FlatRates`. All 440 rows match Fedlex's HTML table, and its three articles match word for word.
+- **`SwissLaw.VAT.FlatRates`:**
+  - ten rates from 0,1 to 6,8 %, all below the normal rate;
+  - from 3,0 % up, the limit of 108 000 francs of tax (Art. 37 Abs. 1 MWSTG) binds before the 5 024 000 francs of turnover. At 6,2 % («Finanzdienstleistungen», «Treuhandbüro») the method ends at 1 741 935 francs;
+  - the approval of the rates of activities with more than 10 % of turnover, activities at the same rate added together (Art. 86 MWSTV);
+  - the rate for an activity without an approved one: the next higher approved rate, the next lower only if none is higher (Art. 88 MWSTV), checked for every pair of approved rates;
+  - the period's tax, and the option to tax everything at the highest rate.
+
 **VAT: the MWSTG (SR 641.20) and the MWSTV (SR 641.201) added.**
 - **Texts and structure:** both acts in force, their earlier versions since 2020, and the MWSTV of 1 January 2027. Every article matches Fedlex's HTML word for word.
 - **`SwissLaw.VAT.Basics`:**

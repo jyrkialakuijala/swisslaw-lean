@@ -621,4 +621,10 @@ def RelV_FINMA : List Ref := [
 
 theorem RelV_FINMA_faults : faults SwissLaw.Gen.RelV_FINMA.act RelV_FINMA = [] := by decide +kernel
 
+def SaldoV_ESTV : List Ref := [
+  { site := "SaldoV-ESTV Anhang", text := "Art. 1", art := "1", path := "", artIdx := 0, subIdx := none }
+]
+
+theorem SaldoV_ESTV_faults : faults SwissLaw.Gen.SaldoV_ESTV.act SaldoV_ESTV = [] := by decide +kernel
+
 end SwissLaw.Gen.AnnexArticleRefs

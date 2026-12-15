@@ -3294,7 +3294,8 @@ def intoMWSTG : List Ref := [
   { site := "MWSTV:166b:basis", text := "(Art. 7 Abs. 3 Bst. b MWSTG)", art := "7", path := "3/b", artIdx := 6, subIdx := some 6 },
   { site := "MWSTV:166c:basis", text := "(Art. 65a MWSTG und Art. 123 der vorliegenden Verordnung)", art := "65a", path := "", artIdx := 70, subIdx := none },
   { site := "MWSTV:166d:basis", text := "(Art. 35 Abs. 1bis Bst. b MWSTG)", art := "35", path := "1bis/b", artIdx := 37, subIdx := some 3 },
-  { site := "MWSTV:166e:basis", text := "(Art. 37 MWSTG)", art := "37", path := "", artIdx := 40, subIdx := none }
+  { site := "MWSTV:166e:basis", text := "(Art. 37 MWSTG)", art := "37", path := "", artIdx := 40, subIdx := none },
+  { site := "SaldoV-ESTV:Ingress", text := "Artikel 37 Absatz 3", art := "37", path := "3", artIdx := 40, subIdx := some 2 }
 ]
 
 /-- The citations of the MWSTG from other acts that do not resolve: exactly these. -/

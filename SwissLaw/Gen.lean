@@ -42,3 +42,4 @@ import SwissLaw.Gen.BEG
 import SwissLaw.Gen.StGB
 import SwissLaw.Gen.MWSTG
 import SwissLaw.Gen.MWSTV
+import SwissLaw.Gen.SaldoV_ESTV

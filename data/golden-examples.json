@@ -247,5 +247,6 @@
  "SwissLaw/VAT/Basics.lean | flatRateTax 500000 530": "26500",
  "SwissLaw/VAT/FinancialServices.lean | Service.custody.rate.map (taxOn · 1000) = some 81 ∧ Service.credit.rate": "none",
  "SwissLaw/VAT/FinancialServices.lean | provisional 10000 70 100 = 10000 ∧ yearEndCorrection 10000 70 100": "3000",
- "SwissLaw/VAT/FinancialServices.lean | (Undertaking.mk ⟨120000000, 0, 900000000⟩ true false false false).liable": "true"
+ "SwissLaw/VAT/FinancialServices.lean | (Undertaking.mk ⟨120000000, 0, 900000000⟩ true false false false).liable": "true",
+ "SwissLaw/VAT/FlatRates.lean | taxLimitBinds 210 = false ∧ taxLimitBinds 300": "true"
 }

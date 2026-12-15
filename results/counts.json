@@ -1,12 +1,12 @@
 {
-  "acts": 43,
-  "articles": 4175,
-  "subdivisions": 16162,
+  "acts": 44,
+  "articles": 4178,
+  "subdivisions": 16165,
   "internalCitations": 2649,
   "externalCitations": 2439,
   "externalCitationsActIdentified": 2346,
   "citationsIntoFormalizedActs": 1667,
-  "delegations": 1610,
+  "delegations": 1611,
   "definedTerms": 74,
   "amendmentEvents": 2626,
   "coverage": {
@@ -175,12 +175,16 @@
       "inForce": 1424
     },
     "MWSTG": {
-      "modelled": 132,
+      "modelled": 133,
       "inForce": 811
     },
     "MWSTV": {
-      "modelled": 5,
+      "modelled": 15,
       "inForce": 695
+    },
+    "SaldoV-ESTV": {
+      "modelled": 1,
+      "inForce": 5
     }
   },
   "scrutiny": {
@@ -390,14 +394,19 @@
       "mechanicalOnly": 1410
     },
     "MWSTG": {
-      "formalized": 132,
+      "formalized": 133,
       "readForFinding": 0,
-      "mechanicalOnly": 679
+      "mechanicalOnly": 678
     },
     "MWSTV": {
-      "formalized": 5,
+      "formalized": 15,
       "readForFinding": 0,
-      "mechanicalOnly": 690
+      "mechanicalOnly": 680
+    },
+    "SaldoV-ESTV": {
+      "formalized": 1,
+      "readForFinding": 0,
+      "mechanicalOnly": 4
     }
   },
   "circulars": {
@@ -460,7 +469,7 @@
     "mechanical": {
       "reference": 9,
       "numbering": 21,
-      "wording": 146,
+      "wording": 147,
       "logic": 0,
       "outdated": 22
     },

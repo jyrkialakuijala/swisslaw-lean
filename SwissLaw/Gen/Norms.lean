@@ -5023,9 +5023,9 @@ def MWSTG : List ArticleNorms := [
       { path := "1bis/b", kind := .procedure, quote := "bei einem Umsatz von nicht mehr als 5 005 000 Franken pro Jahr aus steuerbaren Leistungen: jährlich.", modelled := true, models := ["SwissLaw.VAT.Basics"] },
       { path := "2", kind := .procedure, quote := "Auf Antrag gestattet die ESTV in begründeten Fällen andere Abrechnungsperioden und setzt die Bedingungen dafür fest.", modelled := false, models := [] }] },
   { art := "37", norms := [
-      { path := "1", kind := .permission, quote := "Wer als steuerpflichtige Person jährlich nicht mehr als 5 024 000 Franken Umsatz aus steuerbaren Leistungen erzielt und im gleichen Zeitraum nicht mehr als 108 000 Franken Steuern, berechnet nach dem …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
-      { path := "2", kind := .effect, quote := "Bei Anwendung der Saldosteuersatzmethode wird die Steuerforderung durch Multiplikation des Totals aller in einer Abrechnungsperiode erzielten steuerbaren Entgelte, einschliesslich Steuer, mit dem von …", modelled := true, models := ["SwissLaw.VAT.Basics"] },
-      { path := "3", kind := .effect, quote := "Die Saldosteuersätze berücksichtigen die branchenübliche Vorsteuerquote. Sie werden von der ESTV nach Konsultation der betroffenen Branchenverbände festgelegt.", modelled := false, models := [] },
+      { path := "1", kind := .permission, quote := "Wer als steuerpflichtige Person jährlich nicht mehr als 5 024 000 Franken Umsatz aus steuerbaren Leistungen erzielt und im gleichen Zeitraum nicht mehr als 108 000 Franken Steuern, berechnet nach dem …", modelled := true, models := ["SwissLaw.VAT.Basics", "SwissLaw.VAT.FlatRates"] },
+      { path := "2", kind := .effect, quote := "Bei Anwendung der Saldosteuersatzmethode wird die Steuerforderung durch Multiplikation des Totals aller in einer Abrechnungsperiode erzielten steuerbaren Entgelte, einschliesslich Steuer, mit dem von …", modelled := true, models := ["SwissLaw.VAT.Basics", "SwissLaw.VAT.FlatRates"] },
+      { path := "3", kind := .effect, quote := "Die Saldosteuersätze berücksichtigen die branchenübliche Vorsteuerquote. Sie werden von der ESTV nach Konsultation der betroffenen Branchenverbände festgelegt.", modelled := true, models := ["SwissLaw.VAT.FlatRates"] },
       { path := "4", kind := .duty, quote := "Die Abrechnung nach der Saldosteuersatzmethode ist bei der ESTV zu beantragen und muss während mindestens einer Steuerperiode beibehalten werden. Entscheidet sich die steuerpflichtige Person für die …", modelled := false, models := [] },
       { path := "5", kind := .power, quote := "Gemeinwesen und verwandte Einrichtungen, namentlich private Spitäler und Schulen oder konzessionierte Transportunternehmungen, sowie Vereine und Stiftungen können nach der Pauschalsteuersatzmethode …", modelled := false, models := [] }] },
   { art := "42", norms := [
@@ -5052,8 +5052,8 @@ def MWSTG : List ArticleNorms := [
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem MWSTG_covers : covers MWSTG.act MWSTG = true := by decide +kernel
 
-/-- 132 of the 168 entries are read by a formal model. -/
-theorem MWSTG_modelled : modelledCount MWSTG = 132 ∧ normCount MWSTG = 168 := by decide +kernel
+/-- 133 of the 168 entries are read by a formal model. -/
+theorem MWSTG_modelled : modelledCount MWSTG = 133 ∧ normCount MWSTG = 168 := by decide +kernel
 
 /-- Relations the MWSTG states between its provisions. -/
 def MWSTGOverrides : List Override := [
@@ -5103,14 +5103,30 @@ def MWSTV : List ArticleNorms := [
       { path := "c", kind := .effect, quote := "Tätigkeiten von spezialfinanzierten Dienststellen von Gemeinwesen;", modelled := false, models := [] },
       { path := "d", kind := .effect, quote := "die Gewährung von Krediten sowie für Zinseinnahmen und Einnahmen aus dem Handel mit Wertpapieren;", modelled := true, models := ["SwissLaw.VAT.FinancialServices"] },
       { path := "e", kind := .effect, quote := "die Verwaltung von eigenen Immobilien, für deren Versteuerung nicht nach Artikel 22 MWSTG optiert wird;", modelled := false, models := [] },
-      { path := "f", kind := .effect, quote := "Transportunternehmen des öffentlichen Verkehrs.", modelled := false, models := [] }] }
+      { path := "f", kind := .effect, quote := "Transportunternehmen des öffentlichen Verkehrs.", modelled := false, models := [] }] },
+  { art := "86", norms := [
+      { path := "1", kind := .effect, quote := "Für jede Tätigkeit, deren Anteil am Gesamtumsatz aus steuerbaren Leistungen mehr als 10 Prozent beträgt, wird der dafür festgelegte Saldosteuersatz bewilligt.", modelled := true, models := ["SwissLaw.VAT.FlatRates"] },
+      { path := "2", kind := .effect, quote := "Massgebend für die Abklärung, ob die 10-Prozent-Grenze überschritten ist, sind:", modelled := true, models := ["SwissLaw.VAT.FlatRates"] },
+      { path := "2/a", kind := .effect, quote := "bei Personen, die neu steuerpflichtig werden, und bei steuerpflichtigen Personen, die eine neue Tätigkeit aufnehmen, die voraussichtlichen Umsätze in den ersten 12 Monaten;", modelled := false, models := [] },
+      { path := "2/b", kind := .duty, quote := "bei den übrigen steuerpflichtigen Personen die in den drei vorangegangenen Steuerperioden erzielten Umsätze, wobei der Anteil der betreffenden Tätigkeit am Gesamtumsatz aus steuerbaren Leistungen in …", modelled := true, models := ["SwissLaw.VAT.FlatRates"] },
+      { path := "3", kind := .effect, quote := "Die Umsätze von Tätigkeiten mit gleichem Saldosteuersatz sind bei der Abklärung, ob die 10-Prozent-Grenze überschritten wird, zusammenzuzählen.", modelled := true, models := ["SwissLaw.VAT.FlatRates"] },
+      { path := "4", kind := .effect, quote := "Überschreitet der Umsatz einer Tätigkeit oder der Umsatz mehrerer Tätigkeiten, für die der gleiche Saldosteuersatz festgelegt ist, während drei aufeinander folgenden Steuerperioden die …", modelled := true, models := ["SwissLaw.VAT.FlatRates"] }] },
+  { art := "88", norms := [
+      { path := "1", kind := .effect, quote := "Die Umsätze aus Tätigkeiten der steuerpflichtigen Person, der mehr als ein Saldosteuersatz bewilligt worden ist, sind zum bewilligten Saldosteuersatz zu versteuern, der für die betreffende Tätigkeit …", modelled := true, models := ["SwissLaw.VAT.FlatRates"] },
+      { path := "2", kind := .effect, quote := "Wurde für eine Tätigkeit der dafür festgelegte Saldosteuersatz nicht bewilligt, so sind die damit erzielten Umsätze wie folgt zu versteuern:", modelled := true, models := ["SwissLaw.VAT.FlatRates"] },
+      { path := "2/a", kind := .effect, quote := "zum nächsttieferen bewilligten Saldosteuersatz, wenn kein höherer Satz bewilligt ist;", modelled := true, models := ["SwissLaw.VAT.FlatRates"] },
+      { path := "2/b", kind := .effect, quote := "zum nächsthöheren bewilligten Saldosteuersatz in den übrigen Fällen.", modelled := true, models := ["SwissLaw.VAT.FlatRates"] },
+      { path := "3", kind := .permission, quote := "In den Fällen von Artikel 19 Absatz 2 MWSTG kann das Gesamtentgelt mit dem bewilligten Saldosteuersatz abgerechnet werden, der nach den Artikeln 84 und 86 sowie nach den Absätzen 1 und 2 für die …", modelled := false, models := [] },
+      { path := "4", kind := .effect, quote := "Unterliegen die Leistungen alle dem gleichen Steuersatz nach Artikel 25 MWSTG, so sind die einzelnen Teilleistungen zu den hierfür bewilligten Saldosteuersätzen abzurechnen.", modelled := false, models := [] },
+      { path := "5", kind := .effect, quote := "Kann die steuerpflichtige Person nicht nachweisen, welche Anteile auf die einzelnen Teilleistungen entfallen, ist das Gesamtentgelt zum höchsten Saldosteuersatz abzurechnen, der für diese Leistungen …", modelled := false, models := [] },
+      { path := "6", kind := .permission, quote := "Die steuerpflichtige Person kann den gesamten Umsatz aus steuerbaren Leistungen freiwillig zum höchsten bewilligten Saldosteuersatz abrechnen.", modelled := true, models := ["SwissLaw.VAT.FlatRates"] }] }
 ]
 
 /-- Every subdivision in force of these articles has exactly one entry. -/
 theorem MWSTV_covers : covers MWSTV.act MWSTV = true := by decide +kernel
 
-/-- 5 of the 9 entries are read by a formal model. -/
-theorem MWSTV_modelled : modelledCount MWSTV = 5 ∧ normCount MWSTV = 9 := by decide +kernel
+/-- 15 of the 23 entries are read by a formal model. -/
+theorem MWSTV_modelled : modelledCount MWSTV = 15 ∧ normCount MWSTV = 23 := by decide +kernel
 
 /-- Relations the MWSTV states between its provisions. -/
 def MWSTVOverrides : List Override := [
@@ -5135,5 +5151,19 @@ def MWSTVOverrides : List Override := [
 
 /-- The overrides of the MWSTV whose target is not a provision in force: exactly these. -/
 theorem MWSTV_overrides : badOverrides MWSTV.act MWSTVOverrides = ["167/1"] := by decide +kernel
+
+/-- The rules of the SaldoV-ESTV articles the meaning layer cites. -/
+def SaldoV_ESTV : List ArticleNorms := [
+  { art := "1", norms := [
+      { path := "1", kind := .effect, quote := "Die Saldosteuersätze (SSS) nach Branchen und Tätigkeiten richten sich nach der Tabelle im Anhang.", modelled := true, models := ["SwissLaw.VAT.FlatRates"] },
+      { path := "2", kind := .effect, quote := "Die für Herstellungsbranchen und -tätigkeiten geltenden SSS sind nur anwendbar, wenn im Preis für die Leistung auch das Material eingeschlossen ist. Für Akkord-, Lohn-, Montagearbeiten und die reine …", modelled := false, models := [] },
+      { path := "3", kind := .effect, quote := "Die für Handelsbranchen und -tätigkeiten geltenden SSS sind nur anwendbar, wenn es sich um neue Gegenstände handelt. Für den Handel mit gebrauchten Gegenständen gelten die dafür vorgesehenen SSS.", modelled := false, models := [] }] }
+]
+
+/-- Every subdivision in force of these articles has exactly one entry. -/
+theorem SaldoV_ESTV_covers : covers SaldoV_ESTV.act SaldoV_ESTV = true := by decide +kernel
+
+/-- 1 of the 3 entries are read by a formal model. -/
+theorem SaldoV_ESTV_modelled : modelledCount SaldoV_ESTV = 1 ∧ normCount SaldoV_ESTV = 3 := by decide +kernel
 
 end SwissLaw.Gen.Norms

@@ -680,6 +680,7 @@ def terms : List Term := [
   ⟨"RelV-FINMA", "32/1/b", .inline, "Domizilprinzip", 3, 0, []⟩,
   ⟨"RelV-FINMA", "32/1/c", .inline, "Risikodomizil", 0, 0, []⟩,
   ⟨"RelV-FINMA", "33", .inline, "Periodenerfolg", 1, 0, ["30"]⟩,
+  ⟨"SaldoV-ESTV", "1/1", .inline, "SSS", 4, 0, []⟩,
   ⟨"StGB", "64/1bis", .inline, "Zwölfter Titelter", 0, 0, []⟩,
   ⟨"StGB", "77a/2", .als, "Arbeiten ausserhalb der Anstalt", 0, 0, []⟩,
   ⟨"StGB", "102/4", .als, "Unternehmen im Sinne dieses Titels", 0, 0, []⟩,
@@ -700,7 +701,7 @@ def terms : List Term := [
 
 def count (k : Kind) : Nat := (terms.filter (·.kind == k)).length
 
-theorem counts : (count .article, count .inline, count .als, count .following) = (74, 482, 111, 2) := by decide +kernel
+theorem counts : (count .article, count .inline, count .als, count .following) = (74, 483, 111, 2) := by decide +kernel
 
 /-- Terms used nowhere else, in the act or its ordinances: this many. -/
 theorem unused : (terms.filter (fun t => t.uses == 0 && t.usesInOrdinances == 0)).length = 231 := by

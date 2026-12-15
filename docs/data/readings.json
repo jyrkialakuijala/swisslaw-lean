@@ -1868,5 +1868,22 @@
    ]
   ],
   "review": "not reviewed"
+ },
+ {
+  "module": "SwissLaw.VAT.FlatRates",
+  "declaration": "SwissLaw.VAT.FlatRates.eligible",
+  "line": 59,
+  "provisions": [
+   "Art. 37 Abs. 1 MWSTG"
+  ],
+  "reading": "Reading adopted [MWSTG Art. 37 Abs. 1]: the tax of the year is the flat rate times the same turnover the turnover limit counts.",
+  "tag": "MWSTG Art. 37 Abs. 1",
+  "sites": [
+   [
+    "MWSTG",
+    "37/1"
+   ]
+  ],
+  "review": "not reviewed"
  }
 ]

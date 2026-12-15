@@ -3438,4 +3438,12 @@ def MWSTV : List (String × String × String) := [
 
 theorem MWSTV_agree : agree SwissLaw.Gen.MWSTV.act MWSTV = true := by decide +kernel
 
+def SaldoV_ESTV : List (String × String × String) := [
+  ("1", "Taux de la dette fiscale nette par branche et activité", "Aliquote saldo per settore e attività"),
+  ("2", "Abrogation d’un autre acte", "Abrogazione di un altro atto normativo"),
+  ("3", "Entrée en vigueur", "Entrata in vigore")
+]
+
+theorem SaldoV_ESTV_agree : agree SwissLaw.Gen.SaldoV_ESTV.act SaldoV_ESTV = true := by decide +kernel
+
 end SwissLaw.Gen.Headings

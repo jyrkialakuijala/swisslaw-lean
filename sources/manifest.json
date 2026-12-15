@@ -428,5 +428,15 @@
   "file": "SR-641.201-MWSTV-de-20261028.txt",
   "sha256": "353b45cb857c300c84e116919fbdb2421e1b02d2075cfd3981477fc7f3a75c37",
   "xmlSha256": "a5dbebac10c0370cf9b1419be3e44f3c554ac18d4c4627308506460025d0ad20"
+ },
+ {
+  "abbrev": "SaldoV-ESTV",
+  "sr": "641.202.62",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/2024/500",
+  "version": "2025-01-01",
+  "language": "de",
+  "file": "SR-641.202.62-SaldoV-ESTV-de-20250101.txt",
+  "sha256": "e8633ed7dad032f9c4f1aa3696050b1e291da1954e9a5ab1f5577a0c0bca22b6",
+  "xmlSha256": "70d16b63dca7092207dc2ff8c8fbaa82a5b4bd7675e539c8f5db4f7bd002e45d"
  }
 ]

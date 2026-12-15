@@ -557,5 +557,18 @@
     "externalCitations": 223,
     "duplicateArticles": 0,
     "duplicateSubdivisions": 0
+  },
+  "SaldoV-ESTV": {
+    "sr": "641.202.62",
+    "version": "2025-01-01",
+    "articles": 3,
+    "articlesRepealed": 0,
+    "subdivisions": 3,
+    "subdivisionsRepealed": 0,
+    "internalCitations": 0,
+    "internalCitationFaults": 0,
+    "externalCitations": 0,
+    "duplicateArticles": 0,
+    "duplicateSubdivisions": 0
   }
 }

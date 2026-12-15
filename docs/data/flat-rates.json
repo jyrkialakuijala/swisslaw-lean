@@ -1,0 +1,2205 @@
+{
+ "source": "SaldoV-ESTV (SR 641.202.62), Anhang",
+ "rows": [
+  {
+   "activity": "Abbruchunternehmen",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Abdichtungen aller Art",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Abschleppdienst",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Akkordunternehmen / Anschlägerinnen/Anschläger im Baugewerbe",
+   "basisPoints": 680,
+   "written": "6,8 %"
+  },
+  {
+   "activity": "Alarmzentrale: alle Umsätze einschliesslich Entschädigungen für Fehlalarme",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Alkoholische Getränke: Handel, sofern mit offen überwälzter Steuer bezogen",
+   "basisPoints": 130,
+   "written": "1,3 %"
+  },
+  {
+   "activity": "Alkoholische Getränke: Handel, sofern ohne offen überwälzte Steuer bezogen",
+   "basisPoints": 680,
+   "written": "6,8 %"
+  },
+  {
+   "activity": "Altmaterial: Handel",
+   "basisPoints": 300,
+   "written": "3,0 %"
+  },
+  {
+   "activity": "Anbieten von kostenpflichtigen Mehrwertdiensten, namentlich unter 0900‑Nummern",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Anhängerbau",
+   "basisPoints": 300,
+   "written": "3,0 %"
+  },
+  {
+   "activity": "Antennenbau",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Antikschreinerei",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Antiquitäten: Handel",
+   "basisPoints": 300,
+   "written": "3,0 %"
+  },
+  {
+   "activity": "Anwaltsbüro",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Apotheke: Handel mit zum Normalsatz steuerbaren Gegenständen",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Apotheke: Handel mit zum reduzierten Satz steuerbaren Gegenständen",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Apparatebau",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Architekturbüro, einschliesslich Bauleitung",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Arztpraxis: Handel mit zum reduzierten Satz steuerbaren Gegenständen",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Aufzüge: Service und Unterhalt",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Auto: Handel mit Neuwagen",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Auto / Lastwagen: Handel mit Occasionen",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Autoelektrowerkstatt",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Autokarosseriespenglerei",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Automalerei/-spritzwerk",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Autoreparaturwerkstatt",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Autoverwertung",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Autowaschanlage",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Bäckerei / Konditorei / Confiserie: Handel mit zum Normalsatz steuerbaren Gegenständen",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Bäckerei / Konditorei / Confiserie: Handel mit zum reduzierten Satz steuerbaren Gegenständen",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Bäckerei / Konditorei / Confiserie: Herstellung",
+   "basisPoints": 10,
+   "written": "0,1 %"
+  },
+  {
+   "activity": "Baggerunternehmen",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Bar: zum Normalsatz steuerbare Leistungen",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Baumaschinen und Baugeräte: Handel",
+   "basisPoints": 130,
+   "written": "1,3 %"
+  },
+  {
+   "activity": "Baumaterial: Handel",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Bäume / Sträucher: Pflege, Schnitt",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Baumschule: Verkauf von im eigenen Betrieb gewonnenen zum reduzierten Satz steuerbaren Erzeugnissen der Urproduktion",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Bautrocknung",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Bearbeiten von zum Normalsatz steuerbaren Gegenständen, soweit nicht anderswo genannt",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Bearbeiten von zum reduzierten Satz steuerbaren Gegenständen, soweit nicht anderswo genannt",
+   "basisPoints": 130,
+   "written": "1,3 %"
+  },
+  {
+   "activity": "Beherbergung in Hotellerie und Parahotellerie: Übernachtung mit Frühstück",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Beizwerkstatt",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Bekleidung: Handel",
+   "basisPoints": 300,
+   "written": "3,0 %"
+  },
+  {
+   "activity": "Beratung, soweit nicht anderswo genannt",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Berufssportlerinnen/Berufssportler",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Bestattungen",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Betäubungsmittel: Handel",
+   "basisPoints": 680,
+   "written": "6,8 %"
+  },
+  {
+   "activity": "Betäubungsmittel: Herstellung",
+   "basisPoints": 680,
+   "written": "6,8 %"
+  },
+  {
+   "activity": "Bibliothek: Ausleihe von Büchern",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Bibliothek: zum Normalsatz steuerbare Leistungen wie die Ausleihe von DVDs, CDs und Videokassetten",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Bijouterie / Schmuck / Uhren: Handel",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Bildhauerei aller Art: reine Bearbeitungen",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Billardcenter",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Blitzschutzanlagen: Lieferung mit Installation",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Blumengeschäft: Lieferung von zum Normalsatz steuerbaren Gegenständen",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Blumengeschäft: Lieferung von zum reduzierten Satz steuerbaren Gegenständen",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Bodenbeläge / Teppiche: Lieferung mit Verlegen",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Bodenschätze: Abbaurecht",
+   "basisPoints": 680,
+   "written": "6,8 %"
+  },
+  {
+   "activity": "Bodypiercing",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Bohrunternehmen",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Boote und Zubehör: Handel",
+   "basisPoints": 130,
+   "written": "1,3 %"
+  },
+  {
+   "activity": "Boote: Herstellung, Reparaturen, Überwinterung, Ein- und Auswasserung",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Bootsplatzvermietung",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Brauerei: Brauen von alkoholhaltigem Bier",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Brennerei ohne Lohnbrennerei",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Briefmarken: Handel",
+   "basisPoints": 300,
+   "written": "3,0 %"
+  },
+  {
+   "activity": "Buchbinderei: Binden von zum Normalsatz steuerbaren Gegenständen",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Buchbinderei: Binden von zum reduzierten Satz steuerbaren Gegenständen",
+   "basisPoints": 130,
+   "written": "1,3 %"
+  },
+  {
+   "activity": "Bücher, neu oder gebraucht: Handel",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Bücherrestaurationsatelier",
+   "basisPoints": 130,
+   "written": "1,3 %"
+  },
+  {
+   "activity": "Buchhaltungsbüro",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Buchverlag: zum reduzierten Satz steuerbare Leistungen",
+   "basisPoints": 10,
+   "written": "0,1 %"
+  },
+  {
+   "activity": "Büromaschinen: Handel",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Bus-/Carunternehmen",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Callcenter",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Camping: gastgewerbliche Leistungen",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Camping: sämtliche campingbezogenen Tätigkeiten ohne gastgewerbliche Leistungen",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Chemische Reinigung",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Coiffeursalon: Dienstleistungen",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Computerhardware/-software: Handel",
+   "basisPoints": 130,
+   "written": "1,3 %"
+  },
+  {
+   "activity": "Dachdeckergeschäft",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Daten: Verkauf oder Zurverfügungstellung",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Deckenverkleidungen: Lieferung mit Montage",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Décolletage: Drehen, Fräsen, Bohren, wobei das Material von der Kundin oder vom Kunden zur Verfügung gestellt wird",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Dekorieren von Schaufenstern / Räumen: gilt nicht, wenn das Dekorationsmaterial zur Verfügung gestellt wird",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Detektei",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Dienstleistungen, sofern zum Normalsatz steuerbar und soweit nicht anderswo genannt",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Dienstleistungen, sofern zum reduzierten Satz steuerbar und soweit nicht anderswo genannt",
+   "basisPoints": 130,
+   "written": "1,3 %"
+  },
+  {
+   "activity": "Digitalisierung von Gegenständen wie Schallplatten, Filme, Druckerzeugnisse und Pläne",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Dolmetschleistungen",
+   "basisPoints": 680,
+   "written": "6,8 %"
+  },
+  {
+   "activity": "Drechslerei",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Drogerie: Handel mit zum Normalsatz steuerbaren Gegenständen",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Drogerie: Handel mit zum reduzierten Satz steuerbaren Gegenständen",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Druckerei: zum Normalsatz steuerbare Leistungen",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Druckerei: zum reduzierten Satz steuerbare Leistungen",
+   "basisPoints": 10,
+   "written": "0,1 %"
+  },
+  {
+   "activity": "Druckvorstufenbetrieb",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Dünger: Handel",
+   "basisPoints": 10,
+   "written": "0,1 %"
+  },
+  {
+   "activity": "Dünger: Herstellung",
+   "basisPoints": 10,
+   "written": "0,1 %"
+  },
+  {
+   "activity": "Edelsteinfasserei",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Einrahmungen",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Eisenlegen: Akkordarbeiten",
+   "basisPoints": 680,
+   "written": "6,8 %"
+  },
+  {
+   "activity": "Eisenwaren / Haushaltartikel: Handel",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Elektroinstallationsunternehmen",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Elektronik: Herstellung von elektronischen Bauteilen, Steuerungen, Geräten und anderen Elektronikartikeln",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Energie, namentlich in Form von Elektrizität, Gas und Fernwärme: Lieferung",
+   "basisPoints": 300,
+   "written": "3,0 %"
+  },
+  {
+   "activity": "Engineeringbüro / technisches Büro",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Entschädigung wegen Auflösung oder Verletzung eines Vertrags",
+   "basisPoints": 680,
+   "written": "6,8 %"
+  },
+  {
+   "activity": "Entsorgungsleistungen",
+   "basisPoints": 300,
+   "written": "3,0 %"
+  },
+  {
+   "activity": "Erotikdienstleistungen ohne eigene Räumlichkeiten",
+   "basisPoints": 680,
+   "written": "6,8 %"
+  },
+  {
+   "activity": "Erotiketablissement/-sauna",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Fahrten mit Fahrzeugen wie Pferdekutschen und -schlitten",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Fahrzeugbau",
+   "basisPoints": 300,
+   "written": "3,0 %"
+  },
+  {
+   "activity": "Fahrzeuge: Vermietung mit oder ohne Bedienung",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Ferienwohnungen: Vermietung",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Feuerlöscher: Lieferung und Unterhalt",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Film-/Videoproduktion",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Finanzdienstleistungen",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Fitnesscenter: sämtliche branchenüblichen Leistungen",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Flugbetrieb: Flüge mit Fluggeräten wie Flugzeug, Helikopter, Ballon oder Gleitschirm",
+   "basisPoints": 300,
+   "written": "3,0 %"
+  },
+  {
+   "activity": "Flugzeugunterhalt",
+   "basisPoints": 300,
+   "written": "3,0 %"
+  },
+  {
+   "activity": "Formenbau",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Forstwirtschaftliche Arbeiten",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Fotogeräte und -zubehör: Handel",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Fotografinnen/Fotografen",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Fotokopien",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Fotolabor",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Fotoreporterinnen/Fotoreporter",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Fotostudio",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Freizeitaktivitäten, indoor/outdoor: Anbieten, soweit nicht anderswo genannt",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Fremdleistungen, mit offen überwälzter Steuer bezogen sowie ohne Zuschlag und gesondert weiterfakturiert",
+   "basisPoints": 10,
+   "written": "0,1 %"
+  },
+  {
+   "activity": "Führungen, namentlich in Museen und Städten",
+   "basisPoints": 680,
+   "written": "6,8 %"
+  },
+  {
+   "activity": "Fundgegenstände: Verkauf",
+   "basisPoints": 680,
+   "written": "6,8 %"
+  },
+  {
+   "activity": "Fusspflege/Pedicure",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Futtermittel: Handel",
+   "basisPoints": 10,
+   "written": "0,1 %"
+  },
+  {
+   "activity": "Futtermittel: Herstellung",
+   "basisPoints": 10,
+   "written": "0,1 %"
+  },
+  {
+   "activity": "Galerie: Handel im eigenen Namen",
+   "basisPoints": 300,
+   "written": "3,0 %"
+  },
+  {
+   "activity": "Galerie: Handel im fremden Namen und auf fremde Rechnung",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Galvanische Werkstatt",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Garagentore: Lieferung mit Montage",
+   "basisPoints": 300,
+   "written": "3,0 %"
+  },
+  {
+   "activity": "Garderobe",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Gartenbau, mit Ausnahme der gesondert fakturierten Pflanzenlieferungen",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Gartenbau: Pflanzenlieferungen, wenn gesondert fakturiert",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Gartenunterhalt",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Gärtnerei: Verkauf von im eigenen Betrieb gewonnenen zum reduzierten Satz steuerbaren Erzeugnissen der Urproduktion",
+   "basisPoints": 10,
+   "written": "0,1 %"
+  },
+  {
+   "activity": "Gas in Flaschen wie Propan oder Butan: Handel",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Gastgewerblicher Betrieb: zum Normalsatz steuerbare Leistungen",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Gastgewerblicher Betrieb: zum Sondersatz für Beherbergung steuerbare Leistungen",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Gebäudereinigungen",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Gebrauchtwaren: Handel",
+   "basisPoints": 300,
+   "written": "3,0 %"
+  },
+  {
+   "activity": "Gegenstände, welche zum Normalsatz steuerbar sind und die steuerpflichtige Person gesammelt, gefunden oder unentgeltlich bezogen hat, soweit nicht anderswo genannt: Lieferung",
+   "basisPoints": 680,
+   "written": "6,8 %"
+  },
+  {
+   "activity": "Gegenstände, welche zum reduzierten Satz steuerbar sind und die steuerpflichtige Person gesammelt, gefangen, erjagt, gefunden oder unentgeltlich bezogen hat, soweit nicht anderswo genannt: Lieferung",
+   "basisPoints": 130,
+   "written": "1,3 %"
+  },
+  {
+   "activity": "Gemüse: Handel",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Gemüsebaubetrieb: Verkauf von im eigenen Betrieb gewonnenen zum reduzierten Satz steuerbaren Erzeugnissen der Urproduktion",
+   "basisPoints": 10,
+   "written": "0,1 %"
+  },
+  {
+   "activity": "Generalunternehmen (GU) im Baugewerbe: Leistungen aufgrund eines GU‑Vertrags",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Geometerbüro",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Gerüstbau: Vermietung mit Montage",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Geschicklichkeitsspiel- /Musikautomaten: Betrieb",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Getränke, zum reduzierten Satz steuerbar: Handel",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Giesserei",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Gipserei",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Glasbläserei",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Glaserei: Lieferung mit Einbau",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Grabsteinbildhauerei: Lieferung mit Bearbeitung",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Grabunterhalt",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Grafikatelier",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Gravieratelier: Gravuren",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Gravieratelier: Handel mit Gegenständen, einschliesslich der Kosten der Gravur",
+   "basisPoints": 300,
+   "written": "3,0 %"
+  },
+  {
+   "activity": "Handel mit zum Normalsatz steuerbaren Dienstleistungen, soweit nicht anderswo genannt",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Handel mit zum Normalsatz steuerbaren Gegenständen, soweit nicht anderswo genannt",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Handel mit zum reduzierten Satz steuerbaren Gegenständen, soweit nicht anderswo genannt",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Haushaltgeräte: Handel",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Haushalthilfe",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Hauswartungen",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Heizöl: Handel",
+   "basisPoints": 10,
+   "written": "0,1 %"
+  },
+  {
+   "activity": "Heizungen / Lüftungen: Lieferung mit Montage",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Herstellung von zum Normalsatz steuerbaren Gegenständen, soweit nicht anderswo genannt; gilt nicht für reine Bearbeitungen und Lohnarbeiten",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Herstellung von zum reduzierten Satz steuerbaren Gegenständen, soweit nicht anderswo genannt; gilt nicht für reine Bearbeitungen und Lohnarbeiten",
+   "basisPoints": 10,
+   "written": "0,1 %"
+  },
+  {
+   "activity": "Hoch-/Tiefbauunternehmen",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Holz aus eigenem Wald (Urproduktion): Verkauf",
+   "basisPoints": 300,
+   "written": "3,0 %"
+  },
+  {
+   "activity": "Holz: Handel",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Holzbildhauerei/-schnitzerei: Lieferung mit Bearbeitung",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Holzschnitzel, zum Normalsatz steuerbar: Handel",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Holzschnitzel, zum reduzierten Satz steuerbar: Handel",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Hörgeräte: Verkauf mit Service sowie Beratung",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Hotel: zum Normalsatz steuerbare Leistungen",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Hotel: zum Sondersatz für Beherbergung steuerbare Leistungen",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Hufschmiede",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Hundezucht",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Informatik: Dienstleistungen, soweit nicht anderswo genannt",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Ingenieurbüro, einschliesslich Bauleitung",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Inkassobüro",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Innenarchitekturbüro",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Innendekorationen, ohne reinen Handel",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Inneneinrichtungen wie Möbel, Teppiche, Lampen: Handel",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Internetanbieter/Provider",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Internetdienstleistungen wie Webdesign, Hosting, Domainregistrierung, Betreiben einer Datenbank",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Isolierungen",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Journalismus",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Kabelnetzbetreiber",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Kalibrieren von Gegenständen aller Art",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Kälte-/Klimaanlagen: Lieferung mit Montage",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Kaminfegergeschäft",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Kaminsanierungen",
+   "basisPoints": 300,
+   "written": "3,0 %"
+  },
+  {
+   "activity": "Kanalfernsehen / Videoinspektionen",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Kanalisationsreinigung/-entleerung",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Kartografie",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Käserei / Molkerei: Handel mit zum Normalsatz steuerbaren Gegenständen",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Käserei / Molkerei: Handel mit zum reduzierten Satz steuerbaren Gegenständen",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Käserei / Molkerei: Herstellung von zum reduzierten Satz steuerbaren Gegenständen",
+   "basisPoints": 10,
+   "written": "0,1 %"
+  },
+  {
+   "activity": "Kernbohrungen",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Kieferorthopädische Praxis: Herstellung",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Kies-/Betonwerk",
+   "basisPoints": 300,
+   "written": "3,0 %"
+  },
+  {
+   "activity": "Kieswerk: Gewinnung von Steinen, Schotter, Kies und Sand",
+   "basisPoints": 300,
+   "written": "3,0 %"
+  },
+  {
+   "activity": "Kiosk: Einnahmen aus Provisionen und Agenturtätigkeit",
+   "basisPoints": 680,
+   "written": "6,8 %"
+  },
+  {
+   "activity": "Kiosk: Gastgewerbliche Leistungen",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Kiosk: Handel",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Kleideränderungsatelier",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Klima-/Lüftungsanlagen: Service, Reinigung",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Komplementärtherapiepraxis",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Körpertherapie, soweit nicht anderswo genannt",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Körpertraining mit Instruktion wie Aquafitness, Aerobic, Pilates, Zumba, Yoga",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Kosmetiksalon: Dienstleistungen",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Kosmetische Produkte: Handel",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Kosmetische Produkte: Herstellung",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Kostümverleih",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Küchenbau: Lieferung mit Montage von Möbeln, Abdeckplatten und Geräten",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Küferei",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Kunsthandel: Handel im eigenen Namen",
+   "basisPoints": 300,
+   "written": "3,0 %"
+  },
+  {
+   "activity": "Kunsthandel: Handel im fremden Namen und auf fremde Rechnung",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Kunsthandwerk, soweit nicht anderswo genannt",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Kunststoffe / Kunststoffwaren: Herstellung",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Labor: Analyse von Gegenständen im Auftrag",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Lagerung von Gegenständen aller Art",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Landmaschinen: Handel",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Landmaschinen: Reparatur- und Servicearbeiten",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Landmaschinen: Vermietung",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Landwirtschaftliche Lohnarbeiten, sofern zum reduzierten Satz steuerbar",
+   "basisPoints": 10,
+   "written": "0,1 %"
+  },
+  {
+   "activity": "Landwirtschaftsbetrieb: Verkauf von im eigenen Betrieb gewonnenen zum reduzierten Satz steuerbaren Erzeugnissen der Urproduktion",
+   "basisPoints": 10,
+   "written": "0,1 %"
+  },
+  {
+   "activity": "Lebensmittel, mit Ausnahme alkoholischer Getränke: Handel",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Lebensmittel, mit Ausnahme alkoholischer Getränke: Herstellung",
+   "basisPoints": 10,
+   "written": "0,1 %"
+  },
+  {
+   "activity": "Lederwaren / Reiseartikel: Handel",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Lehrmittel, zum reduzierten Satz steuerbar: Handel",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Leitungsisolierungen",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Liegenschaften: Vermittlung",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Liegenschaften: Verwaltung",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Lizenzen / Patente: Einnahmen",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Lohnarbeiten ausserhalb des Baugewerbes, sofern zum Normalsatz steuerbar",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Lohnarbeiten im Baugewerbe",
+   "basisPoints": 680,
+   "written": "6,8 %"
+  },
+  {
+   "activity": "Lohnarbeiten, sofern zum reduzierten Satz steuerbar und soweit nicht anderswo genannt",
+   "basisPoints": 130,
+   "written": "1,3 %"
+  },
+  {
+   "activity": "Lohnbrennerei",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Lohnkelterei",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Lohn-/Störmetzgerei",
+   "basisPoints": 130,
+   "written": "1,3 %"
+  },
+  {
+   "activity": "Lohnmosterei für Süssmost",
+   "basisPoints": 130,
+   "written": "1,3 %"
+  },
+  {
+   "activity": "Lohnsägerei",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Mahlzeitenkurierdienst: Lieferung von alkoholischen Getränken",
+   "basisPoints": 130,
+   "written": "1,3 %"
+  },
+  {
+   "activity": "Mahlzeitenkurierdienst: Lieferung von Lebensmitteln mit Ausnahme alkoholischer Getränke",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Malerei / Tapeziererei",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Marktkaufleute: Handel mit zum Normalsatz steuerbaren Gegenständen",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Marktkaufleute: Handel mit zum reduzierten Satz steuerbaren Gegenständen",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Marroni: Verkauf",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Maschinen: Vermietung mit oder ohne Bedienung",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Maschinenbau",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Massagepraxis, ohne erotische Massagen",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Maurerarbeiten",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Maurerarbeiten: Akkordarbeiten",
+   "basisPoints": 680,
+   "written": "6,8 %"
+  },
+  {
+   "activity": "Mechanische Werkstatt: Herstellung",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Melkmaschinen: Lieferung mit Installation",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Messungen aller Art",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Metallbau",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Metzgerei / Wursterei: Verkauf von Fleisch und Fleischerzeugnissen",
+   "basisPoints": 10,
+   "written": "0,1 %"
+  },
+  {
+   "activity": "Modellbau/-schreinerei",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Moderatorinnen/Moderatoren",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Montagearbeiten ausserhalb des Baugewerbes",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Motoren: Handel",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Motorgeräte: Handel",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Mühle",
+   "basisPoints": 10,
+   "written": "0,1 %"
+  },
+  {
+   "activity": "Musikinstrumente: Bau, Reparaturen, Stimmen",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Musikinstrumente: Handel",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Nachtclub: zum Normalsatz steuerbare Leistungen",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Nagelstudio: Dienstleistungen",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Nähmaschinen: Handel",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Naturheilpraxis: Behandlungen",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Niederspannungskontrollen",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Notariat",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Oberflächenveredelung, soweit nicht anderswo genannt",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Oberflächenveredelung/-bearbeitung von Uhrenbestandteilen und Schmuck",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Ofen-/Cheminéebau: Lieferung mit Montage",
+   "basisPoints": 300,
+   "written": "3,0 %"
+  },
+  {
+   "activity": "Öl-/Gasbrennerservice, inklusive Installationen",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Optikergeschäft: sämtliche branchenüblichen Tätigkeiten",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Orthopädische Produkte: Handel",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Orthopädische Produkte: Herstellung",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Parahotellerie: zum Normalsatz steuerbare Leistungen",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Parahotellerie: zum Sondersatz für Beherbergung steuerbare Leistungen",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Parfümerie: Handel",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Parkett: Lieferung mit Verlegen",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Parkplätze im Freien oder in Unterständen: Vermietung",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Parkplätze in oder auf Gebäuden: Vermietung",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Partyservice / Catering: Lieferung alkoholischer Getränke ohne Serviceleistung bei der Kundin oder beim Kunden",
+   "basisPoints": 130,
+   "written": "1,3 %"
+  },
+  {
+   "activity": "Partyservice / Catering: Lieferung von Lebensmitteln mit Ausnahme alkoholischer Getränke, ohne Serviceleistung bei der Kundin oder beim Kunden",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Partyservice / Catering: mit Serviceleistung bei der Kundin oder beim Kunden",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Pelzwaren: Handel",
+   "basisPoints": 300,
+   "written": "3,0 %"
+  },
+  {
+   "activity": "Pelzwaren: Herstellung",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Personal: Verleih / Zurverfügungstellung",
+   "basisPoints": 680,
+   "written": "6,8 %"
+  },
+  {
+   "activity": "Pferde: Handel",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Pferde: Pension",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Pflanzenschutzmittel, im Pflanzenschutzmittelverzeichnis aufgeführt: Herstellung",
+   "basisPoints": 10,
+   "written": "0,1 %"
+  },
+  {
+   "activity": "Plakatwände: Nutzungsrecht",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Plattenlegerei: Lieferung mit Verlegen",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Plattenlegerei: Lohnarbeiten",
+   "basisPoints": 680,
+   "written": "6,8 %"
+  },
+  {
+   "activity": "Pneu: Handel",
+   "basisPoints": 130,
+   "written": "1,3 %"
+  },
+  {
+   "activity": "Polierwerkstatt",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Polsterei",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Postagentur: Vergütung durch die Schweizerische Post",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Public-Relations-Büro/ -Tätigkeiten",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Raucherwaren: Handel",
+   "basisPoints": 130,
+   "written": "1,3 %"
+  },
+  {
+   "activity": "Raucherwaren: Provisionseinnahmen",
+   "basisPoints": 680,
+   "written": "6,8 %"
+  },
+  {
+   "activity": "Raum-/Stadtplanungsbüro",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Rechte / Lizenzen / Patente: Handel",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Rechte: Einräumen / Übertragen",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Reinigungsunternehmen",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Reiseveranstalter",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Reitstall",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Reparaturen aller Art, soweit nicht anderswo genannt",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Restaurant: zum Normalsatz steuerbare Leistungen",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Restaurationsatelier",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Rollläden / Storen / Fensterläden: Lieferung mit Montage",
+   "basisPoints": 300,
+   "written": "3,0 %"
+  },
+  {
+   "activity": "Sägerei",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Sandstrahlerei",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Sanitäre Installationen: Lieferung mit Montage",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Sanitätsgeschäft: Handel mit Gehhilfen, Rollstühlen, Badehilfen, Verbandsmaterial und anderen Sanitätsartikeln",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Sattlerei",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Sauna, ohne Erotiksauna",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Schädlingsbekämpfung",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Schleifwerkstatt",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Schliess-/Sicherheitsanlagen: Lieferung mit Montage sowie Nachmachen von Schlüsseln",
+   "basisPoints": 300,
+   "written": "3,0 %"
+  },
+  {
+   "activity": "Schlosserei",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Schmiede",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Schmuck: Herstellung",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Schneeräumung",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Schneiderei",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Schreinerei",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Schriftenmalerei",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Schuhe: Handel",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Schuhmacherei: Herstellung / Reparatur von Schuhen sowie Nachmachen von Schlüsseln",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Schweiss-/Lötwerkstatt",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Second-Hand-Boutique: Handel",
+   "basisPoints": 300,
+   "written": "3,0 %"
+  },
+  {
+   "activity": "Seilbahn",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Seilerei",
+   "basisPoints": 300,
+   "written": "3,0 %"
+  },
+  {
+   "activity": "Sicherheitsdienstleistungen",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Ski-/Snowboardservice",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Skilift",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Solarium",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Souvenirartikel: Handel",
+   "basisPoints": 300,
+   "written": "3,0 %"
+  },
+  {
+   "activity": "Spenglerei",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Spezialsanierungen wie Dekontaminierung und Asbestsanierung",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Spielsalon",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Sportanlagen wie Schwimmbad, Kunsteisbahn, Minigolfanlage, Kartbahn: alle branchenüblichen Leistungen mit Ausnahme der gastgewerblichen Leistungen",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Sportartikel: Handel mit Bekleidung",
+   "basisPoints": 300,
+   "written": "3,0 %"
+  },
+  {
+   "activity": "Sportartikel: Handel mit gebrauchten Gegenständen",
+   "basisPoints": 300,
+   "written": "3,0 %"
+  },
+  {
+   "activity": "Sportartikel: Handel mit Ausnahme von Bekleidung",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Sportartikel: Reparatur- und Servicearbeiten",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Sportartikel: Vermietung",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Standbau; gilt nicht für reine Montage",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Steinbildhauerei: Lieferung mit Bearbeitung",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Steinbruch",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Stickerei",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Strassenmarkierungen",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Strassenreinigungen",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Take-Away mit Konsumationsmöglichkeit",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Take-Away ohne Konsumationsmöglichkeit",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Tankrevisionen",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Tätowierungsstudio",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Taxiunternehmen",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Taxizentrale",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Tearoom: zum Normalsatz steuerbare Leistungen",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Temporärfirma",
+   "basisPoints": 680,
+   "written": "6,8 %"
+  },
+  {
+   "activity": "Teppich-/Polsterreinigung",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Textilien: Handel",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Textilveredelung",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Tierarztpraxis: Behandlung von Kleintieren",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Tierarztpraxis: Behandlung von Vieh",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Tierarztpraxis: Medikamentenverkauf",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Tiere ohne Vieh: Dressur, Ausbildung, Training",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Tiere, ausschliesslich Vieh: Dressur, Ausbildung, Training",
+   "basisPoints": 130,
+   "written": "1,3 %"
+  },
+  {
+   "activity": "Tiere: Kremieren / Beerdigen",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Tierheim/-hotel",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Tiersalon",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Tonaufnahmestudio",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Töpferei",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Transport von Gegenständen, sofern zu Fuss oder mit Hilfe von Fahrrädern, Motorfahrrädern oder Motorrädern erbracht",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Transport von Gegenständen, soweit nicht anderswo genannt",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Traxunternehmen",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Treibstoffverkauf auf Provisionsbasis",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Treibstoffverkauf im eigenen Namen",
+   "basisPoints": 10,
+   "written": "0,1 %"
+  },
+  {
+   "activity": "Treuhandbüro",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Übersetzungsbüro",
+   "basisPoints": 680,
+   "written": "6,8 %"
+  },
+  {
+   "activity": "Überwachungsfirma",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Uhren / Uhrenteile: Montage",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Uhrmacherei: Reparaturen",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Umzugsunternehmen",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Unterhaltungselektronik: Handel",
+   "basisPoints": 130,
+   "written": "1,3 %"
+  },
+  {
+   "activity": "Unterlagsböden: Einbauen",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Unternehmensberatung",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Velo / Moto: Handel",
+   "basisPoints": 130,
+   "written": "1,3 %"
+  },
+  {
+   "activity": "Velo / Moto: Reparatur- und Servicearbeiten",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Veranstaltungstechnik: Vermietung mit Installation und allenfalls Bedienung",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Vergoldungsarbeiten",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Verlag von zum Normalsatz steuerbaren Gegenständen",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Verlag: Inserateneinnahmen",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Verlag: zum reduzierten Satz steuerbare Leistungen",
+   "basisPoints": 10,
+   "written": "0,1 %"
+  },
+  {
+   "activity": "Vermietung von zum Normalsatz steuerbaren Gegenständen, soweit nicht anderswo genannt",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Vermietung von zum reduzierten Satz steuerbaren Gegenständen, soweit nicht anderswo genannt",
+   "basisPoints": 130,
+   "written": "1,3 %"
+  },
+  {
+   "activity": "Vermittlung von Dienstleistungen, soweit nicht anderswo genannt",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Vermittlung von Gegenständen aller Art, soweit nicht anderswo genannt",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Vermittlung von Personal / Stellen / Arbeit",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Verpackungsleistungen",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Verzinkerei",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Video-Studio: Aufnahmen / Überspielungen",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Vieh: Handel",
+   "basisPoints": 60,
+   "written": "0,6 %"
+  },
+  {
+   "activity": "Waffen: Handel",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Wäscherei / Glätterei",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Wasseraufbereitungsanlagen: Lieferung mit Montage",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "WC-Anlagen: Benutzungsgebühr",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Weberei",
+   "basisPoints": 300,
+   "written": "3,0 %"
+  },
+  {
+   "activity": "Weinbau",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Werbeagentur",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Werbeeinnahmen, soweit nicht anderswo genannt",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Werbetextbüro",
+   "basisPoints": 620,
+   "written": "6,2 %"
+  },
+  {
+   "activity": "Werkzeugbau",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Werkzeugschärferei",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Zahntechnisches Labor",
+   "basisPoints": 530,
+   "written": "5,3 %"
+  },
+  {
+   "activity": "Zäune: Herstellung, Lieferung mit Montage sowie Reparaturen",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Zeitschriftenverlag: Inserateneinnahmen",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Zeitschriftenverlag: zum reduzierten Satz steuerbare Leistungen",
+   "basisPoints": 10,
+   "written": "0,1 %"
+  },
+  {
+   "activity": "Zeitungsverlag: Inserateneinnahmen",
+   "basisPoints": 450,
+   "written": "4,5 %"
+  },
+  {
+   "activity": "Zeitungsverlag: zum reduzierten Satz steuerbare Leistungen",
+   "basisPoints": 10,
+   "written": "0,1 %"
+  },
+  {
+   "activity": "Zeltbau: Vermietung mit Montage",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Zimmerei",
+   "basisPoints": 370,
+   "written": "3,7 %"
+  },
+  {
+   "activity": "Zoohandlung: Handel mit zum Normalsatz steuerbaren Tieren und Gegenständen",
+   "basisPoints": 210,
+   "written": "2,1 %"
+  },
+  {
+   "activity": "Zoohandlung: Handel mit zum reduzierten Satz steuerbaren Gegenständen",
+   "basisPoints": 10,
+   "written": "0,1 %"
+  }
+ ]
+}

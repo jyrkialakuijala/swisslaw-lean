@@ -2311,7 +2311,7 @@ def formalizedLiqV : List (String × String) := [("17", "1"), ("17a", "1"), ("17
 theorem formalizedLiqV_gone : formalizedLiqV.filter (fun c => !SwissLaw.Gen.Upcoming2027.LiqV.act.inForce c.1 c.2) = [] := by decide +kernel
 
 /-- The provisions of the MWSTV the hand-written modules formalize, in force before 2027-01-01. -/
-def formalizedMWSTV : List (String × String) := [("65", "a"), ("65", "b"), ("65", "c"), ("66", "a"), ("66", "d")]
+def formalizedMWSTV : List (String × String) := [("65", "a"), ("65", "b"), ("65", "c"), ("66", "a"), ("66", "d"), ("86", "1"), ("86", "2/b"), ("86", "3"), ("86", "4"), ("88", "1"), ("88", "2/a"), ("88", "2/b"), ("88", "6")]
 
 /-- Those that are not in force in the MWSTV of 2027-01-01: exactly these. -/
 theorem formalizedMWSTV_gone : formalizedMWSTV.filter (fun c => !SwissLaw.Gen.Upcoming2027.MWSTV.act.inForce c.1 c.2) = [] := by decide +kernel
