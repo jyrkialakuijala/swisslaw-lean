@@ -1,3 +1,4 @@
 {
- "BV 197 Z16 AS 2024 197": "Fedlex records jolux:dateDocument 2023-03-03 for AS 2024 197 (the initiative for a 13th AHV pension). The footnote names the federal decree of 17 March 2023 (BBl 2023 781) and the popular vote of 3 March 2024. Fedlex's date is neither: it has the day of the vote and the year of the decree, an error in Fedlex's metadata, not in the footnote."
+ "BV 197 Z16 AS 2024 197": "Fedlex records jolux:dateDocument 2023-03-03 for AS 2024 197 (the initiative for a 13th AHV pension). The footnote names the federal decree of 17 March 2023 (BBl 2023 781) and the popular vote of 3 March 2024. Fedlex's date is neither: it has the day of the vote and the year of the decree, an error in Fedlex's metadata, not in the footnote.",
+ "SchKG 293a 2 AS 2020 4005": "AS 2020 4005 (the company-law revision of 19 June 2020) entered into force in stages; the footnote names AS 2020 4145, the commencement that put Anhang Ziff. 4 (SchKG Art. 293a Abs. 2) into force on 20 October 2020. Fedlex records one date for the act, that of another stage: the footnote is right."
 }

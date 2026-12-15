@@ -168,6 +168,34 @@
      "new": false
     }
    ]
+  },
+  {
+   "act": "SchKG",
+   "sr": "281.1",
+   "now": "2026-01-01",
+   "then": "2029-01-01",
+   "new": false,
+   "articles": 407,
+   "built": {
+    "why": "AS 2026/663 Anhang Ziff. 5 (the act on deliveries on weekends and public holidays): Art. 35 Abs. 1, «Betrifft nur den französischen Text». Its annex is a table without mods.",
+    "method": "amended",
+    "how": "the version of 2026-01-01 with the amendment instructions of AS 2026/663 that take effect on this date",
+    "from": [
+     "SchKG.xml"
+    ],
+    "amending": [
+     {
+      "as": "2026/663",
+      "url": "https://www.fedlex.admin.ch/eli/oc/2026/663/de"
+     }
+    ],
+    "articles": [],
+    "builderTests": {
+     "provisions": 86,
+     "agree": 84
+    }
+   },
+   "internalFaults": []
   }
  ],
  "crossNew": [],
@@ -315,7 +343,8 @@
     "after": ""
    }
   ],
-  "OR": []
+  "OR": [],
+  "SchKG": []
  },
  "formalizedAhead": {
   "BV": [
@@ -485,6 +514,16 @@
      "articles": 1728,
      "differences": 10
     }
+   },
+   "SchKG": {
+    "FRA": {
+     "articles": 407,
+     "differences": 0
+    },
+    "ITA": {
+     "articles": 407,
+     "differences": 4
+    }
    }
   },
   "differences": [
@@ -592,6 +631,34 @@
     "art": "2 SchlB 23.3.1962",
     "path": "",
     "what": "status repealed in DEU, inForce in ITA"
+   },
+   {
+    "act": "SchKG",
+    "lang": "ITA",
+    "art": "219",
+    "path": "4/K1/a",
+    "what": "subdivision missing in ITA"
+   },
+   {
+    "act": "SchKG",
+    "lang": "ITA",
+    "art": "219",
+    "path": "4/K1/ater",
+    "what": "subdivision missing in ITA"
+   },
+   {
+    "act": "SchKG",
+    "lang": "ITA",
+    "art": "219",
+    "path": "4/K1/c",
+    "what": "subdivision missing in ITA"
+   },
+   {
+    "act": "SchKG",
+    "lang": "ITA",
+    "art": "219",
+    "path": "4/K2/e",
+    "what": "subdivision missing in ITA"
    }
   ]
  }

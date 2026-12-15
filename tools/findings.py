@@ -41,16 +41,19 @@ OUTDATED_TERMS = [
      "guardianship terms, replaced by the adult protection law in force since 1 January 2013"),
 ]
 def cite_path(path):
-    """«2/a» → « Abs. 2 Bst. a»; a number after a letter is a Ziffer."""
-    out, letter = [], False
+    """«2/a» → « Abs. 2 Bst. a»; a number is an Absatz first (or after a point Z of BV Art. 196
+    and 197: «Z15/2/g» is Ziff. 15 Abs. 2 Bst. g), else a Ziffer: «1/11» is Abs. 1 Ziff. 11."""
+    out, prev = [], None
     for p in path.split("/") if path else []:
-        if re.fullmatch(r"Z\d+\w*", p):   # BV Art. 196 and 197: «Z15/2/g» is Ziff. 15 Abs. 2 Bst. g
+        if re.fullmatch(r"Z\d+\w*", p):
             out.append("Ziff. " + p[1:])
+        elif re.fullmatch(r"K\d", p):     # SchKG Art. 219 Abs. 4: «4/K2/f» is Abs. 4 zweite Klasse Bst. f
+            out.append(["erste", "zweite", "dritte", "vierte", "fünfte"][int(p[1]) - 1] + " Klasse")
         elif p[0].isdigit():
-            out.append(("Ziff. " if letter else "Abs. ") + p)
+            out.append(("Abs. " if prev is None or prev.startswith("Z") else "Ziff. ") + p)
         else:
             out.append("Bst. " + p)
-            letter = True
+        prev = p
     return "".join(" " + x for x in out)
 
 

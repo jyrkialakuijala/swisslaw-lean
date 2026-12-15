@@ -229,10 +229,13 @@ def parse_targets(text, arts):
     def paths_of(aid):
         a = by_id.get(aid)
         return None if a is None else {p.split("/")[0] for p, _ in a.subs}
+    def all_paths(aid):
+        a = by_id.get(aid)
+        return None if a is None else {p for p, _ in a.subs}
     m = g.ART_START.search(text)
     if not m:
         return []
-    p = g.Parser(text, m.start(), paths_of)
+    p = g.Parser(text, m.start(), paths_of, all_paths)
     return list(dict.fromkeys(p.targets)) if p.group() else []
 
 

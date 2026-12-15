@@ -35,6 +35,8 @@ inductive Seg where
   | trans (n : Nat)
   /-- A decimal outline number: «1.1.2». -/
   | dotted (parts : List Nat)
+  /-- A class of creditors, «K2» for «zweite Klasse» (SchKG Art. 219 Abs. 4). -/
+  | klass (n : Nat)
   deriving DecidableEq, Repr
 
 /-- A subdivision below its article; `[]` is the article itself. -/
@@ -47,6 +49,15 @@ def Seg.render : Seg → String
   | .letter l s => String.ofList [l] ++ s
   | .trans n => "Z" ++ natStr n
   | .dotted ps => ".".intercalate (ps.map natStr)
+  | .klass n => "K" ++ natStr n
+
+/-- «erste» … «fünfte»: the ordinals of the classes of creditors. -/
+def classOrdinal (n : Nat) : String :=
+  match n with
+  | 1 => "erste" | 2 => "zweite" | 3 => "dritte" | 4 => "vierte" | 5 => "fünfte"
+  | _ => natStr n ++ "."
+
+example : classOrdinal 1 = "erste" ∧ classOrdinal 3 = "dritte" ∧ classOrdinal 7 = "7." := by decide +kernel
 
 namespace Path
 
@@ -83,6 +94,7 @@ def suffixOk (s : List Char) : Bool :=
 def parseSeg (cs : List Char) : Option Seg :=
   match cs with
   | 'Z' :: ds => (numeral ds).map Seg.trans
+  | 'K' :: ds => (numeral ds).map Seg.klass
   | c :: rest =>
     if isLower c then
       if suffixOk rest then some (.letter c (String.ofList rest)) else none
@@ -120,6 +132,7 @@ where
     | s@(.letter _ _) :: rest => ("Bst. " ++ s.render) :: go false rest
     | .trans n :: rest => ("Ziff. " ++ natStr n) :: go false rest
     | s@(.dotted _) :: rest => ("Ziff. " ++ s.render) :: go false rest
+    | .klass n :: rest => (classOrdinal n ++ " Klasse") :: go false rest
 
 theorem parent_within (p : Path) : within p (parent p) = true := by
   unfold within parent
@@ -133,6 +146,8 @@ theorem parent_within (p : Path) : within p (parent p) = true := by
       exact ih
 
 example : parse "2/c/1" = some [.num 2 "", .letter 'c' "", .num 1 ""] := by decide +kernel
+example : parse "4/K2/f" = some [.num 4 "", .klass 2, .letter 'f' ""] := by decide +kernel
+example : cite [.num 4 "", .klass 2, .letter 'f' ""] = "Abs. 4 zweite Klasse Bst. f" := by decide +kernel
 example : parse "1bis/abis" = some [.num 1 "bis", .letter 'a' "bis"] := by decide +kernel
 example : parse "Z14/2" = some [.trans 14, .num 2 ""] := by decide +kernel
 example : parse "1.1.2" = some [.dotted [1, 1, 2]] := by decide +kernel

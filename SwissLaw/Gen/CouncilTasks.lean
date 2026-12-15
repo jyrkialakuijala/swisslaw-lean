@@ -209,13 +209,16 @@ def clauses : List Clause := [
   ⟨"OR", "964i", .power, []⟩,
   ⟨"OR", "964j/2", .task, []⟩,
   ⟨"OR", "964k/4", .task, []⟩,
-  ⟨"OR", "1169", .task, []⟩
+  ⟨"OR", "1169", .task, []⟩,
+  ⟨"SchKG", "33a/2", .power, []⟩,
+  ⟨"SchKG", "33a/4", .task, []⟩,
+  ⟨"SchKG", "34/2", .task, []⟩
 ]
 
 theorem counts : ((clauses.filter (·.kind = .task)).length, (clauses.filter (·.kind = .power)).length,
-    (clauses.filter (·.namedBy ≠ [])).length) = (137, 48, 108) := by decide +kernel
+    (clauses.filter (·.namedBy ≠ [])).length) = (139, 49, 108) := by decide +kernel
 
 /-- Tasks (not powers) that no Federal Council ordinance of the project names: exactly these. -/
-theorem unnamed_tasks : (clauses.filter (fun c => c.kind = .task ∧ c.namedBy = [])).map (fun c => (c.act, c.site)) = [("GwG", "23/7"), ("FIDLEG", "48/3"), ("FIDLEG", "70/3"), ("KAG", "37/2"), ("KAG", "118i/6"), ("KAG", "118n/3"), ("KAG", "118p/3"), ("KAG", "134"), ("KAG", "152/1"), ("PfG", "38"), ("StGB", "349e/5"), ("StGB", "354/5"), ("StGB", "386/4"), ("StGB", "387/1bis"), ("MWSTG", "4/3"), ("MWSTG", "12/4"), ("MWSTG", "21/2"), ("MWSTG", "21/5"), ("MWSTG", "21/7"), ("MWSTG", "24a/4"), ("MWSTG", "24a/5"), ("MWSTG", "25/5"), ("MWSTG", "37/5"), ("MWSTG", "63/3"), ("MWSTG", "70/4"), ("MWSTG", "76d"), ("MWSTG", "76d/a"), ("MWSTG", "76d/b"), ("MWSTG", "76d/c"), ("MWSTG", "76d/d"), ("MWSTG", "76d/e"), ("MWSTG", "76d/f"), ("MWSTG", "107/3"), ("OR", "59a/3"), ("OR", "253a/3"), ("OR", "331d/7"), ("OR", "331e/7"), ("OR", "331f/2"), ("OR", "406c/2"), ("OR", "621/2"), ("OR", "941/2"), ("OR", "943"), ("OR", "943/1"), ("OR", "943/2"), ("OR", "943/3"), ("OR", "943/4"), ("OR", "943/5"), ("OR", "943/6"), ("OR", "943/7"), ("OR", "943/8"), ("OR", "943/9"), ("OR", "943/10"), ("OR", "943/11"), ("OR", "950/2"), ("OR", "958f/4"), ("OR", "962a/5"), ("OR", "964j/2"), ("OR", "964k/4"), ("OR", "1169")] := by decide +kernel
+theorem unnamed_tasks : (clauses.filter (fun c => c.kind = .task ∧ c.namedBy = [])).map (fun c => (c.act, c.site)) = [("GwG", "23/7"), ("FIDLEG", "48/3"), ("FIDLEG", "70/3"), ("KAG", "37/2"), ("KAG", "118i/6"), ("KAG", "118n/3"), ("KAG", "118p/3"), ("KAG", "134"), ("KAG", "152/1"), ("PfG", "38"), ("StGB", "349e/5"), ("StGB", "354/5"), ("StGB", "386/4"), ("StGB", "387/1bis"), ("MWSTG", "4/3"), ("MWSTG", "12/4"), ("MWSTG", "21/2"), ("MWSTG", "21/5"), ("MWSTG", "21/7"), ("MWSTG", "24a/4"), ("MWSTG", "24a/5"), ("MWSTG", "25/5"), ("MWSTG", "37/5"), ("MWSTG", "63/3"), ("MWSTG", "70/4"), ("MWSTG", "76d"), ("MWSTG", "76d/a"), ("MWSTG", "76d/b"), ("MWSTG", "76d/c"), ("MWSTG", "76d/d"), ("MWSTG", "76d/e"), ("MWSTG", "76d/f"), ("MWSTG", "107/3"), ("OR", "59a/3"), ("OR", "253a/3"), ("OR", "331d/7"), ("OR", "331e/7"), ("OR", "331f/2"), ("OR", "406c/2"), ("OR", "621/2"), ("OR", "941/2"), ("OR", "943"), ("OR", "943/1"), ("OR", "943/2"), ("OR", "943/3"), ("OR", "943/4"), ("OR", "943/5"), ("OR", "943/6"), ("OR", "943/7"), ("OR", "943/8"), ("OR", "943/9"), ("OR", "943/10"), ("OR", "943/11"), ("OR", "950/2"), ("OR", "958f/4"), ("OR", "962a/5"), ("OR", "964j/2"), ("OR", "964k/4"), ("OR", "1169"), ("SchKG", "33a/4"), ("SchKG", "34/2")] := by decide +kernel
 
 end SwissLaw.Gen.CouncilTasks

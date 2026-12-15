@@ -195,6 +195,11 @@ def cites : List Cite := [
   ⟨"OffV-FINMA", "Anhang 3", .standard, "Basler Mindeststandards", "", []⟩,
   ⟨"OffV-FINMA", "Anhang 3", .standard, "Basler Mindeststandards", "", []⟩,
   ⟨"RelV-FINMA", "25/6", .standard, "Basler Ausschusses", "", []⟩,
+  ⟨"SchKG", "271/3", .treaty, "dem Übereinkommen vom 30. Oktober 2007 über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen zu vollstrecken sind", "0.275.12", []⟩,
+  ⟨"SchKG", "279/5/2", .treaty, "dem Übereinkommen vom 30. Oktober 2007 über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen und bei Weiterziehun", "0.275.12", []⟩,
+  ⟨"SchKG", "30a", .treaty, "völkerrechtlichen Verträge", "", []⟩,
+  ⟨"SchKG", "66/3", .treaty, "völkerrechtliche Verträge", "", []⟩,
+  ⟨"SchKG", "81/3", .treaty, "Staatsvertrag", "", []⟩,
   ⟨"StGB", "260ter/2", .treaty, "Genfer Abkommen vom 12. August 1949", "", []⟩,
   ⟨"StGB", "3/3", .treaty, "der Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten", "0.101", []⟩,
   ⟨"StGB", "327a/e", .foreign, "ausländischen Rechts", "", []⟩,
@@ -207,10 +212,10 @@ def cites : List Cite := [
 def count (c : Class) : Nat := (cites.filter (·.cls == c)).length
 
 /-- The citations per class. -/
-theorem counts : (count .euAct, count .euLaw, count .treaty, count .foreign, count .standard) = (5, 14, 26, 45, 84) := by decide +kernel
+theorem counts : (count .euAct, count .euLaw, count .treaty, count .foreign, count .standard) = (5, 14, 31, 45, 84) := by decide +kernel
 
 /-- The treaties resolved to an SR number of the international compilation. -/
-theorem treaties_resolved : (cites.filter (·.sr != "")).map (fun c => (c.act, c.site, c.sr)) = [("FINIG", "17/2", "0.221.371"), ("MWSTV", "149/2", "0.191.01"), ("StGB", "3/3", "0.101"), ("StGB", "355a/2", "0.362.2"), ("StGB", "355b", "0.362.2"), ("StGB", "84/7", "0.191.02")] := by decide +kernel
+theorem treaties_resolved : (cites.filter (·.sr != "")).map (fun c => (c.act, c.site, c.sr)) = [("FINIG", "17/2", "0.221.371"), ("MWSTV", "149/2", "0.191.01"), ("SchKG", "271/3", "0.275.12"), ("SchKG", "279/5/2", "0.275.12"), ("StGB", "3/3", "0.101"), ("StGB", "355a/2", "0.362.2"), ("StGB", "355b", "0.362.2"), ("StGB", "84/7", "0.191.02")] := by decide +kernel
 
 /-- No foreign citation is taken for a domestic act: exactly these are. -/
 theorem domestic_misreadings : (cites.filter (·.domestic != [])).map (fun c => (c.act, c.site)) = [] := by decide +kernel

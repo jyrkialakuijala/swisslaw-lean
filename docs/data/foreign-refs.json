@@ -1,7 +1,7 @@
 {
  "classes": {
   "foreign": 45,
-  "treaty": 26,
+  "treaty": 31,
   "standard": 84,
   "euLaw": 14,
   "euAct": 5
@@ -34,6 +34,7 @@
   "OR": 3,
   "OffV-FINMA": 34,
   "RelV-FINMA": 1,
+  "SchKG": 5,
   "StGB": 7
  },
  "rows": [
@@ -1370,6 +1371,46 @@
    "site": "25/6",
    "class": "standard",
    "text": "Basler Ausschusses",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "SchKG",
+   "site": "271/3",
+   "class": "treaty",
+   "text": "dem Übereinkommen vom 30. Oktober 2007 über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen zu vollstrecken sind",
+   "sr": "0.275.12",
+   "domestic": ""
+  },
+  {
+   "act": "SchKG",
+   "site": "279/5/2",
+   "class": "treaty",
+   "text": "dem Übereinkommen vom 30. Oktober 2007 über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen und bei Weiterziehun",
+   "sr": "0.275.12",
+   "domestic": ""
+  },
+  {
+   "act": "SchKG",
+   "site": "30a",
+   "class": "treaty",
+   "text": "völkerrechtlichen Verträge",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "SchKG",
+   "site": "66/3",
+   "class": "treaty",
+   "text": "völkerrechtliche Verträge",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "SchKG",
+   "site": "81/3",
+   "class": "treaty",
+   "text": "Staatsvertrag",
    "sr": "",
    "domestic": ""
   },

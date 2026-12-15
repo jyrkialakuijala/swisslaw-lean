@@ -179,5 +179,21 @@
     "sha256": "7bcd5e65bd539a3cfac3846e476a428e085e6b686428924662868f84d5345fdc"
    }
   ]
+ },
+ {
+  "abbrev": "SchKG",
+  "sr": "281.1",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/11/529_488_529",
+  "version": "2029-01-01",
+  "language": "de",
+  "file": "SR-281.1-SchKG-de-20290101.txt",
+  "sha256": "aedaee2e8e51e2dd239a85c540eabd3ea8c09f0f69d6f8aee7ff5661878df44e",
+  "xmlSha256": "fd19c7eb11bcc9694d6bd9283bf65d99c1bc11ec0b8d7a1f617c2a7ecc35d7f5",
+  "builtFrom": [
+   {
+    "file": "SchKG.xml",
+    "sha256": "cc7ef0971b4a63f66cffb656fb98b785a6a72fbc37ab6ac4dcfea178f68aaeb2"
+   }
+  ]
  }
 ]

@@ -30,7 +30,7 @@ To the Federal Chancellery, which publishes the XML on Fedlex: the official PDF 
 - **SR 958.11 FinfraV, Art. 98 Abs. 2** (version of 2025-01-01): FinfraV Art. 98 Abs. 2 (from 2027-01-01 and in force): «Portfolio-kompression» keeps a hyphen inside the word «Portfoliokompression»; the official PDF has the hyphen only at the end of a line, where it reads as the print's own hyphenation, so the XML probably took it over. [`FinfraV-98/2-DE-hyphen-Portfoliokompression`]
 - **SR 958.11 FinfraV, Anhang 2** (version of 2025-01-01): FinfraV Anhang 2 (from 2027-01-01 and in force): «Clearing-mitglieds» keeps a hyphen inside the word «Clearingmitglieds»; the official PDF writes the word whole, so the hyphen came in with the XML. [`FinfraV-Anhang2-DE-hyphen-Clearingmitglieds`]
 
-## Bundesversammlung (27)
+## Bundesversammlung (30)
 
 To the drafting committee of the Federal Assembly (acts of Parliament).
 
@@ -38,6 +38,9 @@ To the drafting committee of the Federal Assembly (acts of Parliament).
 - **SR 101 BV, Art. 173** (version of 2026-03-08): Art. 173: 1 Bst. i is followed by Bst. k. Possibly the drafting practice of omitting the letter j; no Bst. j appears, not even as repealed. [`BV-173-numbering-1_Bst._i_is_followed_by_Bst._k`]
 - **SR 211.423.4 PfG, Art. 3** (version of 2023-01-01): «Artikel 3 Absatz 4» cites Art. 3 Abs. 4 BankG: the provision cited is repealed. [`PfG-3-to-BankG-3-4`]
 - **SR 211.423.4 PfG, Art. 5** (version of 2023-01-01): The Italian version of Art. 5 is structured differently from the German one: 4 missing. [`PfG-5-ITA-structure`]
+- **SR 281.1 SchKG, Art. 39 Abs. 1 Ziff. 1** (version of 2026-01-01): SchKG Art. 39 Abs. 1 Ziff. 1 (in force) writes «OR» («als Inhaber einer Einzelfirma (Art. 934 und 935 OR);»), which the act introduces only in Art. 86 Abs. 3. [`SchKG-39/1/1-DE-abbreviation-OR`]
+- **SR 281.1 SchKG, Art. 39 Abs. 1 Ziff. 11** (version of 2026-01-01): SchKG Art. 39 Abs. 1 Ziff. 11 (in force) writes «ZGB» («als Verein (Art. 60 ZGB);»), which the act introduces only in Art. 45. [`SchKG-39/1/11-DE-abbreviation-ZGB`]
+- **SR 281.1 SchKG, Art. 219** (version of 2026-01-01): The Italian version of Art. 219 is structured differently from the German one: 4/K1/a missing; 4/K1/ater missing; 4/K1/c missing; 4/K2/e missing. [`SchKG-219-ITA-structure`]
 - **SR 311.0 StGB, Art. 66 Abs. 2** (version of 2026-11-01): «Art. 79»: the provision cited is repealed. [`StGB-66/2-ref`]
 - **SR 311.0 StGB, Art. 172ter Abs. 2** (version of 2026-11-01): «Art. 139 Ziff. 2 und 3»: the provision cited is repealed. [`StGB-172ter/2-ref`]
 - **SR 311.0 StGB, Art. 213** (version of 2026-11-01): The French version of Art. 213 is structured differently from the German one: 3 missing. [`StGB-213-FRA-structure`]

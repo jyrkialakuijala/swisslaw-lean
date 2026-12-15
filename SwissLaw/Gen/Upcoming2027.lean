@@ -134,6 +134,7 @@ def intoFINMAG : List Ref := [
   { site := "PfG:39", text := "Artikel 33–35 und 37", art := "33", path := "", artIdx := 36, subIdx := none },
   { site := "PfG:39", text := "Artikel 33–35 und 37", art := "35", path := "", artIdx := 39, subIdx := none },
   { site := "PfG:39", text := "Artikel 33–35 und 37", art := "37", path := "", artIdx := 41, subIdx := none },
+  { site := "SchKG:173b/1", text := "Artikel 1", art := "1", path := "", artIdx := 0, subIdx := none },
   { site := "LiqV-FINMA:39/2", text := "Artikel 24", art := "24", path := "", artIdx := 25, subIdx := none },
   { site := "FINMAG-V:Ingress", text := "Artikel 55", art := "55", path := "", artIdx := 77, subIdx := none },
   { site := "FINMA-GebV:Ingress", text := "Artikel 15 und 55", art := "15", path := "", artIdx := 15, subIdx := none },

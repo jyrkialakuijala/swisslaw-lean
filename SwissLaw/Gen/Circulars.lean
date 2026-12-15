@@ -1268,4 +1268,13 @@ def intoOR : List Ref := [
 /-- The citations of the OR in FINMA's circulars that do not resolve: exactly these. -/
 theorem intoOR_faults : faults OR.act intoOR = [] := by decide +kernel
 
+/-- Citations of the SchKG in FINMA's circulars. -/
+def intoSchKG : List Ref := [
+  { site := "FINMA-RS 2011/01:Rz 141", text := "Art. 241", art := "241", path := "", artIdx := 268, subIdx := none },
+  { site := "FINMA-RS 2011/01:Rz 141", text := "Art. 317 ff.", art := "317", path := "", artIdx := 367, subIdx := none }
+]
+
+/-- The citations of the SchKG in FINMA's circulars that do not resolve: exactly these. -/
+theorem intoSchKG_faults : faults SchKG.act intoSchKG = [] := by decide +kernel
+
 end SwissLaw.Gen.Circulars

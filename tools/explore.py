@@ -131,7 +131,7 @@ def mark(lines, art, path):
             para, letter, num = m.group(1), None, None
         elif (m := LETTER.match(line)):
             letter, num = m.group(1), None
-        elif (m := NUMBER.match(line)) and (letter or para is None):  # also items directly under the article
+        elif (m := NUMBER.match(line)):  # under a letter, a paragraph (SchKG Art. 39 Abs. 1) or the article
             num = m.group(1)
         else:
             num = None if not line[:1].isdigit() else num

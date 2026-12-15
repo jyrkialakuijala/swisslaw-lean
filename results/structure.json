@@ -583,5 +583,18 @@
     "externalCitations": 90,
     "duplicateArticles": 0,
     "duplicateSubdivisions": 0
+  },
+  "SchKG": {
+    "sr": "281.1",
+    "version": "2026-01-01",
+    "articles": 407,
+    "articlesRepealed": 9,
+    "subdivisions": 1051,
+    "subdivisionsRepealed": 23,
+    "internalCitations": 302,
+    "internalCitationFaults": 0,
+    "externalCitations": 99,
+    "duplicateArticles": 0,
+    "duplicateSubdivisions": 0
   }
 }

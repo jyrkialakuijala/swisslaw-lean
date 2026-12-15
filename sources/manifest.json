@@ -448,5 +448,15 @@
   "file": "SR-220-OR-de-20261001.txt",
   "sha256": "40f450c43d24ff414449f7ecd6f7c5e2cf696a30fcaca54f08281127fe491bda",
   "xmlSha256": "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94"
+ },
+ {
+  "abbrev": "SchKG",
+  "sr": "281.1",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/11/529_488_529",
+  "version": "2026-01-01",
+  "language": "de",
+  "file": "SR-281.1-SchKG-de-20260101.txt",
+  "sha256": "f57b0faef2b3852c78a53c323dd77fed3b5f7045d4e7a6460786a36d46c4b226",
+  "xmlSha256": "cc7ef0971b4a63f66cffb656fb98b785a6a72fbc37ab6ac4dcfea178f68aaeb2"
  }
 ]

@@ -630,6 +630,16 @@ RelV-FINMA,32/1/b,inline,Domizilprinzip,principe du domicile,principio della loc
 RelV-FINMA,32/1/c,inline,Risikodomizil,domicile du risque,localizzazione del rischio
 RelV-FINMA,33,inline,Periodenerfolg,résultat de la période,risultato del periodo
 SaldoV-ESTV,1/1,inline,SSS,TDFN,
+SchKG,24,inline,Depositenanstalten,,«stabilimenti di depositi»
+SchKG,69/2/3,inline,Rechtsvorschlag zu erheben,,«fare opposizione»
+SchKG,112/1,inline,Pfändungsurkunde,,«atto di pignoramento»
+SchKG,146/1,inline,Kollokationsplan,,«graduatoria»
+SchKG,162,inline,Güterverzeichnis,,
+SchKG,162,inline,Konkursgericht,,
+SchKG,173b/1,inline,FINMA,FINMA,FINMA
+SchKG,197/1,inline,Konkursmasse,,
+SchKG,208/2,inline,Diskonto,,
+SchKG,310/1,inline,Nachlassforderungen,créances concordataires,crediti concordatari
 StGB,64/1bis,inline,Zwölfter Titelter,titre 12ter,titolo dodicesimoter
 StGB,317bis/1,inline,NDB,,SIC
 StGB,349b/1,inline,Schengen-Staaten,États Schengen,Stati Schengen

@@ -3013,3 +3013,305 @@
 {"act": "OR", "site": "3 SchlB XXVI", "text": "Artikel 656f", "art": "656f", "path": "", "fault": null}
 {"act": "OR", "site": "4 SchlB XXVI", "text": "Artikel 685d Absatz 1", "art": "685d", "path": "1", "fault": null}
 {"act": "OR", "site": "5 SchlB XXVI", "text": "Artikel 693 Absatz 2 zweiter Satz", "art": "693", "path": "2", "fault": null}
+{"act": "SchKG", "site": "8a/3/d", "text": "Art. 79–84", "art": "79", "path": "", "fault": null}
+{"act": "SchKG", "site": "8a/3/d", "text": "Art. 79–84", "art": "84", "path": "", "fault": null}
+{"act": "SchKG", "site": "20a/2/3", "text": "Artikel 22", "art": "22", "path": "", "fault": null}
+{"act": "SchKG", "site": "39/1", "text": "Art. 159–176", "art": "159", "path": "", "fault": null}
+{"act": "SchKG", "site": "39/1", "text": "Art. 159–176", "art": "176", "path": "", "fault": null}
+{"act": "SchKG", "site": "39/1", "text": "Art. 177–189", "art": "177", "path": "", "fault": null}
+{"act": "SchKG", "site": "39/1", "text": "Art. 177–189", "art": "189", "path": "", "fault": null}
+{"act": "SchKG", "site": "41/1", "text": "Art. 151–158", "art": "151", "path": "", "fault": null}
+{"act": "SchKG", "site": "41/1", "text": "Art. 151–158", "art": "158", "path": "", "fault": null}
+{"act": "SchKG", "site": "41/1bis", "text": "Art. 17", "art": "17", "path": "", "fault": null}
+{"act": "SchKG", "site": "41/2", "text": "Art. 177 Abs. 1", "art": "177", "path": "1", "fault": null}
+{"act": "SchKG", "site": "42/1", "text": "Art. 89–150", "art": "89", "path": "", "fault": null}
+{"act": "SchKG", "site": "42/1", "text": "Art. 89–150", "art": "150", "path": "", "fault": null}
+{"act": "SchKG", "site": "51/1", "text": "Artikeln 46–50", "art": "46", "path": "", "fault": null}
+{"act": "SchKG", "site": "51/1", "text": "Artikeln 46–50", "art": "50", "path": "", "fault": null}
+{"act": "SchKG", "site": "56/1/3", "text": "Art. 57–62", "art": "57", "path": "", "fault": null}
+{"act": "SchKG", "site": "56/1/3", "text": "Art. 57–62", "art": "62", "path": "", "fault": null}
+{"act": "SchKG", "site": "57c/1", "text": "Artikel 164", "art": "164", "path": "", "fault": null}
+{"act": "SchKG", "site": "59/2", "text": "Artikel 49", "art": "49", "path": "", "fault": null}
+{"act": "SchKG", "site": "59/3", "text": "Artikeln 110 und 111", "art": "110", "path": "", "fault": null}
+{"act": "SchKG", "site": "59/3", "text": "Artikeln 110 und 111", "art": "111", "path": "", "fault": null}
+{"act": "SchKG", "site": "67/2", "text": "Artikel 151", "art": "151", "path": "", "fault": null}
+{"act": "SchKG", "site": "68b/1", "text": "Art. 106–109", "art": "106", "path": "", "fault": null}
+{"act": "SchKG", "site": "68b/1", "text": "Art. 106–109", "art": "109", "path": "", "fault": null}
+{"act": "SchKG", "site": "68b/2", "text": "Art. 106–109", "art": "106", "path": "", "fault": null}
+{"act": "SchKG", "site": "68b/2", "text": "Art. 106–109", "art": "109", "path": "", "fault": null}
+{"act": "SchKG", "site": "68b/3", "text": "Artikel 132", "art": "132", "path": "", "fault": null}
+{"act": "SchKG", "site": "68b/3", "text": "Art. 93", "art": "93", "path": "", "fault": null}
+{"act": "SchKG", "site": "68e", "text": "Art. 106–109", "art": "106", "path": "", "fault": null}
+{"act": "SchKG", "site": "68e", "text": "Art. 106–109", "art": "109", "path": "", "fault": null}
+{"act": "SchKG", "site": "75/2", "text": "Art. 265, 265a", "art": "265", "path": "", "fault": null}
+{"act": "SchKG", "site": "75/2", "text": "Art. 265, 265a", "art": "265a", "path": "", "fault": null}
+{"act": "SchKG", "site": "75/3", "text": "Art. 77", "art": "77", "path": "", "fault": null}
+{"act": "SchKG", "site": "75/3", "text": "Art. 179 Abs. 1", "art": "179", "path": "1", "fault": null}
+{"act": "SchKG", "site": "83/1", "text": "Artikels 162", "art": "162", "path": "", "fault": null}
+{"act": "SchKG", "site": "83/4", "text": "Artikel 165 Absatz 2", "art": "165", "path": "2", "fault": null}
+{"act": "SchKG", "site": "87", "text": "Artikel 151–153", "art": "151", "path": "", "fault": null}
+{"act": "SchKG", "site": "87", "text": "Artikel 151–153", "art": "153", "path": "", "fault": null}
+{"act": "SchKG", "site": "87", "text": "Artikel 178–189", "art": "178", "path": "", "fault": null}
+{"act": "SchKG", "site": "87", "text": "Artikel 178–189", "art": "189", "path": "", "fault": null}
+{"act": "SchKG", "site": "90", "text": "Artikels 91", "art": "91", "path": "", "fault": null}
+{"act": "SchKG", "site": "93/1", "text": "Artikel 92", "art": "92", "path": "", "fault": null}
+{"act": "SchKG", "site": "93/2", "text": "Art. 110 und 111", "art": "110", "path": "", "fault": null}
+{"act": "SchKG", "site": "93/2", "text": "Art. 110 und 111", "art": "111", "path": "", "fault": null}
+{"act": "SchKG", "site": "95/1", "text": "Art. 93", "art": "93", "path": "", "fault": null}
+{"act": "SchKG", "site": "103/1", "text": "Art. 94 und 102", "art": "94", "path": "", "fault": null}
+{"act": "SchKG", "site": "103/1", "text": "Art. 94 und 102", "art": "102", "path": "", "fault": null}
+{"act": "SchKG", "site": "106/3", "text": "Artikel 130", "art": "130", "path": "", "fault": null}
+{"act": "SchKG", "site": "107/3", "text": "Artikel 73 Absatz 2", "art": "73", "path": "2", "fault": null}
+{"act": "SchKG", "site": "108/4", "text": "Artikel 73 Absatz 2", "art": "73", "path": "2", "fault": null}
+{"act": "SchKG", "site": "109/1/1", "text": "Artikel 107 Absatz 5", "art": "107", "path": "5", "fault": null}
+{"act": "SchKG", "site": "109/1/2", "text": "Artikel 108 Absatz 1", "art": "108", "path": "1", "fault": null}
+{"act": "SchKG", "site": "109/2", "text": "Artikel 108 Absatz 1", "art": "108", "path": "1", "fault": null}
+{"act": "SchKG", "site": "109/5", "text": "Art. 116", "art": "116", "path": "", "fault": null}
+{"act": "SchKG", "site": "112/2", "text": "Art. 281", "art": "281", "path": "", "fault": null}
+{"act": "SchKG", "site": "115/1", "text": "Artikels 149", "art": "149", "path": "", "fault": null}
+{"act": "SchKG", "site": "115/2", "text": "Artikeln 271 Ziffer 5 und 285", "art": "271", "path": "1/5", "fault": null}
+{"act": "SchKG", "site": "115/2", "text": "Artikeln 271 Ziffer 5 und 285", "art": "285", "path": "", "fault": null}
+{"act": "SchKG", "site": "115/3", "text": "Artikel 88 Absatz 2", "art": "88", "path": "2", "fault": null}
+{"act": "SchKG", "site": "115/3", "text": "Art. 110 und 111", "art": "110", "path": "", "fault": null}
+{"act": "SchKG", "site": "115/3", "text": "Art. 110 und 111", "art": "111", "path": "", "fault": null}
+{"act": "SchKG", "site": "117/2", "text": "Artikel 110 Absatz 3", "art": "110", "path": "3", "fault": null}
+{"act": "SchKG", "site": "118", "text": "Artikels 116", "art": "116", "path": "", "fault": null}
+{"act": "SchKG", "site": "119/1", "text": "Artikeln 122–143a", "art": "122", "path": "", "fault": null}
+{"act": "SchKG", "site": "119/1", "text": "Artikeln 122–143a", "art": "143a", "path": "", "fault": null}
+{"act": "SchKG", "site": "119/2", "text": "Artikel 144 Absatz 5", "art": "144", "path": "5", "fault": null}
+{"act": "SchKG", "site": "123/2", "text": "Art. 219 Abs. 4", "art": "219", "path": "4", "fault": null}
+{"act": "SchKG", "site": "127", "text": "Artikel 126", "art": "126", "path": "", "fault": null}
+{"act": "SchKG", "site": "129/3", "text": "Artikel 126", "art": "126", "path": "", "fault": null}
+{"act": "SchKG", "site": "130/4", "text": "Artikels 124 Absatz 2", "art": "124", "path": "2", "fault": null}
+{"act": "SchKG", "site": "132a/2", "text": "Artikel 17 Absatz 2", "art": "17", "path": "2", "fault": null}
+{"act": "SchKG", "site": "140/2", "text": "Artikel 106–109", "art": "106", "path": "", "fault": null}
+{"act": "SchKG", "site": "140/2", "text": "Artikel 106–109", "art": "109", "path": "", "fault": null}
+{"act": "SchKG", "site": "142a", "text": "Art. 126", "art": "126", "path": "", "fault": null}
+{"act": "SchKG", "site": "142a", "text": "Art. 127", "art": "127", "path": "", "fault": null}
+{"act": "SchKG", "site": "143/1", "text": "Artikel 126", "art": "126", "path": "", "fault": null}
+{"act": "SchKG", "site": "143a", "text": "Artikel 123 und 132a", "art": "123", "path": "", "fault": null}
+{"act": "SchKG", "site": "143a", "text": "Artikel 123 und 132a", "art": "132a", "path": "", "fault": null}
+{"act": "SchKG", "site": "143b/2", "text": "Artikel 138 Absatz 2 Ziffer 3 und Absatz 3 und Artikel 140", "art": "138", "path": "2/3", "fault": null}
+{"act": "SchKG", "site": "143b/2", "text": "Artikel 138 Absatz 2 Ziffer 3 und Absatz 3 und Artikel 140", "art": "138", "path": "3", "fault": null}
+{"act": "SchKG", "site": "143b/2", "text": "Artikel 138 Absatz 2 Ziffer 3 und Absatz 3 und Artikel 140", "art": "140", "path": "", "fault": null}
+{"act": "SchKG", "site": "143b/2", "text": "Artikel 135–137", "art": "135", "path": "", "fault": null}
+{"act": "SchKG", "site": "143b/2", "text": "Artikel 135–137", "art": "137", "path": "", "fault": null}
+{"act": "SchKG", "site": "144/3", "text": "Art. 92 Abs. 3", "art": "92", "path": "3", "fault": null}
+{"act": "SchKG", "site": "144/4", "text": "Art. 68", "art": "68", "path": "", "fault": null}
+{"act": "SchKG", "site": "145/3", "text": "Art. 110 und 111", "art": "110", "path": "", "fault": null}
+{"act": "SchKG", "site": "145/3", "text": "Art. 110 und 111", "art": "111", "path": "", "fault": null}
+{"act": "SchKG", "site": "146/2", "text": "Artikel 219", "art": "219", "path": "", "fault": null}
+{"act": "SchKG", "site": "149/2", "text": "Artikels 82", "art": "82", "path": "", "fault": null}
+{"act": "SchKG", "site": "149/2", "text": "Artikeln 271 Ziffer 5 und 285", "art": "271", "path": "1/5", "fault": null}
+{"act": "SchKG", "site": "149/2", "text": "Artikeln 271 Ziffer 5 und 285", "art": "285", "path": "", "fault": null}
+{"act": "SchKG", "site": "151/1", "text": "Art. 37", "art": "37", "path": "", "fault": null}
+{"act": "SchKG", "site": "151/1", "text": "Artikel 67", "art": "67", "path": "", "fault": null}
+{"act": "SchKG", "site": "152/1", "text": "Artikel 69", "art": "69", "path": "", "fault": null}
+{"act": "SchKG", "site": "153/1", "text": "Artikel 70", "art": "70", "path": "", "fault": null}
+{"act": "SchKG", "site": "153/4", "text": "Artikel 71–86", "art": "71", "path": "", "fault": null}
+{"act": "SchKG", "site": "153/4", "text": "Artikel 71–86", "art": "86", "path": "", "fault": null}
+{"act": "SchKG", "site": "155/1", "text": "Artikel 97 Absatz 1, 102 Absatz 3, 103 und 106–109", "art": "97", "path": "1", "fault": null}
+{"act": "SchKG", "site": "155/1", "text": "Artikel 97 Absatz 1, 102 Absatz 3, 103 und 106–109", "art": "102", "path": "3", "fault": null}
+{"act": "SchKG", "site": "155/1", "text": "Artikel 97 Absatz 1, 102 Absatz 3, 103 und 106–109", "art": "103", "path": "", "fault": null}
+{"act": "SchKG", "site": "155/1", "text": "Artikel 97 Absatz 1, 102 Absatz 3, 103 und 106–109", "art": "106", "path": "", "fault": null}
+{"act": "SchKG", "site": "155/1", "text": "Artikel 97 Absatz 1, 102 Absatz 3, 103 und 106–109", "art": "109", "path": "", "fault": null}
+{"act": "SchKG", "site": "156/1", "text": "Artikel 122–143b", "art": "122", "path": "", "fault": null}
+{"act": "SchKG", "site": "156/1", "text": "Artikel 122–143b", "art": "143b", "path": "", "fault": null}
+{"act": "SchKG", "site": "156/1", "text": "Art. 135", "art": "135", "path": "", "fault": null}
+{"act": "SchKG", "site": "157/3", "text": "Artikels 219 Absätze 2 und 3", "art": "219", "path": "2", "fault": null}
+{"act": "SchKG", "site": "157/3", "text": "Artikels 219 Absätze 2 und 3", "art": "219", "path": "3", "fault": null}
+{"act": "SchKG", "site": "157/4", "text": "Artikel 147, 148 und 150", "art": "147", "path": "", "fault": null}
+{"act": "SchKG", "site": "157/4", "text": "Artikel 147, 148 und 150", "art": "148", "path": "", "fault": null}
+{"act": "SchKG", "site": "157/4", "text": "Artikel 147, 148 und 150", "art": "150", "path": "", "fault": null}
+{"act": "SchKG", "site": "158/1", "text": "Art. 126 und 127", "art": "126", "path": "", "fault": null}
+{"act": "SchKG", "site": "158/1", "text": "Art. 126 und 127", "art": "127", "path": "", "fault": null}
+{"act": "SchKG", "site": "158/3", "text": "Artikel 82", "art": "82", "path": "", "fault": null}
+{"act": "SchKG", "site": "160/1/4", "text": "Art. 17", "art": "17", "path": "", "fault": null}
+{"act": "SchKG", "site": "161/1", "text": "Artikel 72", "art": "72", "path": "", "fault": null}
+{"act": "SchKG", "site": "163/1", "text": "Artikeln 83 Absatz 1 und 183", "art": "83", "path": "1", "fault": null}
+{"act": "SchKG", "site": "163/1", "text": "Artikeln 83 Absatz 1 und 183", "art": "183", "path": "", "fault": null}
+{"act": "SchKG", "site": "163/2", "text": "Artikel 90–92", "art": "90", "path": "", "fault": null}
+{"act": "SchKG", "site": "163/2", "text": "Artikel 90–92", "art": "92", "path": "", "fault": null}
+{"act": "SchKG", "site": "169/1", "text": "Art. 230", "art": "230", "path": "", "fault": null}
+{"act": "SchKG", "site": "169/1", "text": "Art. 232", "art": "232", "path": "", "fault": null}
+{"act": "SchKG", "site": "171", "text": "Artikeln 172–173a", "art": "172", "path": "", "fault": null}
+{"act": "SchKG", "site": "171", "text": "Artikeln 172–173a", "art": "173a", "path": "", "fault": null}
+{"act": "SchKG", "site": "172/2", "text": "Art. 33 Abs. 4", "art": "33", "path": "4", "fault": null}
+{"act": "SchKG", "site": "172/2", "text": "Art. 77", "art": "77", "path": "", "fault": null}
+{"act": "SchKG", "site": "173/1", "text": "Artikel 85 oder 85a Absatz 2", "art": "85", "path": "", "fault": null}
+{"act": "SchKG", "site": "173/1", "text": "Artikel 85 oder 85a Absatz 2", "art": "85a", "path": "2", "fault": null}
+{"act": "SchKG", "site": "173/2", "text": "Art. 22 Abs. 1", "art": "22", "path": "1", "fault": null}
+{"act": "SchKG", "site": "178/2/3", "text": "Art. 179", "art": "179", "path": "", "fault": null}
+{"act": "SchKG", "site": "178/2/3", "text": "Art. 17 und 20", "art": "17", "path": "", "fault": null}
+{"act": "SchKG", "site": "178/2/3", "text": "Art. 17 und 20", "art": "20", "path": "", "fault": null}
+{"act": "SchKG", "site": "178/2/4", "text": "Art. 188", "art": "188", "path": "", "fault": null}
+{"act": "SchKG", "site": "178/3", "text": "Artikel 70 und 72", "art": "70", "path": "", "fault": null}
+{"act": "SchKG", "site": "178/3", "text": "Artikel 70 und 72", "art": "72", "path": "", "fault": null}
+{"act": "SchKG", "site": "179/1", "text": "Artikel 182", "art": "182", "path": "", "fault": null}
+{"act": "SchKG", "site": "179/2", "text": "Artikel 182", "art": "182", "path": "", "fault": null}
+{"act": "SchKG", "site": "179/3", "text": "Artikel 33 Absatz 4", "art": "33", "path": "4", "fault": null}
+{"act": "SchKG", "site": "183/1", "text": "Artikeln 162–165", "art": "162", "path": "", "fault": null}
+{"act": "SchKG", "site": "183/1", "text": "Artikeln 162–165", "art": "165", "path": "", "fault": null}
+{"act": "SchKG", "site": "187", "text": "Artikels 86", "art": "86", "path": "", "fault": null}
+{"act": "SchKG", "site": "189/2", "text": "Artikel 169, 170, 172 Ziffer 3, 173, 173a, 175 und 176", "art": "169", "path": "", "fault": null}
+{"act": "SchKG", "site": "189/2", "text": "Artikel 169, 170, 172 Ziffer 3, 173, 173a, 175 und 176", "art": "170", "path": "", "fault": null}
+{"act": "SchKG", "site": "189/2", "text": "Artikel 169, 170, 172 Ziffer 3, 173, 173a, 175 und 176", "art": "172", "path": "3", "fault": null}
+{"act": "SchKG", "site": "189/2", "text": "Artikel 169, 170, 172 Ziffer 3, 173, 173a, 175 und 176", "art": "173", "path": "", "fault": null}
+{"act": "SchKG", "site": "189/2", "text": "Artikel 169, 170, 172 Ziffer 3, 173, 173a, 175 und 176", "art": "173a", "path": "", "fault": null}
+{"act": "SchKG", "site": "189/2", "text": "Artikel 169, 170, 172 Ziffer 3, 173, 173a, 175 und 176", "art": "175", "path": "", "fault": null}
+{"act": "SchKG", "site": "189/2", "text": "Artikel 169, 170, 172 Ziffer 3, 173, 173a, 175 und 176", "art": "176", "path": "", "fault": null}
+{"act": "SchKG", "site": "191/2", "text": "Artikeln 333 ff.", "art": "333", "path": "", "fault": null}
+{"act": "SchKG", "site": "194/1", "text": "Artikel 169, 170 und 173a–176", "art": "169", "path": "", "fault": null}
+{"act": "SchKG", "site": "194/1", "text": "Artikel 169, 170 und 173a–176", "art": "170", "path": "", "fault": null}
+{"act": "SchKG", "site": "194/1", "text": "Artikel 169, 170 und 173a–176", "art": "173a", "path": "", "fault": null}
+{"act": "SchKG", "site": "194/1", "text": "Artikel 169, 170 und 173a–176", "art": "176", "path": "", "fault": null}
+{"act": "SchKG", "site": "194/1", "text": "Artikel 192", "art": "192", "path": "", "fault": null}
+{"act": "SchKG", "site": "194/1", "text": "Artikel 169", "art": "169", "path": "", "fault": null}
+{"act": "SchKG", "site": "194/2", "text": "Art. 176", "art": "176", "path": "", "fault": null}
+{"act": "SchKG", "site": "199/2", "text": "Artikeln 144–150", "art": "144", "path": "", "fault": null}
+{"act": "SchKG", "site": "199/2", "text": "Artikeln 144–150", "art": "150", "path": "", "fault": null}
+{"act": "SchKG", "site": "199/2", "text": "Art. 110 und 111", "art": "110", "path": "", "fault": null}
+{"act": "SchKG", "site": "199/2", "text": "Art. 110 und 111", "art": "111", "path": "", "fault": null}
+{"act": "SchKG", "site": "200", "text": "Artikel 214 und 285–292", "art": "214", "path": "", "fault": null}
+{"act": "SchKG", "site": "200", "text": "Artikel 214 und 285–292", "art": "285", "path": "", "fault": null}
+{"act": "SchKG", "site": "200", "text": "Artikel 214 und 285–292", "art": "292", "path": "", "fault": null}
+{"act": "SchKG", "site": "206/3", "text": "Art. 191", "art": "191", "path": "", "fault": null}
+{"act": "SchKG", "site": "215/2", "text": "Artikel 216 und 217", "art": "216", "path": "", "fault": null}
+{"act": "SchKG", "site": "215/2", "text": "Artikel 216 und 217", "art": "217", "path": "", "fault": null}
+{"act": "SchKG", "site": "218/1", "text": "Artikel 216 und 217", "art": "216", "path": "", "fault": null}
+{"act": "SchKG", "site": "218/1", "text": "Artikel 216 und 217", "art": "217", "path": "", "fault": null}
+{"act": "SchKG", "site": "218/2", "text": "Artikel 215", "art": "215", "path": "", "fault": null}
+{"act": "SchKG", "site": "224", "text": "Artikel 92", "art": "92", "path": "", "fault": null}
+{"act": "SchKG", "site": "231/3/2", "text": "Art. 232 Abs. 2 Ziff. 2", "art": "232", "path": "2/2", "fault": null}
+{"act": "SchKG", "site": "231/3/2", "text": "Artikel 256 Absätze 2–4", "art": "256", "path": "2", "fault": null}
+{"act": "SchKG", "site": "231/3/2", "text": "Artikel 256 Absätze 2–4", "art": "256", "path": "4", "fault": null}
+{"act": "SchKG", "site": "241", "text": "Artikel 8–11, 13, 14 Absatz 2 Ziffern 1, 2 und 4", "art": "8", "path": "", "fault": null}
+{"act": "SchKG", "site": "241", "text": "Artikel 8–11, 13, 14 Absatz 2 Ziffern 1, 2 und 4", "art": "11", "path": "", "fault": null}
+{"act": "SchKG", "site": "241", "text": "Artikel 8–11, 13, 14 Absatz 2 Ziffern 1, 2 und 4", "art": "13", "path": "", "fault": null}
+{"act": "SchKG", "site": "241", "text": "Artikel 8–11, 13, 14 Absatz 2 Ziffern 1, 2 und 4", "art": "14", "path": "2/1", "fault": null}
+{"act": "SchKG", "site": "241", "text": "Artikel 8–11, 13, 14 Absatz 2 Ziffern 1, 2 und 4", "art": "14", "path": "2/2", "fault": null}
+{"act": "SchKG", "site": "241", "text": "Artikel 8–11, 13, 14 Absatz 2 Ziffern 1, 2 und 4", "art": "14", "path": "2/4", "fault": null}
+{"act": "SchKG", "site": "241", "text": "Artikel 17–19, 34 und 35", "art": "17", "path": "", "fault": null}
+{"act": "SchKG", "site": "241", "text": "Artikel 17–19, 34 und 35", "art": "19", "path": "", "fault": null}
+{"act": "SchKG", "site": "241", "text": "Artikel 17–19, 34 und 35", "art": "34", "path": "", "fault": null}
+{"act": "SchKG", "site": "241", "text": "Artikel 17–19, 34 und 35", "art": "35", "path": "", "fault": null}
+{"act": "SchKG", "site": "247/1", "text": "Art. 219 und 220", "art": "219", "path": "", "fault": null}
+{"act": "SchKG", "site": "247/1", "text": "Art. 219 und 220", "art": "220", "path": "", "fault": null}
+{"act": "SchKG", "site": "251/5", "text": "Artikel 250", "art": "250", "path": "", "fault": null}
+{"act": "SchKG", "site": "252/3", "text": "Artikel 235 Absätze 3 und 4", "art": "235", "path": "3", "fault": null}
+{"act": "SchKG", "site": "252/3", "text": "Artikel 235 Absätze 3 und 4", "art": "235", "path": "4", "fault": null}
+{"act": "SchKG", "site": "256/4", "text": "Artikeln 286–288", "art": "286", "path": "", "fault": null}
+{"act": "SchKG", "site": "256/4", "text": "Artikeln 286–288", "art": "288", "path": "", "fault": null}
+{"act": "SchKG", "site": "258/2", "text": "Artikel 142 Absätze 1 und 3", "art": "142", "path": "1", "fault": null}
+{"act": "SchKG", "site": "258/2", "text": "Artikel 142 Absätze 1 und 3", "art": "142", "path": "3", "fault": null}
+{"act": "SchKG", "site": "259", "text": "Artikel 128, 129, 132a, 134–137 und 143", "art": "128", "path": "", "fault": null}
+{"act": "SchKG", "site": "259", "text": "Artikel 128, 129, 132a, 134–137 und 143", "art": "129", "path": "", "fault": null}
+{"act": "SchKG", "site": "259", "text": "Artikel 128, 129, 132a, 134–137 und 143", "art": "132a", "path": "", "fault": null}
+{"act": "SchKG", "site": "259", "text": "Artikel 128, 129, 132a, 134–137 und 143", "art": "134", "path": "", "fault": null}
+{"act": "SchKG", "site": "259", "text": "Artikel 128, 129, 132a, 134–137 und 143", "art": "137", "path": "", "fault": null}
+{"act": "SchKG", "site": "259", "text": "Artikel 128, 129, 132a, 134–137 und 143", "art": "143", "path": "", "fault": null}
+{"act": "SchKG", "site": "260/3", "text": "Artikel 256", "art": "256", "path": "", "fault": null}
+{"act": "SchKG", "site": "264/2", "text": "Artikels 150", "art": "150", "path": "", "fault": null}
+{"act": "SchKG", "site": "265/1", "text": "Artikels 82", "art": "82", "path": "", "fault": null}
+{"act": "SchKG", "site": "265/2", "text": "Artikeln 149 Absatz 4 und 149a", "art": "149", "path": "4", "fault": null}
+{"act": "SchKG", "site": "265/2", "text": "Artikeln 149 Absatz 4 und 149a", "art": "149a", "path": "", "fault": null}
+{"act": "SchKG", "site": "265a/3", "text": "Art. 265 Abs. 2", "art": "265", "path": "2", "fault": null}
+{"act": "SchKG", "site": "265b", "text": "Art. 191", "art": "191", "path": "", "fault": null}
+{"act": "SchKG", "site": "266/2", "text": "Artikel 263", "art": "263", "path": "", "fault": null}
+{"act": "SchKG", "site": "269/3", "text": "Artikels 260", "art": "260", "path": "", "fault": null}
+{"act": "SchKG", "site": "271/1/4", "text": "Artikel 82 Absatz 1", "art": "82", "path": "1", "fault": null}
+{"act": "SchKG", "site": "275", "text": "Artikel 91–109", "art": "91", "path": "", "fault": null}
+{"act": "SchKG", "site": "275", "text": "Artikel 91–109", "art": "109", "path": "", "fault": null}
+{"act": "SchKG", "site": "280/1", "text": "Artikel 279", "art": "279", "path": "", "fault": null}
+{"act": "SchKG", "site": "285/1", "text": "Artikeln 286–288", "art": "286", "path": "", "fault": null}
+{"act": "SchKG", "site": "285/1", "text": "Artikeln 286–288", "art": "288", "path": "", "fault": null}
+{"act": "SchKG", "site": "285/2/2", "text": "Artikel 260 und 269 Absatz 3", "art": "260", "path": "", "fault": null}
+{"act": "SchKG", "site": "285/2/2", "text": "Artikel 260 und 269 Absatz 3", "art": "269", "path": "3", "fault": null}
+{"act": "SchKG", "site": "285/3", "text": "Art. 295a", "art": "295a", "path": "", "fault": null}
+{"act": "SchKG", "site": "288a", "text": "Artikel 286–288", "art": "286", "path": "", "fault": null}
+{"act": "SchKG", "site": "288a", "text": "Artikel 286–288", "art": "288", "path": "", "fault": null}
+{"act": "SchKG", "site": "292/1/1", "text": "Art. 285 Abs. 2 Ziff. 1", "art": "285", "path": "2/1", "fault": null}
+{"act": "SchKG", "site": "292/1/2", "text": "Art. 285 Abs. 2 Ziff. 2", "art": "285", "path": "2/2", "fault": null}
+{"act": "SchKG", "site": "293/c", "text": "Artikel 173a Absatz 2", "art": "173a", "path": "2", "fault": null}
+{"act": "SchKG", "site": "293b/1", "text": "Artikel 295", "art": "295", "path": "", "fault": null}
+{"act": "SchKG", "site": "293c/2/c", "text": "Artikel 297 Absatz 4", "art": "297", "path": "4", "fault": null}
+{"act": "SchKG", "site": "295/2/c", "text": "Artikeln 298–302 und 304", "art": "298", "path": "", "fault": null}
+{"act": "SchKG", "site": "295/2/c", "text": "Artikeln 298–302 und 304", "art": "302", "path": "", "fault": null}
+{"act": "SchKG", "site": "295/2/c", "text": "Artikeln 298–302 und 304", "art": "304", "path": "", "fault": null}
+{"act": "SchKG", "site": "295/4", "text": "Artikel 8, 8a, 10, 11, 14, 17–19, 34 und 35", "art": "8", "path": "", "fault": null}
+{"act": "SchKG", "site": "295/4", "text": "Artikel 8, 8a, 10, 11, 14, 17–19, 34 und 35", "art": "8a", "path": "", "fault": null}
+{"act": "SchKG", "site": "295/4", "text": "Artikel 8, 8a, 10, 11, 14, 17–19, 34 und 35", "art": "10", "path": "", "fault": null}
+{"act": "SchKG", "site": "295/4", "text": "Artikel 8, 8a, 10, 11, 14, 17–19, 34 und 35", "art": "11", "path": "", "fault": null}
+{"act": "SchKG", "site": "295/4", "text": "Artikel 8, 8a, 10, 11, 14, 17–19, 34 und 35", "art": "14", "path": "", "fault": null}
+{"act": "SchKG", "site": "295/4", "text": "Artikel 8, 8a, 10, 11, 14, 17–19, 34 und 35", "art": "17", "path": "", "fault": null}
+{"act": "SchKG", "site": "295/4", "text": "Artikel 8, 8a, 10, 11, 14, 17–19, 34 und 35", "art": "19", "path": "", "fault": null}
+{"act": "SchKG", "site": "295/4", "text": "Artikel 8, 8a, 10, 11, 14, 17–19, 34 und 35", "art": "34", "path": "", "fault": null}
+{"act": "SchKG", "site": "295/4", "text": "Artikel 8, 8a, 10, 11, 14, 17–19, 34 und 35", "art": "35", "path": "", "fault": null}
+{"act": "SchKG", "site": "295a/3", "text": "Artikel 298 Absatz 2", "art": "298", "path": "2", "fault": null}
+{"act": "SchKG", "site": "295b/2", "text": "Artikel 301", "art": "301", "path": "", "fault": null}
+{"act": "SchKG", "site": "295b/3", "text": "Artikel 302 Absatz 2", "art": "302", "path": "2", "fault": null}
+{"act": "SchKG", "site": "296a/1", "text": "Artikel 296", "art": "296", "path": "", "fault": null}
+{"act": "SchKG", "site": "296b/c", "text": "Artikel 298", "art": "298", "path": "", "fault": null}
+{"act": "SchKG", "site": "297/2", "text": "Artikel 199 Absatz 2", "art": "199", "path": "2", "fault": null}
+{"act": "SchKG", "site": "297/8", "text": "Artikel 213 und 214", "art": "213", "path": "", "fault": null}
+{"act": "SchKG", "site": "297/8", "text": "Artikel 213 und 214", "art": "214", "path": "", "fault": null}
+{"act": "SchKG", "site": "297/9", "text": "Artikel 211 Absatz 1", "art": "211", "path": "1", "fault": null}
+{"act": "SchKG", "site": "300/1", "text": "Art. 35 und 296", "art": "35", "path": "", "fault": null}
+{"act": "SchKG", "site": "300/1", "text": "Art. 35 und 296", "art": "296", "path": "", "fault": null}
+{"act": "SchKG", "site": "303/1", "text": "Art. 216", "art": "216", "path": "", "fault": null}
+{"act": "SchKG", "site": "306a/2", "text": "Art. 302", "art": "302", "path": "", "fault": null}
+{"act": "SchKG", "site": "311", "text": "Artikel 199 Absatz 2", "art": "199", "path": "2", "fault": null}
+{"act": "SchKG", "site": "313/2", "text": "Artikel 307–309", "art": "307", "path": "", "fault": null}
+{"act": "SchKG", "site": "313/2", "text": "Artikel 307–309", "art": "309", "path": "", "fault": null}
+{"act": "SchKG", "site": "316/2", "text": "Artikel 307", "art": "307", "path": "", "fault": null}
+{"act": "SchKG", "site": "319/4", "text": "Artikel 242", "art": "242", "path": "", "fault": null}
+{"act": "SchKG", "site": "320/3", "text": "Artikel 8–11, 14, 34 und 35", "art": "8", "path": "", "fault": null}
+{"act": "SchKG", "site": "320/3", "text": "Artikel 8–11, 14, 34 und 35", "art": "11", "path": "", "fault": null}
+{"act": "SchKG", "site": "320/3", "text": "Artikel 8–11, 14, 34 und 35", "art": "14", "path": "", "fault": null}
+{"act": "SchKG", "site": "320/3", "text": "Artikel 8–11, 14, 34 und 35", "art": "34", "path": "", "fault": null}
+{"act": "SchKG", "site": "320/3", "text": "Artikel 8–11, 14, 34 und 35", "art": "35", "path": "", "fault": null}
+{"act": "SchKG", "site": "321/2", "text": "Artikel 244–251", "art": "244", "path": "", "fault": null}
+{"act": "SchKG", "site": "321/2", "text": "Artikel 244–251", "art": "251", "path": "", "fault": null}
+{"act": "SchKG", "site": "323", "text": "Art. 134–137, 142, 143, 257 und 258", "art": "134", "path": "", "fault": null}
+{"act": "SchKG", "site": "323", "text": "Art. 134–137, 142, 143, 257 und 258", "art": "137", "path": "", "fault": null}
+{"act": "SchKG", "site": "323", "text": "Art. 134–137, 142, 143, 257 und 258", "art": "142", "path": "", "fault": null}
+{"act": "SchKG", "site": "323", "text": "Art. 134–137, 142, 143, 257 und 258", "art": "143", "path": "", "fault": null}
+{"act": "SchKG", "site": "323", "text": "Art. 134–137, 142, 143, 257 und 258", "art": "257", "path": "", "fault": null}
+{"act": "SchKG", "site": "323", "text": "Art. 134–137, 142, 143, 257 und 258", "art": "258", "path": "", "fault": null}
+{"act": "SchKG", "site": "323", "text": "Art. 321", "art": "321", "path": "", "fault": null}
+{"act": "SchKG", "site": "325", "text": "Artikel 260", "art": "260", "path": "", "fault": null}
+{"act": "SchKG", "site": "327/1", "text": "Artikel 326", "art": "326", "path": "", "fault": null}
+{"act": "SchKG", "site": "329/2", "text": "Artikel 269", "art": "269", "path": "", "fault": null}
+{"act": "SchKG", "site": "331/1", "text": "Artikel 285–292", "art": "285", "path": "", "fault": null}
+{"act": "SchKG", "site": "331/1", "text": "Artikel 285–292", "art": "292", "path": "", "fault": null}
+{"act": "SchKG", "site": "331/2", "text": "Artikeln 286–288", "art": "286", "path": "", "fault": null}
+{"act": "SchKG", "site": "331/2", "text": "Artikeln 286–288", "art": "288", "path": "", "fault": null}
+{"act": "SchKG", "site": "332/2", "text": "Artikel 302–307 und 310–331", "art": "302", "path": "", "fault": null}
+{"act": "SchKG", "site": "332/2", "text": "Artikel 302–307 und 310–331", "art": "307", "path": "", "fault": null}
+{"act": "SchKG", "site": "332/2", "text": "Artikel 302–307 und 310–331", "art": "310", "path": "", "fault": null}
+{"act": "SchKG", "site": "332/2", "text": "Artikel 302–307 und 310–331", "art": "331", "path": "", "fault": null}
+{"act": "SchKG", "site": "334/3", "text": "Artikeln 88, 93 Absatz 2, 116 und 154", "art": "88", "path": "", "fault": null}
+{"act": "SchKG", "site": "334/3", "text": "Artikeln 88, 93 Absatz 2, 116 und 154", "art": "93", "path": "2", "fault": null}
+{"act": "SchKG", "site": "334/3", "text": "Artikeln 88, 93 Absatz 2, 116 und 154", "art": "116", "path": "", "fault": null}
+{"act": "SchKG", "site": "334/3", "text": "Artikeln 88, 93 Absatz 2, 116 und 154", "art": "154", "path": "", "fault": null}
+{"act": "SchKG", "site": "334/4", "text": "Artikel 295c", "art": "295c", "path": "", "fault": null}
+{"act": "SchKG", "site": "336", "text": "Artikeln 333 ff.", "art": "333", "path": "", "fault": null}
+{"act": "SchKG", "site": "338/1", "text": "Artikel 337", "art": "337", "path": "", "fault": null}
+{"act": "SchKG", "site": "338/4", "text": "Artikel 342", "art": "342", "path": "", "fault": null}
+{"act": "SchKG", "site": "341/1", "text": "Artikel 163 und 164", "art": "163", "path": "", "fault": null}
+{"act": "SchKG", "site": "341/1", "text": "Artikel 163 und 164", "art": "164", "path": "", "fault": null}
+{"act": "SchKG", "site": "343/2", "text": "Artikel 116, 154, 166, 188, 219, 286, 287 und 288", "art": "116", "path": "", "fault": null}
+{"act": "SchKG", "site": "343/2", "text": "Artikel 116, 154, 166, 188, 219, 286, 287 und 288", "art": "154", "path": "", "fault": null}
+{"act": "SchKG", "site": "343/2", "text": "Artikel 116, 154, 166, 188, 219, 286, 287 und 288", "art": "166", "path": "", "fault": null}
+{"act": "SchKG", "site": "343/2", "text": "Artikel 116, 154, 166, 188, 219, 286, 287 und 288", "art": "188", "path": "", "fault": null}
+{"act": "SchKG", "site": "343/2", "text": "Artikel 116, 154, 166, 188, 219, 286, 287 und 288", "art": "219", "path": "", "fault": null}
+{"act": "SchKG", "site": "343/2", "text": "Artikel 116, 154, 166, 188, 219, 286, 287 und 288", "art": "286", "path": "", "fault": null}
+{"act": "SchKG", "site": "343/2", "text": "Artikel 116, 154, 166, 188, 219, 286, 287 und 288", "art": "287", "path": "", "fault": null}
+{"act": "SchKG", "site": "343/2", "text": "Artikel 116, 154, 166, 188, 219, 286, 287 und 288", "art": "288", "path": "", "fault": null}
+{"act": "SchKG", "site": "345/1", "text": "Artikel 219 Absatz 4", "art": "219", "path": "4", "fault": null}
+{"act": "SchKG", "site": "345/1", "text": "Artikel 339 Absatz 4", "art": "339", "path": "4", "fault": null}
+{"act": "SchKG", "site": "346/1", "text": "Art. 219 Abs. 4", "art": "219", "path": "4", "fault": null}
+{"act": "SchKG", "site": "347/1", "text": "Artikel 337", "art": "337", "path": "", "fault": null}
+{"act": "SchKG", "site": "351/2", "text": "Artikel 333", "art": "333", "path": "", "fault": null}
+{"act": "SchKG", "site": "2 SchlB 16.12.1994", "text": "Art. 146 und 219", "art": "146", "path": "", "fault": null}
+{"act": "SchKG", "site": "2 SchlB 16.12.1994", "text": "Art. 146 und 219", "art": "219", "path": "", "fault": null}

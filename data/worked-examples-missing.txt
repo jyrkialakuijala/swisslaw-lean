@@ -254,7 +254,6 @@ SwissLaw/Kernel/Path.lean Act.inForceAt
 SwissLaw/Kernel/Path.lean Act.pathFaults
 SwissLaw/Kernel/Path.lean Article.pathsWellFormed
 SwissLaw/Kernel/Path.lean Seg.render
-SwissLaw/Kernel/Path.lean natStr
 SwissLaw/Kernel/Path.lean parent
 SwissLaw/Kernel/Path.lean render
 SwissLaw/Kernel/Structure.lean Act.allInForce

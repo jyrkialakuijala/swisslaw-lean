@@ -188,6 +188,35 @@ def intoOR : List Ref := [
   { site := "MWSTV:122", text := "Artikel 957–958f", art := "957", path := "", artIdx := 1369, subIdx := none },
   { site := "MWSTV:122", text := "Artikel 957–958f", art := "958f", path := "", artIdx := 1377, subIdx := none },
   { site := "OR:7 SchlB XXIV", text := "Artikels 689", art := "689", path := "", artIdx := 994, subIdx := none },
+  { site := "SchKG:39/1/1", text := "Art. 934 und 935", art := "934", path := "", artIdx := 1341, subIdx := none },
+  { site := "SchKG:39/1/1", text := "Art. 934 und 935", art := "935", path := "", artIdx := 1343, subIdx := none },
+  { site := "SchKG:39/1/2", text := "Art. 554", art := "554", path := "", artIdx := 791, subIdx := none },
+  { site := "SchKG:39/1/3", text := "Art. 596", art := "596", path := "", artIdx := 834, subIdx := none },
+  { site := "SchKG:39/1/4", text := "Art. 765", art := "765", path := "", artIdx := 1138, subIdx := none },
+  { site := "SchKG:39/1/6", text := "Art. 552", art := "552", path := "", artIdx := 789, subIdx := none },
+  { site := "SchKG:39/1/7", text := "Art. 594", art := "594", path := "", artIdx := 832, subIdx := none },
+  { site := "SchKG:39/1/8", text := "Art. 620 und 764", art := "620", path := "", artIdx := 858, subIdx := none },
+  { site := "SchKG:39/1/8", text := "Art. 620 und 764", art := "764", path := "", artIdx := 1137, subIdx := none },
+  { site := "SchKG:39/1/9", text := "Art. 772", art := "772", path := "", artIdx := 1145, subIdx := none },
+  { site := "SchKG:39/1/10", text := "Art. 828", art := "828", path := "", artIdx := 1228, subIdx := none },
+  { site := "SchKG:86/3", text := "Artikel 63", art := "63", path := "", artIdx := 71, subIdx := none },
+  { site := "SchKG:92/1/7", text := "Artikeln 516–520", art := "516", path := "", artIdx := 753, subIdx := none },
+  { site := "SchKG:92/1/7", text := "Artikeln 516–520", art := "520", path := "", artIdx := 757, subIdx := none },
+  { site := "SchKG:111/1/4", text := "Artikel 529", art := "529", path := "", artIdx := 766, subIdx := none },
+  { site := "SchKG:182/4", text := "Artikel 1007", art := "1007", path := "", artIdx := 1463, subIdx := none },
+  { site := "SchKG:210/2", text := "Artikel 518 Absatz 3", art := "518", path := "3", artIdx := 755, subIdx := some 2 },
+  { site := "SchKG:211/2bis", text := "Art. 108 Ziff. 3", art := "108", path := "3", artIdx := 116, subIdx := some 2 },
+  { site := "SchKG:213/2/1", text := "Art. 110 Ziff. 1", art := "110", path := "1", artIdx := 118, subIdx := some 0 },
+  { site := "SchKG:215/2", text := "Art. 507", art := "507", path := "", artIdx := 743, subIdx := none },
+  { site := "SchKG:283/1", text := "Art. 268 ff. und 299c", art := "268", path := "", artIdx := 345, subIdx := none },
+  { site := "SchKG:283/1", text := "Art. 268 ff. und 299c", art := "299c", path := "", artIdx := 409, subIdx := none },
+  { site := "SchKG:303/2", text := "Art. 114, 147, 501", art := "114", path := "", artIdx := 122, subIdx := none },
+  { site := "SchKG:303/2", text := "Art. 114, 147, 501", art := "147", path := "", artIdx := 156, subIdx := none },
+  { site := "SchKG:303/2", text := "Art. 114, 147, 501", art := "501", path := "", artIdx := 737, subIdx := none },
+  { site := "SchKG:312", text := "Art. 20", art := "20", path := "", artIdx := 20, subIdx := none },
+  { site := "SchKG:313/1", text := "Art. 20, 28, 29", art := "20", path := "", artIdx := 20, subIdx := none },
+  { site := "SchKG:313/1", text := "Art. 20, 28, 29", art := "28", path := "", artIdx := 28, subIdx := none },
+  { site := "SchKG:313/1", text := "Art. 20, 28, 29", art := "29", path := "", artIdx := 29, subIdx := none },
   { site := "LiqV-FINMA:55", text := "Artikeln 530, 552 und 594", art := "530", path := "", artIdx := 767, subIdx := none },
   { site := "LiqV-FINMA:55", text := "Artikeln 530, 552 und 594", art := "552", path := "", artIdx := 789, subIdx := none },
   { site := "LiqV-FINMA:55", text := "Artikeln 530, 552 und 594", art := "594", path := "", artIdx := 832, subIdx := none }
@@ -221,5 +250,13 @@ def circularsIntoOR : List Ref := [
 
 /-- The ones that will not resolve: exactly these. -/
 theorem circularsIntoOR_faults : faults SwissLaw.Gen.Upcoming202707.OR.act circularsIntoOR = [] := by decide +kernel
+
+/-- Citations of the SchKG of 2027-07-01 in the acts (only those from an act that changes). -/
+def intoSchKG : List Ref := [
+  { site := "OR:725b/3", text := "Artikel 173a", art := "173a", path := "", artIdx := 196, subIdx := none }
+]
+
+/-- The ones that will not resolve: exactly these. -/
+theorem intoSchKG_faults : faults SwissLaw.Gen.SchKG.act intoSchKG = [] := by decide +kernel
 
 end SwissLaw.Gen.Upcoming202707

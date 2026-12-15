@@ -72,11 +72,25 @@ def article_ids(elem):
     return [first, last]
 
 
+CLASS_ORDINALS = {w: i + 1 for words in (["erste", "zweite", "dritte", "vierte", "fünfte"],
+                                         ["première", "deuxième", "troisième", "quatrième", "cinquième"],
+                                         ["prima", "seconda", "terza", "quarta", "quinta"]) for i, w in enumerate(words)}
+CLASS_HEADING = re.compile(r"(" + "|".join(CLASS_ORDINALS) + r")\s+(?:Klasse|classe)\b", re.I)
+
+
 def segment(elem):
     """The path segment an element contributes, or None (it adds none)."""
     eid = elem.get("eId", "")
     last = eid.rsplit("/", 1)[-1]
     if elem.tag == A + "subdivision":
+        head = elem.find(A + "heading")
+        k = CLASS_HEADING.match(norm_space("".join(text_without_notes(head)))) if head is not None else None
+        if k:
+            # A class of creditors, «Erste Klasse» (SchKG Art. 219 Abs. 4): «K1».
+            return "K" + str(CLASS_ORDINALS[k.group(1).lower()])
+        if head is None and elem.find(A + "num") is None:
+            # A group with neither number nor heading (SchKG Art. 219 Abs. 1–4): no designation.
+            return None
         num = own_num(elem)
         m = re.match(r"(\d+)", num or "")
         if m is None:
@@ -213,6 +227,12 @@ def walk(elem, art, path, intro=""):
         if c.tag in STRUCT_TAGS:
             seg = segment(c)
             p = path if seg is None else (f"{path}/{seg}" if path else seg)
+            if seg and seg[0] == "K" and seg[1:].isdigit():
+                # The classes continue the paragraph before them (SchKG Art. 219 Abs. 4).
+                last = next((q for q, _ in reversed(art.subs) if "/" not in q and q[0].isdigit()), "")
+                p = f"{last}/{seg}" if last else seg
+            elif seg and c.tag == A + "paragraph" and re.search(r"(?:^|/)K\d+$", path):
+                p = seg      # a numbered paragraph after the last class (Art. 219 Abs. 5)
             words = body_text(c, skip_struct=True)
             full = body_text(c, skip_struct=False)
             several = expand_label(c) if seg is not None and full in REPEALED else None
@@ -652,6 +672,12 @@ class Parser:
                 # article has no Ziffer of is the next article, as for paragraphs.
                 known = self.paths_of(art)
                 if known is None or (self.peek(1)[1] not in known and "Z" + self.peek(1)[1] not in known):
+                    break
+            else:
+                # «Art. 91 Abs. 1 Ziff. 2 und 275» (StGB Art. 323 Abs. 2): below a paragraph too, a
+                # number it has no Ziffer of is the next article, if the act is known.
+                full = self.all_paths(art)
+                if full and f"{prefix}/{self.peek(1)[1]}" not in full:
                     break
             self.take()
             one()

@@ -539,6 +539,8 @@ def pairs : List Pair := [
   ⟨"RelV-FINMA", "32/1/b", "Domizilprinzip", "domizilprinzip", "principe du domicile", "principe du domicile", "principio della localizzazione", "principio della localizzazione"⟩,
   ⟨"RelV-FINMA", "32/1/c", "Risikodomizil", "risikodomizil", "domicile du risque", "domicile du risque", "localizzazione del rischio", "localizzazione del rischio"⟩,
   ⟨"RelV-FINMA", "33", "Periodenerfolg", "periodenerfolg", "résultat de la période", "résultat de la période", "risultato del periodo", "risultato del periodo"⟩,
+  ⟨"SchKG", "173b/1", "FINMA", "finma", "FINMA", "finma", "FINMA", "finma"⟩,
+  ⟨"SchKG", "310/1", "Nachlassforderungen", "nachlassforderungen", "créances concordataires", "créances concordataires", "crediti concordatari", "crediti concordatari"⟩,
   ⟨"StGB", "64/1bis", "Zwölfter Titelter", "zwölfter titelter", "titre 12ter", "titre 12ter", "titolo dodicesimoter", "titolo dodicesimoter"⟩,
   ⟨"StGB", "349b/1", "Schengen-Staaten", "schengen staaten", "États Schengen", "états schengen", "Stati Schengen", "stati schengen"⟩,
   ⟨"StGB", "349c/1", "Drittstaat", "drittstaat", "État tiers", "état tiers", "Stato terzo", "stato terzo"⟩,

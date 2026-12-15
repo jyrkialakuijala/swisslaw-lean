@@ -400,12 +400,18 @@ def build(act, date, spec, lang):
         if spec.get("renumber"):
             renumber(tree.getroot(), spec["renumber"])
         for am in spec["amendments"]:
+            if am.get("languages") and lang not in am["languages"]:
+                continue        # «Betrifft nur den französischen Text»
             oc = amending_act(am["as"], lang)
-            sources.append({"file": f"oc/{oc.name}", "sha256": sha(oc), "as": am["as"], "mods": am["mods"]})
+            sources.append({"file": f"oc/{oc.name}", "sha256": sha(oc), "as": am["as"], "mods": am.get("mods", []),
+                            **({"table": am["table"]} if "table" in am else {})})
             mods = index(ET.parse(oc).getroot())
-            for mid in am["mods"]:
+            for mid in am.get("mods", []):
                 apply_mod(tree.getroot(), mods[mid][0])
-        what = "; ".join(f"AS {am['as']} ({', '.join(am['mods'])})" for am in spec["amendments"])
+            if "table" in am:
+                apply_table(tree.getroot(), mods, am["table"]["level"], am["table"]["paragraphs"])
+        what = "; ".join(f"AS {am['as']} ({', '.join(am.get('mods', []) or am.get('table', {}).get('paragraphs', {}))})"
+                         for am in spec["amendments"])
     elif "lapse" in spec:
         lp = spec["lapse"]
         base = version_file(act, spec.get("base", ""), lang)
@@ -430,6 +436,26 @@ def build(act, date, spec, lang):
     out = CACHE / f"{act['abbrev']}{SUFFIX[lang]}@{date}.xml"
     tree.write(out, encoding="utf-8", xml_declaration=True)
     return out, sources
+
+
+def apply_table(root, oc_index, level, paragraphs):
+    """An annex printed as a layout table, without `mod` elements (AS 2026/663 Anhang Ziff. 5):
+    in the level `level`, the row after the one whose «modification-reference» reads `key` holds
+    the new text of the paragraph `paragraphs[key]` (an eId of the act), after its number."""
+    rows = list(oc_index[level][0].iter(A + "tr"))
+    for key, eid in paragraphs.items():
+        at = [i for i, row in enumerate(rows) for p in row.iter(A + "p")
+              if any(k.endswith("}role") and v == "modification-reference" for k, v in p.attrib.items())
+              and text_of(p) == key]
+        if len(at) != 1 or at[0] + 1 >= len(rows):
+            raise RuntimeError(f"{level}: no single row «{key}»")
+        new = text_of(rows[at[0] + 1].find(f".//{A}p"))
+        num = eid.rsplit("_", 1)[-1]
+        new = re.sub(r"^" + re.escape(num) + r"\s+", "", new)
+        ix = index(root)
+        if eid not in ix:
+            raise RuntimeError(f"{eid} is not in the base version")
+        set_text(ix[eid][0].find(f".//{A}content/{A}p"), new)
 
 
 def changed(base, out):
@@ -459,10 +485,13 @@ def main(only=None):
                                    "changed": per_lang[lang]}
                 print(f"{ab:10} {step['date']} {lang} built from {', '.join(s['file'] for s in src)}; "
                       f"{len(per_lang[lang])} provisions changed", flush=True)
-            # The French and Italian builds must change the same provisions as the German one.
+            # The French and Italian builds must change the same provisions as the German one,
+            # but for an amendment of some languages only (and the articles of its paragraphs).
+            some = {x for am in spec.get("amendments", []) if am.get("languages")
+                    for e in am.get("table", {}).get("paragraphs", {}).values() for x in (e, e.split("/")[0])}
             for lang in ("FRA", "ITA"):
-                if per_lang[lang] != per_lang["DEU"]:
-                    d, o = set(per_lang["DEU"]), set(per_lang[lang])
+                if set(per_lang[lang]) - some != set(per_lang["DEU"]) - some:
+                    d, o = set(per_lang["DEU"]) - some, set(per_lang[lang]) - some
                     disagree.append(f"{ab} {step['date']} {lang}: only German {sorted(d - o)}, "
                                     f"only {lang} {sorted(o - d)}")
     BUILT.write_text(json.dumps(built, indent=1) + "\n")
@@ -497,6 +526,11 @@ SELFTEST_AS = f"""<akomaNtoso xmlns="{AKN}"><act><body>
 </body></act></akomaNtoso>"""
 
 
+SELFTEST_TABLE = f"""<akomaNtoso xmlns="{AKN}" xmlns:fedlex="http://fedlex.admin.ch/"><act><body>
+<level eId="lvl_I/lvl_5"><table><tr><td><p fedlex:role="modification-reference">Art. 2, al. 1</p></td></tr>
+<tr><td><p><sup>1</sup> Nouveau texte.</p></td></tr></table></level></body></act></akomaNtoso>"""
+
+
 def flat(e):
     return re.sub(r"\s+", " ", "".join(e.itertext())).strip()
 
@@ -508,6 +542,13 @@ def placed_order():
         ET.SubElement(art, A + "paragraph", eId="art_1/" + n)
     place(art, ET.Element(A + "paragraph", eId="art_1/para_2_bis"), "paragraph")
     return [c.get("eId").split("/")[-1] for c in art]
+
+
+def table_case():
+    """Art. 2 Abs. 1 replaced by the row after «Art. 2, al. 1»."""
+    root = ET.fromstring(SELFTEST_ACT)
+    apply_table(root, index(ET.fromstring(SELFTEST_TABLE)), "lvl_I/lvl_5", {"Art. 2, al. 1": "art_2/para_1"})
+    return flat(index(root)["art_2/para_1"][0].find(f".//{A}content"))
 
 
 def selftest():
@@ -530,6 +571,7 @@ def selftest():
          == ["para_1", "para_2", "para_2_bis", "para_9", "para_10"]
          and sorted(["lbl_b", "lbl_a_bis", "lbl_a"], key=order_key) == ["lbl_a", "lbl_a_bis", "lbl_b"]),
         ("a paragraph inserted after its predecessor", placed_order() == ["para_1", "para_2", "para_2_bis", "para_3"]),
+        ("a paragraph replaced from an annex table", table_case() == "Nouveau texte."),
     ]
     for what, ok in checks:
         print(("ok   " if ok else "FAIL ") + what)

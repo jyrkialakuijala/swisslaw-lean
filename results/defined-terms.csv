@@ -750,6 +750,16 @@ RelV-FINMA,32/1/b,inline,Domizilprinzip,3,0,1,
 RelV-FINMA,32/1/c,inline,Risikodomizil,0,0,0,
 RelV-FINMA,33,inline,Periodenerfolg,1,0,0,30
 SaldoV-ESTV,1/1,inline,SSS,4,0,0,
+SchKG,24,inline,Depositenanstalten,0,0,0,
+SchKG,69/2/3,inline,Rechtsvorschlag zu erheben,0,0,0,
+SchKG,112/1,inline,Pfändungsurkunde,7,0,0,106/1 92/2
+SchKG,146/1,inline,Kollokationsplan,12,0,0,
+SchKG,162,inline,Güterverzeichnis,3,0,0,57c/1
+SchKG,162,inline,Konkursgericht,6,0,0,83/4
+SchKG,173b/1,inline,FINMA,2,0,0,
+SchKG,197/1,inline,Konkursmasse,29,0,0,
+SchKG,208/2,inline,Diskonto,0,0,0,
+SchKG,310/1,inline,Nachlassforderungen,2,0,0,297/3 297/5
 StGB,64/1bis,inline,Zwölfter Titelter,0,0,0,
 StGB,77a/2,als,Arbeiten ausserhalb der Anstalt,0,0,0,
 StGB,102/4,als,Unternehmen im Sinne dieses Titels,0,0,0,

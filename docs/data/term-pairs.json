@@ -6125,6 +6125,94 @@
    "frClass": "tdfn"
   },
   {
+   "act": "SchKG",
+   "site": "24",
+   "kind": "inline",
+   "de": "Depositenanstalten",
+   "fr": "",
+   "it": "«stabilimenti di depositi»",
+   "itClass": "stabilimenti di depositi"
+  },
+  {
+   "act": "SchKG",
+   "site": "69/2/3",
+   "kind": "inline",
+   "de": "Rechtsvorschlag zu erheben",
+   "fr": "",
+   "it": "«fare opposizione»",
+   "itClass": "fare opposizione"
+  },
+  {
+   "act": "SchKG",
+   "site": "112/1",
+   "kind": "inline",
+   "de": "Pfändungsurkunde",
+   "fr": "",
+   "it": "«atto di pignoramento»",
+   "itClass": "atto di pignoramento"
+  },
+  {
+   "act": "SchKG",
+   "site": "146/1",
+   "kind": "inline",
+   "de": "Kollokationsplan",
+   "fr": "",
+   "it": "«graduatoria»",
+   "itClass": "graduatoria"
+  },
+  {
+   "act": "SchKG",
+   "site": "162",
+   "kind": "inline",
+   "de": "Güterverzeichnis",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "SchKG",
+   "site": "162",
+   "kind": "inline",
+   "de": "Konkursgericht",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "SchKG",
+   "site": "173b/1",
+   "kind": "inline",
+   "de": "FINMA",
+   "fr": "FINMA",
+   "it": "FINMA",
+   "frClass": "finma",
+   "itClass": "finma"
+  },
+  {
+   "act": "SchKG",
+   "site": "197/1",
+   "kind": "inline",
+   "de": "Konkursmasse",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "SchKG",
+   "site": "208/2",
+   "kind": "inline",
+   "de": "Diskonto",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "SchKG",
+   "site": "310/1",
+   "kind": "inline",
+   "de": "Nachlassforderungen",
+   "fr": "créances concordataires",
+   "it": "crediti concordatari",
+   "frClass": "créances concordataires",
+   "itClass": "crediti concordatari"
+  },
+  {
    "act": "StGB",
    "site": "64/1bis",
    "kind": "inline",

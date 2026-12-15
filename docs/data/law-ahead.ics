@@ -283,7 +283,8 @@ DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20290101
 DTEND;VALUE=DATE:20290102
 SUMMARY:Swiss financial-market law: step of 2029-01-01
-DESCRIPTION:Changed: BV\, ERV\, FinfraG\, OR. See docs/views.html#upcoming.
+DESCRIPTION:Changed: BV\, ERV\, FinfraG\, OR\, SchKG. See docs/views.html#u
+ pcoming.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

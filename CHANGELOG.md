@@ -5,6 +5,21 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**The Debt Enforcement and Bankruptcy Act (SchKG, SR 281.1) added**
+- **The act:** 407 articles; its text is 0.44 MB.
+- **2029 version, built:** AS 2026/663 Anhang Ziff. 5 changes Art. 35 Abs. 1 in French only («supputation» becomes «computation»). Its annex is a layout table without `mod` elements. `tools/consolidate.py` now takes a paragraph's new text from such a table, for the languages an amendment names (`"languages"`, `"table"`). It has a selftest case for this, and the language comparison exempts those provisions.
+- **The creditor classes of Art. 219 Abs. 4:**
+  - The classes are now a kind of path segment: «4/K2/f» is cited as «Abs. 4 zweite Klasse Bst. f» (`Seg.klass` in `SwissLaw.Kernel.Path`).
+  - The markup had made them «Z» points, so every citation of Art. 219 Abs. 4 failed. That would have given eight false findings, in BankG and SchKG.
+  - A group with neither number nor heading adds no segment.
+- **Citation reading:**
+  - «Art. 91 Abs. 1 Ziff. 2 und 275» names Art. 275, not a Ziffer 275 (StGB Art. 323 Abs. 2): below a paragraph too, a number the act has no Ziffer of starts the next article.
+  - `cite_path` follows `Path.cite`: a number after a number is a Ziffer («Art. 39 Abs. 1 Ziff. 11», not «Abs. 1 Abs. 11»).
+  - explore marks items under a paragraph.
+- **Records:** one AS date reviewed. AS 2020 4005 entered into force in stages, and its footnote in SchKG Art. 293a is right.
+- **New findings:** the Italian XML tags three letters of Art. 219 as «[tab]», and Art. 39 Abs. 1 uses «OR» and «ZGB» before the act introduces them.
+- **sources/:** 8.25 MB of the 10 MB soft limit.
+
 **The Code of Obligations (OR, SR 220) added**
 - **Size and versions:** 1,729 articles; its text is 0.87 MB. It comes with its two versions ahead:
   - 1 July 2027, a new step `Upcoming202707`. A step on a day other than 1 January is now keyed by year and month (`tools/steps.py`, `key`).

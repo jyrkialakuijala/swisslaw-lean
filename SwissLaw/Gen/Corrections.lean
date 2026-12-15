@@ -13,6 +13,7 @@ import SwissLaw.Gen.MWSTG
 import SwissLaw.Gen.MWSTV
 import SwissLaw.Gen.OR
 import SwissLaw.Gen.OffV_FINMA
+import SwissLaw.Gen.SchKG
 import SwissLaw.Gen.StGB
 
 /-!
@@ -74,7 +75,9 @@ def all : List Correction := [
   ⟨"OR", "685d", "3", "", "", true, "all"⟩,
   ⟨"OR", "716a", "1/6", "", "", true, "all"⟩,
   ⟨"OR", "907", "", "", "", true, "all"⟩,
-  ⟨"OR", "907", "", "", "", true, "all"⟩
+  ⟨"OR", "907", "", "", "", true, "all"⟩,
+  ⟨"SchKG", "234", "", "2017-03-14", "AS 1995 1227", true, "it"⟩,
+  ⟨"SchKG", "279", "2", "", "", true, "all"⟩
 ]
 
 /-- The act a correction belongs to. -/
@@ -92,6 +95,7 @@ def actOf : String → Option Act
   | "MWSTV" => some SwissLaw.Gen.MWSTV.act
   | "OR" => some SwissLaw.Gen.OR.act
   | "OffV-FINMA" => some SwissLaw.Gen.OffV_FINMA.act
+  | "SchKG" => some SwissLaw.Gen.SchKG.act
   | "StGB" => some SwissLaw.Gen.StGB.act
   | _ => none
 
@@ -100,6 +104,6 @@ theorem sites_exist : all.all (fun c => match actOf c.act with
     | some x => (x.articles ++ x.annexes).any (fun a => a.id == c.art && a.has c.path)
     | none => false) = true := by decide +kernel
 
-theorem count : all.length = 38 ∧ (all.filter (·.languages == "all")).length = 21 := by decide +kernel
+theorem count : all.length = 40 ∧ (all.filter (·.languages == "all")).length = 22 := by decide +kernel
 
 end SwissLaw.Gen.Corrections

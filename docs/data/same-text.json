@@ -1902,6 +1902,24 @@
 "b_text": "Die mit der Verwaltung und Geschäftsführung der Finanzmarktinfrastruktur betrauten Personen müssen zudem einen guten Ruf geniessen und die für die Funktion erforderlichen fachlichen Qualifikationen aufweisen"
 },
 {
+"a": "BankG 16/1bis/b",
+"b": "SchKG 242a/2/b",
+"ratio": 0.957,
+"diff": [
+[
+"epo",
+"ri"
+],
+[
+"kund",
+"t"
+]
+],
+"numbers": [],
+"a_text": "einer Gemeinschaft zugeordnet sind und ersichtlich ist, welcher Anteil am Gemeinschaftsvermögen dem Depotkunden zusteht",
+"b_text": "einer Gemeinschaft zugeordnet sind und ersichtlich ist, welcher Anteil am Gemeinschaftsvermögen dem Dritten zusteht"
+},
+{
 "a": "BankV 12/3",
 "b": "FinfraV 9/4",
 "ratio": 0.957,
@@ -3128,6 +3146,72 @@
 "numbers": [],
 "a_text": "sie im Falle einer Liquidation, eines Konkurses oder eines Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen",
 "b_text": "im Fall der Liquidation, des Konkurses oder des Nachlassvertrages den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen"
+},
+{
+"a": "KAG 147/2",
+"b": "SchKG 6/2",
+"ratio": 0.916,
+"diff": [
+[
+"ersatzpflichtige ",
+""
+],
+[
+"",
+", die den Schaden verursacht hat,"
+],
+[
+" schädigendes",
+""
+]
+],
+"numbers": [],
+"a_text": "Hat die ersatzpflichtige Person durch ihr schädigendes Verhalten eine strafbare Handlung begangen, so verjährt der Anspruch auf Schadenersatz frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils",
+"b_text": "Hat die Person, die den Schaden verursacht hat, durch ihr Verhalten eine strafbare Handlung begangen, so verjährt der Anspruch auf Schadenersatz frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils"
+},
+{
+"a": "OR 760/2",
+"b": "SchKG 6/2",
+"ratio": 0.916,
+"diff": [
+[
+"ersatzpflichtige ",
+""
+],
+[
+"",
+", die den Schaden verursacht hat,"
+],
+[
+" schädigendes",
+""
+]
+],
+"numbers": [],
+"a_text": "Hat die ersatzpflichtige Person durch ihr schädigendes Verhalten eine strafbare Handlung begangen, so verjährt der Anspruch auf Schadenersatz frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils",
+"b_text": "Hat die Person, die den Schaden verursacht hat, durch ihr Verhalten eine strafbare Handlung begangen, so verjährt der Anspruch auf Schadenersatz frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils"
+},
+{
+"a": "OR 919/2",
+"b": "SchKG 6/2",
+"ratio": 0.916,
+"diff": [
+[
+"ersatzpflichtige ",
+""
+],
+[
+"",
+", die den Schaden verursacht hat,"
+],
+[
+" schädigendes",
+""
+]
+],
+"numbers": [],
+"a_text": "Hat die ersatzpflichtige Person durch ihr schädigendes Verhalten eine strafbare Handlung begangen, so verjährt der Anspruch auf Schadenersatz frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils",
+"b_text": "Hat die Person, die den Schaden verursacht hat, durch ihr Verhalten eine strafbare Handlung begangen, so verjährt der Anspruch auf Schadenersatz frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils"
 },
 {
 "a": "PfG 7/4",

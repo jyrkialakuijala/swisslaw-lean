@@ -5206,4 +5206,66 @@ def OROverrides : List Override := [
 /-- The overrides of the OR whose target is not a provision in force: exactly these. -/
 theorem OR_overrides : badOverrides OR.act OROverrides = [] := by decide +kernel
 
+/-- Relations the SchKG states between its provisions. -/
+def SchKGOverrides : List Override := [
+  { site := "20a/2/3", kind := .reserves, art := "22", path := "" },
+  { site := "107/3", kind := .appliesByAnalogy, art := "73", path := "2" },
+  { site := "108/4", kind := .appliesByAnalogy, art := "73", path := "2" },
+  { site := "155/1", kind := .appliesByAnalogy, art := "97", path := "1" },
+  { site := "155/1", kind := .appliesByAnalogy, art := "102", path := "3" },
+  { site := "155/1", kind := .appliesByAnalogy, art := "103", path := "" },
+  { site := "155/1", kind := .appliesByAnalogy, art := "106", path := "" },
+  { site := "155/1", kind := .appliesByAnalogy, art := "109", path := "" },
+  { site := "163/1", kind := .excepts, art := "83", path := "1" },
+  { site := "163/1", kind := .excepts, art := "183", path := "" },
+  { site := "259", kind := .appliesByAnalogy, art := "128", path := "" },
+  { site := "259", kind := .appliesByAnalogy, art := "129", path := "" },
+  { site := "259", kind := .appliesByAnalogy, art := "132a", path := "" },
+  { site := "259", kind := .appliesByAnalogy, art := "134", path := "" },
+  { site := "259", kind := .appliesByAnalogy, art := "137", path := "" },
+  { site := "259", kind := .appliesByAnalogy, art := "143", path := "" },
+  { site := "266/2", kind := .appliesByAnalogy, art := "263", path := "" },
+  { site := "275", kind := .appliesByAnalogy, art := "91", path := "" },
+  { site := "275", kind := .appliesByAnalogy, art := "109", path := "" },
+  { site := "293b/1", kind := .appliesByAnalogy, art := "295", path := "" },
+  { site := "295/4", kind := .appliesByAnalogy, art := "8", path := "" },
+  { site := "295/4", kind := .appliesByAnalogy, art := "8a", path := "" },
+  { site := "295/4", kind := .appliesByAnalogy, art := "10", path := "" },
+  { site := "295/4", kind := .appliesByAnalogy, art := "11", path := "" },
+  { site := "295/4", kind := .appliesByAnalogy, art := "14", path := "" },
+  { site := "295/4", kind := .appliesByAnalogy, art := "17", path := "" },
+  { site := "295/4", kind := .appliesByAnalogy, art := "19", path := "" },
+  { site := "295/4", kind := .appliesByAnalogy, art := "34", path := "" },
+  { site := "295/4", kind := .appliesByAnalogy, art := "35", path := "" },
+  { site := "295b/2", kind := .appliesByAnalogy, art := "301", path := "" },
+  { site := "295b/3", kind := .appliesByAnalogy, art := "302", path := "2" },
+  { site := "296a/1", kind := .appliesByAnalogy, art := "296", path := "" },
+  { site := "297/2", kind := .appliesByAnalogy, art := "199", path := "2" },
+  { site := "297/9", kind := .appliesByAnalogy, art := "211", path := "1" },
+  { site := "311", kind := .appliesByAnalogy, art := "199", path := "2" },
+  { site := "313/2", kind := .appliesByAnalogy, art := "307", path := "" },
+  { site := "313/2", kind := .appliesByAnalogy, art := "309", path := "" },
+  { site := "316/2", kind := .appliesByAnalogy, art := "307", path := "" },
+  { site := "319/4", kind := .appliesByAnalogy, art := "242", path := "" },
+  { site := "320/3", kind := .appliesByAnalogy, art := "8", path := "" },
+  { site := "320/3", kind := .appliesByAnalogy, art := "11", path := "" },
+  { site := "320/3", kind := .appliesByAnalogy, art := "14", path := "" },
+  { site := "320/3", kind := .appliesByAnalogy, art := "34", path := "" },
+  { site := "320/3", kind := .appliesByAnalogy, art := "35", path := "" },
+  { site := "321/2", kind := .appliesByAnalogy, art := "244", path := "" },
+  { site := "321/2", kind := .appliesByAnalogy, art := "251", path := "" },
+  { site := "329/2", kind := .appliesByAnalogy, art := "269", path := "" },
+  { site := "332/2", kind := .appliesByAnalogy, art := "302", path := "" },
+  { site := "332/2", kind := .appliesByAnalogy, art := "307", path := "" },
+  { site := "332/2", kind := .appliesByAnalogy, art := "310", path := "" },
+  { site := "332/2", kind := .appliesByAnalogy, art := "331", path := "" },
+  { site := "334/4", kind := .appliesByAnalogy, art := "295c", path := "" },
+  { site := "338/4", kind := .excepts, art := "342", path := "" },
+  { site := "341/1", kind := .appliesByAnalogy, art := "163", path := "" },
+  { site := "341/1", kind := .appliesByAnalogy, art := "164", path := "" }
+]
+
+/-- The overrides of the SchKG whose target is not a provision in force: exactly these. -/
+theorem SchKG_overrides : badOverrides SchKG.act SchKGOverrides = [] := by decide +kernel
+
 end SwissLaw.Gen.Norms

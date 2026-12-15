@@ -62,7 +62,8 @@
     "BV": "2029-01-01",
     "ERV": "2029-01-01",
     "FinfraG": "2029-01-01",
-    "OR": "2029-01-01"
+    "OR": "2029-01-01",
+    "SchKG": "2029-01-01"
    },
    "new": [],
    "repealedCirculars": [],
@@ -98,6 +99,24 @@
      "base": "2027-07-01",
      "amendments": [],
      "why": "AS 2026/663 Anhang Ziff. 4 changes only footnote 1 of Art. 78 Abs. 1 OR (the act on deliveries on weekends and public holidays); the texts the project reads leave footnotes out, so the version of 1 January 2029 is that of 1 July 2027."
+    },
+    "SchKG": {
+     "base": "2026-01-01",
+     "amendments": [
+      {
+       "as": "2026/663",
+       "languages": [
+        "FRA"
+       ],
+       "table": {
+        "level": "lvl_I/lvl_5",
+        "paragraphs": {
+         "Art. 35, al. 1": "art_35/para_1"
+        }
+       }
+      }
+     ],
+     "why": "AS 2026/663 Anhang Ziff. 5 (the act on deliveries on weekends and public holidays): Art. 35 Abs. 1, «Betrifft nur den französischen Text». Its annex is a table without mods."
     }
    }
   }

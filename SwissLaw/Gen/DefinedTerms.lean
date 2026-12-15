@@ -778,6 +778,16 @@ def terms : List Term := [
   ⟨"RelV-FINMA", "32/1/c", .inline, "Risikodomizil", 0, 0, []⟩,
   ⟨"RelV-FINMA", "33", .inline, "Periodenerfolg", 1, 0, ["30"]⟩,
   ⟨"SaldoV-ESTV", "1/1", .inline, "SSS", 4, 0, []⟩,
+  ⟨"SchKG", "24", .inline, "Depositenanstalten", 0, 0, []⟩,
+  ⟨"SchKG", "69/2/3", .inline, "Rechtsvorschlag zu erheben", 0, 0, []⟩,
+  ⟨"SchKG", "112/1", .inline, "Pfändungsurkunde", 7, 0, ["106/1", "92/2"]⟩,
+  ⟨"SchKG", "146/1", .inline, "Kollokationsplan", 12, 0, []⟩,
+  ⟨"SchKG", "162", .inline, "Güterverzeichnis", 3, 0, ["57c/1"]⟩,
+  ⟨"SchKG", "162", .inline, "Konkursgericht", 6, 0, ["83/4"]⟩,
+  ⟨"SchKG", "173b/1", .inline, "FINMA", 2, 0, []⟩,
+  ⟨"SchKG", "197/1", .inline, "Konkursmasse", 29, 0, []⟩,
+  ⟨"SchKG", "208/2", .inline, "Diskonto", 0, 0, []⟩,
+  ⟨"SchKG", "310/1", .inline, "Nachlassforderungen", 2, 0, ["297/3", "297/5"]⟩,
   ⟨"StGB", "64/1bis", .inline, "Zwölfter Titelter", 0, 0, []⟩,
   ⟨"StGB", "77a/2", .als, "Arbeiten ausserhalb der Anstalt", 0, 0, []⟩,
   ⟨"StGB", "102/4", .als, "Unternehmen im Sinne dieses Titels", 0, 0, []⟩,
@@ -798,13 +808,13 @@ def terms : List Term := [
 
 def count (k : Kind) : Nat := (terms.filter (·.kind == k)).length
 
-theorem counts : (count .article, count .inline, count .als, count .following) = (74, 570, 121, 2) := by decide +kernel
+theorem counts : (count .article, count .inline, count .als, count .following) = (74, 580, 121, 2) := by decide +kernel
 
 /-- Terms used nowhere else, in the act or its ordinances: this many. -/
-theorem unused : (terms.filter (fun t => t.uses == 0 && t.usesInOrdinances == 0)).length = 279 := by
+theorem unused : (terms.filter (fun t => t.uses == 0 && t.usesInOrdinances == 0)).length = 282 := by
   decide +kernel
 
 /-- Short forms an act uses before the article that introduces them: exactly these. -/
-theorem used_before_defined : (terms.filter (·.usedBefore != [])).map (fun t => (t.act, t.term)) = [("AVO-FINMA", "SST-Modell"), ("BankV", "Compliance"), ("BankV", "Risikomanagement"), ("ERV", "Banken"), ("ERV", "Privatbankiers"), ("ERV", "Währungsrisiko"), ("ERV", "Zinsrisiko"), ("FINIG", "SICAV"), ("FINIV", "Compliance"), ("FINMA-PV", "Rechnungsprüfung"), ("FINMA-PersV", "Mitarbeitende mit Vertrauensarbeitszeit"), ("FinfraG", "Übernahmekommission"), ("FinfraV", "Compliance"), ("FinfraV", "Plattformhandelspflicht"), ("FinfraV-FINMA", "Offenlegungsstelle"), ("FinfraV-FINMA", "Grenzwert"), ("KAG", "L-QIF"), ("KAG", "Anlagefonds"), ("KAG", "Nettoinventarwert"), ("KAG", "KmGK"), ("KAG", "SICAF"), ("KKV", "Zielfonds"), ("KKV-FINMA", "Backtesting"), ("KKV-FINMA", "Aufsichtsprüfung"), ("KKV-FINMA", "Rechnungsprüfung"), ("MWSTG", "Einlageentsteuerung"), ("MWSTG", "Verkauf"), ("MWSTG", "Verlagerungsverfahren"), ("MWSTV", "Verkauf"), ("MWSTV", "Option"), ("OR", "Ferienlohn"), ("OR", "Verhinderung an der Reisetätigkeit"), ("OR", "Vorschuss"), ("OR", "Überstundenarbeit"), ("OR", "Akkordlohnarbeit"), ("OR", "Anteil am Geschäftsergebnis"), ("OR", "Freizeit"), ("OR", "Jugendurlaub"), ("OR", "Kaution"), ("OR", "Kündigungsfristen"), ("OR", "Provision"), ("OR", "Delcredere-Provision"), ("OR", "Kapitalband"), ("OR", "Geschäftsleitung"), ("OR", "Sacheinlagen"), ("OR", "Konzernrechnung"), ("OR", "Blankoindossament"), ("OR", "Allonge"), ("OR", "Protest"), ("RelV-FINMA", "Fair-Value-Option"), ("RelV-FINMA", "Periodenerfolg")] := by decide +kernel
+theorem used_before_defined : (terms.filter (·.usedBefore != [])).map (fun t => (t.act, t.term)) = [("AVO-FINMA", "SST-Modell"), ("BankV", "Compliance"), ("BankV", "Risikomanagement"), ("ERV", "Banken"), ("ERV", "Privatbankiers"), ("ERV", "Währungsrisiko"), ("ERV", "Zinsrisiko"), ("FINIG", "SICAV"), ("FINIV", "Compliance"), ("FINMA-PV", "Rechnungsprüfung"), ("FINMA-PersV", "Mitarbeitende mit Vertrauensarbeitszeit"), ("FinfraG", "Übernahmekommission"), ("FinfraV", "Compliance"), ("FinfraV", "Plattformhandelspflicht"), ("FinfraV-FINMA", "Offenlegungsstelle"), ("FinfraV-FINMA", "Grenzwert"), ("KAG", "L-QIF"), ("KAG", "Anlagefonds"), ("KAG", "Nettoinventarwert"), ("KAG", "KmGK"), ("KAG", "SICAF"), ("KKV", "Zielfonds"), ("KKV-FINMA", "Backtesting"), ("KKV-FINMA", "Aufsichtsprüfung"), ("KKV-FINMA", "Rechnungsprüfung"), ("MWSTG", "Einlageentsteuerung"), ("MWSTG", "Verkauf"), ("MWSTG", "Verlagerungsverfahren"), ("MWSTV", "Verkauf"), ("MWSTV", "Option"), ("OR", "Ferienlohn"), ("OR", "Verhinderung an der Reisetätigkeit"), ("OR", "Vorschuss"), ("OR", "Überstundenarbeit"), ("OR", "Akkordlohnarbeit"), ("OR", "Anteil am Geschäftsergebnis"), ("OR", "Freizeit"), ("OR", "Jugendurlaub"), ("OR", "Kaution"), ("OR", "Kündigungsfristen"), ("OR", "Provision"), ("OR", "Delcredere-Provision"), ("OR", "Kapitalband"), ("OR", "Geschäftsleitung"), ("OR", "Sacheinlagen"), ("OR", "Konzernrechnung"), ("OR", "Blankoindossament"), ("OR", "Allonge"), ("OR", "Protest"), ("RelV-FINMA", "Fair-Value-Option"), ("RelV-FINMA", "Periodenerfolg"), ("SchKG", "Pfändungsurkunde"), ("SchKG", "Güterverzeichnis"), ("SchKG", "Konkursgericht"), ("SchKG", "Nachlassforderungen")] := by decide +kernel
 
 end SwissLaw.Gen.DefinedTerms

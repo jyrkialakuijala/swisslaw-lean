@@ -1,14 +1,14 @@
 {
-  "acts": 45,
-  "articles": 5907,
-  "subdivisions": 20328,
-  "internalCitations": 3015,
-  "externalCitations": 2529,
-  "externalCitationsActIdentified": 2394,
-  "citationsIntoFormalizedActs": 1826,
-  "delegations": 1611,
+  "acts": 46,
+  "articles": 6314,
+  "subdivisions": 21379,
+  "internalCitations": 3317,
+  "externalCitations": 2628,
+  "externalCitationsActIdentified": 2489,
+  "citationsIntoFormalizedActs": 1957,
+  "delegations": 1612,
   "definedTerms": 74,
-  "amendmentEvents": 3399,
+  "amendmentEvents": 3852,
   "coverage": {
     "BV": {
       "modelled": 296,
@@ -189,6 +189,10 @@
     "OR": {
       "modelled": 0,
       "inForce": 4559
+    },
+    "SchKG": {
+      "modelled": 0,
+      "inForce": 1160
     }
   },
   "scrutiny": {
@@ -416,6 +420,11 @@
       "formalized": 0,
       "readForFinding": 0,
       "mechanicalOnly": 4559
+    },
+    "SchKG": {
+      "formalized": 0,
+      "readForFinding": 0,
+      "mechanicalOnly": 1160
     }
   },
   "circulars": {
@@ -466,11 +475,12 @@
   },
   "upcoming2029": {
     "date": "2029-01-01",
-    "acts": 4,
+    "acts": 5,
     "built": [
       "ERV",
       "FinfraG",
-      "OR"
+      "OR",
+      "SchKG"
     ],
     "crossNew": 0,
     "circularsNew": 0,
@@ -495,8 +505,8 @@
     },
     "mechanical": {
       "reference": 9,
-      "numbering": 24,
-      "wording": 148,
+      "numbering": 25,
+      "wording": 150,
       "logic": 0,
       "outdated": 22
     },

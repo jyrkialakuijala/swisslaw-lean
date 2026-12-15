@@ -1478,5 +1478,29 @@
 "namedBy": "",
 "wholeAct": "",
 "sentence": "Der Bundesrat erlässt die Vorschriften über die Einberufung der Gläubigerversammlung, die Mitteilung der Tagesordnung, die Ausweise zur Teilnahme an der Gläubigerversammlung, die Leitung der Versammlung, die Beurkundung und die Mitteilung der Beschlüsse."
+},
+{
+"act": "SchKG",
+"site": "33a/2",
+"kind": "power",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Für das Massenverfahren kann der Bundesrat Ausnahmen vorsehen."
+},
+{
+"act": "SchKG",
+"site": "33a/4",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat regelt: das Format der Eingabe und ihrer Beilagen;"
+},
+{
+"act": "SchKG",
+"site": "34/2",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat regelt: die zu verwendende Signatur;"
 }
 ]

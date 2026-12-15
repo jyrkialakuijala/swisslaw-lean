@@ -3452,4 +3452,10 @@ def OR : List (String × String × String) := [
 
 theorem OR_agree : agree SwissLaw.Gen.OR.act OR = true := by decide +kernel
 
+def SchKG : List (String × String × String) := [
+
+]
+
+theorem SchKG_agree : agree SwissLaw.Gen.SchKG.act SchKG = true := by decide +kernel
+
 end SwissLaw.Gen.Headings
