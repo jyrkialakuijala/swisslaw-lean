@@ -128,6 +128,11 @@ def pairs : List Pair := [
   ⟨"BankV", "50/1", "SHAB", "shab", "FOSC", "fosc", "FUSC", "fusc"⟩,
   ⟨"BankV", "64/1", "Recovery-Plan", "recovery plan", "recovery plan", "recovery plan", "«recovery plan»", "recovery plan"⟩,
   ⟨"BankV", "64/2", "Resolution-Plan", "resolution plan", "resolution plan", "resolution plan", "«resolution plan»", "resolution plan"⟩,
+  ⟨"DBG", "14/6", "EFD", "efd", "DFF", "dff", "DFF", "dff"⟩,
+  ⟨"DBG", "20/3", "Reserven aus Kapitaleinlagen", "reserven aus kapitaleinlagen", "réserves issues d’apports de capital", "réserves issues d’apports de capital", "riserve da apporti di capitale", "riserve da apporti di capitale"⟩,
+  ⟨"DBG", "80/1bis", "Verkauf", "verkauf", "vente", "vente", "vendita", "vendita"⟩,
+  ⟨"DBG", "85/1", "ESTV", "estv", "AFC", "afc", "AFC", "afc"⟩,
+  ⟨"DBG", "167b/1", "Erlassbehörde", "erlassbehörde", "autorité de remise", "autorité de remise", "autorità di condono", "autorità di condono"⟩,
   ⟨"DatV-FINMA", "5/1/b", "UID", "uid", "IDE", "ide", "IDI", "idi"⟩,
   ⟨"ERV", "4/1/d", "Beteiligungstitel", "beteiligungstitel", "titre de participation", "titre de participation", "titolo di partecipazione", "titolo di partecipazione"⟩,
   ⟨"ERV", "4/1/f", "CAP", "cap", "definition of capital, CAP", "definition of capital, cap", "CAP", "cap"⟩,
@@ -573,6 +578,10 @@ def pairs : List Pair := [
   ⟨"RelV-FINMA", "33", "Periodenerfolg", "periodenerfolg", "résultat de la période", "résultat de la période", "risultato del periodo", "risultato del periodo"⟩,
   ⟨"SchKG", "173b/1", "FINMA", "finma", "FINMA", "finma", "FINMA", "finma"⟩,
   ⟨"SchKG", "310/1", "Nachlassforderungen", "nachlassforderungen", "créances concordataires", "créances concordataires", "crediti concordatari", "crediti concordatari"⟩,
+  ⟨"StG", "13/3/b/1", "Händler", "händler", "commerçants", "commerçants", "negoziatori", "negoziatori"⟩,
+  ⟨"StG", "13/3/b/2", "Vermittler", "vermittler", "intermédiaires", "intermédiaires", "mediatori", "mediatori"⟩,
+  ⟨"StG", "14/1/f", "Euroobligationen", "euroobligationen", "euro-obligations", "euro obligations", "euro-obbligazioni", "euro obbligazioni"⟩,
+  ⟨"StG", "31", "ESTV", "estv", "AFC", "afc", "AFC", "afc"⟩,
   ⟨"StGB", "64/1bis", "Zwölfter Titelter", "zwölfter titelter", "titre 12ter", "titre 12ter", "titolo dodicesimoter", "titolo dodicesimoter"⟩,
   ⟨"StGB", "349b/1", "Schengen-Staaten", "schengen staaten", "États Schengen", "états schengen", "Stati Schengen", "stati schengen"⟩,
   ⟨"StGB", "349c/1", "Drittstaat", "drittstaat", "État tiers", "état tiers", "Stato terzo", "stato terzo"⟩,
@@ -591,7 +600,12 @@ def pairs : List Pair := [
   ⟨"VAG", "30e/3/b", "Compliance", "compliance", "compliance", "compliance", "conformità alle norme", "conformità alle norme"⟩,
   ⟨"VAG", "32/1/a", "Schadenregelungsunternehmen", "schadenregelungsunternehmen", "entreprise gestionnaire des sinistres", "entreprise gestionnaire des sinistres", "impresa di gestione dei sinistri", "impresa di gestione dei sinistri"⟩,
   ⟨"VAG", "42/1", "Register", "register", "registre", "registre", "registro", "registro"⟩,
-  ⟨"VAG", "52a/3", "Sanierungsbeauftragte oder Sanierungsbeauftragter", "sanierungsbeauftragte oder sanierungsbeauftragter", "délégué à l’assainissement", "délégué à l’assainissement", "incaricato del risanamento", "incaricato del risanamento"⟩
+  ⟨"VAG", "52a/3", "Sanierungsbeauftragte oder Sanierungsbeauftragter", "sanierungsbeauftragte oder sanierungsbeauftragter", "délégué à l’assainissement", "délégué à l’assainissement", "incaricato del risanamento", "incaricato del risanamento"⟩,
+  ⟨"VStG", "4a/4", "Reserven aus Kapitaleinlagen", "reserven aus kapitaleinlagen", "réserves issues d’apports de capital", "réserves issues d’apports de capital", "riserve da apporti di capitale", "riserve da apporti di capitale"⟩,
+  ⟨"VStG", "5/1bis", "ESTV", "estv", "AFC", "afc", "AFC", "afc"⟩,
+  ⟨"VStG", "5/1/g", "FINMA", "finma", "LB", "lb", "LBCR", "lbcr"⟩,
+  ⟨"VStG", "11/2", "Affidavit", "affidavit", "affidavit", "affidavit", "affidavit", "affidavit"⟩,
+  ⟨"VStG", "35/3", "Verrechnungssteuerämter", "verrechnungssteuerämter", "offices cantonaux de l’impôt anticipé", "offices cantonaux de l’impôt anticipé", "uffici cantonali dell’imposta preventiva", "uffici cantonali dell’imposta preventiva"⟩
 ]
 
 /-- The rendering classes of a German term in one language, without repeats. -/
@@ -599,11 +613,11 @@ def renderings (d : String) (lang : Pair → String) : List String :=
   ((pairs.filter (·.deKey == d)).map lang).eraseDups
 
 /-- German terms rendered in more than one way in French: exactly these. -/
-theorem fr_variants : (pairs.map (·.deKey)).eraseDups.filter (fun d => (renderings d (·.frClass)).length > 1) = ["kmgk", "meldestelle", "holdinggesellschaften", "repurchase und reverse repurchase agreements"] := by
+theorem fr_variants : (pairs.map (·.deKey)).eraseDups.filter (fun d => (renderings d (·.frClass)).length > 1) = ["finma", "kmgk", "meldestelle", "holdinggesellschaften", "repurchase und reverse repurchase agreements"] := by
   decide +kernel
 
 /-- German terms rendered in more than one way in Italian: exactly these. -/
-theorem it_variants : (pairs.map (·.deKey)).eraseDups.filter (fun d => (renderings d (·.itClass)).length > 1) = ["compliance", "bail in bonds", "meldestelle", "securities lending und borrowing"] := by
+theorem it_variants : (pairs.map (·.deKey)).eraseDups.filter (fun d => (renderings d (·.itClass)).length > 1) = ["finma", "compliance", "bail in bonds", "meldestelle", "securities lending und borrowing"] := by
   decide +kernel
 
 end SwissLaw.Gen.TermPairs

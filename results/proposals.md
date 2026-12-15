@@ -30,7 +30,7 @@ To the Federal Chancellery, which publishes the XML on Fedlex: the official PDF 
 - **SR 958.11 FinfraV, Art. 98 Abs. 2** (version of 2025-01-01): FinfraV Art. 98 Abs. 2 (from 2027-01-01 and in force): «Portfolio-kompression» keeps a hyphen inside the word «Portfoliokompression»; the official PDF has the hyphen only at the end of a line, where it reads as the print's own hyphenation, so the XML probably took it over. [`FinfraV-98/2-DE-hyphen-Portfoliokompression`]
 - **SR 958.11 FinfraV, Anhang 2** (version of 2025-01-01): FinfraV Anhang 2 (from 2027-01-01 and in force): «Clearing-mitglieds» keeps a hyphen inside the word «Clearingmitglieds»; the official PDF writes the word whole, so the hyphen came in with the XML. [`FinfraV-Anhang2-DE-hyphen-Clearingmitglieds`]
 
-## Bundesversammlung (34)
+## Bundesversammlung (41)
 
 To the drafting committee of the Federal Assembly (acts of Parliament).
 
@@ -49,6 +49,13 @@ To the drafting committee of the Federal Assembly (acts of Parliament).
 - **SR 311.0 StGB, Art. 349g Abs. 1 Bst. b** (version of 2026-11-01): Art. 349g Abs. 1 Bst. b: the German version cites «Art. 25 und 26», «Art. 25 und 26», the Italian version «art. 17 e 18», «art. 17 e 18». [`StGB-349g/1/b-ITA-citation-25-26-17-18`]
 - **SR 313.0 VStrR, Art. 23 Abs. 1** (version of 2023-09-01): «Artikel 73–83»: the provision cited is repealed. [`VStrR-23/1-ref`]
 - **SR 313.0 VStrR, Art. 31a** (version of 2023-09-01): The Italian version of Art. 31a is structured differently from the German one: 1 missing. [`VStrR-31a-ITA-structure`]
+- **SR 641.10 StG, Art. 4 Abs. 2** (version of 2024-01-01): Art. 4 Abs. 2: the German version cites «Artikel 110», the Italian version «articolo 109». [`StG-4/2-ITA-citation-110-109`]
+- **SR 641.10 StG, Art. 6** (version of 2024-01-01): The French version of Art. 6 is structured differently from the German one: 1/ater missing; 1/m only. [`StG-6-FRA-structure`]
+- **SR 641.10 StG, Art. 6** (version of 2024-01-01): The Italian version of Art. 6 is structured differently from the German one: 1/m only. [`StG-6-ITA-structure`]
+- **SR 641.10 StG, Art. 13** (version of 2024-01-01): The Italian version of Art. 13 is structured differently from the German one: 4 missing; 4/a missing; 4/b missing; 4/c missing; 4/d missing. [`StG-13-ITA-structure`]
+- **SR 641.10 StG, Art. 17a** (version of 2024-01-01): The French version of Art. 17a is structured differently from the German one: 1/c missing. [`StG-17a-FRA-structure`]
+- **SR 641.10 StG, Art. 22** (version of 2024-01-01): Art. 22: Bst. i is followed by Bst. k. Possibly the drafting practice of omitting the letter j; no Bst. j appears, not even as repealed. [`StG-22-numbering-Bst._i_is_followed_by_Bst._k`]
+- **SR 641.10 StG, Art. 46** (version of 2024-01-01): The French version of Art. 46 is structured differently from the German one: 1/c missing. [`StG-46-FRA-structure`]
 - **SR 641.20 MWSTG, Art. 3 Bst. j** (version of 2025-03-31): MWSTG Art. 3 Bst. j (in force) writes «DBG» («… Voraussetzungen erfüllt, welche gemäss Artikel 56 Buchstabe g DBG für die direkte Bundessteuer gelten;»), which the act introduces only in Art. 29 Abs. 2. [`MWSTG-3/j-DE-abbreviation-DBG`]
 - **SR 641.20 MWSTG, Art. 45a** (version of 2025-03-31): MWSTG Art. 45a (in force): «Inland-steuer» keeps a hyphen inside the word «Inlandsteuer»; not compared with the PDF. [`MWSTG-45a-DE-hyphen-Inlandsteuer`]
 - **SR 641.20 MWSTG, Art. 105** (version of 2025-03-31): The Italian version of Art. 105 is structured differently from the German one: 1/d missing; 1/e missing; 1/de only. [`MWSTG-105-ITA-structure`]

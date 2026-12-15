@@ -363,7 +363,10 @@ def cross_citations(acts, parsed, roots, names):
             srm = re.search(r"SR\s+([\d.]+)", m.group(1))
             chunk = text[start:m.start()]
             start = m.end()
-            if not srm:
+            if not srm or re.search(r"\bentspr\w*\s+heute\b", m.group(1)):
+                # «[BS 1 3 …]. Den genannten Bestimmungen entsprechen heute Art. 132 Abs. 2 und 134
+                # der BV vom 18. April 1999 (SR 101).» (VStG): the citation is of the Constitution
+                # of 1874; the SR number only says what corresponds to it today.
                 continue
             sr = srm.group(1).rstrip(".")
             tgt = ours.get(sr)

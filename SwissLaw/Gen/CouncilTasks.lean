@@ -251,13 +251,27 @@ def clauses : List Clause := [
   ⟨"VAG", "46/3", .task, []⟩,
   ⟨"VAG", "67/6", .power, []⟩,
   ⟨"VAG", "75/6", .power, []⟩,
-  ⟨"VAG", "90/4", .power, []⟩
+  ⟨"VAG", "90/4", .power, []⟩,
+  ⟨"VStG", "20/2", .task, []⟩,
+  ⟨"VStG", "34a/1", .power, []⟩,
+  ⟨"VStG", "36a/5", .power, []⟩,
+  ⟨"StG", "22/a", .task, []⟩,
+  ⟨"StG", "32a/5", .power, []⟩,
+  ⟨"StG", "41a/1", .power, []⟩,
+  ⟨"StG", "54", .task, []⟩,
+  ⟨"DBG", "32/4", .task, []⟩,
+  ⟨"DBG", "33/1", .task, []⟩,
+  ⟨"DBG", "37a/6", .task, []⟩,
+  ⟨"DBG", "104/4", .task, []⟩,
+  ⟨"DBG", "112a/6", .power, []⟩,
+  ⟨"DBG", "129/1", .task, []⟩,
+  ⟨"DBG", "199", .task, []⟩
 ]
 
 theorem counts : ((clauses.filter (·.kind = .task)).length, (clauses.filter (·.kind = .power)).length,
-    (clauses.filter (·.namedBy ≠ [])).length) = (170, 57, 108) := by decide +kernel
+    (clauses.filter (·.namedBy ≠ [])).length) = (179, 62, 108) := by decide +kernel
 
 /-- Tasks (not powers) that no Federal Council ordinance of the project names: exactly these. -/
-theorem unnamed_tasks : (clauses.filter (fun c => c.kind = .task ∧ c.namedBy = [])).map (fun c => (c.act, c.site)) = [("GwG", "23/7"), ("FIDLEG", "48/3"), ("FIDLEG", "70/3"), ("KAG", "37/2"), ("KAG", "118i/6"), ("KAG", "118n/3"), ("KAG", "118p/3"), ("KAG", "134"), ("KAG", "152/1"), ("PfG", "38"), ("StGB", "349e/5"), ("StGB", "354/5"), ("StGB", "386/4"), ("StGB", "387/1bis"), ("MWSTG", "4/3"), ("MWSTG", "12/4"), ("MWSTG", "21/2"), ("MWSTG", "21/5"), ("MWSTG", "21/7"), ("MWSTG", "24a/4"), ("MWSTG", "24a/5"), ("MWSTG", "25/5"), ("MWSTG", "37/5"), ("MWSTG", "63/3"), ("MWSTG", "70/4"), ("MWSTG", "76d"), ("MWSTG", "76d/a"), ("MWSTG", "76d/b"), ("MWSTG", "76d/c"), ("MWSTG", "76d/d"), ("MWSTG", "76d/e"), ("MWSTG", "76d/f"), ("MWSTG", "107/3"), ("OR", "59a/3"), ("OR", "253a/3"), ("OR", "331d/7"), ("OR", "331e/7"), ("OR", "331f/2"), ("OR", "406c/2"), ("OR", "621/2"), ("OR", "941/2"), ("OR", "943"), ("OR", "943/1"), ("OR", "943/2"), ("OR", "943/3"), ("OR", "943/4"), ("OR", "943/5"), ("OR", "943/6"), ("OR", "943/7"), ("OR", "943/8"), ("OR", "943/9"), ("OR", "943/10"), ("OR", "943/11"), ("OR", "950/2"), ("OR", "958f/4"), ("OR", "962a/5"), ("OR", "964j/2"), ("OR", "964k/4"), ("OR", "1169"), ("SchKG", "33a/4"), ("SchKG", "34/2"), ("VStrR", "107/1"), ("VAG", "2/4"), ("VAG", "2a/2"), ("VAG", "6/3"), ("VAG", "8/2"), ("VAG", "9b/1"), ("VAG", "10/2"), ("VAG", "11/2"), ("VAG", "14/4"), ("VAG", "16/2"), ("VAG", "20"), ("VAG", "22/2"), ("VAG", "22a/2"), ("VAG", "23/2"), ("VAG", "30f/5"), ("VAG", "31a/2"), ("VAG", "31a/3"), ("VAG", "32/2"), ("VAG", "33/4"), ("VAG", "35/3"), ("VAG", "35/4"), ("VAG", "36/1"), ("VAG", "37/3"), ("VAG", "39f"), ("VAG", "39f/a"), ("VAG", "39f/b"), ("VAG", "39f/c"), ("VAG", "39f/d"), ("VAG", "41/4"), ("VAG", "43/3"), ("VAG", "46/3")] := by decide +kernel
+theorem unnamed_tasks : (clauses.filter (fun c => c.kind = .task ∧ c.namedBy = [])).map (fun c => (c.act, c.site)) = [("GwG", "23/7"), ("FIDLEG", "48/3"), ("FIDLEG", "70/3"), ("KAG", "37/2"), ("KAG", "118i/6"), ("KAG", "118n/3"), ("KAG", "118p/3"), ("KAG", "134"), ("KAG", "152/1"), ("PfG", "38"), ("StGB", "349e/5"), ("StGB", "354/5"), ("StGB", "386/4"), ("StGB", "387/1bis"), ("MWSTG", "4/3"), ("MWSTG", "12/4"), ("MWSTG", "21/2"), ("MWSTG", "21/5"), ("MWSTG", "21/7"), ("MWSTG", "24a/4"), ("MWSTG", "24a/5"), ("MWSTG", "25/5"), ("MWSTG", "37/5"), ("MWSTG", "63/3"), ("MWSTG", "70/4"), ("MWSTG", "76d"), ("MWSTG", "76d/a"), ("MWSTG", "76d/b"), ("MWSTG", "76d/c"), ("MWSTG", "76d/d"), ("MWSTG", "76d/e"), ("MWSTG", "76d/f"), ("MWSTG", "107/3"), ("OR", "59a/3"), ("OR", "253a/3"), ("OR", "331d/7"), ("OR", "331e/7"), ("OR", "331f/2"), ("OR", "406c/2"), ("OR", "621/2"), ("OR", "941/2"), ("OR", "943"), ("OR", "943/1"), ("OR", "943/2"), ("OR", "943/3"), ("OR", "943/4"), ("OR", "943/5"), ("OR", "943/6"), ("OR", "943/7"), ("OR", "943/8"), ("OR", "943/9"), ("OR", "943/10"), ("OR", "943/11"), ("OR", "950/2"), ("OR", "958f/4"), ("OR", "962a/5"), ("OR", "964j/2"), ("OR", "964k/4"), ("OR", "1169"), ("SchKG", "33a/4"), ("SchKG", "34/2"), ("VStrR", "107/1"), ("VAG", "2/4"), ("VAG", "2a/2"), ("VAG", "6/3"), ("VAG", "8/2"), ("VAG", "9b/1"), ("VAG", "10/2"), ("VAG", "11/2"), ("VAG", "14/4"), ("VAG", "16/2"), ("VAG", "20"), ("VAG", "22/2"), ("VAG", "22a/2"), ("VAG", "23/2"), ("VAG", "30f/5"), ("VAG", "31a/2"), ("VAG", "31a/3"), ("VAG", "32/2"), ("VAG", "33/4"), ("VAG", "35/3"), ("VAG", "35/4"), ("VAG", "36/1"), ("VAG", "37/3"), ("VAG", "39f"), ("VAG", "39f/a"), ("VAG", "39f/b"), ("VAG", "39f/c"), ("VAG", "39f/d"), ("VAG", "41/4"), ("VAG", "43/3"), ("VAG", "46/3"), ("VStG", "20/2"), ("StG", "22/a"), ("StG", "54"), ("DBG", "32/4"), ("DBG", "33/1"), ("DBG", "37a/6"), ("DBG", "104/4"), ("DBG", "129/1"), ("DBG", "199")] := by decide +kernel
 
 end SwissLaw.Gen.CouncilTasks

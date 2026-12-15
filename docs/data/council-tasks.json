@@ -1814,5 +1814,117 @@
 "namedBy": "",
 "wholeAct": "",
 "sentence": "Der Bundesrat kann zum Erwerb der beruflichen Qualifikationen für die Personen nach den Artikeln 23, 28 und 44 eine Übergangsfrist vorsehen."
+},
+{
+"act": "VStG",
+"site": "20/2",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat umschreibt die Fälle, in denen das Meldeverfahren zulässig ist."
+},
+{
+"act": "VStG",
+"site": "34a/1",
+"kind": "power",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat kann die elektronische Durchführung von Verfahren nach diesem Gesetz vorschreiben."
+},
+{
+"act": "VStG",
+"site": "36a/5",
+"kind": "power",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat kann Ausführungsbestimmungen erlassen, insbesondere über die Organisation und den Betrieb des Informationssystems, über die Kategorien der zu erfassenden Daten, über die Zugriffs- und Bearbeitungsberechtigung, über die Aufbewahrungsdauer sowie die Archivierung und Vernichtung der Daten."
+},
+{
+"act": "StG",
+"site": "22/a",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "der Bundesrat legt in einer Verordnung die notwendigen Abgrenzungen fest;"
+},
+{
+"act": "StG",
+"site": "32a/5",
+"kind": "power",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat kann Ausführungsbestimmungen erlassen, insbesondere über die Organisation und den Betrieb des Informationssystems, über die Kategorien der zu erfassenden Daten, über die Zugriffs- und Bearbeitungsberechtigung, über die Aufbewahrungsdauer sowie die Archivierung und Vernichtung der Daten."
+},
+{
+"act": "StG",
+"site": "41a/1",
+"kind": "power",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat kann die elektronische Durchführung von Verfahren nach diesem Gesetz vorschreiben."
+},
+{
+"act": "StG",
+"site": "54",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt die für den Vollzug erforderlichen Vorschriften."
+},
+{
+"act": "DBG",
+"site": "32/4",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat regelt diesen Pauschalabzug."
+},
+{
+"act": "DBG",
+"site": "33/1",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "der Bundesrat legt in Zusammenarbeit mit den Kantonen die anerkannten Vorsorgeformen und die Höhe der abzugsfähigen Beiträge fest;"
+},
+{
+"act": "DBG",
+"site": "37a/6",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat regelt die Einzelheiten;"
+},
+{
+"act": "DBG",
+"site": "104/4",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Können die notwendigen Anordnungen von einem Kanton nicht rechtzeitig getroffen werden, so erlässt der Bundesrat vorläufig die erforderlichen Bestimmungen."
+},
+{
+"act": "DBG",
+"site": "112a/6",
+"kind": "power",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat kann Ausführungsbestimmungen erlassen, insbesondere über die Organisation und den Betrieb des Informationssystems, über die Kategorien der zu erfassenden Daten, über die Zugriffs- und Bearbeitungsberechtigung, über die Aufbewahrungsdauer sowie die Archivierung und Vernichtung der Daten."
+},
+{
+"act": "DBG",
+"site": "129/1",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "die Einzelheiten regelt der Bundesrat in einer Verordnung;"
+},
+{
+"act": "DBG",
+"site": "199",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt die Ausführungsbestimmungen."
 }
 ]

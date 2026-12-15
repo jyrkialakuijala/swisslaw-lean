@@ -49,6 +49,8 @@ def cites : List Cite := [
   ⟨"BankG", "3quater/1", .treaty, "Staatsverträgen", "", []⟩,
   ⟨"BankG", "4quinquies/1/c", .treaty, "Staatsvertrag", "", []⟩,
   ⟨"BankV", "12/2bis", .foreign, "ausländischem Recht", "", []⟩,
+  ⟨"DBG", "181/4", .foreign, "ausländischen Rechts", "", []⟩,
+  ⟨"DBG", "6/4", .treaty, "völkerrechtlicher Verträge", "", []⟩,
   ⟨"ERV", "115/3", .standard, "Basler Mindeststandard", "", []⟩,
   ⟨"ERV", "124a/1", .standard, "Financial Stability Board", "", []⟩,
   ⟨"ERV", "127a/4", .foreign, "ausländischer Rechtsordnungen", "", []⟩,
@@ -218,7 +220,7 @@ def cites : List Cite := [
 def count (c : Class) : Nat := (cites.filter (·.cls == c)).length
 
 /-- The citations per class. -/
-theorem counts : (count .euAct, count .euLaw, count .treaty, count .foreign, count .standard) = (5, 15, 33, 48, 84) := by decide +kernel
+theorem counts : (count .euAct, count .euLaw, count .treaty, count .foreign, count .standard) = (5, 15, 34, 49, 84) := by decide +kernel
 
 /-- The treaties resolved to an SR number of the international compilation. -/
 theorem treaties_resolved : (cites.filter (·.sr != "")).map (fun c => (c.act, c.site, c.sr)) = [("FINIG", "17/2", "0.221.371"), ("MWSTV", "149/2", "0.191.01"), ("SchKG", "271/3", "0.275.12"), ("SchKG", "279/5/2", "0.275.12"), ("StGB", "3/3", "0.101"), ("StGB", "355a/2", "0.362.2"), ("StGB", "355b", "0.362.2"), ("StGB", "84/7", "0.191.02")] := by decide +kernel

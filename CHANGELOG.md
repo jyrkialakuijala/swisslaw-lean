@@ -5,6 +5,26 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**Federal taxes: the VStG (SR 642.21), the StG (SR 641.10) and the DBG (SR 642.11) added**
+- **Versions ahead:**
+  - The DBG brings its four versions ahead, so there are two new steps, 1 January 2028 and 1 January 2032.
+  - The VStG's version of 1 January 2027 is built from AS 2026/748 (published 14 December 2026). It extends the issue window of banks' regulatory debt instruments in Art. 5 Abs. 1 Bst. g and i Ziff. 2 to 31 December 2031.
+- **consolidate.py:**
+  - An item quoted with only some of its points (Bst. i: «Einleitungssatz sowie Ziff. 2») is now merged, so Ziff. 1 stays. There is a selftest case for this.
+  - An introductory sentence is replaced alone only if no items are quoted.
+- **Structure:** in DBG Art. 22 Abs. 3 the markup puts Ziff. 2 of Bst. a and c in lists of their own. A point numbered n right after Ziff. n−1 of a letter now continues that letter, so the paths are «3/a/2» and «3/c/2», not «3/2» twice. No other act's structure changed.
+- **Ingress citations:** an ingress footnote saying what the cited provisions «correspond to today» («[BS 1 3 …]. Den genannten Bestimmungen entsprechen heute Art. 132 Abs. 2 und 134 der BV», VStG) marks a citation of the Constitution of 1874. Such a citation is no longer checked against the current BV, which removes three false findings.
+- **Language comparison:**
+  - «8.5 %» (DBG Art. 68, French) is read as 8,5.
+  - Citations and amounts are compared only in articles structured alike in both languages. Where the structure differs, the structure finding reports it (StG Art. 17a, French: «c.» run into Abs. 1).
+- **Records:** one XML typo (StG Art. 3, «–OG»), and one HTML presentation (StG Art. 10).
+- **New findings:**
+  - the Italian StG Art. 4 Abs. 2 cites KAG Art. 109 for the SICAF, which is Art. 110;
+  - StG Art. 22 skips Bst. j;
+  - language structure differences in StG Art. 6, 13, 17a and 46;
+  - two expired transitional deadlines in DBG Art. 207.
+- **sources/:** 9.86 MB, 98.6 % of the 10 MB soft limit.
+
 **Insurance supervision: the VAG (SR 961.01) and the AVO (SR 961.011) added**
 - **The acts:** together 0.5 MB of text.
 - **Two citation readings that adding them made visible:**

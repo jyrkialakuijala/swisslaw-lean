@@ -1,14 +1,14 @@
 {
-  "acts": 49,
-  "articles": 6905,
-  "subdivisions": 23401,
-  "internalCitations": 3705,
-  "externalCitations": 2812,
-  "externalCitationsActIdentified": 2676,
-  "citationsIntoFormalizedActs": 2205,
-  "delegations": 1825,
+  "acts": 52,
+  "articles": 7314,
+  "subdivisions": 24785,
+  "internalCitations": 4059,
+  "externalCitations": 2954,
+  "externalCitationsActIdentified": 2789,
+  "citationsIntoFormalizedActs": 2282,
+  "delegations": 1828,
   "definedTerms": 74,
-  "amendmentEvents": 4217,
+  "amendmentEvents": 4728,
   "coverage": {
     "BV": {
       "modelled": 296,
@@ -205,6 +205,18 @@
     "AVO": {
       "modelled": 0,
       "inForce": 1166
+    },
+    "VStG": {
+      "modelled": 0,
+      "inForce": 289
+    },
+    "StG": {
+      "modelled": 0,
+      "inForce": 253
+    },
+    "DBG": {
+      "modelled": 0,
+      "inForce": 901
     }
   },
   "scrutiny": {
@@ -452,6 +464,21 @@
       "formalized": 0,
       "readForFinding": 0,
       "mechanicalOnly": 1166
+    },
+    "VStG": {
+      "formalized": 0,
+      "readForFinding": 0,
+      "mechanicalOnly": 289
+    },
+    "StG": {
+      "formalized": 0,
+      "readForFinding": 0,
+      "mechanicalOnly": 253
+    },
+    "DBG": {
+      "formalized": 0,
+      "readForFinding": 0,
+      "mechanicalOnly": 901
     }
   },
   "circulars": {
@@ -468,8 +495,10 @@
   },
   "upcoming2027": {
     "date": "2027-01-01",
-    "acts": 10,
-    "built": [],
+    "acts": 12,
+    "built": [
+      "VStG"
+    ],
     "crossNew": 0,
     "circularsNew": 0,
     "formalizedGone": 1,
@@ -500,9 +529,26 @@
       "neither": 27
     }
   },
+  "upcoming2028": {
+    "date": "2028-01-01",
+    "acts": 1,
+    "built": [],
+    "crossNew": 0,
+    "circularsNew": 0,
+    "formalizedGone": 0,
+    "formalizedChanged": 0,
+    "formalizedChangedAhead": 0,
+    "tasks": {
+      "clauses": 202,
+      "namedByOrdinance": 128,
+      "circularOnly": 15,
+      "wholeActOnly": 32,
+      "neither": 27
+    }
+  },
   "upcoming2029": {
     "date": "2029-01-01",
-    "acts": 6,
+    "acts": 7,
     "built": [
       "ERV",
       "FinfraG",
@@ -523,6 +569,23 @@
       "neither": 27
     }
   },
+  "upcoming2032": {
+    "date": "2032-01-01",
+    "acts": 1,
+    "built": [],
+    "crossNew": 0,
+    "circularsNew": 0,
+    "formalizedGone": 0,
+    "formalizedChanged": 0,
+    "formalizedChangedAhead": 0,
+    "tasks": {
+      "clauses": 203,
+      "namedByOrdinance": 129,
+      "circularOnly": 15,
+      "wholeActOnly": 32,
+      "neither": 27
+    }
+  },
   "findings": {
     "proved": {
       "reference": 36,
@@ -532,11 +595,11 @@
       "outdated": 0
     },
     "mechanical": {
-      "reference": 9,
-      "numbering": 27,
+      "reference": 10,
+      "numbering": 33,
       "wording": 152,
       "logic": 0,
-      "outdated": 24
+      "outdated": 26
     },
     "reading": {
       "reference": 2,

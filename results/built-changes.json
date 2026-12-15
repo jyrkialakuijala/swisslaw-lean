@@ -106,6 +106,29 @@
   "ITA": [],
   "DEU": []
  },
+ "VStG@2027-01-01": {
+  "FRA": [
+   "art_5",
+   "art_5/para_1",
+   "art_5/para_1/lbl_g",
+   "art_5/para_1/lbl_i",
+   "art_5/para_1/lbl_i/lbl_2"
+  ],
+  "ITA": [
+   "art_5",
+   "art_5/para_1",
+   "art_5/para_1/lbl_g",
+   "art_5/para_1/lbl_i",
+   "art_5/para_1/lbl_i/lbl_2"
+  ],
+  "DEU": [
+   "art_5",
+   "art_5/para_1",
+   "art_5/para_1/lbl_g",
+   "art_5/para_1/lbl_i",
+   "art_5/para_1/lbl_i/lbl_2"
+  ]
+ },
  "VStrR@2029-01-01": {
   "FRA": [
    "art_31",

@@ -23,6 +23,7 @@ def groups : List Group := [
   ⟨"0db1866471", ["AOV", "BankV", "FIDLEV", "FINIV", "FinfraV"], ["AOV 2/2/d", "BankV 8/1/a/2", "FIDLEV 34/2/b", "FINIV 13/1/a/2", "FinfraV 10/1/a/2"]⟩,
   ⟨"d395c3f50d", ["BankG", "FIDLEG", "FINIG", "FinfraG", "KAG"], ["BankG 49/1", "FIDLEG 90/1", "FIDLEG 91", "FINIG 70", "FINIG 71", "FinfraG 148", "FinfraG 149", "FinfraG 153/1", "KAG 149/1"]⟩,
   ⟨"6017292d70", ["BankG", "FINIG", "FINMAG", "FinfraG", "VAG"], ["BankG 46/1", "BankG 47/1", "FINIG 69/1", "FINMAG 47/1", "FinfraG 147/1", "VAG 87/1"]⟩,
+  ⟨"5d8ad75d76", ["DBG", "MWSTG", "StG", "VStG"], ["DBG 169/4", "MWSTG 93/5", "StG 43/4", "VStG 47/4"]⟩,
   ⟨"4b520a8841", ["FIDLEG", "FinfraG", "StGB", "VAG"], ["FIDLEG 89", "FinfraG 150", "StGB 325ter/1", "VAG 86/1"]⟩,
   ⟨"e4d4c650ce", ["BankG", "FINIG", "FinfraG"], ["BankG 2bis/1/b", "FINIG 4/1/b", "FinfraG 3/1/b"]⟩,
   ⟨"2b2e85628c", ["BankG", "FINIG", "FinfraG"], ["BankG 2bis/2", "FINIG 4/2", "FinfraG 3/2"]⟩,
@@ -39,8 +40,14 @@ def groups : List Group := [
   ⟨"db044a9a31", ["BankV", "FINIV", "FinfraV"], ["BankV 8/1/b/2", "FINIV 13/1/b/2", "FinfraV 10/1/b/2"]⟩,
   ⟨"35d5906a6b", ["BankV", "FINIV", "FinfraV"], ["BankV 8/1/b/3", "FINIV 13/1/b/3", "FinfraV 10/1/b/3"]⟩,
   ⟨"a44bf9b504", ["BankV", "FINIV", "FinfraV"], ["BankV 8/1/b/4", "FINIV 13/1/b/4", "FinfraV 10/1/b/4"]⟩,
+  ⟨"d369e337cf", ["DBG", "StG", "VStG"], ["DBG 112a/1", "StG 32a/1", "VStG 36a/1"]⟩,
+  ⟨"c1ee1c9ba7", ["DBG", "StG", "VStG"], ["DBG 112a/3", "StG 32a/3", "VStG 36a/3"]⟩,
+  ⟨"da3a8a63d9", ["DBG", "StG", "VStG"], ["DBG 112a/6", "StG 32a/5", "VStG 36a/5"]⟩,
   ⟨"fa2067c7bb", ["ERV", "FINIV", "KKV"], ["ERV 32/1/a", "FINIV 30/a", "FINIV 46/a", "FINIV 61/a", "FINIV 70a/4/a", "KKV 23/a"]⟩,
   ⟨"d36fb741e7", ["FINIV", "FinfraG", "FinfraV"], ["FINIV 75/5", "FinfraG 104/5", "FinfraV 37/5"]⟩,
+  ⟨"471592eb00", ["MWSTG", "StG", "VStG"], ["MWSTG 65a/1", "StG 41a/1", "VStG 34a/1"]⟩,
+  ⟨"c2180b541c", ["MWSTG", "StG", "VStG"], ["MWSTG 65a/2", "StG 41a/2", "VStG 34a/2"]⟩,
+  ⟨"3913f744a2", ["PfG", "StG", "VStG"], ["PfG 46/1/c", "StG 46/1/e", "VStG 62/1/g"]⟩,
   ⟨"dbc7921467", ["ABV-FINMA", "FINIG"], ["ABV-FINMA 14/b", "FINIG 59/1/b"]⟩,
   ⟨"22acd10c1d", ["AOV", "GwV"], ["AOV 13/2/a", "GwV 22a/2/a"]⟩,
   ⟨"f021c9ba8c", ["AOV", "GwV"], ["AOV 13/2/b", "GwV 22a/2/b"]⟩,
@@ -83,6 +90,8 @@ def groups : List Group := [
   ⟨"26ce8a8ba0", ["BankV", "OR"], ["BankV 34/3/a", "OR 963/2/1"]⟩,
   ⟨"9e66f96831", ["BankV", "OR"], ["BankV 34/3/b", "OR 963/2/2"]⟩,
   ⟨"0023b29973", ["BankV", "RelV-FINMA"], ["BankV 26/2/h", "RelV-FINMA 4/i"]⟩,
+  ⟨"7155bc19ff", ["DBG", "MWSTG"], ["DBG 166/2", "MWSTG 90/2"]⟩,
+  ⟨"50017f6821", ["DBG", "VStG"], ["DBG 104a/1", "VStG 35a/1"]⟩,
   ⟨"26588804b7", ["DatV-FINMA", "PDV-FINMA"], ["DatV-FINMA 2/2", "PDV-FINMA 2/3"]⟩,
   ⟨"ab680fa422", ["ERV", "FINIV"], ["ERV 32/1/b", "FINIV 61/b"]⟩,
   ⟨"209e98d714", ["ERV", "FINIV-FINMA"], ["ERV 14/2", "FINIV-FINMA 23/2"]⟩,
@@ -133,16 +142,38 @@ def groups : List Group := [
   ⟨"0bc36476ef", ["KreV-FINMA", "LROV-FINMA"], ["KreV-FINMA 2/b", "LROV-FINMA 2/b"]⟩,
   ⟨"8ad015320a", ["KreV-FINMA", "LROV-FINMA"], ["KreV-FINMA 2/c", "LROV-FINMA 2/c"]⟩,
   ⟨"84c187807e", ["KreV-FINMA", "LROV-FINMA"], ["KreV-FINMA 2/d", "LROV-FINMA 2/e"]⟩,
+  ⟨"c981505af7", ["MWSTG", "VStG"], ["MWSTG 65a/3", "VStG 34a/3"]⟩,
+  ⟨"73a529f7fb", ["MWSTG", "VStG"], ["MWSTG 93/1", "VStG 47/1"]⟩,
   ⟨"ca60dded8f", ["OR", "PfG"], ["OR 3 SchlB XIII", "OR 4 SchlB 23.3.1962", "OR 8 SchlB X", "PfG 52/1"]⟩,
   ⟨"829a65a249", ["OffV-FINMA", "RelV-FINMA"], ["OffV-FINMA 2/1/c", "RelV-FINMA 1/1/c"]⟩,
+  ⟨"cf8be1473a", ["StG", "VStG"], ["StG 30/4", "VStG 17/4"]⟩,
+  ⟨"1aa799da8e", ["StG", "VStG"], ["StG 32/1", "VStG 36/1"]⟩,
+  ⟨"93aa5025c3", ["StG", "VStG"], ["StG 32/4", "VStG 36/4"]⟩,
+  ⟨"30a78603d8", ["StG", "VStG"], ["StG 32a/4", "VStG 36a/4"]⟩,
+  ⟨"0855244b1e", ["StG", "VStG"], ["StG 33/1", "VStG 37/1"]⟩,
+  ⟨"90e7064baf", ["StG", "VStG"], ["StG 33/2/b", "VStG 37/2/b"]⟩,
+  ⟨"64ddd02b0d", ["StG", "VStG"], ["StG 35/1/a", "VStG 39/1/a"]⟩,
+  ⟨"98c4ec40c8", ["StG", "VStG"], ["StG 35/1/b", "VStG 39/1/b"]⟩,
+  ⟨"15ffd7b3a7", ["StG", "VStG"], ["StG 35/3", "VStG 39/3"]⟩,
+  ⟨"fe4e5eac83", ["StG", "VStG"], ["StG 37/4", "VStG 40/4"]⟩,
+  ⟨"cb12e5fc2e", ["StG", "VStG"], ["StG 39/1", "VStG 42/1"]⟩,
+  ⟨"cfd23bf3ed", ["StG", "VStG"], ["StG 39/2", "VStG 42/2"]⟩,
+  ⟨"146f3761c3", ["StG", "VStG"], ["StG 39/3", "VStG 42/3"]⟩,
+  ⟨"c4d0dfbb11", ["StG", "VStG"], ["StG 39/4", "VStG 42/4"]⟩,
+  ⟨"f9c5799535", ["StG", "VStG"], ["StG 39/5", "VStG 42/5"]⟩,
+  ⟨"4fb37a90ea", ["StG", "VStG"], ["StG 41/1", "VStG 44/1"]⟩,
+  ⟨"01bece94be", ["StG", "VStG"], ["StG 43/1/b", "VStG 47/1/b"]⟩,
+  ⟨"a97f074cba", ["StG", "VStG"], ["StG 43/3", "VStG 47/3"]⟩,
+  ⟨"a634c98e17", ["StG", "VStG"], ["StG 46/1/d", "VStG 62/1/f"]⟩,
+  ⟨"cc5d6b772e", ["StG", "VStG"], ["StG 50/1", "VStG 67/1"]⟩,
   ⟨"7317a92166", ["StGB", "VStrR"], ["StGB 305/2", "VStrR 17/4"]⟩,
   ⟨"a6f162ded6", ["StGB", "VStrR"], ["StGB 349f/4/b", "VStrR 18b/b"]⟩
 ]
 
-theorem groups_count : groups.length = 118 := by decide +kernel
+theorem groups_count : groups.length = 149 := by decide +kernel
 
 /-- Every group spans two or more acts, and no site stands in two groups. -/
 theorem well_formed : groups.all (fun gr => gr.acts.length ≥ 2) = true ∧
-    ((groups.map (·.sites)).flatten.eraseDups).length = 286 := by decide +kernel
+    ((groups.map (·.sites)).flatten.eraseDups).length = 356 := by decide +kernel
 
 end SwissLaw.Gen.SameText

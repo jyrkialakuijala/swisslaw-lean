@@ -8,6 +8,8 @@ import SwissLaw.Gen.Upcoming2027.GwV_FINMA
 import SwissLaw.Gen.Upcoming2027.FinfraV
 import SwissLaw.Gen.Upcoming2027.FINMA_GebV
 import SwissLaw.Gen.Upcoming2027.MWSTV
+import SwissLaw.Gen.Upcoming2027.VStG
+import SwissLaw.Gen.Upcoming2027.DBG
 import SwissLaw.Gen.Upcoming2027.RVV_FINMA
 import SwissLaw.Gen.Upcoming2027.LiqV_FINMA
 
@@ -26,7 +28,9 @@ open SwissLaw.Fedlex
 def intoBV : List Ref := [
   { site := "MWSTV:38a/1/a", text := "Artikel 63a", art := "63a", path := "", artIdx := 69, subIdx := none },
   { site := "FINMAG:Ingress", text := "Artikel 95 und 98", art := "95", path := "", artIdx := 109, subIdx := none },
-  { site := "FINMAG:Ingress", text := "Artikel 95 und 98", art := "98", path := "", artIdx := 112, subIdx := none }
+  { site := "FINMAG:Ingress", text := "Artikel 95 und 98", art := "98", path := "", artIdx := 112, subIdx := none },
+  { site := "DBG:Ingress", text := "Artikel 128 und 129", art := "128", path := "", artIdx := 155, subIdx := none },
+  { site := "DBG:Ingress", text := "Artikel 128 und 129", art := "129", path := "", artIdx := 156, subIdx := none }
 ]
 
 /-- The ones that will not resolve: exactly these. -/
@@ -421,6 +425,14 @@ def intoBankG : List Ref := [
   { site := "FinfraV:75/2", text := "Artikel 30a", art := "30a", path := "", artIdx := 63, subIdx := none },
   { site := "FINMA-GebV:3/1/asexies", text := "Artikel 1b", art := "1b", path := "", artIdx := 2, subIdx := none },
   { site := "FINMA-GebV:19e", text := "Artikel 1b", art := "1b", path := "", artIdx := 2, subIdx := none },
+  { site := "VStG:5/1/g", text := "Artikeln 11 Absatz 4 und 30b Absatz 6", art := "11", path := "4", artIdx := 33, subIdx := some 6 },
+  { site := "VStG:5/1/g", text := "Artikeln 11 Absatz 4 und 30b Absatz 6", art := "30b", path := "6", artIdx := 64, subIdx := some 11 },
+  { site := "VStG:5/1/i", text := "Artikel 30b Absatz 7 Buchstabe b", art := "30b", path := "7/b", artIdx := 64, subIdx := some 14 },
+  { site := "VStG:5/1/i/1", text := "Artikeln 7 Absatz 1", art := "7", path := "1", artIdx := 28, subIdx := some 0 },
+  { site := "DBG:70/6", text := "Artikel 7 Absatz 1", art := "7", path := "1", artIdx := 28, subIdx := some 0 },
+  { site := "DBG:70/6", text := "Artikeln 11 Absatz 4 oder 30b Absatz 6 oder 7 Buchstabe b", art := "11", path := "4", artIdx := 33, subIdx := some 6 },
+  { site := "DBG:70/6", text := "Artikeln 11 Absatz 4 oder 30b Absatz 6 oder 7 Buchstabe b", art := "30b", path := "6", artIdx := 64, subIdx := some 11 },
+  { site := "DBG:70/6", text := "Artikeln 11 Absatz 4 oder 30b Absatz 6 oder 7 Buchstabe b", art := "30b", path := "7/b", artIdx := 64, subIdx := some 14 },
   { site := "BankV:2:basis", text := "(Art. 1 Abs. 1 BankG)", art := "1", path := "1", artIdx := 0, subIdx := some 0 },
   { site := "BankV:3:basis", text := "(Art. 1 Abs. 2 BankG)", art := "1", path := "2", artIdx := 0, subIdx := some 1 },
   { site := "BankV:3a:basis", text := "(Art. 2bis BankG)", art := "2bis", path := "", artIdx := 5, subIdx := none },
@@ -1418,7 +1430,12 @@ theorem intoFIDLEG_faults : faults SwissLaw.Gen.FIDLEG.act intoFIDLEG = [] := by
 def intoKAG : List Ref := [
   { site := "ERV:4/1/h/2", text := "Artikel 2 Absatz 2 Buchstabe f", art := "2", path := "2/f", artIdx := 1, subIdx := some 13 },
   { site := "FinfraV:104/1/h", text := "Artikel 53", art := "53", path := "", artIdx := 57, subIdx := none },
-  { site := "FINMA-GebV:20/3", text := "Art. 123 Abs. 1", art := "123", path := "1", artIdx := 145, subIdx := some 0 }
+  { site := "FINMA-GebV:20/3", text := "Art. 123 Abs. 1", art := "123", path := "1", artIdx := 145, subIdx := some 0 },
+  { site := "VStG:9/3", text := "Artikel 110", art := "110", path := "", artIdx := 116, subIdx := none },
+  { site := "VStG:26", text := "Art. 10 Abs. 2", art := "10", path := "2", artIdx := 9, subIdx := some 1 },
+  { site := "DBG:49/2", text := "Artikel 58 oder 118a", art := "58", path := "", artIdx := 62, subIdx := none },
+  { site := "DBG:49/2", text := "Artikel 58 oder 118a", art := "118a", path := "", artIdx := 125, subIdx := none },
+  { site := "DBG:49/2", text := "Artikel 110", art := "110", path := "", artIdx := 116, subIdx := none }
 ]
 
 /-- The ones that will not resolve: exactly these. -/
@@ -1872,7 +1889,9 @@ def intoStGB : List Ref := [
   { site := "FINMAG:35/5", text := "Artikeln 70–72", art := "72", path := "", artIdx := 95, subIdx := none },
   { site := "GwV-FINMA:21", text := "Artikel 305bis Ziffer 1bis", art := "305bis", path := "1bis", artIdx := 387, subIdx := some 1 },
   { site := "GwV-FINMA:25a", text := "Artikel 305ter Absatz 2", art := "305ter", path := "2", artIdx := 388, subIdx := some 1 },
-  { site := "GwV-FINMA:74/1/f", text := "Artikel 305ter Absatz 2", art := "305ter", path := "2", artIdx := 388, subIdx := some 1 }
+  { site := "GwV-FINMA:74/1/f", text := "Artikel 305ter Absatz 2", art := "305ter", path := "2", artIdx := 388, subIdx := some 1 },
+  { site := "VStG:62/2", text := "Artikel 285", art := "285", path := "", artIdx := 366, subIdx := none },
+  { site := "DBG:192/3", text := "Artikel 292", art := "292", path := "", artIdx := 373, subIdx := none }
 ]
 
 /-- The ones that will not resolve: exactly these. -/
@@ -2308,6 +2327,17 @@ def intoOR : List Ref := [
   { site := "FINMA-GebV:31/1", text := "Artikel 959b", art := "959b", path := "", artIdx := 1380, subIdx := none },
   { site := "MWSTV:122", text := "Artikel 957–958f", art := "957", path := "", artIdx := 1369, subIdx := none },
   { site := "MWSTV:122", text := "Artikel 957–958f", art := "958f", path := "", artIdx := 1377, subIdx := none },
+  { site := "VStG:4a/1", text := "Artikel 659 oder 783", art := "659", path := "", artIdx := 938, subIdx := none },
+  { site := "VStG:4a/1", text := "Artikel 659 oder 783", art := "783", path := "", artIdx := 1163, subIdx := none },
+  { site := "VStG:4a/2", text := "Artikel 659 oder 783", art := "659", path := "", artIdx := 938, subIdx := none },
+  { site := "VStG:4a/2", text := "Artikel 659 oder 783", art := "783", path := "", artIdx := 1163, subIdx := none },
+  { site := "VStG:5/1septies", text := "Artikeln 653s ff.", art := "653s", path := "", artIdx := 922, subIdx := none },
+  { site := "DBG:20/8", text := "Artikeln 653s ff.", art := "653s", path := "", artIdx := 922, subIdx := none },
+  { site := "DBG:28/1", text := "Artikel 957 Absatz 2", art := "957", path := "2", artIdx := 1369, subIdx := some 3 },
+  { site := "DBG:62/1", text := "Artikel 957 Absatz 2", art := "957", path := "2", artIdx := 1369, subIdx := some 3 },
+  { site := "DBG:125/2/b", text := "Artikel 957 Absatz 2", art := "957", path := "2", artIdx := 1369, subIdx := some 3 },
+  { site := "DBG:126/3", text := "Artikeln 957–958f", art := "957", path := "", artIdx := 1369, subIdx := none },
+  { site := "DBG:126/3", text := "Artikeln 957–958f", art := "958f", path := "", artIdx := 1377, subIdx := none },
   { site := "LiqV-FINMA:55", text := "Artikeln 530, 552 und 594", art := "530", path := "", artIdx := 767, subIdx := none },
   { site := "LiqV-FINMA:55", text := "Artikeln 530, 552 und 594", art := "552", path := "", artIdx := 789, subIdx := none },
   { site := "LiqV-FINMA:55", text := "Artikeln 530, 552 und 594", art := "594", path := "", artIdx := 832, subIdx := none }
@@ -2315,6 +2345,17 @@ def intoOR : List Ref := [
 
 /-- The ones that will not resolve: exactly these. -/
 theorem intoOR_faults : faults SwissLaw.Gen.OR.act intoOR = [] := by decide +kernel
+
+/-- Citations of the SchKG of 2027-01-01 in the acts (only those from an act that changes). -/
+def intoSchKG : List Ref := [
+  { site := "VStG:47/2", text := "Artikel 274", art := "274", path := "", artIdx := 306, subIdx := none },
+  { site := "DBG:167/4", text := "Art. 38 Abs. 2", art := "38", path := "2", artIdx := 42, subIdx := some 1 },
+  { site := "DBG:170/1", text := "Artikel 274", art := "274", path := "", artIdx := 306, subIdx := none },
+  { site := "DBG:170/2", text := "Artikel 278", art := "278", path := "", artIdx := 310, subIdx := none }
+]
+
+/-- The ones that will not resolve: exactly these. -/
+theorem intoSchKG_faults : faults SwissLaw.Gen.SchKG.act intoSchKG = [] := by decide +kernel
 
 /-- Citations of the VStrR of 2027-01-01 in the acts (only those from an act that changes). -/
 def intoVStrR : List Ref := [
@@ -2330,7 +2371,8 @@ theorem intoVStrR_faults : faults SwissLaw.Gen.VStrR.act intoVStrR = [("FINMAG:5
 /-- Citations of the VAG of 2027-01-01 in the acts (only those from an act that changes). -/
 def intoVAG : List Ref := [
   { site := "FINMAG:15/2/c", text := "Artikel 41 Absatz 1", art := "41", path := "1", artIdx := 67, subIdx := some 0 },
-  { site := "FINMA-GebV:26", text := "Artikel 43 Absatz 2", art := "43", path := "2", artIdx := 69, subIdx := some 1 }
+  { site := "FINMA-GebV:26", text := "Artikel 43 Absatz 2", art := "43", path := "2", artIdx := 69, subIdx := some 1 },
+  { site := "DBG:22/3/a", text := "Artikel 36 Absatz 1", art := "36", path := "1", artIdx := 51, subIdx := some 0 }
 ]
 
 /-- The ones that will not resolve: exactly these. -/
@@ -2346,6 +2388,56 @@ def intoAVO : List Ref := [
 
 /-- The ones that will not resolve: exactly these. -/
 theorem intoAVO_faults : faults SwissLaw.Gen.AVO.act intoAVO = [("FinfraV:103/5", "Artikeln 50a–50d", .repealed)] := by decide +kernel
+
+/-- Citations of the VStG of 2027-01-01 in the acts. -/
+def intoVStG : List Ref := [
+  { site := "DBG:20/1/c", text := "Artikel 4a", art := "4a", path := "", artIdx := 4, subIdx := none },
+  { site := "DBG:20/1/c", text := "Art. 12 Abs. 1 und 1bis", art := "12", path := "1", artIdx := 12, subIdx := some 0 },
+  { site := "DBG:20/1/c", text := "Art. 12 Abs. 1 und 1bis", art := "12", path := "1bis", artIdx := 12, subIdx := some 1 }
+]
+
+/-- The ones that will not resolve: exactly these. -/
+theorem intoVStG_faults : faults SwissLaw.Gen.Upcoming2027.VStG.act intoVStG = [] := by decide +kernel
+
+/-- Citations of the DBG of 2027-01-01 in the acts. -/
+def intoDBG : List Ref := [
+  { site := "StGB:305bis/1", text := "Artikel 186", art := "186", path := "", artIdx := 216, subIdx := none },
+  { site := "MWSTG:3/j", text := "Artikel 56 Buchstabe g", art := "56", path := "g", artIdx := 65, subIdx := some 6 },
+  { site := "MWSTG:29/2", text := "Artikel 19 oder 61", art := "19", path := "", artIdx := 24, subIdx := none },
+  { site := "MWSTG:29/2", text := "Artikel 19 oder 61", art := "61", path := "", artIdx := 70, subIdx := none },
+  { site := "MWSTG:38/1/a", text := "Artikel 19 oder 61", art := "19", path := "", artIdx := 24, subIdx := none },
+  { site := "MWSTG:38/1/a", text := "Artikel 19 oder 61", art := "61", path := "", artIdx := 70, subIdx := none },
+  { site := "VStG:5/1/a", text := "Artikel 49 Absatz 1 Buchstabe a", art := "49", path := "1/a", artIdx := 58, subIdx := some 1 },
+  { site := "VStG:5/1/a", text := "Artikel 61", art := "61", path := "", artIdx := 70, subIdx := none },
+  { site := "VStG:5/1/f", text := "Artikel 59 Absatz 1 Buchstabe c", art := "59", path := "1/c", artIdx := 68, subIdx := some 3 },
+  { site := "VStG:5/1quater/a", text := "Artikel 61 Absatz 1 Buchstabe c", art := "61", path := "1/c", artIdx := 70, subIdx := some 3 },
+  { site := "VStG:5/1quater/a", text := "Artikel 61 Absatz 1 Buchstabe d", art := "61", path := "1/d", artIdx := 70, subIdx := some 4 },
+  { site := "VStG:5/1quater/b", text := "Artikel 61 Absatz 1 Buchstabe b und Absatz 3", art := "61", path := "1/b", artIdx := 70, subIdx := some 2 },
+  { site := "VStG:5/1quater/b", text := "Artikel 61 Absatz 1 Buchstabe b und Absatz 3", art := "61", path := "3", artIdx := 70, subIdx := some 6 },
+  { site := "VStG:6/1", text := "Artikel 24 Buchstaben i–iter", art := "24", path := "i", artIdx := 30, subIdx := some 9 },
+  { site := "VStG:6/1", text := "Artikel 24 Buchstaben i–iter", art := "24", path := "iter", artIdx := 30, subIdx := some 11 },
+  { site := "VStG:6/2", text := "Artikel 24 Buchstabe j", art := "24", path := "j", artIdx := 30, subIdx := some 12 },
+  { site := "VStG:12/1", text := "Artikel 24 Buchstaben i–iter", art := "24", path := "i", artIdx := 30, subIdx := some 9 },
+  { site := "VStG:12/1", text := "Artikel 24 Buchstaben i–iter", art := "24", path := "iter", artIdx := 30, subIdx := some 11 },
+  { site := "VStG:12/1", text := "Artikel 24 Buchstabe j", art := "24", path := "j", artIdx := 30, subIdx := some 12 },
+  { site := "VStG:13/1/a", text := "Artikel 24 Buchstaben i–iter", art := "24", path := "i", artIdx := 30, subIdx := some 9 },
+  { site := "VStG:13/1/a", text := "Artikel 24 Buchstaben i–iter", art := "24", path := "iter", artIdx := 30, subIdx := some 11 },
+  { site := "VStG:13/1/a", text := "Artikel 24 Buchstabe j", art := "24", path := "j", artIdx := 30, subIdx := some 12 },
+  { site := "VStG:16/1/c", text := "Artikel 24 Buchstaben i–iter", art := "24", path := "i", artIdx := 30, subIdx := some 9 },
+  { site := "VStG:16/1/c", text := "Artikel 24 Buchstaben i–iter", art := "24", path := "iter", artIdx := 30, subIdx := some 11 },
+  { site := "VStG:16/1/c", text := "Artikel 24 Buchstabe j", art := "24", path := "j", artIdx := 30, subIdx := some 12 },
+  { site := "VStG:20a/1", text := "Artikel 24 Buchstaben i–iter", art := "24", path := "i", artIdx := 30, subIdx := some 9 },
+  { site := "VStG:20a/1", text := "Artikel 24 Buchstaben i–iter", art := "24", path := "iter", artIdx := 30, subIdx := some 11 },
+  { site := "VStG:20a/1", text := "Artikel 24 Buchstabe j", art := "24", path := "j", artIdx := 30, subIdx := some 12 },
+  { site := "VStG:21/1/b", text := "Artikel 24 Buchstaben i–iter", art := "24", path := "i", artIdx := 30, subIdx := some 9 },
+  { site := "VStG:21/1/b", text := "Artikel 24 Buchstaben i–iter", art := "24", path := "iter", artIdx := 30, subIdx := some 11 },
+  { site := "VStG:21/1/b", text := "Artikel 24 Buchstabe j", art := "24", path := "j", artIdx := 30, subIdx := some 12 },
+  { site := "StG:14/1/j", text := "Artikeln 61 Absatz 3 und 64 Absatz 1bis", art := "61", path := "3", artIdx := 70, subIdx := some 6 },
+  { site := "StG:14/1/j", text := "Artikeln 61 Absatz 3 und 64 Absatz 1bis", art := "64", path := "1bis", artIdx := 75, subIdx := some 1 }
+]
+
+/-- The ones that will not resolve: exactly these. -/
+theorem intoDBG_faults : faults SwissLaw.Gen.Upcoming2027.DBG.act intoDBG = [] := by decide +kernel
 
 /-- The provisions of the BankV the hand-written modules formalize, in force before 2027-01-01. -/
 def formalizedBankV : List (String × String) := [("2", "2"), ("2", "3"), ("2", "4"), ("42a", "1/a"), ("42a", "1/b"), ("42a", "3"), ("42b", "1"), ("42b", "2"), ("42c", "2/a"), ("42c", "2/b"), ("42c", "2/c"), ("42c", "2/d"), ("42c", "2/e"), ("42c", "2/f"), ("42c", "3"), ("42c", "4"), ("42d", "2"), ("42f", ""), ("42h", "2"), ("42i", "2"), ("44", "2"), ("3", ""), ("4", "1/a"), ("4", "1/b"), ("4", "1/c"), ("5", "1"), ("5", "2/a"), ("5", "2/b"), ("5", "2/c"), ("5", "2/d"), ("5", "2/e"), ("5", "2/f/1"), ("5", "2/f/2"), ("5", "2/f/3"), ("5", "3/a"), ("5", "3/b"), ("5", "3/c/1"), ("5", "3/c/2"), ("5", "3/d"), ("5", "3/e"), ("5", "3/f"), ("6", "1/a"), ("6", "1/b"), ("6", "2/a"), ("6", "2/b"), ("6", "2/c"), ("6", "4"), ("10", ""), ("11", "1"), ("11", "2"), ("12", "1"), ("12", "4"), ("13", "1"), ("15", "1"), ("16", "1"), ("17", ""), ("42h", "1"), ("6", "2")]

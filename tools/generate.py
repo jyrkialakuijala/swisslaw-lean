@@ -233,6 +233,14 @@ def walk(elem, art, path, intro=""):
                 p = f"{last}/{seg}" if last else seg
             elif seg and c.tag == A + "paragraph" and re.search(r"(?:^|/)K\d+$", path):
                 p = seg      # a numbered paragraph after the last class (Art. 219 Abs. 5)
+            elif seg and seg.isdigit() and int(seg) > 1 and c.tag == A + "item" and art.subs:
+                # «2.» of a letter's points marked up in a list of its own after the letter (DBG
+                # Art. 22 Abs. 3 Bst. a and c): it continues the letter, not the paragraph.
+                prev = str(int(seg) - 1)
+                m = re.fullmatch(re.escape(path) + r"/([a-z]+)/" + prev if path else r"([a-z]+)/" + prev,
+                                 art.subs[-1][0])
+                if m and (f"{path}/{prev}" if path else prev) not in {q for q, _ in art.subs}:
+                    p = f"{path}/{m.group(1)}/{seg}" if path else f"{m.group(1)}/{seg}"
             words = body_text(c, skip_struct=True)
             full = body_text(c, skip_struct=False)
             several = expand_label(c) if seg is not None and full in REPEALED else None

@@ -1,5 +1,15 @@
 act,version,scale,boundary,verdict,bands
 BankG,2026-10-01,1a,100000000,ok,1a/a: mehr als 100 Millionen Franken | 1a/b: bis zu 100 Millionen Franken
+DBG,2027-01-01,92,200,ok,92/2: bis 200 Franken | 92/2: von 201 bis 1000 Franken | 92/2: von 1001 bis 3000 Franken | 92/2: über 3000 Franken
+DBG,2027-01-01,92,201,ok,92/2: bis 200 Franken | 92/2: von 201 bis 1000 Franken | 92/2: von 1001 bis 3000 Franken | 92/2: über 3000 Franken
+DBG,2027-01-01,92,1000,ok,92/2: bis 200 Franken | 92/2: von 201 bis 1000 Franken | 92/2: von 1001 bis 3000 Franken | 92/2: über 3000 Franken
+DBG,2027-01-01,92,1001,ok,92/2: bis 200 Franken | 92/2: von 201 bis 1000 Franken | 92/2: von 1001 bis 3000 Franken | 92/2: über 3000 Franken
+DBG,2027-01-01,92,3000,ok,92/2: bis 200 Franken | 92/2: von 201 bis 1000 Franken | 92/2: von 1001 bis 3000 Franken | 92/2: über 3000 Franken
+DBG,2026-09-02,92,200,ok,92/2: bis 200 Franken | 92/2: von 201 bis 1000 Franken | 92/2: von 1001 bis 3000 Franken | 92/2: über 3000 Franken
+DBG,2026-09-02,92,201,ok,92/2: bis 200 Franken | 92/2: von 201 bis 1000 Franken | 92/2: von 1001 bis 3000 Franken | 92/2: über 3000 Franken
+DBG,2026-09-02,92,1000,ok,92/2: bis 200 Franken | 92/2: von 201 bis 1000 Franken | 92/2: von 1001 bis 3000 Franken | 92/2: über 3000 Franken
+DBG,2026-09-02,92,1001,ok,92/2: bis 200 Franken | 92/2: von 201 bis 1000 Franken | 92/2: von 1001 bis 3000 Franken | 92/2: über 3000 Franken
+DBG,2026-09-02,92,3000,ok,92/2: bis 200 Franken | 92/2: von 201 bis 1000 Franken | 92/2: von 1001 bis 3000 Franken | 92/2: über 3000 Franken
 ERV,2027-01-01,92d,1250000000,ok,"92d/1: über 1,25 Milliarden Franken | 92d/3: über 1,25 Milliarden Franken | 92d/4: höchstens 1,25 Milliarden Franken"
 ERV,2025-01-24,92d,1250000000,ok,"92d/1: über 1,25 Milliarden Franken | 92d/3: über 1,25 Milliarden Franken | 92d/4: höchstens 1,25 Milliarden Franken"
 FINMA-GebV,2027-01-01,19a/1/a,25000000,ok,19a/1/a/1: über 50 Millionen Franken | 19a/1/a/2: von 25–50 Millionen Franken | 19a/1/a/3: weniger als 25 Millionen Franken

@@ -6,6 +6,7 @@ import SwissLaw.Gen.FinfraG
 import SwissLaw.Gen.LiqV
 import SwissLaw.Gen.PfG
 import SwissLaw.Gen.VAG
+import SwissLaw.Gen.VStG
 
 /-!
 # Proposed law: consultation drafts, not adopted
@@ -240,6 +241,7 @@ def inForceAct : String → Option Fedlex.Act
   | "LiqV" => some SwissLaw.Gen.LiqV.act
   | "PfG" => some SwissLaw.Gen.PfG.act
   | "VAG" => some SwissLaw.Gen.VAG.act
+  | "VStG" => some SwissLaw.Gen.VStG.act
   | _ => none
 
 /-- No step is adopted law. -/

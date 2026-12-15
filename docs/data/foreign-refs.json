@@ -1,7 +1,7 @@
 {
  "classes": {
-  "foreign": 48,
-  "treaty": 33,
+  "foreign": 49,
+  "treaty": 34,
   "standard": 84,
   "euLaw": 15,
   "euAct": 5
@@ -14,6 +14,7 @@
   "BV": 6,
   "BankG": 3,
   "BankV": 1,
+  "DBG": 2,
   "ERV": 23,
   "FIDLEG": 1,
   "FIDLEV": 14,
@@ -205,6 +206,22 @@
    "site": "12/2bis",
    "class": "foreign",
    "text": "ausländischem Recht",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "DBG",
+   "site": "181/4",
+   "class": "foreign",
+   "text": "ausländischen Rechts",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "DBG",
+   "site": "6/4",
+   "class": "treaty",
+   "text": "völkerrechtlicher Verträge",
    "sr": "",
    "domestic": ""
   },

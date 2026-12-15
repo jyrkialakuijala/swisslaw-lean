@@ -202,12 +202,12 @@ DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Swiss financial-market law: step of 2027-01-01
 DESCRIPTION:Changed: FINMAG\, BankV\, ERV\, LiqV\, GwV-FINMA\, FinfraV\, FI
- NMA-GebV\, MWSTV. New: RVV-FINMA (Verordnung der FINMA vom 8. Mai 2026 üb
- er die Risikoverteilung der Banken und Wertpapierhäuser (RVV-FINMA))\, Li
- qV-FINMA (Verordnung der FINMA vom 24. Juni 2026 über die Liquidität der
-  Banken und Wertpapierhäuser (LiqV-FINMA)). Circulars repealed: FINMA-RS 
- 2013/07 (by the RVV-FINMA)\, FINMA-RS 2019/01 (by the RVV-FINMA)\, FINMA-R
- S 2015/02 (by the LiqV-FINMA). See docs/views.html#upcoming.
+ NMA-GebV\, MWSTV\, VStG\, DBG. New: RVV-FINMA (Verordnung der FINMA vom 8.
+  Mai 2026 über die Risikoverteilung der Banken und Wertpapierhäuser (RVV
+ -FINMA))\, LiqV-FINMA (Verordnung der FINMA vom 24. Juni 2026 über die Li
+ quidität der Banken und Wertpapierhäuser (LiqV-FINMA)). Circulars repeal
+ ed: FINMA-RS 2013/07 (by the RVV-FINMA)\, FINMA-RS 2019/01 (by the RVV-FIN
+ MA)\, FINMA-RS 2015/02 (by the LiqV-FINMA). See docs/views.html#upcoming.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -278,13 +278,31 @@ DESCRIPTION:Circular\; FINMA-RS 2019/02. From FINMA's overview of 2026-09-0
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:step-2028-01-01@swisslaw-lean
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:Swiss financial-market law: step of 2028-01-01
+DESCRIPTION:Changed: DBG. See docs/views.html#upcoming.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:step-2029-01-01@swisslaw-lean
 DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20290101
 DTEND;VALUE=DATE:20290102
 SUMMARY:Swiss financial-market law: step of 2029-01-01
-DESCRIPTION:Changed: BV\, ERV\, FinfraG\, OR\, SchKG\, VStrR. See docs/view
- s.html#upcoming.
+DESCRIPTION:Changed: BV\, ERV\, FinfraG\, OR\, SchKG\, VStrR\, DBG. See doc
+ s/views.html#upcoming.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:step-2032-01-01@swisslaw-lean
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20320101
+DTEND;VALUE=DATE:20320102
+SUMMARY:Swiss financial-market law: step of 2032-01-01
+DESCRIPTION:Changed: DBG. See docs/views.html#upcoming.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

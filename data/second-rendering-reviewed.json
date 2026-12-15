@@ -14,5 +14,7 @@
  "KKV article 108a": "The XML of Fedlex has no space here; Fedlex's HTML of the same version has one. The text keeps the XML: a typo in the XML.",
  "KKV article 126d": "The XML of Fedlex has no space here; Fedlex's HTML of the same version has one. The text keeps the XML: a typo in the XML.",
  "OR article 928b": "The XML of Fedlex has no space here («Der Bundist»); Fedlex's HTML of the same version has one. The text keeps the XML: a typo in the XML.",
- "AVO article 216": "Fedlex's HTML prints the repealed range «7–9…» without a space; the XML has the number «7–9» and the content «…» apart, as for every other repealed paragraph. Presentation of the HTML."
+ "AVO article 216": "Fedlex's HTML prints the repealed range «7–9…» without a space; the XML has the number «7–9» and the content «…» apart, as for every other repealed paragraph. Presentation of the HTML.",
+ "StG article 3": "The XML of Fedlex has no space here («vom 16. Dez. 1943 –OG»); Fedlex's HTML of the same version has one. The text keeps the XML: a typo in the XML.",
+ "StG article 10": "As AVO Art. 216: Fedlex's HTML prints the repealed paragraphs «3 und 4…» without a space; the XML has the number and the content «…» apart. Presentation of the HTML."
 }

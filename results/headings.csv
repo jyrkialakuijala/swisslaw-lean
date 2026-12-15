@@ -3617,3 +3617,201 @@ AVO,216c,Übergangsbestimmung zur Änderung vom 2. Juni 2023,Disposition transit
 AVO,216d,Übergangsbestimmung zur Änderung vom 14. August 2024,Disposition transitoire relative à la modification du 14 août 2024,Disposizione transitoria della modifica del 14 agosto 2024
 AVO,217,Aufhebung bisherigen Rechts,Abrogation du droit en vigueur,Diritto previgente: abrogazione
 AVO,218,Inkrafttreten,Entrée en vigueur,Entrata in vigore
+StG,5,Beteiligungsrechte,Droits de participation,Diritti di partecipazione
+StG,6,Ausnahmen,Exceptions,Eccezioni
+StG,8,Beteiligungsrechte,Droits de participation,Diritti di partecipazione
+StG,9,Besondere Fälle,Cas spéciaux,Casi speciali
+StG,13,Regel,Règle,Norma
+StG,14,Ausnahmen,Exceptions,Eccezioni
+StG,16,Regel,Règle,Norma
+StG,17,Regel,Règle,Norma
+StG,17a,Von der Abgabe befreite Anleger,Investisseurs exonérés,Investitori esentati
+StG,18,Emissionsgeschäfte,Opérations d’émission,Operazioni d’emissione
+StG,19,Geschäfte mit ausländischen Banken und Börsenagenten,Opérations conclues avec des banques ou des agents de change étrangers,Negozi conclusi con banche o agenti di borsa stranieri
+StG,19a,Zum Zweck der Steuersicherung zwischengeschaltete Organisationen,Organismes servant d’intermédiaires à des fins de garantie de l’impôt,Organizzazioni interposte ai fini della garanzia dell’imposta
+StG,21,Regel,Règle,Norma
+StG,22,Ausnahmen,Exceptions,Eccezioni
+StG,34,Anmeldung als Abgabepflichtiger; Selbstveranlagung,Inscription comme contribuable; taxation par le contribuable lui‑même,Iscrizione come contribuente; autoaccertamento
+StG,35,Auskunft des Abgabepflichtigen,Renseignements du contribuable,Informazioni del contribuente
+StG,36,Auskunft Dritter,Renseignements de tiers,Informazioni di terzi
+StG,37,Überprüfung,Contrôle,Verifica
+StG,39,…,…,…
+StG,42,Betreibung,Poursuite,Esecuzione
+StG,43,Sicherstellung,Sûretés,Garanzie
+DBG,1,Gegenstand des Gesetzes,Objet de la loi,Oggetto della legge
+DBG,2,Steuererhebung,Perception de l’impôt,Riscossione dell’imposta
+DBG,4,"Geschäftsbetriebe, Betriebsstätten und Grundstücke","Entreprises, établissements stables et immeubles","Imprese, stabilimenti d’impresa e fondi"
+DBG,5,Andere steuerbare Werte,Autres éléments imposables,Altri elementi imponibili
+DBG,9,Ehegatten; eingetragene Partnerinnen oder Partner; Kinder unter elterlicher Sorge,Époux; partenaires enregistrés; enfants sous autorité parentale,Coniugi; partner registrati; figli sotto l’autorità parentale
+DBG,10,"Erbengemeinschaften, Gesellschaften und kollektive Kapitalanlagen","Hoiries, sociétés de personnes et placements collectifs de capitaux","Comunioni ereditarie, società e investimenti collettivi di capitale"
+DBG,11,Ausländische Handelsgesellschaften und andere ausländische Personengesamtheiten ohne juristische Persönlichkeit,Sociétés commerciales étrangères et autres communautés étrangères de personnes sans personnalité juridique,Società commerciali estere e altre comunità di persone senza personalità giuridica
+DBG,12,Steuernachfolge,Succession fiscale,Successione fiscale
+DBG,13,Haftung und Mithaftung für die Steuer,Responsabilité et responsabilité solidaire,Responsabilità e responsabilità solidale
+DBG,14,Besteuerung nach dem Aufwand,Imposition d’après la dépense,Imposizione secondo il dispendio
+DBG,17,Grundsatz,Principe,Principio
+DBG,17a,Mitarbeiterbeteiligungen,Participations de collaborateur,Partecipazioni di collaboratore
+DBG,17b,Einkünfte aus echten Mitarbeiterbeteiligungen,Revenus provenant de participations de collaborateur proprement dites,Proventi di partecipazioni vere e proprie di collaboratore
+DBG,17c,Einkünfte aus unechten Mitarbeiterbeteiligungen,Revenus provenant de participations de collaborateur improprement dites,Proventi di partecipazioni improprie di collaboratore
+DBG,17d,Anteilsmässige Besteuerung,Imposition proportionnelle,Imposizione proporzionale
+DBG,18,Grundsatz,Principe,Principio
+DBG,18a,Aufschubstatbestände,Faits justifiant un différé,Fattispecie che giustificano un differimento
+DBG,18b,Teilbesteuerung der Einkünfte aus Beteiligungen des Geschäftsvermögens,Imposition partielle des revenus produits par les participations de la fortune commerciale,Imposizione parziale dei proventi da partecipazioni della sostanza commerciale
+DBG,19,Umstrukturierungen,Restructurations,Ristrutturazioni
+DBG,20,Grundsatz,Principe,Principio
+DBG,20a,Besondere Fälle,Cas particuliers,Casi speciali
+DBG,27,Allgemeines,En général,In generale
+DBG,28,Abschreibungen,Amortissements,Ammortamenti
+DBG,29,Rückstellungen,Provisions,Accantonamenti
+DBG,30,Ersatzbeschaffungen,Remploi,Sostituzione di beni
+DBG,31,Verluste,Déduction des pertes,Perdite
+DBG,33,Schuldzinsen und andere Abzüge,Intérêts passifs et autres réductions,Interessi su debiti e altre deduzioni
+DBG,33a,Freiwillige Leistungen,Dons,Prestazioni volontarie
+DBG,37,Kapitalabfindungen für wiederkehrende Leistungen,Versements de capitaux remplaçant des prestations périodiques,Liquidazioni in capitale per prestazioni ricorrenti
+DBG,37a,Vereinfachtes Abrechnungsverfahren,Procédure simplifiée,Procedura di conteggio semplificata
+DBG,37b,Liquidationsgewinne,Bénéfices de liquidation,Utili di liquidazione
+DBG,38,Kapitalleistungen aus Vorsorge,Prestations en capital provenant de la prévoyance,Prestazioni in capitale provenienti dalla previdenza
+DBG,40,Steuerperiode,Période fiscale,Periodo fiscale
+DBG,41,Bemessung des Einkommens,Détermination du revenu,Determinazione del reddito
+DBG,42,Veranlagung bei Begründung und Auflösung der Ehe,Taxation en cas de mariage et en cas de dissolution du mariage,Tassazione in caso di matrimonio o scioglimento del matrimonio
+DBG,50,Persönliche Zugehörigkeit,Rattachement personnel,Appartenenza personale
+DBG,51,Wirtschaftliche Zugehörigkeit,Rattachement économique,Appartenenza economica
+DBG,52,Umfang der Steuerpflicht,Étendue de l’assujettissement,Estensione dell’assoggettamento
+DBG,58,Allgemeines,En général,In generale
+DBG,59,Geschäftsmässig begründeter Aufwand,Charges justifiées par l’usage commercial,Oneri giustificati dall’uso commerciale
+DBG,60,Erfolgsneutrale Vorgänge,Éléments sans influence sur le résultat,Operazioni senza influenza sul risultato
+DBG,61,Umstrukturierungen,Restructurations,Ristrutturazioni
+DBG,61a,Aufdeckung stiller Reserven bei Beginn der Steuerpflicht,Déclaration de réserves latentes au début de l’assujettissement,Dichiarazione di riserve occulte all’inizio dell’assoggettamento
+DBG,61b,Besteuerung stiller Reserven am Ende der Steuerpflicht,Imposition de réserves latentes à la fin de l’assujettissement,Imposizione di riserve occulte alla fine dell’assoggettamento
+DBG,62,Abschreibungen,Amortissements,Ammortamenti
+DBG,63,Rückstellungen,Provisions,Accantonamenti
+DBG,64,Ersatzbeschaffungen,Remploi,Sostituzione di beni
+DBG,65,Zinsen auf verdecktem Eigenkapital,Intérêts sur le capital propre dissimulé,Interessi sul capitale proprio occulto
+DBG,66,"Gewinne von Vereinen, Stiftungen und kollektiven Kapitalanlagen","Associations, fondations et placements collectifs de capitaux","Utili di associazioni, fondazioni e investimenti collettivi di capitale"
+DBG,66a,Gewinne von juristischen Personen mit ideellen Zwecken,Personnes morales poursuivant des buts idéaux,Utili di persone giuridiche con scopi ideali
+DBG,67,Verluste,Déduction des pertes,Deduzione delle perdite
+DBG,69,Ermässigung,Réduction,Riduzione
+DBG,70,Nettoertrag aus Beteiligungen,Rendement net des participations,Ricavo netto da partecipazioni
+DBG,79,Steuerperiode,Période fiscale,Periodo fiscale
+DBG,80,Bemessung des Reingewinns,Calcul du bénéfice net,Calcolo dell’utile netto
+DBG,82,Steuersätze,Taux d’imposition,Aliquota d’imposta
+DBG,83,Der Quellensteuer unterworfene Arbeitnehmer,Travailleurs soumis à l’impôt à la source,Lavoratori assoggettati all’imposta alla fonte
+DBG,84,Steuerbare Leistungen,Prestations imposables,Prestazioni imponibili
+DBG,85,Quellensteuerabzug,Retenue de l’impôt à la source,Ritenuta d’imposta alla fonte
+DBG,88,Pflichten des Schuldners der steuerbaren Leistung,Collaboration du débiteur de la prestation imposable,Collaborazione del debitore della prestazione imponibile
+DBG,89,Obligatorische nachträgliche ordentliche Veranlagung,Taxation ordinaire ultérieure obligatoire,Tassazione ordinaria ulteriore obbligatoria
+DBG,89a,Nachträgliche ordentliche Veranlagung auf Antrag,Taxation ordinaire ultérieure sur demande,Tassazione ordinaria ulteriore su richiesta
+DBG,91,Der Quellensteuer unterworfene Arbeitnehmer,Travailleurs soumis à l’impôt à la source,Lavoratori assoggettati all’imposta alla fonte
+DBG,92,"Künstler, Sportler und Referenten","Artistes, sportifs et conférenciers","Artisti, sportivi e conferenzieri"
+DBG,93,Verwaltungsräte,Administrateurs,Amministratori
+DBG,94,Hypothekargläubiger,Créanciers hypothécaires,Creditori ipotecari
+DBG,95,Empfänger von Vorsorgeleistungen aus öffentlich-rechtlichem Arbeitsverhältnis,Bénéficiaires de prestations de prévoyance découlant de rapports de travail de droit public,Beneficiari di prestazioni previdenziali dell’impiego pubblico
+DBG,96,Empfänger von privatrechtlichen Vorsorgeleistungen,Bénéficiaires de prestations provenant d’institutions de prévoyance de droit privé,Beneficiari di prestazioni previdenziali di diritto privato
+DBG,97a,Empfänger von Mitarbeiterbeteiligungen,Bénéficiaires de participations de collaborateur,Beneficiari delle partecipazioni di collaboratore
+DBG,99,Abgegoltene Steuer,Impôt pris en considération,Imposta considerata
+DBG,99a,Nachträgliche ordentliche Veranlagung auf Antrag,Taxation ordinaire ultérieure sur demande,Tassazione ordinaria ulteriore su richiesta
+DBG,99b,Nachträgliche ordentliche Veranlagung von Amtes wegen,Taxation ordinaire ultérieure d’office,Tassazione ordinaria ulteriore d’ufficio
+DBG,100,Pflichten des Schuldners der steuerbaren Leistung,Collaboration du débiteur des prestations imposables,Obblighi del debitore della prestazione imponibile
+DBG,102,Organisation,Organisation,Organizzazione
+DBG,103,Aufsicht,Surveillance,Vigilanza
+DBG,104,Organisation,Organisation,Organizzazione
+DBG,104a,Elektronische Verfahren,Procédures électroniques,Procedure elettroniche
+DBG,104b,Aufsicht,Surveillance,Vigilanza
+DBG,105,Bei persönlicher Zugehörigkeit,Rattachement personnel,Appartenenza personale
+DBG,106,Bei wirtschaftlicher Zugehörigkeit,Rattachement économique,Appartenenza economica
+DBG,107,Bei Quellensteuern,Impôts à la source,Imposta alla fonte
+DBG,108,Bei ungewisser oder streitiger Zuständigkeit,Décision en cas de for incertain ou litigieux,Decisione in caso di dubbio
+DBG,109,Ausstand,Récusation,Ricusazione
+DBG,110,Geheimhaltungspflicht,Secret fiscal,Obbligo del segreto
+DBG,111,Amtshilfe unter Steuerbehörden,Collaboration entre autorités fiscales,Assistenza tra autorità fiscali
+DBG,112,Amtshilfe anderer Behörden,Collaboration d’autres autorités,Assistenza di altre autorità
+DBG,112a,Datenbearbeitung,Traitement des données,Trattamento dei dati
+DBG,114,Akteneinsicht,Consultation du dossier,Esame degli atti
+DBG,115,Beweisabnahme,Offre de preuves,Ammissione delle prove
+DBG,116,Eröffnung,Notification,Notificazione
+DBG,117,Vertragliche Vertretung,Représentation contractuelle,Rappresentanza contrattuale
+DBG,120,Veranlagungsverjährung,Prescription du droit de taxer,Prescrizione del diritto di tassare
+DBG,121,Bezugsverjährung,Prescription du droit de percevoir l’impôt,Prescrizione del diritto di riscossione
+DBG,124,Steuererklärung,Déclaration d’impôt,Dichiarazione d’imposta
+DBG,125,Beilagen zur Steuererklärung,Annexes,Allegati
+DBG,126,Weitere Mitwirkungspflichten,Collaboration ultérieure,Altra collaborazione
+DBG,126a,Notwendige Vertretung,Obligation d’être représenté,Rappresentanza obbligatoria
+DBG,130,Durchführung,Exécution,Esecuzione
+DBG,131,Eröffnung,Notification,Notificazione
+DBG,132,Voraussetzungen,Conditions,Presupposti
+DBG,133,Fristen,Délais,Termini
+DBG,134,Befugnisse der Steuerbehörden,Compétences des autorités fiscales,Attribuzioni delle autorità fiscali
+DBG,135,Entscheid,Décision,Decisione
+DBG,136,Verfahrenspflichten,Obligations de procédure,Obblighi procedurali
+DBG,136a,Notwendige Vertretung,Obligation d’être représenté,Rappresentanza obbligatoria
+DBG,137,Verfügung,Décision,Decisione
+DBG,138,Nachforderung und Rückerstattung,Paiement complémentaire et restitution d’impôt,Pagamento degli arretrati e restituzione
+DBG,139,Rechtsmittel,Voies de droit,Rimedi giuridici
+DBG,140,Voraussetzungen für die Beschwerde des Steuerpflichtigen,Conditions à remplir par le contribuable,Ricorso del contribuente: condizioni
+DBG,141,Voraussetzungen für die Beschwerde der Aufsichtsbehörden,Conditions à remplir par l’autorité de surveillance,Ricorso dell’autorità di vigilanza: condizioni
+DBG,142,Verfahren,Procédure,Procedura
+DBG,143,Entscheid,Décision,Decisione
+DBG,144,Kosten,Frais,Spese
+DBG,147,Gründe,Motifs,Motivi
+DBG,148,Frist,Délai,Termine
+DBG,149,Verfahren und Entscheid,Procédure et décision,Procedura e decisione
+DBG,151,Ordentliche Nachsteuer,Rappel d’impôt ordinaire,Ricupero ordinario d’imposta
+DBG,152,Verwirkung,Péremption,Perenzione
+DBG,153,Verfahren,Procédure,Procedura
+DBG,153a,Vereinfachte Nachbesteuerung von Erben,Rappel d’impôt simplifié pour les héritiers,Procedura semplificata di ricupero d’imposta per gli eredi
+DBG,156,Sicherung der Inventaraufnahme,Mesures conservatoires,Provvedimenti conservativi
+DBG,157,Mitwirkungspflichten,Obligation de collaborer,Obbligo di collaborare
+DBG,158,Auskunfts- und Bescheinigungspflicht,Obligation de renseigner et de délivrer des attestations,Obbligo d’informare e di rilasciare attestazioni
+DBG,162,Provisorischer und definitiver Bezug,Perception provisoire et perception définitive,Riscossione provvisoria e riscossione definitiva
+DBG,163,Zahlung,Paiement,Pagamento
+DBG,164,Verzugszins,Intérêt moratoire,Interesse di mora
+DBG,165,Zwangsvollstreckung,Exécution forcée,Esecuzione forzata
+DBG,166,Zahlungserleichterungen,Facilités de paiement,Facilitazioni di pagamento
+DBG,167,Voraussetzungen,Conditions,Condizioni
+DBG,167a,Ablehnungsgründe,Motifs de refus,Motivi di diniego
+DBG,167b,Erlassbehörde,Autorité de remise,Autorità di condono
+DBG,167c,Inhalt des Erlassgesuchs,Contenu de la demande en remise,Contenuto della domanda di condono
+DBG,167d,Verfahrensrechte und Verfahrenspflichten der gesuchstellenden Person,Droits et obligations de procédure du requérant,Diritti e obblighi procedurali del richiedente
+DBG,167e,Untersuchungsmittel der Erlassbehörde,Moyens d’enquête de l’autorité de remise,Mezzi d’indagine dell’autorità di condono
+DBG,167f,Ausführungsbestimmungen,Dispositions d’exécution,Disposizioni d’esecuzione
+DBG,167g,Rechtsmittelverfahren,Voies de droit,Rimedi giuridici
+DBG,169,Sicherstellung,Sûretés,Costituzione
+DBG,170,Arrest,Séquestre,Sequestro
+DBG,171,Löschung im Handelsregister,Radiation du registre du commerce,Cancellazione dal registro di commercio
+DBG,172,Eintrag im Grundbuch,Inscription au registre foncier,Iscrizione nel registro fondiario
+DBG,173,Sicherstellung der für die Vermittlungstätigkeit an Grundstücken geschuldeten Steuern,Sûretés au titre des impôts dus en cas d’activité d’intermédiaire dans le commerce d’immeubles,Costituzione di garanzie per l’imposta dovuta in caso di mediazione di fondi
+DBG,175,Vollendete Steuerhinterziehung,Soustraction consommée,Sottrazione consumata
+DBG,176,Versuchte Steuerhinterziehung,Tentative de soustraction,Tentativo di sottrazione
+DBG,177,"Anstiftung, Gehilfenschaft, Mitwirkung","Instigation, complicité, participation","Istigazione, complicità, concorso"
+DBG,178,Verheimlichung oder Beiseiteschaffung von Nachlasswerten im Inventarverfahren,Dissimulation ou distraction de biens successoraux dans la procédure d’inventaire,Dissimulazione o distrazione di valori successori nella procedura d’inventario
+DBG,180,Steuerhinterziehung von Ehegatten,Responsabilité des époux en cas de soustraction,Responsabilità dei coniugi in caso di sottrazione
+DBG,181,Allgemeines,En général,In generale
+DBG,181a,Selbstanzeige,Dénonciation spontanée,Autodenuncia
+DBG,182,Allgemeines,En général,In generale
+DBG,183,Bei Steuerhinterziehungen,En cas de soustraction d’impôt,In caso di sottrazione d’imposta
+DBG,186,Steuerbetrug,Usage de faux,Frode fiscale
+DBG,187,Veruntreuung von Quellensteuern,Détournement de l’impôt à la source,Appropriazione indebita d’imposte alla fonte
+DBG,188,Verfahren,Procédure,Procedura
+DBG,189,Verjährung der Strafverfolgung,Prescription de la poursuite pénale,Prescrizione dell’azione penale
+DBG,190,Voraussetzungen,Conditions,Presupposti
+DBG,191,"Verfahren gegen Täter, Gehilfen und Anstifter","Procédure contre les auteurs, complices et instigateurs","Procedura contro gli autori, i complici e gli istigatori"
+DBG,192,Untersuchungsmassnahmen gegen am Verfahren nicht beteiligte Dritte,Mesures d’enquête contre les tiers non impliqués dans la procédure,Provvedimenti d’inchiesta contro i terzi non implicati nella procedura
+DBG,193,Abschluss der Untersuchung,Clôture de l’enquête,Chiusura dell’inchiesta
+DBG,194,Antrag auf Weiterverfolgung,Requête concernant la suite de la procédure,Domanda di proseguire il procedimento
+DBG,195,Weitere Verfahrensvorschriften,Autres dispositions de procédure,Altre prescrizioni procedurali
+DBG,196,Abrechnung mit dem Bund,Part de la Confédération,Quota della Confederazione
+DBG,197,Verteilung der kantonalen Anteile,Répartition entre les cantons,Ripartizione tra i Cantoni
+DBG,198,Kosten der Kantone,Frais des cantons,Spese dei Cantoni
+DBG,201,Aufhebung des BdBSt,Abrogation de l’arrêté du Conseil fédéral du 9 décembre 1940 sur la perception d’un impôt fédéral,Abrogazione del DIFD
+DBG,202,Änderung des MVG,Modification de la loi fédérale du 20 septembre 1949 sur l’assurance militaire,Modificazione della LAM
+DBG,203,Änderung des AHVG,Modification de la LAVS,Modificazione della LAVS
+DBG,204,Renten und Kapitalabfindungen aus Einrichtungen der beruflichen Vorsorge,Rentes et versements de capitaux provenant de la prévoyance professionnelle,Rendite e liquidazioni in capitale provenienti dalla previdenza professionale
+DBG,205,Einkauf von Beitragsjahren,Rachat d’années d’assurance,Acquisto d’anni d’assicurazione
+DBG,205a,Altrechtliche Kapitalversicherungen mit Einmalprämien,Assurances de capitaux acquittées au moyen d’une prime unique conclues avant la fin de 1993,Assicurazioni di capitali sciolte tramite premio unico concluse entro la fine del 1993
+DBG,205b,Dringende Anpassungen bei der Unternehmensbesteuerung; Rückwirkung,Modifications urgentes de l’imposition des entreprises; effet rétroactif,Adeguamenti urgenti nell’imposizione delle imprese; retroattività
+DBG,205bbis,Übergangsbestimmung zur Änderung vom 20. März 2008,Disposition transitoire de la modification du 20 mars 2008,Disposizione transitoria relativa alla modifica del 20 marzo 2008
+DBG,205d,Übergangsbestimmung zur Änderung vom 28. September 2012,Disposition transitoire relative à la modification du 28 septembre 2012,Disposizione transitoria della modifica del 28 settembre 2012
+DBG,205e,Übergangsbestimmung zur Änderung vom 20. Juni 2014,Disposition transitoire relative à la modification du 20 juin 2014,Disposizione transitoria della modifica del 20 giugno 2014
+DBG,205f,Übergangsbestimmung zur Änderung vom 26. September 2014,Disposition transitoire relative à la modification du 26 septembre 2014,Disposizione transitoria della modifica del 26 settembre 2014
+DBG,207,Steuerermässigung bei Liquidation von Immobiliengesellschaften,Réduction de l’impôt en cas de liquidation de sociétés immobilières,Riduzione dell’imposta in caso di liquidazione di società immobiliare
+DBG,207a,Übergangsbestimmung zur Änderung vom 10. Oktober 1997,Disposition transitoire relative à la modification du 10 octobre 1997,Disposizione transitoria della modifica del 10 ottobre 1997
+DBG,207b,Übergangsbestimmung zur Änderung vom 20. Juni 2014,Disposition transitoire relative à la modification du 20 juin 2014,Disposizione transitoria della modifica del 20 giugno 2014

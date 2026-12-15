@@ -635,5 +635,44 @@
     "externalCitations": 96,
     "duplicateArticles": 0,
     "duplicateSubdivisions": 0
+  },
+  "VStG": {
+    "sr": "642.21",
+    "version": "2025-01-01",
+    "articles": 84,
+    "articlesRepealed": 6,
+    "subdivisions": 279,
+    "subdivisionsRepealed": 8,
+    "internalCitations": 71,
+    "internalCitationFaults": 0,
+    "externalCitations": 55,
+    "duplicateArticles": 0,
+    "duplicateSubdivisions": 0
+  },
+  "StG": {
+    "sr": "641.10",
+    "version": "2024-01-01",
+    "articles": 62,
+    "articlesRepealed": 9,
+    "subdivisions": 243,
+    "subdivisionsRepealed": 26,
+    "internalCitations": 33,
+    "internalCitationFaults": 0,
+    "externalCitations": 27,
+    "duplicateArticles": 0,
+    "duplicateSubdivisions": 0
+  },
+  "DBG": {
+    "sr": "642.11",
+    "version": "2026-09-02",
+    "articles": 263,
+    "articlesRepealed": 39,
+    "subdivisions": 862,
+    "subdivisionsRepealed": 9,
+    "internalCitations": 250,
+    "internalCitationFaults": 0,
+    "externalCitations": 60,
+    "duplicateArticles": 0,
+    "duplicateSubdivisions": 0
   }
 }

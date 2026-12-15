@@ -9,8 +9,16 @@
    "file": "upcoming-202707"
   },
   {
+   "date": "2028-01-01",
+   "file": "upcoming-2028"
+  },
+  {
    "date": "2029-01-01",
    "file": "upcoming-2029"
+  },
+  {
+   "date": "2032-01-01",
+   "file": "upcoming-2032"
   }
  ]
 }

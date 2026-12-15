@@ -1092,6 +1092,64 @@
    "itClass": "resolution plan"
   },
   {
+   "act": "DBG",
+   "site": "14/6",
+   "kind": "inline",
+   "de": "EFD",
+   "fr": "DFF",
+   "it": "DFF",
+   "frClass": "dff",
+   "itClass": "dff"
+  },
+  {
+   "act": "DBG",
+   "site": "20/3",
+   "kind": "inline",
+   "de": "Reserven aus Kapitaleinlagen",
+   "fr": "réserves issues d’apports de capital",
+   "it": "riserve da apporti di capitale",
+   "frClass": "réserves issues d’apports de capital",
+   "itClass": "riserve da apporti di capitale"
+  },
+  {
+   "act": "DBG",
+   "site": "80/1bis",
+   "kind": "inline",
+   "de": "Verkauf",
+   "fr": "vente",
+   "it": "vendita",
+   "frClass": "vente",
+   "itClass": "vendita"
+  },
+  {
+   "act": "DBG",
+   "site": "85/1",
+   "kind": "inline",
+   "de": "ESTV",
+   "fr": "AFC",
+   "it": "AFC",
+   "frClass": "afc",
+   "itClass": "afc"
+  },
+  {
+   "act": "DBG",
+   "site": "167b/1",
+   "kind": "inline",
+   "de": "Erlassbehörde",
+   "fr": "autorité de remise",
+   "it": "autorità di condono",
+   "frClass": "autorité de remise",
+   "itClass": "autorità di condono"
+  },
+  {
+   "act": "DBG",
+   "site": "201",
+   "kind": "inline",
+   "de": "BdBSt",
+   "fr": "",
+   "it": ""
+  },
+  {
    "act": "DatV-FINMA",
    "site": "5/1/b",
    "kind": "inline",
@@ -6560,6 +6618,46 @@
    "itClass": "crediti concordatari"
   },
   {
+   "act": "StG",
+   "site": "13/3/b/1",
+   "kind": "inline",
+   "de": "Händler",
+   "fr": "commerçants",
+   "it": "negoziatori",
+   "frClass": "commerçants",
+   "itClass": "negoziatori"
+  },
+  {
+   "act": "StG",
+   "site": "13/3/b/2",
+   "kind": "inline",
+   "de": "Vermittler",
+   "fr": "intermédiaires",
+   "it": "mediatori",
+   "frClass": "intermédiaires",
+   "itClass": "mediatori"
+  },
+  {
+   "act": "StG",
+   "site": "14/1/f",
+   "kind": "inline",
+   "de": "Euroobligationen",
+   "fr": "euro-obligations",
+   "it": "euro-obbligazioni",
+   "frClass": "euro obligations",
+   "itClass": "euro obbligazioni"
+  },
+  {
+   "act": "StG",
+   "site": "31",
+   "kind": "inline",
+   "de": "ESTV",
+   "fr": "AFC",
+   "it": "AFC",
+   "frClass": "afc",
+   "itClass": "afc"
+  },
+  {
    "act": "StGB",
    "site": "64/1bis",
    "kind": "inline",
@@ -6757,9 +6855,94 @@
    "it": "incaricato del risanamento",
    "frClass": "délégué à l’assainissement",
    "itClass": "incaricato del risanamento"
+  },
+  {
+   "act": "VStG",
+   "site": "4a/4",
+   "kind": "inline",
+   "de": "Reserven aus Kapitaleinlagen",
+   "fr": "réserves issues d’apports de capital",
+   "it": "riserve da apporti di capitale",
+   "frClass": "réserves issues d’apports de capital",
+   "itClass": "riserve da apporti di capitale"
+  },
+  {
+   "act": "VStG",
+   "site": "5/1bis",
+   "kind": "inline",
+   "de": "ESTV",
+   "fr": "AFC",
+   "it": "AFC",
+   "frClass": "afc",
+   "itClass": "afc"
+  },
+  {
+   "act": "VStG",
+   "site": "5/1/g",
+   "kind": "inline",
+   "de": "FINMA",
+   "fr": "LB",
+   "it": "LBCR",
+   "frClass": "lb",
+   "itClass": "lbcr"
+  },
+  {
+   "act": "VStG",
+   "site": "11/2",
+   "kind": "inline",
+   "de": "Affidavit",
+   "fr": "affidavit",
+   "it": "affidavit",
+   "frClass": "affidavit",
+   "itClass": "affidavit"
+  },
+  {
+   "act": "VStG",
+   "site": "35/3",
+   "kind": "inline",
+   "de": "Verrechnungssteuerämter",
+   "fr": "offices cantonaux de l’impôt anticipé",
+   "it": "uffici cantonali dell’imposta preventiva",
+   "frClass": "offices cantonaux de l’impôt anticipé",
+   "itClass": "uffici cantonali dell’imposta preventiva"
   }
  ],
  "variants": [
+  {
+   "from": "de",
+   "to": "fr",
+   "term": "finma",
+   "renderings": [
+    "FINMA",
+    "LB",
+    "«FINMA»"
+   ],
+   "acts": [
+    "AOV",
+    "AVO",
+    "BankG",
+    "BankV",
+    "ERV",
+    "FIDLEG",
+    "FIDLEV",
+    "FINIG",
+    "FINIV",
+    "FINMA-GebV",
+    "FINMA-PV",
+    "FINMAG",
+    "FINMAG-V",
+    "FinfraG",
+    "FinfraV",
+    "GwG",
+    "KAG",
+    "KKV",
+    "PfG",
+    "PfV",
+    "SchKG",
+    "VAG",
+    "VStG"
+   ]
+  },
   {
    "from": "de",
    "to": "fr",
@@ -6858,6 +7041,40 @@
    "acts": [
     "BankV",
     "FinfraV"
+   ]
+  },
+  {
+   "from": "de",
+   "to": "it",
+   "term": "finma",
+   "renderings": [
+    "FINMA",
+    "LBCR"
+   ],
+   "acts": [
+    "AOV",
+    "AVO",
+    "BankG",
+    "BankV",
+    "ERV",
+    "FIDLEG",
+    "FIDLEV",
+    "FINIG",
+    "FINIV",
+    "FINMA-GebV",
+    "FINMA-PV",
+    "FINMAG",
+    "FINMAG-V",
+    "FinfraG",
+    "FinfraV",
+    "GwG",
+    "KAG",
+    "KKV",
+    "PfG",
+    "PfV",
+    "SchKG",
+    "VAG",
+    "VStG"
    ]
   },
   {

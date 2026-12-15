@@ -3703,3 +3703,357 @@
 {"act": "AVO", "site": "216c/7", "text": "Artikel 190", "art": "190", "path": "", "fault": null}
 {"act": "AVO", "site": "216c/8", "text": "Art. 129a", "art": "129a", "path": "", "fault": null}
 {"act": "AVO", "site": "216c/8", "text": "Art. 129b", "art": "129b", "path": "", "fault": null}
+{"act": "VStG", "site": "7/3", "text": "Artikel 5 Absatz 1 Buchstabe d", "art": "5", "path": "1/d", "fault": null}
+{"act": "VStG", "site": "9/1", "text": "Artikel 4", "art": "4", "path": "", "fault": null}
+{"act": "VStG", "site": "11/1/a", "text": "Art. 12–18", "art": "12", "path": "", "fault": null}
+{"act": "VStG", "site": "11/1/a", "text": "Art. 12–18", "art": "18", "path": "", "fault": null}
+{"act": "VStG", "site": "11/1/b", "text": "Art. 19–20a", "art": "19", "path": "", "fault": null}
+{"act": "VStG", "site": "11/1/b", "text": "Art. 19–20a", "art": "20a", "path": "", "fault": null}
+{"act": "VStG", "site": "12/1", "text": "Art. 4 Abs. 2", "art": "4", "path": "2", "fault": null}
+{"act": "VStG", "site": "12/1bis", "text": "Artikel 4a Absatz 2", "art": "4a", "path": "2", "fault": null}
+{"act": "VStG", "site": "12/1ter", "text": "Art. 4 Abs. 1 Bst. c", "art": "4", "path": "1/c", "fault": null}
+{"act": "VStG", "site": "16/1/c", "text": "Art. 12", "art": "12", "path": "", "fault": null}
+{"act": "VStG", "site": "16/2bis/a", "text": "Artikel 20", "art": "20", "path": "", "fault": null}
+{"act": "VStG", "site": "16/2bis/abis", "text": "Artikel 20a", "art": "20a", "path": "", "fault": null}
+{"act": "VStG", "site": "17/1", "text": "Art. 12", "art": "12", "path": "", "fault": null}
+{"act": "VStG", "site": "20/3", "text": "Artikel 16 Absatz 2bis Buchstaben a und b", "art": "16", "path": "2bis/a", "fault": null}
+{"act": "VStG", "site": "20/3", "text": "Artikel 16 Absatz 2bis Buchstaben a und b", "art": "16", "path": "2bis/b", "fault": null}
+{"act": "VStG", "site": "21/1", "text": "Artikeln 22–28", "art": "22", "path": "", "fault": null}
+{"act": "VStG", "site": "21/1", "text": "Artikeln 22–28", "art": "28", "path": "", "fault": null}
+{"act": "VStG", "site": "25/1", "text": "Art. 24 Abs. 2–4", "art": "24", "path": "2", "fault": null}
+{"act": "VStG", "site": "25/1", "text": "Art. 24 Abs. 2–4", "art": "24", "path": "4", "fault": null}
+{"act": "VStG", "site": "26", "text": "Artikel 25", "art": "25", "path": "", "fault": null}
+{"act": "VStG", "site": "33/1", "text": "Art. 14 Abs. 2", "art": "14", "path": "2", "fault": null}
+{"act": "VStG", "site": "33/3", "text": "Artikel 31 Absatz 4 und 32 Absatz 2", "art": "31", "path": "4", "fault": null}
+{"act": "VStG", "site": "33/3", "text": "Artikel 31 Absatz 4 und 32 Absatz 2", "art": "32", "path": "2", "fault": null}
+{"act": "VStG", "site": "36a/2", "text": "Artikel 36 Absatz 1", "art": "36", "path": "1", "fault": null}
+{"act": "VStG", "site": "36a/2", "text": "Artikel 36 Absätze 2 und 4", "art": "36", "path": "2", "fault": null}
+{"act": "VStG", "site": "36a/2", "text": "Artikel 36 Absätze 2 und 4", "art": "36", "path": "4", "fault": null}
+{"act": "VStG", "site": "37/2/a", "text": "Artikel 36 Absatz 1", "art": "36", "path": "1", "fault": null}
+{"act": "VStG", "site": "38/2", "text": "Art. 16", "art": "16", "path": "", "fault": null}
+{"act": "VStG", "site": "38/2", "text": "Art. 19 und 20", "art": "19", "path": "", "fault": null}
+{"act": "VStG", "site": "38/2", "text": "Art. 19 und 20", "art": "20", "path": "", "fault": null}
+{"act": "VStG", "site": "38/3", "text": "Artikel 20a Absatz 1", "art": "20a", "path": "1", "fault": null}
+{"act": "VStG", "site": "38/4", "text": "Artikel 19", "art": "19", "path": "", "fault": null}
+{"act": "VStG", "site": "38/5", "text": "Artikel 7", "art": "7", "path": "", "fault": null}
+{"act": "VStG", "site": "38/5", "text": "Artikel 19", "art": "19", "path": "", "fault": null}
+{"act": "VStG", "site": "38/5", "text": "Artikel 19 Absatz 3", "art": "19", "path": "3", "fault": null}
+{"act": "VStG", "site": "40/1", "text": "Artikeln 19 und 20", "art": "19", "path": "", "fault": null}
+{"act": "VStG", "site": "40/1", "text": "Artikeln 19 und 20", "art": "20", "path": "", "fault": null}
+{"act": "VStG", "site": "48/1/b", "text": "Art. 14 Abs. 2", "art": "14", "path": "2", "fault": null}
+{"act": "VStG", "site": "50/1", "text": "Artikel 49 Absatz 2", "art": "49", "path": "2", "fault": null}
+{"act": "VStG", "site": "50/2", "text": "Art. 14 Abs. 2", "art": "14", "path": "2", "fault": null}
+{"act": "VStG", "site": "50/2", "text": "Art. 49 Abs. 1", "art": "49", "path": "1", "fault": null}
+{"act": "VStG", "site": "50/2", "text": "Artikel 40 Absatz 5", "art": "40", "path": "5", "fault": null}
+{"act": "VStG", "site": "51/4", "text": "Artikel 42–44", "art": "42", "path": "", "fault": null}
+{"act": "VStG", "site": "51/4", "text": "Artikel 42–44", "art": "44", "path": "", "fault": null}
+{"act": "VStG", "site": "51/4", "text": "Artikel 45 und 47", "art": "45", "path": "", "fault": null}
+{"act": "VStG", "site": "51/4", "text": "Artikel 45 und 47", "art": "47", "path": "", "fault": null}
+{"act": "VStG", "site": "52/4", "text": "Artikel 57", "art": "57", "path": "", "fault": null}
+{"act": "VStG", "site": "53/2", "text": "Artikel 42 und 44", "art": "42", "path": "", "fault": null}
+{"act": "VStG", "site": "53/2", "text": "Artikel 42 und 44", "art": "44", "path": "", "fault": null}
+{"act": "VStG", "site": "53/3", "text": "Artikel 55", "art": "55", "path": "", "fault": null}
+{"act": "VStG", "site": "54/1", "text": "Artikel 55", "art": "55", "path": "", "fault": null}
+{"act": "VStG", "site": "54/2", "text": "Artikel 48–50", "art": "48", "path": "", "fault": null}
+{"act": "VStG", "site": "54/2", "text": "Artikel 48–50", "art": "50", "path": "", "fault": null}
+{"act": "VStG", "site": "58/1", "text": "Artikel 57 Absatz 3", "art": "57", "path": "3", "fault": null}
+{"act": "VStG", "site": "58/2", "text": "Artikel 54 und 56", "art": "54", "path": "", "fault": null}
+{"act": "VStG", "site": "58/2", "text": "Artikel 54 und 56", "art": "56", "path": "", "fault": null}
+{"act": "VStG", "site": "60/1", "text": "Artikel 57", "art": "57", "path": "", "fault": null}
+{"act": "VStG", "site": "61/b", "text": "Art. 19 und 20", "art": "19", "path": "", "fault": null}
+{"act": "VStG", "site": "61/b", "text": "Art. 19 und 20", "art": "20", "path": "", "fault": null}
+{"act": "VStG", "site": "62/1/b", "text": "Art. 14 Abs. 2", "art": "14", "path": "2", "fault": null}
+{"act": "VStG", "site": "62/1/c", "text": "Art. 11", "art": "11", "path": "", "fault": null}
+{"act": "VStG", "site": "64/1/c", "text": "Artikel 20 Absatz 3", "art": "20", "path": "3", "fault": null}
+{"act": "VStG", "site": "64/1/d", "text": "Artikel 20a Absatz 2", "art": "20a", "path": "2", "fault": null}
+{"act": "VStG", "site": "67/3", "text": "Art. 64", "art": "64", "path": "", "fault": null}
+{"act": "VStG", "site": "70a", "text": "Artikel 4a, 12 Absatz 1bis und 16 Absatz 2", "art": "4a", "path": "", "fault": null}
+{"act": "VStG", "site": "70a", "text": "Artikel 4a, 12 Absatz 1bis und 16 Absatz 2", "art": "12", "path": "1bis", "fault": null}
+{"act": "VStG", "site": "70a", "text": "Artikel 4a, 12 Absatz 1bis und 16 Absatz 2", "art": "16", "path": "2", "fault": null}
+{"act": "VStG", "site": "70c/1", "text": "Artikel 16 Absatz 2bis und 20", "art": "16", "path": "2bis", "fault": null}
+{"act": "VStG", "site": "70c/1", "text": "Artikel 16 Absatz 2bis und 20", "art": "20", "path": "", "fault": null}
+{"act": "VStG", "site": "70c/2", "text": "Artikel 16 Absatz 2bis", "art": "16", "path": "2bis", "fault": null}
+{"act": "VStG", "site": "70d", "text": "Artikel 23 Absatz 2", "art": "23", "path": "2", "fault": null}
+{"act": "StG", "site": "6/1/b", "text": "Artikel 5", "art": "5", "path": "", "fault": null}
+{"act": "StG", "site": "9/1/e", "text": "Artikel 6 Absatz 1 Buchstabe h", "art": "6", "path": "1/h", "fault": null}
+{"act": "StG", "site": "10/1", "text": "Art. 5 Abs. 2 Bst. b", "art": "5", "path": "2/b", "fault": null}
+{"act": "StG", "site": "11/b", "text": "Art. 7", "art": "7", "path": "", "fault": null}
+{"act": "StG", "site": "11/c", "text": "Art. 7", "art": "7", "path": "", "fault": null}
+{"act": "StG", "site": "13/2/a/1", "text": "Art. 4 Abs. 3 und 4", "art": "4", "path": "3", "fault": null}
+{"act": "StG", "site": "13/2/a/1", "text": "Art. 4 Abs. 3 und 4", "art": "4", "path": "4", "fault": null}
+{"act": "StG", "site": "14/3", "text": "Artikel 13 Absatz 3 Buchstabe a und b Ziffer 1", "art": "13", "path": "3/a", "fault": null}
+{"act": "StG", "site": "14/3", "text": "Artikel 13 Absatz 3 Buchstabe a und b Ziffer 1", "art": "13", "path": "3/b/1", "fault": null}
+{"act": "StG", "site": "17a/1", "text": "Artikel 17 Absatz 2", "art": "17", "path": "2", "fault": null}
+{"act": "StG", "site": "17a/2", "text": "Artikel 13 Absatz 5", "art": "13", "path": "5", "fault": null}
+{"act": "StG", "site": "20", "text": "Art. 15", "art": "15", "path": "", "fault": null}
+{"act": "StG", "site": "25", "text": "Art. 21 Bst. b", "art": "21", "path": "b", "fault": null}
+{"act": "StG", "site": "26", "text": "Art. 23", "art": "23", "path": "", "fault": null}
+{"act": "StG", "site": "28/1", "text": "Art. 7, 15, 23", "art": "7", "path": "", "fault": null}
+{"act": "StG", "site": "28/1", "text": "Art. 7, 15, 23", "art": "15", "path": "", "fault": null}
+{"act": "StG", "site": "28/1", "text": "Art. 7, 15, 23", "art": "23", "path": "", "fault": null}
+{"act": "StG", "site": "29", "text": "Artikeln 11, 20 und 26", "art": "11", "path": "", "fault": null}
+{"act": "StG", "site": "29", "text": "Artikeln 11, 20 und 26", "art": "20", "path": "", "fault": null}
+{"act": "StG", "site": "29", "text": "Artikeln 11, 20 und 26", "art": "26", "path": "", "fault": null}
+{"act": "StG", "site": "30/1", "text": "Art. 7, 15, 23", "art": "7", "path": "", "fault": null}
+{"act": "StG", "site": "30/1", "text": "Art. 7, 15, 23", "art": "15", "path": "", "fault": null}
+{"act": "StG", "site": "30/1", "text": "Art. 7, 15, 23", "art": "23", "path": "", "fault": null}
+{"act": "StG", "site": "32a/2", "text": "Artikel 32 Absatz 1", "art": "32", "path": "1", "fault": null}
+{"act": "StG", "site": "32a/2", "text": "Artikel 32 Absätze 2 und 4", "art": "32", "path": "2", "fault": null}
+{"act": "StG", "site": "32a/2", "text": "Artikel 32 Absätze 2 und 4", "art": "32", "path": "4", "fault": null}
+{"act": "StG", "site": "33/2/a", "text": "Artikel 32 Absatz 1", "art": "32", "path": "1", "fault": null}
+{"act": "StG", "site": "34/2", "text": "Art. 11, 20, 26", "art": "11", "path": "", "fault": null}
+{"act": "StG", "site": "34/2", "text": "Art. 11, 20, 26", "art": "20", "path": "", "fault": null}
+{"act": "StG", "site": "34/2", "text": "Art. 11, 20, 26", "art": "26", "path": "", "fault": null}
+{"act": "StG", "site": "36/2", "text": "Artikel 35 Absatz 3", "art": "35", "path": "3", "fault": null}
+{"act": "StG", "site": "55", "text": "Art. 21-26", "art": "21", "path": "", "fault": null}
+{"act": "StG", "site": "55", "text": "Art. 21-26", "art": "26", "path": "", "fault": null}
+{"act": "DBG", "site": "3/5", "text": "Artikel 9", "art": "9", "path": "", "fault": null}
+{"act": "DBG", "site": "6/2", "text": "Artikeln 4 und 5", "art": "4", "path": "", "fault": null}
+{"act": "DBG", "site": "6/2", "text": "Artikeln 4 und 5", "art": "5", "path": "", "fault": null}
+{"act": "DBG", "site": "6/4", "text": "Artikel 3 Absatz 5", "art": "3", "path": "5", "fault": null}
+{"act": "DBG", "site": "14/1/b", "text": "Art. 3", "art": "3", "path": "", "fault": null}
+{"act": "DBG", "site": "14/3/b", "text": "Artikel 21 Absatz 1 Buchstabe b", "art": "21", "path": "1/b", "fault": null}
+{"act": "DBG", "site": "14/3/c", "text": "Artikel 3", "art": "3", "path": "", "fault": null}
+{"act": "DBG", "site": "14/4", "text": "Art. 36", "art": "36", "path": "", "fault": null}
+{"act": "DBG", "site": "14/4", "text": "Artikel 36 Absatz 2bis zweiter Satz", "art": "36", "path": "2bis", "fault": null}
+{"act": "DBG", "site": "14/6", "text": "Artikel 39 Absatz 2", "art": "39", "path": "2", "fault": null}
+{"act": "DBG", "site": "15/2", "text": "Artikel 7 Absatz 1", "art": "7", "path": "1", "fault": null}
+{"act": "DBG", "site": "17/2", "text": "Artikel 38", "art": "38", "path": "", "fault": null}
+{"act": "DBG", "site": "17d", "text": "Art. 17b Abs. 3", "art": "17b", "path": "3", "fault": null}
+{"act": "DBG", "site": "18/2", "text": "Artikel 18b", "art": "18b", "path": "", "fault": null}
+{"act": "DBG", "site": "18/3", "text": "Artikel 58", "art": "58", "path": "", "fault": null}
+{"act": "DBG", "site": "19/1/c", "text": "Artikel 61 Absatz 1", "art": "61", "path": "1", "fault": null}
+{"act": "DBG", "site": "19/2", "text": "Artikeln 151–153", "art": "151", "path": "", "fault": null}
+{"act": "DBG", "site": "19/2", "text": "Artikeln 151–153", "art": "153", "path": "", "fault": null}
+{"act": "DBG", "site": "20/5/a", "text": "Artikel 61 Absatz 1 Buchstabe c", "art": "61", "path": "1/c", "fault": null}
+{"act": "DBG", "site": "20/5/a", "text": "Artikel 61 Absatz 1 Buchstabe d", "art": "61", "path": "1/d", "fault": null}
+{"act": "DBG", "site": "20/5/b", "text": "Artikel 61 Absatz 1 Buchstabe b und Absatz 3", "art": "61", "path": "1/b", "fault": null}
+{"act": "DBG", "site": "20/5/b", "text": "Artikel 61 Absatz 1 Buchstabe b und Absatz 3", "art": "61", "path": "3", "fault": null}
+{"act": "DBG", "site": "20a/1", "text": "Artikel 20 Absatz 1 Buchstabe c", "art": "20", "path": "1/c", "fault": null}
+{"act": "DBG", "site": "20a/1/a", "text": "Artikeln 151 Absatz 1, 152 und 153", "art": "151", "path": "1", "fault": null}
+{"act": "DBG", "site": "20a/1/a", "text": "Artikeln 151 Absatz 1, 152 und 153", "art": "152", "path": "", "fault": null}
+{"act": "DBG", "site": "20a/1/a", "text": "Artikeln 151 Absatz 1, 152 und 153", "art": "153", "path": "", "fault": null}
+{"act": "DBG", "site": "20a/1/b", "text": "Artikel 20 Absätze 3–7", "art": "20", "path": "3", "fault": null}
+{"act": "DBG", "site": "20a/1/b", "text": "Artikel 20 Absätze 3–7", "art": "20", "path": "7", "fault": null}
+{"act": "DBG", "site": "22/4", "text": "Artikel 24 Buchstabe b", "art": "24", "path": "b", "fault": null}
+{"act": "DBG", "site": "24/b", "text": "Artikel 20 Absatz 1 Buchstabe a", "art": "20", "path": "1/a", "fault": null}
+{"act": "DBG", "site": "24/e", "text": "Artikel 23 Buchstabe f", "art": "23", "path": "f", "fault": null}
+{"act": "DBG", "site": "25", "text": "Artikeln 26–33a", "art": "26", "path": "", "fault": null}
+{"act": "DBG", "site": "25", "text": "Artikeln 26–33a", "art": "33a", "path": "", "fault": null}
+{"act": "DBG", "site": "26/1/c", "text": "Artikel 33 Absatz 1 Buchstabe j", "art": "33", "path": "1/j", "fault": null}
+{"act": "DBG", "site": "27/2/a", "text": "Artikeln 28 und 29", "art": "28", "path": "", "fault": null}
+{"act": "DBG", "site": "27/2/a", "text": "Artikeln 28 und 29", "art": "29", "path": "", "fault": null}
+{"act": "DBG", "site": "27/2/d", "text": "Artikel 18 Absatz 2", "art": "18", "path": "2", "fault": null}
+{"act": "DBG", "site": "28/3", "text": "Artikel 31 Absatz 1", "art": "31", "path": "1", "fault": null}
+{"act": "DBG", "site": "31/1", "text": "Art. 40", "art": "40", "path": "", "fault": null}
+{"act": "DBG", "site": "33/1/a", "text": "Artikeln 20, 20a und 21", "art": "20", "path": "", "fault": null}
+{"act": "DBG", "site": "33/1/a", "text": "Artikeln 20, 20a und 21", "art": "20a", "path": "", "fault": null}
+{"act": "DBG", "site": "33/1/a", "text": "Artikeln 20, 20a und 21", "art": "21", "path": "", "fault": null}
+{"act": "DBG", "site": "33/1/b", "text": "Artikel 22 Absatz 3 Buchstabe c", "art": "22", "path": "3/c", "fault": null}
+{"act": "DBG", "site": "33/1/h", "text": "Art. 26–33", "art": "26", "path": "", "fault": null}
+{"act": "DBG", "site": "33/1/h", "text": "Art. 26–33", "art": "33", "path": "", "fault": null}
+{"act": "DBG", "site": "33/1bis/b", "text": "Artikel 35 Absatz 1 Buchstabe a oder b", "art": "35", "path": "1/a", "fault": null}
+{"act": "DBG", "site": "33/1bis/b", "text": "Artikel 35 Absatz 1 Buchstabe a oder b", "art": "35", "path": "1/b", "fault": null}
+{"act": "DBG", "site": "33/2", "text": "Artikeln 26–31", "art": "26", "path": "", "fault": null}
+{"act": "DBG", "site": "33/2", "text": "Artikeln 26–31", "art": "31", "path": "", "fault": null}
+{"act": "DBG", "site": "33/4", "text": "Artikel 24 Buchstaben ibis–j", "art": "24", "path": "ibis", "fault": null}
+{"act": "DBG", "site": "33/4", "text": "Artikel 24 Buchstaben ibis–j", "art": "24", "path": "j", "fault": null}
+{"act": "DBG", "site": "33/4", "text": "Artikel 24 Buchstabe ibis", "art": "24", "path": "ibis", "fault": null}
+{"act": "DBG", "site": "33a", "text": "Art. 56 Bst. g", "art": "56", "path": "g", "fault": null}
+{"act": "DBG", "site": "33a", "text": "Art. 26–33", "art": "26", "path": "", "fault": null}
+{"act": "DBG", "site": "33a", "text": "Art. 26–33", "art": "33", "path": "", "fault": null}
+{"act": "DBG", "site": "33a", "text": "Art. 56 Bst. a–c", "art": "56", "path": "a", "fault": null}
+{"act": "DBG", "site": "33a", "text": "Art. 56 Bst. a–c", "art": "56", "path": "c", "fault": null}
+{"act": "DBG", "site": "35/1/a", "text": "Artikel 33 Absatz 1 Buchstabe c", "art": "33", "path": "1/c", "fault": null}
+{"act": "DBG", "site": "35/2", "text": "Art. 40", "art": "40", "path": "", "fault": null}
+{"act": "DBG", "site": "37a/2", "text": "Artikel 88 Absatz 1 Buchstabe a", "art": "88", "path": "1/a", "fault": null}
+{"act": "DBG", "site": "37a/5", "text": "Artikel 88 Absatz 4", "art": "88", "path": "4", "fault": null}
+{"act": "DBG", "site": "37a/6", "text": "Artikel 88 und 196 Absatz 3", "art": "88", "path": "", "fault": null}
+{"act": "DBG", "site": "37a/6", "text": "Artikel 88 und 196 Absatz 3", "art": "196", "path": "3", "fault": null}
+{"act": "DBG", "site": "37b/1", "text": "Artikel 33 Absatz 1 Buchstabe d", "art": "33", "path": "1/d", "fault": null}
+{"act": "DBG", "site": "37b/1", "text": "Artikel 33 Absatz 1 Buchstabe d", "art": "33", "path": "1/d", "fault": null}
+{"act": "DBG", "site": "37b/1", "text": "Artikel 36", "art": "36", "path": "", "fault": null}
+{"act": "DBG", "site": "38/1", "text": "Artikel 22", "art": "22", "path": "", "fault": null}
+{"act": "DBG", "site": "38/2", "text": "Artikel 36 Absätze 1, 2 und 2bis erster Satz", "art": "36", "path": "1", "fault": null}
+{"act": "DBG", "site": "38/2", "text": "Artikel 36 Absätze 1, 2 und 2bis erster Satz", "art": "36", "path": "2", "fault": null}
+{"act": "DBG", "site": "38/2", "text": "Artikel 36 Absätze 1, 2 und 2bis erster Satz", "art": "36", "path": "2bis", "fault": null}
+{"act": "DBG", "site": "40/3", "text": "Artikel 38", "art": "38", "path": "", "fault": null}
+{"act": "DBG", "site": "42/1", "text": "Artikel 9 Absatz 1", "art": "9", "path": "1", "fault": null}
+{"act": "DBG", "site": "42/3", "text": "Art. 9 Abs. 1", "art": "9", "path": "1", "fault": null}
+{"act": "DBG", "site": "42/3", "text": "Artikel 40 Absatz 3", "art": "40", "path": "3", "fault": null}
+{"act": "DBG", "site": "49/3", "text": "Artikel 11", "art": "11", "path": "", "fault": null}
+{"act": "DBG", "site": "52/2", "text": "Artikel 51", "art": "51", "path": "", "fault": null}
+{"act": "DBG", "site": "58/1/c", "text": "Artikel 64", "art": "64", "path": "", "fault": null}
+{"act": "DBG", "site": "59/1/c", "text": "Art. 56 Bst. g", "art": "56", "path": "g", "fault": null}
+{"act": "DBG", "site": "59/1/c", "text": "Art. 56 Bst. a–c", "art": "56", "path": "a", "fault": null}
+{"act": "DBG", "site": "59/1/c", "text": "Art. 56 Bst. a–c", "art": "56", "path": "c", "fault": null}
+{"act": "DBG", "site": "61/2", "text": "Artikeln 151–153", "art": "151", "path": "", "fault": null}
+{"act": "DBG", "site": "61/2", "text": "Artikeln 151–153", "art": "153", "path": "", "fault": null}
+{"act": "DBG", "site": "61/3", "text": "Artikel 61 Absatz 1 Buchstabe d", "art": "61", "path": "1/d", "fault": null}
+{"act": "DBG", "site": "61/4", "text": "Artikeln 151–153", "art": "151", "path": "", "fault": null}
+{"act": "DBG", "site": "61/4", "text": "Artikeln 151–153", "art": "153", "path": "", "fault": null}
+{"act": "DBG", "site": "61a/2", "text": "Artikel 56", "art": "56", "path": "", "fault": null}
+{"act": "DBG", "site": "61b/2", "text": "Artikel 56", "art": "56", "path": "", "fault": null}
+{"act": "DBG", "site": "62/3", "text": "Artikel 67 Absatz 1", "art": "67", "path": "1", "fault": null}
+{"act": "DBG", "site": "62/4", "text": "Artikel 70 Absatz 4 Buchstabe b", "art": "70", "path": "4/b", "fault": null}
+{"act": "DBG", "site": "67/1", "text": "Art. 79", "art": "79", "path": "", "fault": null}
+{"act": "DBG", "site": "67/2", "text": "Artikel 60 Buchstabe a", "art": "60", "path": "a", "fault": null}
+{"act": "DBG", "site": "70/1", "text": "Artikel 69", "art": "69", "path": "", "fault": null}
+{"act": "DBG", "site": "70/1", "text": "Artikel 207a", "art": "207a", "path": "", "fault": null}
+{"act": "DBG", "site": "70/3", "text": "Art. 58 ff.", "art": "58", "path": "", "fault": null}
+{"act": "DBG", "site": "70/5", "text": "Artikel 62, 69 und 70", "art": "62", "path": "", "fault": null}
+{"act": "DBG", "site": "70/5", "text": "Artikel 62, 69 und 70", "art": "69", "path": "", "fault": null}
+{"act": "DBG", "site": "70/5", "text": "Artikel 62, 69 und 70", "art": "70", "path": "", "fault": null}
+{"act": "DBG", "site": "83/1", "text": "Artikel 37a", "art": "37a", "path": "", "fault": null}
+{"act": "DBG", "site": "84/2/a", "text": "Artikel 83 Absatz 1", "art": "83", "path": "1", "fault": null}
+{"act": "DBG", "site": "84/2/a", "text": "Artikel 17 Absatz 1bis", "art": "17", "path": "1bis", "fault": null}
+{"act": "DBG", "site": "85/2", "text": "Art. 26", "art": "26", "path": "", "fault": null}
+{"act": "DBG", "site": "85/2", "text": "Art. 33 Abs. 1 Bst. d, f und g", "art": "33", "path": "1/d", "fault": null}
+{"act": "DBG", "site": "85/2", "text": "Art. 33 Abs. 1 Bst. d, f und g", "art": "33", "path": "1/f", "fault": null}
+{"act": "DBG", "site": "85/2", "text": "Art. 33 Abs. 1 Bst. d, f und g", "art": "33", "path": "1/g", "fault": null}
+{"act": "DBG", "site": "85/2", "text": "Art. 35", "art": "35", "path": "", "fault": null}
+{"act": "DBG", "site": "85/3", "text": "Art. 9 Abs. 1", "art": "9", "path": "1", "fault": null}
+{"act": "DBG", "site": "85/3", "text": "Art. 33 Abs. 2", "art": "33", "path": "2", "fault": null}
+{"act": "DBG", "site": "89/1", "text": "Artikel 83 Absatz 1", "art": "83", "path": "1", "fault": null}
+{"act": "DBG", "site": "89a/1", "text": "Artikel 83 Absatz 1", "art": "83", "path": "1", "fault": null}
+{"act": "DBG", "site": "89a/1", "text": "Artikel 89 Absatz 1", "art": "89", "path": "1", "fault": null}
+{"act": "DBG", "site": "89a/5", "text": "Artikel 89 Absätze 5 und 6", "art": "89", "path": "5", "fault": null}
+{"act": "DBG", "site": "89a/5", "text": "Artikel 89 Absätze 5 und 6", "art": "89", "path": "6", "fault": null}
+{"act": "DBG", "site": "91/1", "text": "Artikeln 84 und 85", "art": "84", "path": "", "fault": null}
+{"act": "DBG", "site": "91/1", "text": "Artikeln 84 und 85", "art": "85", "path": "", "fault": null}
+{"act": "DBG", "site": "91/2", "text": "Artikeln 84 und 85", "art": "84", "path": "", "fault": null}
+{"act": "DBG", "site": "91/2", "text": "Artikeln 84 und 85", "art": "85", "path": "", "fault": null}
+{"act": "DBG", "site": "91/3", "text": "Artikeln 84 und 85", "art": "84", "path": "", "fault": null}
+{"act": "DBG", "site": "91/3", "text": "Artikeln 84 und 85", "art": "85", "path": "", "fault": null}
+{"act": "DBG", "site": "91/4/b", "text": "Artikel 37a", "art": "37a", "path": "", "fault": null}
+{"act": "DBG", "site": "95/2", "text": "Artikel 38 Absatz 2", "art": "38", "path": "2", "fault": null}
+{"act": "DBG", "site": "96/2", "text": "Artikel 38 Absatz 2", "art": "38", "path": "2", "fault": null}
+{"act": "DBG", "site": "97a/1", "text": "Art. 17b Abs. 3", "art": "17b", "path": "3", "fault": null}
+{"act": "DBG", "site": "97a/1", "text": "Artikel 17d", "art": "17d", "path": "", "fault": null}
+{"act": "DBG", "site": "99a/1", "text": "Artikel 91", "art": "91", "path": "", "fault": null}
+{"act": "DBG", "site": "102/1", "text": "Art. 2", "art": "2", "path": "", "fault": null}
+{"act": "DBG", "site": "104/1", "text": "Artikel 103 Absatz 1", "art": "103", "path": "1", "fault": null}
+{"act": "DBG", "site": "105/1", "text": "Artikel 3 Absatz 5 und 107", "art": "3", "path": "5", "fault": null}
+{"act": "DBG", "site": "105/1", "text": "Artikel 3 Absatz 5 und 107", "art": "107", "path": "", "fault": null}
+{"act": "DBG", "site": "105/2", "text": "Art. 9 Abs. 2", "art": "9", "path": "2", "fault": null}
+{"act": "DBG", "site": "105/4", "text": "Artikel 38", "art": "38", "path": "", "fault": null}
+{"act": "DBG", "site": "106/1/a", "text": "Artikel 4", "art": "4", "path": "", "fault": null}
+{"act": "DBG", "site": "106/1/b", "text": "Artikel 51", "art": "51", "path": "", "fault": null}
+{"act": "DBG", "site": "106/2", "text": "Artikel 4 oder 51", "art": "4", "path": "", "fault": null}
+{"act": "DBG", "site": "106/2", "text": "Artikel 4 oder 51", "art": "51", "path": "", "fault": null}
+{"act": "DBG", "site": "106/3", "text": "Artikel 107", "art": "107", "path": "", "fault": null}
+{"act": "DBG", "site": "107/1/a", "text": "Artikel 83", "art": "83", "path": "", "fault": null}
+{"act": "DBG", "site": "107/1/b", "text": "Artikeln 91 und 93–97a", "art": "91", "path": "", "fault": null}
+{"act": "DBG", "site": "107/1/b", "text": "Artikeln 91 und 93–97a", "art": "93", "path": "", "fault": null}
+{"act": "DBG", "site": "107/1/b", "text": "Artikeln 91 und 93–97a", "art": "97a", "path": "", "fault": null}
+{"act": "DBG", "site": "107/1/c", "text": "Artikel 92", "art": "92", "path": "", "fault": null}
+{"act": "DBG", "site": "107/2", "text": "Artikel 91", "art": "91", "path": "", "fault": null}
+{"act": "DBG", "site": "111/1", "text": "Artikel 110", "art": "110", "path": "", "fault": null}
+{"act": "DBG", "site": "112/4", "text": "Artikel 125 Absatz 2 Buchstabe a", "art": "125", "path": "2/a", "fault": null}
+{"act": "DBG", "site": "112a/2", "text": "Artikel 111", "art": "111", "path": "", "fault": null}
+{"act": "DBG", "site": "112a/2", "text": "Artikel 112", "art": "112", "path": "", "fault": null}
+{"act": "DBG", "site": "120/1", "text": "Artikel 152 und 184", "art": "152", "path": "", "fault": null}
+{"act": "DBG", "site": "120/1", "text": "Artikel 152 und 184", "art": "184", "path": "", "fault": null}
+{"act": "DBG", "site": "121/2", "text": "Artikel 120 Absätze 2 und 3", "art": "120", "path": "2", "fault": null}
+{"act": "DBG", "site": "121/2", "text": "Artikel 120 Absätze 2 und 3", "art": "120", "path": "3", "fault": null}
+{"act": "DBG", "site": "125/3", "text": "Artikel 20 Absätze 3–7", "art": "20", "path": "3", "fault": null}
+{"act": "DBG", "site": "125/3", "text": "Artikel 20 Absätze 3–7", "art": "20", "path": "7", "fault": null}
+{"act": "DBG", "site": "126/3", "text": "Artikel 125 Absatz 2", "art": "125", "path": "2", "fault": null}
+{"act": "DBG", "site": "127/1/c", "text": "Artikel 22 Absatz 3", "art": "22", "path": "3", "fault": null}
+{"act": "DBG", "site": "127/1/c", "text": "Artikel 22 Absatz 3 Buchstabe b", "art": "22", "path": "3/b", "fault": null}
+{"act": "DBG", "site": "127/3", "text": "Artikel 91 Absätze 1 und 2", "art": "91", "path": "1", "fault": null}
+{"act": "DBG", "site": "127/3", "text": "Artikel 91 Absätze 1 und 2", "art": "91", "path": "2", "fault": null}
+{"act": "DBG", "site": "129/1/b", "text": "Art. 22 Abs. 2", "art": "22", "path": "2", "fault": null}
+{"act": "DBG", "site": "129/1/e", "text": "Artikel 91 Absätze 1 und 2", "art": "91", "path": "1", "fault": null}
+{"act": "DBG", "site": "129/1/e", "text": "Artikel 91 Absätze 1 und 2", "art": "91", "path": "2", "fault": null}
+{"act": "DBG", "site": "131/3", "text": "Art. 103 Abs. 1 Bst. d und 104 Abs. 1", "art": "103", "path": "1/d", "fault": null}
+{"act": "DBG", "site": "131/3", "text": "Art. 103 Abs. 1 Bst. d und 104 Abs. 1", "art": "104", "path": "1", "fault": null}
+{"act": "DBG", "site": "132/2", "text": "Art. 103 Abs. 1 Bst. b und 104 Abs. 1", "art": "103", "path": "1/b", "fault": null}
+{"act": "DBG", "site": "132/2", "text": "Art. 103 Abs. 1 Bst. b und 104 Abs. 1", "art": "104", "path": "1", "fault": null}
+{"act": "DBG", "site": "135/2", "text": "Art. 103 Abs. 1", "art": "103", "path": "1", "fault": null}
+{"act": "DBG", "site": "135/3", "text": "Artikel 123 Absatz 2 letzter Satz", "art": "123", "path": "2", "fault": null}
+{"act": "DBG", "site": "136", "text": "Artikel 123–129", "art": "123", "path": "", "fault": null}
+{"act": "DBG", "site": "136", "text": "Artikel 123–129", "art": "129", "path": "", "fault": null}
+{"act": "DBG", "site": "136a/2", "text": "Artikel 99a", "art": "99a", "path": "", "fault": null}
+{"act": "DBG", "site": "136a/2", "text": "Artikel 133 Absatz 3", "art": "133", "path": "3", "fault": null}
+{"act": "DBG", "site": "137/1/a", "text": "Artikel 88 oder 100", "art": "88", "path": "", "fault": null}
+{"act": "DBG", "site": "137/1/a", "text": "Artikel 88 oder 100", "art": "100", "path": "", "fault": null}
+{"act": "DBG", "site": "137/1/b", "text": "Artikel 88 oder 100", "art": "88", "path": "", "fault": null}
+{"act": "DBG", "site": "137/1/b", "text": "Artikel 88 oder 100", "art": "100", "path": "", "fault": null}
+{"act": "DBG", "site": "139/1", "text": "Artikel 132", "art": "132", "path": "", "fault": null}
+{"act": "DBG", "site": "140/1", "text": "Artikel 132 Absatz 2", "art": "132", "path": "2", "fault": null}
+{"act": "DBG", "site": "140/4", "text": "Artikel 133", "art": "133", "path": "", "fault": null}
+{"act": "DBG", "site": "142/5", "text": "Artikel 114", "art": "114", "path": "", "fault": null}
+{"act": "DBG", "site": "145/2", "text": "Artikel 140–144", "art": "140", "path": "", "fault": null}
+{"act": "DBG", "site": "145/2", "text": "Artikel 140–144", "art": "144", "path": "", "fault": null}
+{"act": "DBG", "site": "158/3", "text": "Artikel 127 und 128", "art": "127", "path": "", "fault": null}
+{"act": "DBG", "site": "158/3", "text": "Artikel 127 und 128", "art": "128", "path": "", "fault": null}
+{"act": "DBG", "site": "159/3", "text": "Art. 3", "art": "3", "path": "", "fault": null}
+{"act": "DBG", "site": "161/2", "text": "Art. 79 Abs. 2", "art": "79", "path": "2", "fault": null}
+{"act": "DBG", "site": "161/3/a", "text": "Art. 38", "art": "38", "path": "", "fault": null}
+{"act": "DBG", "site": "161/3/c", "text": "Art. 151", "art": "151", "path": "", "fault": null}
+{"act": "DBG", "site": "161/4/c", "text": "Art. 4, 5 und 51", "art": "4", "path": "", "fault": null}
+{"act": "DBG", "site": "161/4/c", "text": "Art. 4, 5 und 51", "art": "5", "path": "", "fault": null}
+{"act": "DBG", "site": "161/4/c", "text": "Art. 4, 5 und 51", "art": "51", "path": "", "fault": null}
+{"act": "DBG", "site": "163/1", "text": "Art. 161 Abs. 1", "art": "161", "path": "1", "fault": null}
+{"act": "DBG", "site": "167g/4", "text": "Artikel 132–135 und 140–145", "art": "132", "path": "", "fault": null}
+{"act": "DBG", "site": "167g/4", "text": "Artikel 132–135 und 140–145", "art": "135", "path": "", "fault": null}
+{"act": "DBG", "site": "167g/4", "text": "Artikel 132–135 und 140–145", "art": "140", "path": "", "fault": null}
+{"act": "DBG", "site": "167g/4", "text": "Artikel 132–135 und 140–145", "art": "145", "path": "", "fault": null}
+{"act": "DBG", "site": "168/3", "text": "Art. 132", "art": "132", "path": "", "fault": null}
+{"act": "DBG", "site": "169/3", "text": "Artikel 146", "art": "146", "path": "", "fault": null}
+{"act": "DBG", "site": "172/1", "text": "Art. 4 Abs. 1 Bst. c und 51 Abs. 1 Bst. c", "art": "4", "path": "1/c", "fault": null}
+{"act": "DBG", "site": "172/1", "text": "Art. 4 Abs. 1 Bst. c und 51 Abs. 1 Bst. c", "art": "51", "path": "1/c", "fault": null}
+{"act": "DBG", "site": "177/3", "text": "Artikel 175 Absatz 3 Buchstaben a und b", "art": "175", "path": "3/a", "fault": null}
+{"act": "DBG", "site": "177/3", "text": "Artikel 175 Absatz 3 Buchstaben a und b", "art": "175", "path": "3/b", "fault": null}
+{"act": "DBG", "site": "180", "text": "Artikel 177", "art": "177", "path": "", "fault": null}
+{"act": "DBG", "site": "180", "text": "Artikel 177", "art": "177", "path": "", "fault": null}
+{"act": "DBG", "site": "181/2", "text": "Artikel 177", "art": "177", "path": "", "fault": null}
+{"act": "DBG", "site": "181/3", "text": "Artikel 177", "art": "177", "path": "", "fault": null}
+{"act": "DBG", "site": "183/1bis", "text": "Art. 130 Abs. 2", "art": "130", "path": "2", "fault": null}
+{"act": "DBG", "site": "183/1bis", "text": "Artikel 132 Absatz 3", "art": "132", "path": "3", "fault": null}
+{"act": "DBG", "site": "184/1/b/1", "text": "Art. 175 Abs. 1", "art": "175", "path": "1", "fault": null}
+{"act": "DBG", "site": "184/1/b/2", "text": "Art. 175 Abs. 1", "art": "175", "path": "1", "fault": null}
+{"act": "DBG", "site": "184/1/b/2", "text": "Art. 178 Abs. 1–3", "art": "178", "path": "1", "fault": null}
+{"act": "DBG", "site": "184/1/b/2", "text": "Art. 178 Abs. 1–3", "art": "178", "path": "3", "fault": null}
+{"act": "DBG", "site": "184/2", "text": "Art. 182 Abs. 1", "art": "182", "path": "1", "fault": null}
+{"act": "DBG", "site": "185/1", "text": "Artikeln 160 und 163–172", "art": "160", "path": "", "fault": null}
+{"act": "DBG", "site": "185/1", "text": "Artikeln 160 und 163–172", "art": "163", "path": "", "fault": null}
+{"act": "DBG", "site": "185/1", "text": "Artikeln 160 und 163–172", "art": "172", "path": "", "fault": null}
+{"act": "DBG", "site": "185/3", "text": "Artikel 120 Absätze 2 und 3", "art": "120", "path": "2", "fault": null}
+{"act": "DBG", "site": "185/3", "text": "Artikel 120 Absätze 2 und 3", "art": "120", "path": "3", "fault": null}
+{"act": "DBG", "site": "186/1", "text": "Artikel 175–177", "art": "175", "path": "", "fault": null}
+{"act": "DBG", "site": "186/1", "text": "Artikel 175–177", "art": "177", "path": "", "fault": null}
+{"act": "DBG", "site": "186/3", "text": "Artikel 175 Absatz 3 oder Artikel 181a Absatz 1", "art": "175", "path": "3", "fault": null}
+{"act": "DBG", "site": "186/3", "text": "Artikel 175 Absatz 3 oder Artikel 181a Absatz 1", "art": "181a", "path": "1", "fault": null}
+{"act": "DBG", "site": "186/3", "text": "Artikeln 177 Absatz 3 und 181a Absätze 3 und 4", "art": "177", "path": "3", "fault": null}
+{"act": "DBG", "site": "186/3", "text": "Artikeln 177 Absatz 3 und 181a Absätze 3 und 4", "art": "181a", "path": "3", "fault": null}
+{"act": "DBG", "site": "186/3", "text": "Artikeln 177 Absatz 3 und 181a Absätze 3 und 4", "art": "181a", "path": "4", "fault": null}
+{"act": "DBG", "site": "187/2", "text": "Artikel 175 Absatz 3 oder Artikel 181a Absatz 1", "art": "175", "path": "3", "fault": null}
+{"act": "DBG", "site": "187/2", "text": "Artikel 175 Absatz 3 oder Artikel 181a Absatz 1", "art": "181a", "path": "1", "fault": null}
+{"act": "DBG", "site": "187/2", "text": "Artikeln 177 Absatz 3 und 181a Absätze 3 und 4", "art": "177", "path": "3", "fault": null}
+{"act": "DBG", "site": "187/2", "text": "Artikeln 177 Absatz 3 und 181a Absätze 3 und 4", "art": "181a", "path": "3", "fault": null}
+{"act": "DBG", "site": "187/2", "text": "Artikeln 177 Absatz 3 und 181a Absätze 3 und 4", "art": "181a", "path": "4", "fault": null}
+{"act": "DBG", "site": "188/1", "text": "Artikeln 186–187", "art": "186", "path": "", "fault": null}
+{"act": "DBG", "site": "188/1", "text": "Artikeln 186–187", "art": "187", "path": "", "fault": null}
+{"act": "DBG", "site": "190/2", "text": "Art. 175 und 176", "art": "175", "path": "", "fault": null}
+{"act": "DBG", "site": "190/2", "text": "Art. 175 und 176", "art": "176", "path": "", "fault": null}
+{"act": "DBG", "site": "190/2", "text": "Art. 186 und 187", "art": "186", "path": "", "fault": null}
+{"act": "DBG", "site": "190/2", "text": "Art. 186 und 187", "art": "187", "path": "", "fault": null}
+{"act": "DBG", "site": "191/2", "text": "Artikel 126 Absatz 2", "art": "126", "path": "2", "fault": null}
+{"act": "DBG", "site": "192/2", "text": "Artikel 127–129", "art": "127", "path": "", "fault": null}
+{"act": "DBG", "site": "192/2", "text": "Artikel 127–129", "art": "129", "path": "", "fault": null}
+{"act": "DBG", "site": "192/2", "text": "Artikel 174", "art": "174", "path": "", "fault": null}
+{"act": "DBG", "site": "193/3", "text": "Artikel 114", "art": "114", "path": "", "fault": null}
+{"act": "DBG", "site": "194/1", "text": "Art. 175 und 176", "art": "175", "path": "", "fault": null}
+{"act": "DBG", "site": "194/1", "text": "Art. 175 und 176", "art": "176", "path": "", "fault": null}
+{"act": "DBG", "site": "195/1", "text": "Art. 111 und 112", "art": "111", "path": "", "fault": null}
+{"act": "DBG", "site": "195/1", "text": "Art. 111 und 112", "art": "112", "path": "", "fault": null}
+{"act": "DBG", "site": "195/2", "text": "Artikel 109", "art": "109", "path": "", "fault": null}
+{"act": "DBG", "site": "195/3", "text": "Artikel 183 Absatz 4", "art": "183", "path": "4", "fault": null}
+{"act": "DBG", "site": "205a/1", "text": "Artikel 20 Absatz 1 Buchstabe a", "art": "20", "path": "1/a", "fault": null}
+{"act": "DBG", "site": "205a/2", "text": "Artikel 20 Absatz 1 Buchstabe a", "art": "20", "path": "1/a", "fault": null}
+{"act": "DBG", "site": "205b", "text": "Artikel 20a Absatz 1 Buchstabe a", "art": "20a", "path": "1/a", "fault": null}
+{"act": "DBG", "site": "207a/1", "text": "Artikel 70 Absatz 1", "art": "70", "path": "1", "fault": null}
+{"act": "DBG", "site": "207a/2", "text": "Art. 62 Abs. 4 und Art. 70 Abs. 4 Bst. a", "art": "62", "path": "4", "fault": null}
+{"act": "DBG", "site": "207a/2", "text": "Art. 62 Abs. 4 und Art. 70 Abs. 4 Bst. a", "art": "70", "path": "4/a", "fault": null}

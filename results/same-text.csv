@@ -29,6 +29,10 @@ d395c3f50d,KAG 149/1,"Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsä
 6017292d70,FINMAG 47/1,"Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich"
 6017292d70,FinfraG 147/1,"Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich"
 6017292d70,VAG 87/1,"Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich"
+5d8ad75d76,DBG 169/4,Beschwerden gegen Sicherstellungsverfügungen haben keine aufschiebende Wirkung
+5d8ad75d76,MWSTG 93/5,Beschwerden gegen Sicherstellungsverfügungen haben keine aufschiebende Wirkung
+5d8ad75d76,StG 43/4,Beschwerden gegen Sicherstellungsverfügungen haben keine aufschiebende Wirkung
+5d8ad75d76,VStG 47/4,Beschwerden gegen Sicherstellungsverfügungen haben keine aufschiebende Wirkung
 4b520a8841,FIDLEG 89,"Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich"
 4b520a8841,FinfraG 150,"Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich"
 4b520a8841,StGB 325ter/1,"Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich"
@@ -78,6 +82,15 @@ db044a9a31,FinfraV 10/1/b/2,einen Auszug aus dem Handelsregister oder eine entsp
 a44bf9b504,BankV 8/1/b/4,Angaben über abgeschlossene und hängige Gerichts- und Verwaltungsverfahren
 a44bf9b504,FINIV 13/1/b/4,Angaben über abgeschlossene und hängige Gerichts- und Verwaltungsverfahren
 a44bf9b504,FinfraV 10/1/b/4,Angaben über abgeschlossene und hängige Gerichts- und Verwaltungsverfahren
+d369e337cf,DBG 112a/1,"Die ESTV betreibt zur Erfüllung der Aufgaben nach diesem Gesetz ein Informationssystem. Dieses kann besonders schützenswerte Personendaten über administrative und strafrechtliche Sanktionen enthalten, die steuerrechtlich wesentlich sind"
+d369e337cf,StG 32a/1,"Die ESTV betreibt zur Erfüllung der Aufgaben nach diesem Gesetz ein Informationssystem. Dieses kann besonders schützenswerte Personendaten über administrative und strafrechtliche Sanktionen enthalten, die steuerrechtlich wesentlich sind"
+d369e337cf,VStG 36a/1,"Die ESTV betreibt zur Erfüllung der Aufgaben nach diesem Gesetz ein Informationssystem. Dieses kann besonders schützenswerte Personendaten über administrative und strafrechtliche Sanktionen enthalten, die steuerrechtlich wesentlich sind"
+c1ee1c9ba7,DBG 112a/3,"Die Daten werden einzeln, auf Listen oder auf elektronischen Datenträgern übermittelt. Sie können auch mittels eines Abrufverfahrens zugänglich gemacht werden. Diese Amtshilfe ist kostenlos"
+c1ee1c9ba7,StG 32a/3,"Die Daten werden einzeln, auf Listen oder auf elektronischen Datenträgern übermittelt. Sie können auch mittels eines Abrufverfahrens zugänglich gemacht werden. Diese Amtshilfe ist kostenlos"
+c1ee1c9ba7,VStG 36a/3,"Die Daten werden einzeln, auf Listen oder auf elektronischen Datenträgern übermittelt. Sie können auch mittels eines Abrufverfahrens zugänglich gemacht werden. Diese Amtshilfe ist kostenlos"
+da3a8a63d9,DBG 112a/6,"Der Bundesrat kann Ausführungsbestimmungen erlassen, insbesondere über die Organisation und den Betrieb des Informationssystems, über die Kategorien der zu erfassenden Daten, über die Zugriffs- und Bearbeitungsberechtigung, über die Aufbewahrungsdauer sowie die Archivierung und Vernichtung der Daten"
+da3a8a63d9,StG 32a/5,"Der Bundesrat kann Ausführungsbestimmungen erlassen, insbesondere über die Organisation und den Betrieb des Informationssystems, über die Kategorien der zu erfassenden Daten, über die Zugriffs- und Bearbeitungsberechtigung, über die Aufbewahrungsdauer sowie die Archivierung und Vernichtung der Daten"
+da3a8a63d9,VStG 36a/5,"Der Bundesrat kann Ausführungsbestimmungen erlassen, insbesondere über die Organisation und den Betrieb des Informationssystems, über die Kategorien der zu erfassenden Daten, über die Zugriffs- und Bearbeitungsberechtigung, über die Aufbewahrungsdauer sowie die Archivierung und Vernichtung der Daten"
 fa2067c7bb,ERV 32/1/a,der Verlustvortrag und der Verlust des laufenden Geschäftsjahres
 fa2067c7bb,FINIV 30/a,der Verlustvortrag und der Verlust des laufenden Geschäftsjahres
 fa2067c7bb,FINIV 46/a,der Verlustvortrag und der Verlust des laufenden Geschäftsjahres
@@ -87,6 +100,15 @@ fa2067c7bb,KKV 23/a,der Verlustvortrag und der Verlust des laufenden Geschäftsj
 d36fb741e7,FINIV 75/5,Für die Erstattung der Meldung können Dritte beigezogen werden
 d36fb741e7,FinfraG 104/5,Für die Erstattung der Meldung können Dritte beigezogen werden
 d36fb741e7,FinfraV 37/5,Für die Erstattung der Meldung können Dritte beigezogen werden
+471592eb00,MWSTG 65a/1,Der Bundesrat kann die elektronische Durchführung von Verfahren nach diesem Gesetz vorschreiben. Dabei regelt er die Modalitäten der Durchführung
+471592eb00,StG 41a/1,Der Bundesrat kann die elektronische Durchführung von Verfahren nach diesem Gesetz vorschreiben. Dabei regelt er die Modalitäten der Durchführung
+471592eb00,VStG 34a/1,Der Bundesrat kann die elektronische Durchführung von Verfahren nach diesem Gesetz vorschreiben. Dabei regelt er die Modalitäten der Durchführung
+c2180b541c,MWSTG 65a/2,Die ESTV stellt bei der elektronischen Durchführung von Verfahren die Authentizität und Integrität der übermittelten Daten sicher
+c2180b541c,StG 41a/2,Die ESTV stellt bei der elektronischen Durchführung von Verfahren die Authentizität und Integrität der übermittelten Daten sicher
+c2180b541c,VStG 34a/2,Die ESTV stellt bei der elektronischen Durchführung von Verfahren die Authentizität und Integrität der übermittelten Daten sicher
+3913f744a2,PfG 46/1/c,"die ordnungsgemässe Durchführung einer Buchprüfung oder andern amtlichen Kontrolle erschwert, behindert oder verunmöglicht"
+3913f744a2,StG 46/1/e,"die ordnungsgemässe Durchführung einer Buchprüfung oder andern amtlichen Kontrolle erschwert, behindert oder verunmöglicht"
+3913f744a2,VStG 62/1/g,"die ordnungsgemässe Durchführung einer Buchprüfung oder andern amtlichen Kontrolle erschwert, behindert oder verunmöglicht"
 dbc7921467,ABV-FINMA 14/b,die zuständigen ausländischen Aufsichtsbehörden keine Einwände gegen die Errichtung der Vertretung erheben
 dbc7921467,FINIG 59/1/b,die zuständigen ausländischen Aufsichtsbehörden keine Einwände gegen die Errichtung der Vertretung erheben
 22acd10c1d,AOV 13/2/a,"Gesellschaften, die mit der Prüfgesellschaft unter einheitlicher Leitung stehen"
@@ -173,6 +195,10 @@ f15a32e4af,FinfraV 10/2,"Personen, die eine qualifizierte Beteiligung besitzen, 
 9e66f96831,OR 963/2/2,"direkt oder indirekt über das Recht verfügt, die Mehrheit der Mitglieder des obersten Leitungs- oder Verwaltungsorgans zu bestellen oder abzuberufen"
 0023b29973,BankV 26/2/h,Unzulässigkeit der Verrechnung von Aktiven und Passiven sowie von Aufwand und Ertrag
 0023b29973,RelV-FINMA 4/i,Unzulässigkeit der Verrechnung von Aktiven und Passiven sowie von Aufwand und Ertrag
+7155bc19ff,DBG 166/2,Zahlungserleichterungen können von einer angemessenen Sicherheitsleistung abhängig gemacht werden
+7155bc19ff,MWSTG 90/2,Zahlungserleichterungen können von einer angemessenen Sicherheitsleistung abhängig gemacht werden
+50017f6821,DBG 104a/1,Die Kantone sehen die Möglichkeit elektronischer Verfahren vor. Dabei stellen sie die Authentizität und Integrität der übermittelten Daten nach kantonalem Recht sicher
+50017f6821,VStG 35a/1,Die Kantone sehen die Möglichkeit elektronischer Verfahren vor. Dabei stellen sie die Authentizität und Integrität der übermittelten Daten nach kantonalem Recht sicher
 26588804b7,DatV-FINMA 2/2,Die Geschäftsleitung der FINMA regelt in einem Bearbeitungsreglement
 26588804b7,PDV-FINMA 2/3,Die Geschäftsleitung der FINMA regelt in einem Bearbeitungsreglement
 ab680fa422,ERV 32/1/b,der ungedeckte Wertberichtigungs- und Rückstellungsbedarf des laufenden Geschäftsjahres
@@ -275,12 +301,56 @@ a192f99eaa,LROV-FINMA 2/a,"Wertpapierfinanzierungsgeschäfte (Securities Financi
 8ad015320a,LROV-FINMA 2/c,Repo- und repoähnliche Geschäfte mit Effekten: Wertpapierpensionsgeschäfte (Repurchase- und Reverse-Repurchase-Agreements) und Wertpapierleihgeschäfte (Securities Lending und Borrowing)
 84c187807e,KreV-FINMA 2/d,"Derivatgeschäfte mit Margenausgleich: Derivatgeschäfte, bei denen aufgrund einer Margenvereinbarung (Margin Agreement) in regelmässigen Zeitabständen Margenzahlungen aufgrund des Netto-Marktwerts der in der Margenvereinbarung eingeschlossenen Derivatkontrakte berechnet und geleistet beziehungsweise erhalten werden, unter Vorbehalt allfälliger Schwellenwerte und Mindesttransferbeträge; ausgenommen sind Transaktionen mit einseitigen Margenvereinbarungen, bei denen die Bank nur Sicherheiten leistet, aber nicht erhält"
 84c187807e,LROV-FINMA 2/e,"Derivatgeschäfte mit Margenausgleich: Derivatgeschäfte, bei denen aufgrund einer Margenvereinbarung (Margin Agreement) in regelmässigen Zeitabständen Margenzahlungen aufgrund des Netto-Marktwerts der in der Margenvereinbarung eingeschlossenen Derivatkontrakte berechnet und geleistet beziehungsweise erhalten werden, unter Vorbehalt allfälliger Schwellenwerte und Mindesttransferbeträge; ausgenommen sind Transaktionen mit einseitigen Margenvereinbarungen, bei denen die Bank nur Sicherheiten leistet, aber nicht erhält"
+c981505af7,MWSTG 65a/3,"Sie kann bei der elektronischen Einreichung von Eingaben, deren Unterzeichnung gesetzlich vorgeschrieben ist, anstelle der qualifizierten elektronischen Signatur eine andere elektronische Bestätigung der Angaben durch die steuerpflichtige oder antragstellende Person anerkennen"
+c981505af7,VStG 34a/3,"Sie kann bei der elektronischen Einreichung von Eingaben, deren Unterzeichnung gesetzlich vorgeschrieben ist, anstelle der qualifizierten elektronischen Signatur eine andere elektronische Bestätigung der Angaben durch die steuerpflichtige oder antragstellende Person anerkennen"
+73a529f7fb,MWSTG 93/1,"Die ESTV kann Steuern, Zinsen und Kosten, auch wenn sie weder rechtskräftig festgesetzt noch fällig sind, sicherstellen lassen, wenn"
+73a529f7fb,VStG 47/1,"Die ESTV kann Steuern, Zinsen und Kosten, auch wenn sie weder rechtskräftig festgesetzt noch fällig sind, sicherstellen lassen, wenn"
 ca60dded8f,OR 3 SchlB XIII,Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes
 ca60dded8f,OR 4 SchlB 23.3.1962,Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes
 ca60dded8f,OR 8 SchlB X,Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes
 ca60dded8f,PfG 52/1,Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes
 829a65a249,OffV-FINMA 2/1/c,Finanzgruppen und Finanzkonglomerate nach Artikel 3c Absätze 1 und 2 BankG
 829a65a249,RelV-FINMA 1/1/c,Finanzgruppen und Finanzkonglomerate nach Artikel 3c Absätze 1 und 2 BankG
+cf8be1473a,StG 30/4,Stillstand und Unterbrechung wirken gegenüber allen Zahlungspflichtigen
+cf8be1473a,VStG 17/4,Stillstand und Unterbrechung wirken gegenüber allen Zahlungspflichtigen
+1aa799da8e,StG 32/1,"Die Steuerbehörden der Kantone, Bezirke, Kreise und Gemeinden und die ESTV unterstützen sich gegenseitig in der Erfüllung ihrer Aufgabe; sie haben sich kostenlos die zweckdienlichen Meldungen zu erstatten, die benötigten Auskünfte zu erteilen und in amtliche Akten Einsicht zu gewähren"
+1aa799da8e,VStG 36/1,"Die Steuerbehörden der Kantone, Bezirke, Kreise und Gemeinden und die ESTV unterstützen sich gegenseitig in der Erfüllung ihrer Aufgabe; sie haben sich kostenlos die zweckdienlichen Meldungen zu erstatten, die benötigten Auskünfte zu erteilen und in amtliche Akten Einsicht zu gewähren"
+93aa5025c3,StG 32/4,Die mit öffentlich-rechtlichen Aufgaben betrauten Organisationen sind im Rahmen dieser Aufgaben gleich den Behörden zur Auskunft verpflichtet; Absatz 3 findet sinngemässe Anwendung
+93aa5025c3,VStG 36/4,Die mit öffentlich-rechtlichen Aufgaben betrauten Organisationen sind im Rahmen dieser Aufgaben gleich den Behörden zur Auskunft verpflichtet; Absatz 3 findet sinngemässe Anwendung
+30a78603d8,StG 32a/4,"Personendaten und die zu ihrer Bearbeitung verwendeten Einrichtungen wie Datenträger, EDV-Programme und Programmdokumentationen sind vor unbefugtem Verwenden, Verändern oder Zerstören sowie vor Diebstahl zu schützen"
+30a78603d8,VStG 36a/4,"Personendaten und die zu ihrer Bearbeitung verwendeten Einrichtungen wie Datenträger, EDV-Programme und Programmdokumentationen sind vor unbefugtem Verwenden, Verändern oder Zerstören sowie vor Diebstahl zu schützen"
+0855244b1e,StG 33/1,"Wer mit dem Vollzug dieses Gesetzes betraut ist oder dazu beigezogen wird, hat gegenüber andern Amtsstellen und Privaten über die in Ausübung seines Amtes gemachten Wahrnehmungen Stillschweigen zu bewahren und den Einblick in amtliche Akten zu verweigern"
+0855244b1e,VStG 37/1,"Wer mit dem Vollzug dieses Gesetzes betraut ist oder dazu beigezogen wird, hat gegenüber andern Amtsstellen und Privaten über die in Ausübung seines Amtes gemachten Wahrnehmungen Stillschweigen zu bewahren und den Einblick in amtliche Akten zu verweigern"
+90e7064baf,StG 33/2/b,"gegenüber Organen der Rechtspflege und der Verwaltung, die vom Bundesrat allgemein oder vom Eidgenössischen Finanzdepartement im Einzelfalle zur Einholung amtlicher Auskünfte bei den mit dem Vollzug dieses Gesetzes betrauten Behörden ermächtigt worden sind"
+90e7064baf,VStG 37/2/b,"gegenüber Organen der Rechtspflege und der Verwaltung, die vom Bundesrat allgemein oder vom Eidgenössischen Finanzdepartement im Einzelfalle zur Einholung amtlicher Auskünfte bei den mit dem Vollzug dieses Gesetzes betrauten Behörden ermächtigt worden sind"
+64ddd02b0d,StG 35/1/a,"Steuerabrechnungen, Steuererklärungen und Fragebogen vollständig und genau auszufüllen"
+64ddd02b0d,VStG 39/1/a,"Steuerabrechnungen, Steuererklärungen und Fragebogen vollständig und genau auszufüllen"
+98c4ec40c8,StG 35/1/b,"seine Geschäftsbücher ordnungsgemäss zu führen und sie, die Belege und andere Urkunden auf Verlangen beizubringen"
+98c4ec40c8,VStG 39/1/b,"seine Geschäftsbücher ordnungsgemäss zu führen und sie, die Belege und andere Urkunden auf Verlangen beizubringen"
+15ffd7b3a7,StG 35/3,"Wird die Auskunftspflicht bestritten, so trifft die ESTV eine Verfügung"
+15ffd7b3a7,VStG 39/3,"Wird die Auskunftspflicht bestritten, so trifft die ESTV eine Verfügung"
+fe4e5eac83,StG 37/4,"Lässt sich der Anstand nicht erledigen, so trifft die ESTV einen Entscheid"
+fe4e5eac83,VStG 40/4,"Lässt sich der Anstand nicht erledigen, so trifft die ESTV einen Entscheid"
+cb12e5fc2e,StG 39/1,Verfügungen und Entscheide der ESTV können innert 30 Tagen nach der Eröffnung mit Einsprache angefochten werden
+cb12e5fc2e,VStG 42/1,Verfügungen und Entscheide der ESTV können innert 30 Tagen nach der Eröffnung mit Einsprache angefochten werden
+cfd23bf3ed,StG 39/2,Die Einsprache ist schriftlich bei der ESTV einzureichen; sie hat einen bestimmten Antrag zu enthalten und die zu seiner Begründung dienenden Tatsachen anzugeben
+cfd23bf3ed,VStG 42/2,Die Einsprache ist schriftlich bei der ESTV einzureichen; sie hat einen bestimmten Antrag zu enthalten und die zu seiner Begründung dienenden Tatsachen anzugeben
+146f3761c3,StG 39/3,"Ist gültig Einsprache erhoben worden, so hat die ESTV die Verfügung oder den Entscheid ohne Bindung an die gestellten Anträge zu überprüfen"
+146f3761c3,VStG 42/3,"Ist gültig Einsprache erhoben worden, so hat die ESTV die Verfügung oder den Entscheid ohne Bindung an die gestellten Anträge zu überprüfen"
+c4d0dfbb11,StG 39/4,"Das Einspracheverfahren ist trotz Rückzug der Einsprache weiterzuführen, wenn Anhaltspunkte dafür vorliegen, dass die Verfügung oder der Entscheid dem Gesetz nicht entspricht"
+c4d0dfbb11,VStG 42/4,"Das Einspracheverfahren ist trotz Rückzug der Einsprache weiterzuführen, wenn Anhaltspunkte dafür vorliegen, dass die Verfügung oder der Entscheid dem Gesetz nicht entspricht"
+f9c5799535,StG 39/5,Der Einspracheentscheid ist zu begründen und hat eine Rechtsmittelbelehrung zu enthalten
+f9c5799535,VStG 42/5,Der Einspracheentscheid ist zu begründen und hat eine Rechtsmittelbelehrung zu enthalten
+4fb37a90ea,StG 41/1,Im Veranlagungs- und im Einspracheverfahren werden in der Regel keine Kosten berechnet
+4fb37a90ea,VStG 44/1,Im Veranlagungs- und im Einspracheverfahren werden in der Regel keine Kosten berechnet
+01bece94be,StG 43/1/b,"der Zahlungspflichtige keinen Wohnsitz in der Schweiz hat oder Anstalten trifft, den Wohnsitz in der Schweiz aufzugeben oder sich im Handelsregister löschen zu lassen"
+01bece94be,VStG 47/1/b,"der Zahlungspflichtige keinen Wohnsitz in der Schweiz hat oder Anstalten trifft, den Wohnsitz in der Schweiz aufzugeben oder sich im Handelsregister löschen zu lassen"
+a97f074cba,StG 43/3,Gegen Sicherstellungsverfügungen der ESTV kann beim Bundesverwaltungsgericht Beschwerde geführt werden
+a97f074cba,VStG 47/3,Gegen Sicherstellungsverfügungen der ESTV kann beim Bundesverwaltungsgericht Beschwerde geführt werden
+a634c98e17,StG 46/1/d,"der Pflicht zur ordnungsgemässen Führung und Aufbewahrung der Geschäftsbücher, Register und Belege zuwiderhandelt"
+a634c98e17,VStG 62/1/f,"der Pflicht zur ordnungsgemässen Führung und Aufbewahrung der Geschäftsbücher, Register und Belege zuwiderhandelt"
+cc5d6b772e,StG 50/1,Das Verwaltungsstrafrechtsgesetz vom 22. März 1974 findet Anwendung; verfolgende und urteilende Verwaltungsbehörde im Sinne jenes Gesetzes ist die ESTV
+cc5d6b772e,VStG 67/1,Das Verwaltungsstrafrechtsgesetz vom 22. März 1974 findet Anwendung; verfolgende und urteilende Verwaltungsbehörde im Sinne jenes Gesetzes ist die ESTV
 7317a92166,StGB 305/2,"Begünstigt der Täter seine Angehörigen oder jemand anderen, zu dem er in so nahen persönlichen Beziehungen steht, dass sein Verhalten entschuldbar ist, so bleibt er straflos"
 7317a92166,VStrR 17/4,"Begünstigt der Täter seine Angehörigen oder jemand anderen, zu dem er in so nahen persönlichen Beziehungen steht, dass sein Verhalten entschuldbar ist, so bleibt er straflos"
 a6f162ded6,StGB 349f/4/b,zwischen auf Tatsachen und auf persönlichen Einschätzungen beruhenden Personendaten

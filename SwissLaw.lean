@@ -11,6 +11,7 @@ import SwissLaw.Gen.Norms
 import SwissLaw.Gen.FinmaTasks
 import SwissLaw.Gen.Upcoming2027
 import SwissLaw.Gen.Upcoming2027.BankV
+import SwissLaw.Gen.Upcoming2027.DBG
 import SwissLaw.Gen.Upcoming2027.ERV
 import SwissLaw.Gen.Upcoming2027.FINMAG
 import SwissLaw.Gen.Upcoming2027.FINMA_GebV
@@ -19,13 +20,18 @@ import SwissLaw.Gen.Upcoming2027.GwV_FINMA
 import SwissLaw.Gen.Upcoming2027.LiqV
 import SwissLaw.Gen.Upcoming2027.LiqV_FINMA
 import SwissLaw.Gen.Upcoming2027.RVV_FINMA
+import SwissLaw.Gen.Upcoming2027.VStG
 import SwissLaw.Gen.Upcoming202707
 import SwissLaw.Gen.Upcoming202707.OR
+import SwissLaw.Gen.Upcoming2028
+import SwissLaw.Gen.Upcoming2028.DBG
 import SwissLaw.Gen.Upcoming2029
 import SwissLaw.Gen.Upcoming2029.BV
+import SwissLaw.Gen.Upcoming2029.DBG
 import SwissLaw.Gen.Upcoming2029.ERV
 import SwissLaw.Gen.Upcoming2029.FinfraG
 import SwissLaw.Gen.Upcoming2029.OR
+import SwissLaw.Gen.Upcoming2032
 import SwissLaw.Gen.Proposed
 import SwissLaw.Gen.FinmaProjects
 import SwissLaw.Gen.Timeline

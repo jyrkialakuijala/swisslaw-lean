@@ -109,6 +109,12 @@ BankV,49/1,inline,Meldefrist,délai d’annonce,termine di comunicazione
 BankV,50/1,inline,SHAB,FOSC,FUSC
 BankV,64/1,inline,Recovery-Plan,recovery plan,«recovery plan»
 BankV,64/2,inline,Resolution-Plan,resolution plan,«resolution plan»
+DBG,14/6,inline,EFD,DFF,DFF
+DBG,20/3,inline,Reserven aus Kapitaleinlagen,réserves issues d’apports de capital,riserve da apporti di capitale
+DBG,80/1bis,inline,Verkauf,vente,vendita
+DBG,85/1,inline,ESTV,AFC,AFC
+DBG,167b/1,inline,Erlassbehörde,autorité de remise,autorità di condono
+DBG,201,inline,BdBSt,,
 DatV-FINMA,5/1/b,inline,UID,IDE,IDI
 ERV,4/1/d,article,Beteiligungstitel,titre de participation,titolo di partecipazione
 ERV,4/1/f,inline,CAP,"definition of capital, CAP",CAP
@@ -675,6 +681,10 @@ SchKG,173b/1,inline,FINMA,FINMA,FINMA
 SchKG,197/1,inline,Konkursmasse,,
 SchKG,208/2,inline,Diskonto,,
 SchKG,310/1,inline,Nachlassforderungen,créances concordataires,crediti concordatari
+StG,13/3/b/1,inline,Händler,commerçants,negoziatori
+StG,13/3/b/2,inline,Vermittler,intermédiaires,mediatori
+StG,14/1/f,inline,Euroobligationen,euro-obligations,euro-obbligazioni
+StG,31,inline,ESTV,AFC,AFC
 StGB,64/1bis,inline,Zwölfter Titelter,titre 12ter,titolo dodicesimoter
 StGB,317bis/1,inline,NDB,,SIC
 StGB,349b/1,inline,Schengen-Staaten,États Schengen,Stati Schengen
@@ -695,3 +705,8 @@ VAG,30e/3/b,inline,Compliance,compliance,conformità alle norme
 VAG,32/1/a,inline,Schadenregelungsunternehmen,entreprise gestionnaire des sinistres,impresa di gestione dei sinistri
 VAG,42/1,inline,Register,registre,registro
 VAG,52a/3,inline,Sanierungsbeauftragte oder Sanierungsbeauftragter,délégué à l’assainissement,incaricato del risanamento
+VStG,4a/4,inline,Reserven aus Kapitaleinlagen,réserves issues d’apports de capital,riserve da apporti di capitale
+VStG,5/1bis,inline,ESTV,AFC,AFC
+VStG,5/1/g,inline,FINMA,LB,LBCR
+VStG,11/2,inline,Affidavit,affidavit,affidavit
+VStG,35/3,inline,Verrechnungssteuerämter,offices cantonaux de l’impôt anticipé,uffici cantonali dell’imposta preventiva

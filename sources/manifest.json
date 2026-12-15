@@ -488,5 +488,35 @@
   "file": "SR-961.011-AVO-de-20260226.txt",
   "sha256": "8f4f1aa07de913a399a52d1e6edb64ab58e1bf54ddd9eac6f8191486c734fa5f",
   "xmlSha256": "1dbfc7e7775366565af57dcdee9dd3513f1a4f6de4ff7165e2c22804492a2a83"
+ },
+ {
+  "abbrev": "VStG",
+  "sr": "642.21",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/1966/371_385_384",
+  "version": "2025-01-01",
+  "language": "de",
+  "file": "SR-642.21-VStG-de-20250101.txt",
+  "sha256": "5662b24835a1ff5a56d652529c09d023443ca10039bf71dcb429ec5b101a4d1a",
+  "xmlSha256": "afdc571c7fd9783e93c1685dd0192407d1d6cd4dbff95c671de862b8c0a1a8c2"
+ },
+ {
+  "abbrev": "StG",
+  "sr": "641.10",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/1974/11_11_11",
+  "version": "2024-01-01",
+  "language": "de",
+  "file": "SR-641.10-StG-de-20240101.txt",
+  "sha256": "34dad5c8ea659bcbc12f3b58d9e5c2af21da955abe93aac0b92b89a95b26531c",
+  "xmlSha256": "ac29dc90fd897854e501af23ed03a0e1323d260029c20aefa7791f2fa6ddbe6d"
+ },
+ {
+  "abbrev": "DBG",
+  "sr": "642.11",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184",
+  "version": "2026-09-02",
+  "language": "de",
+  "file": "SR-642.11-DBG-de-20260902.txt",
+  "sha256": "26570fb83e5f15a03c0a7d527e886a889705b122328aae357ff6f4c1985e9dc0",
+  "xmlSha256": "fa8b8259befc73a1e86d03622f523bf688200a99c0f02909cb4392acc0f1d971"
  }
 ]

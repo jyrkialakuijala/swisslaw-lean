@@ -2,12 +2,14 @@
 import SwissLaw.Gen
 import SwissLaw.Gen.Upcoming2027
 import SwissLaw.Gen.Upcoming202707
+import SwissLaw.Gen.Upcoming2028
 import SwissLaw.Gen.Upcoming2029.BV
 import SwissLaw.Gen.Upcoming2029.ERV
 import SwissLaw.Gen.Upcoming2029.FinfraG
 import SwissLaw.Gen.Upcoming2029.OR
 import SwissLaw.Gen.Upcoming2029.SchKG
 import SwissLaw.Gen.Upcoming2029.VStrR
+import SwissLaw.Gen.Upcoming2029.DBG
 
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0
@@ -50,12 +52,15 @@ def intoBV : List Ref := [
   { site := "StGB:Ingress", text := "Artikel 123 Absätze 1 und 3", art := "123", path := "1", artIdx := 147, subIdx := some 0 },
   { site := "StGB:Ingress", text := "Artikel 123 Absätze 1 und 3", art := "123", path := "3", artIdx := 147, subIdx := some 2 },
   { site := "MWSTG:Ingress", text := "Artikel 130", art := "130", path := "", artIdx := 158, subIdx := none },
-  { site := "SchKG:Ingress", text := "Artikel 64", art := "64", path := "", artIdx := 70, subIdx := none },
   { site := "VStrR:Ingress", text := "Artikel 123 Absatz 1", art := "123", path := "1", artIdx := 147, subIdx := some 0 },
   { site := "VAG:Ingress", text := "Artikel 82 Absatz 1, 98 Absatz 3, 117 Absatz 1 und 122 Absatz 1", art := "82", path := "1", artIdx := 93, subIdx := some 0 },
   { site := "VAG:Ingress", text := "Artikel 82 Absatz 1, 98 Absatz 3, 117 Absatz 1 und 122 Absatz 1", art := "98", path := "3", artIdx := 112, subIdx := some 2 },
   { site := "VAG:Ingress", text := "Artikel 82 Absatz 1, 98 Absatz 3, 117 Absatz 1 und 122 Absatz 1", art := "117", path := "1", artIdx := 135, subIdx := some 0 },
-  { site := "VAG:Ingress", text := "Artikel 82 Absatz 1, 98 Absatz 3, 117 Absatz 1 und 122 Absatz 1", art := "122", path := "1", artIdx := 146, subIdx := some 0 }
+  { site := "VAG:Ingress", text := "Artikel 82 Absatz 1, 98 Absatz 3, 117 Absatz 1 und 122 Absatz 1", art := "122", path := "1", artIdx := 146, subIdx := some 0 },
+  { site := "StG:Ingress", text := "Artikel 132 Absatz 1 und 134", art := "132", path := "1", artIdx := 160, subIdx := some 0 },
+  { site := "StG:Ingress", text := "Artikel 132 Absatz 1 und 134", art := "134", path := "", artIdx := 162, subIdx := none },
+  { site := "DBG:Ingress", text := "Artikel 128 und 129", art := "128", path := "", artIdx := 155, subIdx := none },
+  { site := "DBG:Ingress", text := "Artikel 128 und 129", art := "129", path := "", artIdx := 156, subIdx := none }
 ]
 
 /-- The ones that will not resolve: exactly these. -/
@@ -104,6 +109,10 @@ def intoBankG : List Ref := [
   { site := "OR:653e/2", text := "Artikel 1 Absatz 1", art := "1", path := "1", artIdx := 0, subIdx := some 0 },
   { site := "OR:704/1/5", text := "Artikel 12", art := "12", path := "", artIdx := 34, subIdx := none },
   { site := "SchKG:219/4/K2/f", text := "Artikel 37a", art := "37a", path := "", artIdx := 77, subIdx := none },
+  { site := "DBG:70/6", text := "Artikel 7 Absatz 1", art := "7", path := "1", artIdx := 28, subIdx := some 0 },
+  { site := "DBG:70/6", text := "Artikeln 11 Absatz 4 oder 30b Absatz 6 oder 7 Buchstabe b", art := "11", path := "4", artIdx := 33, subIdx := some 6 },
+  { site := "DBG:70/6", text := "Artikeln 11 Absatz 4 oder 30b Absatz 6 oder 7 Buchstabe b", art := "30b", path := "6", artIdx := 64, subIdx := some 11 },
+  { site := "DBG:70/6", text := "Artikeln 11 Absatz 4 oder 30b Absatz 6 oder 7 Buchstabe b", art := "30b", path := "7/b", artIdx := 64, subIdx := some 14 },
   { site := "ERV:Ingress", text := "Artikel 3 Absatz 2 Buchstabe b, 3g, 4 Absätze 2 und 4, Artikel 4bis Absatz 2, 10 Absatz 4 Buchstabe a und 56", art := "3", path := "2/b", artIdx := 6, subIdx := some 3 },
   { site := "ERV:Ingress", text := "Artikel 3 Absatz 2 Buchstabe b, 3g, 4 Absätze 2 und 4, Artikel 4bis Absatz 2, 10 Absatz 4 Buchstabe a und 56", art := "3g", path := "", artIdx := 13, subIdx := none },
   { site := "ERV:Ingress", text := "Artikel 3 Absatz 2 Buchstabe b, 3g, 4 Absätze 2 und 4, Artikel 4bis Absatz 2, 10 Absatz 4 Buchstabe a und 56", art := "4", path := "2", artIdx := 18, subIdx := some 1 },
@@ -683,7 +692,10 @@ theorem intoFIDLEG_faults : faults SwissLaw.Gen.FIDLEG.act intoFIDLEG = [] := by
 def intoKAG : List Ref := [
   { site := "ERV:4/1/h/2", text := "Artikel 2 Absatz 2 Buchstabe f", art := "2", path := "2/f", artIdx := 1, subIdx := some 13 },
   { site := "SchKG:39/1/13", text := "Art. 36", art := "36", path := "", artIdx := 38, subIdx := none },
-  { site := "SchKG:39/1/14", text := "Art. 98", art := "98", path := "", artIdx := 103, subIdx := none }
+  { site := "SchKG:39/1/14", text := "Art. 98", art := "98", path := "", artIdx := 103, subIdx := none },
+  { site := "DBG:49/2", text := "Artikel 58 oder 118a", art := "58", path := "", artIdx := 62, subIdx := none },
+  { site := "DBG:49/2", text := "Artikel 58 oder 118a", art := "118a", path := "", artIdx := 125, subIdx := none },
+  { site := "DBG:49/2", text := "Artikel 110", art := "110", path := "", artIdx := 116, subIdx := none }
 ]
 
 /-- The ones that will not resolve: exactly these. -/
@@ -1274,7 +1286,8 @@ def intoStGB : List Ref := [
   { site := "VStrR:41/2", text := "Artikel 292", art := "292", path := "", artIdx := 373, subIdx := none },
   { site := "VStrR:73/1", text := "Artikel 66a oder 66abis", art := "66a", path := "", artIdx := 79, subIdx := none },
   { site := "VStrR:73/1", text := "Artikel 66a oder 66abis", art := "66abis", path := "", artIdx := 80, subIdx := none },
-  { site := "VStrR:93/2", text := "Artikel 59 Ziffer 1", art := "59", path := "1", artIdx := 62, subIdx := some 0 }
+  { site := "VStrR:93/2", text := "Artikel 59 Ziffer 1", art := "59", path := "1", artIdx := 62, subIdx := some 0 },
+  { site := "DBG:192/3", text := "Artikel 292", art := "292", path := "", artIdx := 373, subIdx := none }
 ]
 
 /-- The ones that will not resolve: exactly these. -/
@@ -1491,6 +1504,20 @@ def intoOR : List Ref := [
   { site := "AVO:111p/1", text := "Artikel 699–700 und 701a–703", art := "701a", path := "", artIdx := 1030, subIdx := none },
   { site := "AVO:111p/1", text := "Artikel 699–700 und 701a–703", art := "703", path := "", artIdx := 1038, subIdx := none },
   { site := "AVO:216d", text := "Artikel 319", art := "319", path := "", artIdx := 429, subIdx := none },
+  { site := "VStG:4a/1", text := "Artikel 659 oder 783", art := "659", path := "", artIdx := 938, subIdx := none },
+  { site := "VStG:4a/1", text := "Artikel 659 oder 783", art := "783", path := "", artIdx := 1163, subIdx := none },
+  { site := "VStG:4a/2", text := "Artikel 659 oder 783", art := "659", path := "", artIdx := 938, subIdx := none },
+  { site := "VStG:4a/2", text := "Artikel 659 oder 783", art := "783", path := "", artIdx := 1163, subIdx := none },
+  { site := "VStG:5/1septies", text := "Artikeln 653s ff.", art := "653s", path := "", artIdx := 922, subIdx := none },
+  { site := "StG:7/1/f", text := "Artikeln 653s ff.", art := "653s", path := "", artIdx := 922, subIdx := none },
+  { site := "StG:9/3", text := "Artikeln 653s ff.", art := "653s", path := "", artIdx := 922, subIdx := none },
+  { site := "StG:13/4/a", text := "Artikel 331", art := "331", path := "", artIdx := 473, subIdx := none },
+  { site := "DBG:20/8", text := "Artikeln 653s ff.", art := "653s", path := "", artIdx := 922, subIdx := none },
+  { site := "DBG:28/1", text := "Artikel 957 Absatz 2", art := "957", path := "2", artIdx := 1369, subIdx := some 3 },
+  { site := "DBG:62/1", text := "Artikel 957 Absatz 2", art := "957", path := "2", artIdx := 1369, subIdx := some 3 },
+  { site := "DBG:125/2/b", text := "Artikel 957 Absatz 2", art := "957", path := "2", artIdx := 1369, subIdx := some 3 },
+  { site := "DBG:126/3", text := "Artikeln 957–958f", art := "957", path := "", artIdx := 1369, subIdx := none },
+  { site := "DBG:126/3", text := "Artikeln 957–958f", art := "958f", path := "", artIdx := 1377, subIdx := none },
   { site := "LiqV-FINMA:55", text := "Artikeln 530, 552 und 594", art := "530", path := "", artIdx := 767, subIdx := none },
   { site := "LiqV-FINMA:55", text := "Artikeln 530, 552 und 594", art := "552", path := "", artIdx := 789, subIdx := none },
   { site := "LiqV-FINMA:55", text := "Artikeln 530, 552 und 594", art := "594", path := "", artIdx := 832, subIdx := none }
@@ -1631,7 +1658,12 @@ def intoSchKG : List Ref := [
   { site := "VAG:54i/2/a", text := "Artikel 219", art := "219", path := "", artIdx := 244, subIdx := none },
   { site := "VAG:54i/4", text := "Artikel 219 Absatz 4", art := "219", path := "4", artIdx := 244, subIdx := some 3 },
   { site := "VAG:54i/5", text := "Artikel 50 Absatz 1", art := "50", path := "1", artIdx := 54, subIdx := some 0 },
-  { site := "VAG:58/1", text := "Art. 151 ff.", art := "151", path := "", artIdx := 172, subIdx := none }
+  { site := "VAG:58/1", text := "Art. 151 ff.", art := "151", path := "", artIdx := 172, subIdx := none },
+  { site := "VStG:47/2", text := "Artikel 274", art := "274", path := "", artIdx := 306, subIdx := none },
+  { site := "StG:43/2", text := "Artikel 274", art := "274", path := "", artIdx := 306, subIdx := none },
+  { site := "DBG:167/4", text := "Art. 38 Abs. 2", art := "38", path := "2", artIdx := 42, subIdx := some 1 },
+  { site := "DBG:170/1", text := "Artikel 274", art := "274", path := "", artIdx := 306, subIdx := none },
+  { site := "DBG:170/2", text := "Artikel 278", art := "278", path := "", artIdx := 310, subIdx := none }
 ]
 
 /-- The ones that will not resolve: exactly these. -/
@@ -1687,11 +1719,62 @@ theorem intoVStrR_faults : faults SwissLaw.Gen.Upcoming2029.VStrR.act intoVStrR 
 
 /-- Citations of the VAG of 2029-01-01 in the acts (only those from an act that changes). -/
 def intoVAG : List Ref := [
-  { site := "FinfraG:93/2/c", text := "Artikel 2 Absatz 1 Buchstabe a", art := "2", path := "1/a", artIdx := 1, subIdx := some 1 }
+  { site := "FinfraG:93/2/c", text := "Artikel 2 Absatz 1 Buchstabe a", art := "2", path := "1/a", artIdx := 1, subIdx := some 1 },
+  { site := "DBG:22/3/a", text := "Artikel 36 Absatz 1", art := "36", path := "1", artIdx := 51, subIdx := some 0 }
 ]
 
 /-- The ones that will not resolve: exactly these. -/
 theorem intoVAG_faults : faults SwissLaw.Gen.VAG.act intoVAG = [] := by decide +kernel
+
+/-- Citations of the VStG of 2029-01-01 in the acts (only those from an act that changes). -/
+def intoVStG : List Ref := [
+  { site := "DBG:20/1/c", text := "Artikel 4a", art := "4a", path := "", artIdx := 4, subIdx := none },
+  { site := "DBG:20/1/c", text := "Art. 12 Abs. 1 und 1bis", art := "12", path := "1", artIdx := 12, subIdx := some 0 },
+  { site := "DBG:20/1/c", text := "Art. 12 Abs. 1 und 1bis", art := "12", path := "1bis", artIdx := 12, subIdx := some 1 }
+]
+
+/-- The ones that will not resolve: exactly these. -/
+theorem intoVStG_faults : faults SwissLaw.Gen.Upcoming2027.VStG.act intoVStG = [] := by decide +kernel
+
+/-- Citations of the DBG of 2029-01-01 in the acts. -/
+def intoDBG : List Ref := [
+  { site := "StGB:305bis/1", text := "Artikel 186", art := "186", path := "", artIdx := 219, subIdx := none },
+  { site := "MWSTG:3/j", text := "Artikel 56 Buchstabe g", art := "56", path := "g", artIdx := 67, subIdx := some 6 },
+  { site := "MWSTG:29/2", text := "Artikel 19 oder 61", art := "19", path := "", artIdx := 24, subIdx := none },
+  { site := "MWSTG:29/2", text := "Artikel 19 oder 61", art := "61", path := "", artIdx := 72, subIdx := none },
+  { site := "MWSTG:38/1/a", text := "Artikel 19 oder 61", art := "19", path := "", artIdx := 24, subIdx := none },
+  { site := "MWSTG:38/1/a", text := "Artikel 19 oder 61", art := "61", path := "", artIdx := 72, subIdx := none },
+  { site := "VStG:5/1/a", text := "Artikel 49 Absatz 1 Buchstabe a", art := "49", path := "1/a", artIdx := 60, subIdx := some 1 },
+  { site := "VStG:5/1/a", text := "Artikel 61", art := "61", path := "", artIdx := 72, subIdx := none },
+  { site := "VStG:5/1/f", text := "Artikel 59 Absatz 1 Buchstabe c", art := "59", path := "1/c", artIdx := 70, subIdx := some 3 },
+  { site := "VStG:5/1quater/a", text := "Artikel 61 Absatz 1 Buchstabe c", art := "61", path := "1/c", artIdx := 72, subIdx := some 3 },
+  { site := "VStG:5/1quater/a", text := "Artikel 61 Absatz 1 Buchstabe d", art := "61", path := "1/d", artIdx := 72, subIdx := some 4 },
+  { site := "VStG:5/1quater/b", text := "Artikel 61 Absatz 1 Buchstabe b und Absatz 3", art := "61", path := "1/b", artIdx := 72, subIdx := some 2 },
+  { site := "VStG:5/1quater/b", text := "Artikel 61 Absatz 1 Buchstabe b und Absatz 3", art := "61", path := "3", artIdx := 72, subIdx := some 6 },
+  { site := "VStG:6/1", text := "Artikel 24 Buchstaben i–iter", art := "24", path := "i", artIdx := 30, subIdx := some 9 },
+  { site := "VStG:6/1", text := "Artikel 24 Buchstaben i–iter", art := "24", path := "iter", artIdx := 30, subIdx := some 11 },
+  { site := "VStG:6/2", text := "Artikel 24 Buchstabe j", art := "24", path := "j", artIdx := 30, subIdx := some 12 },
+  { site := "VStG:12/1", text := "Artikel 24 Buchstaben i–iter", art := "24", path := "i", artIdx := 30, subIdx := some 9 },
+  { site := "VStG:12/1", text := "Artikel 24 Buchstaben i–iter", art := "24", path := "iter", artIdx := 30, subIdx := some 11 },
+  { site := "VStG:12/1", text := "Artikel 24 Buchstabe j", art := "24", path := "j", artIdx := 30, subIdx := some 12 },
+  { site := "VStG:13/1/a", text := "Artikel 24 Buchstaben i–iter", art := "24", path := "i", artIdx := 30, subIdx := some 9 },
+  { site := "VStG:13/1/a", text := "Artikel 24 Buchstaben i–iter", art := "24", path := "iter", artIdx := 30, subIdx := some 11 },
+  { site := "VStG:13/1/a", text := "Artikel 24 Buchstabe j", art := "24", path := "j", artIdx := 30, subIdx := some 12 },
+  { site := "VStG:16/1/c", text := "Artikel 24 Buchstaben i–iter", art := "24", path := "i", artIdx := 30, subIdx := some 9 },
+  { site := "VStG:16/1/c", text := "Artikel 24 Buchstaben i–iter", art := "24", path := "iter", artIdx := 30, subIdx := some 11 },
+  { site := "VStG:16/1/c", text := "Artikel 24 Buchstabe j", art := "24", path := "j", artIdx := 30, subIdx := some 12 },
+  { site := "VStG:20a/1", text := "Artikel 24 Buchstaben i–iter", art := "24", path := "i", artIdx := 30, subIdx := some 9 },
+  { site := "VStG:20a/1", text := "Artikel 24 Buchstaben i–iter", art := "24", path := "iter", artIdx := 30, subIdx := some 11 },
+  { site := "VStG:20a/1", text := "Artikel 24 Buchstabe j", art := "24", path := "j", artIdx := 30, subIdx := some 12 },
+  { site := "VStG:21/1/b", text := "Artikel 24 Buchstaben i–iter", art := "24", path := "i", artIdx := 30, subIdx := some 9 },
+  { site := "VStG:21/1/b", text := "Artikel 24 Buchstaben i–iter", art := "24", path := "iter", artIdx := 30, subIdx := some 11 },
+  { site := "VStG:21/1/b", text := "Artikel 24 Buchstabe j", art := "24", path := "j", artIdx := 30, subIdx := some 12 },
+  { site := "StG:14/1/j", text := "Artikeln 61 Absatz 3 und 64 Absatz 1bis", art := "61", path := "3", artIdx := 72, subIdx := some 6 },
+  { site := "StG:14/1/j", text := "Artikeln 61 Absatz 3 und 64 Absatz 1bis", art := "64", path := "1bis", artIdx := 77, subIdx := some 1 }
+]
+
+/-- The ones that will not resolve: exactly these. -/
+theorem intoDBG_faults : faults SwissLaw.Gen.Upcoming2029.DBG.act intoDBG = [] := by decide +kernel
 
 /-- The provisions of the BV the hand-written modules formalize, in force before 2029-01-01. -/
 def formalizedBV : List (String × String) := [("148", "2"), ("149", "1"), ("149", "3"), ("150", "1"), ("150", "2"), ("151", "2"), ("156", "2"), ("157", ""), ("159", "1"), ("159", "2"), ("159", "3"), ("159", "3/a"), ("159", "3/b"), ("175", "3"), ("1", ""), ("142", "4"), ("54", "1"), ("55", "1"), ("56", "1"), ("57", "1"), ("58", "3"), ("59", "4"), ("60", "1"), ("61", "1"), ("61a", "1"), ("62", "4"), ("63", "1"), ("63a", "3"), ("64", "1"), ("64a", "1"), ("65", "1"), ("66", "1"), ("67", "2"), ("67a", "2"), ("68", "1"), ("69", "2"), ("70", "4"), ("71", "1"), ("72", "1"), ("73", ""), ("74", "1"), ("75", "1"), ("75a", "1"), ("75b", "1"), ("76", "1"), ("77", "2"), ("78", "1"), ("79", ""), ("80", "1"), ("81", ""), ("81a", "1"), ("82", "1"), ("83", "1"), ("84", "1"), ("85", "1"), ("85a", ""), ("86", "1"), ("87", ""), ("87a", "1"), ("87b", ""), ("88", "1"), ("89", "2"), ("90", ""), ("91", "1"), ("92", "1"), ("93", "1"), ("94", "1"), ("95", "1"), ("96", "1"), ("97", "1"), ("98", "1"), ("99", "1"), ("100", "1"), ("101", "1"), ("102", "1"), ("103", ""), ("104", "1"), ("104a", ""), ("105", ""), ("106", "1"), ("107", "1"), ("108", "1"), ("109", "1"), ("110", "1"), ("111", "1"), ("112", "1"), ("112a", "1"), ("112b", "1"), ("112c", "2"), ("113", "1"), ("114", "1"), ("115", ""), ("116", "1"), ("117", "1"), ("117a", "2"), ("117b", "1"), ("118", "1"), ("118a", ""), ("118b", "1"), ("119", "2"), ("119a", "1"), ("120", "2"), ("121", "1"), ("121a", "1"), ("122", "1"), ("123", "1"), ("123a", "1"), ("123b", ""), ("123c", ""), ("124", ""), ("125", ""), ("126", "1"), ("127", "3"), ("128", "1"), ("129", "1"), ("129a", "1"), ("130", "1"), ("131", "1"), ("132", "1"), ("133", ""), ("134", ""), ("135", "1"), ("126", "2"), ("126", "3"), ("126", "4"), ("126", "5"), ("159", "3/c"), ("4", ""), ("175", "1"), ("175", "4"), ("176", "2"), ("176", "3"), ("7", ""), ("8", ""), ("9", ""), ("10", ""), ("11", ""), ("12", ""), ("13", ""), ("14", ""), ("15", ""), ("16", ""), ("17", ""), ("18", ""), ("19", ""), ("20", ""), ("21", ""), ("22", ""), ("23", ""), ("24", "1"), ("25", "1"), ("26", ""), ("27", ""), ("28", "1"), ("29", ""), ("29a", ""), ("30", ""), ("31", ""), ("32", ""), ("33", ""), ("34", ""), ("36", "1"), ("36", "2"), ("36", "3"), ("36", "4"), ("139b", "3"), ("141", "1/a"), ("141", "1/b"), ("142", "1"), ("142", "2"), ("142", "3"), ("136", "1"), ("136", "2"), ("143", ""), ("144", "1"), ("145", ""), ("138", "1"), ("139", "1"), ("139", "2"), ("140", "1/a"), ("140", "1/b"), ("140", "1/c"), ("140", "2"), ("141", "1/c"), ("141", "1/d"), ("165", "1"), ("165", "2"), ("165", "3"), ("165", "4"), ("139", "3"), ("139b", "1"), ("139b", "2"), ("193", "1"), ("193", "2"), ("193", "3"), ("193", "4"), ("194", "2"), ("194", "3"), ("195", ""), ("192", "1"), ("196", "Z4"), ("196", "Z6/2"), ("196", "Z7"), ("196", "Z13"), ("196", "Z14/1"), ("197", "Z7"), ("197", "Z8"), ("197", "Z10"), ("197", "Z11/1"), ("197", "Z11/2"), ("197", "Z12"), ("197", "Z14"), ("197", "Z16/2"), ("110", "3"), ("130", "2"), ("130", "3"), ("130", "3bis"), ("130", "3ter"), ("196", "Z14/4")]

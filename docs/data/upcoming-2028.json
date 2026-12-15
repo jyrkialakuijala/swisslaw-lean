@@ -1,0 +1,150 @@
+{
+ "date": "2028-01-01",
+ "steps": [
+  "2027-01-01",
+  "2027-07-01",
+  "2028-01-01",
+  "2029-01-01",
+  "2032-01-01"
+ ],
+ "baseline": "2027-07-01",
+ "note": "The law on this date as Fedlex already lists it, checked like the law in force and compared with the law of 2027-07-01.",
+ "changes": [
+  {
+   "act": "DBG",
+   "sr": "642.11",
+   "now": "2027-01-01",
+   "then": "2028-01-01",
+   "new": false,
+   "articles": 267,
+   "built": null,
+   "internalFaults": []
+  }
+ ],
+ "crossNew": [],
+ "crossFixed": [],
+ "crossGone": [],
+ "circularsRepealed": [],
+ "circularsNew": [],
+ "formalizedGone": [],
+ "formalizedChanged": [],
+ "provisions": {
+  "DBG": [
+   {
+    "art": "6",
+    "kind": "reworded",
+    "heading": "",
+    "models": [],
+    "before": "Bei persönlicher Zugehörigkeit ist die Steuerpflicht unbeschränkt; sie erstreckt sich aber nicht auf Geschäftsbetriebe, Betriebsstätten und Grundstücke im Ausland. Bei wirtschaftlicher Zugehörigkeit beschränkt sich die Steuerpflicht auf die Teile des Einkommens, für die nach den Artikeln 4 und 5 eine Steuerpflicht in der Schweiz besteht. Es ist mindestens das in der Schweiz erzielte Einkommen zu versteuern. Die Abgrenzung der Steuerpflicht für Geschäftsbetriebe, Betriebsstätten und Grundstücke erfolgt im Verhältnis zum Ausland nach den Grundsätzen des Bundesrechts über das Verbot der interkantonalen Doppelbesteuerung. Wenn ein schweizerisches Unternehmen Verluste aus einer ausländischen Betriebsstätte mit inländischen Gewinnen verrechnet hat, innert der folgenden sieben Jahre aber aus dieser Betriebsstätte Gewinne verzeichnet, so ist im Ausmass der im Betriebsstättestaat verrechenbaren Gewinne eine Revision der ursprünglichen Veranlagung vorzunehmen; die Verluste aus dieser Betriebsstätte werden in diesem Fall in der Schweiz nachträglich nur satzbestimmend berücksichtigt. In allen übrigen Fällen sind Auslandsverluste ausschliesslich satzbestimmend zu berücksichtigen. Vorbehalten bleiben die in Doppelbesteuerungsabkommen enthaltenen Regelungen. Die nach Artikel 3 Absatz 5 steuerpflichtigen Personen entrichten die Steuer auf dem Einkommen, für das sie im Ausland aufgrund völkerrechtlicher Verträge oder Übung von den Einkommenssteuern befreit sind.",
+    "after": "Bei persönlicher Zugehörigkeit ist die Steuerpflicht unbeschränkt; sie erstreckt sich aber nicht auf Geschäftsbetriebe, Betriebsstätten und Grundstücke im Ausland. Bei wirtschaftlicher Zugehörigkeit beschränkt sich die Steuerpflicht auf die Teile des Einkommens, für die nach den Artikeln 4 und 5 eine Steuerpflicht in der Schweiz besteht. Es ist mindestens das in der Schweiz erzielte Einkommen zu versteuern. Die Abgrenzung der Steuerpflicht für Geschäftsbetriebe, Betriebsstätten und Grundstücke erfolgt im Verhältnis zum Ausland nach den Grundsätzen des Bundesrechts über das Verbot der interkantonalen Doppelbesteuerung. Wenn ein schweizerisches Unternehmen Verluste aus einer ausländischen Betriebsstätte mit inländischen Gewinnen verrechnet hat, innert der folgenden zehn Jahre aber aus dieser Betriebsstätte Gewinne verzeichnet, so ist im Ausmass der im Betriebsstättenstaat verrechenbaren Gewinne eine Revision der ursprünglichen Veranlagung vorzunehmen; die Verluste aus dieser Betriebsstätte werden in diesem Fall in der Schweiz nachträglich nur satzbestimmend berücksichtigt. In allen übrigen Fällen sind Auslandsverluste ausschliesslich satzbestimmend zu berücksichtigen. Vorbehalten bleiben die in Doppelbesteuerungsabkommen enthaltenen Regelungen. Die nach Artikel 3 Absatz 5 steuerpflichtigen Personen entrichten die Steuer auf dem Einkommen, für das sie im Ausland aufgrund völkerrechtlicher Verträge oder Übung von den Einkommenssteuern befreit sind."
+   },
+   {
+    "art": "31",
+    "kind": "reworded",
+    "heading": "Verluste",
+    "models": [],
+    "before": "Verluste aus den sieben der Steuerperiode (Art. 40) vorangegangenen Geschäftsjahren können abgezogen werden, soweit sie bei der Berechnung des steuerbaren Einkommens dieser Jahre nicht berücksichtigt werden konnten. Mit Leistungen Dritter, die zum Ausgleich einer Unterbilanz im Rahmen einer Sanierung erbracht werden, können auch Verluste verrechnet werden, die in früheren Geschäftsjahren entstanden und noch nicht mit Einkommen verrechnet werden konnten.",
+    "after": "Verluste aus den zehn der Steuerperiode (Art. 40) vorangegangenen Geschäftsjahren können abgezogen werden, soweit sie bei der Berechnung des steuerbaren Einkommens dieser Jahre nicht berücksichtigt werden konnten. Mit Leistungen Dritter, die zum Ausgleich einer Unterbilanz im Rahmen einer Sanierung erbracht werden, können auch Verluste verrechnet werden, die in früheren Geschäftsjahren entstanden und noch nicht mit Einkommen verrechnet werden konnten."
+   },
+   {
+    "art": "52",
+    "kind": "reworded",
+    "heading": "Umfang der Steuerpflicht",
+    "models": [],
+    "before": "Bei persönlicher Zugehörigkeit ist die Steuerpflicht unbeschränkt; sie erstreckt sich aber nicht auf Geschäftsbetriebe, Betriebsstätten und Grundstücke im Ausland. Bei wirtschaftlicher Zugehörigkeit beschränkt sich die Steuerpflicht auf den Gewinn, für den nach Artikel 51 eine Steuerpflicht in der Schweiz besteht. Die Abgrenzung der Steuerpflicht für Geschäftsbetriebe, Betriebsstätten und Grundstücke erfolgt im Verhältnis zum Ausland nach den Grundsätzen des Bundesrechts über das Verbot der interkantonalen Doppelbesteuerung. Ein schweizerisches Unternehmen kann Verluste aus einer ausländischen Betriebsstätte mit inländischen Gewinnen verrechnen, soweit diese Verluste im Betriebsstättenstaat nicht bereits berücksichtigt wurden. Verzeichnet diese Betriebsstätte innert der folgenden sieben Geschäftsjahre Gewinne, so erfolgt in diesen Geschäftsjahren im Ausmass der im Betriebsstättenstaat verrechneten Verlustvorträge eine Besteuerung. Verluste aus ausländischen Liegenschaften können nur dann berücksichtigt werden, wenn im betreffenden Land auch eine Betriebsstätte unterhalten wird. Vorbehalten bleiben die in Doppelbesteuerungsabkommen enthaltenen Regelungen. Steuerpflichtige mit Sitz und tatsächlicher Verwaltung im Ausland haben den in der Schweiz erzielten Gewinn zu versteuern.",
+    "after": "Bei persönlicher Zugehörigkeit ist die Steuerpflicht unbeschränkt; sie erstreckt sich aber nicht auf Geschäftsbetriebe, Betriebsstätten und Grundstücke im Ausland. Bei wirtschaftlicher Zugehörigkeit beschränkt sich die Steuerpflicht auf den Gewinn, für den nach Artikel 51 eine Steuerpflicht in der Schweiz besteht. Die Abgrenzung der Steuerpflicht für Geschäftsbetriebe, Betriebsstätten und Grundstücke erfolgt im Verhältnis zum Ausland nach den Grundsätzen des Bundesrechts über das Verbot der interkantonalen Doppelbesteuerung. Ein schweizerisches Unternehmen kann Verluste aus einer ausländischen Betriebsstätte mit inländischen Gewinnen verrechnen, soweit diese Verluste im Betriebsstättenstaat nicht bereits berücksichtigt wurden. Verzeichnet diese Betriebsstätte innert der folgenden zehn Geschäftsjahre Gewinne, so erfolgt in diesen Geschäftsjahren im Ausmass der im Betriebsstättenstaat verrechneten Verlustvorträge eine Besteuerung. Verluste aus ausländischen Liegenschaften können nur dann berücksichtigt werden, wenn im betreffenden Land auch eine Betriebsstätte unterhalten wird. Vorbehalten bleiben die in Doppelbesteuerungsabkommen enthaltenen Regelungen. Steuerpflichtige mit Sitz und tatsächlicher Verwaltung im Ausland haben den in der Schweiz erzielten Gewinn zu versteuern."
+   },
+   {
+    "art": "67",
+    "kind": "reworded",
+    "heading": "Verluste",
+    "models": [],
+    "before": "Vom Reingewinn der Steuerperiode können Verluste aus sieben der Steuerperiode (Art. 79) vorangegangenen Geschäftsjahren abgezogen werden, soweit sie bei der Berechnung des steuerbaren Reingewinnes dieser Jahre nicht berücksichtigt werden konnten. Mit Leistungen zum Ausgleich einer Unterbilanz im Rahmen einer Sanierung, die nicht Kapitaleinlagen nach Artikel 60 Buchstabe a sind, können auch Verluste verrechnet werden, die in früheren Geschäftsjahren entstanden und noch nicht mit Gewinnen verrechnet werden konnten.",
+    "after": "Vom Reingewinn der Steuerperiode können Verluste aus den zehn der Steuerperiode (Art. 79) vorangegangenen Geschäftsjahren abgezogen werden, soweit sie bei der Berechnung des steuerbaren Reingewinns dieser Jahre nicht berücksichtigt werden konnten. Mit Leistungen zum Ausgleich einer Unterbilanz im Rahmen einer Sanierung, die nicht Kapitaleinlagen nach Artikel 60 Buchstabe a sind, können auch Verluste verrechnet werden, die in früheren Geschäftsjahren entstanden und noch nicht mit Gewinnen verrechnet werden konnten."
+   },
+   {
+    "art": "205g",
+    "kind": "added",
+    "heading": "",
+    "models": [],
+    "before": "",
+    "after": ""
+   },
+   {
+    "art": "205h",
+    "kind": "added",
+    "heading": "",
+    "models": [],
+    "before": "",
+    "after": ""
+   },
+   {
+    "art": "205i",
+    "kind": "added",
+    "heading": "Übergangsbestimmung zur Änderung vom 19. Dezember 2025",
+    "models": [],
+    "before": "",
+    "after": "Für Verluste einer ausländischen Betriebsstätte eines schweizerischen Unternehmens, die vor der Steuerperiode 2020 eingetreten sind, gilt weiterhin Artikel 6 Absatz 3 des bisherigen Rechts. Für Verluste aus selbstständiger Erwerbstätigkeit, die vor der Steuerperiode 2020 eingetreten sind, gilt weiterhin Artikel 31 Absatz 1 des bisherigen Rechts."
+   },
+   {
+    "art": "207c",
+    "kind": "added",
+    "heading": "Übergangsbestimmung zur Änderung vom 19. Dezember 2025",
+    "models": [],
+    "before": "",
+    "after": "Für Verluste einer ausländischen Betriebsstätte eines schweizerischen Unternehmens, die vor der Steuerperiode 2020 eingetreten sind, gilt weiterhin Artikel 52 Absatz 3 des bisherigen Rechts. Für Verluste einer juristischen Person, die vor der Steuerperiode 2020 eingetreten sind, gilt weiterhin Artikel 67 Absatz 1 des bisherigen Rechts."
+   }
+  ]
+ },
+ "formalizedAhead": {},
+ "quotesChanged": [],
+ "tasks": {
+  "now": {
+   "clauses": 202,
+   "namedByOrdinance": 128,
+   "circularOnly": 15,
+   "wholeActOnly": 32,
+   "neither": 27
+  },
+  "then": {
+   "clauses": 202,
+   "namedByOrdinance": 128,
+   "circularOnly": 15,
+   "wholeActOnly": 32,
+   "neither": 27
+  },
+  "moves": []
+ },
+ "newActBases": [],
+ "deadlinesPassed": [
+  {
+   "act": "DBG",
+   "site": "207/3",
+   "date": "2003-12-31",
+   "text": "bis zum 31. Dezember 2003",
+   "new": false
+  },
+  {
+   "act": "DBG",
+   "site": "207/4",
+   "date": "2003-12-31",
+   "text": "bis zum 31. Dezember 2003",
+   "new": false
+  }
+ ],
+ "languages": {
+  "summary": {
+   "DBG": {
+    "FRA": {
+     "articles": 267,
+     "differences": 0
+    },
+    "ITA": {
+     "articles": 267,
+     "differences": 0
+    }
+   }
+  },
+  "differences": []
+ }
+}

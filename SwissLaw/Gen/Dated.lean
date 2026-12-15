@@ -220,6 +220,32 @@ import SwissLaw.Gen.Dated.AVO_20240101
 import SwissLaw.Gen.Dated.AVO_20240901
 import SwissLaw.Gen.Dated.AVO_20260101
 import SwissLaw.Gen.AVO
+import SwissLaw.Gen.Dated.VStG_20200101
+import SwissLaw.Gen.Dated.VStG_20220101
+import SwissLaw.Gen.Dated.VStG_20220901
+import SwissLaw.Gen.Dated.VStG_20230101
+import SwissLaw.Gen.Dated.VStG_20230201
+import SwissLaw.Gen.Dated.VStG_20240101
+import SwissLaw.Gen.VStG
+import SwissLaw.Gen.Upcoming2027.VStG
+import SwissLaw.Gen.Dated.StG_20200101
+import SwissLaw.Gen.Dated.StG_20220101
+import SwissLaw.Gen.Dated.StG_20230101
+import SwissLaw.Gen.StG
+import SwissLaw.Gen.Dated.DBG_20210101
+import SwissLaw.Gen.Dated.DBG_20210701
+import SwissLaw.Gen.Dated.DBG_20220101
+import SwissLaw.Gen.Dated.DBG_20230101
+import SwissLaw.Gen.Dated.DBG_20240101
+import SwissLaw.Gen.Dated.DBG_20240301
+import SwissLaw.Gen.Dated.DBG_20240516
+import SwissLaw.Gen.Dated.DBG_20250101
+import SwissLaw.Gen.Dated.DBG_20260101
+import SwissLaw.Gen.DBG
+import SwissLaw.Gen.Upcoming2027.DBG
+import SwissLaw.Gen.Upcoming2028.DBG
+import SwissLaw.Gen.Upcoming2029.DBG
+import SwissLaw.Gen.Upcoming2032.DBG
 import SwissLaw.Gen.Upcoming2027.RVV_FINMA
 import SwissLaw.Gen.Upcoming2027.LiqV_FINMA
 
@@ -397,6 +423,15 @@ def VAG : Dated := ⟨"VAG", [(⟨2020, 1, 1⟩, SwissLaw.Gen.Dated.VAG_20200101
 /-- The AVO by date. -/
 def AVO : Dated := ⟨"AVO", [(⟨2016, 1, 1⟩, SwissLaw.Gen.Dated.AVO_20160101.act), (⟨2023, 1, 23⟩, SwissLaw.Gen.Dated.AVO_20230123.act), (⟨2024, 1, 1⟩, SwissLaw.Gen.Dated.AVO_20240101.act), (⟨2024, 9, 1⟩, SwissLaw.Gen.Dated.AVO_20240901.act), (⟨2026, 1, 1⟩, SwissLaw.Gen.Dated.AVO_20260101.act), (⟨2026, 2, 26⟩, SwissLaw.Gen.AVO.act)]⟩
 
+/-- The VStG by date. -/
+def VStG : Dated := ⟨"VStG", [(⟨2020, 1, 1⟩, SwissLaw.Gen.Dated.VStG_20200101.act), (⟨2022, 1, 1⟩, SwissLaw.Gen.Dated.VStG_20220101.act), (⟨2022, 9, 1⟩, SwissLaw.Gen.Dated.VStG_20220901.act), (⟨2023, 1, 1⟩, SwissLaw.Gen.Dated.VStG_20230101.act), (⟨2023, 2, 1⟩, SwissLaw.Gen.Dated.VStG_20230201.act), (⟨2024, 1, 1⟩, SwissLaw.Gen.Dated.VStG_20240101.act), (⟨2025, 1, 1⟩, SwissLaw.Gen.VStG.act), (⟨2027, 1, 1⟩, SwissLaw.Gen.Upcoming2027.VStG.act)]⟩
+
+/-- The StG by date. -/
+def StG : Dated := ⟨"StG", [(⟨2020, 1, 1⟩, SwissLaw.Gen.Dated.StG_20200101.act), (⟨2022, 1, 1⟩, SwissLaw.Gen.Dated.StG_20220101.act), (⟨2023, 1, 1⟩, SwissLaw.Gen.Dated.StG_20230101.act), (⟨2024, 1, 1⟩, SwissLaw.Gen.StG.act)]⟩
+
+/-- The DBG by date. -/
+def DBG : Dated := ⟨"DBG", [(⟨2021, 1, 1⟩, SwissLaw.Gen.Dated.DBG_20210101.act), (⟨2021, 7, 1⟩, SwissLaw.Gen.Dated.DBG_20210701.act), (⟨2022, 1, 1⟩, SwissLaw.Gen.Dated.DBG_20220101.act), (⟨2023, 1, 1⟩, SwissLaw.Gen.Dated.DBG_20230101.act), (⟨2024, 1, 1⟩, SwissLaw.Gen.Dated.DBG_20240101.act), (⟨2024, 3, 1⟩, SwissLaw.Gen.Dated.DBG_20240301.act), (⟨2024, 5, 16⟩, SwissLaw.Gen.Dated.DBG_20240516.act), (⟨2025, 1, 1⟩, SwissLaw.Gen.Dated.DBG_20250101.act), (⟨2026, 1, 1⟩, SwissLaw.Gen.Dated.DBG_20260101.act), (⟨2026, 9, 2⟩, SwissLaw.Gen.DBG.act), (⟨2027, 1, 1⟩, SwissLaw.Gen.Upcoming2027.DBG.act), (⟨2028, 1, 1⟩, SwissLaw.Gen.Upcoming2028.DBG.act), (⟨2029, 1, 1⟩, SwissLaw.Gen.Upcoming2029.DBG.act), (⟨2032, 1, 1⟩, SwissLaw.Gen.Upcoming2032.DBG.act)]⟩
+
 /-- The RVV-FINMA by date. -/
 def RVV_FINMA : Dated := ⟨"RVV-FINMA", [(⟨2027, 1, 1⟩, SwissLaw.Gen.Upcoming2027.RVV_FINMA.act)]⟩
 
@@ -454,12 +489,15 @@ def byAct : String → Option Dated
   | "VStrR" => some VStrR
   | "VAG" => some VAG
   | "AVO" => some AVO
+  | "VStG" => some VStG
+  | "StG" => some StG
+  | "DBG" => some DBG
   | "RVV-FINMA" => some RVV_FINMA
   | "LiqV-FINMA" => some LiqV_FINMA
   | _ => none
 
 /-- Every act. -/
-def all : List Dated := [BV, FINMAG, BankG, BankV, ERV, LiqV, GwG, GwV, GwV_FINMA, FINIG, FIDLEG, FIDLEV, KAG, FinfraG, FinfraV, KKV, KKV_FINMA, FINIV, FINIV_FINMA, RelV_FINMA, ABV_FINMA, FinfraV_FINMA, FINMAG_V, FINMA_GebV, FINMA_PV, AOV, FINMA_PersV, OffV_FINMA, HBEV_FINMA, LROV_FINMA, KreV_FINMA, MarV_FINMA, InsV_FINMA, APV_FINMA, DatV_FINMA, PDV_FINMA, AVO_FINMA, PfG, PfV, BEG, StGB, MWSTG, MWSTV, SaldoV_ESTV, OR, SchKG, VStrR, VAG, AVO, RVV_FINMA, LiqV_FINMA]
+def all : List Dated := [BV, FINMAG, BankG, BankV, ERV, LiqV, GwG, GwV, GwV_FINMA, FINIG, FIDLEG, FIDLEV, KAG, FinfraG, FinfraV, KKV, KKV_FINMA, FINIV, FINIV_FINMA, RelV_FINMA, ABV_FINMA, FinfraV_FINMA, FINMAG_V, FINMA_GebV, FINMA_PV, AOV, FINMA_PersV, OffV_FINMA, HBEV_FINMA, LROV_FINMA, KreV_FINMA, MarV_FINMA, InsV_FINMA, APV_FINMA, DatV_FINMA, PDV_FINMA, AVO_FINMA, PfG, PfV, BEG, StGB, MWSTG, MWSTV, SaldoV_ESTV, OR, SchKG, VStrR, VAG, AVO, VStG, StG, DBG, RVV_FINMA, LiqV_FINMA]
 
 /-- The dated structures are in order of date and each carries its act's abbreviation. -/
 theorem well_formed : all.all (fun x =>

@@ -80,6 +80,40 @@
   "xmlSha256": "86ab9f5ec831b32e54261bc218182ff5a5acd3334ddd650d6f46ea6de1ff2010"
  },
  {
+  "abbrev": "VStG",
+  "sr": "642.21",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/1966/371_385_384",
+  "version": "2027-01-01",
+  "language": "de",
+  "file": "SR-642.21-VStG-de-20270101.txt",
+  "sha256": "187651b8a44d74d2911cf7b175da682325261c032f9914c350bb6fca5a13a1ab",
+  "xmlSha256": "08cbbbc08bddaf45bca29027fb3b3f53c33954d6ef4455823603382f18f05c72",
+  "builtFrom": [
+   {
+    "file": "VStG.xml",
+    "sha256": "afdc571c7fd9783e93c1685dd0192407d1d6cd4dbff95c671de862b8c0a1a8c2"
+   },
+   {
+    "file": "oc/2026-748.xml",
+    "sha256": "7b633d60d054e66b210ad5b266b744dab47f95c879137464ff813b9a1e633675",
+    "as": "2026/748",
+    "mods": [
+     "mod_u1"
+    ]
+   }
+  ]
+ },
+ {
+  "abbrev": "DBG",
+  "sr": "642.11",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184",
+  "version": "2027-01-01",
+  "language": "de",
+  "file": "SR-642.11-DBG-de-20270101.txt",
+  "sha256": "463d75d5633236a3466452ead09c6635e4d82741240fcec85914419c83b6eb6b",
+  "xmlSha256": "f66b8448dd1864a454a0814b03620827a88cee6f3fab7de31db64ae941c84de1"
+ },
+ {
   "abbrev": "RVV-FINMA",
   "sr": "952.034.1",
   "eli": "https://fedlex.data.admin.ch/eli/cc/2026/247",
@@ -108,6 +142,16 @@
   "file": "SR-220-OR-de-20270701.txt",
   "sha256": "4db4c8c4851cd01a8efc9e12ad6b1a3118daeeed95c429e4959f2c5b3c1ca98c",
   "xmlSha256": "7bcd5e65bd539a3cfac3846e476a428e085e6b686428924662868f84d5345fdc"
+ },
+ {
+  "abbrev": "DBG",
+  "sr": "642.11",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184",
+  "version": "2028-01-01",
+  "language": "de",
+  "file": "SR-642.11-DBG-de-20280101.txt",
+  "sha256": "6a9d12b65e597db3a6760dddd9f0761d0eb76756124b3fafa5d0c52cd99fb0a6",
+  "xmlSha256": "9a3c51fe8fddc9343d92844c429bf467570c5f5e51bb45dd5a9132e219569b5e"
  },
  {
   "abbrev": "BV",
@@ -211,5 +255,25 @@
     "sha256": "a8d831fb069fdb6dafc8605598800d2f6cbd47bdc5a15137f45663a2114fef86"
    }
   ]
+ },
+ {
+  "abbrev": "DBG",
+  "sr": "642.11",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184",
+  "version": "2029-01-01",
+  "language": "de",
+  "file": "SR-642.11-DBG-de-20290101.txt",
+  "sha256": "78988d75038f3b54c25171148e5f454ea1098e2b70ea3aabb9e3a0f08988b828",
+  "xmlSha256": "6a1f52f9402c14e8e4ac283927875cb2f2c1e27edbb00fa66968efb5a888f759"
+ },
+ {
+  "abbrev": "DBG",
+  "sr": "642.11",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184",
+  "version": "2032-01-01",
+  "language": "de",
+  "file": "SR-642.11-DBG-de-20320101.txt",
+  "sha256": "2185577e15690afa7c3afb2fc247be1f03f7550d224d4422f3367305126c73d8",
+  "xmlSha256": "54fb851dac6656dbd016042f8f8d8c29dc56e0185e45b7b842c9750c0bdc6224"
  }
 ]

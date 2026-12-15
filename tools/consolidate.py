@@ -352,7 +352,9 @@ def apply_mod(root, mod):
         if sentence and target is not None:
             replace_sentence(target[0], q, ORDINAL[next(g for g in sentence.groups() if g)])
             continue
-        if INTRO.search(ref) and target is not None:
+        if INTRO.search(ref) and target is not None and not q.findall(f".//{A}item"):
+            # Only the introductory sentence is quoted. With items quoted as well («Abs. 1 Bst. g
+            # und i Einleitungssatz sowie Ziff. 2», AS 2026/748), the intro is an item's: merged below.
             replace_intro(target[0], q)
             continue
         if repealed(q):
@@ -365,21 +367,40 @@ def apply_mod(root, mod):
         if target is not None and items and len(items) < len(target[0].findall(f".//{A}item")):
             # Only some items of the paragraph are quoted («Abs. 1 Bst. c»): each replaces
             # or is inserted into the list; the rest of the paragraph stays.
-            tix = index(target[0])
-            blist = target[0].find(f".//{A}blockList")
-            for it in items:
-                if repealed(it):
-                    mark_repealed(it)
-                if it.get("eId") in tix:
-                    old, par = tix[it.get("eId")]
-                    par[list(par).index(old)] = it
-                else:
-                    place(blist, it, "item")
+            merge_items(target[0], q)
         elif target is not None:
             old, par = target
             par[list(par).index(old)] = q
         else:
             place(art, q, q.tag)
+
+
+def own_list(el):
+    """The list directly below an element (its first blockList), or None."""
+    return next(iter(el.iter(A + "blockList")), None)
+
+
+def merge_items(old, new):
+    """Merge the quoted list of `new` into that of `old`: a quoted introductory sentence and
+    each quoted item replace theirs, a new item is placed in order; an item quoted with only
+    some of its own items (Bst. i: «Einleitungssatz sowie Ziff. 2») is merged in turn, so that
+    its other items (Ziff. 1) stay."""
+    olist, nlist = own_list(old), own_list(new)
+    li = nlist.find(A + "listIntroduction")
+    oli = olist.find(A + "listIntroduction")
+    if li is not None and oli is not None:
+        olist[list(olist).index(oli)] = li
+    for it in nlist.findall(A + "item"):
+        if repealed(it):
+            mark_repealed(it)
+        here = [x for x in olist.findall(A + "item") if x.get("eId") == it.get("eId")]
+        if not here:
+            place(olist, it, "item")
+        elif own_list(it) is not None and own_list(here[0]) is not None and \
+                len(own_list(it).findall(A + "item")) < len(own_list(here[0]).findall(A + "item")):
+            merge_items(here[0], it)
+        else:
+            olist[list(olist).index(here[0])] = it
 
 
 def note(root, text):
@@ -544,6 +565,25 @@ def placed_order():
     return [c.get("eId").split("/")[-1] for c in art]
 
 
+def nested_case():
+    """Bst. a quoted with its intro and Ziff. 2 only: Ziff. 1 stays, Ziff. 2 and the intro change."""
+    act = ET.fromstring(f"""<akomaNtoso xmlns="{AKN}"><act><body><article eId="art_5"><num>Art. 5</num>
+<paragraph eId="art_5/para_1"><num>1</num><content><blockList><listIntroduction>Ausgenommen:</listIntroduction>
+<item eId="art_5/para_1/lbl_a"><num>a.</num><blockList><listIntroduction>Alt, die:</listIntroduction>
+<item eId="art_5/para_1/lbl_a/lbl_1"><num>1.</num><p>Eins;</p></item>
+<item eId="art_5/para_1/lbl_a/lbl_2"><num>2.</num><p>bis 2026.</p></item></blockList></item>
+<item eId="art_5/para_1/lbl_b"><num>b.</num><p>Be.</p></item></blockList></content></paragraph></article></body></act></akomaNtoso>""")
+    oc = ET.fromstring(f"""<akomaNtoso xmlns="{AKN}"><act><body><mod eId="mod_u1"><ref>Art. 5 Abs. 1 Bst. a Einleitungssatz sowie Ziff. 2</ref>
+<quotedStructure><paragraph eId="mod_u1/para_1"><num>1</num><content><blockList><listIntroduction>Ausgenommen:</listIntroduction>
+<item eId="mod_u1/para_1/lbl_a"><num>a.</num><blockList><listIntroduction>Neu, die:</listIntroduction>
+<item eId="mod_u1/para_1/lbl_a/lbl_2"><num>2.</num><p>bis 2031.</p></item></blockList></item></blockList></content></paragraph>
+</quotedStructure></mod></body></act></akomaNtoso>""")
+    apply_mod(act, index(oc)["mod_u1"][0])
+    ix = index(act)
+    return [flat(ix[e][0]) for e in ("art_5/para_1/lbl_a/lbl_1", "art_5/para_1/lbl_a/lbl_2", "art_5/para_1/lbl_b")] + \
+        [flat(next(ix["art_5/para_1/lbl_a"][0].iter(A + "listIntroduction")))]
+
+
 def table_case():
     """Art. 2 Abs. 1 replaced by the row after «Art. 2, al. 1»."""
     root = ET.fromstring(SELFTEST_ACT)
@@ -572,6 +612,8 @@ def selftest():
          and sorted(["lbl_b", "lbl_a_bis", "lbl_a"], key=order_key) == ["lbl_a", "lbl_a_bis", "lbl_b"]),
         ("a paragraph inserted after its predecessor", placed_order() == ["para_1", "para_2", "para_2_bis", "para_3"]),
         ("a paragraph replaced from an annex table", table_case() == "Nouveau texte."),
+        ("an item quoted with some of its points is merged",
+         nested_case() == ["1.Eins;", "2.bis 2031.", "b.Be.", "Neu, die:"]),
     ]
     for what, ok in checks:
         print(("ok   " if ok else "FAIL ") + what)

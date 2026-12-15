@@ -11,7 +11,9 @@
     "GwV-FINMA": "2027-01-01",
     "FinfraV": "2027-01-01",
     "FINMA-GebV": "2027-01-01",
-    "MWSTV": "2027-01-01"
+    "MWSTV": "2027-01-01",
+    "VStG": "2027-01-01",
+    "DBG": "2027-01-01"
    },
    "new": [
     {
@@ -47,12 +49,33 @@
      "by": "LiqV-FINMA",
      "source": "https://www.finma.ch/de/news/2026/07/20260707-mm-liqv-finma/"
     }
-   ]
+   ],
+   "built": {
+    "VStG": {
+     "base": "2025-01-01",
+     "amendments": [
+      {
+       "as": "2026/748",
+       "mods": [
+        "mod_u1"
+       ]
+      }
+     ],
+     "why": "AS 2026/748 (published 14 December 2026, in force 1 January 2027): Art. 5 Abs. 1 Bst. g and i Ziff. 2, the issue window of regulatory debt instruments to 31 December 2031; the introductory sentence of Bst. i changes in French only."
+    }
+   }
   },
   {
    "date": "2027-07-01",
    "versions": {
     "OR": "2027-07-01"
+   },
+   "new": []
+  },
+  {
+   "date": "2028-01-01",
+   "versions": {
+    "DBG": "2028-01-01"
    },
    "new": []
   },
@@ -64,7 +87,8 @@
     "FinfraG": "2029-01-01",
     "OR": "2029-01-01",
     "SchKG": "2029-01-01",
-    "VStrR": "2029-01-01"
+    "VStrR": "2029-01-01",
+    "DBG": "2029-01-01"
    },
    "new": [],
    "repealedCirculars": [],
@@ -138,6 +162,13 @@
      "why": "AS 2026/663 Anhang Ziff. 6 (the act on deliveries on weekends and public holidays): Art. 31 Abs. 1, «Betrifft nur den französischen Text». Its annex is a table without mods."
     }
    }
+  },
+  {
+   "date": "2032-01-01",
+   "versions": {
+    "DBG": "2032-01-01"
+   },
+   "new": []
   }
  ]
 }

@@ -84,6 +84,22 @@
 ]
 },
 {
+"id": "5d8ad75d76",
+"text": "Beschwerden gegen Sicherstellungsverfügungen haben keine aufschiebende Wirkung",
+"sites": [
+"DBG 169/4",
+"MWSTG 93/5",
+"StG 43/4",
+"VStG 47/4"
+],
+"acts": [
+"DBG",
+"MWSTG",
+"StG",
+"VStG"
+]
+},
+{
 "id": "4b520a8841",
 "text": "Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich",
 "sites": [
@@ -310,6 +326,48 @@
 ]
 },
 {
+"id": "d369e337cf",
+"text": "Die ESTV betreibt zur Erfüllung der Aufgaben nach diesem Gesetz ein Informationssystem. Dieses kann besonders schützenswerte Personendaten über administrative und strafrechtliche Sanktionen enthalten, die steuerrechtlich wesentlich sind",
+"sites": [
+"DBG 112a/1",
+"StG 32a/1",
+"VStG 36a/1"
+],
+"acts": [
+"DBG",
+"StG",
+"VStG"
+]
+},
+{
+"id": "c1ee1c9ba7",
+"text": "Die Daten werden einzeln, auf Listen oder auf elektronischen Datenträgern übermittelt. Sie können auch mittels eines Abrufverfahrens zugänglich gemacht werden. Diese Amtshilfe ist kostenlos",
+"sites": [
+"DBG 112a/3",
+"StG 32a/3",
+"VStG 36a/3"
+],
+"acts": [
+"DBG",
+"StG",
+"VStG"
+]
+},
+{
+"id": "da3a8a63d9",
+"text": "Der Bundesrat kann Ausführungsbestimmungen erlassen, insbesondere über die Organisation und den Betrieb des Informationssystems, über die Kategorien der zu erfassenden Daten, über die Zugriffs- und Bearbeitungsberechtigung, über die Aufbewahrungsdauer sowie die Archivierung und Vernichtung der Daten",
+"sites": [
+"DBG 112a/6",
+"StG 32a/5",
+"VStG 36a/5"
+],
+"acts": [
+"DBG",
+"StG",
+"VStG"
+]
+},
+{
 "id": "fa2067c7bb",
 "text": "der Verlustvortrag und der Verlust des laufenden Geschäftsjahres",
 "sites": [
@@ -338,6 +396,48 @@
 "FINIV",
 "FinfraG",
 "FinfraV"
+]
+},
+{
+"id": "471592eb00",
+"text": "Der Bundesrat kann die elektronische Durchführung von Verfahren nach diesem Gesetz vorschreiben. Dabei regelt er die Modalitäten der Durchführung",
+"sites": [
+"MWSTG 65a/1",
+"StG 41a/1",
+"VStG 34a/1"
+],
+"acts": [
+"MWSTG",
+"StG",
+"VStG"
+]
+},
+{
+"id": "c2180b541c",
+"text": "Die ESTV stellt bei der elektronischen Durchführung von Verfahren die Authentizität und Integrität der übermittelten Daten sicher",
+"sites": [
+"MWSTG 65a/2",
+"StG 41a/2",
+"VStG 34a/2"
+],
+"acts": [
+"MWSTG",
+"StG",
+"VStG"
+]
+},
+{
+"id": "3913f744a2",
+"text": "die ordnungsgemässe Durchführung einer Buchprüfung oder andern amtlichen Kontrolle erschwert, behindert oder verunmöglicht",
+"sites": [
+"PfG 46/1/c",
+"StG 46/1/e",
+"VStG 62/1/g"
+],
+"acts": [
+"PfG",
+"StG",
+"VStG"
 ]
 },
 {
@@ -844,6 +944,30 @@
 "acts": [
 "BankV",
 "RelV-FINMA"
+]
+},
+{
+"id": "7155bc19ff",
+"text": "Zahlungserleichterungen können von einer angemessenen Sicherheitsleistung abhängig gemacht werden",
+"sites": [
+"DBG 166/2",
+"MWSTG 90/2"
+],
+"acts": [
+"DBG",
+"MWSTG"
+]
+},
+{
+"id": "50017f6821",
+"text": "Die Kantone sehen die Möglichkeit elektronischer Verfahren vor. Dabei stellen sie die Authentizität und Integrität der übermittelten Daten nach kantonalem Recht sicher",
+"sites": [
+"DBG 104a/1",
+"VStG 35a/1"
+],
+"acts": [
+"DBG",
+"VStG"
 ]
 },
 {
@@ -1449,6 +1573,30 @@
 ]
 },
 {
+"id": "c981505af7",
+"text": "Sie kann bei der elektronischen Einreichung von Eingaben, deren Unterzeichnung gesetzlich vorgeschrieben ist, anstelle der qualifizierten elektronischen Signatur eine andere elektronische Bestätigung der Angaben durch die steuerpflichtige oder antragstellende Person anerkennen",
+"sites": [
+"MWSTG 65a/3",
+"VStG 34a/3"
+],
+"acts": [
+"MWSTG",
+"VStG"
+]
+},
+{
+"id": "73a529f7fb",
+"text": "Die ESTV kann Steuern, Zinsen und Kosten, auch wenn sie weder rechtskräftig festgesetzt noch fällig sind, sicherstellen lassen, wenn",
+"sites": [
+"MWSTG 93/1",
+"VStG 47/1"
+],
+"acts": [
+"MWSTG",
+"VStG"
+]
+},
+{
 "id": "ca60dded8f",
 "text": "Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes",
 "sites": [
@@ -1472,6 +1620,246 @@
 "acts": [
 "OffV-FINMA",
 "RelV-FINMA"
+]
+},
+{
+"id": "cf8be1473a",
+"text": "Stillstand und Unterbrechung wirken gegenüber allen Zahlungspflichtigen",
+"sites": [
+"StG 30/4",
+"VStG 17/4"
+],
+"acts": [
+"StG",
+"VStG"
+]
+},
+{
+"id": "1aa799da8e",
+"text": "Die Steuerbehörden der Kantone, Bezirke, Kreise und Gemeinden und die ESTV unterstützen sich gegenseitig in der Erfüllung ihrer Aufgabe; sie haben sich kostenlos die zweckdienlichen Meldungen zu erstatten, die benötigten Auskünfte zu erteilen und in amtliche Akten Einsicht zu gewähren",
+"sites": [
+"StG 32/1",
+"VStG 36/1"
+],
+"acts": [
+"StG",
+"VStG"
+]
+},
+{
+"id": "93aa5025c3",
+"text": "Die mit öffentlich-rechtlichen Aufgaben betrauten Organisationen sind im Rahmen dieser Aufgaben gleich den Behörden zur Auskunft verpflichtet; Absatz 3 findet sinngemässe Anwendung",
+"sites": [
+"StG 32/4",
+"VStG 36/4"
+],
+"acts": [
+"StG",
+"VStG"
+]
+},
+{
+"id": "30a78603d8",
+"text": "Personendaten und die zu ihrer Bearbeitung verwendeten Einrichtungen wie Datenträger, EDV-Programme und Programmdokumentationen sind vor unbefugtem Verwenden, Verändern oder Zerstören sowie vor Diebstahl zu schützen",
+"sites": [
+"StG 32a/4",
+"VStG 36a/4"
+],
+"acts": [
+"StG",
+"VStG"
+]
+},
+{
+"id": "0855244b1e",
+"text": "Wer mit dem Vollzug dieses Gesetzes betraut ist oder dazu beigezogen wird, hat gegenüber andern Amtsstellen und Privaten über die in Ausübung seines Amtes gemachten Wahrnehmungen Stillschweigen zu bewahren und den Einblick in amtliche Akten zu verweigern",
+"sites": [
+"StG 33/1",
+"VStG 37/1"
+],
+"acts": [
+"StG",
+"VStG"
+]
+},
+{
+"id": "90e7064baf",
+"text": "gegenüber Organen der Rechtspflege und der Verwaltung, die vom Bundesrat allgemein oder vom Eidgenössischen Finanzdepartement im Einzelfalle zur Einholung amtlicher Auskünfte bei den mit dem Vollzug dieses Gesetzes betrauten Behörden ermächtigt worden sind",
+"sites": [
+"StG 33/2/b",
+"VStG 37/2/b"
+],
+"acts": [
+"StG",
+"VStG"
+]
+},
+{
+"id": "64ddd02b0d",
+"text": "Steuerabrechnungen, Steuererklärungen und Fragebogen vollständig und genau auszufüllen",
+"sites": [
+"StG 35/1/a",
+"VStG 39/1/a"
+],
+"acts": [
+"StG",
+"VStG"
+]
+},
+{
+"id": "98c4ec40c8",
+"text": "seine Geschäftsbücher ordnungsgemäss zu führen und sie, die Belege und andere Urkunden auf Verlangen beizubringen",
+"sites": [
+"StG 35/1/b",
+"VStG 39/1/b"
+],
+"acts": [
+"StG",
+"VStG"
+]
+},
+{
+"id": "15ffd7b3a7",
+"text": "Wird die Auskunftspflicht bestritten, so trifft die ESTV eine Verfügung",
+"sites": [
+"StG 35/3",
+"VStG 39/3"
+],
+"acts": [
+"StG",
+"VStG"
+]
+},
+{
+"id": "fe4e5eac83",
+"text": "Lässt sich der Anstand nicht erledigen, so trifft die ESTV einen Entscheid",
+"sites": [
+"StG 37/4",
+"VStG 40/4"
+],
+"acts": [
+"StG",
+"VStG"
+]
+},
+{
+"id": "cb12e5fc2e",
+"text": "Verfügungen und Entscheide der ESTV können innert 30 Tagen nach der Eröffnung mit Einsprache angefochten werden",
+"sites": [
+"StG 39/1",
+"VStG 42/1"
+],
+"acts": [
+"StG",
+"VStG"
+]
+},
+{
+"id": "cfd23bf3ed",
+"text": "Die Einsprache ist schriftlich bei der ESTV einzureichen; sie hat einen bestimmten Antrag zu enthalten und die zu seiner Begründung dienenden Tatsachen anzugeben",
+"sites": [
+"StG 39/2",
+"VStG 42/2"
+],
+"acts": [
+"StG",
+"VStG"
+]
+},
+{
+"id": "146f3761c3",
+"text": "Ist gültig Einsprache erhoben worden, so hat die ESTV die Verfügung oder den Entscheid ohne Bindung an die gestellten Anträge zu überprüfen",
+"sites": [
+"StG 39/3",
+"VStG 42/3"
+],
+"acts": [
+"StG",
+"VStG"
+]
+},
+{
+"id": "c4d0dfbb11",
+"text": "Das Einspracheverfahren ist trotz Rückzug der Einsprache weiterzuführen, wenn Anhaltspunkte dafür vorliegen, dass die Verfügung oder der Entscheid dem Gesetz nicht entspricht",
+"sites": [
+"StG 39/4",
+"VStG 42/4"
+],
+"acts": [
+"StG",
+"VStG"
+]
+},
+{
+"id": "f9c5799535",
+"text": "Der Einspracheentscheid ist zu begründen und hat eine Rechtsmittelbelehrung zu enthalten",
+"sites": [
+"StG 39/5",
+"VStG 42/5"
+],
+"acts": [
+"StG",
+"VStG"
+]
+},
+{
+"id": "4fb37a90ea",
+"text": "Im Veranlagungs- und im Einspracheverfahren werden in der Regel keine Kosten berechnet",
+"sites": [
+"StG 41/1",
+"VStG 44/1"
+],
+"acts": [
+"StG",
+"VStG"
+]
+},
+{
+"id": "01bece94be",
+"text": "der Zahlungspflichtige keinen Wohnsitz in der Schweiz hat oder Anstalten trifft, den Wohnsitz in der Schweiz aufzugeben oder sich im Handelsregister löschen zu lassen",
+"sites": [
+"StG 43/1/b",
+"VStG 47/1/b"
+],
+"acts": [
+"StG",
+"VStG"
+]
+},
+{
+"id": "a97f074cba",
+"text": "Gegen Sicherstellungsverfügungen der ESTV kann beim Bundesverwaltungsgericht Beschwerde geführt werden",
+"sites": [
+"StG 43/3",
+"VStG 47/3"
+],
+"acts": [
+"StG",
+"VStG"
+]
+},
+{
+"id": "a634c98e17",
+"text": "der Pflicht zur ordnungsgemässen Führung und Aufbewahrung der Geschäftsbücher, Register und Belege zuwiderhandelt",
+"sites": [
+"StG 46/1/d",
+"VStG 62/1/f"
+],
+"acts": [
+"StG",
+"VStG"
+]
+},
+{
+"id": "cc5d6b772e",
+"text": "Das Verwaltungsstrafrechtsgesetz vom 22. März 1974 findet Anwendung; verfolgende und urteilende Verwaltungsbehörde im Sinne jenes Gesetzes ist die ESTV",
+"sites": [
+"StG 50/1",
+"VStG 67/1"
+],
+"acts": [
+"StG",
+"VStG"
 ]
 },
 {
@@ -1500,6 +1888,20 @@
 }
 ],
 "near": [
+{
+"a": "VStG 47/2",
+"b": "StG 43/2",
+"ratio": 0.999,
+"diff": [
+[
+"",
+"n"
+]
+],
+"numbers": [],
+"a_text": "Die Sicherstellungsverfügung hat den Rechtsgrund der Sicherstellung, den sicherzustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt, anzugeben. Wird die Sicherstellung aufgrund von Absatz 1 Buchstabe a oder b angeordnet, so gilt die Sicherstellungsverfügung als Arrestbefehl im Sinne von Artikel 274 des Bundesgesetzes über Schuldbetreibung und Konkurs; die Einsprache gegen den Arrestbefehl ist ausgeschlossen",
+"b_text": "Die Sicherstellungsverfügung hat den Rechtsgrund der Sicherstellung, den sicherzustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt, anzugeben. Wird die Sicherstellung aufgrund von Absatz 1 Buchstaben a oder b angeordnet, so gilt die Sicherstellungsverfügung als Arrestbefehl im Sinne von Artikel 274 des Bundesgesetzes über Schuldbetreibung und Konkurs; die Einsprache gegen den Arrestbefehl ist ausgeschlossen"
+},
 {
 "a": "KKV 23/e",
 "b": "FINIV 30/e",
@@ -1662,6 +2064,52 @@
 "b_text": "eine Gläubigerversammlung einzusetzen und deren Kompetenzen sowie die für die Beschlussfassung notwendigen Präsenz- und Stimmenquoren festzulegen"
 },
 {
+"a": "VStG 5/1quater/b",
+"b": "DBG 20/5/b",
+"ratio": 0.993,
+"diff": [
+[
+" DBG",
+""
+]
+],
+"numbers": [],
+"a_text": "die im Zeitpunkt einer grenzüberschreitenden Fusion oder Umstrukturierung nach Artikel 61 Absatz 1 Buchstabe b und Absatz 3 DBG oder der Verlegung des Sitzes oder der tatsächlichen Verwaltung nach dem 24. Februar 2008 bereits in einer ausländischen Kapitalgesellschaft oder Genossenschaft vorhanden waren",
+"b_text": "die im Zeitpunkt einer grenzüberschreitenden Fusion oder Umstrukturierung nach Artikel 61 Absatz 1 Buchstabe b und Absatz 3 oder der Verlegung des Sitzes oder der tatsächlichen Verwaltung nach dem 24. Februar 2008 bereits in einer ausländischen Kapitalgesellschaft oder Genossenschaft vorhanden waren"
+},
+{
+"a": "VStG 62/2",
+"b": "StG 46/2",
+"ratio": 0.993,
+"diff": [
+[
+"g",
+"e"
+]
+],
+"numbers": [],
+"a_text": "Bei einer Widerhandlung im Sinne von Absatz 1 Buchstabe g bleibt die Strafverfolgung nach Artikel 285 des Strafgesetzbuches vorbehalten",
+"b_text": "Bei einer Widerhandlung im Sinne von Absatz 1 Buchstabe e bleibt die Strafverfolgung nach Artikel 285 des Strafgesetzbuches vorbehalten"
+},
+{
+"a": "VStG 71/2",
+"b": "StG 53/2",
+"ratio": 0.993,
+"diff": [
+[
+"m",
+""
+],
+[
+"t",
+"n"
+]
+],
+"numbers": [],
+"a_text": "Die ausser Kraft gesetzten Bestimmungen bleiben mit Bezug auf Abgabeforderungen, Tatsachen und Rechtsverhältnisse, die vor dem Inkrafttreten dieses Gesetzes entstanden oder eingetreten sind, auch nach diesem Zeitpunkt anwendbar",
+"b_text": "Die ausser Kraft gesetzten Bestimmungen bleiben in Bezug auf Abgabeforderungen, Tatsachen und Rechtsverhältnisse, die vor dem Inkrafttreten dieses Gesetzes entstanden oder eingetreten sind, auch nach diesem Zeitpunkt anwendbar"
+},
+{
 "a": "FINIG 65",
 "b": "FinfraG 85",
 "ratio": 0.992,
@@ -1708,6 +2156,26 @@
 "numbers": [],
 "a_text": "Für die Geheimhaltung durch die Prüfgesellschaften gilt Artikel 730b Absatz 2 des Obligationenrechts sinngemäss",
 "b_text": "Für die Geheimhaltung durch die Prüfgesellschaft gilt Artikel 730b Absatz 2 des Obligationenrechts sinngemäss"
+},
+{
+"a": "VStG 37/2/a",
+"b": "StG 33/2/a",
+"ratio": 0.991,
+"diff": [
+[
+"6",
+"2"
+]
+],
+"numbers": [
+[
+"citation",
+"36",
+"32"
+]
+],
+"a_text": "bei Leistung von Amtshilfe nach Artikel 36 Absatz 1 und bei Erfüllung einer Pflicht zur Anzeige strafbarer Handlungen",
+"b_text": "bei Leistung von Amtshilfe nach Artikel 32 Absatz 1 und bei Erfüllung einer Pflicht zur Anzeige strafbarer Handlungen"
 },
 {
 "a": "BankG 27/1/c",
@@ -1792,6 +2260,24 @@
 "b_text": "die freihändige Verwertung von Sicherheiten in Form von Effekten oder anderen Finanzinstrumenten, einschliesslich Barsicherheiten (ohne Bargeld), deren Wert objektiv bestimmbar ist"
 },
 {
+"a": "VStG 5/1quater/a",
+"b": "DBG 20/5/a",
+"ratio": 0.989,
+"diff": [
+[
+"DBG ",
+""
+],
+[
+"DBG ",
+""
+]
+],
+"numbers": [],
+"a_text": "die bei fusionsähnlichen Zusammenschlüssen durch Einbringen von Beteiligungs- und Mitgliedschaftsrechten an einer ausländischen Kapitalgesellschaft oder Genossenschaft nach Artikel 61 Absatz 1 Buchstabe c DBG oder durch eine grenzüberschreitende Übertragung auf eine inländische Tochtergesellschaft nach Artikel 61 Absatz 1 Buchstabe d DBG nach dem 24. Februar 2008 entstanden sind",
+"b_text": "die bei fusionsähnlichen Zusammenschlüssen durch Einbringen von Beteiligungs- und Mitgliedschaftsrechten an einer ausländischen Kapitalgesellschaft oder Genossenschaft nach Artikel 61 Absatz 1 Buchstabe c oder durch eine grenzüberschreitende Übertragung auf eine inländische Tochtergesellschaft nach Artikel 61 Absatz 1 Buchstabe d nach dem 24. Februar 2008 entstanden sind"
+},
+{
 "a": "FINIG 39a/5/a",
 "b": "KAG 118j/4/a",
 "ratio": 0.987,
@@ -1821,6 +2307,20 @@
 "b_text": "im Fall eines vertraglichen Anlagefonds mit jederzeitiger Rückgabemöglichkeit: 30 Tage nach der Publikation nach Absatz 2 oder der Information nach Absatz 3"
 },
 {
+"a": "VStG 44/2",
+"b": "StG 41/2",
+"ratio": 0.987,
+"diff": [
+[
+"",
+" die"
+]
+],
+"numbers": [],
+"a_text": "Ohne Rücksicht auf den Ausgang des Verfahrens können Kosten von Untersuchungsmassnahmen demjenigen auferlegt werden, der sie schuldhaft verursacht hat",
+"b_text": "Ohne Rücksicht auf den Ausgang des Verfahrens können die Kosten von Untersuchungsmassnahmen demjenigen auferlegt werden, der sie schuldhaft verursacht hat"
+},
+{
 "a": "BankV 7a/5",
 "b": "AVO 14c/4",
 "ratio": 0.986,
@@ -1837,6 +2337,42 @@
 "numbers": [],
 "a_text": "Als dauerhafter Datenträger gilt Papier und jedes andere Medium, das die Speicherung und unveränderte Wiedergabe einer Information ermöglicht",
 "b_text": "Als dauerhafter Datenträger gelten Papier und jedes andere Medium, das die Speicherung und unveränderte Wiedergabe einer Information ermöglicht"
+},
+{
+"a": "StG 32a/4",
+"b": "DBG 112a/5",
+"ratio": 0.986,
+"diff": [
+[
+"ih",
+"de"
+],
+[
+"r",
+"n"
+]
+],
+"numbers": [],
+"a_text": "Personendaten und die zu ihrer Bearbeitung verwendeten Einrichtungen wie Datenträger, EDV-Programme und Programmdokumentationen sind vor unbefugtem Verwenden, Verändern oder Zerstören sowie vor Diebstahl zu schützen",
+"b_text": "Personendaten und die zu deren Bearbeitung verwendeten Einrichtungen wie Datenträger, EDV-Programme und Programmdokumentationen sind vor unbefugtem Verwenden, Verändern oder Zerstören sowie vor Diebstahl zu schützen"
+},
+{
+"a": "VStG 36a/4",
+"b": "DBG 112a/5",
+"ratio": 0.986,
+"diff": [
+[
+"ih",
+"de"
+],
+[
+"r",
+"n"
+]
+],
+"numbers": [],
+"a_text": "Personendaten und die zu ihrer Bearbeitung verwendeten Einrichtungen wie Datenträger, EDV-Programme und Programmdokumentationen sind vor unbefugtem Verwenden, Verändern oder Zerstören sowie vor Diebstahl zu schützen",
+"b_text": "Personendaten und die zu deren Bearbeitung verwendeten Einrichtungen wie Datenträger, EDV-Programme und Programmdokumentationen sind vor unbefugtem Verwenden, Verändern oder Zerstören sowie vor Diebstahl zu schützen"
 },
 {
 "a": "GwV 7/1/c",
@@ -2027,6 +2563,24 @@
 "b_text": "die eine wirtschaftliche Einheit bilden oder von denen aufgrund anderer Umstände anzunehmen ist, dass ein oder mehrere der Einzelaufsicht unterstehende Unternehmen rechtlich verpflichtet oder faktisch gezwungen sind, Gruppengesellschaften beizustehen"
 },
 {
+"a": "VStG 36/2",
+"b": "StG 32/2",
+"ratio": 0.975,
+"diff": [
+[
+"",
+"idgenössischen "
+],
+[
+"TV",
+"teuerverwaltung"
+]
+],
+"numbers": [],
+"a_text": "Die Verwaltungsbehörden des Bundes und die andern als die in Absatz 1 genannten Behörden der Kantone, Bezirke, Kreise und Gemeinden sind gegenüber der ESTV auskunftspflichtig, sofern die verlangten Auskünfte für die Durchführung dieses Gesetzes von Bedeutung sein können. Eine Auskunft darf nur verweigert werden, soweit ihr wesentliche öffentliche Interessen, insbesondere die innere oder äussere Sicherheit des Bundes oder der Kantone entgegenstehen, oder die Auskunft die angegangene Behörde in der Durchführung ihrer Aufgabe wesentlich beeinträchtigen würde. Das Post-, Telefon- und Telegrafengeheimnis ist zu wahren",
+"b_text": "Die Verwaltungsbehörden des Bundes und die andern als die in Absatz 1 genannten Behörden der Kantone, Bezirke, Kreise und Gemeinden sind gegenüber der Eidgenössischen Steuerverwaltung auskunftspflichtig, sofern die verlangten Auskünfte für die Durchführung dieses Gesetzes von Bedeutung sein können. Eine Auskunft darf nur verweigert werden, soweit ihr wesentliche öffentliche Interessen, insbesondere die innere oder äussere Sicherheit des Bundes oder der Kantone entgegenstehen, oder die Auskunft die angegangene Behörde in der Durchführung ihrer Aufgabe wesentlich beeinträchtigen würde. Das Post-, Telefon- und Telegrafengeheimnis ist zu wahren"
+},
+{
 "a": "FINIG 63/1/b",
 "b": "FinfraG 84/2",
 "ratio": 0.974,
@@ -2093,6 +2647,86 @@
 "numbers": [],
 "a_text": "Nacherbinnen und -erben und Nachvermächtnisnehmerinnen und -nehmer nach Artikel 488 des Zivilgesetzbuches",
 "b_text": "Nacherbinnen und -erben und Nachvermächtnisnehmerinnen und -nehmer nach Artikel 488 des Zivilgesetzbuches (ZGB)"
+},
+{
+"a": "MWSTG 74/1",
+"b": "StG 33/1",
+"ratio": 0.972,
+"diff": [
+[
+"e",
+""
+],
+[
+"B",
+"Amtsst"
+],
+[
+"hörd",
+"ll"
+]
+],
+"numbers": [],
+"a_text": "Wer mit dem Vollzug dieses Gesetzes betraut ist oder dazu beigezogen wird, hat gegenüber anderen Behörden und Privaten über die in Ausübung seines Amtes gemachten Wahrnehmungen Stillschweigen zu bewahren und den Einblick in amtliche Akten zu verweigern",
+"b_text": "Wer mit dem Vollzug dieses Gesetzes betraut ist oder dazu beigezogen wird, hat gegenüber andern Amtsstellen und Privaten über die in Ausübung seines Amtes gemachten Wahrnehmungen Stillschweigen zu bewahren und den Einblick in amtliche Akten zu verweigern"
+},
+{
+"a": "MWSTG 74/1",
+"b": "VStG 37/1",
+"ratio": 0.972,
+"diff": [
+[
+"e",
+""
+],
+[
+"B",
+"Amtsst"
+],
+[
+"hörd",
+"ll"
+]
+],
+"numbers": [],
+"a_text": "Wer mit dem Vollzug dieses Gesetzes betraut ist oder dazu beigezogen wird, hat gegenüber anderen Behörden und Privaten über die in Ausübung seines Amtes gemachten Wahrnehmungen Stillschweigen zu bewahren und den Einblick in amtliche Akten zu verweigern",
+"b_text": "Wer mit dem Vollzug dieses Gesetzes betraut ist oder dazu beigezogen wird, hat gegenüber andern Amtsstellen und Privaten über die in Ausübung seines Amtes gemachten Wahrnehmungen Stillschweigen zu bewahren und den Einblick in amtliche Akten zu verweigern"
+},
+{
+"a": "VStG 40/3",
+"b": "StG 37/3",
+"ratio": 0.971,
+"diff": [
+[
+"St",
+"Abgab"
+],
+[
+"uer",
+""
+]
+],
+"numbers": [],
+"a_text": "Ergibt sich, dass der Steuerpflichtige seinen gesetzlichen Pflichten nicht nachgekommen ist, so ist ihm Gelegenheit zu geben, zu den erhobenen Aussetzungen Stellung zu nehmen",
+"b_text": "Ergibt sich, dass der Abgabepflichtige seinen gesetzlichen Pflichten nicht nachgekommen ist, so ist ihm Gelegenheit zu geben, zu den erhobenen Aussetzungen Stellung zu nehmen"
+},
+{
+"a": "VStG 45/1",
+"b": "StG 42/1",
+"ratio": 0.969,
+"diff": [
+[
+"St",
+"Abgab"
+],
+[
+"uer",
+""
+]
+],
+"numbers": [],
+"a_text": "Wird der Anspruch auf Steuern, Zinsen und Kosten auf Mahnung hin nicht befriedigt, so ist Betreibung einzuleiten; vorbehalten bleibt die Eingabe in einem Konkurs",
+"b_text": "Wird der Anspruch auf Abgaben, Zinsen und Kosten auf Mahnung hin nicht befriedigt, so ist Betreibung einzuleiten; vorbehalten bleibt die Eingabe in einem Konkurs"
 },
 {
 "a": "FinfraV 12/2/g",
@@ -2179,6 +2813,54 @@
 "b_text": "keinen der Kapitalbestandteile nach Absatz 3 Buchstaben a und c ohne vorgängige Zustimmung der Prüfgesellschaft so weit herabzusetzen, dass das Mindestkapital unterschritten wird"
 },
 {
+"a": "VStG 17/3",
+"b": "StG 30/3",
+"ratio": 0.966,
+"diff": [
+[
+"St",
+"Abgab"
+],
+[
+"uer",
+""
+],
+[
+"St",
+"Abgab"
+],
+[
+"uer",
+""
+],
+[
+"",
+"e"
+]
+],
+"numbers": [],
+"a_text": "Die Verjährung wird unterbrochen durch jede Anerkennung der Steuerforderung von Seiten eines Zahlungspflichtigen sowie durch jede auf Geltendmachung des Steueranspruchs gerichtete Amtshandlung, die einem Zahlungspflichtigen zur Kenntnis gebracht wird; mit der Unterbrechung beginnt die Verjährung von neuem",
+"b_text": "Die Verjährung wird unterbrochen durch jede Anerkennung der Abgabeforderung von Seiten eines Zahlungspflichtigen sowie durch jede auf Geltendmachung des Abgabeanspruches gerichtete Amtshandlung, die einem Zahlungspflichtigen zur Kenntnis gebracht wird; mit der Unterbrechung beginnt die Verjährung von neuem"
+},
+{
+"a": "VStG 40/2",
+"b": "StG 37/2",
+"ratio": 0.965,
+"diff": [
+[
+"St",
+"Abgab"
+],
+[
+"uer",
+""
+]
+],
+"numbers": [],
+"a_text": "Die ESTV kann zur Abklärung des Sachverhalts die Geschäftsbücher, die Belege und andere Urkunden des Steuerpflichtigen an Ort und Stelle prüfen",
+"b_text": "Die ESTV kann zur Abklärung des Sachverhalts die Geschäftsbücher, die Belege und andere Urkunden des Abgabepflichtigen an Ort und Stelle prüfen"
+},
+{
 "a": "FINIG 11/3",
 "b": "FinfraG 9/3",
 "ratio": 0.963,
@@ -2207,6 +2889,64 @@
 "numbers": [],
 "a_text": "Die an einem Finanzinstitut qualifiziert Beteiligten müssen ebenfalls einen guten Ruf geniessen und gewährleisten, dass sich ihr Einfluss nicht zum Schaden einer umsichtigen und soliden Geschäftstätigkeit auswirkt",
 "b_text": "Die an einer Finanzmarktinfrastruktur qualifiziert Beteiligten müssen ebenfalls einen guten Ruf geniessen und gewährleisten, dass sich ihr Einfluss nicht zum Schaden einer umsichtigen und soliden Geschäftstätigkeit auswirkt"
+},
+{
+"a": "MWSTG 93/1",
+"b": "StG 43/1",
+"ratio": 0.962,
+"diff": [
+[
+"St",
+"Abgab"
+],
+[
+"uer",
+""
+]
+],
+"numbers": [],
+"a_text": "Die ESTV kann Steuern, Zinsen und Kosten, auch wenn sie weder rechtskräftig festgesetzt noch fällig sind, sicherstellen lassen, wenn",
+"b_text": "Die ESTV kann Abgaben, Zinsen und Kosten, auch wenn sie weder rechtskräftig festgesetzt noch fällig sind, sicherstellen lassen, wenn"
+},
+{
+"a": "VStG 40/5",
+"b": "StG 37/5",
+"ratio": 0.962,
+"diff": [
+[
+"Verrechnungss",
+"S"
+],
+[
+"u",
+"mp"
+],
+[
+"r",
+"labgaben"
+]
+],
+"numbers": [],
+"a_text": "Die anlässlich einer Prüfung gemäss Absatz 1 oder 2 bei einer Bank oder Sparkasse im Sinne des Bankengesetzes vom 8. November 1934, bei der Schweizerischen Nationalbank oder bei einer Pfandbriefzentrale gemachten Feststellungen dürfen ausschliesslich für die Durchführung der Verrechnungssteuer verwendet werden. Das Bankgeheimnis ist zu wahren",
+"b_text": "Die anlässlich einer Prüfung gemäss Absatz 1 oder 2 bei einer Bank oder Sparkasse im Sinne des Bankengesetzes vom 8. November 1934, bei der Schweizerischen Nationalbank oder bei einer Pfandbriefzentrale gemachten Feststellungen dürfen ausschliesslich für die Durchführung der Stempelabgaben verwendet werden. Das Bankgeheimnis ist zu wahren"
+},
+{
+"a": "VStG 47/1",
+"b": "StG 43/1",
+"ratio": 0.962,
+"diff": [
+[
+"St",
+"Abgab"
+],
+[
+"uer",
+""
+]
+],
+"numbers": [],
+"a_text": "Die ESTV kann Steuern, Zinsen und Kosten, auch wenn sie weder rechtskräftig festgesetzt noch fällig sind, sicherstellen lassen, wenn",
+"b_text": "Die ESTV kann Abgaben, Zinsen und Kosten, auch wenn sie weder rechtskräftig festgesetzt noch fällig sind, sicherstellen lassen, wenn"
 },
 {
 "a": "BankV 64/4",
@@ -2459,6 +3199,28 @@
 "b_text": "Die interne Dokumentation der Finanzmarktinfrastruktur über die Beschlussfassung und Überwachung der mit Risiko verbundenen Geschäfte ist so auszugestalten, dass sie der Prüfgesellschaft erlaubt, sich ein zuverlässiges Urteil über die Geschäftstätigkeit zu bilden"
 },
 {
+"a": "VStG 35a/2",
+"b": "DBG 104a/2",
+"ratio": 0.956,
+"diff": [
+[
+"antrag",
+""
+],
+[
+"",
+"uerpf"
+],
+[
+"lend",
+"ichtig"
+]
+],
+"numbers": [],
+"a_text": "Sie sehen bei der elektronischen Einreichung von Eingaben, deren Unterzeichnung gesetzlich vorgeschrieben ist, anstelle der Unterzeichnung die Möglichkeit einer elektronischen Bestätigung der Angaben durch die antragstellende Person vor",
+"b_text": "Sie sehen bei der elektronischen Einreichung von Eingaben, deren Unterzeichnung gesetzlich vorgeschrieben ist, anstelle der Unterzeichnung die Möglichkeit einer elektronischen Bestätigung der Angaben durch die steuerpflichtige Person vor"
+},
+{
 "a": "BankG 37e/1",
 "b": "KAG 138b/1",
 "ratio": 0.954,
@@ -2553,6 +3315,51 @@
 "b_text": "Der Prüfbericht muss die Resultate der Prüfung umfassend, eindeutig und objektiv darstellen. Die leitende Prüferin oder der leitende Prüfer sowie eine weitere Prüferin oder ein weiterer Prüfer mit Zeichnungsberechtigung bestätigen dies mit ihren Unterschriften"
 },
 {
+"a": "VStG 36/3",
+"b": "StG 32/3",
+"ratio": 0.949,
+"diff": [
+[
+"1",
+"2"
+],
+[
+" ff.",
+""
+],
+[
+"",
+"ge"
+],
+[
+"e",
+"i"
+],
+[
+"pflege",
+""
+],
+[
+"6",
+"7"
+]
+],
+"numbers": [
+[
+"number",
+"110 ff.",
+"120"
+],
+[
+"number",
+"16. Dez. 1943)",
+"17. Juni 2005)"
+]
+],
+"a_text": "Anstände über die Auskunftspflicht von Verwaltungsbehörden des Bundes entscheidet der Bundesrat, Anstände über die Auskunftspflicht von Behörden der Kantone, Bezirke, Kreise und Gemeinden, sofern die kantonale Regierung das Auskunftsbegehren abgelehnt hat, das Bundesgericht (Art. 110 ff. des Bundesrechtspflegegesetzes vom 16. Dez. 1943)",
+"b_text": "Anstände über die Auskunftspflicht von Verwaltungsbehörden des Bundes entscheidet der Bundesrat, Anstände über die Auskunftspflicht von Behörden der Kantone, Bezirke, Kreise und Gemeinden, sofern die kantonale Regierung das Auskunftsbegehren abgelehnt hat, das Bundesgericht (Art. 120 des Bundesgerichtsgesetzes vom 17. Juni 2005)"
+},
+{
 "a": "KKV 20/3",
 "b": "FINIV 27/3",
 "ratio": 0.948,
@@ -2645,6 +3452,34 @@
 ],
 "a_text": "Weiterbildungen nach den Artikeln 22b und 22c, einschliesslich solcher unter Nutzung neuer Informationstechnologien und Fernkurse, müssen mindestens folgende Kriterien erfüllen",
 "b_text": "Weiterbildungen nach Artikel 14, einschliesslich solcher unter Nutzung neuer Informationstechnologien und Fernkurse, müssen mindestens folgende Kriterien erfüllen"
+},
+{
+"a": "VStG 5/1sexies",
+"b": "DBG 20/6",
+"ratio": 0.946,
+"diff": [
+[
+"1ter-1q",
+"4 "
+],
+[
+"i",
+""
+],
+[
+"quies",
+"d 5"
+]
+],
+"numbers": [
+[
+"citation",
+"1ter-1quinquies",
+"4 und 5"
+]
+],
+"a_text": "Die Absätze 1ter-1quinquies gelten sinngemäss auch für Reserven aus Kapitaleinlagen, die für die Ausgabe von Gratisaktien oder für Gratisnennwerterhöhungen verwendet werden",
+"b_text": "Die Absätze 4 und 5 gelten sinngemäss auch für Reserven aus Kapitaleinlagen, die für die Ausgabe von Gratisaktien oder für Gratisnennwerterhöhungen verwendet werden"
 },
 {
 "a": "FINMAG 35/3",
@@ -2753,6 +3588,32 @@
 "numbers": [],
 "a_text": "ausschliesslich um die Entstehung von Ansprüchen der anderen Partei aus dem Anstellungsverhältnis zu vereiteln",
 "b_text": "ausschliesslich um die Entstehung von Ansprüchen der anderen Partei aus dem Arbeitsverhältnis zu vereiteln"
+},
+{
+"a": "MWSTG 77",
+"b": "StG 37/1",
+"ratio": 0.944,
+"diff": [
+[
+"st",
+"Abgab"
+],
+[
+"uer",
+""
+],
+[
+" Pe",
+""
+],
+[
+"son",
+""
+]
+],
+"numbers": [],
+"a_text": "Die Erfüllung der Pflicht zur Anmeldung als steuerpflichtige Person sowie die Steuerabrechnungen und -ablieferungen werden von der ESTV überprüft",
+"b_text": "Die Erfüllung der Pflicht zur Anmeldung als Abgabepflichtiger sowie die Steuerabrechnungen und -ablieferungen werden von der ESTV überprüft"
 },
 {
 "a": "BankG 6b/3",
@@ -2881,6 +3742,136 @@
 "numbers": [],
 "a_text": "Die Meldung, die eine Finanzmarktinfrastruktur der FINMA machen muss, bevor sie im Ausland tätig wird, muss alle zur Beurteilung der Tätigkeit nötigen Angaben und Unterlagen enthalten, namentlich",
 "b_text": "Die Meldung, die ein Finanzinstitut der FINMA machen muss, bevor es im Ausland tätig wird, muss alle zur Beurteilung der Tätigkeit nötigen Angaben und Unterlagen enthalten, namentlich"
+},
+{
+"a": "MWSTG 15/2",
+"b": "VStG 15/2",
+"ratio": 0.942,
+"diff": [
+[
+" Buchstaben e und f",
+""
+],
+[
+"",
+", geltend gemacht"
+]
+],
+"numbers": [],
+"a_text": "Die in Absatz 1 Buchstaben e und f bezeichneten Personen haften nur für Steuer-, Zins- und Kostenforderungen, die während ihrer Geschäftsführung entstehen oder fällig werden; ihre Haftung entfällt, soweit sie nachweisen, dass sie alles ihnen Zumutbare zur Feststellung und Erfüllung der Steuerforderung getan haben",
+"b_text": "Die in Absatz 1 bezeichneten Personen haften nur für Steuer-, Zins- und Kostenforderungen, die während ihrer Geschäftsführung entstehen, geltend gemacht oder fällig werden; ihre Haftung entfällt, soweit sie nachweisen, dass sie alles ihnen Zumutbare zur Feststellung und Erfüllung der Steuerforderung getan haben"
+},
+{
+"a": "MWSTG 65a/3",
+"b": "StG 41a/3",
+"ratio": 0.942,
+"diff": [
+[
+"st",
+"abgab"
+],
+[
+"uer",
+""
+],
+[
+"e oder antragstellend",
+""
+]
+],
+"numbers": [],
+"a_text": "Sie kann bei der elektronischen Einreichung von Eingaben, deren Unterzeichnung gesetzlich vorgeschrieben ist, anstelle der qualifizierten elektronischen Signatur eine andere elektronische Bestätigung der Angaben durch die steuerpflichtige oder antragstellende Person anerkennen",
+"b_text": "Sie kann bei der elektronischen Einreichung von Eingaben, deren Unterzeichnung gesetzlich vorgeschrieben ist, anstelle der qualifizierten elektronischen Signatur eine andere elektronische Bestätigung der Angaben durch die abgabepflichtige Person anerkennen"
+},
+{
+"a": "MWSTG 74/2/a",
+"b": "StG 33/2/a",
+"ratio": 0.942,
+"diff": [
+[
+"75",
+"32 Absatz 1"
+]
+],
+"numbers": [
+[
+"citation",
+"75",
+"32 Absatz 1"
+]
+],
+"a_text": "bei Leistung von Amtshilfe nach Artikel 75 und bei Erfüllung einer Pflicht zur Anzeige strafbarer Handlungen",
+"b_text": "bei Leistung von Amtshilfe nach Artikel 32 Absatz 1 und bei Erfüllung einer Pflicht zur Anzeige strafbarer Handlungen"
+},
+{
+"a": "MWSTG 74/2/a",
+"b": "VStG 37/2/a",
+"ratio": 0.942,
+"diff": [
+[
+"75",
+"36 Absatz 1"
+]
+],
+"numbers": [
+[
+"citation",
+"75",
+"36 Absatz 1"
+]
+],
+"a_text": "bei Leistung von Amtshilfe nach Artikel 75 und bei Erfüllung einer Pflicht zur Anzeige strafbarer Handlungen",
+"b_text": "bei Leistung von Amtshilfe nach Artikel 36 Absatz 1 und bei Erfüllung einer Pflicht zur Anzeige strafbarer Handlungen"
+},
+{
+"a": "VStG 34a/3",
+"b": "StG 41a/3",
+"ratio": 0.942,
+"diff": [
+[
+"st",
+"abgab"
+],
+[
+"uer",
+""
+],
+[
+"e oder antragstellend",
+""
+]
+],
+"numbers": [],
+"a_text": "Sie kann bei der elektronischen Einreichung von Eingaben, deren Unterzeichnung gesetzlich vorgeschrieben ist, anstelle der qualifizierten elektronischen Signatur eine andere elektronische Bestätigung der Angaben durch die steuerpflichtige oder antragstellende Person anerkennen",
+"b_text": "Sie kann bei der elektronischen Einreichung von Eingaben, deren Unterzeichnung gesetzlich vorgeschrieben ist, anstelle der qualifizierten elektronischen Signatur eine andere elektronische Bestätigung der Angaben durch die abgabepflichtige Person anerkennen"
+},
+{
+"a": "VStG 5/1septies",
+"b": "DBG 20/8",
+"ratio": 0.942,
+"diff": [
+[
+"1bis",
+"3"
+],
+[
+"",
+"bligationenrechts (O"
+],
+[
+"",
+")"
+]
+],
+"numbers": [
+[
+"citation",
+"1bis",
+"3"
+]
+],
+"a_text": "Absatz 1bis gilt für Einlagen und Aufgelder, die während eines Kapitalbands nach den Artikeln 653s ff. des OR geleistet werden, nur soweit sie die Rückzahlungen von Reserven im Rahmen dieses Kapitalbands übersteigen",
+"b_text": "Absatz 3 gilt für Einlagen und Aufgelder, die während eines Kapitalbands nach den Artikeln 653s ff. des Obligationenrechts (OR) geleistet werden, nur soweit sie die Rückzahlungen von Reserven im Rahmen dieses Kapitalbands übersteigen"
 },
 {
 "a": "FinfraV 12/2/g",
@@ -3057,6 +4048,42 @@
 "b_text": "Das Versicherungsunternehmen hat eine von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9a Absatz 1 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005 zugelassene Prüfgesellschaft mit einer Prüfung nach Artikel 24 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007 zu beauftragen"
 },
 {
+"a": "PfG 46/2",
+"b": "StG 46/2",
+"ratio": 0.937,
+"diff": [
+[
+"c",
+"e"
+],
+[
+"chweizerischen S",
+""
+]
+],
+"numbers": [],
+"a_text": "Bei einer Widerhandlung im Sinne von Absatz 1 Buchstabe c bleibt die Strafverfolgung nach Artikel 285 des Schweizerischen Strafgesetzbuches vorbehalten",
+"b_text": "Bei einer Widerhandlung im Sinne von Absatz 1 Buchstabe e bleibt die Strafverfolgung nach Artikel 285 des Strafgesetzbuches vorbehalten"
+},
+{
+"a": "PfG 46/2",
+"b": "VStG 62/2",
+"ratio": 0.937,
+"diff": [
+[
+"c",
+"g"
+],
+[
+"chweizerischen S",
+""
+]
+],
+"numbers": [],
+"a_text": "Bei einer Widerhandlung im Sinne von Absatz 1 Buchstabe c bleibt die Strafverfolgung nach Artikel 285 des Schweizerischen Strafgesetzbuches vorbehalten",
+"b_text": "Bei einer Widerhandlung im Sinne von Absatz 1 Buchstabe g bleibt die Strafverfolgung nach Artikel 285 des Strafgesetzbuches vorbehalten"
+},
+{
 "a": "BankV 14c/2",
 "b": "FINIG 10/2",
 "ratio": 0.936,
@@ -3099,6 +4126,28 @@
 "numbers": [],
 "a_text": "Als wichtiger Grund gilt namentlich jeder Umstand, bei dessen Vorhandensein der kündigenden Vertragspartei nach Treu und Glauben die Fortsetzung des Arbeitsverhältnisses nicht mehr zugemutet werden kann",
 "b_text": "Als wichtiger Grund gilt namentlich jeder Umstand, bei dessen Vorhandensein dem Kündigenden nach Treu und Glauben die Fortsetzung des Arbeitsverhältnisses nicht mehr zugemutet werden darf"
+},
+{
+"a": "MWSTG 90/3",
+"b": "DBG 166/3",
+"ratio": 0.936,
+"diff": [
+[
+"fall",
+"werd"
+],
+[
+"",
+"wi"
+],
+[
+"ahi",
+"errufe"
+]
+],
+"numbers": [],
+"a_text": "Zahlungserleichterungen fallen dahin, wenn ihre Voraussetzungen wegfallen oder wenn die Bedingungen, an die sie geknüpft sind, nicht erfüllt werden",
+"b_text": "Zahlungserleichterungen werden widerrufen, wenn ihre Voraussetzungen wegfallen oder wenn die Bedingungen, an die sie geknüpft sind, nicht erfüllt werden"
 },
 {
 "a": "FINIG 11/5",
@@ -3371,6 +4420,40 @@
 "b_text": "Die Prüfgesellschaft erstattet die Kurzberichte rechtzeitig vor Publikation der Jahresberichte. Sie sind von der zuständigen leitenden Prüferin oder vom zuständigen leitenden Prüfer und einer oder einem weiteren zeichnungsberechtigten Mitarbeitenden der Prüfgesellschaft zu unterzeichnen"
 },
 {
+"a": "VStG 62/1",
+"b": "StG 46/1",
+"ratio": 0.931,
+"diff": [
+[
+"Du",
+"E"
+],
+[
+"c",
+""
+],
+[
+"führ",
+"eb"
+],
+[
+"Verrechnungss",
+"S"
+],
+[
+"u",
+"mp"
+],
+[
+"r",
+"labgaben"
+]
+],
+"numbers": [],
+"a_text": "Wer die gesetzmässige Durchführung der Verrechnungssteuer gefährdet, indem er vorsätzlich oder fahrlässig:wird, sofern nicht eine der Strafbestimmungen der Artikel 14-16 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974 zutrifft, mit Busse bis zu 20 000 Franken bestraft",
+"b_text": "Wer die gesetzmässige Erhebung der Stempelabgaben gefährdet, indem er vorsätzlich oder fahrlässigwird, sofern nicht eine der Strafbestimmungen der Artikel 14-16 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974 zutrifft, mit Busse bis zu 20 000 Franken bestraft"
+},
+{
 "a": "BankG 32/3",
 "b": "VAG 52m/4",
 "ratio": 0.93,
@@ -3524,6 +4607,40 @@
 "numbers": [],
 "a_text": "Die Bank muss ihren Geschäftsbereich in den Statuten, den Gesellschaftsverträgen oder den Reglementen sachlich und geografisch genau umschreiben",
 "b_text": "Die Finanzmarktinfrastruktur muss ihren Geschäftsbereich in den Statuten, den Gesellschaftsverträgen oder den Reglementen sachlich und geografisch genau umschreiben"
+},
+{
+"a": "VStG 39/1",
+"b": "StG 35/1",
+"ratio": 0.929,
+"diff": [
+[
+"St",
+"Abgab"
+],
+[
+"uer",
+""
+],
+[
+"St",
+"Abgab"
+],
+[
+"uer",
+""
+],
+[
+"St",
+"Abgab"
+],
+[
+"uer",
+""
+]
+],
+"numbers": [],
+"a_text": "Der Steuerpflichtige hat der ESTV über alle Tatsachen, die für die Steuerpflicht oder für die Steuerbemessung von Bedeutung sein können, nach bestem Wissen und Gewissen Auskunft zu erteilen; er hat insbesondere",
+"b_text": "Der Abgabepflichtige hat der ESTV über alle Tatsachen, die für die Abgabepflicht oder für die Abgabebemessung von Bedeutung sein können, nach bestem Wissen und Gewissen Auskunft zu erteilen; er hat insbesondere"
 },
 {
 "a": "BankG 34/1",
@@ -3910,6 +5027,42 @@
 "b_text": "unbefristete Verfügungsmacht über fremde DLT-Effekten hat, die zu einem beliebigen Zeitpunkt 5 Millionen Franken überschreiten"
 },
 {
+"a": "VStG 35a/3",
+"b": "DBG 104a/3",
+"ratio": 0.921,
+"diff": [
+[
+"antrag",
+""
+],
+[
+"",
+"uerpf"
+],
+[
+"lend",
+"ichtig"
+]
+],
+"numbers": [],
+"a_text": "Sie sehen vor, dass die Steuerbehörde der antragstellenden Person mit deren Einverständnis Dokumente in elektronischer Form zustellt",
+"b_text": "Sie sehen vor, dass die Steuerbehörde der steuerpflichtigen Person mit deren Einverständnis Dokumente in elektronischer Form zustellt"
+},
+{
+"a": "VStG 59/1",
+"b": "StG 44/1",
+"ratio": 0.921,
+"diff": [
+[
+" und der kantonalen Behörden",
+""
+]
+],
+"numbers": [],
+"a_text": "Auf die Revision und die Erläuterung von Entscheiden der ESTV und der kantonalen Behörden werden die Artikel 66-69 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968 sinngemäss angewandt",
+"b_text": "Auf die Revision und die Erläuterung von Entscheiden der ESTV werden die Artikel 66-69 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968 sinngemäss angewandt"
+},
+{
 "a": "BankG 18/1",
 "b": "PfG 38a/1",
 "ratio": 0.919,
@@ -4076,6 +5229,32 @@
 "numbers": [],
 "a_text": "Die FINMA ernennt eine oder mehrere Konkursliquidatorinnen oder einen oder mehrere Konkursliquidatoren. Diese unterstehen der Aufsicht der FINMA und erstatten ihr auf Verlangen Bericht",
 "b_text": "Die FINMA ernennt einen oder mehrere Konkursliquidatorinnen oder -liquidatoren. Diese unterstehen der Aufsicht der FINMA und erstatten ihr auf Verlangen Bericht"
+},
+{
+"a": "VStG 17/2",
+"b": "StG 30/2",
+"ratio": 0.919,
+"diff": [
+[
+"e",
+""
+],
+[
+"St",
+"Abgab"
+],
+[
+"uer",
+""
+],
+[
+"",
+"t oder gestunde"
+]
+],
+"numbers": [],
+"a_text": "Die Verjährung beginnt nicht oder steht stille, solange die Steuerforderung sichergestellt ist oder keiner der Zahlungspflichtigen im Inland Wohnsitz hat",
+"b_text": "Die Verjährung beginnt nicht oder steht still, solange die Abgabeforderung sichergestellt oder gestundet ist oder keiner der Zahlungspflichtigen im Inland Wohnsitz hat"
 },
 {
 "a": "KAG 147/2",
@@ -4248,6 +5427,46 @@
 "numbers": [],
 "a_text": "Die Anmeldung der einzutragenden Tatsachen oder ihre Änderung müssen von allen Komplementären beim Handelsregister unterzeichnet oder schriftlich mit beglaubigten Unterschriften eingereicht werden",
 "b_text": "Die Anmeldung der einzutragenden Tatsachen oder ihrer Veränderung muss von allen Gesellschaftern beim Handelsregisteramt unterzeichnet oder schriftlich mit beglaubigten Unterschriften eingereicht werden"
+},
+{
+"a": "VStG 16/2",
+"b": "StG 29",
+"ratio": 0.915,
+"diff": [
+[
+"St",
+"Abgab"
+],
+[
+"uer",
+""
+],
+[
+"",
+"den "
+],
+[
+"bsa",
+"r"
+],
+[
+"z",
+"ikeln"
+],
+[
+"",
+"1, 20 und 26"
+]
+],
+"numbers": [
+[
+"citation",
+"Absatz 1",
+"den Artikeln 11, 20 und 26"
+]
+],
+"a_text": "Auf Steuerbeträgen, die nach Ablauf der in Absatz 1 geregelten Fälligkeitstermine ausstehen, ist ohne Mahnung ein Verzugszins geschuldet. Der Zinssatz wird vom Eidgenössischen Finanzdepartement bestimmt",
+"b_text": "Auf Abgabebeträgen, die nach Ablauf der in den Artikeln 11, 20 und 26 geregelten Fälligkeitstermine ausstehen, ist ohne Mahnung ein Verzugszins geschuldet. Der Zinssatz wird vom Eidgenössischen Finanzdepartement bestimmt"
 },
 {
 "a": "GwG 14/2/d",

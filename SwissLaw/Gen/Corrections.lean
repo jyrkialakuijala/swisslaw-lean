@@ -4,6 +4,7 @@ import SwissLaw.Gen.APV_FINMA
 import SwissLaw.Gen.AVO
 import SwissLaw.Gen.BEG
 import SwissLaw.Gen.BV
+import SwissLaw.Gen.DBG
 import SwissLaw.Gen.ERV
 import SwissLaw.Gen.FINIG
 import SwissLaw.Gen.FINIV
@@ -15,7 +16,9 @@ import SwissLaw.Gen.MWSTV
 import SwissLaw.Gen.OR
 import SwissLaw.Gen.OffV_FINMA
 import SwissLaw.Gen.SchKG
+import SwissLaw.Gen.StG
 import SwissLaw.Gen.StGB
+import SwissLaw.Gen.VStG
 
 /-!
 # Editorial corrections
@@ -79,7 +82,15 @@ def all : List Correction := [
   ⟨"OR", "907", "", "", "", true, "all"⟩,
   ⟨"SchKG", "234", "", "2017-03-14", "AS 1995 1227", true, "it"⟩,
   ⟨"SchKG", "279", "2", "", "", true, "all"⟩,
-  ⟨"AVO", "93", "3", "2026-02-26", "AS 2026 95", false, "it"⟩
+  ⟨"AVO", "93", "3", "2026-02-26", "AS 2026 95", false, "it"⟩,
+  ⟨"VStG", "16", "1/c", "2019-07-02", "AS 2018 5103", false, "fr"⟩,
+  ⟨"StG", "6", "2", "", "AS 1974 1051", true, "all"⟩,
+  ⟨"DBG", "24", "j", "2024-05-14", "AS 2012 5977", true, "fr"⟩,
+  ⟨"DBG", "114", "1", "2020-08-20", "AS 2020 3641", true, "it"⟩,
+  ⟨"DBG", "114", "2", "2020-08-20", "AS 2020 3641", true, "it"⟩,
+  ⟨"DBG", "124", "4", "2026-08-26", "AS 1996 1445", true, "it"⟩,
+  ⟨"DBG", "133", "3", "2026-08-26", "AS 1996 1445", true, "it"⟩,
+  ⟨"DBG", "205f", "", "", "", true, "all"⟩
 ]
 
 /-- The act a correction belongs to. -/
@@ -88,6 +99,7 @@ def actOf : String → Option Act
   | "AVO" => some SwissLaw.Gen.AVO.act
   | "BEG" => some SwissLaw.Gen.BEG.act
   | "BV" => some SwissLaw.Gen.BV.act
+  | "DBG" => some SwissLaw.Gen.DBG.act
   | "ERV" => some SwissLaw.Gen.ERV.act
   | "FINIG" => some SwissLaw.Gen.FINIG.act
   | "FINIV" => some SwissLaw.Gen.FINIV.act
@@ -99,7 +111,9 @@ def actOf : String → Option Act
   | "OR" => some SwissLaw.Gen.OR.act
   | "OffV-FINMA" => some SwissLaw.Gen.OffV_FINMA.act
   | "SchKG" => some SwissLaw.Gen.SchKG.act
+  | "StG" => some SwissLaw.Gen.StG.act
   | "StGB" => some SwissLaw.Gen.StGB.act
+  | "VStG" => some SwissLaw.Gen.VStG.act
   | _ => none
 
 /-- Every correction stands at an article and subdivision, or an annex, of its act. -/
@@ -107,6 +121,6 @@ theorem sites_exist : all.all (fun c => match actOf c.act with
     | some x => (x.articles ++ x.annexes).any (fun a => a.id == c.art && a.has c.path)
     | none => false) = true := by decide +kernel
 
-theorem count : all.length = 41 ∧ (all.filter (·.languages == "all")).length = 22 := by decide +kernel
+theorem count : all.length = 49 ∧ (all.filter (·.languages == "all")).length = 24 := by decide +kernel
 
 end SwissLaw.Gen.Corrections

@@ -85,8 +85,8 @@ SEP = r"(?:\s*(?:,|–|‒|-|und|oder|bis|sowie|et|ou|à|e|o|ed|od|a|nonché)\s*
 KEYWORD = {"DE": r"\b(?:Art\.|Artikel[ns]?)", "FRA": r"\b(?:art\.|articles?)",
            "ITA": r"\b(?:art\.|articol[oi])"}
 # «1.5 Prozent» (AVO Art. 121 Abs. 4 Bst. c): a decimal point, read as the decimal comma, not as «5».
-PERCENT = {"DE": r"(?<![\d,.])(\d+(?:[,.]\d+)?)\s*(?:Prozent(?!punkt)|%)", "FRA": r"(\d+(?:,\d+)?)\s*(?:%|pour cent)",
-           "ITA": r"(\d+(?:,\d+)?)\s*(?:%|per cento)"}
+PERCENT = {"DE": r"(?<![\d,.])(\d+(?:[,.]\d+)?)\s*(?:Prozent(?!punkt)|%)", "FRA": r"(?<![\d,.])(\d+(?:[,.]\d+)?)\s*(?:%|pour cent)",
+           "ITA": r"(?<![\d,.])(\d+(?:[,.]\d+)?)\s*(?:%|per cento)"}   # «8.5 %» (DBG Art. 68, French)
 # A whole amount: digits with optional thousands groups, not the tail of a
 # longer number (lookbehinds), so that «7500» and «7 500» compare equal.
 # Only a group of exactly three digits can be such a tail: «Absatz 1 15 000 Franken» is 15 000.
@@ -235,6 +235,11 @@ def compare(ab, de, other, lang):
     """Findings (substitutions) and flags (one-sided differences)."""
     findings, flags = [], []
     for art in sorted(de.keys() & other.keys()):   # a set: sorted, or the order follows PYTHONHASHSEED
+        if de[art].keys() != other[art].keys():
+            # Structured differently (a structure finding of its own): a path holds different
+            # words in the two versions («c. …» run into Abs. 1, StG Art. 17a French), so its
+            # citations and amounts are not compared.
+            continue
         for path in sorted(de[art].keys() & other[art].keys()):
             w1, w2 = de[art][path], other[art][path]
             for kind, f in (("citation", cited), ("quantity", quantities)):

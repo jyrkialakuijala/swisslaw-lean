@@ -226,3 +226,17 @@ VAG,46/3,task,,,Der Bundesrat erlässt Ausführungsbestimmungen über die einzel
 VAG,67/6,power,,,Der Bundesrat kann Bestimmungen zur Umsetzung international anerkannter Grundsätze für die Aufsicht über international tätige Versicherungsgruppen erlassen.
 VAG,75/6,power,,,Der Bundesrat kann Bestimmungen zur Umsetzung international anerkannter Grundsätze für die Aufsicht über international tätige Versicherungskonglomerate erlassen.
 VAG,90/4,power,,,"Der Bundesrat kann zum Erwerb der beruflichen Qualifikationen für die Personen nach den Artikeln 23, 28 und 44 eine Übergangsfrist vorsehen."
+VStG,20/2,task,,,"Der Bundesrat umschreibt die Fälle, in denen das Meldeverfahren zulässig ist."
+VStG,34a/1,power,,,Der Bundesrat kann die elektronische Durchführung von Verfahren nach diesem Gesetz vorschreiben.
+VStG,36a/5,power,,,"Der Bundesrat kann Ausführungsbestimmungen erlassen, insbesondere über die Organisation und den Betrieb des Informationssystems, über die Kategorien der zu erfassenden Daten, über die Zugriffs- und Bearbeitungsberechtigung, über die Aufbewahrungsdauer sowie die Archivierung und Vernichtung der Daten."
+StG,22/a,task,,,der Bundesrat legt in einer Verordnung die notwendigen Abgrenzungen fest;
+StG,32a/5,power,,,"Der Bundesrat kann Ausführungsbestimmungen erlassen, insbesondere über die Organisation und den Betrieb des Informationssystems, über die Kategorien der zu erfassenden Daten, über die Zugriffs- und Bearbeitungsberechtigung, über die Aufbewahrungsdauer sowie die Archivierung und Vernichtung der Daten."
+StG,41a/1,power,,,Der Bundesrat kann die elektronische Durchführung von Verfahren nach diesem Gesetz vorschreiben.
+StG,54,task,,,Der Bundesrat erlässt die für den Vollzug erforderlichen Vorschriften.
+DBG,32/4,task,,,Der Bundesrat regelt diesen Pauschalabzug.
+DBG,33/1,task,,,der Bundesrat legt in Zusammenarbeit mit den Kantonen die anerkannten Vorsorgeformen und die Höhe der abzugsfähigen Beiträge fest;
+DBG,37a/6,task,,,Der Bundesrat regelt die Einzelheiten;
+DBG,104/4,task,,,"Können die notwendigen Anordnungen von einem Kanton nicht rechtzeitig getroffen werden, so erlässt der Bundesrat vorläufig die erforderlichen Bestimmungen."
+DBG,112a/6,power,,,"Der Bundesrat kann Ausführungsbestimmungen erlassen, insbesondere über die Organisation und den Betrieb des Informationssystems, über die Kategorien der zu erfassenden Daten, über die Zugriffs- und Bearbeitungsberechtigung, über die Aufbewahrungsdauer sowie die Archivierung und Vernichtung der Daten."
+DBG,129/1,task,,,die Einzelheiten regelt der Bundesrat in einer Verordnung;
+DBG,199,task,,,Der Bundesrat erlässt die Ausführungsbestimmungen.

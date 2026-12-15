@@ -48,3 +48,6 @@ import SwissLaw.Gen.SchKG
 import SwissLaw.Gen.VStrR
 import SwissLaw.Gen.VAG
 import SwissLaw.Gen.AVO
+import SwissLaw.Gen.VStG
+import SwissLaw.Gen.StG
+import SwissLaw.Gen.DBG

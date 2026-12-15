@@ -5339,4 +5339,61 @@ def AVOOverrides : List Override := [
 /-- The overrides of the AVO whose target is not a provision in force: exactly these. -/
 theorem AVO_overrides : badOverrides AVO.act AVOOverrides = [] := by decide +kernel
 
+/-- Relations the VStG states between its provisions. -/
+def VStGOverrides : List Override := [
+  { site := "26", kind := .appliesByAnalogy, art := "25", path := "" },
+  { site := "38/5", kind := .reserves, art := "19", path := "3" },
+  { site := "53/2", kind := .appliesByAnalogy, art := "42", path := "" },
+  { site := "53/2", kind := .appliesByAnalogy, art := "44", path := "" },
+  { site := "54/2", kind := .appliesByAnalogy, art := "48", path := "" },
+  { site := "54/2", kind := .appliesByAnalogy, art := "50", path := "" }
+]
+
+/-- The overrides of the VStG whose target is not a provision in force: exactly these. -/
+theorem VStG_overrides : badOverrides VStG.act VStGOverrides = [] := by decide +kernel
+
+/-- Relations the StG states between its provisions. -/
+def StGOverrides : List Override := [
+  { site := "9/1/e", kind := .reserves, art := "6", path := "1/h" }
+]
+
+/-- The overrides of the StG whose target is not a provision in force: exactly these. -/
+theorem StG_overrides : badOverrides StG.act StGOverrides = [] := by decide +kernel
+
+/-- Relations the DBG states between its provisions. -/
+def DBGOverrides : List Override := [
+  { site := "14/6", kind := .appliesByAnalogy, art := "39", path := "2" },
+  { site := "18/2", kind := .reserves, art := "18b", path := "" },
+  { site := "18/3", kind := .appliesByAnalogy, art := "58", path := "" },
+  { site := "22/4", kind := .reserves, art := "24", path := "b" },
+  { site := "24/b", kind := .reserves, art := "20", path := "1/a" },
+  { site := "24/e", kind := .excepts, art := "23", path := "f" },
+  { site := "26/1/c", kind := .reserves, art := "33", path := "1/j" },
+  { site := "37a/2", kind := .appliesByAnalogy, art := "88", path := "1/a" },
+  { site := "40/3", kind := .reserves, art := "38", path := "" },
+  { site := "42/3", kind := .appliesByAnalogy, art := "40", path := "3" },
+  { site := "58/1/c", kind := .reserves, art := "64", path := "" },
+  { site := "61/3", kind := .reserves, art := "61", path := "1/d" },
+  { site := "70/1", kind := .reserves, art := "207a", path := "" },
+  { site := "104/1", kind := .appliesByAnalogy, art := "103", path := "1" },
+  { site := "136", kind := .appliesByAnalogy, art := "123", path := "" },
+  { site := "136", kind := .appliesByAnalogy, art := "129", path := "" },
+  { site := "136a/2", kind := .appliesByAnalogy, art := "133", path := "3" },
+  { site := "140/1", kind := .reserves, art := "132", path := "2" },
+  { site := "140/4", kind := .appliesByAnalogy, art := "133", path := "" },
+  { site := "145/2", kind := .appliesByAnalogy, art := "140", path := "" },
+  { site := "145/2", kind := .appliesByAnalogy, art := "144", path := "" },
+  { site := "158/3", kind := .appliesByAnalogy, art := "127", path := "" },
+  { site := "158/3", kind := .appliesByAnalogy, art := "128", path := "" },
+  { site := "167g/4", kind := .appliesByAnalogy, art := "132", path := "" },
+  { site := "167g/4", kind := .appliesByAnalogy, art := "135", path := "" },
+  { site := "167g/4", kind := .appliesByAnalogy, art := "140", path := "" },
+  { site := "167g/4", kind := .appliesByAnalogy, art := "145", path := "" },
+  { site := "181/3", kind := .reserves, art := "177", path := "" },
+  { site := "191/2", kind := .appliesByAnalogy, art := "126", path := "2" }
+]
+
+/-- The overrides of the DBG whose target is not a provision in force: exactly these. -/
+theorem DBG_overrides : badOverrides DBG.act DBGOverrides = [] := by decide +kernel
+
 end SwissLaw.Gen.Norms
