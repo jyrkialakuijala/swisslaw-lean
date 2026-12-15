@@ -562,6 +562,19 @@ def MarV_FINMA : List Ref := [
 
 theorem MarV_FINMA_faults : faults SwissLaw.Gen.MarV_FINMA.act MarV_FINMA = [] := by decide +kernel
 
+def OR : List Ref := [
+  { site := "BankV Anhang 1", text := "Artikeln 734, 734a–734f", art := "734", path := "", artIdx := 1097, subIdx := none },
+  { site := "BankV Anhang 1", text := "Artikeln 734, 734a–734f", art := "734a", path := "", artIdx := 1098, subIdx := none },
+  { site := "BankV Anhang 1", text := "Artikeln 734, 734a–734f", art := "734f", path := "", artIdx := 1103, subIdx := none },
+  { site := "FIDLEV Anhang 1", text := "Artikel 727a Absatz 2", art := "727a", path := "2", artIdx := 1076, subIdx := some 1 },
+  { site := "FIDLEV Anhang 2", text := "Artikel 727a Absatz 2", art := "727a", path := "2", artIdx := 1076, subIdx := some 1 },
+  { site := "FIDLEV Anhang 3", text := "Artikel 727a Absatz 2", art := "727a", path := "2", artIdx := 1076, subIdx := some 1 },
+  { site := "FIDLEV Anhang 4", text := "Artikel 727a Absatz 2", art := "727a", path := "2", artIdx := 1076, subIdx := some 1 },
+  { site := "FIDLEV Anhang 5", text := "Artikel 727a Absatz 2", art := "727a", path := "2", artIdx := 1076, subIdx := some 1 }
+]
+
+theorem OR_faults : faults SwissLaw.Gen.OR.act OR = [] := by decide +kernel
+
 def OffV_FINMA : List Ref := [
   { site := "OffV-FINMA Anhang 1", text := "Art. 4 Abs. 2, 12 Abs. 1 sowie 13 Abs. 5 Bst. c", art := "12", path := "1", artIdx := 11, subIdx := some 0 },
   { site := "OffV-FINMA Anhang 1", text := "Art. 12 Abs. 2", art := "12", path := "2", artIdx := 11, subIdx := some 3 },

@@ -24,6 +24,7 @@ import csv, json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from generate import SUFFIXES  # noqa: E402
+import generate as g  # noqa: E402
 
 REPO = "https://github.com/jyrkialakuijala/swisslaw-lean/blob/main/"
 
@@ -101,10 +102,10 @@ def severity(f):
 def articles(path):
     """Article number → (heading line, body lines), from a rendered source text."""
     out, cur = {}, None
-    for line in path.read_text(encoding="utf-8").splitlines():
-        m = ART.match(line)
-        if m:
-            cur = out.setdefault(m.group(1), [line, []])
+    lines = path.read_text(encoding="utf-8").splitlines()
+    for line, aid in zip(lines, g.text_article_ids(lines, ART)):
+        if aid is not None:
+            cur = out.setdefault(aid, [line, []])
             continue
         if cur is None:
             continue

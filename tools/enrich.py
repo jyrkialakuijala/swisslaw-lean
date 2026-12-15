@@ -45,6 +45,9 @@ MONTHS = {"Jan": 1, "Febr": 2, "Feb": 2, "März": 3, "April": 4, "Apr": 4, "Mai"
 DATE = re.compile(r"(\d{1,2})\.\s*(" + "|".join(sorted(MONTHS, key=len, reverse=True)) + r")\.?\s+(\d{4})")
 
 
+# «… zum Emissionsprospekt in der Fassung vom 16. Dezember 2005 (Art. 652a)» (FIDLEV Art. 109 Abs. 2):
+# the version named before the parenthesis.
+HISTORICAL_BEFORE = re.compile(r"in der Fassung vom\s+\d{1,2}\.\s+\S+\s+\d{4}\s*\($")
 HISTORICAL = re.compile(r"^\s*,?\s*(?:\S+\s+){0,8}?(?:in der (?:bis \S+ \S+ \S+ geltenden )?Fassung vom"
                         r"|in der Fassung gemäss|des bisherigen Rechts|nach bisherigem Recht)")
 
@@ -274,7 +277,7 @@ def cross_citations(acts, parsed, roots, names):
                         external.append((text, [(target, sub)], "", a.basis, "", True))
                 for text, targets, rest, before, intro_, *implicit in external:
                     # A citation of an earlier version is history, not a reference to check.
-                    historical = bool(HISTORICAL.match(rest))
+                    historical = bool(HISTORICAL.match(rest) or HISTORICAL_BEFORE.search(before))
                     site = a.id + ("/" + path if path else "")
                     dated = None if implicit else names.dated_other(rest)
                     if not dated and not implicit and earlier_abbrevs:

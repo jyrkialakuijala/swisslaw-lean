@@ -50,6 +50,7 @@ def groups : List Group := [
   ⟨"5c9368754a", ["BankG", "KAG"], ["BankG 35/1/b", "KAG 138a/1/b"]⟩,
   ⟨"84ee5ae91e", ["BankG", "KAG"], ["BankG 37e/3", "KAG 138b/3"]⟩,
   ⟨"dbe887fc38", ["BankG", "KAG"], ["BankG 46/1/b", "KAG 148/1/e"]⟩,
+  ⟨"bfc13a1eb3", ["BankG", "OR"], ["BankG 13/2/b", "OR 653b/2/2"]⟩,
   ⟨"7eb0e4032f", ["BankV", "FIDLEG"], ["BankV 14g/2", "FIDLEG 25/2"]⟩,
   ⟨"ba3a03f800", ["BankV", "FINIG"], ["BankV 8a/2", "FINIG 8/2"]⟩,
   ⟨"977a9072ce", ["BankV", "FINIV"], ["BankV 7b/b", "FINIV 82/1/b"]⟩,
@@ -58,6 +59,8 @@ def groups : List Group := [
   ⟨"d1b5a2b12b", ["BankV", "FinfraV"], ["BankV 64/3", "FinfraV 20/1"]⟩,
   ⟨"f15a32e4af", ["BankV", "FinfraV"], ["BankV 8/2", "FinfraV 10/2"]⟩,
   ⟨"8813a6d536", ["BankV", "FinfraV"], ["BankV 9/2", "FinfraV 6/2"]⟩,
+  ⟨"26ce8a8ba0", ["BankV", "OR"], ["BankV 34/3/a", "OR 963/2/1"]⟩,
+  ⟨"9e66f96831", ["BankV", "OR"], ["BankV 34/3/b", "OR 963/2/2"]⟩,
   ⟨"0023b29973", ["BankV", "RelV-FINMA"], ["BankV 26/2/h", "RelV-FINMA 4/i"]⟩,
   ⟨"26588804b7", ["DatV-FINMA", "PDV-FINMA"], ["DatV-FINMA 2/2", "PDV-FINMA 2/3"]⟩,
   ⟨"ab680fa422", ["ERV", "FINIV"], ["ERV 32/1/b", "FINIV 61/b"]⟩,
@@ -89,22 +92,25 @@ def groups : List Group := [
   ⟨"09a35f3609", ["FINIV", "KKV"], ["FINIV 60/1/d", "KKV 22/1/d"]⟩,
   ⟨"9d92c196a9", ["FINIV-FINMA", "KKV-FINMA"], ["FINIV-FINMA 19", "KKV-FINMA 110"]⟩,
   ⟨"d1fd3665c4", ["FINIV-FINMA", "KKV-FINMA"], ["FINIV-FINMA 24/2", "KKV-FINMA 116a/2"]⟩,
+  ⟨"656ed4219b", ["FINMA-PersV", "OR"], ["FINMA-PersV 14/1/g", "OR 336/1/d"]⟩,
   ⟨"bf1aa27def", ["FinfraG", "FinfraV"], ["FinfraG 67/1/b", "FinfraV 70/1/b"]⟩,
   ⟨"b8ecbc7848", ["GwV", "GwV-FINMA"], ["GwV 6/3/a", "GwV-FINMA 2/a/1"]⟩,
   ⟨"67b4236d02", ["HBEV-FINMA", "MarV-FINMA"], ["HBEV-FINMA 7/3/b", "MarV-FINMA 3/2/b"]⟩,
   ⟨"22882739fd", ["HBEV-FINMA", "MarV-FINMA"], ["HBEV-FINMA 7/3/c", "MarV-FINMA 3/2/c"]⟩,
+  ⟨"06542c511a", ["KAG", "OR"], ["KAG 147/2", "OR 760/2", "OR 919/2"]⟩,
   ⟨"6c9c5d8ae9", ["KKV", "KKV-FINMA"], ["KKV 137/1", "KKV-FINMA 111/1"]⟩,
   ⟨"a192f99eaa", ["KreV-FINMA", "LROV-FINMA"], ["KreV-FINMA 2/a", "LROV-FINMA 2/a"]⟩,
   ⟨"0bc36476ef", ["KreV-FINMA", "LROV-FINMA"], ["KreV-FINMA 2/b", "LROV-FINMA 2/b"]⟩,
   ⟨"8ad015320a", ["KreV-FINMA", "LROV-FINMA"], ["KreV-FINMA 2/c", "LROV-FINMA 2/c"]⟩,
   ⟨"84c187807e", ["KreV-FINMA", "LROV-FINMA"], ["KreV-FINMA 2/d", "LROV-FINMA 2/e"]⟩,
+  ⟨"ca60dded8f", ["OR", "PfG"], ["OR 3 SchlB XIII", "OR 4 SchlB 23.3.1962", "OR 8 SchlB X", "PfG 52/1"]⟩,
   ⟨"829a65a249", ["OffV-FINMA", "RelV-FINMA"], ["OffV-FINMA 2/1/c", "RelV-FINMA 1/1/c"]⟩
 ]
 
-theorem groups_count : groups.length = 80 := by decide +kernel
+theorem groups_count : groups.length = 86 := by decide +kernel
 
 /-- Every group spans two or more acts, and no site stands in two groups. -/
 theorem well_formed : groups.all (fun gr => gr.acts.length ≥ 2) = true ∧
-    ((groups.map (·.sites)).flatten.eraseDups).length = 201 := by decide +kernel
+    ((groups.map (·.sites)).flatten.eraseDups).length = 216 := by decide +kernel
 
 end SwissLaw.Gen.SameText

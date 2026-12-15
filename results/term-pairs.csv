@@ -507,6 +507,93 @@ MarV-FINMA,54,inline,VKV,,PCG
 MarV-FINMA,55/2,inline,Bucket 11 – other sector,bucket 11 – other sector,
 MarV-FINMA,57,inline,Credit quality category – unrated,credit quality category – unrated,«credit quality category – unrated»
 MarV-FINMA,58,inline,SRP,SRP,SRP
+OR,212/2,inline,Taragewicht,tare,tara
+OR,216c/1,inline,Vorkaufsfall,cas de préemption,caso di prelazione
+OR,319/1,inline,Akkordlohn,,
+OR,319/2,inline,Teilzeitarbeit,travail à temps partiel,lavoro a tempo parziale
+OR,319/1,inline,Zeitlohn,,
+OR,361/1,inline,Abtretung und Verpfändung von Lohnforderungen,,
+OR,361/1,inline,Ferienlohn,,
+OR,361/1,inline,Folgen bei gerechtfertigter Auflösung,,
+OR,361/1,inline,Folgen der Übertretung des Konkurrenzverbotes,,
+OR,361/1,inline,Fristlose Auflösung aus wichtigen Gründen,,
+OR,361/1,inline,Fälligkeit der Forderungen,,
+OR,361/1,inline,Kündigung beim langjährigen Arbeitsverhältnis,,
+OR,361/1,inline,Missbräuchliche Kündigung,,
+OR,361/1,inline,Rückgabepflichten,,
+OR,361/1,inline,Verhinderung an der Reisetätigkeit,,
+OR,361/1,inline,Verrechnung mit Gegenforderungen,,
+OR,361/1,inline,Vorschuss,,
+OR,361/1,inline,Zivilrechtliche Wirkungen des öffentlichen Rechts,,
+OR,361/1,inline,Zuweisung von Arbeit,,
+OR,361/1,inline,Zuwendungen für die Personalfürsorge,,
+OR,361/1,inline,Überstundenarbeit,,
+OR,362/1,inline,Akkordlohnarbeit,,
+OR,362/1,inline,Anteil am Geschäftsergebnis,,
+OR,362/1,inline,Auslagenersatz bei Motorfahrzeug,,
+OR,362/1,inline,Auslagenersatz im Allgemeinen,,
+OR,362/1,inline,Ausrichtung der Provision,,
+OR,362/1,inline,Beitragsleistung und Auskunftspflicht bei Personalfürsorge,,
+OR,362/1,inline,Beschränkung des Konkurrenzverbotes,,
+OR,362/1,inline,Dauer der Ferien,,
+OR,362/1,inline,Entstehung des Provisionsanspruchs,,
+OR,362/1,inline,Folgen bei ungerechtfertigter Entlassung,,
+OR,362/1,inline,Freizeit,,
+OR,362/1,inline,Haftung bei Übergang des Arbeitsverhältnisses,,
+OR,362/1,inline,Haftung des Heimarbeitnehmers,,
+OR,362/1,inline,Jugendurlaub,,
+OR,362/1,inline,Kaution,,
+OR,362/1,inline,Kündigungsfristen,,
+OR,362/1,inline,Kürzung der Ferien,,
+OR,362/1,inline,Lohn bei Verhinderung an der Arbeitsleistung,,
+OR,362/1,inline,Lohn bei Verhinderung an der Reisetätigkeit,,
+OR,362/1,inline,Lohn bei Verhinderung des Arbeitnehmers,,
+OR,362/1,inline,Lohn des Handelsreisenden,,
+OR,362/1,inline,Lohnabrechnung,,
+OR,362/1,inline,Missbräuchliche Kündigung durch den Arbeitgeber,,
+OR,362/1,inline,Provision bei Beendigung des Arbeitsverhältnisses,,
+OR,362/1,inline,Retentionsrecht des Handelsreisenden,,
+OR,362/1,inline,Unverzichtbarkeit,,
+OR,362/1,inline,Vergütung bei Erfindungen,,
+OR,362/1,inline,Voraussetzungen des Konkurrenzverbotes,,
+OR,362/1,inline,Vorschuss für Auslagen,,
+OR,380,inline,Verlaggeber,,
+OR,425/1,inline,Provision,,
+OR,430/2,inline,Delcredere-Provision,ducroire,star del credere
+OR,439,inline,Spediteur,,spedizioniere
+OR,440/1,inline,Frachtlohn,,prezzo di trasporto
+OR,460/2,inline,Kollektiv-Prokura,procuration collective,procura collettiva
+OR,495/3,inline,Schadlosbürgschaft,,garanzia di risarcimento
+OR,652/1,inline,Zeichnungsschein,bulletin de souscription,scheda di sottoscrizione
+OR,653/1,inline,Wandel- und Optionsrechte,droits de conversion et d’option,diritti di conversione e d’opzione
+OR,653s/1,inline,Kapitalband,marge de fluctuation,margine di variazione del capitale
+OR,656a/1,inline,Partizipationsscheine,bons de participation,buoni di partecipazione
+OR,671/3,inline,Holdinggesellschaften,société holding,società holding
+OR,716b/1,inline,Geschäftsleitung,direction,direzione
+OR,718/2,inline,Delegierte,délégués,delegati
+OR,718/2,inline,Direktoren,directeurs,direttori
+OR,833/1,inline,Anteilscheine,,creazione di certificati di quota
+OR,833/2,inline,Sacheinlagen,,
+OR,855,inline,Urabstimmung,,
+OR,958/2,inline,Einzelabschluss,comptes annuels,chiusura contabile singola
+OR,959b/2,inline,Gesamtkostenverfahren,,metodo del costo complessivo
+OR,959b/3,inline,Umsatzkostenverfahren,,metodo del costo del venduto
+OR,959c/2/10,inline,Eventualverbindlichkeit,engagement conditionnel,impegni condizionali
+OR,963/1,inline,Konzernrechnung,comptes consolidés,conto di gruppo
+OR,964b/3,inline,OECD,OCDE,OCSE
+OR,964d/2,inline,Konzernzahlungsbericht,rapport sur les paiements du groupe,relazione consolidata sui pagamenti
+OR,991/3,inline,Bezogener,tiré,trattario
+OR,1003/2,inline,Blankoindossament,endossement en blanc,girata in bianco
+OR,1021/1,inline,Allonge,,
+OR,1031/3,inline,Effektivvermerk,clause de paiement effectif en une monnaie étrangère,clausola di pagamento effettivo in moneta estera
+OR,1034/1,inline,Protest mangels Annahme oder mangels Zahlung,protêt faute d’acceptation ou faute de paiement,protesto per mancata accettazione o per mancato pagamento
+OR,1045/2,inline,Satz der Schweizerischen Nationalbank,taux de la Banque nationale suisse,tasso della Banca Nazionale Svizzera
+OR,1049/1,inline,Rückwechsel,retraite,rivalsa
+OR,1063/1,inline,Duplikaten,duplicata,duplicati
+OR,1066/1,inline,Wechselkopien,,
+OR,1128/1,inline,Protest,protêt,protesto
+OR,1154/1,inline,Warrant,warrant,warrant
+OR,6 SchlB X/8,inline,Erwerbsersatzordnung,,Ordinamento delle indennità per perdita di guadagno
 OffV-FINMA,1,inline,Corporate Governance,corporate governance,«corporate governance»
 OffV-FINMA,7/1,inline,Banken des Kleinbankenregimes,établissements du régime des petites banques,banche del regime per le piccole banche
 OffV-FINMA,12/5,inline,DIS,DIS,DIS

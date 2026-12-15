@@ -2268,6 +2268,41 @@ def intoMWSTG : List Ref := [
 /-- The ones that will not resolve: exactly these. -/
 theorem intoMWSTG_faults : faults SwissLaw.Gen.MWSTG.act intoMWSTG = [] := by decide +kernel
 
+/-- Citations of the OR of 2027-01-01 in the acts (only those from an act that changes). -/
+def intoOR : List Ref := [
+  { site := "FINMAG:24/3", text := "Artikel 730b Absatz 2", art := "730b", path := "2", artIdx := 1089, subIdx := some 1 },
+  { site := "BankV:14f/1/b", text := "Artikel 727", art := "727", path := "", artIdx := 1075, subIdx := none },
+  { site := "BankV:25/2/a", text := "Art. 960a Abs. 4", art := "960a", path := "4", artIdx := 1383, subIdx := some 3 },
+  { site := "BankV:25/2/b", text := "Art. 960e Abs. 3 Ziff. 2 und 4", art := "960e", path := "3/2", artIdx := 1387, subIdx := some 4 },
+  { site := "BankV:25/2/b", text := "Art. 960e Abs. 3 Ziff. 2 und 4", art := "960e", path := "3/4", artIdx := 1387, subIdx := some 6 },
+  { site := "BankV:25/2/c", text := "Art. 960e Abs. 4", art := "960e", path := "4", artIdx := 1387, subIdx := some 7 },
+  { site := "BankV:25/4", text := "Artikel 962 Absatz 1 Ziffer 2", art := "962", path := "1/2", artIdx := 1394, subIdx := some 2 },
+  { site := "BankV:25/5", text := "Artikel 962 Absatz 2", art := "962", path := "2", artIdx := 1394, subIdx := some 4 },
+  { site := "BankV:26/1", text := "Art. 958a", art := "958a", path := "", artIdx := 1372, subIdx := none },
+  { site := "BankV:26/1", text := "Art. 958b Abs. 1", art := "958b", path := "1", artIdx := 1373, subIdx := some 0 },
+  { site := "BankV:27/1", text := "Artikel 960b Absatz 2", art := "960b", path := "2", artIdx := 1384, subIdx := some 1 },
+  { site := "BankV:29", text := "Artikel 961c", art := "961c", path := "", artIdx := 1392, subIdx := none },
+  { site := "BankV:36/4", text := "Artikel 961d Absatz 2", art := "961d", path := "2", artIdx := 1393, subIdx := some 3 },
+  { site := "BankV:38", text := "Artikel 961c", art := "961c", path := "", artIdx := 1392, subIdx := none },
+  { site := "FinfraV:58g/1", text := "Artikel 973d Absatz 2", art := "973d", path := "2", artIdx := 1424, subIdx := some 3 },
+  { site := "FinfraV:114/3", text := "Artikel 727", art := "727", path := "", artIdx := 1075, subIdx := none },
+  { site := "FinfraV:114/3", text := "Artikel 728b Absatz 1", art := "728b", path := "1", artIdx := 1081, subIdx := some 0 },
+  { site := "FinfraV:114/4", text := "Artikel 727a", art := "727a", path := "", artIdx := 1076, subIdx := none },
+  { site := "FINMA-GebV:19d", text := "Artikel 959b", art := "959b", path := "", artIdx := 1380, subIdx := none },
+  { site := "FINMA-GebV:19f/3", text := "Artikel 959b", art := "959b", path := "", artIdx := 1380, subIdx := none },
+  { site := "FINMA-GebV:20/4", text := "Artikel 959b", art := "959b", path := "", artIdx := 1380, subIdx := none },
+  { site := "FINMA-GebV:23/2", text := "Artikel 959b", art := "959b", path := "", artIdx := 1380, subIdx := none },
+  { site := "FINMA-GebV:31/1", text := "Artikel 959b", art := "959b", path := "", artIdx := 1380, subIdx := none },
+  { site := "MWSTV:122", text := "Artikel 957–958f", art := "957", path := "", artIdx := 1369, subIdx := none },
+  { site := "MWSTV:122", text := "Artikel 957–958f", art := "958f", path := "", artIdx := 1377, subIdx := none },
+  { site := "LiqV-FINMA:55", text := "Artikeln 530, 552 und 594", art := "530", path := "", artIdx := 767, subIdx := none },
+  { site := "LiqV-FINMA:55", text := "Artikeln 530, 552 und 594", art := "552", path := "", artIdx := 789, subIdx := none },
+  { site := "LiqV-FINMA:55", text := "Artikeln 530, 552 und 594", art := "594", path := "", artIdx := 832, subIdx := none }
+]
+
+/-- The ones that will not resolve: exactly these. -/
+theorem intoOR_faults : faults SwissLaw.Gen.OR.act intoOR = [] := by decide +kernel
+
 /-- The provisions of the BankV the hand-written modules formalize, in force before 2027-01-01. -/
 def formalizedBankV : List (String × String) := [("2", "2"), ("2", "3"), ("2", "4"), ("42a", "1/a"), ("42a", "1/b"), ("42a", "3"), ("42b", "1"), ("42b", "2"), ("42c", "2/a"), ("42c", "2/b"), ("42c", "2/c"), ("42c", "2/d"), ("42c", "2/e"), ("42c", "2/f"), ("42c", "3"), ("42c", "4"), ("42d", "2"), ("42f", ""), ("42h", "2"), ("42i", "2"), ("44", "2"), ("3", ""), ("4", "1/a"), ("4", "1/b"), ("4", "1/c"), ("5", "1"), ("5", "2/a"), ("5", "2/b"), ("5", "2/c"), ("5", "2/d"), ("5", "2/e"), ("5", "2/f/1"), ("5", "2/f/2"), ("5", "2/f/3"), ("5", "3/a"), ("5", "3/b"), ("5", "3/c/1"), ("5", "3/c/2"), ("5", "3/d"), ("5", "3/e"), ("5", "3/f"), ("6", "1/a"), ("6", "1/b"), ("6", "2/a"), ("6", "2/b"), ("6", "2/c"), ("6", "4"), ("10", ""), ("11", "1"), ("11", "2"), ("12", "1"), ("12", "4"), ("13", "1"), ("15", "1"), ("16", "1"), ("17", ""), ("42h", "1"), ("6", "2")]
 

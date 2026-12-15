@@ -183,6 +183,22 @@ import SwissLaw.Gen.Dated.MWSTV_20250101
 import SwissLaw.Gen.MWSTV
 import SwissLaw.Gen.Upcoming2027.MWSTV
 import SwissLaw.Gen.SaldoV_ESTV
+import SwissLaw.Gen.Dated.OR_20210101
+import SwissLaw.Gen.Dated.OR_20210201
+import SwissLaw.Gen.Dated.OR_20210501
+import SwissLaw.Gen.Dated.OR_20210701
+import SwissLaw.Gen.Dated.OR_20220101
+import SwissLaw.Gen.Dated.OR_20230101
+import SwissLaw.Gen.Dated.OR_20230209
+import SwissLaw.Gen.Dated.OR_20230901
+import SwissLaw.Gen.Dated.OR_20240101
+import SwissLaw.Gen.Dated.OR_20250101
+import SwissLaw.Gen.Dated.OR_20250708
+import SwissLaw.Gen.Dated.OR_20251001
+import SwissLaw.Gen.Dated.OR_20260101
+import SwissLaw.Gen.OR
+import SwissLaw.Gen.Upcoming202707.OR
+import SwissLaw.Gen.Upcoming2029.OR
 import SwissLaw.Gen.Upcoming2027.RVV_FINMA
 import SwissLaw.Gen.Upcoming2027.LiqV_FINMA
 
@@ -345,6 +361,9 @@ def MWSTV : Dated := ⟨"MWSTV", [(⟨2020, 6, 22⟩, SwissLaw.Gen.Dated.MWSTV_2
 /-- The SaldoV-ESTV by date. -/
 def SaldoV_ESTV : Dated := ⟨"SaldoV-ESTV", [(⟨2025, 1, 1⟩, SwissLaw.Gen.SaldoV_ESTV.act)]⟩
 
+/-- The OR by date. -/
+def OR : Dated := ⟨"OR", [(⟨2021, 1, 1⟩, SwissLaw.Gen.Dated.OR_20210101.act), (⟨2021, 2, 1⟩, SwissLaw.Gen.Dated.OR_20210201.act), (⟨2021, 5, 1⟩, SwissLaw.Gen.Dated.OR_20210501.act), (⟨2021, 7, 1⟩, SwissLaw.Gen.Dated.OR_20210701.act), (⟨2022, 1, 1⟩, SwissLaw.Gen.Dated.OR_20220101.act), (⟨2023, 1, 1⟩, SwissLaw.Gen.Dated.OR_20230101.act), (⟨2023, 2, 9⟩, SwissLaw.Gen.Dated.OR_20230209.act), (⟨2023, 9, 1⟩, SwissLaw.Gen.Dated.OR_20230901.act), (⟨2024, 1, 1⟩, SwissLaw.Gen.Dated.OR_20240101.act), (⟨2025, 1, 1⟩, SwissLaw.Gen.Dated.OR_20250101.act), (⟨2025, 7, 8⟩, SwissLaw.Gen.Dated.OR_20250708.act), (⟨2025, 10, 1⟩, SwissLaw.Gen.Dated.OR_20251001.act), (⟨2026, 1, 1⟩, SwissLaw.Gen.Dated.OR_20260101.act), (⟨2026, 10, 1⟩, SwissLaw.Gen.OR.act), (⟨2027, 7, 1⟩, SwissLaw.Gen.Upcoming202707.OR.act), (⟨2029, 1, 1⟩, SwissLaw.Gen.Upcoming2029.OR.act)]⟩
+
 /-- The RVV-FINMA by date. -/
 def RVV_FINMA : Dated := ⟨"RVV-FINMA", [(⟨2027, 1, 1⟩, SwissLaw.Gen.Upcoming2027.RVV_FINMA.act)]⟩
 
@@ -397,12 +416,13 @@ def byAct : String → Option Dated
   | "MWSTG" => some MWSTG
   | "MWSTV" => some MWSTV
   | "SaldoV-ESTV" => some SaldoV_ESTV
+  | "OR" => some OR
   | "RVV-FINMA" => some RVV_FINMA
   | "LiqV-FINMA" => some LiqV_FINMA
   | _ => none
 
 /-- Every act. -/
-def all : List Dated := [BV, FINMAG, BankG, BankV, ERV, LiqV, GwG, GwV, GwV_FINMA, FINIG, FIDLEG, FIDLEV, KAG, FinfraG, FinfraV, KKV, KKV_FINMA, FINIV, FINIV_FINMA, RelV_FINMA, ABV_FINMA, FinfraV_FINMA, FINMAG_V, FINMA_GebV, FINMA_PV, AOV, FINMA_PersV, OffV_FINMA, HBEV_FINMA, LROV_FINMA, KreV_FINMA, MarV_FINMA, InsV_FINMA, APV_FINMA, DatV_FINMA, PDV_FINMA, AVO_FINMA, PfG, PfV, BEG, StGB, MWSTG, MWSTV, SaldoV_ESTV, RVV_FINMA, LiqV_FINMA]
+def all : List Dated := [BV, FINMAG, BankG, BankV, ERV, LiqV, GwG, GwV, GwV_FINMA, FINIG, FIDLEG, FIDLEV, KAG, FinfraG, FinfraV, KKV, KKV_FINMA, FINIV, FINIV_FINMA, RelV_FINMA, ABV_FINMA, FinfraV_FINMA, FINMAG_V, FINMA_GebV, FINMA_PV, AOV, FINMA_PersV, OffV_FINMA, HBEV_FINMA, LROV_FINMA, KreV_FINMA, MarV_FINMA, InsV_FINMA, APV_FINMA, DatV_FINMA, PDV_FINMA, AVO_FINMA, PfG, PfV, BEG, StGB, MWSTG, MWSTV, SaldoV_ESTV, OR, RVV_FINMA, LiqV_FINMA]
 
 /-- The dated structures are in order of date and each carries its act's abbreviation. -/
 theorem well_formed : all.all (fun x =>

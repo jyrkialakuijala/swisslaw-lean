@@ -1,6 +1,6 @@
 {
  "classes": {
-  "foreign": 42,
+  "foreign": 45,
   "treaty": 26,
   "standard": 84,
   "euLaw": 14,
@@ -31,6 +31,7 @@
   "MWSTG": 2,
   "MWSTV": 3,
   "MarV-FINMA": 3,
+  "OR": 3,
   "OffV-FINMA": 34,
   "RelV-FINMA": 1,
   "StGB": 7
@@ -1065,6 +1066,30 @@
    "site": "58",
    "class": "standard",
    "text": "Basler Mindeststandards",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OR",
+   "site": "501/4",
+   "class": "foreign",
+   "text": "ausländische Gesetzgebung",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OR",
+   "site": "963a/1/2",
+   "class": "foreign",
+   "text": "ausländischen Vorschriften",
+   "sr": "",
+   "domestic": ""
+  },
+  {
+   "act": "OR",
+   "site": "964a/2/2",
+   "class": "foreign",
+   "text": "ausländischem Recht",
    "sr": "",
    "domestic": ""
   },

@@ -1,0 +1,268 @@
+{
+ "date": "2027-07-01",
+ "steps": [
+  "2027-01-01",
+  "2027-07-01",
+  "2029-01-01"
+ ],
+ "baseline": "2027-01-01",
+ "note": "The law on this date as Fedlex already lists it, checked like the law in force and compared with the law of 2027-01-01.",
+ "changes": [
+  {
+   "act": "OR",
+   "sr": "220",
+   "now": "2026-10-01",
+   "then": "2027-07-01",
+   "new": false,
+   "articles": 1729,
+   "built": null,
+   "internalFaults": [
+    {
+     "site": "3 SchlB 23.3.1962",
+     "text": "Artikel 226f, 226g, 226h, 226i und 226k",
+     "fault": "repealed",
+     "new": false
+    },
+    {
+     "site": "3 SchlB 23.3.1962",
+     "text": "Artikel 226f, 226g, 226h, 226i und 226k",
+     "fault": "repealed",
+     "new": false
+    },
+    {
+     "site": "3 SchlB 23.3.1962",
+     "text": "Artikel 226f, 226g, 226h, 226i und 226k",
+     "fault": "repealed",
+     "new": false
+    },
+    {
+     "site": "3 SchlB 23.3.1962",
+     "text": "Artikel 226f, 226g, 226h, 226i und 226k",
+     "fault": "repealed",
+     "new": false
+    },
+    {
+     "site": "3 SchlB 23.3.1962",
+     "text": "Artikel 226f, 226g, 226h, 226i und 226k",
+     "fault": "repealed",
+     "new": false
+    },
+    {
+     "site": "3 SchlB 23.3.1962",
+     "text": "Artikel 226k",
+     "fault": "repealed",
+     "new": false
+    },
+    {
+     "site": "3 SchlB 23.3.1962",
+     "text": "Artikels 227b",
+     "fault": "repealed",
+     "new": false
+    },
+    {
+     "site": "3 SchlB 12.12.2014",
+     "text": "Artikeln 697i und 697j",
+     "fault": "repealed",
+     "new": false
+    },
+    {
+     "site": "3 SchlB 12.12.2014",
+     "text": "Artikeln 697i und 697j",
+     "fault": "repealed",
+     "new": false
+    },
+    {
+     "site": "3 SchlB 12.12.2014",
+     "text": "Art. 697m Abs. 3",
+     "fault": "repealed",
+     "new": false
+    }
+   ]
+  }
+ ],
+ "crossNew": [],
+ "crossFixed": [],
+ "crossGone": [],
+ "circularsRepealed": [],
+ "circularsNew": [],
+ "formalizedGone": [],
+ "formalizedChanged": [],
+ "provisions": {
+  "OR": [
+   {
+    "art": "329f",
+    "kind": "reworded",
+    "heading": "",
+    "models": [],
+    "before": "Nach der Niederkunft hat die Arbeitnehmerin Anspruch auf einen Mutterschaftsurlaub von mindestens 14 Wochen. Bei Hospitalisierung des Neugeborenen verlängert sich der Mutterschaftsurlaub um die verlängerte Dauer der Ausrichtung der Mutterschaftsentschädigung. Im Falle des Todes des andern Elternteils während der sechs Monate nach der Geburt des Kindes hat die Arbeitnehmerin Anspruch auf zwei Wochen zusätzlichen Urlaub; sie kann diesen Urlaub innert einer Rahmenfrist von sechs Monaten ab dem Tag nach dem Tod wochen- oder tageweise beziehen.",
+    "after": "Nach der Niederkunft hat die Arbeitnehmerin Anspruch auf einen Mutterschaftsurlaub von mindestens 14 Wochen. Bei Hospitalisierung des Neugeborenen oder der Mutter verlängert sich der Mutterschaftsurlaub um die verlängerte Dauer der Ausrichtung der Mutterschaftsentschädigung. Im Falle des Todes des andern Elternteils während der sechs Monate nach der Geburt des Kindes hat die Arbeitnehmerin Anspruch auf zwei Wochen zusätzlichen Urlaub; sie kann diesen Urlaub innert einer Rahmenfrist von sechs Monaten ab dem Tag nach dem Tod wochen- oder tageweise beziehen."
+   },
+   {
+    "art": "329g",
+    "kind": "restructured",
+    "heading": "",
+    "models": [],
+    "before": "Anspruch auf den Urlaub des andern Elternteils von zwei Wochen hat: der Arbeitnehmer, der im Zeitpunkt der Geburt des Kindes dessen rechtlicher Vater ist oder dies innerhalb der folgenden sechs Monate wird; die Arbeitnehmerin, die im Zeitpunkt der Geburt des Kindes der rechtliche andere Elternteil ist. Der Urlaub muss innert der sechs Monate nach der Geburt des Kindes bezogen werden. Diese Frist steht während des Urlaubs nach Artikel 329gbis still. Der Urlaub kann wochen- oder tageweise bezogen werden.",
+    "after": "Anspruch auf den Urlaub des andern Elternteils von zwei Wochen hat: der Arbeitnehmer, der im Zeitpunkt der Geburt des Kindes dessen rechtlicher Vater ist oder dies innerhalb der folgenden sechs Monate wird; die Arbeitnehmerin, die im Zeitpunkt der Geburt des Kindes der rechtliche andere Elternteil ist. Verweilt die Mutter zwischen dem Tag der Niederkunft und den 14 Wochen danach ununterbrochen während mindestens zwei Wochen im Spital, so verlängert sich der Urlaub des andern Elternteils ab der dritten Woche um die verbleibende Dauer der Hospitalisierung, höchstens jedoch um zwölf Wochen. Der Urlaub nach Absatz 1 muss innert der sechs Monate nach der Geburt des Kindes bezogen werden. Diese Frist steht während des Urlaubs nach Artikel 329gbis still. Der Urlaub nach Absatz 1 kann wochen- oder tageweise bezogen werden. Die Verlängerung des Urlaubs nach Absatz 1bis muss an aufeinanderfolgenden Tagen bezogen werden. In Abweichung von Absatz 3 muss der andere Elternteil den Urlaub oder die verbleibenden Taggelder ab dem Folgetag des Todestags am Stück beziehen, wenn das Kind tot geboren wird oder bei der Geburt oder in den zwei Wochen nach der Geburt stirbt."
+   },
+   {
+    "art": "329i",
+    "kind": "restructured",
+    "heading": "",
+    "models": [],
+    "before": "Hat die Arbeitnehmerin oder der Arbeitnehmer Anspruch auf eine Betreuungsentschädigung nach den Artikeln 16n–16s EOG, weil ihr oder sein Kind wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigt ist, so hat sie oder er Anspruch auf einen Betreuungsurlaub von höchstens 14 Wochen. Der Betreuungsurlaub ist innerhalb einer Rahmenfrist von 18 Monaten zu beziehen. Die Rahmenfrist beginnt mit dem Tag, für den das erste Taggeld bezogen wird. Sind beide Eltern Arbeitnehmende, so hat jeder Elternteil Anspruch auf einen Betreuungsurlaub von höchstens sieben Wochen. Sie können eine abweichende Aufteilung des Urlaubs wählen. Der Urlaub kann am Stück oder tageweise bezogen werden. Der Arbeitgeber ist über die Modalitäten des Urlaubsbezugs sowie über Änderungen unverzüglich zu informieren.",
+    "after": "Hat die Arbeitnehmerin oder der Arbeitnehmer Anspruch auf eine Betreuungsentschädigung nach den Artikeln 16n–16sbis EOG, weil ihr oder sein Kind im Sinne von Artikel 16o EOG gesundheitlich schwer beeinträchtigt ist, so hat sie oder er Anspruch auf einen Betreuungsurlaub von höchstens 14 Wochen. Hat die Arbeitnehmerin oder der Arbeitnehmer Anspruch auf eine Betreuungsentschädigung nach den Artikeln 16n−16sbis EOG, weil ihr oder sein Kind hospitalisiert ist, so hat sie oder er ab dem vierten Tag der Hospitalisierung Anspruch auf einen Betreuungsurlaub, welcher der Dauer des Spitalaufenthalts und der Genesung entspricht. Insgesamt hat sie oder er Anspruch auf einen Betreuungsurlaub von höchstens 14 Wochen. Der Urlaub nach Absatz 1 muss innerhalb einer Rahmenfrist von 18 Monaten bezogen werden. Die Rahmenfrist beginnt mit dem Tag, für den das erste Taggeld bezogen wird. Der Urlaub nach Absatz 1bis muss während des Spitalaufenthalts und der Genesung bezogen werden. Sind beide Eltern Arbeitnehmende, so hat jeder Elternteil Anspruch auf je die Hälfte des Betreuungsurlaubs. Sie können eine abweichende Aufteilung des Urlaubs wählen. Der Urlaub kann am Stück oder tageweise bezogen werden. Der Arbeitgeber ist über die Modalitäten des Urlaubsbezugs sowie über Änderungen unverzüglich zu informieren."
+   },
+   {
+    "art": "336c",
+    "kind": "reworded",
+    "heading": "",
+    "models": [],
+    "before": "Nach Ablauf der Probezeit darf der Arbeitgeber das Arbeitsverhältnis nicht kündigen: während die andere Partei schweizerischen obligatorischen Militär- oder Schutzdienst oder schweizerischen Zivildienst leistet, sowie, sofern die Dienstleistung mehr als elf Tage dauert, während vier Wochen vorher und nachher; während der Arbeitnehmer ohne eigenes Verschulden durch Krankheit oder durch Unfall ganz oder teilweise an der Arbeitsleistung verhindert ist, und zwar im ersten Dienstjahr während 30 Tagen, ab zweitem bis und mit fünftem Dienstjahr während 90 Tagen und ab sechstem Dienstjahr während 180 Tagen; während der Schwangerschaft und in den 16 Wochen nach der Niederkunft einer Arbeitnehmerin; vor dem Ende des verlängerten Mutterschaftsurlaubs nach Artikel 329f Absatz 2; zwischen dem Beginn des Urlaubs nach Artikel 329f Absatz 3 und dem letzten bezogenen Urlaubstag, längstens aber während drei Monaten ab dem Ende der Sperrfrist nach Buchstabe c; solange der Anspruch auf Betreuungsurlaub nach Artikel 329i besteht, längstens aber während sechs Monaten ab dem Tag, an dem die Rahmenfrist zu laufen beginnt; während des Urlaubs nach Artikel 329gbis; während der Arbeitnehmer mit Zustimmung des Arbeitgebers an einer von der zuständigen Bundesbehörde angeordneten Dienstleistung für eine Hilfsaktion im Ausland teilnimmt. Die Kündigung, die während einer der in Absatz 1 festgesetzten Sperrfristen erklärt wird, ist nichtig; ist dagegen die Kündigung vor Beginn einer solchen Frist erfolgt, aber die Kündigungsfrist bis dahin noch nicht abgelaufen, so wird deren Ablauf unterbrochen und erst nach Beendigung der Sperrfrist fortgesetzt. Gilt für die Beendigung des Arbeitsverhältnisses ein Endtermin, wie das Ende eines Monats oder einer Arbeitswoche, und fällt dieser nicht mit dem Ende der fortgesetzten Kündigungsfrist zusammen, so verlängert sich diese bis zum nächstfolgenden Endtermin.",
+    "after": "Nach Ablauf der Probezeit darf der Arbeitgeber das Arbeitsverhältnis nicht kündigen: während die andere Partei schweizerischen obligatorischen Militär- oder Schutzdienst oder schweizerischen Zivildienst leistet, sowie, sofern die Dienstleistung mehr als elf Tage dauert, während vier Wochen vorher und nachher; während der Arbeitnehmer ohne eigenes Verschulden durch Krankheit oder durch Unfall ganz oder teilweise an der Arbeitsleistung verhindert ist, und zwar im ersten Dienstjahr während 30 Tagen, ab zweitem bis und mit fünftem Dienstjahr während 90 Tagen und ab sechstem Dienstjahr während 180 Tagen; während der Schwangerschaft und in den 16 Wochen nach der Niederkunft einer Arbeitnehmerin; vor dem Ende des verlängerten Mutterschaftsurlaubs nach Artikel 329f Absatz 2, höchstens aber während einer Verlängerung von 12 Wochen, oder während der Verlängerung des Urlaubs des andern Elternteils nach Artikel 329g Absatz 1bis; zwischen dem Beginn des Urlaubs nach Artikel 329f Absatz 3 und dem letzten bezogenen Urlaubstag, längstens aber während drei Monaten ab dem Ende der Sperrfrist nach Buchstabe c; solange der Anspruch auf Betreuungsurlaub nach Artikel 329i besteht, längstens aber während sechs Monaten ab dem Tag, an dem die Rahmenfrist zu laufen beginnt; während des Urlaubs nach Artikel 329gbis; während der Arbeitnehmer mit Zustimmung des Arbeitgebers an einer von der zuständigen Bundesbehörde angeordneten Dienstleistung für eine Hilfsaktion im Ausland teilnimmt. Die Kündigung, die während einer der in Absatz 1 festgesetzten Sperrfristen erklärt wird, ist nichtig; ist dagegen die Kündigung vor Beginn einer solchen Frist erfolgt, aber die Kündigungsfrist bis dahin noch nicht abgelaufen, so wird deren Ablauf unterbrochen und erst nach Beendigung der Sperrfrist fortgesetzt. Gilt für die Beendigung des Arbeitsverhältnisses ein Endtermin, wie das Ende eines Monats oder einer Arbeitswoche, und fällt dieser nicht mit dem Ende der fortgesetzten Kündigungsfrist zusammen, so verlängert sich diese bis zum nächstfolgenden Endtermin."
+   }
+  ]
+ },
+ "formalizedAhead": {},
+ "quotesChanged": [],
+ "tasks": {
+  "now": {
+   "clauses": 156,
+   "namedByOrdinance": 97,
+   "circularOnly": 9,
+   "wholeActOnly": 23,
+   "neither": 27
+  },
+  "then": {
+   "clauses": 156,
+   "namedByOrdinance": 97,
+   "circularOnly": 9,
+   "wholeActOnly": 23,
+   "neither": 27
+  },
+  "moves": []
+ },
+ "newActBases": [],
+ "deadlinesPassed": [],
+ "languages": {
+  "summary": {
+   "OR": {
+    "FRA": {
+     "articles": 1725,
+     "differences": 5
+    },
+    "ITA": {
+     "articles": 1728,
+     "differences": 10
+    }
+   }
+  },
+  "differences": [
+   {
+    "act": "OR",
+    "lang": "FRA",
+    "art": "643",
+    "path": "3",
+    "what": "subdivision missing in FRA"
+   },
+   {
+    "act": "OR",
+    "lang": "FRA",
+    "art": "1033",
+    "path": "2/1",
+    "what": "subdivision missing in FRA"
+   },
+   {
+    "act": "OR",
+    "lang": "FRA",
+    "art": "1033",
+    "path": "2/2",
+    "what": "subdivision missing in FRA"
+   },
+   {
+    "act": "OR",
+    "lang": "FRA",
+    "art": "1033",
+    "path": "2/3",
+    "what": "subdivision missing in FRA"
+   },
+   {
+    "act": "OR",
+    "lang": "FRA",
+    "art": "1033",
+    "path": "3",
+    "what": "subdivision only in FRA"
+   },
+   {
+    "act": "OR",
+    "lang": "ITA",
+    "art": "644",
+    "path": "2",
+    "what": "subdivision missing in ITA"
+   },
+   {
+    "act": "OR",
+    "lang": "ITA",
+    "art": "862",
+    "path": "3",
+    "what": "subdivision missing in ITA"
+   },
+   {
+    "act": "OR",
+    "lang": "ITA",
+    "art": "862",
+    "path": "4",
+    "what": "subdivision missing in ITA"
+   },
+   {
+    "act": "OR",
+    "lang": "ITA",
+    "art": "1033",
+    "path": "2/1",
+    "what": "subdivision missing in ITA"
+   },
+   {
+    "act": "OR",
+    "lang": "ITA",
+    "art": "1033",
+    "path": "2/2",
+    "what": "subdivision missing in ITA"
+   },
+   {
+    "act": "OR",
+    "lang": "ITA",
+    "art": "1033",
+    "path": "2/3",
+    "what": "subdivision missing in ITA"
+   },
+   {
+    "act": "OR",
+    "lang": "ITA",
+    "art": "1033",
+    "path": "3",
+    "what": "subdivision only in ITA"
+   },
+   {
+    "act": "OR",
+    "lang": "ITA",
+    "art": "7 SchlB XXVI",
+    "path": "",
+    "what": "status repealed in DEU, inForce in ITA"
+   },
+   {
+    "act": "OR",
+    "lang": "ITA",
+    "art": "1 SchlB 23.3.1962",
+    "path": "",
+    "what": "status repealed in DEU, inForce in ITA"
+   },
+   {
+    "act": "OR",
+    "lang": "ITA",
+    "art": "2 SchlB 23.3.1962",
+    "path": "",
+    "what": "status repealed in DEU, inForce in ITA"
+   }
+  ]
+ }
+}

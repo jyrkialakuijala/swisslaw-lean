@@ -1,14 +1,14 @@
 {
-  "acts": 44,
-  "articles": 4178,
-  "subdivisions": 16165,
-  "internalCitations": 2649,
-  "externalCitations": 2439,
-  "externalCitationsActIdentified": 2346,
-  "citationsIntoFormalizedActs": 1667,
+  "acts": 45,
+  "articles": 5907,
+  "subdivisions": 20328,
+  "internalCitations": 3015,
+  "externalCitations": 2529,
+  "externalCitationsActIdentified": 2394,
+  "citationsIntoFormalizedActs": 1826,
   "delegations": 1611,
   "definedTerms": 74,
-  "amendmentEvents": 2626,
+  "amendmentEvents": 3399,
   "coverage": {
     "BV": {
       "modelled": 296,
@@ -185,6 +185,10 @@
     "SaldoV-ESTV": {
       "modelled": 1,
       "inForce": 5
+    },
+    "OR": {
+      "modelled": 0,
+      "inForce": 4559
     }
   },
   "scrutiny": {
@@ -407,6 +411,11 @@
       "formalized": 1,
       "readForFinding": 0,
       "mechanicalOnly": 4
+    },
+    "OR": {
+      "formalized": 0,
+      "readForFinding": 0,
+      "mechanicalOnly": 4559
     }
   },
   "circulars": {
@@ -438,12 +447,30 @@
       "neither": 27
     }
   },
+  "upcoming202707": {
+    "date": "2027-07-01",
+    "acts": 1,
+    "built": [],
+    "crossNew": 0,
+    "circularsNew": 0,
+    "formalizedGone": 0,
+    "formalizedChanged": 0,
+    "formalizedChangedAhead": 0,
+    "tasks": {
+      "clauses": 156,
+      "namedByOrdinance": 97,
+      "circularOnly": 9,
+      "wholeActOnly": 23,
+      "neither": 27
+    }
+  },
   "upcoming2029": {
     "date": "2029-01-01",
-    "acts": 3,
+    "acts": 4,
     "built": [
       "ERV",
-      "FinfraG"
+      "FinfraG",
+      "OR"
     ],
     "crossNew": 0,
     "circularsNew": 0,
@@ -460,7 +487,7 @@
   },
   "findings": {
     "proved": {
-      "reference": 24,
+      "reference": 29,
       "numbering": 0,
       "wording": 3,
       "logic": 48,
@@ -468,8 +495,8 @@
     },
     "mechanical": {
       "reference": 9,
-      "numbering": 21,
-      "wording": 147,
+      "numbering": 24,
+      "wording": 148,
       "logic": 0,
       "outdated": 22
     },

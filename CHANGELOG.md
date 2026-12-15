@@ -5,6 +5,29 @@ texts it was built from (`tools/acts.json`).
 
 ## Unreleased
 
+**The Code of Obligations (OR, SR 220) added**
+- **Size and versions:** 1,729 articles; its text is 0.87 MB. It comes with its two versions ahead:
+  - 1 July 2027, a new step `Upcoming202707`. A step on a day other than 1 January is now keyed by year and month (`tools/steps.py`, `key`).
+  - 1 January 2029, built: AS 2026/663 changes only a footnote of Art. 78.
+- **Final provisions:** the OR's 18 blocks of final provisions each number their articles from 1. An article there now has the id it is cited by: «3 SchlB 23.3.1962», «2 SchlB XXVI». The label is read from the German heading, so it is the same in French and Italian. The text tools read it the same way: explore, and recite on its own.
+- **Citation reading, all acts:**
+  - the genitive «des Artikels 1042»;
+  - a right or a part of an act before a parenthesis («das Mietrecht (Art. 259d und 259e)») no longer names another act;
+  - «Artikel 1170 Ziffer 7» without Absatz names the item of the one paragraph that has it;
+  - a list of what a clause repeals («werden aufgehoben: 1. Artikel 159 und 463 des Obligationenrechts»), and a repealed act named with its date in a parenthesis, are earlier law, not checked;
+  - «in der Fassung vom 16. Dezember 2005 (Art. 652a)» is a citation of that version.
+- **Kernel:** citing a subdivision of a repealed article now reports the repeal, not a missing subdivision (`Article.missingSub`). Three earlier findings now say so (FIDLEV → KAG Art. 24, KKV-FINMA → KAG Art. 128).
+- **New findings:**
+  - BankG Art. 12 Abs. 3 Bst. a cites the repealed Art. 651 OR, and BankG Art. 39 the repealed Art. 752;
+  - BEG Art. 8a cites the repealed Art. 697j Abs. 5;
+  - the OR's transitional provisions of 1962 and 2014 cite repealed articles;
+  - the French and Italian Art. 1033 are structured differently;
+  - the Italian XML puts Art. 644 Abs. 2 outside the article.
+- **Records:** one XML typo («Der Bundist», Art. 928b) recorded. The 2023 XML of Art. 361/362 tags its lists as items; this is recorded in PathCheck.
+- **Historical citations:** a citation of a version Fedlex has no text of is now listed as unchecked rather than stopping historical.py.
+- **Reference findings:** a site with several faulty citations now gives one finding that lists them.
+- **sources/:** 7.8 MB of the 10 MB soft limit.
+
 **VAT: the ESTV's flat tax rates by industry (SR 641.202.62) added.**
 - **The act:** Fedlex gives the ordinance no abbreviation; the project cites it as SaldoV-ESTV.
 - **The table:** `tools/flat_rates.py` reads its 440-row annex into `SwissLaw.Gen.FlatRates`. All 440 rows match Fedlex's HTML table, and its three articles match word for word.

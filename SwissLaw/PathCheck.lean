@@ -13,18 +13,22 @@ in the article as well (`Act.pathFaults`, `SwissLaw.Kernel.Path`).
 namespace SwissLaw.PathCheck
 open SwissLaw.Fedlex
 
-/-- The (act, version, articles) whose paths are not well formed: exactly these, both
+/-- The (act, version, articles) whose paths are not well formed: exactly these, all
 defects of the XML of earlier consolidations that Fedlex has since corrected. In LiqV
 Art. 15b (2020–2023) Abs. 2 is tagged as a closing «[tab]» item of Abs. 1, so its letters
 a and b carry the designations of Abs. 1's. In FINMA-GebV Art. 3 (2020–2024) the letter
-printed «a^ter^ter» carries a doubled suffix. -/
+printed «a^ter^ter» carries a doubled suffix. In OR Art. 361 and 362 (2023) the lists of
+provisions that may not be departed from are tagged as items numbered «Artikel 323:»; from
+2024 they are text. -/
 theorem path_faults :
     (SwissLaw.Gen.Dated.all.map (fun x => x.versions.filterMap (fun v =>
       if v.2.pathFaults.isEmpty then none else some (x.short, v.2.version, v.2.pathFaults)))).flatten =
     [("LiqV", "2020-01-01", ["15b"]), ("LiqV", "2021-07-01", ["15b"]), ("LiqV", "2022-06-21", ["15b"]),
      ("LiqV", "2022-07-01", ["15b"]), ("LiqV", "2023-01-01", ["15b"]),
      ("FINMA-GebV", "2020-01-01", ["3"]), ("FINMA-GebV", "2021-08-01", ["3"]),
-     ("FINMA-GebV", "2023-01-01", ["3"]), ("FINMA-GebV", "2024-01-01", ["3"])] := by
+     ("FINMA-GebV", "2023-01-01", ["3"]), ("FINMA-GebV", "2024-01-01", ["3"]),
+     ("OR", "2023-01-01", ["361", "362"]), ("OR", "2023-02-09", ["361", "362"]),
+     ("OR", "2023-09-01", ["361", "362"])] := by
   decide +kernel
 
 /-- In particular every act in force, and every act of the law ahead, is well formed. -/

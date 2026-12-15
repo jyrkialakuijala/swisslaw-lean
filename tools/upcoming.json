@@ -50,11 +50,19 @@
    ]
   },
   {
+   "date": "2027-07-01",
+   "versions": {
+    "OR": "2027-07-01"
+   },
+   "new": []
+  },
+  {
    "date": "2029-01-01",
    "versions": {
     "BV": "2029-01-01",
     "ERV": "2029-01-01",
-    "FinfraG": "2029-01-01"
+    "FinfraG": "2029-01-01",
+    "OR": "2029-01-01"
    },
    "new": [],
    "repealedCirculars": [],
@@ -85,6 +93,11 @@
       }
      },
      "why": "AS 2023/731 Ziff. II Abs. 3: in Kraft vom 1. Januar 2024 bis zum 31. Dezember 2028, unless the Federal Council extends it."
+    },
+    "OR": {
+     "base": "2027-07-01",
+     "amendments": [],
+     "why": "AS 2026/663 Anhang Ziff. 4 changes only footnote 1 of Art. 78 Abs. 1 OR (the act on deliveries on weekends and public holidays); the texts the project reads leave footnotes out, so the version of 1 January 2029 is that of 1 July 2027."
     }
    }
   }

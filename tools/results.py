@@ -153,7 +153,8 @@ def main():
         "scrutiny": scrutiny(),
         "circulars": circulars_counts(),
         "finmaTasks": finma_counts(),
-        **{"upcoming" + s["date"][:4]: upcoming_counts(s["file"] + ".json") for s in upcoming_steps()},
+        **{"upcoming" + s["file"].removeprefix("upcoming-"): upcoming_counts(s["file"] + ".json")
+           for s in upcoming_steps()},
         # Kept apart on purpose: never add these into one number.
         "findings": {b: {f: fam[(f, b)] for f in ["reference", "numbering", "wording", "logic", "outdated"]}
                      for b in ["proved", "mechanical", "reading"]},

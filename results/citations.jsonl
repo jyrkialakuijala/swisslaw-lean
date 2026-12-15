@@ -2319,6 +2319,8 @@
 {"act": "StGB", "site": "264n", "text": "Artikel 264k", "art": "264k", "path": "", "fault": null}
 {"act": "StGB", "site": "294/1", "text": "Artikel 67", "art": "67", "path": "", "fault": null}
 {"act": "StGB", "site": "294/2", "text": "Artikel 67b", "art": "67b", "path": "", "fault": null}
+{"act": "StGB", "site": "302/2", "text": "Artikels 296", "art": "296", "path": "", "fault": null}
+{"act": "StGB", "site": "302/2", "text": "Artikels 297", "art": "297", "path": "", "fault": null}
 {"act": "StGB", "site": "302/3", "text": "Artikel 296 und 297", "art": "296", "path": "", "fault": null}
 {"act": "StGB", "site": "302/3", "text": "Artikel 296 und 297", "art": "297", "path": "", "fault": null}
 {"act": "StGB", "site": "305/1", "text": "Artikeln 59–61, 63 und 64", "art": "59", "path": "", "fault": null}
@@ -2647,3 +2649,367 @@
 {"act": "MWSTV", "site": "166e/2", "text": "Artikel 98 Absatz 2", "art": "98", "path": "2", "fault": null}
 {"act": "MWSTV", "site": "167/1", "text": "Artikel 76", "art": "76", "path": "", "fault": "notYetInForce"}
 {"act": "MWSTV", "site": "167/2", "text": "Artikel 76", "art": "76", "path": "", "fault": "notYetInForce"}
+{"act": "OR", "site": "40e/2/b", "text": "Artikel 40d", "art": "40d", "path": "", "fault": null}
+{"act": "OR", "site": "40e/3", "text": "Artikel 40d", "art": "40d", "path": "", "fault": null}
+{"act": "OR", "site": "40f/3", "text": "Art. 402", "art": "402", "path": "", "fault": null}
+{"act": "OR", "site": "253b/1", "text": "Art. 269 ff.", "art": "269", "path": "", "fault": null}
+{"act": "OR", "site": "257h/3", "text": "Art. 259d", "art": "259d", "path": "", "fault": null}
+{"act": "OR", "site": "257h/3", "text": "Art. 259e", "art": "259e", "path": "", "fault": null}
+{"act": "OR", "site": "258/1", "text": "Artikeln 107–109", "art": "107", "path": "", "fault": null}
+{"act": "OR", "site": "258/1", "text": "Artikeln 107–109", "art": "109", "path": "", "fault": null}
+{"act": "OR", "site": "258/2", "text": "Art. 259a–259i", "art": "259a", "path": "", "fault": null}
+{"act": "OR", "site": "258/2", "text": "Art. 259a–259i", "art": "259i", "path": "", "fault": null}
+{"act": "OR", "site": "258/3", "text": "Artikeln 259a–259i", "art": "259a", "path": "", "fault": null}
+{"act": "OR", "site": "258/3", "text": "Artikeln 259a–259i", "art": "259i", "path": "", "fault": null}
+{"act": "OR", "site": "258/3/b", "text": "Art. 259", "art": "259", "path": "", "fault": null}
+{"act": "OR", "site": "260/2", "text": "Art. 259d", "art": "259d", "path": "", "fault": null}
+{"act": "OR", "site": "260/2", "text": "Art. 259e", "art": "259e", "path": "", "fault": null}
+{"act": "OR", "site": "266n", "text": "Art. 257d", "art": "257d", "path": "", "fault": null}
+{"act": "OR", "site": "266o", "text": "Artikeln 266l–266n", "art": "266l", "path": "", "fault": null}
+{"act": "OR", "site": "266o", "text": "Artikeln 266l–266n", "art": "266n", "path": "", "fault": null}
+{"act": "OR", "site": "269d/5", "text": "Artikel 269c", "art": "269c", "path": "", "fault": null}
+{"act": "OR", "site": "270/1", "text": "Artikel 269 und 269a", "art": "269", "path": "", "fault": null}
+{"act": "OR", "site": "270/1", "text": "Artikel 269 und 269a", "art": "269a", "path": "", "fault": null}
+{"act": "OR", "site": "270/2", "text": "Artikel 269d", "art": "269d", "path": "", "fault": null}
+{"act": "OR", "site": "270a/1", "text": "Artikeln 269 und 269a", "art": "269", "path": "", "fault": null}
+{"act": "OR", "site": "270a/1", "text": "Artikeln 269 und 269a", "art": "269a", "path": "", "fault": null}
+{"act": "OR", "site": "270b/1", "text": "Artikel 269 und 269a", "art": "269", "path": "", "fault": null}
+{"act": "OR", "site": "270b/1", "text": "Artikel 269 und 269a", "art": "269a", "path": "", "fault": null}
+{"act": "OR", "site": "271a/3/b", "text": "Art. 257d", "art": "257d", "path": "", "fault": null}
+{"act": "OR", "site": "271a/3/c", "text": "Art. 257f Abs. 3 und 4", "art": "257f", "path": "3", "fault": null}
+{"act": "OR", "site": "271a/3/c", "text": "Art. 257f Abs. 3 und 4", "art": "257f", "path": "4", "fault": null}
+{"act": "OR", "site": "271a/3/d", "text": "Art. 261", "art": "261", "path": "", "fault": null}
+{"act": "OR", "site": "271a/3/e", "text": "Art. 266g", "art": "266g", "path": "", "fault": null}
+{"act": "OR", "site": "271a/3/f", "text": "Art. 266h", "art": "266h", "path": "", "fault": null}
+{"act": "OR", "site": "272a/1/a", "text": "Art. 257d", "art": "257d", "path": "", "fault": null}
+{"act": "OR", "site": "272a/1/b", "text": "Art. 257f Abs. 3 und 4", "art": "257f", "path": "3", "fault": null}
+{"act": "OR", "site": "272a/1/b", "text": "Art. 257f Abs. 3 und 4", "art": "257f", "path": "4", "fault": null}
+{"act": "OR", "site": "272a/1/c", "text": "Art. 266h", "art": "266h", "path": "", "fault": null}
+{"act": "OR", "site": "281/2", "text": "Artikel 257a", "art": "257a", "path": "", "fault": null}
+{"act": "OR", "site": "287/3", "text": "Art. 259d und 259e", "art": "259d", "path": "", "fault": null}
+{"act": "OR", "site": "287/3", "text": "Art. 259d und 259e", "art": "259e", "path": "", "fault": null}
+{"act": "OR", "site": "288/1", "text": "Art. 258 und Art. 259a–259i", "art": "258", "path": "", "fault": null}
+{"act": "OR", "site": "288/1", "text": "Art. 258 und Art. 259a–259i", "art": "259a", "path": "", "fault": null}
+{"act": "OR", "site": "288/1", "text": "Art. 258 und Art. 259a–259i", "art": "259i", "path": "", "fault": null}
+{"act": "OR", "site": "289/2", "text": "Art. 259d und 259e", "art": "259d", "path": "", "fault": null}
+{"act": "OR", "site": "289/2", "text": "Art. 259d und 259e", "art": "259e", "path": "", "fault": null}
+{"act": "OR", "site": "290", "text": "Art. 261–261b", "art": "261", "path": "", "fault": null}
+{"act": "OR", "site": "290", "text": "Art. 261–261b", "art": "261b", "path": "", "fault": null}
+{"act": "OR", "site": "292", "text": "Artikel 263", "art": "263", "path": "", "fault": null}
+{"act": "OR", "site": "294", "text": "Artikel 265", "art": "265", "path": "", "fault": null}
+{"act": "OR", "site": "299c", "text": "Art. 268 ff.", "art": "268", "path": "", "fault": null}
+{"act": "OR", "site": "300/1", "text": "Art. 271–273c", "art": "271", "path": "", "fault": null}
+{"act": "OR", "site": "300/1", "text": "Art. 271–273c", "art": "273c", "path": "", "fault": null}
+{"act": "OR", "site": "300/2", "text": "Art. 273a", "art": "273a", "path": "", "fault": null}
+{"act": "OR", "site": "329b/3/b", "text": "Artikel 329f", "art": "329f", "path": "", "fault": null}
+{"act": "OR", "site": "329b/3/c", "text": "Artikel 329g", "art": "329g", "path": "", "fault": null}
+{"act": "OR", "site": "329b/3/c", "text": "Artikel 329gbis", "art": "329gbis", "path": "", "fault": null}
+{"act": "OR", "site": "329b/3/d", "text": "Artikel 329i", "art": "329i", "path": "", "fault": null}
+{"act": "OR", "site": "329b/3/e", "text": "Artikel 329j", "art": "329j", "path": "", "fault": null}
+{"act": "OR", "site": "329g/2", "text": "Artikel 329gbis", "art": "329gbis", "path": "", "fault": null}
+{"act": "OR", "site": "329gbis/3", "text": "Artikel 329f Absatz 2", "art": "329f", "path": "2", "fault": null}
+{"act": "OR", "site": "333b", "text": "Artikel 333", "art": "333", "path": "", "fault": null}
+{"act": "OR", "site": "335c/3", "text": "Artikel 329g", "art": "329g", "path": "", "fault": null}
+{"act": "OR", "site": "335g/2", "text": "Art. 335f", "art": "335f", "path": "", "fault": null}
+{"act": "OR", "site": "335k", "text": "Art. 335h–335j", "art": "335h", "path": "", "fault": null}
+{"act": "OR", "site": "335k", "text": "Art. 335h–335j", "art": "335j", "path": "", "fault": null}
+{"act": "OR", "site": "336/2/c", "text": "Art. 335f", "art": "335f", "path": "", "fault": null}
+{"act": "OR", "site": "336/3", "text": "Art. 333", "art": "333", "path": "", "fault": null}
+{"act": "OR", "site": "336a/3", "text": "Artikel 336 Absatz 2 Buchstabe c", "art": "336", "path": "2/c", "fault": null}
+{"act": "OR", "site": "336b/1", "text": "Artikel 336 und 336a", "art": "336", "path": "", "fault": null}
+{"act": "OR", "site": "336b/1", "text": "Artikel 336 und 336a", "art": "336a", "path": "", "fault": null}
+{"act": "OR", "site": "336c/1/cbis", "text": "Artikel 329f Absatz 2", "art": "329f", "path": "2", "fault": null}
+{"act": "OR", "site": "336c/1/cter", "text": "Artikel 329f Absatz 3", "art": "329f", "path": "3", "fault": null}
+{"act": "OR", "site": "336c/1/cquater", "text": "Artikel 329i", "art": "329i", "path": "", "fault": null}
+{"act": "OR", "site": "336c/1/cquinquies", "text": "Artikel 329gbis", "art": "329gbis", "path": "", "fault": null}
+{"act": "OR", "site": "336d/1", "text": "Artikel 336c Absatz 1 Buchstabe a", "art": "336c", "path": "1/a", "fault": null}
+{"act": "OR", "site": "336d/2", "text": "Artikel 336c Absätze 2 und 3", "art": "336c", "path": "2", "fault": null}
+{"act": "OR", "site": "336d/2", "text": "Artikel 336c Absätze 2 und 3", "art": "336c", "path": "3", "fault": null}
+{"act": "OR", "site": "339/3", "text": "Artikel 323 Absatz 3", "art": "323", "path": "3", "fault": null}
+{"act": "OR", "site": "342/1/a", "text": "Artikel 331 Absatz 5 und 331a–331e", "art": "331", "path": "5", "fault": null}
+{"act": "OR", "site": "342/1/a", "text": "Artikel 331 Absatz 5 und 331a–331e", "art": "331a", "path": "", "fault": null}
+{"act": "OR", "site": "342/1/a", "text": "Artikel 331 Absatz 5 und 331a–331e", "art": "331e", "path": "", "fault": null}
+{"act": "OR", "site": "346/2", "text": "Artikel 337", "art": "337", "path": "", "fault": null}
+{"act": "OR", "site": "353b/1", "text": "Artikel 324 und 324a", "art": "324", "path": "", "fault": null}
+{"act": "OR", "site": "353b/1", "text": "Artikel 324 und 324a", "art": "324a", "path": "", "fault": null}
+{"act": "OR", "site": "353b/2", "text": "Artikel 324 und 324a", "art": "324", "path": "", "fault": null}
+{"act": "OR", "site": "353b/2", "text": "Artikel 324 und 324a", "art": "324a", "path": "", "fault": null}
+{"act": "OR", "site": "356c/1", "text": "Artikel 356b Absatz 1", "art": "356b", "path": "1", "fault": null}
+{"act": "OR", "site": "359/3", "text": "Artikel 358", "art": "358", "path": "", "fault": null}
+{"act": "OR", "site": "360a/1", "text": "Artikel 360b", "art": "360b", "path": "", "fault": null}
+{"act": "OR", "site": "360b/3", "text": "Artikel 360a Absatz 1", "art": "360a", "path": "1", "fault": null}
+{"act": "OR", "site": "360d/1", "text": "Artikel 360a", "art": "360a", "path": "", "fault": null}
+{"act": "OR", "site": "360d/2", "text": "Artikel 360a", "art": "360a", "path": "", "fault": null}
+{"act": "OR", "site": "360e", "text": "Artikel 360a", "art": "360a", "path": "", "fault": null}
+{"act": "OR", "site": "360f", "text": "Artikel 360a", "art": "360a", "path": "", "fault": null}
+{"act": "OR", "site": "361/1", "text": "Artikel 321c", "art": "321c", "path": "", "fault": null}
+{"act": "OR", "site": "361/1", "text": "Artikel 323", "art": "323", "path": "", "fault": null}
+{"act": "OR", "site": "361/1", "text": "Artikel 323b", "art": "323b", "path": "", "fault": null}
+{"act": "OR", "site": "361/1", "text": "Artikel 325", "art": "325", "path": "", "fault": null}
+{"act": "OR", "site": "361/1", "text": "Artikel 326", "art": "326", "path": "", "fault": null}
+{"act": "OR", "site": "361/1", "text": "Artikel 329d", "art": "329d", "path": "", "fault": null}
+{"act": "OR", "site": "361/1", "text": "Artikel 331", "art": "331", "path": "", "fault": null}
+{"act": "OR", "site": "361/1", "text": "Artikel 331b", "art": "331b", "path": "", "fault": null}
+{"act": "OR", "site": "361/1", "text": "Artikel 334", "art": "334", "path": "", "fault": null}
+{"act": "OR", "site": "361/1", "text": "Artikel 335", "art": "335", "path": "", "fault": null}
+{"act": "OR", "site": "361/1", "text": "Artikel 335k", "art": "335k", "path": "", "fault": null}
+{"act": "OR", "site": "361/1", "text": "Artikel 336", "art": "336", "path": "", "fault": null}
+{"act": "OR", "site": "361/1", "text": "Artikel 336a", "art": "336a", "path": "", "fault": null}
+{"act": "OR", "site": "361/1", "text": "Artikel 336b", "art": "336b", "path": "", "fault": null}
+{"act": "OR", "site": "361/1", "text": "Artikel 336d", "art": "336d", "path": "", "fault": null}
+{"act": "OR", "site": "361/1", "text": "Artikel 337", "art": "337", "path": "", "fault": null}
+{"act": "OR", "site": "361/1", "text": "Artikel 337b", "art": "337b", "path": "", "fault": null}
+{"act": "OR", "site": "361/1", "text": "Artikel 337d", "art": "337d", "path": "", "fault": null}
+{"act": "OR", "site": "361/1", "text": "Artikel 339", "art": "339", "path": "", "fault": null}
+{"act": "OR", "site": "361/1", "text": "Artikel 339a", "art": "339a", "path": "", "fault": null}
+{"act": "OR", "site": "361/1", "text": "Artikel 340b", "art": "340b", "path": "", "fault": null}
+{"act": "OR", "site": "361/1", "text": "Artikel 342", "art": "342", "path": "", "fault": null}
+{"act": "OR", "site": "361/1", "text": "Artikel 346", "art": "346", "path": "", "fault": null}
+{"act": "OR", "site": "361/1", "text": "Artikel 349c", "art": "349c", "path": "", "fault": null}
+{"act": "OR", "site": "361/1", "text": "Artikel 350", "art": "350", "path": "", "fault": null}
+{"act": "OR", "site": "361/1", "text": "Artikel 350a", "art": "350a", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 321e", "art": "321e", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 322a", "art": "322a", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 322b", "art": "322b", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 322c", "art": "322c", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 323b", "art": "323b", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 324", "art": "324", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 324a", "art": "324a", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 324b", "art": "324b", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 326", "art": "326", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 326a", "art": "326a", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 327a", "art": "327a", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 327b", "art": "327b", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 327c", "art": "327c", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 328", "art": "328", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 328a", "art": "328a", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 328b", "art": "328b", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 329", "art": "329", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 329a", "art": "329a", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 329b", "art": "329b", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 329c", "art": "329c", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 329d", "art": "329d", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 329e", "art": "329e", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 329f", "art": "329f", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 329g", "art": "329g", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 329gbis", "art": "329gbis", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 329h", "art": "329h", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 329i", "art": "329i", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 329j", "art": "329j", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 330", "art": "330", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 330a", "art": "330a", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 331", "art": "331", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 331a", "art": "331a", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 332", "art": "332", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 333", "art": "333", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 335c", "art": "335c", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 335i", "art": "335i", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 335j", "art": "335j", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 336", "art": "336", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 336c", "art": "336c", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 337a", "art": "337a", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 337c", "art": "337c", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 338", "art": "338", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 338a", "art": "338a", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 339b", "art": "339b", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 339d", "art": "339d", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 340", "art": "340", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 340a", "art": "340a", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 340c", "art": "340c", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 341", "art": "341", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 345a", "art": "345a", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 346a", "art": "346a", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 349a", "art": "349a", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 349b", "art": "349b", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 349c", "art": "349c", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 349e", "art": "349e", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 350a", "art": "350a", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 352a", "art": "352a", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 353", "art": "353", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 353a", "art": "353a", "path": "", "fault": null}
+{"act": "OR", "site": "362/1", "text": "Artikel 353b", "art": "353b", "path": "", "fault": null}
+{"act": "OR", "site": "368/2", "text": "Artikel 366 Absatz 2", "art": "366", "path": "2", "fault": null}
+{"act": "OR", "site": "406d/3", "text": "Art. 406b", "art": "406b", "path": "", "fault": null}
+{"act": "OR", "site": "406e/2", "text": "Art. 40f", "art": "40f", "path": "", "fault": null}
+{"act": "OR", "site": "611/2", "text": "Artikel 64", "art": "64", "path": "", "fault": null}
+{"act": "OR", "site": "622/1", "text": "Artikel 973c oder 973d", "art": "973c", "path": "", "fault": null}
+{"act": "OR", "site": "622/1", "text": "Artikel 973c oder 973d", "art": "973d", "path": "", "fault": null}
+{"act": "OR", "site": "626/2/2", "text": "Art. 735b", "art": "735b", "path": "", "fault": null}
+{"act": "OR", "site": "653p/2", "text": "Artikel 653n", "art": "653n", "path": "", "fault": null}
+{"act": "OR", "site": "653t/1/9", "text": "Artikel 653b", "art": "653b", "path": "", "fault": null}
+{"act": "OR", "site": "659a/3", "text": "Art. 691", "art": "691", "path": "", "fault": null}
+{"act": "OR", "site": "659a/4", "text": "Art. 959a Abs. 2 Ziff. 3 Bst. e", "art": "959a", "path": "2/3/e", "fault": null}
+{"act": "OR", "site": "659b/1", "text": "Art. 963", "art": "963", "path": "", "fault": null}
+{"act": "OR", "site": "671/1/2", "text": "Art. 681 Abs. 2", "art": "681", "path": "2", "fault": null}
+{"act": "OR", "site": "671/4", "text": "Art. 659b", "art": "659b", "path": "", "fault": null}
+{"act": "OR", "site": "671/4", "text": "Art. 725c", "art": "725c", "path": "", "fault": null}
+{"act": "OR", "site": "672/3", "text": "Artikel 671 Absätze 2, 3 und 4", "art": "671", "path": "2", "fault": null}
+{"act": "OR", "site": "672/3", "text": "Artikel 671 Absätze 2, 3 und 4", "art": "671", "path": "3", "fault": null}
+{"act": "OR", "site": "672/3", "text": "Artikel 671 Absätze 2, 3 und 4", "art": "671", "path": "4", "fault": null}
+{"act": "OR", "site": "675a/3", "text": "Art. 660 Abs. 1 und 3, 661, 671–674, 675 Abs. 2, 677, 678, 731 sowie 958e", "art": "660", "path": "1", "fault": null}
+{"act": "OR", "site": "675a/3", "text": "Art. 660 Abs. 1 und 3, 661, 671–674, 675 Abs. 2, 677, 678, 731 sowie 958e", "art": "660", "path": "3", "fault": null}
+{"act": "OR", "site": "675a/3", "text": "Art. 660 Abs. 1 und 3, 661, 671–674, 675 Abs. 2, 677, 678, 731 sowie 958e", "art": "661", "path": "", "fault": null}
+{"act": "OR", "site": "675a/3", "text": "Art. 660 Abs. 1 und 3, 661, 671–674, 675 Abs. 2, 677, 678, 731 sowie 958e", "art": "671", "path": "", "fault": null}
+{"act": "OR", "site": "675a/3", "text": "Art. 660 Abs. 1 und 3, 661, 671–674, 675 Abs. 2, 677, 678, 731 sowie 958e", "art": "674", "path": "", "fault": null}
+{"act": "OR", "site": "675a/3", "text": "Art. 660 Abs. 1 und 3, 661, 671–674, 675 Abs. 2, 677, 678, 731 sowie 958e", "art": "675", "path": "2", "fault": null}
+{"act": "OR", "site": "675a/3", "text": "Art. 660 Abs. 1 und 3, 661, 671–674, 675 Abs. 2, 677, 678, 731 sowie 958e", "art": "677", "path": "", "fault": null}
+{"act": "OR", "site": "675a/3", "text": "Art. 660 Abs. 1 und 3, 661, 671–674, 675 Abs. 2, 677, 678, 731 sowie 958e", "art": "678", "path": "", "fault": null}
+{"act": "OR", "site": "675a/3", "text": "Art. 660 Abs. 1 und 3, 661, 671–674, 675 Abs. 2, 677, 678, 731 sowie 958e", "art": "731", "path": "", "fault": null}
+{"act": "OR", "site": "675a/3", "text": "Art. 660 Abs. 1 und 3, 661, 671–674, 675 Abs. 2, 677, 678, 731 sowie 958e", "art": "958e", "path": "", "fault": null}
+{"act": "OR", "site": "678/3", "text": "Artikel 64", "art": "64", "path": "", "fault": null}
+{"act": "OR", "site": "678/6", "text": "Artikel 757", "art": "757", "path": "", "fault": null}
+{"act": "OR", "site": "684a/3", "text": "Artikel 934", "art": "934", "path": "", "fault": null}
+{"act": "OR", "site": "689b/4", "text": "Art. 728 Abs. 2–6", "art": "728", "path": "2", "fault": null}
+{"act": "OR", "site": "689b/4", "text": "Art. 728 Abs. 2–6", "art": "728", "path": "6", "fault": null}
+{"act": "OR", "site": "689c/4/2", "text": "Artikel 704b", "art": "704b", "path": "", "fault": null}
+{"act": "OR", "site": "689d/4", "text": "Artikel 689c Absatz 4", "art": "689c", "path": "4", "fault": null}
+{"act": "OR", "site": "689f/1", "text": "Art. 691", "art": "691", "path": "", "fault": null}
+{"act": "OR", "site": "713/2/2", "text": "Artikel 701c–701e", "art": "701c", "path": "", "fault": null}
+{"act": "OR", "site": "713/2/2", "text": "Artikel 701c–701e", "art": "701e", "path": "", "fault": null}
+{"act": "OR", "site": "725c/1", "text": "Artikel 725a", "art": "725a", "path": "", "fault": null}
+{"act": "OR", "site": "725c/1", "text": "Artikel 725b", "art": "725b", "path": "", "fault": null}
+{"act": "OR", "site": "734b/2", "text": "Artikel 734a Absatz 3", "art": "734a", "path": "3", "fault": null}
+{"act": "OR", "site": "734e/1", "text": "Artikel 626 Absatz 2 Ziffer 1", "art": "626", "path": "2/1", "fault": null}
+{"act": "OR", "site": "734f", "text": "Artikel 727 Absatz 1 Ziffer 2", "art": "727", "path": "1/2", "fault": null}
+{"act": "OR", "site": "898/2", "text": "Artikel 837", "art": "837", "path": "", "fault": null}
+{"act": "OR", "site": "958e/3", "text": "Artikel 961d Absatz 1, 962 Absatz 3 oder 963a Absatz 1 Ziffer 2", "art": "961d", "path": "1", "fault": null}
+{"act": "OR", "site": "958e/3", "text": "Artikel 961d Absatz 1, 962 Absatz 3 oder 963a Absatz 1 Ziffer 2", "art": "962", "path": "3", "fault": null}
+{"act": "OR", "site": "958e/3", "text": "Artikel 961d Absatz 1, 962 Absatz 3 oder 963a Absatz 1 Ziffer 2", "art": "963a", "path": "1/2", "fault": null}
+{"act": "OR", "site": "959c/2/4", "text": "Art. 963", "art": "963", "path": "", "fault": null}
+{"act": "OR", "site": "963/3", "text": "Artikel 963b", "art": "963b", "path": "", "fault": null}
+{"act": "OR", "site": "963a/1/3", "text": "Artikel 963 Absatz 4", "art": "963", "path": "4", "fault": null}
+{"act": "OR", "site": "963b/2", "text": "Artikel 962a Absätze 1–3 und 5", "art": "962a", "path": "1", "fault": null}
+{"act": "OR", "site": "963b/2", "text": "Artikel 962a Absätze 1–3 und 5", "art": "962a", "path": "3", "fault": null}
+{"act": "OR", "site": "963b/2", "text": "Artikel 962a Absätze 1–3 und 5", "art": "962a", "path": "5", "fault": null}
+{"act": "OR", "site": "964c/3", "text": "Artikel 958f", "art": "958f", "path": "", "fault": null}
+{"act": "OR", "site": "964h", "text": "Artikel 958f", "art": "958f", "path": "", "fault": null}
+{"act": "OR", "site": "964i", "text": "Artikeln 964d–964h", "art": "964d", "path": "", "fault": null}
+{"act": "OR", "site": "964i", "text": "Artikeln 964d–964h", "art": "964h", "path": "", "fault": null}
+{"act": "OR", "site": "964l/4", "text": "Artikel 958f", "art": "958f", "path": "", "fault": null}
+{"act": "OR", "site": "973b/2", "text": "Artikel 973a Absatz 2", "art": "973a", "path": "2", "fault": null}
+{"act": "OR", "site": "973h/1", "text": "Artikel 982–986", "art": "982", "path": "", "fault": null}
+{"act": "OR", "site": "973h/1", "text": "Artikel 982–986", "art": "986", "path": "", "fault": null}
+{"act": "OR", "site": "973i/1/2", "text": "Artikel 973d Absätze 2 und 3", "art": "973d", "path": "2", "fault": null}
+{"act": "OR", "site": "973i/1/2", "text": "Artikel 973d Absätze 2 und 3", "art": "973d", "path": "3", "fault": null}
+{"act": "OR", "site": "1018/2", "text": "Artikel 1045 und 1046", "art": "1045", "path": "", "fault": null}
+{"act": "OR", "site": "1018/2", "text": "Artikel 1045 und 1046", "art": "1046", "path": "", "fault": null}
+{"act": "OR", "site": "1032", "text": "Artikel 1028", "art": "1028", "path": "", "fault": null}
+{"act": "OR", "site": "1034/2", "text": "Artikels 1014 Absatz 1", "art": "1014", "path": "1", "fault": null}
+{"act": "OR", "site": "1049/2", "text": "Artikeln 1045 und 1046", "art": "1045", "path": "", "fault": null}
+{"act": "OR", "site": "1049/2", "text": "Artikeln 1045 und 1046", "art": "1046", "path": "", "fault": null}
+{"act": "OR", "site": "1051/2", "text": "Artikels 1042", "art": "1042", "path": "", "fault": null}
+{"act": "OR", "site": "1057/2", "text": "Artikel 1045", "art": "1045", "path": "", "fault": null}
+{"act": "OR", "site": "1098/1", "text": "Art. 1001–1010", "art": "1001", "path": "", "fault": null}
+{"act": "OR", "site": "1098/1", "text": "Art. 1001–1010", "art": "1010", "path": "", "fault": null}
+{"act": "OR", "site": "1098/1", "text": "Art. 1023–1027", "art": "1023", "path": "", "fault": null}
+{"act": "OR", "site": "1098/1", "text": "Art. 1023–1027", "art": "1027", "path": "", "fault": null}
+{"act": "OR", "site": "1098/1", "text": "Art. 1028–1032", "art": "1028", "path": "", "fault": null}
+{"act": "OR", "site": "1098/1", "text": "Art. 1028–1032", "art": "1032", "path": "", "fault": null}
+{"act": "OR", "site": "1098/1", "text": "Art. 1033–1047, 1049–1051", "art": "1033", "path": "", "fault": null}
+{"act": "OR", "site": "1098/1", "text": "Art. 1033–1047, 1049–1051", "art": "1047", "path": "", "fault": null}
+{"act": "OR", "site": "1098/1", "text": "Art. 1033–1047, 1049–1051", "art": "1049", "path": "", "fault": null}
+{"act": "OR", "site": "1098/1", "text": "Art. 1033–1047, 1049–1051", "art": "1051", "path": "", "fault": null}
+{"act": "OR", "site": "1098/1", "text": "Art. 1054, 1058–1062", "art": "1054", "path": "", "fault": null}
+{"act": "OR", "site": "1098/1", "text": "Art. 1054, 1058–1062", "art": "1058", "path": "", "fault": null}
+{"act": "OR", "site": "1098/1", "text": "Art. 1054, 1058–1062", "art": "1062", "path": "", "fault": null}
+{"act": "OR", "site": "1098/1", "text": "Art. 1066 und 1067", "art": "1066", "path": "", "fault": null}
+{"act": "OR", "site": "1098/1", "text": "Art. 1066 und 1067", "art": "1067", "path": "", "fault": null}
+{"act": "OR", "site": "1098/1", "text": "Art. 1068", "art": "1068", "path": "", "fault": null}
+{"act": "OR", "site": "1098/1", "text": "Art. 1069–1071", "art": "1069", "path": "", "fault": null}
+{"act": "OR", "site": "1098/1", "text": "Art. 1069–1071", "art": "1071", "path": "", "fault": null}
+{"act": "OR", "site": "1098/1", "text": "Art. 1072–1080", "art": "1072", "path": "", "fault": null}
+{"act": "OR", "site": "1098/1", "text": "Art. 1072–1080", "art": "1080", "path": "", "fault": null}
+{"act": "OR", "site": "1098/1", "text": "Art. 1081–1085", "art": "1081", "path": "", "fault": null}
+{"act": "OR", "site": "1098/1", "text": "Art. 1081–1085", "art": "1085", "path": "", "fault": null}
+{"act": "OR", "site": "1098/2", "text": "Art. 994 und 1017", "art": "994", "path": "", "fault": null}
+{"act": "OR", "site": "1098/2", "text": "Art. 994 und 1017", "art": "1017", "path": "", "fault": null}
+{"act": "OR", "site": "1098/2", "text": "Art. 995", "art": "995", "path": "", "fault": null}
+{"act": "OR", "site": "1098/2", "text": "Art. 996", "art": "996", "path": "", "fault": null}
+{"act": "OR", "site": "1098/2", "text": "Art. 997", "art": "997", "path": "", "fault": null}
+{"act": "OR", "site": "1098/2", "text": "Art. 998", "art": "998", "path": "", "fault": null}
+{"act": "OR", "site": "1098/2", "text": "Art. 1000", "art": "1000", "path": "", "fault": null}
+{"act": "OR", "site": "1098/3", "text": "Art. 1020–1022", "art": "1020", "path": "", "fault": null}
+{"act": "OR", "site": "1098/3", "text": "Art. 1020–1022", "art": "1022", "path": "", "fault": null}
+{"act": "OR", "site": "1098/3", "text": "Artikels 1021 Absatz 4", "art": "1021", "path": "4", "fault": null}
+{"act": "OR", "site": "1099/2", "text": "Artikel 1013", "art": "1013", "path": "", "fault": null}
+{"act": "OR", "site": "1099/2", "text": "Art. 1015", "art": "1015", "path": "", "fault": null}
+{"act": "OR", "site": "1112", "text": "Artikel 1110", "art": "1110", "path": "", "fault": null}
+{"act": "OR", "site": "1123/1", "text": "Artikel 1124", "art": "1124", "path": "", "fault": null}
+{"act": "OR", "site": "1131/2", "text": "Artikels 1042", "art": "1042", "path": "", "fault": null}
+{"act": "OR", "site": "1143/3", "text": "Artikel 1042 Absatz 1, 1043 Absätze 1 und 3 und 1047", "art": "1042", "path": "1", "fault": null}
+{"act": "OR", "site": "1143/3", "text": "Artikel 1042 Absatz 1, 1043 Absätze 1 und 3 und 1047", "art": "1043", "path": "1", "fault": null}
+{"act": "OR", "site": "1143/3", "text": "Artikel 1042 Absatz 1, 1043 Absätze 1 und 3 und 1047", "art": "1043", "path": "3", "fault": null}
+{"act": "OR", "site": "1143/3", "text": "Artikel 1042 Absatz 1, 1043 Absätze 1 und 3 und 1047", "art": "1047", "path": "", "fault": null}
+{"act": "OR", "site": "1143/3", "text": "Artikel 1128 Ziffern 2 und 3", "art": "1128", "path": "2", "fault": null}
+{"act": "OR", "site": "1143/3", "text": "Artikel 1128 Ziffern 2 und 3", "art": "1128", "path": "3", "fault": null}
+{"act": "OR", "site": "1153a/1", "text": "Artikel 1154 und 1155", "art": "1154", "path": "", "fault": null}
+{"act": "OR", "site": "1153a/1", "text": "Artikel 1154 und 1155", "art": "1155", "path": "", "fault": null}
+{"act": "OR", "site": "1173/1", "text": "Artikel 1170", "art": "1170", "path": "", "fault": null}
+{"act": "OR", "site": "1174/2", "text": "Artikel 1170 Ziffer 7", "art": "1170", "path": "1/7", "fault": null}
+{"act": "OR", "site": "1175", "text": "Artikel 1170", "art": "1170", "path": "", "fault": null}
+{"act": "OR", "site": "1182", "text": "Artikel 1180 und 1181", "art": "1180", "path": "", "fault": null}
+{"act": "OR", "site": "1182", "text": "Artikel 1180 und 1181", "art": "1181", "path": "", "fault": null}
+{"act": "OR", "site": "1185/4", "text": "Artikel 1166", "art": "1166", "path": "", "fault": null}
+{"act": "OR", "site": "3 SchlB 23.3.1962", "text": "Artikel 226f, 226g, 226h, 226i und 226k", "art": "226f", "path": "", "fault": "repealed"}
+{"act": "OR", "site": "3 SchlB 23.3.1962", "text": "Artikel 226f, 226g, 226h, 226i und 226k", "art": "226g", "path": "", "fault": "repealed"}
+{"act": "OR", "site": "3 SchlB 23.3.1962", "text": "Artikel 226f, 226g, 226h, 226i und 226k", "art": "226h", "path": "", "fault": "repealed"}
+{"act": "OR", "site": "3 SchlB 23.3.1962", "text": "Artikel 226f, 226g, 226h, 226i und 226k", "art": "226i", "path": "", "fault": "repealed"}
+{"act": "OR", "site": "3 SchlB 23.3.1962", "text": "Artikel 226f, 226g, 226h, 226i und 226k", "art": "226k", "path": "", "fault": "repealed"}
+{"act": "OR", "site": "3 SchlB 23.3.1962", "text": "Artikel 226k", "art": "226k", "path": "", "fault": "repealed"}
+{"act": "OR", "site": "3 SchlB 23.3.1962", "text": "Artikels 227b", "art": "227b", "path": "", "fault": "repealed"}
+{"act": "OR", "site": "2 SchlB 16.12.2005", "text": "Artikel 808a und 809 Absatz 4 zweiter Satz", "art": "808a", "path": "", "fault": null}
+{"act": "OR", "site": "2 SchlB 16.12.2005", "text": "Artikel 808a und 809 Absatz 4 zweiter Satz", "art": "809", "path": "4", "fault": null}
+{"act": "OR", "site": "6 SchlB 16.12.2005", "text": "Artikel 795c", "art": "795c", "path": "", "fault": null}
+{"act": "OR", "site": "8 SchlB 16.12.2005", "text": "Artikel 806", "art": "806", "path": "", "fault": null}
+{"act": "OR", "site": "8 SchlB 16.12.2005", "text": "Artikel 806 Absatz 2 zweiter Satz", "art": "806", "path": "2", "fault": null}
+{"act": "OR", "site": "3 SchlB 12.12.2014", "text": "Artikeln 697i und 697j", "art": "697i", "path": "", "fault": "repealed"}
+{"act": "OR", "site": "3 SchlB 12.12.2014", "text": "Artikeln 697i und 697j", "art": "697j", "path": "", "fault": "repealed"}
+{"act": "OR", "site": "3 SchlB 12.12.2014", "text": "Art. 697m Abs. 3", "art": "697m", "path": "3", "fault": "repealed"}
+{"act": "OR", "site": "3 SchlB 25.9.2015", "text": "Artikel 946", "art": "946", "path": "", "fault": null}
+{"act": "OR", "site": "2 SchlB 21.6.2019", "text": "Artikel 622 Absatz 1bis", "art": "622", "path": "1bis", "fault": null}
+{"act": "OR", "site": "2 SchlB 21.6.2019", "text": "Artikel 622 Absatz 2bis", "art": "622", "path": "2bis", "fault": null}
+{"act": "OR", "site": "3 SchlB 21.6.2019", "text": "Artikel 4–8", "art": "4", "path": "", "fault": null}
+{"act": "OR", "site": "3 SchlB 21.6.2019", "text": "Artikel 4–8", "art": "8", "path": "", "fault": null}
+{"act": "OR", "site": "3 SchlB 21.6.2019", "text": "Artikel 622 Absatz 2bis", "art": "622", "path": "2bis", "fault": null}
+{"act": "OR", "site": "4 SchlB 21.6.2019", "text": "Artikel 622 Absatz 1bis", "art": "622", "path": "1bis", "fault": null}
+{"act": "OR", "site": "4 SchlB 21.6.2019", "text": "Artikel 622 Absatz 2bis", "art": "622", "path": "2bis", "fault": null}
+{"act": "OR", "site": "5 SchlB 21.6.2019", "text": "Artikel 4 Absatz 2", "art": "4", "path": "2", "fault": null}
+{"act": "OR", "site": "5 SchlB 21.6.2019/b", "text": "Artikel 622 Absatz 2bis", "art": "622", "path": "2bis", "fault": null}
+{"act": "OR", "site": "7 SchlB 21.6.2019", "text": "Artikel 4", "art": "4", "path": "", "fault": null}
+{"act": "OR", "site": "7 SchlB 21.6.2019", "text": "Artikel 622 Absatz 1bis", "art": "622", "path": "1bis", "fault": null}
+{"act": "OR", "site": "8 SchlB 21.6.2019", "text": "Artikel 622 Absatz 1bis", "art": "622", "path": "1bis", "fault": null}
+{"act": "OR", "site": "8 SchlB 21.6.2019", "text": "Artikel 7", "art": "7", "path": "", "fault": null}
+{"act": "OR", "site": "8 SchlB 21.6.2019", "text": "Artikel 4", "art": "4", "path": "", "fault": null}
+{"act": "OR", "site": "4 SchlB 19.6.2020", "text": "Artikel 734f", "art": "734f", "path": "", "fault": null}
+{"act": "OR", "site": "4 SchlB 19.6.2020", "text": "Artikel 734f", "art": "734f", "path": "", "fault": null}
+{"act": "OR", "site": "7 SchlB 19.6.2020", "text": "Artikel 964d–964h", "art": "964d", "path": "", "fault": null}
+{"act": "OR", "site": "7 SchlB 19.6.2020", "text": "Artikel 964d–964h", "art": "964h", "path": "", "fault": null}
+{"act": "OR", "site": "5 SchlB VIII", "text": "Art. 273", "art": "273", "path": "", "fault": null}
+{"act": "OR", "site": "7 SchlB X", "text": "Artikeln 331a, 331b und 331c", "art": "331a", "path": "", "fault": null}
+{"act": "OR", "site": "7 SchlB X", "text": "Artikeln 331a, 331b und 331c", "art": "331b", "path": "", "fault": null}
+{"act": "OR", "site": "7 SchlB X", "text": "Artikeln 331a, 331b und 331c", "art": "331c", "path": "", "fault": null}
+{"act": "OR", "site": "1 SchlB XIII", "text": "Artikel 418d Absatz 1, 418f Absatz 1, 418k Absatz 2, 418o, 418p, 418r und 418s", "art": "418d", "path": "1", "fault": null}
+{"act": "OR", "site": "1 SchlB XIII", "text": "Artikel 418d Absatz 1, 418f Absatz 1, 418k Absatz 2, 418o, 418p, 418r und 418s", "art": "418f", "path": "1", "fault": null}
+{"act": "OR", "site": "1 SchlB XIII", "text": "Artikel 418d Absatz 1, 418f Absatz 1, 418k Absatz 2, 418o, 418p, 418r und 418s", "art": "418k", "path": "2", "fault": null}
+{"act": "OR", "site": "1 SchlB XIII", "text": "Artikel 418d Absatz 1, 418f Absatz 1, 418k Absatz 2, 418o, 418p, 418r und 418s", "art": "418o", "path": "", "fault": null}
+{"act": "OR", "site": "1 SchlB XIII", "text": "Artikel 418d Absatz 1, 418f Absatz 1, 418k Absatz 2, 418o, 418p, 418r und 418s", "art": "418p", "path": "", "fault": null}
+{"act": "OR", "site": "1 SchlB XIII", "text": "Artikel 418d Absatz 1, 418f Absatz 1, 418k Absatz 2, 418o, 418p, 418r und 418s", "art": "418r", "path": "", "fault": null}
+{"act": "OR", "site": "1 SchlB XIII", "text": "Artikel 418d Absatz 1, 418f Absatz 1, 418k Absatz 2, 418o, 418p, 418r und 418s", "art": "418s", "path": "", "fault": null}
+{"act": "OR", "site": "3 SchlB XXIV", "text": "Artikel 673 und 862", "art": "673", "path": "", "fault": null}
+{"act": "OR", "site": "3 SchlB XXIV", "text": "Artikel 673 und 862", "art": "862", "path": "", "fault": null}
+{"act": "OR", "site": "7 SchlB XXIV", "text": "Artikels 889 Absatz 2", "art": "889", "path": "2", "fault": null}
+{"act": "OR", "site": "9 SchlB XXIV", "text": "Artikel 977", "art": "977", "path": "", "fault": null}
+{"act": "OR", "site": "11 SchlB XXIV", "text": "Artikel 683 und 688 Absätze 1 und 3", "art": "683", "path": "", "fault": null}
+{"act": "OR", "site": "11 SchlB XXIV", "text": "Artikel 683 und 688 Absätze 1 und 3", "art": "688", "path": "1", "fault": null}
+{"act": "OR", "site": "11 SchlB XXIV", "text": "Artikel 683 und 688 Absätze 1 und 3", "art": "688", "path": "3", "fault": null}
+{"act": "OR", "site": "19 SchlB XXIV", "text": "Art. 1157–1182", "art": "1157", "path": "", "fault": null}
+{"act": "OR", "site": "19 SchlB XXIV", "text": "Art. 1157–1182", "art": "1182", "path": "", "fault": null}
+{"act": "OR", "site": "3 SchlB XXVI", "text": "Artikel 656a, 656b Absätze 2 und 3, 656c und 656d sowie 656g", "art": "656a", "path": "", "fault": null}
+{"act": "OR", "site": "3 SchlB XXVI", "text": "Artikel 656a, 656b Absätze 2 und 3, 656c und 656d sowie 656g", "art": "656b", "path": "2", "fault": null}
+{"act": "OR", "site": "3 SchlB XXVI", "text": "Artikel 656a, 656b Absätze 2 und 3, 656c und 656d sowie 656g", "art": "656b", "path": "3", "fault": null}
+{"act": "OR", "site": "3 SchlB XXVI", "text": "Artikel 656a, 656b Absätze 2 und 3, 656c und 656d sowie 656g", "art": "656c", "path": "", "fault": null}
+{"act": "OR", "site": "3 SchlB XXVI", "text": "Artikel 656a, 656b Absätze 2 und 3, 656c und 656d sowie 656g", "art": "656d", "path": "", "fault": null}
+{"act": "OR", "site": "3 SchlB XXVI", "text": "Artikel 656a, 656b Absätze 2 und 3, 656c und 656d sowie 656g", "art": "656g", "path": "", "fault": null}
+{"act": "OR", "site": "3 SchlB XXVI", "text": "Artikel 656f", "art": "656f", "path": "", "fault": null}
+{"act": "OR", "site": "4 SchlB XXVI", "text": "Artikel 685d Absatz 1", "art": "685d", "path": "1", "fault": null}
+{"act": "OR", "site": "5 SchlB XXVI", "text": "Artikel 693 Absatz 2 zweiter Satz", "art": "693", "path": "2", "fault": null}

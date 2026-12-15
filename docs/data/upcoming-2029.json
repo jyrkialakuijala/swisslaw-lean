@@ -2,10 +2,11 @@
  "date": "2029-01-01",
  "steps": [
   "2027-01-01",
+  "2027-07-01",
   "2029-01-01"
  ],
- "baseline": "2027-01-01",
- "note": "The law on this date as Fedlex already lists it, checked like the law in force and compared with the law of 2027-01-01.",
+ "baseline": "2027-07-01",
+ "note": "The law on this date as Fedlex already lists it, checked like the law in force and compared with the law of 2027-07-01.",
  "changes": [
   {
    "act": "BV",
@@ -83,6 +84,90 @@
     }
    },
    "internalFaults": []
+  },
+  {
+   "act": "OR",
+   "sr": "220",
+   "now": "2027-07-01",
+   "then": "2029-01-01",
+   "new": false,
+   "articles": 1729,
+   "built": {
+    "why": "AS 2026/663 Anhang Ziff. 4 changes only footnote 1 of Art. 78 Abs. 1 OR (the act on deliveries on weekends and public holidays); the texts the project reads leave footnotes out, so the version of 1 January 2029 is that of 1 July 2027.",
+    "method": "amended",
+    "how": "the version of 2027-07-01 with the amendment instructions of  that take effect on this date",
+    "from": [
+     "OR@2027-07-01.xml"
+    ],
+    "amending": [],
+    "articles": [],
+    "builderTests": {
+     "provisions": 86,
+     "agree": 84
+    }
+   },
+   "internalFaults": [
+    {
+     "site": "3 SchlB 23.3.1962",
+     "text": "Artikel 226f, 226g, 226h, 226i und 226k",
+     "fault": "repealed",
+     "new": false
+    },
+    {
+     "site": "3 SchlB 23.3.1962",
+     "text": "Artikel 226f, 226g, 226h, 226i und 226k",
+     "fault": "repealed",
+     "new": false
+    },
+    {
+     "site": "3 SchlB 23.3.1962",
+     "text": "Artikel 226f, 226g, 226h, 226i und 226k",
+     "fault": "repealed",
+     "new": false
+    },
+    {
+     "site": "3 SchlB 23.3.1962",
+     "text": "Artikel 226f, 226g, 226h, 226i und 226k",
+     "fault": "repealed",
+     "new": false
+    },
+    {
+     "site": "3 SchlB 23.3.1962",
+     "text": "Artikel 226f, 226g, 226h, 226i und 226k",
+     "fault": "repealed",
+     "new": false
+    },
+    {
+     "site": "3 SchlB 23.3.1962",
+     "text": "Artikel 226k",
+     "fault": "repealed",
+     "new": false
+    },
+    {
+     "site": "3 SchlB 23.3.1962",
+     "text": "Artikels 227b",
+     "fault": "repealed",
+     "new": false
+    },
+    {
+     "site": "3 SchlB 12.12.2014",
+     "text": "Artikeln 697i und 697j",
+     "fault": "repealed",
+     "new": false
+    },
+    {
+     "site": "3 SchlB 12.12.2014",
+     "text": "Artikeln 697i und 697j",
+     "fault": "repealed",
+     "new": false
+    },
+    {
+     "site": "3 SchlB 12.12.2014",
+     "text": "Art. 697m Abs. 3",
+     "fault": "repealed",
+     "new": false
+    }
+   ]
   }
  ],
  "crossNew": [],
@@ -229,7 +314,8 @@
     "before": "Ausländische Handelsplätze, die bei Inkrafttreten der Änderung vom 17. März 2023 über eine Anerkennung der FINMA nach der Verordnung vom 30. November 2018 über die Anerkennung ausländischer Handelsplätze für den Handel mit Beteiligungspapieren von Gesellschaften mit Sitz in der Schweiz verfügen, bedürfen keiner neuen Anerkennung nach Artikel 41a.",
     "after": ""
    }
-  ]
+  ],
+  "OR": []
  },
  "formalizedAhead": {
   "BV": [
@@ -389,8 +475,124 @@
      "articles": 171,
      "differences": 0
     }
+   },
+   "OR": {
+    "FRA": {
+     "articles": 1725,
+     "differences": 5
+    },
+    "ITA": {
+     "articles": 1728,
+     "differences": 10
+    }
    }
   },
-  "differences": []
+  "differences": [
+   {
+    "act": "OR",
+    "lang": "FRA",
+    "art": "643",
+    "path": "3",
+    "what": "subdivision missing in FRA"
+   },
+   {
+    "act": "OR",
+    "lang": "FRA",
+    "art": "1033",
+    "path": "2/1",
+    "what": "subdivision missing in FRA"
+   },
+   {
+    "act": "OR",
+    "lang": "FRA",
+    "art": "1033",
+    "path": "2/2",
+    "what": "subdivision missing in FRA"
+   },
+   {
+    "act": "OR",
+    "lang": "FRA",
+    "art": "1033",
+    "path": "2/3",
+    "what": "subdivision missing in FRA"
+   },
+   {
+    "act": "OR",
+    "lang": "FRA",
+    "art": "1033",
+    "path": "3",
+    "what": "subdivision only in FRA"
+   },
+   {
+    "act": "OR",
+    "lang": "ITA",
+    "art": "644",
+    "path": "2",
+    "what": "subdivision missing in ITA"
+   },
+   {
+    "act": "OR",
+    "lang": "ITA",
+    "art": "862",
+    "path": "3",
+    "what": "subdivision missing in ITA"
+   },
+   {
+    "act": "OR",
+    "lang": "ITA",
+    "art": "862",
+    "path": "4",
+    "what": "subdivision missing in ITA"
+   },
+   {
+    "act": "OR",
+    "lang": "ITA",
+    "art": "1033",
+    "path": "2/1",
+    "what": "subdivision missing in ITA"
+   },
+   {
+    "act": "OR",
+    "lang": "ITA",
+    "art": "1033",
+    "path": "2/2",
+    "what": "subdivision missing in ITA"
+   },
+   {
+    "act": "OR",
+    "lang": "ITA",
+    "art": "1033",
+    "path": "2/3",
+    "what": "subdivision missing in ITA"
+   },
+   {
+    "act": "OR",
+    "lang": "ITA",
+    "art": "1033",
+    "path": "3",
+    "what": "subdivision only in ITA"
+   },
+   {
+    "act": "OR",
+    "lang": "ITA",
+    "art": "7 SchlB XXVI",
+    "path": "",
+    "what": "status repealed in DEU, inForce in ITA"
+   },
+   {
+    "act": "OR",
+    "lang": "ITA",
+    "art": "1 SchlB 23.3.1962",
+    "path": "",
+    "what": "status repealed in DEU, inForce in ITA"
+   },
+   {
+    "act": "OR",
+    "lang": "ITA",
+    "art": "2 SchlB 23.3.1962",
+    "path": "",
+    "what": "status repealed in DEU, inForce in ITA"
+   }
+  ]
  }
 }

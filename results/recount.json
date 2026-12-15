@@ -294,5 +294,69 @@
   "generatedArticles": 99,
   "paragraphElements": 210,
   "generatedParagraphs": 210
+ },
+ "PfG": {
+  "articleElements": 54,
+  "articleHeadingsInText": 54,
+  "expandedArticles": 55,
+  "generatedArticles": 55,
+  "paragraphElements": 53,
+  "generatedParagraphs": 61
+ },
+ "PfV": {
+  "articleElements": 28,
+  "articleHeadingsInText": 28,
+  "expandedArticles": 30,
+  "generatedArticles": 30,
+  "paragraphElements": 33,
+  "generatedParagraphs": 66
+ },
+ "BEG": {
+  "articleElements": 40,
+  "articleHeadingsInText": 40,
+  "expandedArticles": 40,
+  "generatedArticles": 40,
+  "paragraphElements": 101,
+  "generatedParagraphs": 101
+ },
+ "StGB": {
+  "articleElements": 477,
+  "articleHeadingsInText": 477,
+  "expandedArticles": 513,
+  "generatedArticles": 514,
+  "paragraphElements": 876,
+  "generatedParagraphs": 883
+ },
+ "MWSTG": {
+  "articleElements": 132,
+  "articleHeadingsInText": 132,
+  "expandedArticles": 132,
+  "generatedArticles": 132,
+  "paragraphElements": 396,
+  "generatedParagraphs": 396
+ },
+ "MWSTV": {
+  "articleElements": 194,
+  "articleHeadingsInText": 195,
+  "expandedArticles": 196,
+  "generatedArticles": 196,
+  "paragraphElements": 289,
+  "generatedParagraphs": 309
+ },
+ "SaldoV-ESTV": {
+  "articleElements": 3,
+  "articleHeadingsInText": 3,
+  "expandedArticles": 3,
+  "generatedArticles": 3,
+  "paragraphElements": 3,
+  "generatedParagraphs": 3
+ },
+ "OR": {
+  "articleElements": 1602,
+  "articleHeadingsInText": 1684,
+  "expandedArticles": 1729,
+  "generatedArticles": 1729,
+  "paragraphElements": 3193,
+  "generatedParagraphs": 3364
  }
 }

@@ -7,6 +7,7 @@ its generated modules or the file of one of its versions asks here, so that no t
 a year: when a step enters into force (tools/rollover.py) it leaves tools/upcoming.json
 and nothing else has to be told.
 
+  key(step)         `2027` for a step on 1 January, `202707` for one on 1 July
   namespace(step)   `Upcoming2027`: the modules are SwissLaw/Gen/Upcoming2027/<Act>.lean
   suffix(step)      `-2027`: docs/data/upcoming-2027.json, results/upcoming-2027.csv
   moved(step)       {abbrev: version} of the acts the step changes or brings
@@ -27,12 +28,18 @@ def load():
     return json.loads((ROOT / "tools" / "upcoming.json").read_text())["steps"]
 
 
+def key(step):
+    """`2027` for a step on 1 January, `202707` for one on another day (the OR of 1 July 2027)."""
+    d = step["date"]
+    return d[:4] if d[5:] == "01-01" else d[:4] + d[5:7]
+
+
 def namespace(step):
-    return f"Upcoming{step['date'][:4]}"
+    return f"Upcoming{key(step)}"
 
 
 def suffix(step):
-    return f"-{step['date'][:4]}"
+    return f"-{key(step)}"
 
 
 def moved(step):
@@ -87,11 +94,11 @@ def first(abbrev):
 
 
 def check(steps=None):
-    """The namespaces are told apart by year: two steps in one year would share one."""
+    """The namespaces are told apart by `key`: two steps with one key (two on one day) would share one."""
     steps = load() if steps is None else steps
-    years = [s["date"][:4] for s in steps]
-    if len(set(years)) != len(years):
-        raise SystemExit("steps: two steps of tools/upcoming.json fall in one year; their modules would share a namespace")
+    keys = [key(s) for s in steps]
+    if len(set(keys)) != len(keys):
+        raise SystemExit("steps: two steps of tools/upcoming.json have one key; their modules would share a namespace")
     if [s["date"] for s in steps] != sorted(s["date"] for s in steps):
         raise SystemExit("steps: the steps of tools/upcoming.json are not in order of date")
     return steps

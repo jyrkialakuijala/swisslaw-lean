@@ -92,7 +92,7 @@ def main():
     if not all_steps:
         sys.exit("rollover: tools/upcoming.json has no step")
     step = all_steps[0]
-    date, ns, year = step["date"], steps.namespace(step), step["date"][:4]
+    date, ns, year = step["date"], steps.namespace(step), steps.key(step)
     today = datetime.date.today().isoformat()
     built = sorted(step.get("built", {}))
     acts, by, moves, missing = plan(step)

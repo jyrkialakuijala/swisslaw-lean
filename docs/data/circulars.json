@@ -3261,7 +3261,17 @@
      "text": "Art. 957–963b",
      "inForce": true,
      "sr": "220",
-     "ours": false
+     "ours": true,
+     "targets": [
+      [
+       "957",
+       ""
+      ],
+      [
+       "963b",
+       ""
+      ]
+     ]
     },
     {
      "act": "RelV-FINMA",

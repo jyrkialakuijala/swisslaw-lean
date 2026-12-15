@@ -251,14 +251,85 @@ def mark_later_in_force(e, art, version):
         art.subs = [(p, "notYetInForce" if p in later and st == "repealed" else st) for p, st in art.subs]
 
 
+MONTHS = {m: i + 1 for i, m in enumerate(
+    ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"])}
+BLOCK_DATE = re.compile(r"(\d{1,2})\.\s+(" + "|".join(MONTHS) + r")\s+(\d{4})")
+BLOCK_TITLE = re.compile(r"\b([IVXL]+)(?:bis)?\b")
+
+
+def heading_label(text):
+    """«SchlB 16.12.2005» or «SchlB XXVI» from the German heading of a block of final provisions."""
+    m = BLOCK_DATE.search(text)
+    if m:
+        return f"SchlB {int(m.group(1))}.{MONTHS[m.group(2)]}.{m.group(3)}"
+    m = BLOCK_TITLE.search(text)
+    return f"SchlB {m.group(1)}" if m else None
+
+
+FINAL_BLOCK_LINE = re.compile(r"^(?:Schluss- und Übergangs|Schluss|Übergangs)bestimmung(?:en)?\s+(?:des|der|zur|zum|zu)\b.{0,120}(?<![.:;])$")
+
+
+def text_article_ids(lines, art_re):
+    """For the lines of a rendered German text: the article id each article line opens (`art_re`
+    group 1 is the printed number), None for the other lines. In a text whose blocks of final
+    provisions number their articles afresh (the OR's) an article after a block heading has the
+    block's label: «Art. 3» under «Schlussbestimmungen der Änderung vom 23. März 1962» is
+    «3 SchlB 23.3.1962», as `parse_act` names it. The labels apply only if an article after the
+    first block heading repeats a number of the body; in any other text the ids are the numbers."""
+    nums = [(i, m.group(1)) for i, x in enumerate(lines) if (m := art_re.match(x))]
+    heads = [i for i, x in enumerate(lines) if FINAL_BLOCK_LINE.match(x) and heading_label(x)]
+    out = [None] * len(lines)
+    for i, n in nums:
+        out[i] = n
+    if not heads:
+        return out
+    body = {n for i, n in nums if i < heads[0]}
+    if not any(n in body for i, n in nums if i > heads[0]):
+        return out
+    label = None
+    for i, x in enumerate(lines):
+        if i in heads:
+            label = heading_label(x)
+        elif out[i] is not None and label:
+            out[i] = f"{out[i]} {label}"
+    return out
+
+
+def block_label(block):
+    """The label of a block of final provisions whose articles are numbered afresh (only the OR's:
+    `disp_u16/art_3`), the same in every language: «SchlB 16.12.2005» for those of an amendment,
+    by its date; «SchlB XXVI» for those of a title, by the first title it names (read from
+    the German heading). Art. 3 of the
+    block has the id «3 SchlB XXVI», as it is cited (Art. 3 SchlB XXVI)."""
+    head = block.find(A + "heading")
+    text = norm_space("".join(text_without_notes(head))) if head is not None else ""
+    label = heading_label(text)
+    if label:
+        return label
+    raise SystemExit(f"generate: no date or title in the heading of {block.get('eId')}: «{text}»")
+
+
 def parse_act(path):
     root = ET.parse(path).getroot()
     body = root.find(f".//{A}body")
     applies = root.find(f".//{A}FRBRdate[@name='jolux:dateApplicability']")
     version = applies.get("date") if applies is not None else ""
     arts = []
+    # The labels come from the German text of the same version (the French and Italian name the
+    # titles in words: «titres huitième»), whose blocks have the same eIds.
+    german = pathlib.Path(re.sub(r"\.(?:FRA|ITA)(?=[.@])", "", str(path)))
+    groot = ET.parse(german).getroot() if german != pathlib.Path(path) and german.exists() else root
+    blocks = {b.get("eId"): b for b in groot.iter() if re.fullmatch(r"disp_u\d+", b.get("eId") or "")}
+    labels = {}
     for e in body.iter(A + "article"):
         ids = article_ids(e)
+        scope = (e.get("eId") or "").split("/")[0]
+        if "/" in (e.get("eId") or "") and scope in blocks:
+            if scope not in labels:
+                labels[scope] = block_label(blocks[scope])
+                if list(labels.values()).count(labels[scope]) > 1:
+                    raise SystemExit(f"generate: two blocks of final provisions labelled {labels[scope]}")
+            ids = [f"{i} {labels[scope]}" for i in ids]
         stranded = stranded_suffix(e)
         if stranded and len(ids) == 1:
             ids = [ids[0] + stranded]
@@ -401,7 +472,7 @@ NUM = r"\d+(?:" + SUFFIX + r"|[a-z]" + SUFFIX + r"?)?"
 LET = r"[a-z]" + SUFFIX + "?"
 
 TOKEN = re.compile(
-    r"(?P<art>\bArtikeln?\b|\bArt\.)"
+    r"(?P<art>\bArtikel[ns]?\b|\bArt\.)"
     r"|(?P<abs>\bAbs(?:atz|ätze|ätzen)\b|\bAbs\.)"
     r"|(?P<bst>\bBuchstaben?\b|\bBst\.|\blit\.)"
     r"|(?P<zif>\bZiffern?\b|\bZiff\.)"
@@ -441,10 +512,11 @@ class Parser:
     Absatz 1, 2 oder 4» are told apart. A range «a–d» names its two ends.
     """
 
-    def __init__(self, words, start, paths_of):
+    def __init__(self, words, start, paths_of, all_paths=None):
         self.toks = list(tokens(words, start))
         self.i = 0
         self.paths_of = paths_of     # article id -> set of paths, or None
+        self.all_paths = all_paths or (lambda aid: None)   # article id -> every path, or None
         self.targets = []
         self.end = start
 
@@ -560,6 +632,11 @@ class Parser:
                 if self.peek()[0] == "abs" and self.peek(1)[0] == "num":
                     self.take()
                     z = f"{z}/{self.take()[1]}"
+            elif known and n not in known and len(under := [q for q in self.all_paths(art) or ()
+                                                              if re.fullmatch(r"\d+[a-z]*/" + re.escape(n), q)]) == 1:
+                # «Vorbehalten bleibt Artikel 1170 Ziffer 7» (OR Art. 1174 Abs. 2): the points are
+                # those of the article's one paragraph that has them, «1/7».
+                z = under[0]
             else:
                 z = join(n)
             if self.peek()[0] == "bst":      # «Ziffer 1bis Buchstabe b»
@@ -628,9 +705,20 @@ INTRO_NAMES_ACT = re.compile(r"(?:des|der|im|nach dem|gemäss dem)\s+" + AUTHORI
                              + r"(?:(?!Artikel|Art\.)[^:])*:?\s*$")
 # A finite verb in between ends the act's phrase: «Banken nach FINIG können … (Art. 14 Abs. 1)».
 FINITE = r"\b(?:kann|können|muss|müssen|ist|sind|wird|werden|hat|haben|gilt|gelten|darf|dürfen|soll|sollen)\b"
-PAREN_AFTER_ACT = re.compile(r"(?<![\wÄÖÜäöü-])" + AUTHORITY + ACT_NAME + r"(?:(?!" + FINITE + r")[^;]){0,160}\($")
+# A right or a part of an act is no act: «gilt das Mietrecht (Art. 259d und 259e)», «das gleiche
+# Retentionsrecht wie der Vermieter für Mietzinsforderungen (Art. 268 ff.)» (OR Art. 287, 299c).
+# Of the «…recht» names only these name acts.
+NOT_A_RIGHT = r"(?!(?!Obligationen|Verwaltungsstraf)[A-ZÄÖÜ][a-zäöüß]*rechte?s?\b)"
+PAREN_AFTER_ACT = re.compile(r"(?<![\wÄÖÜäöü-])" + AUTHORITY + NOT_A_RIGHT + ACT_NAME
+                             + r"(?:(?!" + FINITE + r")[^;]){0,160}\($")
 # «Artikel 4 in der Fassung vom 1. März 2013»: an earlier version, neither checked nor counted.
 EARLIER_VERSION = re.compile(r"^\s*,?\s*(?:\S+\s+){0,8}?in der (?:bis \S+ \S+ \S+ geltenden )?Fassung (?:vom|gemäss)")
+# A list of what a clause repeals cites provisions that are repealed by it: «Mit dem Inkrafttreten
+# dieses Gesetzes werden aufgehoben: 1. Artikel 159 und 463 des Obligationenrechts» (OR Art. 6 SchlB X).
+REPEAL_INTRO = re.compile(r"\b(?:werden|wird)\s+aufgehoben\s*:\s*$")
+# A repealed act named with its date in the parenthesis: «(BG vom 14. Juni 1881 über das
+# Obligationenrecht, Art. 552–715 und 720–880)» (OR Art. 18 SchlB XXIV).
+EARLIER_ACT_BEFORE = re.compile(r"\((?:BG|Bundesgesetz(?:es)?)\s+vom\s+\d{1,2}\.\s+\S+\s+\d{4}[^()]{0,120},\s*$")
 # In a commencement clause, provisions of an act amended in an annex:
 # «Anhang Ziffer 4 (Verwaltungsgerichtsgesetz), Gliederungstitel vor Artikel 31».
 ANNEX_ACT = re.compile(r"Anhang\s+Ziff(?:er|\.)\s*\d+\s*\([^)]*\)[^;:]*$")
@@ -640,9 +728,9 @@ ANNEX_ACT = re.compile(r"Anhang\s+Ziff(?:er|\.)\s*\d+\s*\([^)]*\)[^;:]*$")
 CHAIN = re.compile(r"^\s*,?\s*(?:in Verbindung mit|i\.\s*V\.\s*m\.|mit Ausnahme von|(?:und|oder|sowie|bzw\.|beziehungsweise)"
                    r"(?:\s+(?:nach|gemäss|von|im Sinne von|den|der|die))*"
                    r"|(?:und|oder|sowie)\b[^.;:()]{0,80}?\b(?:nach|gemäss|im Sinne von))"
-                   r"\s*(?:den\s+|der\s+)?(?:Artikeln?\b|Art\.)")
+                   r"\s*(?:den\s+|der\s+|des\s+)?(?:Artikel[ns]?\b|Art\.)")
 TITLE_FOLLOWS = re.compile(r"^\s*,?\s*(?:des|der|dem)\s+(?:Verordnung|Bundesgesetz|Bundesbeschluss)")
-ART_START = re.compile(r"\bArtikeln?\b|\bArt\.")
+ART_START = re.compile(r"\bArtikel[ns]?\b|\bArt\.")  # «des Artikels 1042» (OR Art. 1051)
 
 
 def citations(abbrev, arts_by_id, words, intro="", external=None):
@@ -655,12 +743,16 @@ def citations(abbrev, arts_by_id, words, intro="", external=None):
         a = arts_by_id.get(aid)
         return None if a is None else {p.split("/")[0] for p, _ in a.subs}
 
+    def all_paths(aid):
+        a = arts_by_id.get(aid)
+        return None if a is None else {p for p, _ in a.subs}
+
     groups, pos = [], 0
     while True:
         m = ART_START.search(words, pos)
         if not m:
             break
-        p = Parser(words, m.start(), paths_of)
+        p = Parser(words, m.start(), paths_of, all_paths)
         if not p.group():
             pos = m.end()
             continue
@@ -669,6 +761,8 @@ def citations(abbrev, arts_by_id, words, intro="", external=None):
         before = words[max(0, m.start() - 160):m.start()]
         own = r"\s*,?\s*" + re.escape(abbrev) + r"(?![\w-])"
         if EARLIER_VERSION.match(rest) and (re.match(own, rest) or not OTHER_ACT.match(rest)):
+            cls = "earlier"
+        elif (intro and REPEAL_INTRO.search(intro)) or EARLIER_ACT_BEFORE.search(before):
             cls = "earlier"
         elif SAME_ACT.match(rest) or re.match(own, rest):
             cls = "same"
@@ -732,12 +826,14 @@ def check(arts, ai, si, target, sub):
     if ai >= len(arts) or arts[ai].id != target:
         return "noArticle"
     a = arts[ai]
+    # `Article.missingSub`: a repealed article keeps no subdivisions; citing one is citing the repeal.
+    missing = "noSubdivision" if a.status == "inForce" else fault_of(a.status)
     if si is None:
         if sub:
-            return "noSubdivision"
+            return missing
         return None if a.status == "inForce" else fault_of(a.status)
     if si >= len(a.subs) or a.subs[si][0] != sub:
-        return "noSubdivision"
+        return missing
     if a.status == "inForce" and a.subs[si][1] == "inForce":
         return None
     return fault_of(a.subs[si][1] if a.status == "inForce" else a.status)

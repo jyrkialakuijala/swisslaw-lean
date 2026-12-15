@@ -34,7 +34,7 @@
     "subdivisionsRepealed": 11,
     "internalCitations": 65,
     "internalCitationFaults": 0,
-    "externalCitations": 60,
+    "externalCitations": 59,
     "duplicateArticles": 0,
     "duplicateSubdivisions": 0
   },
@@ -151,7 +151,7 @@
     "subdivisionsRepealed": 0,
     "internalCitations": 13,
     "internalCitationFaults": 0,
-    "externalCitations": 117,
+    "externalCitations": 118,
     "duplicateArticles": 0,
     "duplicateSubdivisions": 0
   },
@@ -526,7 +526,7 @@
     "articlesRepealed": 78,
     "subdivisions": 1287,
     "subdivisionsRepealed": 24,
-    "internalCitations": 512,
+    "internalCitations": 514,
     "internalCitationFaults": 3,
     "externalCitations": 115,
     "duplicateArticles": 0,
@@ -568,6 +568,19 @@
     "internalCitations": 0,
     "internalCitationFaults": 0,
     "externalCitations": 0,
+    "duplicateArticles": 0,
+    "duplicateSubdivisions": 0
+  },
+  "OR": {
+    "sr": "220",
+    "version": "2026-10-01",
+    "articles": 1729,
+    "articlesRepealed": 134,
+    "subdivisions": 4163,
+    "subdivisionsRepealed": 42,
+    "internalCitations": 364,
+    "internalCitationFaults": 10,
+    "externalCitations": 90,
     "duplicateArticles": 0,
     "duplicateSubdivisions": 0
   }

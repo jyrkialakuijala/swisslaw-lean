@@ -1238,4 +1238,34 @@ def intoStGB : List Ref := [
 /-- The citations of the StGB in FINMA's circulars that do not resolve: exactly these. -/
 theorem intoStGB_faults : faults StGB.act intoStGB = [] := by decide +kernel
 
+/-- Citations of the OR in FINMA's circulars. -/
+def intoOR : List Ref := [
+  { site := "FINMA-RS 2008/04:Rz 43", text := "Art. 958f", art := "958f", path := "", artIdx := 1377, subIdx := none },
+  { site := "FINMA-RS 2008/14:Rz 14.2", text := "Art. 958d Abs. 3", art := "958d", path := "3", artIdx := 1375, subIdx := some 2 },
+  { site := "FINMA-RS 2013/07:Rz 16", text := "Art. 680", art := "680", path := "", artIdx := 976, subIdx := none },
+  { site := "FINMA-RS 2015/02:Rz 212", text := "Art. 530, 552, 594", art := "530", path := "", artIdx := 767, subIdx := none },
+  { site := "FINMA-RS 2015/02:Rz 212", text := "Art. 530, 552, 594", art := "552", path := "", artIdx := 789, subIdx := none },
+  { site := "FINMA-RS 2015/02:Rz 212", text := "Art. 530, 552, 594", art := "594", path := "", artIdx := 832, subIdx := none },
+  { site := "FINMA-RS 2016/02:Rz 9", text := "Art. 728b Abs. 2", art := "728b", path := "2", artIdx := 1081, subIdx := some 1 },
+  { site := "FINMA-RS 2016/04:Rz 37", text := "Art. 957 ff.", art := "957", path := "", artIdx := 1369, subIdx := none },
+  { site := "FINMA-RS 2016/04:Rz 37", text := "Art. 961 ff. und 963b", art := "961", path := "", artIdx := 1389, subIdx := none },
+  { site := "FINMA-RS 2016/04:Rz 37", text := "Art. 961 ff. und 963b", art := "963b", path := "", artIdx := 1398, subIdx := none },
+  { site := "FINMA-RS 2020/01:S. 3", text := "Art. 957–963b", art := "957", path := "", artIdx := 1369, subIdx := none },
+  { site := "FINMA-RS 2020/01:S. 3", text := "Art. 957–963b", art := "963b", path := "", artIdx := 1398, subIdx := none },
+  { site := "FINMA-RS 2020/01:S. 45", text := "Art. 734, 734a–734f", art := "734", path := "", artIdx := 1097, subIdx := none },
+  { site := "FINMA-RS 2020/01:S. 45", text := "Art. 734, 734a–734f", art := "734a", path := "", artIdx := 1098, subIdx := none },
+  { site := "FINMA-RS 2020/01:S. 45", text := "Art. 734, 734a–734f", art := "734f", path := "", artIdx := 1103, subIdx := none },
+  { site := "FINMA-RS 2020/01:S. 51", text := "Art. 961a Ziff. 2", art := "961a", path := "2", artIdx := 1390, subIdx := some 1 },
+  { site := "FINMA-RS 2020/01:S. 55", text := "Art. 734, 734a–734f", art := "734", path := "", artIdx := 1097, subIdx := none },
+  { site := "FINMA-RS 2020/01:S. 55", text := "Art. 734, 734a–734f", art := "734a", path := "", artIdx := 1098, subIdx := none },
+  { site := "FINMA-RS 2020/01:S. 55", text := "Art. 734, 734a–734f", art := "734f", path := "", artIdx := 1103, subIdx := none },
+  { site := "FINMA-RS 2025/04:Rechtliche Grundlagen", text := "Art. 957–963b", art := "957", path := "", artIdx := 1369, subIdx := none },
+  { site := "FINMA-RS 2025/04:Rechtliche Grundlagen", text := "Art. 957–963b", art := "963b", path := "", artIdx := 1398, subIdx := none },
+  { site := "FINMA-RS 2025/04:S. 11", text := "Art. 957 ff.", art := "957", path := "", artIdx := 1369, subIdx := none },
+  { site := "FINMA-RS 2025/04:S. 11", text := "Art. 963 ff.", art := "963", path := "", artIdx := 1396, subIdx := none }
+]
+
+/-- The citations of the OR in FINMA's circulars that do not resolve: exactly these. -/
+theorem intoOR_faults : faults OR.act intoOR = [] := by decide +kernel
+
 end SwissLaw.Gen.Circulars

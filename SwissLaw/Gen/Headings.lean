@@ -3446,4 +3446,10 @@ def SaldoV_ESTV : List (String × String × String) := [
 
 theorem SaldoV_ESTV_agree : agree SwissLaw.Gen.SaldoV_ESTV.act SaldoV_ESTV = true := by decide +kernel
 
+def OR : List (String × String × String) := [
+
+]
+
+theorem OR_agree : agree SwissLaw.Gen.OR.act OR = true := by decide +kernel
+
 end SwissLaw.Gen.Headings

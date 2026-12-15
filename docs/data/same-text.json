@@ -440,6 +440,18 @@
 ]
 },
 {
+"id": "bfc13a1eb3",
+"text": "die Grundlagen, nach denen der Ausgabebetrag zu berechnen ist",
+"sites": [
+"BankG 13/2/b",
+"OR 653b/2/2"
+],
+"acts": [
+"BankG",
+"OR"
+]
+},
+{
 "id": "7eb0e4032f",
 "text": "Kann eine Benachteiligung der Kundinnen und Kunden nicht ausgeschlossen werden, so ist ihnen dies offenzulegen",
 "sites": [
@@ -533,6 +545,30 @@
 "acts": [
 "BankV",
 "FinfraV"
+]
+},
+{
+"id": "26ce8a8ba0",
+"text": "direkt oder indirekt über die Mehrheit der Stimmen im obersten Organ verfügt",
+"sites": [
+"BankV 34/3/a",
+"OR 963/2/1"
+],
+"acts": [
+"BankV",
+"OR"
+]
+},
+{
+"id": "9e66f96831",
+"text": "direkt oder indirekt über das Recht verfügt, die Mehrheit der Mitglieder des obersten Leitungs- oder Verwaltungsorgans zu bestellen oder abzuberufen",
+"sites": [
+"BankV 34/3/b",
+"OR 963/2/2"
+],
+"acts": [
+"BankV",
+"OR"
 ]
 },
 {
@@ -909,6 +945,18 @@
 ]
 },
 {
+"id": "656ed4219b",
+"text": "weil die andere Partei nach Treu und Glauben Ansprüche aus dem Arbeitsverhältnis geltend macht",
+"sites": [
+"FINMA-PersV 14/1/g",
+"OR 336/1/d"
+],
+"acts": [
+"FINMA-PersV",
+"OR"
+]
+},
+{
 "id": "bf1aa27def",
 "text": "seine Dienstleistungen und Tätigkeiten ordnungsgemäss ausführen zu können",
 "sites": [
@@ -954,6 +1002,19 @@
 "acts": [
 "HBEV-FINMA",
 "MarV-FINMA"
+]
+},
+{
+"id": "06542c511a",
+"text": "Hat die ersatzpflichtige Person durch ihr schädigendes Verhalten eine strafbare Handlung begangen, so verjährt der Anspruch auf Schadenersatz frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils",
+"sites": [
+"KAG 147/2",
+"OR 760/2",
+"OR 919/2"
+],
+"acts": [
+"KAG",
+"OR"
 ]
 },
 {
@@ -1014,6 +1075,20 @@
 "acts": [
 "KreV-FINMA",
 "LROV-FINMA"
+]
+},
+{
+"id": "ca60dded8f",
+"text": "Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes",
+"sites": [
+"OR 3 SchlB XIII",
+"OR 4 SchlB 23.3.1962",
+"OR 8 SchlB X",
+"PfG 52/1"
+],
+"acts": [
+"OR",
+"PfG"
 ]
 },
 {
@@ -2091,6 +2166,24 @@
 "b_text": "Eine Prüfgesellschaft ist für die Haftungsrisiken ausreichend versichert, wenn sie zur Deckung ihrer Haftpflicht aus Prüfungen im Bereich der Aufsichtsorganisationen über eine Versicherung für Vermögensschäden oder über eine gleichwertige finanzielle Sicherheit verfügt. Die Deckungssumme, die für alle Schadenfälle eines Jahres zur Verfügung steht, muss mindestens 250 000 Franken betragen"
 },
 {
+"a": "FINMA-PersV 14/1/f",
+"b": "OR 336/1/c",
+"ratio": 0.944,
+"diff": [
+[
+"ns",
+"rbei"
+],
+[
+"ellung",
+""
+]
+],
+"numbers": [],
+"a_text": "ausschliesslich um die Entstehung von Ansprüchen der anderen Partei aus dem Anstellungsverhältnis zu vereiteln",
+"b_text": "ausschliesslich um die Entstehung von Ansprüchen der anderen Partei aus dem Arbeitsverhältnis zu vereiteln"
+},
+{
 "a": "FINIG 39a/6",
 "b": "KAG 118j/5",
 "ratio": 0.943,
@@ -2333,6 +2426,36 @@
 "b_text": "Die mit der Geschäftsführung des Finanzinstituts betrauten Personen müssen an einem Ort Wohnsitz haben, von dem aus sie die Geschäftsführung tatsächlich ausüben können"
 },
 {
+"a": "FINMA-PersV 10/3",
+"b": "OR 337/2",
+"ratio": 0.936,
+"diff": [
+[
+"r",
+"m"
+],
+[
+"k",
+"K"
+],
+[
+" Vertragspartei",
+""
+],
+[
+"k",
+"d"
+],
+[
+"nn",
+"rf"
+]
+],
+"numbers": [],
+"a_text": "Als wichtiger Grund gilt namentlich jeder Umstand, bei dessen Vorhandensein der kündigenden Vertragspartei nach Treu und Glauben die Fortsetzung des Arbeitsverhältnisses nicht mehr zugemutet werden kann",
+"b_text": "Als wichtiger Grund gilt namentlich jeder Umstand, bei dessen Vorhandensein dem Kündigenden nach Treu und Glauben die Fortsetzung des Arbeitsverhältnisses nicht mehr zugemutet werden darf"
+},
+{
 "a": "FINIG 11/5",
 "b": "FinfraG 9/5",
 "ratio": 0.935,
@@ -2365,6 +2488,20 @@
 "numbers": [],
 "a_text": "Jede Person hat der FINMA Meldung zu erstatten, bevor sie direkt oder indirekt eine qualifizierte Beteiligung nach Absatz 4 an einem Finanzinstitut erwirbt oder veräussert. Diese Meldepflicht besteht auch, wenn eine qualifizierte Beteiligung so vergrössert oder verkleinert wird, dass die Schwellen von 20, 33 oder 50 Prozent des Kapitals oder der Stimmen erreicht, über- oder unterschritten werden",
 "b_text": "Jede Person hat der FINMA Meldung zu erstatten, bevor sie direkt oder indirekt eine qualifizierte Beteiligung nach Absatz 4 an einer nach schweizerischem Recht organisierten Finanzmarktinfrastruktur erwirbt oder veräussert. Diese Meldepflicht besteht auch, wenn eine qualifizierte Beteiligung so vergrössert oder verkleinert wird, dass die Schwellen von 20, 33 oder 50 Prozent des Kapitals oder der Stimmen erreicht, über- oder unterschritten werden"
+},
+{
+"a": "KAG 147/2",
+"b": "OR 60/2",
+"ratio": 0.935,
+"diff": [
+[
+"",
+" oder Genugtuung ungeachtet der vorstehenden Absätze"
+]
+],
+"numbers": [],
+"a_text": "Hat die ersatzpflichtige Person durch ihr schädigendes Verhalten eine strafbare Handlung begangen, so verjährt der Anspruch auf Schadenersatz frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils",
+"b_text": "Hat die ersatzpflichtige Person durch ihr schädigendes Verhalten eine strafbare Handlung begangen, so verjährt der Anspruch auf Schadenersatz oder Genugtuung ungeachtet der vorstehenden Absätze frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils"
 },
 {
 "a": "KKV 20/4",
@@ -2993,6 +3130,32 @@
 "b_text": "im Fall der Liquidation, des Konkurses oder des Nachlassvertrages den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang nachgehen"
 },
 {
+"a": "PfG 7/4",
+"b": "OR 686/2",
+"ratio": 0.916,
+"diff": [
+[
+"B",
+"Aktienb"
+],
+[
+"s",
+"r"
+],
+[
+"Pfandbr",
+"Akt"
+],
+[
+"fes",
+""
+]
+],
+"numbers": [],
+"a_text": "Die Eintragung in das Buch setzt einen Ausweis über den Erwerb des Pfandbriefes zu Eigentum oder die Begründung einer Nutzniessung voraus",
+"b_text": "Die Eintragung in das Aktienbuch setzt einen Ausweis über den Erwerb der Aktie zu Eigentum oder die Begründung einer Nutzniessung voraus"
+},
+{
 "a": "BankG 1b/3/b",
 "b": "FINIG 21/1",
 "ratio": 0.915,
@@ -3023,6 +3186,40 @@
 "numbers": [],
 "a_text": "Die mit der Verwaltung und der Geschäftsführung betrauten Personen müssen zudem einen guten Ruf geniessen und die für die Funktion erforderlichen fachlichen Qualifikationen aufweisen",
 "b_text": "Die mit der Verwaltung und Geschäftsführung der Finanzmarktinfrastruktur betrauten Personen müssen zudem einen guten Ruf geniessen und die für die Funktion erforderlichen fachlichen Qualifikationen aufweisen"
+},
+{
+"a": "KAG 100/2",
+"b": "OR 597/1",
+"ratio": 0.915,
+"diff": [
+[
+"",
+"r"
+],
+[
+"Ä",
+"Verä"
+],
+[
+"ü",
+"u"
+],
+[
+"en",
+""
+],
+[
+"Komp",
+"Gese"
+],
+[
+"",
+"lschaft"
+]
+],
+"numbers": [],
+"a_text": "Die Anmeldung der einzutragenden Tatsachen oder ihre Änderung müssen von allen Komplementären beim Handelsregister unterzeichnet oder schriftlich mit beglaubigten Unterschriften eingereicht werden",
+"b_text": "Die Anmeldung der einzutragenden Tatsachen oder ihrer Veränderung muss von allen Gesellschaftern beim Handelsregisteramt unterzeichnet oder schriftlich mit beglaubigten Unterschriften eingereicht werden"
 },
 {
 "a": "GwG 14/2/d",

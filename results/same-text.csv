@@ -101,6 +101,8 @@ f021c9ba8c,GwV 22a/2/b,"natürliche Personen, die direkt oder indirekt mit minde
 84ee5ae91e,KAG 138b/3,Die FINMA trifft die nötigen Anordnungen zur Schliessung des Verfahrens. Sie macht die Schliessung öffentlich bekannt
 dbe887fc38,BankG 46/1/b,"die Geschäftsbücher nicht ordnungsgemäss führt oder Geschäftsbücher, Belege und Unterlagen nicht vorschriftsgemäss aufbewahrt"
 dbe887fc38,KAG 148/1/e,"die Geschäftsbücher nicht ordnungsgemäss führt oder Geschäftsbücher, Belege und Unterlagen nicht vorschriftsgemäss aufbewahrt"
+bfc13a1eb3,BankG 13/2/b,"die Grundlagen, nach denen der Ausgabebetrag zu berechnen ist"
+bfc13a1eb3,OR 653b/2/2,"die Grundlagen, nach denen der Ausgabebetrag zu berechnen ist"
 7eb0e4032f,BankV 14g/2,"Kann eine Benachteiligung der Kundinnen und Kunden nicht ausgeschlossen werden, so ist ihnen dies offenzulegen"
 7eb0e4032f,FIDLEG 25/2,"Kann eine Benachteiligung der Kundinnen und Kunden nicht ausgeschlossen werden, so ist ihnen dies offenzulegen"
 ba3a03f800,BankV 8a/2,"Sind die Änderungen von wesentlicher Bedeutung, so ist für die Weiterführung der Tätigkeit vorgängig die Bewilligung der FINMA einzuholen"
@@ -117,6 +119,10 @@ f15a32e4af,BankV 8/2,"Personen, die eine qualifizierte Beteiligung besitzen, mü
 f15a32e4af,FinfraV 10/2,"Personen, die eine qualifizierte Beteiligung besitzen, müssen der FINMA eine Erklärung abgeben, ob sie die Beteiligung für eigene Rechnung oder treuhänderisch für Dritte halten und ob sie für diese Beteiligung Optionen oder ähnliche Rechte eingeräumt haben"
 8813a6d536,BankV 9/2,Der Geschäftsbereich und dessen geografische Ausdehnung müssen den finanziellen Möglichkeiten sowie der Verwaltungsorganisation entsprechen
 8813a6d536,FinfraV 6/2,Der Geschäftsbereich und dessen geografische Ausdehnung müssen den finanziellen Möglichkeiten sowie der Verwaltungsorganisation entsprechen
+26ce8a8ba0,BankV 34/3/a,direkt oder indirekt über die Mehrheit der Stimmen im obersten Organ verfügt
+26ce8a8ba0,OR 963/2/1,direkt oder indirekt über die Mehrheit der Stimmen im obersten Organ verfügt
+9e66f96831,BankV 34/3/b,"direkt oder indirekt über das Recht verfügt, die Mehrheit der Mitglieder des obersten Leitungs- oder Verwaltungsorgans zu bestellen oder abzuberufen"
+9e66f96831,OR 963/2/2,"direkt oder indirekt über das Recht verfügt, die Mehrheit der Mitglieder des obersten Leitungs- oder Verwaltungsorgans zu bestellen oder abzuberufen"
 0023b29973,BankV 26/2/h,Unzulässigkeit der Verrechnung von Aktiven und Passiven sowie von Aufwand und Ertrag
 0023b29973,RelV-FINMA 4/i,Unzulässigkeit der Verrechnung von Aktiven und Passiven sowie von Aufwand und Ertrag
 26588804b7,DatV-FINMA 2/2,Die Geschäftsleitung der FINMA regelt in einem Bearbeitungsreglement
@@ -180,6 +186,8 @@ d55210ced2,KKV 122b/e,"⅛ Prozent für den Teil, der 250 Millionen Franken übe
 9d92c196a9,KKV-FINMA 110,Die Prüfungen sind aufzuteilen in eine Rechnungsprüfung und eine Aufsichtsprüfung
 d1fd3665c4,FINIV-FINMA 24/2,Die FINMA kann Ausnahmen von der elektronischen Zustellung gewähren
 d1fd3665c4,KKV-FINMA 116a/2,Die FINMA kann Ausnahmen von der elektronischen Zustellung gewähren
+656ed4219b,FINMA-PersV 14/1/g,weil die andere Partei nach Treu und Glauben Ansprüche aus dem Arbeitsverhältnis geltend macht
+656ed4219b,OR 336/1/d,weil die andere Partei nach Treu und Glauben Ansprüche aus dem Arbeitsverhältnis geltend macht
 bf1aa27def,FinfraG 67/1/b,seine Dienstleistungen und Tätigkeiten ordnungsgemäss ausführen zu können
 bf1aa27def,FinfraV 70/1/b,seine Dienstleistungen und Tätigkeiten ordnungsgemäss ausführen zu können
 b8ecbc7848,GwV 6/3/a,"die Wahrung der Interessen ihrer Mitglieder oder ihrer Begünstigten in gemeinsamer Selbsthilfe bezwecken oder politische, religiöse, wissenschaftliche, künstlerische, gemeinnützige, gesellige oder ähnliche Zwecke verfolgen"
@@ -188,6 +196,9 @@ b8ecbc7848,GwV-FINMA 2/a/1,"die Wahrung der Interessen ihrer Mitglieder oder ihr
 67b4236d02,MarV-FINMA 3/2/b,von Banken der Kategorie 3 nach Anhang 3 BankV der FINMA zur Kenntnis gebracht werden
 22882739fd,HBEV-FINMA 7/3/c,von Banken der Kategorien 4 und 5 nach Anhang 3 BankV der FINMA auf Verlangen zur Kenntnis gebracht werden
 22882739fd,MarV-FINMA 3/2/c,von Banken der Kategorien 4 und 5 nach Anhang 3 BankV der FINMA auf Verlangen zur Kenntnis gebracht werden
+06542c511a,KAG 147/2,"Hat die ersatzpflichtige Person durch ihr schädigendes Verhalten eine strafbare Handlung begangen, so verjährt der Anspruch auf Schadenersatz frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils"
+06542c511a,OR 760/2,"Hat die ersatzpflichtige Person durch ihr schädigendes Verhalten eine strafbare Handlung begangen, so verjährt der Anspruch auf Schadenersatz frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils"
+06542c511a,OR 919/2,"Hat die ersatzpflichtige Person durch ihr schädigendes Verhalten eine strafbare Handlung begangen, so verjährt der Anspruch auf Schadenersatz frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils"
 6c9c5d8ae9,KKV 137/1,Bei der Rechnungsprüfung kollektiver Kapitalanlagen werden die Angaben nach den Artikeln 89 Absatz 1 Buchstaben a-h und 90 KAG geprüft
 6c9c5d8ae9,KKV-FINMA 111/1,Bei der Rechnungsprüfung kollektiver Kapitalanlagen werden die Angaben nach den Artikeln 89 Absatz 1 Buchstaben a-h und 90 KAG geprüft
 a192f99eaa,KreV-FINMA 2/a,"Wertpapierfinanzierungsgeschäfte (Securities Financing Transactions): Darlehens-, Repo- und repoähnliche Geschäfte mit Effekten"
@@ -198,5 +209,9 @@ a192f99eaa,LROV-FINMA 2/a,"Wertpapierfinanzierungsgeschäfte (Securities Financi
 8ad015320a,LROV-FINMA 2/c,Repo- und repoähnliche Geschäfte mit Effekten: Wertpapierpensionsgeschäfte (Repurchase- und Reverse-Repurchase-Agreements) und Wertpapierleihgeschäfte (Securities Lending und Borrowing)
 84c187807e,KreV-FINMA 2/d,"Derivatgeschäfte mit Margenausgleich: Derivatgeschäfte, bei denen aufgrund einer Margenvereinbarung (Margin Agreement) in regelmässigen Zeitabständen Margenzahlungen aufgrund des Netto-Marktwerts der in der Margenvereinbarung eingeschlossenen Derivatkontrakte berechnet und geleistet beziehungsweise erhalten werden, unter Vorbehalt allfälliger Schwellenwerte und Mindesttransferbeträge; ausgenommen sind Transaktionen mit einseitigen Margenvereinbarungen, bei denen die Bank nur Sicherheiten leistet, aber nicht erhält"
 84c187807e,LROV-FINMA 2/e,"Derivatgeschäfte mit Margenausgleich: Derivatgeschäfte, bei denen aufgrund einer Margenvereinbarung (Margin Agreement) in regelmässigen Zeitabständen Margenzahlungen aufgrund des Netto-Marktwerts der in der Margenvereinbarung eingeschlossenen Derivatkontrakte berechnet und geleistet beziehungsweise erhalten werden, unter Vorbehalt allfälliger Schwellenwerte und Mindesttransferbeträge; ausgenommen sind Transaktionen mit einseitigen Margenvereinbarungen, bei denen die Bank nur Sicherheiten leistet, aber nicht erhält"
+ca60dded8f,OR 3 SchlB XIII,Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes
+ca60dded8f,OR 4 SchlB 23.3.1962,Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes
+ca60dded8f,OR 8 SchlB X,Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes
+ca60dded8f,PfG 52/1,Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes
 829a65a249,OffV-FINMA 2/1/c,Finanzgruppen und Finanzkonglomerate nach Artikel 3c Absätze 1 und 2 BankG
 829a65a249,RelV-FINMA 1/1/c,Finanzgruppen und Finanzkonglomerate nach Artikel 3c Absätze 1 und 2 BankG

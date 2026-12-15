@@ -135,6 +135,11 @@ def Status.fault : Status → RefFault
   | .notYetInForce => .notYetInForce
   | _ => .repealed
 
+/-- The fault of citing a subdivision an article does not have: its repeal, if the article is
+repealed (a repealed article keeps no subdivisions), else that it has none such. -/
+def Article.missingSub (a : Article) : RefFault :=
+  if a.status == .inForce then .noSubdivision else a.status.fault
+
 /-- Check a reference at the position it carries. `none`: it resolves to a
 provision in force. -/
 def Ref.check (x : Act) (r : Ref) : Option RefFault :=
@@ -144,13 +149,13 @@ def Ref.check (x : Act) (r : Ref) : Option RefFault :=
     if a.id != r.art then some .noArticle
     else match r.subIdx with
       | none =>
-        if r.path != "" then some .noSubdivision
+        if r.path != "" then some a.missingSub
         else if a.status == .inForce then none else some a.status.fault
       | some i =>
         match nth a.subs i with
-        | none => some .noSubdivision
+        | none => some a.missingSub
         | some s =>
-          if s.1 != r.path then some .noSubdivision
+          if s.1 != r.path then some a.missingSub
           else if a.status == .inForce && s.2 == .inForce then none
           else some (if a.status == .inForce then s.2.fault else a.status.fault)
 

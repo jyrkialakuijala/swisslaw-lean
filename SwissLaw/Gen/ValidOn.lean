@@ -13,7 +13,7 @@ namespace SwissLaw.Gen.ValidOn
 open SwissLaw
 
 /-- The acts, in the order of tools/acts.json, then those the steps ahead bring. -/
-def acts : List String := ["BV", "FINMAG", "BankG", "BankV", "ERV", "LiqV", "GwG", "GwV", "GwV-FINMA", "FINIG", "FIDLEG", "FIDLEV", "KAG", "FinfraG", "FinfraV", "KKV", "KKV-FINMA", "FINIV", "FINIV-FINMA", "RelV-FINMA", "ABV-FINMA", "FinfraV-FINMA", "FINMAG-V", "FINMA-GebV", "FINMA-PV", "AOV", "FINMA-PersV", "OffV-FINMA", "HBEV-FINMA", "LROV-FINMA", "KreV-FINMA", "MarV-FINMA", "InsV-FINMA", "APV-FINMA", "DatV-FINMA", "PDV-FINMA", "AVO-FINMA", "PfG", "PfV", "BEG", "StGB", "MWSTG", "MWSTV", "SaldoV-ESTV", "RVV-FINMA", "LiqV-FINMA"]
+def acts : List String := ["BV", "FINMAG", "BankG", "BankV", "ERV", "LiqV", "GwG", "GwV", "GwV-FINMA", "FINIG", "FIDLEG", "FIDLEV", "KAG", "FinfraG", "FinfraV", "KKV", "KKV-FINMA", "FINIV", "FINIV-FINMA", "RelV-FINMA", "ABV-FINMA", "FinfraV-FINMA", "FINMAG-V", "FINMA-GebV", "FINMA-PV", "AOV", "FINMA-PersV", "OffV-FINMA", "HBEV-FINMA", "LROV-FINMA", "KreV-FINMA", "MarV-FINMA", "InsV-FINMA", "APV-FINMA", "DatV-FINMA", "PDV-FINMA", "AVO-FINMA", "PfG", "PfV", "BEG", "StGB", "MWSTG", "MWSTV", "SaldoV-ESTV", "OR", "RVV-FINMA", "LiqV-FINMA"]
 
 /-- The dates of applicability of every consolidated version Fedlex lists. -/
 def fedlexVersions : String → List Date
@@ -61,6 +61,7 @@ def fedlexVersions : String → List Date
   | "MWSTG" => [⟨2010, 1, 1⟩, ⟨2011, 1, 1⟩, ⟨2011, 4, 1⟩, ⟨2011, 6, 1⟩, ⟨2012, 1, 1⟩, ⟨2012, 10, 1⟩, ⟨2013, 1, 1⟩, ⟨2013, 2, 1⟩, ⟨2013, 3, 1⟩, ⟨2013, 3, 12⟩, ⟨2014, 1, 1⟩, ⟨2016, 1, 1⟩, ⟨2016, 5, 10⟩, ⟨2016, 7, 1⟩, ⟨2017, 5, 1⟩, ⟨2018, 1, 1⟩, ⟨2019, 1, 1⟩, ⟨2020, 1, 1⟩, ⟨2022, 1, 1⟩, ⟨2023, 1, 1⟩, ⟨2023, 9, 1⟩, ⟨2024, 1, 1⟩, ⟨2025, 1, 1⟩, ⟨2025, 2, 27⟩, ⟨2025, 3, 31⟩]
   | "MWSTV" => [⟨2010, 1, 1⟩, ⟨2010, 7, 1⟩, ⟨2012, 1, 1⟩, ⟨2014, 1, 1⟩, ⟨2015, 1, 1⟩, ⟨2016, 1, 1⟩, ⟨2017, 5, 1⟩, ⟨2017, 12, 12⟩, ⟨2018, 1, 1⟩, ⟨2018, 1, 30⟩, ⟨2019, 1, 1⟩, ⟨2019, 4, 1⟩, ⟨2020, 6, 22⟩, ⟨2021, 1, 19⟩, ⟨2021, 1, 28⟩, ⟨2021, 2, 1⟩, ⟨2021, 3, 1⟩, ⟨2022, 1, 1⟩, ⟨2022, 7, 1⟩, ⟨2023, 1, 1⟩, ⟨2023, 9, 1⟩, ⟨2024, 1, 1⟩, ⟨2024, 7, 1⟩, ⟨2025, 1, 1⟩, ⟨2026, 10, 28⟩, ⟨2027, 1, 1⟩]
   | "SaldoV-ESTV" => [⟨2025, 1, 1⟩]
+  | "OR" => [⟨1912, 1, 1⟩, ⟨1937, 7, 1⟩, ⟨1942, 7, 1⟩, ⟨1942, 7, 9⟩, ⟨1945, 3, 1⟩, ⟨1947, 1, 1⟩, ⟨1949, 10, 20⟩, ⟨1950, 1, 1⟩, ⟨1953, 1, 1⟩, ⟨1957, 1, 1⟩, ⟨1958, 7, 1⟩, ⟨1963, 1, 1⟩, ⟨1965, 4, 15⟩, ⟨1965, 7, 1⟩, ⟨1966, 2, 1⟩, ⟨1970, 12, 19⟩, ⟨1972, 1, 1⟩, ⟨1972, 7, 1⟩, ⟨1973, 2, 15⟩, ⟨1976, 7, 1⟩, ⟨1977, 1, 1⟩, ⟨1983, 1, 1⟩, ⟨1983, 4, 1⟩, ⟨1984, 1, 1⟩, ⟨1984, 7, 1⟩, ⟨1985, 1, 1⟩, ⟨1985, 6, 1⟩, ⟨1986, 10, 20⟩, ⟨1988, 1, 1⟩, ⟨1988, 4, 1⟩, ⟨1989, 1, 1⟩, ⟨1990, 7, 1⟩, ⟨1991, 1, 1⟩, ⟨1991, 7, 1⟩, ⟨1992, 7, 1⟩, ⟨1993, 7, 1⟩, ⟨1994, 1, 1⟩, ⟨1994, 5, 1⟩, ⟨1995, 1, 1⟩, ⟨1996, 1, 1⟩, ⟨1996, 7, 1⟩, ⟨1996, 10, 1⟩, ⟨1997, 1, 1⟩, ⟨1999, 5, 1⟩, ⟨2000, 1, 1⟩, ⟨2000, 4, 1⟩, ⟨2000, 5, 1⟩, ⟨2001, 1, 1⟩, ⟨2001, 5, 1⟩, ⟨2001, 6, 1⟩, ⟨2002, 6, 1⟩, ⟨2002, 7, 1⟩, ⟨2003, 1, 1⟩, ⟨2003, 4, 1⟩, ⟨2003, 6, 1⟩, ⟨2004, 1, 1⟩, ⟨2004, 5, 1⟩, ⟨2004, 7, 1⟩, ⟨2005, 1, 1⟩, ⟨2005, 6, 1⟩, ⟨2005, 7, 1⟩, ⟨2005, 12, 1⟩, ⟨2006, 1, 1⟩, ⟨2006, 4, 1⟩, ⟨2007, 1, 1⟩, ⟨2007, 5, 1⟩, ⟨2008, 1, 1⟩, ⟨2008, 8, 1⟩, ⟨2009, 10, 1⟩, ⟨2010, 1, 1⟩, ⟨2011, 1, 1⟩, ⟨2012, 1, 1⟩, ⟨2012, 3, 1⟩, ⟨2012, 10, 1⟩, ⟨2013, 1, 1⟩, ⟨2013, 5, 28⟩, ⟨2014, 1, 1⟩, ⟨2014, 7, 1⟩, ⟨2015, 7, 1⟩, ⟨2016, 1, 1⟩, ⟨2016, 7, 1⟩, ⟨2017, 1, 1⟩, ⟨2017, 4, 1⟩, ⟨2019, 11, 1⟩, ⟨2020, 1, 1⟩, ⟨2020, 4, 1⟩, ⟨2021, 1, 1⟩, ⟨2021, 2, 1⟩, ⟨2021, 5, 1⟩, ⟨2021, 7, 1⟩, ⟨2022, 1, 1⟩, ⟨2023, 1, 1⟩, ⟨2023, 2, 9⟩, ⟨2023, 9, 1⟩, ⟨2024, 1, 1⟩, ⟨2025, 1, 1⟩, ⟨2025, 7, 8⟩, ⟨2025, 10, 1⟩, ⟨2026, 1, 1⟩, ⟨2026, 10, 1⟩, ⟨2027, 7, 1⟩, ⟨2029, 1, 1⟩]
   | "RVV-FINMA" => [⟨2027, 1, 1⟩]
   | "LiqV-FINMA" => [⟨2027, 1, 1⟩]
   | _ => []
@@ -118,6 +119,7 @@ def modelled : String → List (Date × Date)
   | "MWSTG" => [(⟨2025, 3, 31⟩, ⟨2025, 3, 31⟩)]
   | "MWSTV" => [(⟨2026, 10, 28⟩, ⟨2026, 10, 28⟩), (⟨2027, 1, 1⟩, ⟨2027, 1, 1⟩)]
   | "SaldoV-ESTV" => [(⟨2025, 1, 1⟩, ⟨2025, 1, 1⟩)]
+  | "OR" => [(⟨2026, 10, 1⟩, ⟨2026, 10, 1⟩), (⟨2027, 7, 1⟩, ⟨2027, 7, 1⟩), (⟨2029, 1, 1⟩, ⟨2029, 1, 1⟩)]
   | "RVV-FINMA" => [(⟨2027, 1, 1⟩, ⟨2027, 1, 1⟩)]
   | "LiqV-FINMA" => [(⟨2027, 1, 1⟩, ⟨2027, 1, 1⟩)]
   | _ => []
@@ -143,8 +145,10 @@ theorem stale_when_asked : staleOn asked = [] := by decide +kernel
 theorem steps_agree :
     (acts.filter (fun a => (modelled a).any (·.1 == ⟨2027, 1, 1⟩))).all
       (fun a => modelledOn a ⟨2027, 1, 1⟩ == versionOn a ⟨2027, 1, 1⟩) = true ∧
+    (acts.filter (fun a => (modelled a).any (·.1 == ⟨2027, 7, 1⟩))).all
+      (fun a => modelledOn a ⟨2027, 7, 1⟩ == versionOn a ⟨2027, 7, 1⟩) = true ∧
     (acts.filter (fun a => (modelled a).any (·.1 == ⟨2029, 1, 1⟩))).all
       (fun a => modelledOn a ⟨2029, 1, 1⟩ == versionOn a ⟨2029, 1, 1⟩) = true := by
-  refine ⟨?_, ?_⟩ <;> decide +kernel
+  refine ⟨?_, ?_, ?_⟩ <;> decide +kernel
 
 end SwissLaw.Gen.ValidOn

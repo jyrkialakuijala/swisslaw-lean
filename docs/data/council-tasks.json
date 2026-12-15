@@ -1246,5 +1246,237 @@
 "namedBy": "",
 "wholeAct": "",
 "sentence": "Der Bundesrat erlässt die Vollzugsvorschriften."
+},
+{
+"act": "OR",
+"site": "59a/3",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat umschreibt die Sicherheitsvorkehrungen im Sinne von Absatz 2."
+},
+{
+"act": "OR",
+"site": "253a/3",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt die Ausführungsvorschriften."
+},
+{
+"act": "OR",
+"site": "331d/7",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat bestimmt: die zulässigen Verpfändungszwecke und den Begriff «Wohneigentum zum eigenen Bedarf»;"
+},
+{
+"act": "OR",
+"site": "331e/7",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat regelt die Einzelheiten."
+},
+{
+"act": "OR",
+"site": "331f/2",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat legt die Voraussetzungen fest, unter denen die Einschränkungen nach Absatz 1 zulässig sind, und bestimmt deren Umfang."
+},
+{
+"act": "OR",
+"site": "406c/2",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt die Ausführungsvorschriften und regelt namentlich: die Voraussetzungen und die Dauer der Bewilligung;"
+},
+{
+"act": "OR",
+"site": "621/2",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat legt die zulässigen Währungen fest."
+},
+{
+"act": "OR",
+"site": "941/2",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat regelt die Erhebung der Gebühren im Einzelnen, insbesondere: die Bemessungsgrundlage der Gebühren;"
+},
+{
+"act": "OR",
+"site": "943",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt Vorschriften über:"
+},
+{
+"act": "OR",
+"site": "943/1",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt Vorschriften über: die Führung des Handelsregisters und die Oberaufsicht;"
+},
+{
+"act": "OR",
+"site": "943/2",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt Vorschriften über: die Anmeldung, Eintragung, Änderung, Löschung und Wiedereintragung;"
+},
+{
+"act": "OR",
+"site": "943/3",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt Vorschriften über: den Inhalt der Einträge;"
+},
+{
+"act": "OR",
+"site": "943/4",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt Vorschriften über: die Belege und deren Prüfung;"
+},
+{
+"act": "OR",
+"site": "943/5",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt Vorschriften über: die Öffentlichkeit und Wirksamkeit;"
+},
+{
+"act": "OR",
+"site": "943/6",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt Vorschriften über: die Organisation des Schweizerischen Handelsamtsblatts und dessen Veröffentlichung;"
+},
+{
+"act": "OR",
+"site": "943/7",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt Vorschriften über: die Zusammenarbeit und Auskunftspflicht;"
+},
+{
+"act": "OR",
+"site": "943/8",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt Vorschriften über: die Verwendung der AHV-Versichertennummer sowie der Personennummer;"
+},
+{
+"act": "OR",
+"site": "943/9",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt Vorschriften über: die zentralen Datenbanken über die Rechtseinheiten und über die Personen;"
+},
+{
+"act": "OR",
+"site": "943/10",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt Vorschriften über: die Modalitäten der elektronischen Übermittlung;"
+},
+{
+"act": "OR",
+"site": "943/11",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt Vorschriften über: die Verfahren."
+},
+{
+"act": "OR",
+"site": "944/2",
+"kind": "power",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat kann Vorschriften darüber erlassen, in welchem Umfange nationale und territoriale Bezeichnungen bei der Bildung von Firmen verwendet werden dürfen."
+},
+{
+"act": "OR",
+"site": "950/2",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat legt fest, welche Abkürzungen der Rechtsformen zulässig sind."
+},
+{
+"act": "OR",
+"site": "958f/4",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt die Vorschriften über die zu führenden Geschäftsbücher, die Grundsätze zu deren Führung und Aufbewahrung sowie über die verwendbaren Informationsträger."
+},
+{
+"act": "OR",
+"site": "962a/5",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat bezeichnet die anerkannten Standards."
+},
+{
+"act": "OR",
+"site": "964g/3",
+"kind": "power",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat kann Vorschriften zur Struktur der im Bericht verlangten Daten erlassen."
+},
+{
+"act": "OR",
+"site": "964i",
+"kind": "power",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat kann im Rahmen eines international abgestimmten Vorgehens festlegen, dass die Verpflichtungen nach den Artikeln 964d–964h auch auf Unternehmen Anwendung finden, die mit Rohstoffen handeln."
+},
+{
+"act": "OR",
+"site": "964j/2",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat legt jährliche Einfuhrmengen von Mineralien und Metallen fest, bis zu denen ein Unternehmen von der Sorgfalts- und Berichterstattungspflicht befreit ist."
+},
+{
+"act": "OR",
+"site": "964k/4",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt die näheren Vorschriften;"
+},
+{
+"act": "OR",
+"site": "1169",
+"kind": "task",
+"namedBy": "",
+"wholeAct": "",
+"sentence": "Der Bundesrat erlässt die Vorschriften über die Einberufung der Gläubigerversammlung, die Mitteilung der Tagesordnung, die Ausweise zur Teilnahme an der Gläubigerversammlung, die Leitung der Versammlung, die Beurkundung und die Mitteilung der Beschlüsse."
 }
 ]

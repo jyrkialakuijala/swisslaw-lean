@@ -101,3 +101,15 @@ MWSTV,ITA,76,,"status notYetInForce in DEU, repealed in ITA"
 MWSTV,ITA,127,1/e,subdivision missing in ITA
 MWSTV,ITA,127,1/f,subdivision missing in ITA
 MWSTV,ITA,127,1/ef,subdivision only in ITA
+OR,FRA,1033,2/1,subdivision missing in FRA
+OR,FRA,1033,2/2,subdivision missing in FRA
+OR,FRA,1033,2/3,subdivision missing in FRA
+OR,FRA,1033,3,subdivision only in FRA
+OR,ITA,644,2,subdivision missing in ITA
+OR,ITA,1033,2/1,subdivision missing in ITA
+OR,ITA,1033,2/2,subdivision missing in ITA
+OR,ITA,1033,2/3,subdivision missing in ITA
+OR,ITA,1033,3,subdivision only in ITA
+OR,ITA,7 SchlB XXVI,,"status repealed in DEU, inForce in ITA"
+OR,ITA,1 SchlB 23.3.1962,,"status repealed in DEU, inForce in ITA"
+OR,ITA,2 SchlB 23.3.1962,,"status repealed in DEU, inForce in ITA"

@@ -100,6 +100,16 @@
   "xmlSha256": "b2d75081ff38b1e54e97c33918a1d328761e59463cd5d2b97e740c1b216c57e3"
  },
  {
+  "abbrev": "OR",
+  "sr": "220",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377",
+  "version": "2027-07-01",
+  "language": "de",
+  "file": "SR-220-OR-de-20270701.txt",
+  "sha256": "4db4c8c4851cd01a8efc9e12ad6b1a3118daeeed95c429e4959f2c5b3c1ca98c",
+  "xmlSha256": "7bcd5e65bd539a3cfac3846e476a428e085e6b686428924662868f84d5345fdc"
+ },
+ {
   "abbrev": "BV",
   "sr": "101",
   "eli": "https://fedlex.data.admin.ch/eli/cc/1999/404",
@@ -151,6 +161,22 @@
    {
     "file": "FinfraG@2023-01-01.xml",
     "sha256": "53e15a53f9e2dac64187aa597b580ea7ec3072ebc2f47de7c5a37164a246ac09"
+   }
+  ]
+ },
+ {
+  "abbrev": "OR",
+  "sr": "220",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377",
+  "version": "2029-01-01",
+  "language": "de",
+  "file": "SR-220-OR-de-20290101.txt",
+  "sha256": "4d9c76ea1107b5dd3951eaead2008250ac1742dfdf2e06afdc76e06b17e3d846",
+  "xmlSha256": "7754e7abdc81c0783c3ec9f6891a7b05f8d007d9c3ef7b882db726206ae2693e",
+  "builtFrom": [
+   {
+    "file": "OR@2027-07-01.xml",
+    "sha256": "7bcd5e65bd539a3cfac3846e476a428e085e6b686428924662868f84d5345fdc"
    }
   ]
  }

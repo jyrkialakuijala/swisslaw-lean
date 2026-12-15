@@ -414,5 +414,83 @@
 "languages": "it",
 "inserted": false,
 "note": "Die Berichtigung vom 30. Jan. 2018 betrifft nur den italienischen Text (AS 2018 521)."
+},
+{
+"act": "OR",
+"art": "328",
+"path": "2",
+"corrected": "",
+"published": "",
+"as": "",
+"by": "RedK BVers",
+"basis": "Art. 33 GVG",
+"languages": "all",
+"inserted": false,
+"note": "Berichtigt von der Redaktionskommission der BVers (Art. 33 GVG – AS 1974 1051)."
+},
+{
+"act": "OR",
+"art": "336c",
+"path": "1/a",
+"corrected": "",
+"published": "",
+"as": "",
+"by": "RedK BVers",
+"basis": "Art. 33 GVG",
+"languages": "all",
+"inserted": false,
+"note": "Berichtigt von der Redaktionskommission der BVers (Art. 33 GVG – AS 1974 1051)."
+},
+{
+"act": "OR",
+"art": "685d",
+"path": "3",
+"corrected": "",
+"published": "",
+"as": "",
+"by": "RedK BVers",
+"basis": "Art. 33 GVG",
+"languages": "all",
+"inserted": false,
+"note": "Berichtigt von der Redaktionskommission der BVers (Art. 33 GVG – AS 1974 1051)."
+},
+{
+"act": "OR",
+"art": "716a",
+"path": "1/6",
+"corrected": "",
+"published": "",
+"as": "",
+"by": "RedK BVers",
+"basis": "Art. 33 GVG",
+"languages": "all",
+"inserted": false,
+"note": "Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051]."
+},
+{
+"act": "OR",
+"art": "907",
+"path": "",
+"corrected": "",
+"published": "",
+"as": "",
+"by": "RedK BVers",
+"basis": "Art. 58 Abs. 1 ParlG",
+"languages": "all",
+"inserted": false,
+"note": "Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10)."
+},
+{
+"act": "OR",
+"art": "907",
+"path": "",
+"corrected": "",
+"published": "",
+"as": "",
+"by": "RedK BVers",
+"basis": "Art. 58 Abs. 1 ParlG",
+"languages": "all",
+"inserted": false,
+"note": "Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10)."
 }
 ]

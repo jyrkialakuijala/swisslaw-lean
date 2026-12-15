@@ -438,5 +438,15 @@
   "file": "SR-641.202.62-SaldoV-ESTV-de-20250101.txt",
   "sha256": "e8633ed7dad032f9c4f1aa3696050b1e291da1954e9a5ab1f5577a0c0bca22b6",
   "xmlSha256": "70d16b63dca7092207dc2ff8c8fbaa82a5b4bd7675e539c8f5db4f7bd002e45d"
+ },
+ {
+  "abbrev": "OR",
+  "sr": "220",
+  "eli": "https://fedlex.data.admin.ch/eli/cc/27/317_321_377",
+  "version": "2026-10-01",
+  "language": "de",
+  "file": "SR-220-OR-de-20261001.txt",
+  "sha256": "40f450c43d24ff414449f7ecd6f7c5e2cf696a30fcaca54f08281127fe491bda",
+  "xmlSha256": "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94"
  }
 ]

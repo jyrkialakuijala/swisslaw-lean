@@ -30,7 +30,7 @@ To the Federal Chancellery, which publishes the XML on Fedlex: the official PDF 
 - **SR 958.11 FinfraV, Art. 98 Abs. 2** (version of 2025-01-01): FinfraV Art. 98 Abs. 2 (from 2027-01-01 and in force): «Portfolio-kompression» keeps a hyphen inside the word «Portfoliokompression»; the official PDF has the hyphen only at the end of a line, where it reads as the print's own hyphenation, so the XML probably took it over. [`FinfraV-98/2-DE-hyphen-Portfoliokompression`]
 - **SR 958.11 FinfraV, Anhang 2** (version of 2025-01-01): FinfraV Anhang 2 (from 2027-01-01 and in force): «Clearing-mitglieds» keeps a hyphen inside the word «Clearingmitglieds»; the official PDF writes the word whole, so the hyphen came in with the XML. [`FinfraV-Anhang2-DE-hyphen-Clearingmitglieds`]
 
-## Bundesversammlung (24)
+## Bundesversammlung (27)
 
 To the drafting committee of the Federal Assembly (acts of Parliament).
 
@@ -48,6 +48,8 @@ To the drafting committee of the Federal Assembly (acts of Parliament).
 - **SR 641.20 MWSTG, Art. 45a** (version of 2025-03-31): MWSTG Art. 45a (in force): «Inland-steuer» keeps a hyphen inside the word «Inlandsteuer»; not compared with the PDF. [`MWSTG-45a-DE-hyphen-Inlandsteuer`]
 - **SR 641.20 MWSTG, Art. 105** (version of 2025-03-31): The Italian version of Art. 105 is structured differently from the German one: 1/d missing; 1/e missing; 1/de only. [`MWSTG-105-ITA-structure`]
 - **SR 951.31 KAG, Art. 118** (version of 2026-10-01): Art. 118: the German version cites «Art. 126», the French version «art. 125». [`KAG-118-FRA-citation-126-125`]
+- **SR 952.0 BankG, Art. 12 Abs. 3 Bst. a** (version of 2026-10-01): «Artikel 651 Absätze 1 und 2» cites Art. 651 Abs. 1 OR: the provision cited is repealed. [`BankG-12/3/a-to-OR-651-1`]
+- **SR 952.0 BankG, Art. 39** (version of 2026-10-01): «Art. 752–760» cites Art. 752 OR: the provision cited is repealed. [`BankG-39-to-OR-752-`]
 - **SR 954.1 FINIG, Art. 32** (version of 2026-10-01): FINIG Art. 32 (in force) writes «SICAV» («… 23. Juni 2006 (KAG) verwaltet oder die Administration einer SICAV nach Artikel 13 Absatz 2 Buchstabe b KAG wahrnimmt.»), which the act introduces only in Art. 34 Bst. b; Art. 32 was amended in 2024 (AS 2024 53). [`FINIG-32-DE-abbreviation-SICAV`]
 - **SR 954.1 FINIG, Art. 75 Abs. 4 Bst. e** (version of 2026-10-01): «Artikel 4, 5 und 15 Absatz 2 Buchstabe a» cites Art. 15 Abs. 2 Bst. a FINMAG: the provision cited is repealed. [`FINIG-75/4/e-to-FINMAG-15-2/a`]
 - **SR 954.1 FINIG, Art. 75 Abs. 5** (version of 2026-10-01): «Artikel 15 Absatz 2 Buchstabe a» cites Art. 15 Abs. 2 Bst. a FINMAG: the provision cited is repealed. [`FINIG-75/5-to-FINMAG-15-2/a`]
@@ -57,21 +59,28 @@ To the drafting committee of the Federal Assembly (acts of Parliament).
 - **SR 956.1 FINMAG, Art. 59 Abs. 1** (version of 2025-04-01): «Artikel 58 Absatz 1»: the article has no such subdivision. [`FINMAG-59/1-ref`]
 - **SR 956.1 FINMAG, Art. 61 Abs. 2** (version of 2025-04-01): «Artikel 4, 7, 8, 9 Absatz 1 Buchstaben a–e und g–j sowie Absätze 2–5, Art. 10–14, 17–20, 21 Absätze 3 und 4, 53–55, 58 Absatz 2 zweiter Satz, 59 Absätze 2–4»: the article has no such subdivision. [`FINMAG-61/2-ref`]
 - **SR 957.1 BEG, Art. 3 Abs. 1bis** (version of 2026-10-01): BEG Art. 3 Abs. 1bis (in force): «Finanzin-strument» keeps a hyphen inside the word «Finanzinstrument»; the official PDF prints it so. [`BEG-3/1bis-DE-hyphen-Finanzinstrument`]
+- **SR 957.1 BEG, Art. 8a** (version of 2026-10-01): «Artikel 697j Absatz 5» cites Art. 697j Abs. 5 OR: the provision cited is repealed. [`BEG-8a-to-OR-697j-5`]
 - **SR 958.1 FinfraG, Art. 154 Abs. 4** (version of 2024-02-01): Art. 154 Abs. 4 says only «Mit Busse», with no maximum amount; Art. 106 Abs. 1 StGB supplies 10 000 CHF. [`FinfraG-154-busse`]
 
-## Bundesrat (32)
+## Bundesrat (38)
 
 To the Federal Chancellery for the Federal Council (its ordinances).
 
 - **SR 211.423.41 PfV, Art. 11** (version of 2025-01-01): The Italian version of Art. 11 is structured differently from the German one: 1/a/10 missing. [`PfV-11-ITA-structure`]
+- **SR 220 OR, Art. 3 SchlB 12.12.2014** (version of 2026-10-01): «Artikeln 697i und 697j»: the provision cited is repealed; «Art. 697m Abs. 3»: the provision cited is repealed. [`OR-3 SchlB 12.12.2014-ref`]
+- **SR 220 OR, Art. 3 SchlB 23.3.1962** (version of 2026-10-01): «Artikel 226f, 226g, 226h, 226i und 226k»: the provision cited is repealed; «Artikel 226k»: the provision cited is repealed; «Artikels 227b»: the provision cited is repealed. [`OR-3 SchlB 23.3.1962-ref`]
+- **SR 220 OR, Art. 327b Abs. 2** (version of 2026-10-01): OR Art. 327b Abs. 2 (in force): «Mass-gabe» keeps a hyphen inside the word «Massgabe»; not compared with the PDF. [`OR-327b/2-DE-hyphen-Massgabe`]
+- **SR 220 OR, Art. 644** (version of 2026-10-01): The Italian version of Art. 644 is structured differently from the German one: 2 missing. [`OR-644-ITA-structure`]
+- **SR 220 OR, Art. 1033** (version of 2026-10-01): The French version of Art. 1033 is structured differently from the German one: 2/1 missing; 2/2 missing; 2/3 missing; 3 only. [`OR-1033-FRA-structure`]
+- **SR 220 OR, Art. 1033** (version of 2026-10-01): The Italian version of Art. 1033 is structured differently from the German one: 2/1 missing; 2/2 missing; 2/3 missing; 3 only. [`OR-1033-ITA-structure`]
 - **SR 641.201 MWSTV, Art. 127** (version of 2026-10-28): The Italian version of Art. 127 is structured differently from the German one: 1/e missing; 1/f missing; 1/ef only. [`MWSTV-127-ITA-structure`]
 - **SR 641.201 MWSTV, Art. 167 Abs. 1** (version of 2026-10-28): «Artikel 76»: the provision cited is not yet in force. [`MWSTV-167/1-ref`]
 - **SR 641.201 MWSTV, Art. 167 Abs. 2** (version of 2026-10-28): «Artikel 76»: the provision cited is not yet in force. [`MWSTV-167/2-ref`]
 - **SR 950.11 FIDLEV, Art. 76** (version of 2022-01-01): The Italian version of Art. 76 is structured differently from the German one: c missing. [`FIDLEV-76-ITA-structure`]
 - **SR 950.11 FIDLEV, Art. 86** (version of 2022-01-01): The Italian version of Art. 86 is structured differently from the German one: 2 missing. [`FIDLEV-86-ITA-structure`]
 - **SR 950.11 FIDLEV, Art. 105 Abs. 4** (version of 2022-01-01): Art. 105 Abs. 4 and 106 Abs. 4 cite KAG Art. 24 Abs. 2 in a version no longer in force; Abs. 3 keeps the old provisions applicable, so the citation is intended. [`FIDLEV-105-KAG24`]
-- **SR 950.11 FIDLEV, Art. 105 Abs. 4** (version of 2022-01-01): «Artikel 24 Absatz 2 und Artikel 120 Absatz 4» cites Art. 24 Abs. 2 KAG: the article has no such subdivision. [`FIDLEV-105/4-to-KAG-24-2`]
-- **SR 950.11 FIDLEV, Art. 106 Abs. 4** (version of 2022-01-01): «Artikel 24 Absatz 2 und Artikel 120 Absatz 4» cites Art. 24 Abs. 2 KAG: the article has no such subdivision. [`FIDLEV-106/4-to-KAG-24-2`]
+- **SR 950.11 FIDLEV, Art. 105 Abs. 4** (version of 2022-01-01): «Artikel 24 Absatz 2 und Artikel 120 Absatz 4» cites Art. 24 Abs. 2 KAG: the provision cited is repealed. [`FIDLEV-105/4-to-KAG-24-2`]
+- **SR 950.11 FIDLEV, Art. 106 Abs. 4** (version of 2022-01-01): «Artikel 24 Absatz 2 und Artikel 120 Absatz 4» cites Art. 24 Abs. 2 KAG: the provision cited is repealed. [`FIDLEV-106/4-to-KAG-24-2`]
 - **SR 951.311 KKV, Art. 36:basis** (version of 2025-11-25): «(Art. 26 Abs. 3 Bst. b KAG)» cites Art. 26 Abs. 3 Bst. b KAG: the article has no such subdivision. [`KKV-36-basis-to-KAG-26-3/b`]
 - **SR 951.311 KKV, Art. 40:basis** (version of 2025-11-25): «(Art. 26 Abs. 3 Bst. k und 78 Abs. 3 KAG)» cites Art. 26 Abs. 3 Bst. k KAG: the article has no such subdivision. [`KKV-40-basis-to-KAG-26-3/k`]
 - **SR 951.311 KKV, Art. 85:basis** (version of 2025-11-25): «(Art. 75 KAG)» cites Art. 75 KAG: the provision cited is repealed. [`KKV-85-basis-to-KAG-75-`]
@@ -100,7 +109,7 @@ To the Federal Chancellery for the Federal Council (its ordinances).
 
 To FINMA (its ordinances).
 
-- **SR 951.312 KKV-FINMA, Ingress** (version of 2021-01-01): «Artikel 55 Absatz 3, 56 Absatz 3, 71 Absatz 2, 91 und 128 Absatz 2» cites Art. 128 Abs. 2 KAG: the article has no such subdivision. [`KKV-FINMA-Ingress-to-KAG-128-2`]
+- **SR 951.312 KKV-FINMA, Ingress** (version of 2021-01-01): «Artikel 55 Absatz 3, 56 Absatz 3, 71 Absatz 2, 91 und 128 Absatz 2» cites Art. 128 Abs. 2 KAG: the provision cited is repealed. [`KKV-FINMA-Ingress-to-KAG-128-2`]
 - **SR 952.022.2 OffV-FINMA, Anhang 2** (version of 2026-09-24): «Anhang 2 Ziffern 1.1.1 und 2.1.12» cites Anhang 2 Ziff. 2.1.12 LiqV: the annex has no such point. [`OffV-FINMA-Anhang2-to-LiqV-Anhang2-2.1.12`]
 - **SR 952.022.2 OffV-FINMA, Anhang 2** (version of 2026-09-24): OffV-FINMA Anhang 2 (in force): «Sicherheiten-swaps» keeps a hyphen inside the word «Sicherheitenswaps»; the form could not be located in the text of the official PDF. [`OffV-FINMA-Anhang2-DE-hyphen-Sicherheitenswaps`]
 - **SR 952.022.2 OffV-FINMA, Anhang 2** (version of 2026-09-24): OffV-FINMA Anhang 2 (in force): «Spar-gelder» keeps a hyphen inside the word «Spargelder»; the official PDF prints it so. [`OffV-FINMA-Anhang2-DE-hyphen-Spargelder`]

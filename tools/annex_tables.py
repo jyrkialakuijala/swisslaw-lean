@@ -36,7 +36,7 @@ TABLES = [("outflows", "Anhang 2", "the outflow rates (Art. 16 Abs. 3)"),
 def versions():
     """[(suffix of the Lean names, XML, generated module, date)]: in force, then each step that changes the LiqV."""
     return [("", g.CACHE / "LiqV.xml", "SwissLaw.Gen.LiqV", "")] + \
-        [(s["date"][:4], p, steps.module("LiqV", s), s["date"]) for s, p in steps.ahead("LiqV")]
+        [(steps.key(s), p, steps.module("LiqV", s), s["date"]) for s, p in steps.ahead("LiqV")]
 
 
 NUMBER = re.compile(r"^(\d{1,3})(?:,(\d{1,2}))?$")

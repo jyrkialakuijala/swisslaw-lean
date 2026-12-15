@@ -34,6 +34,8 @@ EXTERNAL = re.compile(r"^\s*(?:"
                       r"|(?:des|der)\s+(?:Bundesgesetzes|Verordnung|Gesetzes)\b(?!\s*\))"
                       r")")
 ARTICLE = re.compile(r"^Art\.\s+(" + NUM + r")\b")
+MONTHS = {m: i for i, m in enumerate("Januar Februar März April Mai Juni Juli August September Oktober November "
+                                     "Dezember".split(), 1)}
 
 
 def text_file(ab):
@@ -44,11 +46,25 @@ def text_file(ab):
 
 def witness(path):
     """{citing article: set of cited article numbers}, internal only."""
-    out, art = {}, None
+    out, art, block, seen = {}, None, "", set()
     for line in path.read_text(encoding="utf-8").splitlines():
+        # The OR's blocks of final provisions number their articles afresh: an article under
+        # «Schlussbestimmungen der Änderung vom 23. März 1962» is «3 SchlB 23.3.1962», under
+        # «Schlussbestimmungen zum XXVI. Titel» «2 SchlB XXVI» (read here on its own, not with the
+        # generator's code). Only once a number repeats: elsewhere the numbers run on.
+        h = re.match(r"(?:Schluss- und Übergangs|Schluss|Übergangs)bestimmungen? (?:des|der|zur|zum|zu)\b(.*)", line)
+        if h and not line.endswith((".", ":", ";")) and len(line) < 160:
+            d = re.search(r"(\d+)\. (\w+) (\d{4})", h.group(1))
+            t = re.search(r"\b([IVXL]+)\b", h.group(1))
+            month = MONTHS.get(d.group(2)) if d else None
+            block = f"SchlB {int(d.group(1))}.{month}.{d.group(3)}" if month else f"SchlB {t.group(1)}" if t else block
+            continue
         m = ARTICLE.match(line)
         if m:
             art = m.group(1)
+            if block and (art in seen or any(" SchlB " in a for a in out)):
+                art = f"{art} {block}"
+            seen.add(m.group(1))
             continue
         if art is None:
             continue

@@ -182,12 +182,19 @@ def main():
     curated = json.loads((ROOT / "data" / "findings.json").read_text())
     rows = list(curated)
     # Internal citation faults: proved by the generated ref_faults theorems.
+    # One finding per site: a site with several faulty citations (OR Art. 3 SchlB 23.3.1962) lists
+    # each citation once, in the order of the text.
+    by_site = {}
     with open(ROOT / "results" / "ref-faults.csv", encoding="utf-8") as f:
         for r in csv.DictReader(f):
-            mod = g.lean_ident(r["act"])
-            rows.append({"id": f"{r['act']}-{r['site']}-ref", "family": "reference", "basis": "proved",
-                         "act": r["act"], "site": r["site"], "theorem": f"Gen.{mod}.ref_faults",
-                         "summary": f"«{r['citation']}»: {FAULT_WORDS.get(r['fault'], r['fault'])}."})
+            said = by_site.setdefault((r["act"], r["site"]), [])
+            words = f"«{r['citation']}»: {FAULT_WORDS.get(r['fault'], r['fault'])}"
+            if words not in said:
+                said.append(words)
+    for (act, site), said in by_site.items():
+        rows.append({"id": f"{act}-{site}-ref", "family": "reference", "basis": "proved",
+                     "act": act, "site": site, "theorem": f"Gen.{g.lean_ident(act)}.ref_faults",
+                     "summary": "; ".join(said) + "."})
     # Cross-act citation faults: proved by the CrossRefs theorems.
     links = json.loads((ROOT / "docs" / "data" / "links.json").read_text())
     for x in links["crossFaults"]:

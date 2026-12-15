@@ -11,6 +11,7 @@ import SwissLaw.Gen.KKV
 import SwissLaw.Gen.KreV_FINMA
 import SwissLaw.Gen.MWSTG
 import SwissLaw.Gen.MWSTV
+import SwissLaw.Gen.OR
 import SwissLaw.Gen.OffV_FINMA
 import SwissLaw.Gen.StGB
 
@@ -67,7 +68,13 @@ def all : List Correction := [
   ⟨"MWSTV", "26", "", "2017-12-12", "AS 2017 7263", false, "fr"⟩,
   ⟨"MWSTV", "38", "3/a/1", "2026-10-28", "AS 2026 570", false, "fr"⟩,
   ⟨"MWSTV", "47", "5", "2017-12-12", "AS 2017 7263", false, "fr"⟩,
-  ⟨"MWSTV", "63", "1", "2018-01-30", "AS 2018 521", false, "it"⟩
+  ⟨"MWSTV", "63", "1", "2018-01-30", "AS 2018 521", false, "it"⟩,
+  ⟨"OR", "328", "2", "", "", true, "all"⟩,
+  ⟨"OR", "336c", "1/a", "", "", true, "all"⟩,
+  ⟨"OR", "685d", "3", "", "", true, "all"⟩,
+  ⟨"OR", "716a", "1/6", "", "", true, "all"⟩,
+  ⟨"OR", "907", "", "", "", true, "all"⟩,
+  ⟨"OR", "907", "", "", "", true, "all"⟩
 ]
 
 /-- The act a correction belongs to. -/
@@ -83,6 +90,7 @@ def actOf : String → Option Act
   | "KreV-FINMA" => some SwissLaw.Gen.KreV_FINMA.act
   | "MWSTG" => some SwissLaw.Gen.MWSTG.act
   | "MWSTV" => some SwissLaw.Gen.MWSTV.act
+  | "OR" => some SwissLaw.Gen.OR.act
   | "OffV-FINMA" => some SwissLaw.Gen.OffV_FINMA.act
   | "StGB" => some SwissLaw.Gen.StGB.act
   | _ => none
@@ -92,6 +100,6 @@ theorem sites_exist : all.all (fun c => match actOf c.act with
     | some x => (x.articles ++ x.annexes).any (fun a => a.id == c.art && a.has c.path)
     | none => false) = true := by decide +kernel
 
-theorem count : all.length = 32 ∧ (all.filter (·.languages == "all")).length = 15 := by decide +kernel
+theorem count : all.length = 38 ∧ (all.filter (·.languages == "all")).length = 21 := by decide +kernel
 
 end SwissLaw.Gen.Corrections

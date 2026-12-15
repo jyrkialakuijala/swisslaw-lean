@@ -3048,7 +3048,7 @@
    "de": "Kapitalband",
    "fr": "marge de fluctuation du capital",
    "it": "",
-   "frClass": "marge de fluctuation du capital"
+   "frClass": "marge de fluctuation"
   },
   {
    "act": "KAG",
@@ -5009,6 +5009,763 @@
    "itClass": "srp"
   },
   {
+   "act": "OR",
+   "site": "212/2",
+   "kind": "inline",
+   "de": "Taragewicht",
+   "fr": "tare",
+   "it": "tara",
+   "frClass": "tare",
+   "itClass": "tara"
+  },
+  {
+   "act": "OR",
+   "site": "216c/1",
+   "kind": "inline",
+   "de": "Vorkaufsfall",
+   "fr": "cas de préemption",
+   "it": "caso di prelazione",
+   "frClass": "cas de préemption",
+   "itClass": "caso di prelazione"
+  },
+  {
+   "act": "OR",
+   "site": "319/1",
+   "kind": "inline",
+   "de": "Akkordlohn",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "319/2",
+   "kind": "inline",
+   "de": "Teilzeitarbeit",
+   "fr": "travail à temps partiel",
+   "it": "lavoro a tempo parziale",
+   "frClass": "travail à temps partiel",
+   "itClass": "lavoro a tempo parziale"
+  },
+  {
+   "act": "OR",
+   "site": "319/1",
+   "kind": "inline",
+   "de": "Zeitlohn",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "361/1",
+   "kind": "inline",
+   "de": "Abtretung und Verpfändung von Lohnforderungen",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "361/1",
+   "kind": "inline",
+   "de": "Ferienlohn",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "361/1",
+   "kind": "inline",
+   "de": "Folgen bei gerechtfertigter Auflösung",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "361/1",
+   "kind": "inline",
+   "de": "Folgen der Übertretung des Konkurrenzverbotes",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "361/1",
+   "kind": "inline",
+   "de": "Fristlose Auflösung aus wichtigen Gründen",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "361/1",
+   "kind": "inline",
+   "de": "Fälligkeit der Forderungen",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "361/1",
+   "kind": "inline",
+   "de": "Kündigung beim langjährigen Arbeitsverhältnis",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "361/1",
+   "kind": "inline",
+   "de": "Missbräuchliche Kündigung",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "361/1",
+   "kind": "inline",
+   "de": "Rückgabepflichten",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "361/1",
+   "kind": "inline",
+   "de": "Verhinderung an der Reisetätigkeit",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "361/1",
+   "kind": "inline",
+   "de": "Verrechnung mit Gegenforderungen",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "361/1",
+   "kind": "inline",
+   "de": "Vorschuss",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "361/1",
+   "kind": "inline",
+   "de": "Zivilrechtliche Wirkungen des öffentlichen Rechts",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "361/1",
+   "kind": "inline",
+   "de": "Zuweisung von Arbeit",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "361/1",
+   "kind": "inline",
+   "de": "Zuwendungen für die Personalfürsorge",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "361/1",
+   "kind": "inline",
+   "de": "Überstundenarbeit",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "362/1",
+   "kind": "inline",
+   "de": "Akkordlohnarbeit",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "362/1",
+   "kind": "inline",
+   "de": "Anteil am Geschäftsergebnis",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "362/1",
+   "kind": "inline",
+   "de": "Auslagenersatz bei Motorfahrzeug",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "362/1",
+   "kind": "inline",
+   "de": "Auslagenersatz im Allgemeinen",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "362/1",
+   "kind": "inline",
+   "de": "Ausrichtung der Provision",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "362/1",
+   "kind": "inline",
+   "de": "Beitragsleistung und Auskunftspflicht bei Personalfürsorge",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "362/1",
+   "kind": "inline",
+   "de": "Beschränkung des Konkurrenzverbotes",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "362/1",
+   "kind": "inline",
+   "de": "Dauer der Ferien",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "362/1",
+   "kind": "inline",
+   "de": "Entstehung des Provisionsanspruchs",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "362/1",
+   "kind": "inline",
+   "de": "Folgen bei ungerechtfertigter Entlassung",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "362/1",
+   "kind": "inline",
+   "de": "Freizeit",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "362/1",
+   "kind": "inline",
+   "de": "Haftung bei Übergang des Arbeitsverhältnisses",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "362/1",
+   "kind": "inline",
+   "de": "Haftung des Heimarbeitnehmers",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "362/1",
+   "kind": "inline",
+   "de": "Jugendurlaub",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "362/1",
+   "kind": "inline",
+   "de": "Kaution",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "362/1",
+   "kind": "inline",
+   "de": "Kündigungsfristen",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "362/1",
+   "kind": "inline",
+   "de": "Kürzung der Ferien",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "362/1",
+   "kind": "inline",
+   "de": "Lohn bei Verhinderung an der Arbeitsleistung",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "362/1",
+   "kind": "inline",
+   "de": "Lohn bei Verhinderung an der Reisetätigkeit",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "362/1",
+   "kind": "inline",
+   "de": "Lohn bei Verhinderung des Arbeitnehmers",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "362/1",
+   "kind": "inline",
+   "de": "Lohn des Handelsreisenden",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "362/1",
+   "kind": "inline",
+   "de": "Lohnabrechnung",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "362/1",
+   "kind": "inline",
+   "de": "Missbräuchliche Kündigung durch den Arbeitgeber",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "362/1",
+   "kind": "inline",
+   "de": "Provision bei Beendigung des Arbeitsverhältnisses",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "362/1",
+   "kind": "inline",
+   "de": "Retentionsrecht des Handelsreisenden",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "362/1",
+   "kind": "inline",
+   "de": "Unverzichtbarkeit",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "362/1",
+   "kind": "inline",
+   "de": "Vergütung bei Erfindungen",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "362/1",
+   "kind": "inline",
+   "de": "Voraussetzungen des Konkurrenzverbotes",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "362/1",
+   "kind": "inline",
+   "de": "Vorschuss für Auslagen",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "380",
+   "kind": "inline",
+   "de": "Verlaggeber",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "425/1",
+   "kind": "inline",
+   "de": "Provision",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "430/2",
+   "kind": "inline",
+   "de": "Delcredere-Provision",
+   "fr": "ducroire",
+   "it": "star del credere",
+   "frClass": "ducroire",
+   "itClass": "star del credere"
+  },
+  {
+   "act": "OR",
+   "site": "439",
+   "kind": "inline",
+   "de": "Spediteur",
+   "fr": "",
+   "it": "spedizioniere",
+   "itClass": "spedizioniere"
+  },
+  {
+   "act": "OR",
+   "site": "440/1",
+   "kind": "inline",
+   "de": "Frachtlohn",
+   "fr": "",
+   "it": "prezzo di trasporto",
+   "itClass": "prezzo di trasporto"
+  },
+  {
+   "act": "OR",
+   "site": "460/2",
+   "kind": "inline",
+   "de": "Kollektiv-Prokura",
+   "fr": "procuration collective",
+   "it": "procura collettiva",
+   "frClass": "procuration collective",
+   "itClass": "procura collettiva"
+  },
+  {
+   "act": "OR",
+   "site": "495/3",
+   "kind": "inline",
+   "de": "Schadlosbürgschaft",
+   "fr": "",
+   "it": "garanzia di risarcimento",
+   "itClass": "garanzia di risarcimento"
+  },
+  {
+   "act": "OR",
+   "site": "652/1",
+   "kind": "inline",
+   "de": "Zeichnungsschein",
+   "fr": "bulletin de souscription",
+   "it": "scheda di sottoscrizione",
+   "frClass": "bulletin de souscription",
+   "itClass": "scheda di sottoscrizione"
+  },
+  {
+   "act": "OR",
+   "site": "653/1",
+   "kind": "inline",
+   "de": "Wandel- und Optionsrechte",
+   "fr": "droits de conversion et d’option",
+   "it": "diritti di conversione e d’opzione",
+   "frClass": "droits de conversion et d’option",
+   "itClass": "diritti di conversione e d’opzione"
+  },
+  {
+   "act": "OR",
+   "site": "653s/1",
+   "kind": "inline",
+   "de": "Kapitalband",
+   "fr": "marge de fluctuation",
+   "it": "margine di variazione del capitale",
+   "frClass": "marge de fluctuation",
+   "itClass": "margine di variazione del capitale"
+  },
+  {
+   "act": "OR",
+   "site": "656a/1",
+   "kind": "inline",
+   "de": "Partizipationsscheine",
+   "fr": "bons de participation",
+   "it": "buoni di partecipazione",
+   "frClass": "bons de participation",
+   "itClass": "buoni di partecipazione"
+  },
+  {
+   "act": "OR",
+   "site": "671/3",
+   "kind": "inline",
+   "de": "Holdinggesellschaften",
+   "fr": "société holding",
+   "it": "società holding",
+   "frClass": "société holding",
+   "itClass": "società holding"
+  },
+  {
+   "act": "OR",
+   "site": "716b/1",
+   "kind": "inline",
+   "de": "Geschäftsleitung",
+   "fr": "direction",
+   "it": "direzione",
+   "frClass": "direction",
+   "itClass": "direzione"
+  },
+  {
+   "act": "OR",
+   "site": "718/2",
+   "kind": "inline",
+   "de": "Delegierte",
+   "fr": "délégués",
+   "it": "delegati",
+   "frClass": "délégués",
+   "itClass": "delegati"
+  },
+  {
+   "act": "OR",
+   "site": "718/2",
+   "kind": "inline",
+   "de": "Direktoren",
+   "fr": "directeurs",
+   "it": "direttori",
+   "frClass": "directeurs",
+   "itClass": "direttori"
+  },
+  {
+   "act": "OR",
+   "site": "833/1",
+   "kind": "inline",
+   "de": "Anteilscheine",
+   "fr": "",
+   "it": "creazione di certificati di quota",
+   "itClass": "creazione di certificati di quota"
+  },
+  {
+   "act": "OR",
+   "site": "833/2",
+   "kind": "inline",
+   "de": "Sacheinlagen",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "855",
+   "kind": "inline",
+   "de": "Urabstimmung",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "958/2",
+   "kind": "inline",
+   "de": "Einzelabschluss",
+   "fr": "comptes annuels",
+   "it": "chiusura contabile singola",
+   "frClass": "comptes annuels",
+   "itClass": "chiusura contabile singola"
+  },
+  {
+   "act": "OR",
+   "site": "959b/2",
+   "kind": "inline",
+   "de": "Gesamtkostenverfahren",
+   "fr": "",
+   "it": "metodo del costo complessivo",
+   "itClass": "metodo del costo complessivo"
+  },
+  {
+   "act": "OR",
+   "site": "959b/3",
+   "kind": "inline",
+   "de": "Umsatzkostenverfahren",
+   "fr": "",
+   "it": "metodo del costo del venduto",
+   "itClass": "metodo del costo del venduto"
+  },
+  {
+   "act": "OR",
+   "site": "959c/2/10",
+   "kind": "inline",
+   "de": "Eventualverbindlichkeit",
+   "fr": "engagement conditionnel",
+   "it": "impegni condizionali",
+   "frClass": "engagement conditionnel",
+   "itClass": "impegni condizionali"
+  },
+  {
+   "act": "OR",
+   "site": "963/1",
+   "kind": "inline",
+   "de": "Konzernrechnung",
+   "fr": "comptes consolidés",
+   "it": "conto di gruppo",
+   "frClass": "comptes consolidés",
+   "itClass": "conto di gruppo"
+  },
+  {
+   "act": "OR",
+   "site": "964b/3",
+   "kind": "inline",
+   "de": "OECD",
+   "fr": "OCDE",
+   "it": "OCSE",
+   "frClass": "ocde",
+   "itClass": "ocse"
+  },
+  {
+   "act": "OR",
+   "site": "964d/2",
+   "kind": "inline",
+   "de": "Konzernzahlungsbericht",
+   "fr": "rapport sur les paiements du groupe",
+   "it": "relazione consolidata sui pagamenti",
+   "frClass": "rapport sur les paiements du groupe",
+   "itClass": "relazione consolidata sui pagamenti"
+  },
+  {
+   "act": "OR",
+   "site": "991/3",
+   "kind": "inline",
+   "de": "Bezogener",
+   "fr": "tiré",
+   "it": "trattario",
+   "frClass": "tiré",
+   "itClass": "trattario"
+  },
+  {
+   "act": "OR",
+   "site": "1003/2",
+   "kind": "inline",
+   "de": "Blankoindossament",
+   "fr": "endossement en blanc",
+   "it": "girata in bianco",
+   "frClass": "endossement en blanc",
+   "itClass": "girata in bianco"
+  },
+  {
+   "act": "OR",
+   "site": "1021/1",
+   "kind": "inline",
+   "de": "Allonge",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "1031/3",
+   "kind": "inline",
+   "de": "Effektivvermerk",
+   "fr": "clause de paiement effectif en une monnaie étrangère",
+   "it": "clausola di pagamento effettivo in moneta estera",
+   "frClass": "clause de paiement effectif en une monnaie étrangère",
+   "itClass": "clausola di pagamento effettivo in moneta estera"
+  },
+  {
+   "act": "OR",
+   "site": "1034/1",
+   "kind": "inline",
+   "de": "Protest mangels Annahme oder mangels Zahlung",
+   "fr": "protêt faute d’acceptation ou faute de paiement",
+   "it": "protesto per mancata accettazione o per mancato pagamento",
+   "frClass": "protêt faute d’acceptation ou faute de paiement",
+   "itClass": "protesto per mancata accettazione o per mancato pagamento"
+  },
+  {
+   "act": "OR",
+   "site": "1045/2",
+   "kind": "inline",
+   "de": "Satz der Schweizerischen Nationalbank",
+   "fr": "taux de la Banque nationale suisse",
+   "it": "tasso della Banca Nazionale Svizzera",
+   "frClass": "taux de la banque nationale suisse",
+   "itClass": "tasso della banca nazionale svizzera"
+  },
+  {
+   "act": "OR",
+   "site": "1049/1",
+   "kind": "inline",
+   "de": "Rückwechsel",
+   "fr": "retraite",
+   "it": "rivalsa",
+   "frClass": "retraite",
+   "itClass": "rivalsa"
+  },
+  {
+   "act": "OR",
+   "site": "1063/1",
+   "kind": "inline",
+   "de": "Duplikaten",
+   "fr": "duplicata",
+   "it": "duplicati",
+   "frClass": "duplicata",
+   "itClass": "duplicati"
+  },
+  {
+   "act": "OR",
+   "site": "1066/1",
+   "kind": "inline",
+   "de": "Wechselkopien",
+   "fr": "",
+   "it": ""
+  },
+  {
+   "act": "OR",
+   "site": "1128/1",
+   "kind": "inline",
+   "de": "Protest",
+   "fr": "protêt",
+   "it": "protesto",
+   "frClass": "protêt",
+   "itClass": "protesto"
+  },
+  {
+   "act": "OR",
+   "site": "1154/1",
+   "kind": "inline",
+   "de": "Warrant",
+   "fr": "warrant",
+   "it": "warrant",
+   "frClass": "warrant",
+   "itClass": "warrant"
+  },
+  {
+   "act": "OR",
+   "site": "6 SchlB X/8",
+   "kind": "inline",
+   "de": "Erwerbsersatzordnung",
+   "fr": "",
+   "it": "Ordinamento delle indennità per perdita di guadagno",
+   "itClass": "ordinamento delle indennità per perdita di guadagno"
+  },
+  {
    "act": "OffV-FINMA",
    "site": "1",
    "kind": "inline",
@@ -5504,11 +6261,13 @@
    "term": "holdinggesellschaften",
    "renderings": [
     "holdings",
+    "société holding",
     "sociétés holding"
    ],
    "acts": [
     "GwV",
-    "KAG"
+    "KAG",
+    "OR"
    ]
   },
   {
@@ -5620,6 +6379,19 @@
    "acts": [
     "KreV-FINMA",
     "LROV-FINMA"
+   ]
+  },
+  {
+   "from": "it",
+   "to": "de",
+   "term": "buoni di partecipazione",
+   "renderings": [
+    "Beteiligungsscheine",
+    "Partizipationsscheine"
+   ],
+   "acts": [
+    "BankG",
+    "OR"
    ]
   },
   {

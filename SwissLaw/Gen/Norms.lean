@@ -5166,4 +5166,44 @@ theorem SaldoV_ESTV_covers : covers SaldoV_ESTV.act SaldoV_ESTV = true := by dec
 /-- 1 of the 3 entries are read by a formal model. -/
 theorem SaldoV_ESTV_modelled : modelledCount SaldoV_ESTV = 1 ∧ normCount SaldoV_ESTV = 3 := by decide +kernel
 
+/-- Relations the OR states between its provisions. -/
+def OROverrides : List Override := [
+  { site := "253b/1", kind := .appliesByAnalogy, art := "269", path := "" },
+  { site := "257h/3", kind := .reserves, art := "259e", path := "" },
+  { site := "260/2", kind := .reserves, art := "259e", path := "" },
+  { site := "287/3", kind := .appliesByAnalogy, art := "259d", path := "" },
+  { site := "287/3", kind := .appliesByAnalogy, art := "259e", path := "" },
+  { site := "288/1", kind := .appliesByAnalogy, art := "258", path := "" },
+  { site := "288/1", kind := .appliesByAnalogy, art := "259a", path := "" },
+  { site := "288/1", kind := .appliesByAnalogy, art := "259i", path := "" },
+  { site := "289/2", kind := .appliesByAnalogy, art := "259d", path := "" },
+  { site := "289/2", kind := .appliesByAnalogy, art := "259e", path := "" },
+  { site := "290", kind := .appliesByAnalogy, art := "261", path := "" },
+  { site := "290", kind := .appliesByAnalogy, art := "261b", path := "" },
+  { site := "292", kind := .appliesByAnalogy, art := "263", path := "" },
+  { site := "294", kind := .appliesByAnalogy, art := "265", path := "" },
+  { site := "300/1", kind := .appliesByAnalogy, art := "271", path := "" },
+  { site := "300/1", kind := .appliesByAnalogy, art := "273c", path := "" },
+  { site := "333b", kind := .excepts, art := "333", path := "" },
+  { site := "368/2", kind := .appliesByAnalogy, art := "366", path := "2" },
+  { site := "406e/2", kind := .appliesByAnalogy, art := "40f", path := "" },
+  { site := "678/6", kind := .appliesByAnalogy, art := "757", path := "" },
+  { site := "713/2/2", kind := .appliesByAnalogy, art := "701c", path := "" },
+  { site := "713/2/2", kind := .appliesByAnalogy, art := "701e", path := "" },
+  { site := "734b/2", kind := .appliesByAnalogy, art := "734a", path := "3" },
+  { site := "963b/2", kind := .appliesByAnalogy, art := "962a", path := "1" },
+  { site := "963b/2", kind := .appliesByAnalogy, art := "962a", path := "3" },
+  { site := "963b/2", kind := .appliesByAnalogy, art := "962a", path := "5" },
+  { site := "964c/3", kind := .appliesByAnalogy, art := "958f", path := "" },
+  { site := "964l/4", kind := .appliesByAnalogy, art := "958f", path := "" },
+  { site := "973b/2", kind := .appliesByAnalogy, art := "973a", path := "2" },
+  { site := "973h/1", kind := .appliesByAnalogy, art := "982", path := "" },
+  { site := "973h/1", kind := .appliesByAnalogy, art := "986", path := "" },
+  { site := "1153a/1", kind := .appliesByAnalogy, art := "1154", path := "" },
+  { site := "1153a/1", kind := .appliesByAnalogy, art := "1155", path := "" }
+]
+
+/-- The overrides of the OR whose target is not a provision in force: exactly these. -/
+theorem OR_overrides : badOverrides OR.act OROverrides = [] := by decide +kernel
+
 end SwissLaw.Gen.Norms

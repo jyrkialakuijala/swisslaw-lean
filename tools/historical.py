@@ -80,7 +80,12 @@ def structure(act, version, m):
             m["noXml"].append(key)
     if xml.exists():
         return g.parse_act(xml), "XML"
-    return ps.parse(f.fetch_pdf(act, version)), "PDF"
+    try:
+        return ps.parse(f.fetch_pdf(act, version)), "PDF"
+    except RuntimeError:
+        # Fedlex has neither XML nor PDF of the oldest versions (the OR of 1912): the citation
+        # cannot be checked and is listed as such.
+        return None
 
 
 def main():
@@ -105,7 +110,8 @@ def main():
         if r["fault"] == "earlierAct":
             cites.append({**r, "named": named_of.get((r["act"], r["site"]), ""), "day": ""})
         else:
-            m = re.search(r"in der Fassung vom\s+(" + en.DATE.pattern + ")", rest[:160])
+            m = re.search(r"in der Fassung vom\s+(" + en.DATE.pattern + ")", rest[:160]) \
+                or re.search(r"in der Fassung vom\s+(" + en.DATE.pattern + r")\s*\($", w[:w.find(r["citation"])])
             cites.append({**r, "named": "", "day": en.iso(re.search(en.DATE, m.group(1))) if m else ""})
     # ABV-FINMA names the 1972 ordinance once and then calls it «BankV»: the same act.
     named_in = {}
@@ -117,6 +123,7 @@ def main():
             c["named"] = named_in.get(c["act"], "")
 
     texts, out = {}, []
+    no_text, unchecked = {}, []      # versions Fedlex has no text of, and the citations of them
     m = memo()
     repealed = m["repealed"]
     for c in cites:
@@ -138,8 +145,15 @@ def main():
                 ev = [e["inForce"] for e in history[act["abbrev"]] if e["adopted"] == d and e["inForce"]]
                 version = min(ev) if ev else min(v for v in vs if v > d)
         key = (act["abbrev"], version)
-        if key not in texts:
-            texts[key] = (act,) + structure(act, version, m)
+        if key not in texts and key not in no_text:
+            st = structure(act, version, m)
+            if st is None:
+                no_text[key] = act
+            else:
+                texts[key] = (act,) + st
+        if key in no_text:
+            unchecked.append(f"{c['act']} {c['site']}: «{c['citation']}» → {act['abbrev']} {version}")
+            continue
         arts = texts[key][1]
         targets = en.parse_targets(c["citation"], arts)
         if c["fault"] != "earlierAct" and c["day"] not in versions(act, m):
@@ -150,7 +164,11 @@ def main():
                 version = ev[0]
                 key = (act["abbrev"], version)
                 if key not in texts:
-                    texts[key] = (act,) + structure(act, version, m)
+                    st = structure(act, version, m)
+                    if st is None:
+                        unchecked.append(f"{c['act']} {c['site']}: «{c['citation']}» → {act['abbrev']} {version}")
+                        continue
+                    texts[key] = (act,) + st
                 arts = texts[key][1]
                 targets = en.parse_targets(c["citation"], arts)
         by_id = {a.id: a for a in arts}
@@ -196,6 +214,8 @@ def main():
           f"({', '.join(f'{ab} {v} {s}' for (ab, v), (_, _, s) in sorted(texts.items()))}); {len(bad)} do not resolve")
     for o in bad:
         print(f"historical: {o['act']} {o['site']}: «{o['citation']}» → {o['cited']} {o['version']} Art. {o['art']} {o['path']}")
+    for u in unchecked:
+        print(f"historical: not checked, Fedlex has no text of the version: {u}")
 
 
 if __name__ == "__main__":
